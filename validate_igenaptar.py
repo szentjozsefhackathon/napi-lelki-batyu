@@ -10,6 +10,11 @@ Ez a script ellenőrzi, hogy az igenaptar.json fájl:
 5. Minden érintett évhez megvan-e a static/{year}.json, {year}_simple.json,
    {year}_index.json
 
+Emellett (tisztán informatív lépés) beolvassa a generate.py
+hibanaplóját (readings/errors.txt), csoportosítva kiírja konzolra, és ha
+GitHub Actions-ben fut (GITHUB_STEP_SUMMARY env var), a job summary-ba
+is beleírja markdown-ban - ez sosem befolyásolja a validálás eredményét.
+
 Ezt a CI (validate-pr.yml, static.yml) a generate.py helyett futtatja: a
 static/ és napi_batyuk/ generált tartalma kézzel, lokálisan generált és
 commitolt build-eredmény, a CI csak a szerkezetét (van-e elég fájl,
@@ -27,13 +32,16 @@ Opciók:
     --igenaptar FILE   : Az ellenőrizendő JSON fájl (alapértelmezés: static/igenaptar.json)
     --schema FILE      : A JSON schema fájl (alapértelmezés: igenaptar-schema.json)
     --napi-batyuk DIR  : A napi fájlok mappája (alapértelmezés: napi_batyuk)
+    --errors-log FILE  : A generate.py hibanaplója (alapértelmezés: readings/errors.txt)
 """
 
 import json
+import os
+import re
 import sys
 import argparse
 from pathlib import Path
-from typing import Tuple
+from typing import Dict, List, Tuple
 
 try:
     import jsonschema
@@ -41,6 +49,113 @@ except ImportError:
     print("HIBA: A jsonschema modul nincs telepítve.")
     print("Telepítse: pip install jsonschema")
     sys.exit(1)
+
+# "{timestamp} -- {üzenet}" formátum, ahogy az error_handler.error() írja
+_LOG_LINE_PATTERN = re.compile(r"^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}\.\d+ -- (.*)$")
+# Az üzenet elején opcionális "{dátum}: " kontextus-prefix (set_context miatt)
+_CONTEXT_PREFIX_PATTERN = re.compile(r"^(\d{4}-\d{2}-\d{2}): (.*)$")
+
+
+def _parse_error_log(path: Path) -> List[Tuple[str, str]]:
+    """
+    A generate.py által írt hibanapló (readings/errors.txt) beolvasása és
+    sorokra bontása (kontextus, üzenet) páronként.
+
+    A timestamp és az opcionális dátum-kontextus prefix levágásra kerül a
+    sorból, hogy a csoportosítás a tiszta hibaszövegen történhessen.
+    """
+    entries: List[Tuple[str, str]] = []
+
+    try:
+        with open(path, 'r', encoding='utf-8') as f:
+            lines = f.readlines()
+    except (IOError, OSError):
+        return entries
+
+    for line in lines:
+        line = line.rstrip('\n')
+        if not line:
+            continue
+
+        match = _LOG_LINE_PATTERN.match(line)
+        message = match.group(1) if match else line
+
+        context_match = _CONTEXT_PREFIX_PATTERN.match(message)
+        if context_match:
+            entries.append((context_match.group(1), context_match.group(2)))
+        else:
+            entries.append(('', message))
+
+    return entries
+
+
+def _group_error_log_entries(entries: List[Tuple[str, str]]) -> List[Tuple[str, List[str]]]:
+    """
+    (kontextus, üzenet) páronkénti lista csoportosítása pontosan egyező
+    üzenet szerint, darabszám szerint csökkenő sorrendben.
+
+    Returns:
+        List[Tuple[str, List[str]]]: (üzenet, kontextusok listája) páronként
+    """
+    groups: Dict[str, List[str]] = {}
+    for context, message in entries:
+        groups.setdefault(message, []).append(context)
+
+    return sorted(groups.items(), key=lambda kv: -len(kv[1]))
+
+
+def print_error_log_summary(error_log_path: str) -> None:
+    """
+    A readings/errors.txt (ha létezik és nem üres) csoportosított
+    összefoglalójának kiírása - konzolra mindig, és ha a
+    GITHUB_STEP_SUMMARY környezeti változó be van állítva (GitHub
+    Actions), markdown formában abba a fájlba is.
+
+    Ez tisztán informatív lépés: sosem állítja a validálás
+    eredményét/exit code-ját, csak láthatóvá teszi a legutóbbi
+    generate.py-futás figyelmeztetéseit.
+
+    Args:
+        error_log_path (str): A readings/errors.txt elérési útja
+    """
+    print(f"\n7. Generálási figyelmeztetések ({error_log_path})")
+
+    path = Path(error_log_path)
+    entries = _parse_error_log(path) if path.exists() else []
+
+    if not entries:
+        print("   ✓ Nincs naplózott figyelmeztetés a legutóbbi generate.py-futásból")
+        return
+
+    grouped = _group_error_log_entries(entries)
+
+    print(f"   {len(entries)} figyelmeztetés, {len(grouped)} egyedi üzenet:")
+    for message, contexts in grouped:
+        dates = ", ".join(c for c in contexts if c) or "(nincs dátum-kontextus)"
+        print(f"   - {len(contexts)}x: {message}")
+        print(f"        {dates}")
+
+    summary_path = os.environ.get('GITHUB_STEP_SUMMARY')
+    if not summary_path:
+        return
+
+    lines = [
+        "## ⚠️ Generálási figyelmeztetések",
+        "",
+        f"A legutóbbi `generate.py`-futás **{len(entries)}** figyelmeztetést "
+        f"naplózott ({len(grouped)} egyedi üzenet). Ez tisztán informatív - "
+        "nem buktatja el a validálást.",
+        "",
+    ]
+    for message, contexts in grouped:
+        dates = ", ".join(c for c in contexts if c) or "nincs dátum-kontextus"
+        lines.append(f"- **{len(contexts)}×** {message} ({dates})")
+
+    try:
+        with open(summary_path, 'a', encoding='utf-8') as f:
+            f.write("\n".join(lines) + "\n")
+    except (IOError, OSError) as e:
+        print(f"   ⚠ Nem sikerült írni a GITHUB_STEP_SUMMARY fájlba: {e}")
 
 
 def _check_json_file(path: Path) -> Tuple[bool, str]:
@@ -64,7 +179,7 @@ def _check_json_file(path: Path) -> Tuple[bool, str]:
     return True, ''
 
 
-def validate_igenaptar(igenaptar_path: str, schema_path: str, napi_batyuk_dir: str) -> bool:
+def validate_igenaptar(igenaptar_path: str, schema_path: str, napi_batyuk_dir: str, errors_log_path: str) -> bool:
     """
     Az igenaptar.json fájl teljes validálása.
 
@@ -77,6 +192,8 @@ def validate_igenaptar(igenaptar_path: str, schema_path: str, napi_batyuk_dir: s
         igenaptar_path (str): Az igenaptar.json fájl elérési útja
         schema_path (str): Az igenaptar-schema.json fájl elérési útja
         napi_batyuk_dir (str): A napi {date}.json fájlok mappája
+        errors_log_path (str): A generate.py hibanaplója (csak informatív,
+            nem befolyásolja a visszatérési értéket)
 
     Returns:
         bool: True, ha a validálás sikeres, False egyébként
@@ -259,7 +376,11 @@ def validate_igenaptar(igenaptar_path: str, schema_path: str, napi_batyuk_dir: s
         print(f"   ✗ HIBA: üres vagy hibás JSON évi összesítő fájl(ok)ban: {', '.join(invalid_year_files)}")
         error_count += 1
 
-    # 7. Összefoglalás
+    # 7. Legutóbbi generate.py-futás figyelmeztetéseinek összefoglalása
+    # (tisztán informatív, nem befolyásolja az error_count-ot)
+    print_error_log_summary(errors_log_path)
+
+    # 8. Összefoglalás
     print(f"\n" + "=" * 60)
     
     if error_count > 0:
@@ -298,11 +419,17 @@ def main():
         dest='napi_batyuk',
         help='A napi {date}.json fájlok mappája (alapértelmezés: napi_batyuk)'
     )
+    parser.add_argument(
+        '--errors-log',
+        default='readings/errors.txt',
+        dest='errors_log',
+        help='A generate.py hibanaplója, csak informatív összefoglalóhoz (alapértelmezés: readings/errors.txt)'
+    )
 
     args = parser.parse_args()
 
     # Validálás futtatása
-    success = validate_igenaptar(args.igenaptar, args.schema, args.napi_batyuk)
+    success = validate_igenaptar(args.igenaptar, args.schema, args.napi_batyuk, args.errors_log)
     
     # Exit code beállítása
     sys.exit(0 if success else 1)

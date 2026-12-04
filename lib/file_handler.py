@@ -18,7 +18,6 @@ Tipikus használat:
 
 import json
 import os
-import sys
 import time
 from typing import Any, Dict, Optional
 
@@ -29,15 +28,16 @@ def writeDataFormattedJSONfile(
     data: Any,
     filename: str,
     sort_keys: bool = False,
-    ensure_ascii: bool = True
+    ensure_ascii: bool = True,
+    overwrite: bool = False
 ) -> None:
     """
     Adatok formázott JSON-ként mentése fájlba.
-    
+
     Ez a függvény egy Python objektumot (dict, list stb.) JSON formátumban
     ment el egy fájlba, szép indentálással. A konzolra is ír egy
     előrehaladást jelző üzenetet.
-    
+
     Args:
         data (Any): A mentendő Python objektum (általában dict vagy list)
         filename (str): A célként szolgáló fájl elérési útja
@@ -45,14 +45,21 @@ def writeDataFormattedJSONfile(
                          Alapértelmezés: False (az eredeti sorrend)
         ensure_ascii (bool): Ha True, az UTF-8 karakterek escape-elve lesznek.
                             Alapértelmezés: True (a magyar karakterek normálisan maradnak)
-    
+        overwrite (bool): Ha True és az írás sikeres, a siker-sor \\r-rel
+                         zár (kipaddelve), hogy a következő hívás felülírja -
+                         sok, egyenként nem túl fontos fájl (pl. napi
+                         batyuk) írásánál hasznos, hogy ne árasszák el a
+                         konzolt. Alapértelmezés: False (newline-nal zár,
+                         a sor megmarad a scrollbackben - ritka/fontos
+                         fájloknál, pl. évi összesítőknél ez a jó).
+
     Returns:
         None
-    
+
     Raises:
         IOError: Ha a fájlba nem lehet írni
         TypeError: Ha az adat nem JSON-szerializálható
-    
+
     Examples:
         >>> data = {'nap': '2024-03-02', 'ünnepe': 'Szentháromság vasárnapja'}
         >>> writeDataFormattedJSONfile(data, 'batyuk/2024-03-02.json', ensure_ascii=False)
@@ -60,10 +67,6 @@ def writeDataFormattedJSONfile(
     """
     try:
         with open(filename, "w", encoding='utf8') as data_file:
-            # Konzol üzenet: "Write filename..." (előbb, mint az írás)
-            print(f"Write {filename}...", end='')
-            sys.stdout.flush()  # Azonnal megjelenítés (nem várakozunk a bufferpolásra)
-            
             try:
                 # JSON szöveggé alakítás 4-es indentálással
                 json_text = json.dumps(
@@ -72,12 +75,17 @@ def writeDataFormattedJSONfile(
                     sort_keys=sort_keys,
                     ensure_ascii=ensure_ascii
                 )
-                
+
                 # Fájlba írás
                 data_file.write(json_text)
-                
-                # Sikeres befejezés
-                print(" OK")
+
+                # Sikeres befejezés - a teljes sort egyben írjuk ki, hogy
+                # overwrite=True esetén egy darabban legyen felülírható
+                message = f"Write {filename}... OK"
+                if overwrite:
+                    print(message.ljust(120), end='\r', flush=True)
+                else:
+                    print(message)
             except (TypeError, ValueError) as e:
                 exit_with_error(f"Hibás JSON szerializálás a {filename} fájlba: {e}")
     except IOError as e:

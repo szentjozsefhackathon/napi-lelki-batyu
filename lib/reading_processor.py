@@ -19,7 +19,6 @@ Tipikus használat:
 """
 
 import re
-import sys
 from typing import Dict, Any, Optional, List
 
 import Levenshtein
@@ -163,10 +162,7 @@ def createReadingIds(celebration: Dict[str, Any], day: Dict[str, Any]) -> bool:
     
     # 6. Végső értékek beállítása
     celebration['readingsId'] = readings_code
-    
-    # Státusz jelzés a konzolra
-    print(f"  ReadingsId: {readings_code}", end="\r", flush=True)
-    
+
     # Siker?
     return readings_code != 'False'
 

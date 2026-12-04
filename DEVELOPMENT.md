@@ -214,6 +214,12 @@ Ez megvédi az alkalmazást attól, hogy hibás adatok kerüljenek az igenaptar.
 5. **Generált fájlok teljesség-ellenőrzése**:
    - Minden `igenaptar.json`-ban szereplő naphoz megvan-e a `napi_batyuk/{date}.json` napi fájl (érvényes, nem üres JSON)
    - Minden érintett évhez megvan-e a `static/{year}.json`, `{year}_simple.json`, `{year}_index.json` is
+6. **Generálási figyelmeztetések összefoglalása** (tisztán informatív,
+   nem befolyásolja a validálás eredményét): beolvassa a `generate.py`
+   hibanaplóját (`readings/errors.txt`), csoportosítva (pontosan egyező
+   üzenet szerint, dátumlistával) kiírja konzolra, és ha GitHub
+   Actions-ben fut (`GITHUB_STEP_SUMMARY` env var), markdown-ban a
+   job summary-ba is.
 
 ### ⚠️ Hibakezelés
 
@@ -223,6 +229,10 @@ Ha a JSON betöltésénél hiba lép fel (szintaxis, típushiba, stb.), az alkal
 1. Kiír egy **KRITIKUS HIBA** üzenetet
 2. **Naplózza** a hibát a `readings/errors.txt` fájlba
 3. **Leállítódik** `exit(1)` kóddal
+
+**A `readings/errors.txt` minden `generate.py`-futás elején kiürül** -
+mindig csak a LEGUTÓBBI futás figyelmeztetéseit tartalmazza, nem
+halmozódik évekre visszamenőleg.
 
 Ez biztosítja, hogy hibás adatok ne kerüljenek a rendszerbe.
 
@@ -276,12 +286,17 @@ GitHub Pages egy flat URL-térből szolgál ki mindent):
 
 A feldolgozás közben fellépő hibák több helyen találhatók:
 
-1. **Konzolon** - valós idejű hibaüzenetek
-2. **`readings/errors.txt`** - feldolgozási hibák naplója:
+1. **Konzolon** - valós idejű hibaüzenetek (a `generate.py` sikeres
+   napokat egy felülírt progress-sorral jelez, hibánál viszont megáll
+   egy dátummal ellátott, maradó soron), és a futás végén egy
+   csoportosított összefoglaló
+2. **`readings/errors.txt`** - a legutóbbi futás hibáinak naplója:
    ```
-   2024-03-02 21:00:00.123456 -- Ez az olvasmánykód (ABC123) hiányzik a kulcsok között...
+   2024-03-02 21:00:00.123456 -- 2024-03-02: Ez az olvasmánykód (ABC123) hiányzik a kulcsok között...
    ```
-3. **GitHub Actions** - az Actions run sikertelen lesz, ha hiba van
+3. **GitHub Actions** - az Actions run sikertelen lesz, ha validálási
+   hiba van; a `readings/errors.txt` csoportosított tartalma (ha van)
+   a job summary-ban is megjelenik, informatívan
 
 ## Adatforrások
 

@@ -30,9 +30,9 @@ Használat:
 import argparse
 from datetime import datetime, timedelta
 import glob
-import json
 import os
 import sys
+from typing import Dict, List
 
 from lib import (
     file_handler,
@@ -127,8 +127,10 @@ def generateLelkiBatyuk(year: int) -> dict:
 
     for calendar_day in calendar_days:
         date_iso = calendar_day['DateISO']
-        print(f"{date_iso}: ", end="")
-        sys.stdout.flush()
+
+        # A hibaüzenetek (error()) ettől a ponttól ezzel a dátummal lesznek
+        # prefixelve, hogy scrollbackben is lássuk, melyik naphoz tartoznak
+        error_handler.set_context(date_iso)
 
         # Napi batyú inicializálása
         lelki_batyu = {}
@@ -164,8 +166,6 @@ def generateLelkiBatyuk(year: int) -> dict:
         for key in range(len(lelki_batyu['celebration'])):
             celebration = lelki_batyu['celebration'][key]
             celebration['celebrationKey'] = key
-            print("", end='\r', flush=True)
-            sys.stdout.flush()
 
             # 1. Olvasmánykódok generálása
             reading_processor.createReadingIds(celebration, calendar_day)
@@ -191,14 +191,16 @@ def generateLelkiBatyuk(year: int) -> dict:
             # 8. Credo
             celebration['credo'] = credo_processor.main(celebration)
 
-            print("  OK                                  ", end="\r", flush=True)
-
         # E. Napi fájl mentése (a napi_batyuk/ mappába, elkülönítve a
-        # static/ "nagy" évi összesítőitől)
+        # static/ "nagy" évi összesítőitől). overwrite=True: sikeres
+        # írásnál ez a sor szolgál progress-indikátorként is, a következő
+        # nap felülírja - csak hiba esetén marad meg (az error() a saját
+        # sorára ír, nem keveredik ezzel)
         file_handler.writeDataFormattedJSONfile(
             lelki_batyu,
             f"napi_batyuk/{date_iso}.json",
-            ensure_ascii=False
+            ensure_ascii=False,
+            overwrite=True
         )
 
         # F. Index frissítése
@@ -210,6 +212,9 @@ def generateLelkiBatyuk(year: int) -> dict:
             calendar_day,
             lelki_batyu
         )
+
+    # A napi kontextus már nem releváns az évi összesítők írásánál
+    error_handler.set_context(None)
 
     # 5. Összefoglaló JSON-ök mentése (a static/ mappába, a frontend mellé)
     # A. Egyszerű verzió (napi adat, celebrationok, de nincs parts feldolgozás)
@@ -266,6 +271,40 @@ def generateLelkiBatyuk(year: int) -> dict:
     return lelki_batyuk_complex
 
 
+def printErrorSummary() -> None:
+    """
+    A futás során összegyűlt hibák/figyelmeztetések csoportosított
+    összefoglalójának kiírása a konzolra.
+
+    A pontosan egyező hibaszövegeket egy csoportba gyűjti (a dátum-
+    kontextusokkal), darabszám szerint csökkenő sorrendben - így ha
+    ugyanaz a hiba több napon/éven ismétlődik, egyben látszik, nem
+    szétszórva a scrollbackben.
+    """
+    collected = error_handler.get_collected_errors()
+
+    print(f"\n{'=' * 60}")
+
+    if not collected:
+        print("Nincs figyelmeztetés vagy hiba ebben a futásban. ✓")
+        print('=' * 60)
+        return
+
+    groups: Dict[str, List[str]] = {}
+    for context, text in collected:
+        groups.setdefault(text, []).append(context)
+
+    print(f"ÖSSZEFOGLALÓ: {len(collected)} figyelmeztetés/hiba, {len(groups)} egyedi üzenet")
+    print('=' * 60)
+
+    for text, contexts in sorted(groups.items(), key=lambda kv: -len(kv[1])):
+        dates = ", ".join(c for c in contexts if c) or "(nincs dátum-kontextus)"
+        print(f"\n{len(contexts)}x: {text}")
+        print(f"      {dates}")
+
+    print(f"\n{'=' * 60}")
+
+
 def main():
     """
     Főprogram: parancssori argumentumok feldolgozása és a generálás indítása.
@@ -302,6 +341,11 @@ def main():
     )
 
     args = parser.parse_args()
+
+    # A hibanapló kiürítése a futás elején, hogy a readings/errors.txt
+    # (és a commitolt állapot) mindig csak EZT a futást tükrözze, ne
+    # évekre visszamenőleg halmozódjon
+    error_handler.reset_error_log()
 
     # Generálandó évek összeállítása
     years = set()
@@ -347,6 +391,8 @@ def main():
         "static/igenaptar.json",
         ensure_ascii=False
     )
+
+    printErrorSummary()
 
     print("\nDone!")
 
