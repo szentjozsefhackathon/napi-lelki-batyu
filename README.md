@@ -75,14 +75,15 @@ arról, miért ezt kézzel, lokálisan kell futtatni.
 ### 4. Frontend tesztelése lokálisan (opcionális)
 
 A `generate.py` az évi összesítőket és az `igenaptar.json`-t a
-`static/` mappába írja, a frontend HTML/CSS mellé - így egy sima
-lokális webszerver elég (a `static/` mappán kívül eső `napi_batyuk/`-ot
-nem szolgálja ki, így a konkrét napi nézet, `?date=...`, lokálisan nem
-fog adatot találni - élesben ez nem probléma, ott a deploy bemásolja):
+`static/` mappába írja, a napi fájlokat (`YYYY-MM-DD.json`) viszont a
+`napi_batyuk/` mappába - a `nap.html` konkrét napi nézete
+(`?date=...`) ezeket tölti be. Mivel élesben a deploy a kettőt egy
+mappába másolja (lásd [DEVELOPMENT.md](DEVELOPMENT.md)), lokálisan is
+erre van szükség - erre való a `dev_server.py`, ami a `static/`-ot
+szolgálja ki, és ha egy fájl ott nincs, megnézi a `napi_batyuk/`-ot is:
 
 ```bash
-cd static
-python -m http.server 8000
+python dev_server.py
 ```
 majd: http://localhost:8000/naptar.html
 
