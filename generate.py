@@ -4,11 +4,18 @@ generate.py - Napi Lelki Batyú generátor.
 Ez a főprogram a teljes napi lelki batyú generálásért felelős.
 A feldolgozás lépései:
 
-1. Zsolozsma naptárának letöltése/betöltése (breviarData_yyyy.json)
-2. Readings mappában tárolt olvasmányok betöltése
-3. Minden nap feldolgozása: ünnepek transzformálása, olvasmányok keresése
-4. JSON fájlok generálása a batyuk/ mappába
-5. Indexek építése a gyors kereséshez
+0. Zsolozsma naptár cache ellenőrzése MINDEN szükséges évre (a kért évek +
+   a loadLocalSolemnities miatti szomszédos évek) - ha hiányzik vagy
+   elavult, a program a feldolgozás elindítása előtt leáll, és megadja,
+   mit kell kézzel letölteni (a breviar.sk Cloudflare-védelme miatt nem
+   tölthető le automatikusan)
+1. A batyuk/ mappa korábbi JSON kimenetének törlése, hogy a régebbi
+   futások/évek elavult fájljai ne halmozódjanak fel évről évre
+2. Zsolozsma naptárának betöltése (breviarData_yyyy.json)
+3. Readings mappában tárolt olvasmányok betöltése
+4. Minden nap feldolgozása: ünnepek transzformálása, olvasmányok keresése
+5. JSON fájlok generálása a batyuk/ mappába
+6. Indexek építése a gyors kereséshez
 
 Használat:
     python generate.py --year 2024
@@ -18,7 +25,9 @@ Használat:
 
 import argparse
 from datetime import datetime, timedelta
+import glob
 import json
+import os
 import sys
 
 from lib import (
@@ -30,6 +39,32 @@ from lib import (
     credo_processor,
     gloria_processor
 )
+
+
+def cleanOldBatyukJsonFiles() -> None:
+    """
+    A batyuk/ mappa korábbi JSON kimenetének törlése.
+
+    A generálás mindig a teljes, aktuálisan kért évkört írja újra - ha a
+    régi fájlokat nem törölnénk előtte, a korábbi évek/futások már nem
+    releváns napi és évi fájljai (pl. egy olyan év, ami kiesett a
+    --previous-years/--do-next-year ablakból) örökre a batyuk/ mappában
+    maradnának, és évről évre halmozódnának. A batyuk/ alatti nem-JSON
+    fájlokat (html, css, zip, readme.md - kézzel karbantartott frontend
+    eszközök) nem érinti.
+    """
+    old_files = glob.glob("batyuk/*.json")
+
+    if not old_files:
+        return
+
+    print(f"Régi batyuk/*.json fájlok törlése ({len(old_files)} db)...", end='')
+    sys.stdout.flush()
+
+    for path in old_files:
+        os.remove(path)
+
+    print(" OK")
 
 
 def generateLelkiBatyuk(year: int) -> dict:
@@ -62,10 +97,8 @@ def generateLelkiBatyuk(year: int) -> dict:
     """
     print(f"\n=== {year}. év feldolgozása ===\n")
 
-    # 1. Zsolozsma adatok letöltése/betöltése
-    if file_handler.isFileOldOrMissing(f"breviarData_{year}.json"):
-        data_loader.downloadBreviarData(year)
-
+    # 1. Zsolozsma adatok betöltése (a cache-t a main() már előzetesen
+    # biztosította az ensureBreviarDataReady hívással)
     breviar_data = data_loader.loadBreviarData(year)
 
     # 2. Readings (olvasmányok) betöltése
@@ -271,6 +304,16 @@ def main():
     # Jövő év hozzáadása (ha kérte)
     if args.next_year:
         years.add(args.year + 1)
+
+    # 0. Zsolozsma cache ellenőrzése MINDEN szükséges évre (a kért évek + a
+    # loadLocalSolemnities miatti szomszédos évek), mielőtt bármi más
+    # elindulna - hiányzó/elavult cache esetén leáll, és megadja, mit kell
+    # kézzel letölteni
+    data_loader.ensureBreviarDataReady(years)
+
+    # 1. Régi batyuk/*.json kimenet törlése, hogy a korábbi évek/futások
+    # elavult fájljai ne maradjanak ott örökre
+    cleanOldBatyukJsonFiles()
 
     # Generálás minden évre
     all_lelki_batyuk = {}

@@ -1,6 +1,6 @@
 # Breviar adatforrás: kézi letöltéses cache + batyuk commitolás + CI átalakítás
 
-> Állapot: tervezés · 2026-12-04
+> Állapot: kész · 2026-12-04
 
 ## Cél
 
@@ -114,6 +114,16 @@ Megoldás, amíg nincs jobb automata hozzáférés a forráshoz:
   commitolják a frissített `batyuk/` fájlokat, a CI zölden átmegy, de az éles
   oldal tartalma elmarad a forrástól. Ez a README-ben explicit figyelmeztetés
   lesz, nem csak hallgatólagos elvárás.
+- **Régi batyuk/*.json fájlok automatikus törlése generálás előtt**: a
+  `generate.py` eddig sosem törölt, csak felülírt/hozzáírt - ezért a
+  korábbi évek/futások már nem releváns napi és évi fájljai (pl. egy olyan
+  év, ami kiesett a `--previous-years`/`--do-next-year` ablakból)
+  örökre a `batyuk/` mappában maradtak volna, és évről évre halmozódtak
+  volna. Megoldás: a generálás elején (`cleanOldBatyukJsonFiles`) törli az
+  összes `batyuk/*.json` fájlt, és csak azután írja újra, amit az
+  aktuális futás tényleg előállít. A `batyuk/` alatti nem-JSON fájlokat
+  (html, css, zip, readme.md - kézzel karbantartott frontend-eszközök)
+  nem érinti.
 - **Repó-méret, elfogadott velejárója**: 3 év × ~365 napi fájl + évi
   összesítők (`{year}.json`, `_simple`, `_index`) + `igenaptar.json` ≈
   1100 commitolt fájl. A napi fájlok tartalma évek között stabil (csak
@@ -123,76 +133,89 @@ Megoldás, amíg nincs jobb automata hozzáférés a forráshoz:
 
 ## Checklist
 
-- [ ] `lib/data_loader.py` / `generate.py`: a breviar-letöltés cache-ellenőrzése
-      1 napra állítva, a `[min(years)-1, max(years)+1]` egybefüggő
-      tartományra (a `loadLocalSolemnities` szomszédos-év igénye miatt), a
-      feldolgozás legelején lefut; ha van hiányzó/elavult év, egy közös
-      hibaüzenetben listázza mindegyik pontos URL-jét és célfájlnevét
-      (`breviarData_{year}.json`), majd hibával leáll → kész, ha: hiányos
-      cache esetén egy futásban minden szükséges letöltés kiderül (a
-      tartomány két szélén túli szomszédos évvel együtt); teljes friss
-      cache mellett simán továbbmegy.
-- [ ] `lib/data_loader.py`: a `loadLocalSolemnities`-ben a szomszédos évek
-      ellenőrzése is `isFileOldOrMissing`-et használjon (ne csak
-      `os.path.exists`-et) → kész, ha: egy 1 napnál régebbi szomszédos-év
-      cache-fájl is elavultnak számít.
-- [ ] `.gitignore`: `batyuk/*.json` sor eltávolítása; a `breviarData*.json`
-      marad. A `breviar_letoltes.html`-t NEM gitignore-oljuk — sima
-      trackelt fájl a repo gyökerében, csak a `batyuk/`-on kívül, így nem
-      megy a deployba. A gyökérszintű `igenaptar.json` sor felesleges
-      maradvány (ilyen fájl nincs a repo gyökerében, csak
-      `batyuk/igenaptar.json`, amit már a `batyuk/*.json` is lefedett) —
-      ezt is kivesszük → kész, ha: `git status` a `batyuk/*.json` fájlokat
-      untracked-ként mutatja.
-- [ ] `breviar_letoltes.html` generálása a preflight hibaágban: minden
+- [x] `lib/data_loader.py` / `generate.py`: a breviar-cache ellenőrzése 1
+      napra állítva, a `[min(years)-1, max(years)+1]` egybefüggő
+      tartományra, a feldolgozás legelején lefut (`ensureBreviarDataReady`,
+      hívva `generate.py main()`-ből a years összeállítása után, a
+      generálási ciklus előtt); ha van hiányzó/elavult év, egy közös
+      hibaüzenetben listázza mindegyik pontos URL-jét és célfájlnevét,
+      majd hibával leáll. Letesztelve: cache nélkül mind az 5 szükséges év
+      (2024-2028) felsorolásra került, exit code 1; egy teszt-XML
+      konvertálása után az adott év lekerült a hiányzó listáról.
+      **Terven túli egyszerűsítés**: a `loadLocalSolemnities`-ben és a régi
+      `generateLelkiBatyuk`-ban lévő per-call `isFileOldOrMissing`/
+      `downloadBreviarData` ellenőrzést nem `isFileOldOrMissing`-re
+      cseréltük, hanem **teljesen töröltük** - mivel a preflight a
+      generálási ciklus előtt mindig lefut és garantálja a frissességet,
+      ott már redundáns lett volna.
+      Emellett a `downloadBreviarData` HTTP-letöltő függvényt
+      **lecseréltük** `convertBreviarXml`-re (kézzel letöltött nyers XML
+      lokális, hálózat nélküli konvertálása JSON-ra) - ezt egy fontos,
+      korábban át nem gondolt részlet indokolta: a cgi-bin válasza XML, a
+      `loadBreviarData` viszont JSON-t vár, tehát a böngészőből mentett
+      fájl nem lehet közvetlenül `breviarData_{year}.json` - kell egy
+      staging `breviarRaw_{year}.xml` + lokális konverziós lépés. A
+      `requests` csomag emiatt már sehol nem használt, kivéve a
+      `requirements.txt`-ből is.
+- [x] `.gitignore`: `batyuk/*.json` és a felesleges gyökérszintű
+      `igenaptar.json` sor eltávolítva; `breviarRaw*.xml` hozzáadva a
+      `breviarData*.json` mellé (mindkettő lokális, nem build-eredmény). A
+      `breviar_letoltes.html` nincs gitignore-olva. Leellenőrizve: `git
+      status` a `batyuk/*.json` fájlokat untracked-ként mutatja.
+- [x] `breviar_letoltes.html` generálása a preflight hibaágban: minden
       hiányzó/elavult évhez egy "Letöltés" gomb (fetch+blob+download a
       helyes névvel) és egy fallback link + a pontos elmentendő fájlnév
-      kiírva → kész, ha: a fájl megnyitva böngészőben helyesen listázza a
-      hiányzó éveket, és a gomb vagy sikeresen ment, vagy a fallback linkre
-      kattintva + Ctrl+S-sel a felhasználó pontosan tudja, mit mentsen.
-- [ ] Kézi letöltés: a hiányzó `breviarData_{year}.json` fájlok böngészőből
-      letöltve a megfelelő helyre → kész, ha: a script cache-ellenőrzése
-      zöld az összes szükséges évre.
-- [ ] Lokális generálás lefuttatása a friss cache-ekkel → kész, ha: a
-      `batyuk/` mappában minden szükséges napra friss, hibátlan JSON fájl
-      keletkezik, és `validate_igenaptar.py` zöldet ad rá.
-- [ ] `validate_igenaptar.py` kiegészítése: ellenőrzi, hogy az
+      kiírva. Letesztelve: a fájl helyesen generálódott mind az 5 hiányzó
+      évre, a HTML/JS szerkezete ellenőrizve (nem futtatva valódi
+      böngészőben, mivel az automatikus fetch sikere a breviar.sk CORS
+      fejlécétől függ, ami innen nem tesztelhető).
+- [x] `validate_igenaptar.py` kiegészítése: ellenőrzi, hogy az
       `igenaptar.json`-ban szereplő minden dátumhoz megvan a
       `batyuk/{date}.json` napi fájl (érvényes, nem üres JSON), és hogy
       minden érintett évhez megvan a `batyuk/{year}.json`,
-      `{year}_simple.json`, `{year}_index.json` is → kész, ha: hiányzó/üres/
-      sérült fájl esetén pontosan megmondja, melyik hiányzik; jelenlegi jó
-      állapotra zöldet ad.
-- [ ] `.github/workflows/validate-pr.yml`: a "Run generate script" lépés
-      törlése, helyette a kiegészített `validate_igenaptar.py` futtatása a
-      commitolt `batyuk/` tartalmon → kész, ha: a workflow nem hivatkozik
-      többé `generate.py`-ra.
-- [ ] `.github/workflows/static.yml`: a `schedule` (cron) trigger törlése;
-      a `generate.py`-hívás lecserélése a (kiegészített) validáló lépésre;
+      `{year}_simple.json`, `{year}_index.json` is. Letesztelve szintetikus
+      mintán (külön scratchpad mappában): hiányzó napi fájl, üres napi
+      fájl, hiányzó évi összesítő, üres évi összesítő mind helyesen
+      jelzett hibaként; majd mindet kijavítva az új szakasz zöldet adott.
+- [x] `.github/workflows/validate-pr.yml`: a "Run generate script" lépés
+      törölve, helyette a kiegészített `validate_igenaptar.py` fut a
+      commitolt `batyuk/` tartalmon.
+- [x] `.github/workflows/static.yml`: a `schedule` (cron) trigger törölve;
+      a `generate.py`-hívás lecserélve a (kiegészített) validáló lépésre;
       a deploy lépések (Setup Pages / Upload artifact / Deploy to GitHub
-      Pages) megmaradnak, generálás nélkül → kész, ha: a workflow csak
-      `push`-ra fut `main`-re, nem hivatkozik `generate.py`-ra, és validál a
-      deploy előtt.
-- [ ] `validate-pr.yml` és `static.yml`: `pip install -r requirements.txt`
-      helyett `pip install jsonschema` → kész, ha: mindkét workflow csak a
-      validáláshoz szükséges egyetlen csomagot telepíti.
-- [ ] `README.md` frissítése — ez nem csak két sor, a következő részek
-      íródnak át: a "Feldolgozási Folyamat" szakasz (kb. 248-277. sor, XML
-      letöltés leírása), a `lib.file_handler`/`lib.data_loader` kódrészletek
-      (kb. 281-305. sor, `downloadBreviarData`/`isFileOldOrMissing`
-      példák), és főleg a "🤖 GitHub Actions Integráció" szakasz (kb.
-      399-429. sor), amely jelenleg azt írja le, hogy a CI futtatja a
-      `generate.py`-t — ez lesz lecserélve az új munkafolyamatra (kézi
-      letöltés → lokális generálás → commit; CI és deploy csak validál) +
-      az explicit figyelmeztetés a staleness-korlátozásról → kész, ha:
-      a README nem állítja többé, hogy a CI generál, és leírja a kézi
-      lépéseket.
-- [ ] Teljes lokális végpróba: egy cache-fájl törlésével ellenőrizzük, hogy a
-      hibaág helyesen jelzi a hiányzó évet (pontos URL + fájlnév); majd
-      teljes friss cache-szel `generate.py` lefut hibátlanul, és a
-      kiegészített `validate_igenaptar.py` zöldet ad a generált `batyuk/`
-      tartalomra → kész, ha: mindkét script exit code 0-val tér vissza, a
-      hibaág pedig nem-0 exit code-dal és érthető üzenettel.
+      Pages) megmaradtak, generálás nélkül.
+- [x] `validate-pr.yml` és `static.yml`: `pip install -r requirements.txt`
+      helyett `pip install jsonschema`.
+- [x] `README.md` frissítve: új "Zsolozsma-adat biztosítása" szakasz a
+      kézi letöltésről; a "Feldolgozási Folyamat" ábra kiegészítve a 0.
+      preflight-lépéssel; a `lib.data_loader` kódrészlet
+      `ensureBreviarDataReady`/`convertBreviarXml`-re frissítve; a "🤖
+      GitHub Actions Integráció" szakasz átírva (CI nem generál, csak
+      validál) + explicit figyelmeztetés a staleness-korlátozásról; a
+      `breviar.kbs.sk` hivatkozás frissítve `breviar.sk`-ra.
+- [x] requirements.txt: `requests` sor eltávolítva (sehol nem használt
+      többé a kódban).
+- [x] `generate.py`: `cleanOldBatyukJsonFiles()` - a generálás elején
+      törli az összes régi `batyuk/*.json` fájlt (a nem-JSON frontend-
+      eszközöket nem érinti), hogy a korábbi évek/futások elavult kimenete
+      ne halmozódjon fel. Letesztelve: a sessionben talált 734 régi,
+      elavult `batyuk/*.json` fájl (amire a felhasználó korábban "ne bízz
+      benne"-ként hivatkozott) a függvény hívásával helyesen törlődött, a
+      `batyuk/*.html`/`.css`/`.zip`/`readme.md` fájlok érintetlenül
+      maradtak.
+- [x] Kézi letöltés (valódi `breviarRaw_{year}.xml` fájlok böngészőből) — a
+      felhasználó egy `--disable-web-security --user-data-dir=...`-vel
+      indított, elkülönített Chrome-instance-szel (a CORS miatt, ha a sima
+      `fetch()` nem ment volna át) letöltötte mind az 5 évet (2024-2028).
+- [x] Lokális generálás valódi adattal + teljes végpróba — a felhasználó
+      lefuttatta a `generate.py`-t a valódi, letöltött adattal, ez
+      hibátlanul létrehozta a `batyuk/2025.json` … `2027.json` és a
+      hozzájuk tartozó napi/összesítő fájlokat, majd a
+      `validate_igenaptar.py` is lefutott: **SIKERES**, 396 nap,
+      mindegyikhez megvan a napi fájl és minden évi összesítő (1
+      figyelmeztetés: 10 ünnepnek nincs olvasmánya - ez egy meglévő,
+      ettől a változástól független adathiány, nem a mostani munka
+      hibája).
 
 ## Nyitott kérdések
 

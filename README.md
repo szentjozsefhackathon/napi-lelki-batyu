@@ -16,9 +16,30 @@ Minden napra megadja a napi szenteket, olvasmányokat, liturgikus információka
 pip install -r requirements.txt
 ```
 
-### 2. Egy Év Feldolgozása
+### 2. Zsolozsma-adat biztosítása
+
+A zsolozsma-naptár forrása (`breviar.sk`) Cloudflare JS-challenge mögött
+van, HTTP klienssel (ezért a `generate.py` sem) nem tölthető le
+automatikusan. Amikor a `generate.py` elindul, elsőként ezt ellenőrzi:
+
+- ha minden szükséges évhez megvan a friss (legfeljebb 1 napos)
+  `breviarData_{year}.json` cache, folytatja a feldolgozást,
+- ha nem, legenerálja a repo gyökerében a `breviar_letoltes.html`
+  segédfájlt, és leáll. Nyisd meg ezt böngészőben, és évenként töltsd le
+  a hiányzó nyers XML-t (Letöltés gomb, vagy ha az nem megy a böngésző
+  cross-origin korlátozása miatt, a linkre kattintva Ctrl+S-sel, a
+  kiírt pontos névvel: `breviarRaw_{year}.xml`). Futtasd újra a
+  `generate.py`-t - ez a meglévő nyers XML-eket lokálisan konvertálja
+  JSON cache-re, hálózat nélkül.
+
+A "szükséges évek" nem csak a kért évek: a vasárnapra eső helyi
+főünnepek pótlásához a program a tartomány két szélén túli szomszédos
+évet is igényli. A `--previous-years 1 --do-next-year` alapértelmezéssel
+ez mindig a bázisév ±2 évét jelenti (pl. 2026-ban: 2024-2028, 5 fájl).
+
+### 3. Egy Év Feldolgozása
 ```bash
-# Mostani év
+# Mostani év (+ előző/következő, a lenti alapértelmezés szerint)
 python generate.py
 
 # Konkrét év (pl. 2024)
@@ -31,7 +52,11 @@ python generate.py --year 2024 --do-next-year
 python generate.py --year 2024 --previous-years 3
 ```
 
-### 3. Igenaptar Validálása
+A `generate.py` kimenete (`batyuk/*.json`) a repóba commitolt
+build-eredmény - lásd a "🤖 GitHub Actions Integráció" szakaszt arról,
+miért kell ezt lokálisan, kézzel futtatni és commitolni.
+
+### 4. Igenaptar és batyuk Validálása
 ```bash
 # Alapértelmezett elérési utakkal
 python validate_igenaptar.py [ --igenaptar batyuk/igenaptar.json --schema igenaptar-schema.json ]
@@ -42,6 +67,10 @@ Ez a script ellenőrzi:
 - ✓ Érvényes JSON szintaxis
 - ✓ Megfelel-e az `igenaptar-schema.json` JSON Schema-nak
 - ✓ Tartalom-ellenőrzések (napok száma, ünnepek, olvasmányok)
+- ✓ Minden `igenaptar.json`-ban szereplő naphoz megvan-e a
+  `batyuk/{date}.json` napi fájl (érvényes, nem üres JSON)
+- ✓ Minden érintett évhez megvan-e a `batyuk/{year}.json`,
+  `{year}_simple.json`, `{year}_index.json` is
 
 ### 4. Várt Kimenet
 Sikeresen feldolgozás után a `batyuk/` mappában találod:
@@ -248,11 +277,17 @@ napi-lelki-batyu/
 ### Feldolgozási Folyamat
 
 ```
-1. XML LETÖLTÉS
-   breviar.kbs.sk → breviarData_2024.json
+0. ZSOLOZSMA-ADAT BIZTOSÍTÁSA (lásd a "Zsolozsma-adat biztosítása" fentebb)
+   ├─ friss breviarData_YYYY.json minden szükséges évre? -> folytatás
+   ├─ van hozzá friss breviarRaw_YYYY.xml? -> lokális konvertálás JSON-ra
+   └─ különben: breviar_letoltes.html generálása + leállás
+
+1. RÉGI batyuk/*.json KIMENET TÖRLÉSE
+   └─ hogy a korábbi évek/futások elavult fájljai ne halmozódjanak fel
+      (a batyuk/ alatti nem-JSON frontend-eszközöket nem érinti)
 
 2. ADATOK BETÖLTÉSE
-   ├─ breviarData_2024.json → XML → dict
+   ├─ breviarData_2024.json → dict
    └─ readings/*.json → dict
 
 3. NAPI FELDOLGOZÁS (minden napra)
@@ -276,6 +311,9 @@ napi-lelki-batyu/
    └─ batyuk/YYYY-MM-DD.json (konkrét nap)
 ```
 
+Ez a `batyuk/` kimenet a repóba commitolt build-eredmény (lásd a "🤖 GitHub
+Actions Integráció" szakaszt).
+
 ### API Modulok
 
 #### 📦 `lib.file_handler`
@@ -285,17 +323,23 @@ from lib import file_handler
 # JSON formázott mentése
 file_handler.writeDataFormattedJSONfile(data, "batyuk/2024.json")
 
-# Fájl öregsség ellenőrzése (1 óránál régebbi?)
-if file_handler.isFileOldOrMissing("breviarData_2024.json"):
-    download_new_data()
+# Fájl öregsség ellenőrzése (adott korlátnál régebbi?)
+if file_handler.isFileOldOrMissing("breviarData_2024.json", max_age_seconds=86400):
+    ...  # 1 napnál régebbi vagy hiányzik
 ```
 
 #### 📦 `lib.data_loader`
 ```python
 from lib import data_loader
 
-# Zsolozsma XML letöltése és JSON-ba konvertálása
-data_loader.downloadBreviarData(2024)
+# Minden szükséges évhez (a kért évek + a loadLocalSolemnities miatti
+# szomszédos évek) friss breviar-cache biztosítása - ha hiányzik/elavult,
+# legenerálja a breviar_letoltes.html segédfájlt és leállítja a programot
+data_loader.ensureBreviarDataReady({2025, 2026, 2027})
+
+# Kézzel letöltött nyers XML (breviarRaw_2024.xml) lokális konvertálása
+# breviarData_2024.json cache-re - nincs hozzá hálózati hívás
+data_loader.convertBreviarXml(2024)
 
 # Zsolozsma JSON betöltése
 breviar = data_loader.loadBreviarData(2024)
@@ -398,24 +442,39 @@ Ez biztosítja, hogy hibás adatok ne kerüljenek a rendszerbe.
 
 #### 🤖 GitHub Actions Integráció
 
-A GitHub Actions workflow **automatikus** biztonsági ellenőrzéseket végez:
+**A `generate.py` NEM fut a CI-ban** - a `breviar.sk` Cloudflare JS-challenge
+mögött van, HTTP klienssel (tehát GitHub Actions-ből sem) nem tölthető le
+automatikusan. Ezért a munkafolyamat megváltozott:
+
+1. A `generate.py`-t **lokálisan, kézzel** futtatjuk (a zsolozsma-adat kézi
+   letöltésével, lásd a "Zsolozsma-adat biztosítása" szakaszt fentebb).
+2. A generált `batyuk/*.json` kimenetet **commitoljuk** a repóba - ez a
+   build-eredmény, nem a CI generálja.
+3. A CI (`validate-pr.yml` és `static.yml`) **csak validál**, nem generál:
 
 ```yaml
-# .github/workflows/static.yml
+# .github/workflows/validate-pr.yml / static.yml
 
-- name: Run script
-  run: python generate.py
-  continue-on-error: false        # Ha hiba, workflow leállítódik
+- name: Install dependencies
+  run: pip install jsonschema
 
-- name: Validate igenaptar.json
+- name: Validate igenaptar.json and batyuk/
   run: python validate_igenaptar.py
   continue-on-error: false        # Ha validáció fails, workflow leállítódik
 ```
 
 **Ez azt jelenti:**
-- Ha a `generate.py` hiba kóddal kilép, az Actions fails
-- Ha az `igenaptar.json` nem valid, az Actions fails
-- **Hibás adat nem fog publikálódni a GitHub Pages-en**
+- Ha az `igenaptar.json` nem valid, vagy hiányzik/üres/sérült egy
+  `batyuk/{date}.json` vagy `batyuk/{year}[._]*.json` fájl, az Actions fails
+- **Hibás vagy hiányos adat nem fog publikálódni a GitHub Pages-en**
+- **Fontos korlátozás**: a CI csak a `batyuk/` *szerkezetét* ellenőrzi (van-e
+  elég fájl, érvényes-e, nem üres-e) - azt **nem**, hogy a tartalma
+  naprakész-e a `readings/` vagy a feldolgozó kód (`lib/*.py`) legutóbbi
+  módosításaihoz képest. **Ha egy PR olvasmányt vagy feldolgozólogikát
+  módosít, utána kézzel futtatni kell a `generate.py`-t, és a frissült
+  `batyuk/` fájlokat ugyanabba a PR-be (vagy legalábbis mielőbb utána)
+  commitolni** - a CI ezt nem ellenőrzi automatikusan, zölden átmehet
+  elavult `batyuk/` tartalommal is.
 
 #### 🔍 Hibakeresés
 
@@ -471,7 +530,8 @@ A feldolgozás közben fellépő hibák több helyen találhatók:
 
 ## 💾 Adatforrások
 
-- **Breviar:** https://breviar.kbs.sk/ (XML - digitális zsolozsma)
+- **Breviar:** https://breviar.sk/ (XML - digitális zsolozsma; Cloudflare
+  JS-challenge mögött, kézi letöltés szükséges - lásd fentebb)
 - **Readings:** `sources/*.csv` (igenaptar.katolikus.hu adatbázis)
 - **Commentaries:** `readings/commentaries.json` (saját és egyházi források)
 

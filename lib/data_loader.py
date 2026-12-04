@@ -2,15 +2,20 @@
 data_loader - Adatok betöltése különféle forrásokból.
 
 Ez a modul az alkalmazás adatforrásainak betöltésért felelős:
-- Zsolozsma XML naptárának letöltése és JSON-ra konvertálása
+- Zsolozsma naptárának biztosítása (kézzel letöltött XML konvertálása JSON-ra)
 - readings/ mappában tárolt JSON fájlok betöltése
 - Az év-kódok (A, B, C) hozzáadása a readings adatokhoz
 - Több forrásból azonos kulcs esetén az adatok összeolvasztása
 
+A breviar.sk Cloudflare JS-challenge mögött van, HTTP klienssel (requests,
+curl) nem tölthető le automatikusan. Ezért a letöltés kézi: a felhasználó
+böngészőből menti el a nyers XML-t, ezt konvertálja ez a modul JSON-ra.
+
 Tipikus használat:
 
     from lib import data_loader
-    
+
+    data_loader.ensureBreviarDataReady({2025, 2026, 2027})
     breviar = data_loader.loadBreviarData(2024)
     readings = data_loader.loadKatolikusData()
 """
@@ -18,65 +23,212 @@ Tipikus használat:
 import json
 import os
 import sys
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, Iterable, List, Optional
 
-import requests
 import xmltodict
 import Levenshtein
 
-from .file_handler import writeDataFormattedJSONfile
+from .file_handler import writeDataFormattedJSONfile, isFileOldOrMissing
 from .error_handler import error, exit_with_error
 from .data_transformer import EXTRA_LOCAL_SOLEMNITIES
 
 
-def downloadBreviarData(year: int) -> None:
+def breviarUrl(year: int) -> str:
     """
-    Zsolozsma naptárának letöltése és JSON-ra konvertálása.
-    
-    Ez a függvény letölti a breviar.kbs.sk szerverről a teljes
-    évi zsolozsma naptárat (XML formátumban), majd átalakítja
-    JSON-ra és egy helyi fájlba menti.
-    
+    A zsolozsma-naptár XML URL-je egy adott évre.
+
+    Paraméterek a cgi-bin hívásban:
+      qt=pxml - XML formátum
+      d=* - minden dátum
+      m=* - minden hónapot
+      r={year} - az adott év
+      j=hu - magyar nyelv
+    """
+    return f"https://breviar.sk/cgi-bin/l.cgi?qt=pxml&d=*&m=*&r={year}&j=hu"
+
+
+def breviarRawXmlFilename(year: int) -> str:
+    """A kézzel letöltött, még nyers XML célfájlneve egy adott évre."""
+    return f"breviarRaw_{year}.xml"
+
+
+def breviarJsonFilename(year: int) -> str:
+    """A konvertált breviar-cache JSON célfájlneve egy adott évre."""
+    return f"breviarData_{year}.json"
+
+
+def convertBreviarXml(year: int) -> None:
+    """
+    Kézzel letöltött zsolozsma XML lokális konvertálása JSON cache-re.
+
+    A felhasználó böngészőből menti le a nyers XML-t (lásd
+    breviarRawXmlFilename), ezt a függvény alakítja át JSON-ra
+    (breviarJsonFilename) - nincs hozzá hálózati hívás, csak lokális
+    fájlművelet és XML feldolgozás.
+
     Args:
-        year (int): Az év, amire az adatokat le szeretnénk tölteni
-    
-    Returns:
-        None (az adat fájlba kerül: breviarData_yyyy.json)
-    
+        year (int): Az év, amelyhez a nyers XML-t konvertáljuk
+
     Raises:
-        requests.RequestException: Ha a letöltés nem sikerül
-        Exception: Ha az XML feldolgozás nem sikerül
-    
-    Examples:
-        >>> downloadBreviarData(2024)
-        Downloading data from breviar.kbs.sk... OK
-        Write breviarData_2024.json... OK
+        SystemExit: Ha a nyers XML fájl nem olvasható vagy nem érvényes XML
     """
-    # Konzol üzenet: indítás
-    print("Downloading data from breviar.kbs.sk", end='')
+    xml_filename = breviarRawXmlFilename(year)
+    json_filename = breviarJsonFilename(year)
+
+    print(f"Converting {xml_filename}...", end='')
     sys.stdout.flush()
-    
-    # XML letöltés a zsolozsma szerverről
-    # Paraméterek:
-    #   qt=pxml - XML formátum
-    #   d=* - minden dátum
-    #   m=* - minden hónapot
-    #   r={year} - az adott év
-    #   j=hu - magyar nyelv
-    url = f"https://breviar.kbs.sk/cgi-bin/l.cgi?qt=pxml&d=*&m=*&r={year}&j=hu"
-    
+
     try:
-        response = requests.get(url, timeout=30)
-        response.raise_for_status()  # Ha HTTP hiba történt, azt dobjon ki
-    except requests.RequestException as e:
-        print(f" HIBA: {e}")
-        raise
-    
-    # XML-ből Python dict-be konvertálás
-    breviar_data = xmltodict.parse(response.content)
-    
-    # JSON fájlba mentés (szép formázottá)
-    writeDataFormattedJSONfile(breviar_data, f"breviarData_{year}.json", sort_keys=True)
+        with open(xml_filename, 'rb') as f:
+            raw_xml = f.read()
+    except IOError as e:
+        exit_with_error(f"Nem sikerült megnyitni: {xml_filename} - {e}")
+
+    try:
+        breviar_data = xmltodict.parse(raw_xml)
+    except Exception as e:
+        exit_with_error(f"Hibás XML a {xml_filename} fájlban: {e}")
+
+    print(" OK")
+
+    writeDataFormattedJSONfile(breviar_data, json_filename, sort_keys=True)
+
+
+def ensureBreviarDataReady(years: Iterable[int]) -> None:
+    """
+    Biztosítja, hogy minden szükséges évhez friss breviar-cache (JSON) legyen,
+    MIELŐTT bármilyen feldolgozás elindulna.
+
+    A "szükséges évek" nem csak a kért évek: a loadLocalSolemnities a
+    vasárnapra eső helyi főünnepek pótlásához minden feldolgozott évhez a
+    szomszédos (±1) évet is betölti. Mivel a kért évek mindig összefüggő
+    tartományt alkotnak, elég a [min(years)-1, max(years)+1] tartományt
+    nézni (a tartomány belsejében a szomszédok már eleve benne vannak).
+
+    Évente lefutó, kézi munkafolyamathoz illő 1 napos frissességi határ:
+    ha egy év cache-je hiányzik vagy ennél régebbi, és nincs hozzá friss,
+    kézzel mentett nyers XML sem (amit itt helyben konvertálnánk), akkor a
+    program nem próbál HTTP-vel letölteni (az biztosan elhasalna a
+    breviar.sk Cloudflare-védelme miatt) - helyette összegyűjti az összes
+    hiányzó évet, legenerálja a breviar_letoltes.html segédfájlt, és leáll.
+
+    Args:
+        years (Iterable[int]): a generate.py által kért évek (összefüggő
+            tartomány)
+    """
+    years = set(years)
+    full_range = range(min(years) - 1, max(years) + 2)
+
+    missing_years: List[int] = []
+
+    for year in full_range:
+        json_filename = breviarJsonFilename(year)
+
+        if not isFileOldOrMissing(json_filename, max_age_seconds=86400):
+            continue
+
+        xml_filename = breviarRawXmlFilename(year)
+
+        if os.path.exists(xml_filename) and not isFileOldOrMissing(xml_filename, max_age_seconds=86400):
+            convertBreviarXml(year)
+            continue
+
+        missing_years.append(year)
+
+    if not missing_years:
+        return
+
+    _writeBreviarDownloadHelperHtml(missing_years)
+
+    lines = [
+        "Hiányzó vagy elavult zsolozsma-adat.",
+        "A breviar.sk Cloudflare-védelme miatt ezt a program nem tudja",
+        "automatikusan letölteni. Nyisd meg böngészőben a repo gyökerében",
+        "most legenerált breviar_letoltes.html fájlt, és szerezd meg a",
+        "hiányzó éveket (Letöltés gomb, vagy ha az nem megy, a linkre",
+        "kattintva Ctrl+S-sel mentsd el a megadott névvel). Utána futtasd",
+        "újra ezt a scriptet.",
+        "",
+        "Hiányzó évek:",
+    ]
+    for year in missing_years:
+        lines.append(f"  {year}: {breviarUrl(year)}")
+        lines.append(f"    -> mentsd ide: {breviarRawXmlFilename(year)}")
+
+    exit_with_error("\n".join(lines))
+
+
+def _writeBreviarDownloadHelperHtml(missing_years: List[int]) -> None:
+    """
+    Segédfájl generálása a hiányzó évek kézi letöltéséhez.
+
+    A fájl a repo gyökerébe kerül (nem a batyuk/ alá, így sosem megy a
+    GitHub Pages deploy-ba), és sima, verziókövetett fájl - nincs
+    gitignore-olva.
+    """
+    rows = []
+    for year in missing_years:
+        url = breviarUrl(year)
+        filename = breviarRawXmlFilename(year)
+        rows.append(f"""
+    <section class="year">
+      <h2>{year}</h2>
+      <p>URL: <a href="{url}" target="_blank" rel="noopener">{url}</a></p>
+      <p>Mentendő néven: <code>{filename}</code></p>
+      <button type="button" onclick="downloadYear('{url}', '{filename}', this)">Letöltés</button>
+      <span class="status"></span>
+    </section>""")
+
+    html = f"""<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<title>Breviar adat letöltés</title>
+<style>
+  body {{ font-family: sans-serif; max-width: 640px; margin: 2rem auto; line-height: 1.5; }}
+  section.year {{ border: 1px solid #ccc; border-radius: 8px; padding: 1rem; margin-bottom: 1rem; }}
+  code {{ background: #f0f0f0; padding: 0.1rem 0.3rem; border-radius: 4px; }}
+  .status {{ margin-left: 0.5rem; font-weight: bold; }}
+</style>
+</head>
+<body>
+<h1>Hiányzó breviar-adatok letöltése</h1>
+<p>
+  Évenként kattints a <strong>Letöltés</strong> gombra. Ha automatikusan
+  lementi a fájlt a jelzett néven, kész is vagy azzal az évvel. Ha nem
+  (pl. a böngésző blokkolja a cross-origin letöltést), kattints a linkre,
+  és <strong>Ctrl+S</strong>-sel mentsd el pontosan a fent megadott névvel,
+  a projekt gyökerébe.
+</p>
+{''.join(rows)}
+<script>
+async function downloadYear(url, filename, btn) {{
+  const status = btn.nextElementSibling;
+  status.textContent = '';
+  try {{
+    const response = await fetch(url);
+    if (!response.ok) throw new Error('HTTP ' + response.status);
+    const blob = await response.blob();
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    status.textContent = 'Lementve: ' + filename;
+  }} catch (e) {{
+    status.textContent = 'Nem sikerült automatikusan (' + e.message + ') - kattints a linkre, és mentsd Ctrl+S-sel.';
+  }}
+}}
+</script>
+</body>
+</html>
+"""
+
+    with open("breviar_letoltes.html", "w", encoding="utf8") as f:
+        f.write(html)
+
+    print("Elkészült: breviar_letoltes.html - nyisd meg böngészőben a hiányzó évek letöltéséhez.")
 
 
 def loadBreviarData(year: int) -> Dict[str, Any]:
@@ -129,6 +281,10 @@ def loadLocalSolemnities(year: int) -> Dict[str, Dict[str, Any]]:
     megjegyzésében (LiturgicalCelebrationTypeLocal) szerepel a "főünnep".
     Az EXTRA_LOCAL_SOLEMNITIES-ben felsorolt ünnepek is ide kerülnek.
 
+    A szomszédos (year-1, year+1) évek breviar-cache-ét az
+    ensureBreviarDataReady már előzetesen, a feldolgozás legelején
+    biztosította - itt már csak betöltjük.
+
     Args:
         year (int): Az év, amelyhez a helyi főünnepeket keressük
 
@@ -138,8 +294,6 @@ def loadLocalSolemnities(year: int) -> Dict[str, Dict[str, Any]]:
     local_solemnities = {}
 
     for other_year in [year - 1, year + 1]:
-        if not os.path.exists(f"breviarData_{other_year}.json"):
-            downloadBreviarData(other_year)
         other_data = loadBreviarData(other_year)
 
         for calendar_day in other_data['LHData']['CalendarDay']:

@@ -1,11 +1,20 @@
 #!/usr/bin/env python3
 """
-validate_igenaptar.py - Az igenaptar.json fájl validálása.
+validate_igenaptar.py - Az igenaptar.json és a batyuk/ fájlok validálása.
 
 Ez a script ellenőrzi, hogy az igenaptar.json fájl:
 1. Megvan-e (létezik-e az fájl)
 2. Érvényes JSON-e (helyes szintaxis)
 3. Megfelel-e az igenaptar-schema.json sémának
+4. Minden benne szereplő naphoz megvan-e a batyuk/{date}.json napi fájl
+5. Minden érintett évhez megvan-e a batyuk/{year}.json, {year}_simple.json,
+   {year}_index.json
+
+Ezt a CI (validate-pr.yml, static.yml) a generate.py helyett futtatja: a
+batyuk/ tartalma kézzel, lokálisan generált és commitolt build-eredmény,
+a CI csak a szerkezetét (van-e elég fájl, érvényes-e, nem üres-e) nézi -
+azt NEM, hogy naprakész-e a readings/ vagy a feldolgozó kód legutóbbi
+módosításaihoz képest.
 
 Típushibák vagy sémavégrehajtási hibák esetén a script exit code 1-gyel kilép.
 
@@ -23,6 +32,7 @@ import json
 import sys
 import argparse
 from pathlib import Path
+from typing import Tuple
 
 try:
     import jsonschema
@@ -30,6 +40,27 @@ except ImportError:
     print("HIBA: A jsonschema modul nincs telepítve.")
     print("Telepítse: pip install jsonschema")
     sys.exit(1)
+
+
+def _check_json_file(path: Path) -> Tuple[bool, str]:
+    """
+    Egy JSON fájl meglétének, nem-üres és érvényes JSON voltának ellenőrzése.
+
+    Returns:
+        Tuple[bool, str]: (ok, reason) - ok=True, ha minden rendben;
+        reason='missing' ha nincs meg, 'invalid' ha hibás vagy üres JSON,
+        '' ha ok.
+    """
+    if not path.exists():
+        return False, 'missing'
+    try:
+        with open(path, 'r', encoding='utf-8') as f:
+            data = json.load(f)
+    except json.JSONDecodeError:
+        return False, 'invalid'
+    if not data:
+        return False, 'invalid'
+    return True, ''
 
 
 def validate_igenaptar(igenaptar_path: str, schema_path: str) -> bool:
@@ -174,8 +205,58 @@ def validate_igenaptar(igenaptar_path: str, schema_path: str) -> bool:
     if celebrations_without_readings > 0:
         print(f"   ⚠ FIGYELMEZTETÉS: {celebrations_without_readings} ünnepnek nincs olvasmánya")
         warning_count += 1
-    
-    # 6. Összefoglalás
+
+    # 6. Batyuk fájlok teljesség-ellenőrzése: minden naphoz megvan-e a napi
+    # fájl, és minden érintett évhez megvan-e a {year}.json / _simple / _index
+    print(f"\n6. Batyuk fájlok teljesség-ellenőrzése")
+
+    batyuk_dir = Path(igenaptar_path).parent
+
+    missing_daily = []
+    invalid_daily = []
+    years_seen = set()
+
+    for date_str in igenaptar_data:
+        years_seen.add(date_str[:4])
+        ok, reason = _check_json_file(batyuk_dir / f"{date_str}.json")
+        if reason == 'missing':
+            missing_daily.append(date_str)
+        elif reason == 'invalid':
+            invalid_daily.append(date_str)
+
+    if missing_daily:
+        print(f"   ✗ HIBA: {len(missing_daily)} napi fájl hiányzik (pl. {missing_daily[0]}.json)")
+        error_count += 1
+    else:
+        print(f"   ✓ Minden naphoz megvan a napi fájl ({len(igenaptar_data)} db)")
+
+    if invalid_daily:
+        print(f"   ✗ HIBA: {len(invalid_daily)} napi fájl üres vagy hibás JSON (pl. {invalid_daily[0]}.json)")
+        error_count += 1
+
+    missing_year_files = []
+    invalid_year_files = []
+
+    for year in sorted(years_seen):
+        for suffix in ["", "_simple", "_index"]:
+            year_path = batyuk_dir / f"{year}{suffix}.json"
+            ok, reason = _check_json_file(year_path)
+            if reason == 'missing':
+                missing_year_files.append(year_path.name)
+            elif reason == 'invalid':
+                invalid_year_files.append(year_path.name)
+
+    if missing_year_files:
+        print(f"   ✗ HIBA: hiányzó évi összesítő fájl(ok): {', '.join(missing_year_files)}")
+        error_count += 1
+    else:
+        print(f"   ✓ Minden érintett évhez megvan a {{year}}.json / _simple / _index")
+
+    if invalid_year_files:
+        print(f"   ✗ HIBA: üres vagy hibás JSON évi összesítő fájl(ok)ban: {', '.join(invalid_year_files)}")
+        error_count += 1
+
+    # 7. Összefoglalás
     print(f"\n" + "=" * 60)
     
     if error_count > 0:

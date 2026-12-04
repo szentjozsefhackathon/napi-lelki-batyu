@@ -5,8 +5,6 @@ on:
   # Runs on pushes targeting the default branch
   push:
     branches: ["main"]
-  schedule:
-    - cron: '0 0 * * *'
 
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
@@ -38,11 +36,8 @@ jobs:
         with:
              python-version: '3.10'
       - name: Install dependencies
-        run: pip install -r requirements.txt
-      - name: Run script
-        run: python generate.py --previous-years 1 --do-next-year
-        continue-on-error: false
-      - name: Validate igenaptar.json
+        run: pip install jsonschema
+      - name: Validate igenaptar.json and batyuk/
         run: python validate_igenaptar.py
         continue-on-error: false
       - name: Setup Pages
