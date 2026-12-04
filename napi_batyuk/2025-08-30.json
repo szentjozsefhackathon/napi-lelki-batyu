@@ -154,20 +154,40 @@
                 }
             ],
             "parts2": [
-                {
-                    "short_title": "szentlecke",
-                    "ref": "1Tessz 4,9-11",
-                    "teaser": "Isten arra tanít, hogy szeressük egymást. ",
-                    "title": "SZENTLECKE Szent Pál apostolnak a tesszaloniki hívekhez írt első leveléből",
-                    "text": "Testvéreim!  <br>\nA testvéri szeretetről nem szükséges írnom, hiszen Istentől tanultátok, hogy szeressétek egymást. Szeretettel is vagytok minden testvér iránt egész Macedóniában.<br>\nMost azonban arra buzdítunk titeket, hogy ebben még inkább tökéletesedjetek. Tartsátok kötelességteknek, hogy békességben éljetek! A magatok dolgával törődjetek, és dolgozzatok saját kezetekkel, amint meghagytuk nektek!",
-                    "ending": "Ez az Isten igéje."
-                },
-                {
-                    "short_title": "zsoltár",
-                    "ref": "Zsolt 97,1.7-8.9",
-                    "teaser": "Válasz: <b>Eljön az Úr a népekhez * igazságban ítélni őket.</b> Vö. 9. vers.",
-                    "text": "Válasz: <b>Eljön az Úr a népekhez * igazságban ítélni őket.</b> Vö. 9. vers.<br>\nElőénekes: Zengjetek az Úrnak új éneket, * csodálatra méltó, amit művelt.<br>\nDiadalt aratott jobbjával, * győzelmet Szentséges karjával.<br>\nHívek: Eljön az Úr a népekhez * igazságban ítélni őket.<br>\nE: Zúgjon a tenger, és ami betölti, * a földkerekség, és akik rajta élnek.<br>\nTapsoljanak a folyamok, * és a hegyek is ujjongjanak az Úr színe előtt.<br>\nH: Eljön az Úr a népekhez * igazságban ítélni őket.<br>\nE: Mert eljön ítélni a földet, † igazságban ítéli az egész világot, * egyenlőképpen minden népet.<br>\nH: Eljön az Úr a népekhez * igazságban ítélni őket."
-                },
+                [
+                    {
+                        "short_title": "szentlecke",
+                        "ref": "1Tessz 4,9-11",
+                        "teaser": "Isten arra tanít, hogy szeressük egymást. ",
+                        "title": "SZENTLECKE Szent Pál apostolnak a tesszaloniki hívekhez írt első leveléből",
+                        "text": "Testvéreim!  <br>\nA testvéri szeretetről nem szükséges írnom, hiszen Istentől tanultátok, hogy szeressétek egymást. Szeretettel is vagytok minden testvér iránt egész Macedóniában.<br>\nMost azonban arra buzdítunk titeket, hogy ebben még inkább tökéletesedjetek. Tartsátok kötelességteknek, hogy békességben éljetek! A magatok dolgával törődjetek, és dolgozzatok saját kezetekkel, amint meghagytuk nektek!",
+                        "ending": "Ez az Isten igéje."
+                    },
+                    {
+                        "short_title": "szentlecke",
+                        "ref": "1Kor 1,26-31",
+                        "teaser": "Isten a „gyengéket” választotta ki, hogy „aki dicsekszik, az Úrban dicsekedjék”. ",
+                        "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből",
+                        "text": "Testvéreim! <br>\nGondoljatok csak meghívástokra! Nem sokan vannak köztetek, akik a világ szerint bölcsek, és nem sok a hatalmas, nem sok az előkelő. Isten azonban azt választotta ki, ami a világ szemében balga, hogy megszégyenítse a bölcseket; s ami a világ szemében gyönge, azt választotta ki, hogy megszégyenítse az erőseket. Ami a világ előtt alacsonyrendű és megvetendő, azt választotta ki az Isten, a semminek látszókat, hogy megsemmisítse azokat, akik látszanak valaminek. Így senki sem dicsekedhet Isten előtt.<br>\nÁltala van nektek is életetek Krisztus Jézusban, aki Istentől bölcsességünkké, megigazulásunkká, megszentelődésünkké és megváltásunkká lett. Így teljesül az írás szava: „Aki dicsekszik, az Úrban dicsekedjék!”",
+                        "ending": "Ez az Isten igéje.",
+                        "cause": "II. évben"
+                    }
+                ],
+                [
+                    {
+                        "short_title": "zsoltár",
+                        "ref": "Zsolt 97,1.7-8.9",
+                        "teaser": "Válasz: <b>Eljön az Úr a népekhez * igazságban ítélni őket.</b> Vö. 9. vers.",
+                        "text": "Válasz: <b>Eljön az Úr a népekhez * igazságban ítélni őket.</b> Vö. 9. vers.<br>\nElőénekes: Zengjetek az Úrnak új éneket, * csodálatra méltó, amit művelt.<br>\nDiadalt aratott jobbjával, * győzelmet Szentséges karjával.<br>\nHívek: Eljön az Úr a népekhez * igazságban ítélni őket.<br>\nE: Zúgjon a tenger, és ami betölti, * a földkerekség, és akik rajta élnek.<br>\nTapsoljanak a folyamok, * és a hegyek is ujjongjanak az Úr színe előtt.<br>\nH: Eljön az Úr a népekhez * igazságban ítélni őket.<br>\nE: Mert eljön ítélni a földet, † igazságban ítéli az egész világot, * egyenlőképpen minden népet.<br>\nH: Eljön az Úr a népekhez * igazságban ítélni őket."
+                    },
+                    {
+                        "short_title": "zsoltár",
+                        "ref": "Zsolt 32,12-13.18-19.20-21",
+                        "teaser": "Válasz: <b>Boldog az a nemzet, * melyet az Úr örökségül választott magának.</b> 12b. vers.",
+                        "text": "Válasz: <b>Boldog az a nemzet, * melyet az Úr örökségül választott magának.</b> 12b. vers.<br>\nElőénekes: Boldog az a nemzet, amelynek az Úr az Istene, * a nép, amelyet örökségül választott magának.<br>\nLetekint Isten a mennyből, * és látja mind az emberek fiait.<br>\nHívek: Boldog az a nemzet, * melyet az Úr örökségül választott magának.<br>\nE: Az istenfélőkre ügyel az Úr szeme, * akik bíznak az ő irgalmában.<br>\nMegmenti lelküket a haláltól, * és táplálja őket éhínség idején.<br>\nH. Boldog az a nemzet, * melyet az Úr örökségül választott magának.<br>\nE: Az Úrra hagyatkozik lelkünk, * ő a segítőnk és ő a mi oltalmunk. <br>\nBenne örvend a szívünk, * az ő szent nevében reménykedünk. <br>\nH: Boldog az a nemzet, * melyet az Úr örökségül választott magának.",
+                        "cause": "II. évben"
+                    }
+                ],
                 {
                     "short_title": "alleluja",
                     "ref": null,

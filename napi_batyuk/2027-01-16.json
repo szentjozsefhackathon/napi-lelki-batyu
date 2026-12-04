@@ -116,20 +116,40 @@
                 }
             ],
             "parts2": [
-                {
-                    "short_title": "szentlecke",
-                    "ref": "Zsid 4,12-16",
-                    "teaser": null,
-                    "title": "SZENTLECKE a Zsidókhoz írt levélből",
-                    "text": "Testvéreim! <br>\nAz Isten szava eleven, átható, és minden kétélű kardnál élesebb, behatol a lélek és a szellem, az íz és a velő gyökeréig, megítéli a szív gondolatait és érzéseit. Semmilyen teremtett dolog nem marad előtte rejtve.\nMinden fel van fedve és nyitva van az előtt, akinek számadással tartozunk.<br>\nMivel olyan kiváló főpapunk van, aki áthatolt az egeken: Jézus, az Isten Fia, azért legyünk állhatatosak a hitvallásban. A mi főpapunk ugyanis nem olyan, hogy ne tudna együttérezni gyöngeségeinkkel,\nhanem olyan, aki hozzánk hasonlóan mindenben kísértést szenvedett, a bűntől azonban mentes maradt.\nJáruljunk tehát bizalommal a kegyelem trónjához, hogy irgalmat találjunk és kegyelmet kapjunk, amikor segítségre szorulunk.",
-                    "ending": "Ez az Isten igéje."
-                },
-                {
-                    "short_title": "zsoltár",
-                    "ref": "Zsolt 18,8-10.15",
-                    "teaser": "Válasz: <b>A te tanításod, Uram, * lélek és élet.</b> (Jn 6,64b. vers. - 2. tónus)",
-                    "text": "Válasz: <b>A te tanításod, Uram, * lélek és élet.</b> (Jn 6,64b. vers. - 2. tónus)<br>\nElőénekes: Tökéletes az Úr törvénye: * megújítja a lelket.<br>\nAz Úr rendelése megbízható: * bölcsességet ad a kicsinyeknek. <br>\nHívek: A te tanításod, Uram, * lélek és élet.<br>\nE: Az Úr végzése igaz: * megvidámítja a szívet.<br>\nAz Úr parancsa világos: * fényt gyújt a szemnek.<br>\nH: A te tanításod, Uram, * lélek és élet.<br>\nE: Az Úr félelme tiszta: * örökké megmarad.<br>\nAz Úr ítéletei igazak, * és egytől egyig igazságosak.<br>\nH: A te tanításod, Uram, * lélek és élet.<br>\nE: Legyen kedves előtted szívem gondolata és ajkam beszéde, * Uram, te vagy menedékem és megváltóm.<br>\nH: A te tanításod, Uram, * lélek és élet."
-                },
+                [
+                    {
+                        "short_title": "szentlecke",
+                        "ref": "Zsid 4,12-16",
+                        "teaser": null,
+                        "title": "SZENTLECKE a Zsidókhoz írt levélből",
+                        "text": "Testvéreim! <br>\nAz Isten szava eleven, átható, és minden kétélű kardnál élesebb, behatol a lélek és a szellem, az íz és a velő gyökeréig, megítéli a szív gondolatait és érzéseit. Semmilyen teremtett dolog nem marad előtte rejtve.\nMinden fel van fedve és nyitva van az előtt, akinek számadással tartozunk.<br>\nMivel olyan kiváló főpapunk van, aki áthatolt az egeken: Jézus, az Isten Fia, azért legyünk állhatatosak a hitvallásban. A mi főpapunk ugyanis nem olyan, hogy ne tudna együttérezni gyöngeségeinkkel,\nhanem olyan, aki hozzánk hasonlóan mindenben kísértést szenvedett, a bűntől azonban mentes maradt.\nJáruljunk tehát bizalommal a kegyelem trónjához, hogy irgalmat találjunk és kegyelmet kapjunk, amikor segítségre szorulunk.",
+                        "ending": "Ez az Isten igéje."
+                    },
+                    {
+                        "short_title": "olvasmány",
+                        "ref": "1Sám 9,1-4.17-19;10,1a",
+                        "teaser": null,
+                        "title": "OLVASMÁNY Sámuel első könyvéből",
+                        "text": "Sámuel próféta bíráskodásának utolsó napjaiban élt egy Benjámin törzséből származó derék és vitéz férfiú, akinek Kis volt a neve. Atyja a benjaminita Ábiel volt; ősei pedig Szeror, Bekorát meg Áfia. Volt neki egy Saul nevű kiváló és derék fia. Nem volt annál derekabb ember Izrael összes fiai között: fejjel magasabb volt mindenkinél.<br>\nÉppen ebben az időben elvesztek Kisnek, Saul atyjának szamarai. Kis ezért azt mondta fiának: „Vedd magad mellé az egyik szolgalegényt, indulj útnak, és keresd meg a szamarakat!”<br>\nBejárták Efraim hegységét és Salisa földjét, de nem találták meg azokat. Jártak Sáálim földjén is, de hiába. Majd bejárták Benjámin területét is, mégse találták meg az állatokat.<br>\nVégül a szolgalegény tanácsára Sámuelhez indultak, hogy az ő segítségét kérjék. A város kapujában találkoztak vele. Mihelyt Sámuel meglátta Sault, az Úr így szólt hozzá: „Íme, ez az az ember, akiről szólottam néked! Ő lesz népem uralkodója.”<br>\nEkkor Saul a kapuban Sámuel elé lépett, és megkérdezte: „Mondd, kérlek, hol van a próféta háza?” Sámuel azt felelte neki: „Én vagyok a próféta. Menj fel előttem oda a dombtetőre, és tartsatok velem a mai napon! Reggel aztán elbocsátalak benneteket, és megmondom neked mindazt, amit tudni szeretnél.”<br>\nMásnap reggel Sámuel fogott egy korsó olajat, ráöntötte Saul fejére, majd megcsókolta őt, és kijelentette neki: „Íme, az Úr téged kent fel népe fejedelmévé, és te szabadítod meg népét ellenségeinek kezéből, akik körülveszik.”",
+                        "ending": "Ez az Isten igéje.",
+                        "cause": "II. évben"
+                    }
+                ],
+                [
+                    {
+                        "short_title": "zsoltár",
+                        "ref": "Zsolt 18,8-10.15",
+                        "teaser": "Válasz: <b>A te tanításod, Uram, * lélek és élet.</b> (Jn 6,64b. vers. - 2. tónus)",
+                        "text": "Válasz: <b>A te tanításod, Uram, * lélek és élet.</b> (Jn 6,64b. vers. - 2. tónus)<br>\nElőénekes: Tökéletes az Úr törvénye: * megújítja a lelket.<br>\nAz Úr rendelése megbízható: * bölcsességet ad a kicsinyeknek. <br>\nHívek: A te tanításod, Uram, * lélek és élet.<br>\nE: Az Úr végzése igaz: * megvidámítja a szívet.<br>\nAz Úr parancsa világos: * fényt gyújt a szemnek.<br>\nH: A te tanításod, Uram, * lélek és élet.<br>\nE: Az Úr félelme tiszta: * örökké megmarad.<br>\nAz Úr ítéletei igazak, * és egytől egyig igazságosak.<br>\nH: A te tanításod, Uram, * lélek és élet.<br>\nE: Legyen kedves előtted szívem gondolata és ajkam beszéde, * Uram, te vagy menedékem és megváltóm.<br>\nH: A te tanításod, Uram, * lélek és élet."
+                    },
+                    {
+                        "short_title": "zsoltár",
+                        "ref": "Zsolt 20,2-7",
+                        "teaser": "Válasz: <b>Hatalmadnak, Uram, * örvend a király.</b> (2a. vers. - 2. tónus)",
+                        "text": "Válasz: <b>Hatalmadnak, Uram, * örvend a király.</b> (2a. vers. - 2. tónus)<br>\nElőénekes: Hatalmadnak, Uram, örvend a király, * és ujjongva ujjong segítséged miatt.<br>\nBetöltötted szíve vágyát, * nem tagadtad meg ajkának kérését.<br> \nHívek: Hatalmadnak, Uram, * örvend a király.<br>\nE: Boldogító áldásoddal elébe siettél, * színarany koronát tettél a fejére.<br>\nÉletet kért tőled, és te megadtad néki; * a napok hosszú sorát mindörökre.<br>\nH: Hatalmadnak, Uram, * örvend a király.<br>\nE: Jóvoltodból körülveszi őt a dicsőség, * fönséggel és dicsőséggel övezted.<br>\nÁldássá tetted őt minden időkre, * örömmel töltötted el színed előtt.<br>\nH: Hatalmadnak, Uram, * örvend a király.",
+                        "cause": "II. évben"
+                    }
+                ],
                 {
                     "short_title": "alleluja",
                     "ref": null,

@@ -148,6 +148,11 @@
                     "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
                     "text": "Abban az időben Jézus így szólt tanítványaihoz:<br>\n„Ha valaki követni akar engem, tagadja meg magát, vegye föl keresztjét és kövessen. Mert mindaz, aki meg akarja menteni életét, elveszíti azt; és aki énértem elveszíti életét, megtalálja azt. Mert mit használ az embernek, ha az egész világot megnyeri is, de a lelke kárt szenved? Mit is adhatna az ember cserébe saját lelkéért?<br>\nAz Emberfia ugyanis el fog jönni Atyjának dicsőségében, angyalai kíséretében, és megfizet mindenkinek tettei szerint.”",
                     "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "Hívek könyörgése",
+                    "title": "36. A SZENT FÉRFIAKRÓL",
+                    "text": "Pap: Kérjük, testvéreim, gondviselő mennyei Atyánkat, hogy a szent hitvallók példája nyomán szentségben és igazságban járjuk a földi élet útjait!<br>\n<br>\nLektor: 1. Segítsd kegyelmeddel Egyházad minden tagját, hogy valóban a föld sója és a világ világossága legyünk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Adj egyetértést a népeknek, és támassz önzetlen békességszerzőket az egész világ javára!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, hogy úgy fáradozzunk családunk és embertársaink jólétéért, hogy mentek maradjunk a világ bűneitől!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Adj nekünk irgalmas szívet, hogy bajbajutott embertársaink segítségével rójuk le az irántad való szeretet adóját!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, hogy a betegek és a szenvedők a szentek példájára krisztusi lélekkel viseljék keresztjüket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Add, hogy N. testvérünkkel [nővérünkkel] és minden kedves halottunkkal szentjeid társaságában jobbod felől állhassunk az ítélet napján!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mennyei Atyánk, nyisd meg lelki szemünket, hogy nagy testvéreinkben, a szentekben megcsodáljuk, mire képes kegyelmeddel az ember! Erősítsd akaratunkat, hogy földi hivatásunknak hűséges betöltésével méltónak bizonyuljunk szent példaképeinkhez! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
                 }
             ],
             "parts2cause": "(Vagy) saját olvasmányok",
@@ -209,20 +214,40 @@
                 }
             ],
             "parts2": [
-                {
-                    "short_title": "olvasmány",
-                    "ref": "Kiv 12,37-42",
-                    "teaser": "Húsvét éjszakáján Isten kivezette választott népétaz egyiptomi rabszolgaságból. ",
-                    "title": "OLVASMÁNY Mózes második könyvéből",
-                    "text": "A húsvéti bárány elköltése után Izrael népe elindult Ramesszeszből Szukkot felé: mintegy hatszázezer gyalogos férfi, a gyermekeket nem számítva. Igen sok összeverődött népség is távozott velük, valamint igen sok juh, szarvasmarha és mindenféle jószág.<br>\nAz Egyiptomból magukkal hozott tésztából kovásztalan kenyeret sütöttek. Mivel az egyiptomiak sürgették őket, hogy menjenek, és nem engedtek késedelmet, azért kovászt nem tettek bele. Így még útravalót sem készíthettek.<br>\nAz idő, amelyet Izrael fiai Egyiptomban töltöttek, négyszázharminc esztendő volt; négyszázharminc év elteltével ugyanazon a napon vonult ki az Úr egész serege Egyiptom földjéről.<br>\nEz az az éjszaka, amelyen az Úr virrasztóit, hogy kihozza őket Egyiptom földjéről. Legyen ez Izrael fiai számára is az Úr tiszteletére átvirrasztott éjszaka nemzedékről nemzedékre.",
-                    "ending": "Ez az Isten igéje"
-                },
-                {
-                    "short_title": "zsoltár",
-                    "ref": "Zsolt 135,1.23-24.10-12.13-15",
-                    "teaser": "Válasz: <b>* mivel szeretete örökké megmarad.</b>",
-                    "text": "Válasz: <b>* mivel szeretete örökké megmarad.</b><br>\nVagy: <b>Alleluja.</b> (6. szám. - 6. tónus)<br>\nElőénekes: Adjatok hálát az Úrnak, mert jóságos hozzánk, <br>\nHívek: * mivel szeretete örökké megmarad;<br>\nE: aki megalázottságunkban megemlékezik rólunk, *<br>\nH: * mivel szeretete örökké megmarad;<br>\nE: és ellenségeinktől megmentett minket, *<br>\nH: * mivel szeretete örökké megmarad.<br>\nE: Aki Egyiptom elsőszülötteire lesújtott, *<br>\nH: * mivel szeretete örökké megmarad;<br>\nE: és kivezette közülük Izraelt, *<br>\nH: * mivel szeretete örökké megmarad;<br>\nE: erős kézzel és kinyújtott karral, *<br>\nH: * mivel szeretete örökké megmarad.<br>\nE: Aki kettéhasította a Vörös-tengert, *<br>\nH: * mivel szeretete örökké megmarad;<br>\nE: és átvezette közepén Izraelt, *<br>\nH: * mivel szeretete örökké megmarad;<br>\nE: aki a fáraót és seregét a Vörös-tengerbe vetette, *<br>\nH: * mivel szeretete örökké megmarad."
-                },
+                [
+                    {
+                        "short_title": "olvasmány",
+                        "ref": "Kiv 12,37-42",
+                        "teaser": "Húsvét éjszakáján Isten kivezette választott népétaz egyiptomi rabszolgaságból. ",
+                        "title": "OLVASMÁNY Mózes második könyvéből",
+                        "text": "A húsvéti bárány elköltése után Izrael népe elindult Ramesszeszből Szukkot felé: mintegy hatszázezer gyalogos férfi, a gyermekeket nem számítva. Igen sok összeverődött népség is távozott velük, valamint igen sok juh, szarvasmarha és mindenféle jószág.<br>\nAz Egyiptomból magukkal hozott tésztából kovásztalan kenyeret sütöttek. Mivel az egyiptomiak sürgették őket, hogy menjenek, és nem engedtek késedelmet, azért kovászt nem tettek bele. Így még útravalót sem készíthettek.<br>\nAz idő, amelyet Izrael fiai Egyiptomban töltöttek, négyszázharminc esztendő volt; négyszázharminc év elteltével ugyanazon a napon vonult ki az Úr egész serege Egyiptom földjéről.<br>\nEz az az éjszaka, amelyen az Úr virrasztóit, hogy kihozza őket Egyiptom földjéről. Legyen ez Izrael fiai számára is az Úr tiszteletére átvirrasztott éjszaka nemzedékről nemzedékre.",
+                        "ending": "Ez az Isten igéje"
+                    },
+                    {
+                        "short_title": "olvasmány",
+                        "ref": "Mik 2,1-5",
+                        "teaser": "Isten megbünteti a kapzsi erőszakoskodókat.<br>Ezeknek nincs helyük az Úr közösségében. ",
+                        "title": "OLVASMÁNY Mikeás próféta könyvéből",
+                        "text": "Isten prófétája így figyelmezteti népét: „Jaj, azoknak, akik álnokságot és gaztetteket terveznek fekvőhelyükön, és kora reggel végrehajtják, mert van hozzá hatalmuk!<br>\nMegkívánják és elrabolják a mezőket, a házakat is elveszik, kihasználják az embert és házát, őt magát és birtokát.”<br>\nAzért ezt mondja az Úr: „Most én tervezek rosszat e nemzetség ellen, nem húzhatjátok ki belőle nyakatokat, és nem járhattok kevélyen, mert gonosz idő lesz az!<br>\nAzon a napon gúnydalt költenek, és siratóéneket mondanak rólatok, amely így szól:<br>\n»Végünk van, el kell vesznünk!<br>\nNépünk öröksége gazdát cserél!<br>\nJaj, elveszik tőlünk, és bitorlók közt osztják szét mezeinket!«<br>\nEzért nem is lesz senki, aki az Úr gyülekezetében kimérje neked osztályrészedet.”",
+                        "ending": "Ez az Isten igéje.",
+                        "cause": "II. évben"
+                    }
+                ],
+                [
+                    {
+                        "short_title": "zsoltár",
+                        "ref": "Zsolt 135,1.23-24.10-12.13-15",
+                        "teaser": "Válasz: <b>* mivel szeretete örökké megmarad.</b>",
+                        "text": "Válasz: <b>* mivel szeretete örökké megmarad.</b><br>\nVagy: <b>Alleluja.</b> (6. szám. - 6. tónus)<br>\nElőénekes: Adjatok hálát az Úrnak, mert jóságos hozzánk, <br>\nHívek: * mivel szeretete örökké megmarad;<br>\nE: aki megalázottságunkban megemlékezik rólunk, *<br>\nH: * mivel szeretete örökké megmarad;<br>\nE: és ellenségeinktől megmentett minket, *<br>\nH: * mivel szeretete örökké megmarad.<br>\nE: Aki Egyiptom elsőszülötteire lesújtott, *<br>\nH: * mivel szeretete örökké megmarad;<br>\nE: és kivezette közülük Izraelt, *<br>\nH: * mivel szeretete örökké megmarad;<br>\nE: erős kézzel és kinyújtott karral, *<br>\nH: * mivel szeretete örökké megmarad.<br>\nE: Aki kettéhasította a Vörös-tengert, *<br>\nH: * mivel szeretete örökké megmarad;<br>\nE: és átvezette közepén Izraelt, *<br>\nH: * mivel szeretete örökké megmarad;<br>\nE: aki a fáraót és seregét a Vörös-tengerbe vetette, *<br>\nH: * mivel szeretete örökké megmarad."
+                    },
+                    {
+                        "short_title": "zsoltár",
+                        "ref": "Zsolt 9,22-23.24-25.28-29.35",
+                        "teaser": "Válasz: <b>Ne feledkezzél el a szegényekről, * mi Urunk, Istenünk!</b> (12b. vers. - 7. b tónus)",
+                        "text": "Válasz: <b>Ne feledkezzél el a szegényekről, * mi Urunk, Istenünk!</b> (12b. vers. - 7. b tónus)<br>\nElőénekes: Uram, miért vagy olyan messze, * miért rejtőzöl el a nyomorúság válságos napjaiban?<br>\nGyötri a a szegényt a kevély gonosz, * de belehull tervei tőrébe. <br>\nHívek: Ne feledkezzél el a szegényekről, * mi Urunk, Istenünk!<br>\nE: A gonosz dicsekszik bűnös vágyaival, * a kapzsi önmagát magasztalja.<br>\nElbizakodottságában a bűnös semmibe veszi az Urat: * „Nem kéri számon, hisz úgy sincsen Isten!”<br>\nH: Ne feledkezzél el a szegényekről, * mi Urunk, Istenünk! <br>\nE: Telve a szája átokkal, álnoksággal és csalárdsággal, * nyelve bajt okoz és nyomorúságot.<br>\nLeshelyén ül az utak mentén, * hogy titokban ártatlanok vérét ontsa.<br>\nH: Ne feledkezzél el a szegényekről, * mi Urunk, Istenünk!<br>\nE: Uram, te ezt látod, † te minden kínt és könnyet számon tartasz, * ezeket a te kezed utoléri.<br>\nRád hagyatkozik az elhagyatott, * az árvának te vagy segítője.<br>\nH: Ne feledkezzél el a szegényekről, * mi Urunk, Istenünk!",
+                        "cause": "II. évben"
+                    }
+                ],
                 {
                     "short_title": "alleluja",
                     "ref": null,

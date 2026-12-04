@@ -116,20 +116,40 @@
                 }
             ],
             "parts2": [
-                {
-                    "short_title": "szentlecke",
-                    "ref": "Gal 3,22-29",
-                    "teaser": "A Jézus Krisztusba vetett hit által mindnyájan Isten gyermekei vagyunk. ",
-                    "title": "SZENTLECKE Szent Pál apostolnak a galatákhoz írt leveléből",
-                    "text": "Testvéreim! <br>\nA Szentírás az ószövetségi törvény minden megszegőjét bűnösnek nyilvánította.\nA hívek a Jézus Krisztusba vetett hitük által részesülnek az Isten ígéretében. Amíg azonban a Jézus Krisztusban való hit ideje el nem érkezett, addig az ószövetségi törvény óvott és őrzött bennünket a hit számára, amelyet Isten a jövőben akart kinyilatkoztatni. Az ószövetségi törvény tehát mintegy a nevelő szerepét töltötte be: Krisztushoz vezetett, hogy a Jézusban való hit által megigazuljunk. Mivel pedig most már hiszünk Krisztusban, nincs szükségünk tovább a nevelőre (vagyis az ószövetségi törvényre).<br>\nA Jézus Krisztusba vetett hit által ugyanis mindnyájan Isten fiai vagytok, hiszen mindannyian, akik megkeresztelkedtetek Krisztusra, Krisztust öltöttétek magatokra. Nincs többé zsidó vagy görög, rabszolga vagy szabad, férfi vagy nő, mert mindannyian egyek vagytok Krisztus Jézusban.\nHa azonban Krisztuséi vagytok, akkor Ábrahám utódai is, s az ígéret szerint örökösök.",
-                    "ending": "Ez az Isten igéje."
-                },
-                {
-                    "short_title": "zsoltár",
-                    "ref": "Zsolt 104,2-7",
-                    "teaser": "Válasz: <b>Sohasem felejti az Isten * az ő szövetségét.</b> 8a. vers.<br> ",
-                    "text": "Válasz: <b>Sohasem felejti az Isten * az ő szövetségét.</b> 8a. vers.<br> \nVagy: <b>Alleluja.</b> 8. szám.<br>\nElőénekes: Énekeljetek és zengjetek zsoltárt neki, * emlegessétek minden csodáját.<br>\nDicsekedjetek szent nevével, * az Urat kereső szívek örvendezzenek.<br>\nHívek: Sohasem felejti az Isten * az ő szövetségét.<br>\nVagy: Alleluja.<br>\nE: Keressétek az Urat és hatalmas erejét, * keressétek arcát szüntelen.<br>\nEmlékezzetek a csodatettekre, melyeket végbevitt, * csodáira és az ajkáról elhangzó döntésekre.<br>\nH: Sohasem felejti az Isten * az ő szövetségét.<br>\nVagy: Alleluja.<br>\nE: Ti vagytok Ábrahámnak, az ő szolgájának ivadékai, * választottjának, Jákobnak fiai.<br>\nŐ a mi Urunk és Istenünk, * ő ítélkezik az egész földön.<br>\nH: Sohasem felejti az Isten * az ő szövetségét.<br>\nVagy: Alleluja."
-                },
+                [
+                    {
+                        "short_title": "olvasmány",
+                        "ref": "Joel 4,12-21",
+                        "teaser": "A vetés megérett az aratásra, a világ megérett az ítéletre.<br>A gonoszok meglakolnak, az igazak üdvözülnek. ",
+                        "title": "OLVASMÁNY Joel próféta könyvéből",
+                        "text": "Az utolsó ítéletről prófétája által szól az Úr: Keljetek fel, ti, nemzetek, és jertek a Jozafát völgyébe, mert ott tartok ítéletet minden nép felett.<br>\nVegyétek elő a sarlót, mert a vetés már megérett!<br>\nJöjjetek és tapossátok, tele van már a borsajtó!<br>\nUgyanígy túlárad a népek gonoszsága.<br>\nNépek népek után jelennek meg a Döntés völgyében; mert közel van az Úr napja a Döntés völgyében.<br>\nA Nap és a Hold elsötétedik, a csillagok elveszítik fényüket.<br>\nAz Úr szózata zeng a Sion hegyéről, és hallatja szavát Jeruzsálemből úgy, hogy megrendül tőle az ég és a föld.<br>\nNépének azonban menedéke az Úr lesz, és választottjainak erőssége.<br>\nAkkor majd megtudjátok, hogy én, az Úr vagyok a ti Istenetek, aki szent hegyemen, a Sionon lakom.<br>\nSzent hely lesz akkor Jeruzsálem, és idegenek nem vonulnak át rajta.<br>\nAzon a napon a hegyekről édes must csorog, és a halmokról a völgybe tej folyik.<br>\nJúda minden patakjának medrét víz árasztja el.<br>\nForrás fakad az Úr házából, és megöntözi a Tövisek völgyét.<br>\nEgyiptom pusztasággá lesz és Edom kietlen sivataggá, mert gonoszságot cselekedtek Júda fiai ellen, és ártatlan vért ontottak földjükön,<br>\nJúda azonban lakott lesz mindörökké, és Jeruzsálem is nemzedékről nemzedékre.<br>\nMegbosszulom vérüket, nem hagyom büntetés nélkül.<br>\nS az Úr majd a Sion-hegyen lakik.",
+                        "ending": "Ez az Isten igéje.",
+                        "cause": "I. évben"
+                    },
+                    {
+                        "short_title": "szentlecke",
+                        "ref": "Gal 3,22-29",
+                        "teaser": "A Jézus Krisztusba vetett hit által mindnyájan Isten gyermekei vagyunk. ",
+                        "title": "SZENTLECKE Szent Pál apostolnak a galatákhoz írt leveléből",
+                        "text": "Testvéreim! <br>\nA Szentírás az ószövetségi törvény minden megszegőjét bűnösnek nyilvánította.\nA hívek a Jézus Krisztusba vetett hitük által részesülnek az Isten ígéretében. Amíg azonban a Jézus Krisztusban való hit ideje el nem érkezett, addig az ószövetségi törvény óvott és őrzött bennünket a hit számára, amelyet Isten a jövőben akart kinyilatkoztatni. Az ószövetségi törvény tehát mintegy a nevelő szerepét töltötte be: Krisztushoz vezetett, hogy a Jézusban való hit által megigazuljunk. Mivel pedig most már hiszünk Krisztusban, nincs szükségünk tovább a nevelőre (vagyis az ószövetségi törvényre).<br>\nA Jézus Krisztusba vetett hit által ugyanis mindnyájan Isten fiai vagytok, hiszen mindannyian, akik megkeresztelkedtetek Krisztusra, Krisztust öltöttétek magatokra. Nincs többé zsidó vagy görög, rabszolga vagy szabad, férfi vagy nő, mert mindannyian egyek vagytok Krisztus Jézusban.\nHa azonban Krisztuséi vagytok, akkor Ábrahám utódai is, s az ígéret szerint örökösök.",
+                        "ending": "Ez az Isten igéje."
+                    }
+                ],
+                [
+                    {
+                        "short_title": "zsoltár",
+                        "ref": "Zsolt 96,1-2.5-6.11-12",
+                        "teaser": "Válasz: <b>Örvendjetek, igazak, az Úrban, * áldjátok nevét!</b> 12a. vers.",
+                        "text": "Válasz: <b>Örvendjetek, igazak, az Úrban, * áldjátok nevét!</b> 12a. vers.<br>\nElőénekes: Király az Úr, a föld ujjongjon, * és örvendjen minden sziget.<br>\nSötét felhő lebegi őt körül, * trónjának támasza jog és igazság. <br>\nHívek: Örvendjetek, igazak, az Úrban, * áldjátok nevét!<br>\nE: Viaszként szétfolynak a hegyek az Úr előtt, * az egész föld Urának színe előtt.<br>\nIgazságosságát hirdetik az egek, * és nagy fölségét meglátják a népek.<br>\nH: Örvendjetek, igazak, az Úrban, * áldjátok nevét!<br>\nE: Fényesség ragyog az igazra, * és öröm a tiszta szívűekre.<br>\nÖrvendjetek, igazak, az Úrban, * és szent nevére áldást mondjatok.<br>\nH: Örvendjetek, igazak, az Úrban, * áldjátok nevét!",
+                        "cause": "I. évben"
+                    },
+                    {
+                        "short_title": "zsoltár",
+                        "ref": "Zsolt 104,2-7",
+                        "teaser": "Válasz: <b>Sohasem felejti az Isten * az ő szövetségét.</b> 8a. vers.<br> ",
+                        "text": "Válasz: <b>Sohasem felejti az Isten * az ő szövetségét.</b> 8a. vers.<br> \nVagy: <b>Alleluja.</b> 8. szám.<br>\nElőénekes: Énekeljetek és zengjetek zsoltárt neki, * emlegessétek minden csodáját.<br>\nDicsekedjetek szent nevével, * az Urat kereső szívek örvendezzenek.<br>\nHívek: Sohasem felejti az Isten * az ő szövetségét.<br>\nVagy: Alleluja.<br>\nE: Keressétek az Urat és hatalmas erejét, * keressétek arcát szüntelen.<br>\nEmlékezzetek a csodatettekre, melyeket végbevitt, * csodáira és az ajkáról elhangzó döntésekre.<br>\nH: Sohasem felejti az Isten * az ő szövetségét.<br>\nVagy: Alleluja.<br>\nE: Ti vagytok Ábrahámnak, az ő szolgájának ivadékai, * választottjának, Jákobnak fiai.<br>\nŐ a mi Urunk és Istenünk, * ő ítélkezik az egész földön.<br>\nH: Sohasem felejti az Isten * az ő szövetségét.<br>\nVagy: Alleluja."
+                    }
+                ],
                 {
                     "short_title": "alleluja",
                     "ref": null,

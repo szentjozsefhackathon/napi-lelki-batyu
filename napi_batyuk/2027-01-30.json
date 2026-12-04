@@ -116,20 +116,40 @@
                 }
             ],
             "parts2": [
-                {
-                    "short_title": "szentlecke",
-                    "ref": "Zsid 11,1-2.8-19",
-                    "teaser": "A hit hősei abba az országba vágyódtak,<br>\namelyet nem emberkéz épített.",
-                    "title": "SZENTLECKE a Zsidókhoz írt levélből",
-                    "text": "Testvéreim!<br>\nA hit szilárd bizalom abban, amit remélünk, meggyőződés arról, amit nem látunk. Őseink ebből merítettek bizonyosságot.<br>\nÁbrahám hitből engedelmeskedett a hívásnak, hogy költözzék arra a vidékre, amelyet örökségül kellett kapnia. Elindult anélkül, hogy tudta volna, hová megy.\nHittel telepedett le az ígéret földjén, idegen országban. Sátorban lakott Izsákkal és Jákobbal, akik ugyanazt az ígéretet örökölték. Várta ugyanis azt a szilárd alapokon nyugvó várost, amelyet majd az Isten tervez és épít.<br>\nSára is a hitében kapta az erőt, hogy előrehaladott kora ellenére anya lehessen, mert hűségesnek tartotta azt, aki az ígéretet tette. Ezért ettől az egytől, noha már nem volt fiatal, annyian származnak, mint az égen a csillag, vagy mint a tengerpart megszámlálhatatlan fövenye.<br>\nHitben hunytak el ők mind, de anélkül, hogy az ígéret teljesedését megérték volna; csak messziről látták és üdvözölték, elismerve, hogy vándorok és jövevények a földön. Akik így beszélnek, megvallják, hogy hazát keresnek.<br>\nHa arra a földre gondoltak volna, ahonnan kijöttek, lett volna alkalmuk a visszatérésre. De egy jobb haza után vágyódtak, a mennyei után. Ezért az Isten sem szégyelli, hogy Istenüknek hívják, hiszen hazát készített nekik.<br>\nÁbrahám hittel áldozta fel Izsákot, amikor az Isten próbára tette. Kész volt feláldozni egyszülöttjét, ő, aki ígéretképpen kapta, és hallotta: „Izsák által lesznek utódaid.” Biztosra vette, hogy az Isten képes a halottakat is feltámasztani. Ezért vissza is kapta, mintegy előképül.",
-                    "ending": "Ez az Isten igéje."
-                },
-                {
-                    "short_title": "zsoltár",
-                    "ref": "Lk 1,69-70.71-72.73-75",
-                    "teaser": "Válasz: <b>Áldott az Úr, atyáink Istene, * mert meglátogatta az ő népét.</b> (Vö. 68. vers. - 8. G tónus)",
-                    "text": "Válasz: <b>Áldott az Úr, atyáink Istene, * mert meglátogatta az ő népét.</b> (Vö. 68. vers. - 8. G tónus)<br>\nElőénekes: Erős szabadítót támasztott minékünk, * szolgájának, Dávidnak családjából,<br>\namint szólott a szentek szájával, * ősidők óta a próféták ajka által. <br>\nHívek: Áldott az Úr, atyáink Istene, * mert meglátogatta az ő népét.<br>\nE: Megszabadít az ellenség kezéből, * mindazoktól, akik gyűlölettel néznek minket.<br>\nAtyáinkkal irgalmat gyakorol, * hogy szent szövetségére emlékezzék,<br>\nH: Áldott az Úr, atyáink Istene, * mert meglátogatta az ő népét.<br>\nE: az esküre, amelyet Ábrahám atyánknak esküdött, * hogy nekünk váltja be, amit ígért,<br>\nhogy félelem nélkül és megszabadulva az ellenség kezéből, * neki szolgálatot teljesítsünk:<br>\nSzentségben és igazságban járjunk előtte * napról napra, amíg élünk.<br>\nH: Áldott az Úr, atyáink Istene, * mert meglátogatta az ő népét."
-                },
+                [
+                    {
+                        "short_title": "szentlecke",
+                        "ref": "Zsid 11,1-2.8-19",
+                        "teaser": "A hit hősei abba az országba vágyódtak,<br>\namelyet nem emberkéz épített.",
+                        "title": "SZENTLECKE a Zsidókhoz írt levélből",
+                        "text": "Testvéreim!<br>\nA hit szilárd bizalom abban, amit remélünk, meggyőződés arról, amit nem látunk. Őseink ebből merítettek bizonyosságot.<br>\nÁbrahám hitből engedelmeskedett a hívásnak, hogy költözzék arra a vidékre, amelyet örökségül kellett kapnia. Elindult anélkül, hogy tudta volna, hová megy.\nHittel telepedett le az ígéret földjén, idegen országban. Sátorban lakott Izsákkal és Jákobbal, akik ugyanazt az ígéretet örökölték. Várta ugyanis azt a szilárd alapokon nyugvó várost, amelyet majd az Isten tervez és épít.<br>\nSára is a hitében kapta az erőt, hogy előrehaladott kora ellenére anya lehessen, mert hűségesnek tartotta azt, aki az ígéretet tette. Ezért ettől az egytől, noha már nem volt fiatal, annyian származnak, mint az égen a csillag, vagy mint a tengerpart megszámlálhatatlan fövenye.<br>\nHitben hunytak el ők mind, de anélkül, hogy az ígéret teljesedését megérték volna; csak messziről látták és üdvözölték, elismerve, hogy vándorok és jövevények a földön. Akik így beszélnek, megvallják, hogy hazát keresnek.<br>\nHa arra a földre gondoltak volna, ahonnan kijöttek, lett volna alkalmuk a visszatérésre. De egy jobb haza után vágyódtak, a mennyei után. Ezért az Isten sem szégyelli, hogy Istenüknek hívják, hiszen hazát készített nekik.<br>\nÁbrahám hittel áldozta fel Izsákot, amikor az Isten próbára tette. Kész volt feláldozni egyszülöttjét, ő, aki ígéretképpen kapta, és hallotta: „Izsák által lesznek utódaid.” Biztosra vette, hogy az Isten képes a halottakat is feltámasztani. Ezért vissza is kapta, mintegy előképül.",
+                        "ending": "Ez az Isten igéje."
+                    },
+                    {
+                        "short_title": "olvasmány",
+                        "ref": "2Sám 12,l-7a.10-17",
+                        "teaser": "Dávid beismeri bűnét, és bűnbánatot tart.",
+                        "title": "OLVASMÁNY Sámuel második könyvéből",
+                        "text": "Házasságtörését Dávid azzal tetézte, hogy megölette az asszony férjét, Uriást. Akkor az Úr elküldötte Nátán prófétát Dávidhoz.\nAmikor a próféta a király elé járult, ezt mondta neki: „Két ember lakott egy városban: egy gazdag meg egy szegény. A gazdagnak igen sok juha és marhája volt, a szegénynek pedig nem volt egyebe, mint egy juhocskája, melyet úgy vásárolt. Táplálgatta, és házában, gyermekei körében nőtt fel: kenyeréből evett, poharából ivott, és az ölében aludt, mintha csak saját leánya lett volna.<br>\nEgy alkalommal vendég érkezett a gazdaghoz. De ez sajnált a maga juhaihoz és marháihoz nyúlni, hogy lakomát készítsen vendégének, aki hozzá érkezett. Azért fogta a szegény ember juhocskáját, és abból készített lakomát vendégének.”<br>\nEnnek hallatára Dávid igen nagy haragra lobbant az ellen az ember ellen, és ezt az ítéletet hozta: „Az Úr életére mondom: halál fia az az ember, aki ezt cselekedte. Négyszeres kárpótlást fog adni a juhért, minthogy ilyen dolgot merészelt művelni; de legfőképp azért, mert könyörtelen volt.”<br>\nEkkor a próféta a fejére olvasta Dávidnak: „Te vagy az az ember. És most maga az Úr, Izrael Istene mond ítéletet: Családodban nem szűnik meg soha a háborúskodás, mert megvetettél engemet, amikor elvetted a heteus Uriás feleségét, hogy a magad asszonyává tedd. Ezt üzeni az Úr: A saját házadban hozok rád romlást, a szemed láttára veszem el feleségeidet, és adom oda vetélytársadnak; és az világos nappal fog velük élni. Te ugyan titokban követted el a bűnt, én azonban világos nappal, az egész nép szeme láttára foglak érte sújtani.”<br>\nDávid erre bűnvallomást tett Nátán próféta előtt: „Vétkeztem az Úr ellen.” Nátán azt felelte: „Az Úr ugyan megbocsátja bűnödet, nem fogsz meghalni. De újszülött fiad nem kerülheti el a halált, mivel viselkedéseddel súlyos botrányt okoztál az Úr ellenségei előtt.”\nEnnek végeztével Nátán próféta visszatért házába. Dávid gyermekére, Uriás feleségének szülöttére pedig, ránehezedett az Úr keze, és súlyos betegségbe esett. Dávid megpróbálta kiengesztelni az Urat a gyermek érdekében: szigorú böjtöt tartott, vezeklőruhába öltözött, és az éjszakát a földön fekve töltötte. Felkeresték palotájának elöljárói, és kérlelték, hogy keljen fel. De ő nem volt rá hajlandó, és nem is evett velük.",
+                        "ending": "Ez az Isten igéje.",
+                        "cause": "II. évben"
+                    }
+                ],
+                [
+                    {
+                        "short_title": "zsoltár",
+                        "ref": "Lk 1,69-70.71-72.73-75",
+                        "teaser": "Válasz: <b>Áldott az Úr, atyáink Istene, * mert meglátogatta az ő népét.</b> (Vö. 68. vers. - 8. G tónus)",
+                        "text": "Válasz: <b>Áldott az Úr, atyáink Istene, * mert meglátogatta az ő népét.</b> (Vö. 68. vers. - 8. G tónus)<br>\nElőénekes: Erős szabadítót támasztott minékünk, * szolgájának, Dávidnak családjából,<br>\namint szólott a szentek szájával, * ősidők óta a próféták ajka által. <br>\nHívek: Áldott az Úr, atyáink Istene, * mert meglátogatta az ő népét.<br>\nE: Megszabadít az ellenség kezéből, * mindazoktól, akik gyűlölettel néznek minket.<br>\nAtyáinkkal irgalmat gyakorol, * hogy szent szövetségére emlékezzék,<br>\nH: Áldott az Úr, atyáink Istene, * mert meglátogatta az ő népét.<br>\nE: az esküre, amelyet Ábrahám atyánknak esküdött, * hogy nekünk váltja be, amit ígért,<br>\nhogy félelem nélkül és megszabadulva az ellenség kezéből, * neki szolgálatot teljesítsünk:<br>\nSzentségben és igazságban járjunk előtte * napról napra, amíg élünk.<br>\nH: Áldott az Úr, atyáink Istene, * mert meglátogatta az ő népét."
+                    },
+                    {
+                        "short_title": "zsoltár",
+                        "ref": "Zsolt 50,12-13.14-15.16-17",
+                        "teaser": "Válasz: <b>Istenem, kérlek téged, * teremts bennem tiszta szívet!</b> (12a. vers. – 1 D<sup><small>2</small></sup> tónus)",
+                        "text": "Válasz: <b>Istenem, kérlek téged, * teremts bennem tiszta szívet!</b> (12a. vers. – 1 D<sup><small>2</small></sup> tónus)<br>\nElőénekes: Tiszta szívet teremts bennem, Istenem, * az erős lelket éleszd fel újra bennem.<br>\nNe taszíts el színed elől, * és szent lelkedet ne vond meg tőlem. <br>\nHívek: Istenem, kérlek téged, * teremts bennem tiszta szívet!<br>\nE: Üdvösséged örömét add meg újra, * a készséges lelkületet erősítsd meg bennem.<br>\nMegtanítom utaidat a vétkeseknek, * és a bűnösök hozzád térnek. <br>\nH: Istenem, kérlek téged, * teremts bennem tiszta szívet!<br>\nE: Isten, szabadító Istenem, ments meg a vérontástól, * igazságosságodat ujjongva hirdeti nyelvem.<br>\nNyisd meg, Uram, ajkamat, * hogy dicséretedet hirdesse szavam. <br>\nH: Istenem, kérlek téged, * teremts bennem tiszta szívet!",
+                        "cause": "II. évben"
+                    }
+                ],
                 {
                     "short_title": "alleluja",
                     "ref": null,

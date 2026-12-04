@@ -152,6 +152,11 @@
                     "title": "† EVANGÉLIUM Szent János könyvéből\t",
                     "text": "Abban az időben Jézus így beszélt tanítványaihoz:<br>\n„Bizony, bizony, mondom nektek: Ha a búzaszem nem hull a földbe, és el nem hal, egyedül marad, ha azonban elhal, sok gyümölcsöt hoz. Aki szereti életét, elveszíti azt, de aki gyűlöli életét ebben a világban, az megmenti azt az örök életre. Aki nekem szolgál, kövessen engem, és ahol én vagyok, ott lesz a szolgám is. Aki nekem szolgál, azt becsülni fogja az Atya.”",
                     "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "Hívek könyörgése",
+                    "title": "31. A VÉRTANÚKRÓL",
+                    "text": "Pap: Imádkozzunk, testvéreim, a mi Urunkhoz, Jézus Krisztushoz, aki a vértanúk hősiessége által mutatja meg a világnak az igaz hit értékét és az áldozatvállalás magasztosságát!<br>\n<br>\nLektor: 1. Vértanúidért, akik mindhalálig hűségesek maradtak hozzád, őrizd meg népedet az igaz hitben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Vértanúidért, akik szabad lélekkel tettek tanúságot rólad, add meg az egész világnak a lelkiismereti szabadság ajándékát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Vértanúidért, akik téged követve keresztjüket vállalták, add, hogy az élet minden baját mi is erős lélekkel viseljük!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Vértanúidért, akik tisztára mosták lelkük köntösét szent véredben, add, hogy legyőzzük a test és a világ csábításait!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Vértanúidért, akik együtt uralkodnak veled, fogadd be (N. testvérünket és összes) halottainkat örök országodba!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Győzelmes királyunk, Jézus Krisztus! Látod, hogy nélküled mennyire gyengék vagyunk. Állj híveid mellett a megpróbáltatás idején, és add meg nekik erősítő kegyelmedet! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen."
                 }
             ],
             "parts2cause": "(Vagy) saját olvasmányok",
@@ -213,20 +218,40 @@
                 }
             ],
             "parts2": [
-                {
-                    "short_title": "szentlecke",
-                    "ref": "1Kor 15,35-37.42-49",
-                    "teaser": "Testünk a halál után elporlad ugyan, de Krisztus dicsőségesen feltámasztja. ",
-                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből",
-                    "text": "Testvéreim!<br>\nMegkérdezhetné valaki: „Hogyan támadnak fel a halottak? Milyen testtel jönnek majd elő?” Hát nem tudod, hogy amit elvetsz, nem kel életre, hacsak előbb meg nem hal? A földbe sem a kész növényt veted el, amely csak később fejlődik ki, hanem csupán a magot, például a búzaszemet vagy más egyebet. Így lesz a holtak feltámadásánál is:<br>\nElvetik romlásra – feltámad romlatlanságban.<br>\nElvetik dicstelenségben – feltámad dicsőségben.<br>\nElvetik erőtlenségben – feltámad erőben.<br>\nÉrzéki testet vetnek el – szellemi test támad fel.<br>\nHa van érzéki test, akkor lesz szellemi test is. Ezt mondja az írás is: „Ádám, az első ember élő lénnyé lett”, az utolsó Ádám pedig éltető lélekké.<br>\nDe nem a szellemi az első, hanem az érzéki, azután következik a szellemi. Az első ember a földből való, földi, a második ember a mennyből való, (mennyei). Amilyen a földből való, olyanok a földiek is, és amilyen a mennyből való, olyanok a mennyeiek is.<br>\nEzért, ahogy a földi ember alakját magunkon hordozzuk, úgy a mennyeinek az alakját is magunkon fogjuk hordozni.",
-                    "ending": "Ez az Isten igéje."
-                },
-                {
-                    "short_title": "zsoltár",
-                    "ref": "Zsolt 55,10-14",
-                    "teaser": "Válasz: <b>Az Úr színe előtt járok * az élők fényében.</b> Vö. 14c. vers.",
-                    "text": "Válasz: <b>Az Úr színe előtt járok * az élők fényében.</b> Vö. 14c. vers.<br>\nElőénekes: Ellenségeim meghátrálnak előttem, valahányszor hívlak téged. * Íme, tudom, Uram, hogy te vagy az én Istenem.<br>\nHívek: Az Úr színe előtt járok * az élők fényében.<br>\nE: Istenben remélek, akinek dicsérem szavát, * az Úrban remélek, akinek dicsőítem beszédét.<br>\nIstenben bízom, nem félek, * ember mit árthat nékem?<br>\nH: Az Úr színe előtt járok * az élők fényében.<br>\nE: Teljesítem, Istenem, amit fogadtam néked, * bemutatom a dicséret áldozatát,<br>\nmert megmentetted életemet a haláltól, † lábamat az elbukástól, * hogy előtted járhassak az élők fényében.<br>\nH: Az Úr színe előtt járok * az élők fényében."
-                },
+                [
+                    {
+                        "short_title": "szentlecke",
+                        "ref": "1Tim 6,13-16",
+                        "teaser": "Őrizzük meg feddhetetlenül keresztény hivatásunkat: tegyünk tanúságot Krisztusról! ",
+                        "title": "SZENTLECKE Szent Pál apostolnak Timóteushoz írt első leveléből",
+                        "text": "Szeretett Fiam!<br>\nFelszólítalak az Isten nevében, aki mindeneket éltet, és Krisztus Jézus nevében, aki Poncius Pilátus előtt tanúságot tett az igazság mellett, hogy teljesítsd megbízatásodat bűntelenül és feddhetetlenül Urunk, Jézus Krisztus eljöveteléig.<br>\nEzt a kellő időben megmutatja majd a boldog és egyedül Uralkodó, a Királyok Királya és Urak Ura, aki egyedül halhatatlan, aki megközelíthetetlen fényességben lakik, akit senki nem látott, és nem is láthat: övé a dicsőség és az örök hatalom! Ámen.",
+                        "ending": "Ez az Isten igéje.",
+                        "cause": "I. évben"
+                    },
+                    {
+                        "short_title": "szentlecke",
+                        "ref": "1Kor 15,35-37.42-49",
+                        "teaser": "Testünk a halál után elporlad ugyan, de Krisztus dicsőségesen feltámasztja. ",
+                        "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből",
+                        "text": "Testvéreim!<br>\nMegkérdezhetné valaki: „Hogyan támadnak fel a halottak? Milyen testtel jönnek majd elő?” Hát nem tudod, hogy amit elvetsz, nem kel életre, hacsak előbb meg nem hal? A földbe sem a kész növényt veted el, amely csak később fejlődik ki, hanem csupán a magot, például a búzaszemet vagy más egyebet. Így lesz a holtak feltámadásánál is:<br>\nElvetik romlásra – feltámad romlatlanságban.<br>\nElvetik dicstelenségben – feltámad dicsőségben.<br>\nElvetik erőtlenségben – feltámad erőben.<br>\nÉrzéki testet vetnek el – szellemi test támad fel.<br>\nHa van érzéki test, akkor lesz szellemi test is. Ezt mondja az írás is: „Ádám, az első ember élő lénnyé lett”, az utolsó Ádám pedig éltető lélekké.<br>\nDe nem a szellemi az első, hanem az érzéki, azután következik a szellemi. Az első ember a földből való, földi, a második ember a mennyből való, (mennyei). Amilyen a földből való, olyanok a földiek is, és amilyen a mennyből való, olyanok a mennyeiek is.<br>\nEzért, ahogy a földi ember alakját magunkon hordozzuk, úgy a mennyeinek az alakját is magunkon fogjuk hordozni.",
+                        "ending": "Ez az Isten igéje."
+                    }
+                ],
+                [
+                    {
+                        "short_title": "zsoltár",
+                        "ref": "Zsolt 99,2-5",
+                        "teaser": "Válasz: <b>Járuljatok az Úr színe elé * vidám énekszóval!</b> 2c. vers.",
+                        "text": "Válasz: <b>Járuljatok az Úr színe elé * vidám énekszóval!</b> 2c. vers.<br>\nElőénekes: Ujjongjatok az Úrnak, minden földek, * szolgáljatok az Úrnak vidámsággal!<br>\nJáruljatok színe elé * vidám énekszóval!<br>\nHívek: Járuljatok az Úr színe elé * vidám énekszóval!<br>\nE: Tudjátok meg, hogy az Úr az Isten, * övé vagyunk, ő alkotott minket.<br>\nAz ő népe vagyunk, * legelőjének nyája.<br>\nH: Járuljatok az Úr színe elé * vidám énekszóval!<br>\nE: Őt magasztalva lépjetek be kapuján, † énekelve vonuljatok hajlékába, * áldjátok nevét, és adjatok hálát néki.<br>\nH: Járuljatok az Úr színe elé * vidám énekszóval!<br>\nE: Valóban jó az Úr, † irgalma örökké megmarad, * és hűsége nemzedékről nemzedékre.<br>\nH: Járuljatok az Úr színe elé * vidám énekszóval!",
+                        "cause": "I. évben"
+                    },
+                    {
+                        "short_title": "zsoltár",
+                        "ref": "Zsolt 55,10-14",
+                        "teaser": "Válasz: <b>Az Úr színe előtt járok * az élők fényében.</b> Vö. 14c. vers.",
+                        "text": "Válasz: <b>Az Úr színe előtt járok * az élők fényében.</b> Vö. 14c. vers.<br>\nElőénekes: Ellenségeim meghátrálnak előttem, valahányszor hívlak téged. * Íme, tudom, Uram, hogy te vagy az én Istenem.<br>\nHívek: Az Úr színe előtt járok * az élők fényében.<br>\nE: Istenben remélek, akinek dicsérem szavát, * az Úrban remélek, akinek dicsőítem beszédét.<br>\nIstenben bízom, nem félek, * ember mit árthat nékem?<br>\nH: Az Úr színe előtt járok * az élők fényében.<br>\nE: Teljesítem, Istenem, amit fogadtam néked, * bemutatom a dicséret áldozatát,<br>\nmert megmentetted életemet a haláltól, † lábamat az elbukástól, * hogy előtted járhassak az élők fényében.<br>\nH: Az Úr színe előtt járok * az élők fényében."
+                    }
+                ],
                 {
                     "short_title": "alleluja",
                     "ref": null,

@@ -116,20 +116,40 @@
                 }
             ],
             "parts2": [
-                {
-                    "short_title": "olvasmány",
-                    "ref": "Sir 17,1-13",
-                    "teaser": "Önmagához hasonlónak alkotta Isten az embert. ",
-                    "title": "OLVASMÁNY Sirák fiának könyvéből",
-                    "text": "Isten a földből teremtette az embert, a saját képmására alkotta őt, és úgy rendelte, hogy újból visszatérjen hozzá.<br>\nFelruházta őt a magáéhoz hasonló erővel.<br>\nKimérte napjainak számát, megszabta idejét, és a földön minden lény urává tette.<br>\nFélelmetessé tette minden élőlény előtt, hogy uralkodjék az állatokon és a madarakon.<br>\nTehetséget adott az embernek: nyelvet, szemet és fület.<br>\nSzívet adott neki a gondolkodásra, értelemmel ruházta fel őket.<br>\nÉrtelmüket tudással, szívüket pedig érzéssel töltötte el, és megmutatta nekik: Mi a rossz és mi a jó.<br>\nIstenfélelmet oltott a szívükbe, és megmutatta nekik művei nagyságát, hogy dicsekedjenek csodáival, hogy magasztalják szent nevét, és hirdessék művei nagyszerűségét.<br>\nAzonfelül tudást adott nekik, és örökségül megkapták az élet törvényét.<br>\nÖrök szövetségre lépett velük, és közölte velük parancsait.<br>\nDicsőségének nagyságát saját szemükkel láthatták, hangjának erejét saját fülükkel hallhatták.<br>\nEzt mondta nekik: „Tartózkodjatok minden gonosztól!”<br>\nÉs parancsokat is adott nekik, hogyan viselkedjenek embertársaikkal.<br>\nÚtjaik mindig előtte vannak, sohasem téveszti őket szem elől.",
-                    "ending": "Ez az Isten igéje."
-                },
-                {
-                    "short_title": "zsoltár",
-                    "ref": "Zsolt 102,13-14.15-16.17-18a",
-                    "teaser": "Válasz: <b>Örökkévaló az Isten irgalmas jósága, * mindahhoz, aki istenfélő.</b> (Vö. 17. vers. - 11. tónus)",
-                    "text": "Válasz: <b>Örökkévaló az Isten irgalmas jósága, * mindahhoz, aki istenfélő.</b> (Vö. 17. vers. - 11. tónus)<br>\nElőénekes: Ahogyan az atya megkönyörül fiain, * úgy könyörül meg az Úr az istenfélőn.<br>\nŐ jól tudja, hogy miből formált, * nem felejti, hogy porból lettünk. <br>\nHívek: Örökkévaló az Isten irgalmas jósága, * mindahhoz, aki istenfélő.<br>\nE: Mint a fű, olyanok az ember napjai, * virul, mint a mező virágja. <br>\nAlig érinti a szellő, és már vége van, * többé a helyét sem ismerik. <br>\nH: Örökkévaló az Isten irgalmas jósága, * mindahhoz, aki istenfélő.<br>\nE: Örökkévaló az Úr irgalma mindazokon, kik őt félik, * és a fiak fiaival az ő igazsága,<br>\nazokkal, akik szövetségét híven őrzik, * és hűségesen teljesítik parancsait.<br>\nH: Örökkévaló az Isten irgalmas jósága, * mindahhoz, aki istenfélő."
-                },
+                [
+                    {
+                        "short_title": "olvasmány",
+                        "ref": "Sir 17,1-13",
+                        "teaser": "Önmagához hasonlónak alkotta Isten az embert. ",
+                        "title": "OLVASMÁNY Sirák fiának könyvéből",
+                        "text": "Isten a földből teremtette az embert, a saját képmására alkotta őt, és úgy rendelte, hogy újból visszatérjen hozzá.<br>\nFelruházta őt a magáéhoz hasonló erővel.<br>\nKimérte napjainak számát, megszabta idejét, és a földön minden lény urává tette.<br>\nFélelmetessé tette minden élőlény előtt, hogy uralkodjék az állatokon és a madarakon.<br>\nTehetséget adott az embernek: nyelvet, szemet és fület.<br>\nSzívet adott neki a gondolkodásra, értelemmel ruházta fel őket.<br>\nÉrtelmüket tudással, szívüket pedig érzéssel töltötte el, és megmutatta nekik: Mi a rossz és mi a jó.<br>\nIstenfélelmet oltott a szívükbe, és megmutatta nekik művei nagyságát, hogy dicsekedjenek csodáival, hogy magasztalják szent nevét, és hirdessék művei nagyszerűségét.<br>\nAzonfelül tudást adott nekik, és örökségül megkapták az élet törvényét.<br>\nÖrök szövetségre lépett velük, és közölte velük parancsait.<br>\nDicsőségének nagyságát saját szemükkel láthatták, hangjának erejét saját fülükkel hallhatták.<br>\nEzt mondta nekik: „Tartózkodjatok minden gonosztól!”<br>\nÉs parancsokat is adott nekik, hogyan viselkedjenek embertársaikkal.<br>\nÚtjaik mindig előtte vannak, sohasem téveszti őket szem elől.",
+                        "ending": "Ez az Isten igéje."
+                    },
+                    {
+                        "short_title": "szentlecke",
+                        "ref": "Jak 5,13-20",
+                        "teaser": "Igen hathatós Isten előtt az igaz ember imádsága. ",
+                        "title": "SZENTLECKE Szent Jakab apostol leveléből",
+                        "text": "Testvéreim! <br>\nSzomorkodik valaki közületek? Imádkozzék! Jó kedve van? Énekeljen zsoltárokat! Beteg valaki köztetek? Hívassa az egyház papjait! Imádkozzanak fölötte, és kenjék meg olajjal az Úr nevében! A hitből fakadó imádság üdvére lesz a betegnek, és az Úr megkönnyebbíti őt. Ha pedig bűnöket követett el, bocsánatot nyer.<br>\nValljátok meg tehát egymásnak bűneiteket, és imádkozzatok egymásért, hogy meggyógyuljatok. Igen hathatós az igaz ember buzgó könyörgése. Illés próféta hozzánk hasonlóan esendő ember volt, de állhatatosan imádkozott, hogy ne legyen eső, és akkor három évig és hat hónapig nem is esett az eső. Majd ismét könyörgött, és esőt adott az ég, a föld pedig termést hozott.<br>\nTestvéreim! Ha valaki közületek letér az igazság útjáról, de valaki visszatéríti őt, tudja meg, hogy aki visszatéríti a bűnöst téves útjáról, a halálból menti meg lelkét, és fátyolt borít bűneinek sokaságára.",
+                        "ending": "Ez az Isten igéje.",
+                        "cause": "II. évben"
+                    }
+                ],
+                [
+                    {
+                        "short_title": "zsoltár",
+                        "ref": "Zsolt 102,13-14.15-16.17-18a",
+                        "teaser": "Válasz: <b>Örökkévaló az Isten irgalmas jósága, * mindahhoz, aki istenfélő.</b> (Vö. 17. vers. - 11. tónus)",
+                        "text": "Válasz: <b>Örökkévaló az Isten irgalmas jósága, * mindahhoz, aki istenfélő.</b> (Vö. 17. vers. - 11. tónus)<br>\nElőénekes: Ahogyan az atya megkönyörül fiain, * úgy könyörül meg az Úr az istenfélőn.<br>\nŐ jól tudja, hogy miből formált, * nem felejti, hogy porból lettünk. <br>\nHívek: Örökkévaló az Isten irgalmas jósága, * mindahhoz, aki istenfélő.<br>\nE: Mint a fű, olyanok az ember napjai, * virul, mint a mező virágja. <br>\nAlig érinti a szellő, és már vége van, * többé a helyét sem ismerik. <br>\nH: Örökkévaló az Isten irgalmas jósága, * mindahhoz, aki istenfélő.<br>\nE: Örökkévaló az Úr irgalma mindazokon, kik őt félik, * és a fiak fiaival az ő igazsága,<br>\nazokkal, akik szövetségét híven őrzik, * és hűségesen teljesítik parancsait.<br>\nH: Örökkévaló az Isten irgalmas jósága, * mindahhoz, aki istenfélő."
+                    },
+                    {
+                        "short_title": "zsoltár",
+                        "ref": "Zsolt 140,1-2.3 és 8",
+                        "teaser": "Válasz: <b>Istenem, szálljon imádságom színed elé, * miként a tömjénfüst.</b> (2. vers. - 2. tónus",
+                        "text": "Válasz: <b>Istenem, szálljon imádságom színed elé, * miként a tömjénfüst.</b> (2. vers. - 2. tónus<br>\nElőénekes: Uram, hozzád kiáltok, segíts meg engem, * figyelj szavamra, amikor hozzád könyörgök.<br>\nSzálljon imádságom színed elé, miként a tömjénfüst, * imára tárt kezem olyan legyen, mint az esti áldozat.<br>\nHívek: Istenem, szálljon imádságom színed elé, * miként a tömjénfüst.<br>\nE: Az én számat zárd be, Uram, * és állíts őrséget ajkam kapujához. <br>\nSzememet, Uram, Istenem, hozzád emelem, * hozzád menekülök, ne hagyd elveszni lelkemet.<br>\nH: Istenem, szálljon imádságom színed elé, * miként a tömjénfüst.",
+                        "cause": "II. évben"
+                    }
+                ],
                 {
                     "short_title": "alleluja",
                     "ref": null,

@@ -155,7 +155,12 @@
                         "title": "EVANGÉLIUM Szent István király ünnepéről, augusztus 20-áról.",
                         "ending": "Ezek az evangélium igéi."
                     }
-                ]
+                ],
+                {
+                    "short_title": "Hívek könyörgése",
+                    "title": "14. SZENT ISTVÁN KIRÁLY ÜNNEPÉRE (Augusztus 20.)",
+                    "text": "Pap: Kérjük, testvéreim, az Istent, hogy Szent István király közbenjárására áldja meg nemzetünket!<br>\n<br>\nLektor: 1. Áldd meg, Urunk, népünk szorgalmas munkáját, hogy békében és jólétben éljen!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Áldd meg népünk vezetőit, hogy eredményesen dolgozzanak országunk felvirágoztatásán!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add. hogy az Egyház és az állam együtt dolgozzon egész népünk javára!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Áldd meg gyermekeinket és ifjúságunkat, a magyar jövő zálogát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Tartsd távol hazánktól a természeti csapásokat, és segíts mindenkit emberhez méltó életre!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Istenünk, áldd meg Nagyasszonyunk és első szent királyunk közbenjárására nemzetünket, hogy békében és jólétben élhessen, és áldva magasztaljon téged! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                }
             ],
             "parts2cause": "(Vagy) saját olvasmányok",
             "dayOfPenance": 0,
@@ -216,20 +221,40 @@
                 }
             ],
             "parts2": [
-                {
-                    "short_title": "szentlecke",
-                    "ref": "Júd 17,20b-25",
-                    "teaser": "Istennek hatalma van megőrizni minket a bűntől, hogy az ítélet napján boldog örömmel álljunk szent színe előtt. ",
-                    "title": "SZENTLECKE Szent Júdás apostol leveléből",
-                    "text": "Testvéreim! <br>\nGondoljatok a tanításra, amelyet Urunk Jézus Krisztus apostolai előre megmondottak nektek! Épüljetek szent hitetek alapjára! Imádkozzatok a Szentlélekben! Tartsatok ki Isten szeretetében, és várjatok Urunk Jézus Krisztus örök életet adó irgalmára!<br>\nKönyörüljetek a tévelygőkön. Másokat mentsetek meg, kiragadva őket a tűzből. A többieket pedig félelemmel és rettegéssel szánjátok, és mint a fertőzött ruhától, tartsátok magatokat távol tőlük!<br>\nIstennek azonban van hatalma megőrizni titeket a bűntől és (Krisztus eljövetelekor) szeplőtelenül és boldog örömmel dicsőséges színe elé állítani. Egyedül üdvözítő Istenünknek, Urunk Jézus Krisztus által legyen dicsőség és magasztalás, uralkodás és hatalom, amint az idő kezdete előtt, most és mindörökké! Ámen.",
-                    "ending": "Ez az Isten igéje."
-                },
-                {
-                    "short_title": "zsoltár",
-                    "ref": "Zsolt 62,2.3-4.5-6",
-                    "teaser": "Válasz: <b>Hozzád vágyódik szívem, * én Uram, Istenem.</b> (Vö. 2b. vers. - 7. b tónus)",
-                    "text": "Válasz: <b>Hozzád vágyódik szívem, * én Uram, Istenem.</b> (Vö. 2b. vers. - 7. b tónus)<br>\nElőénekes: Uram, Istenem, virrasztva kereslek, * az én Istenem te vagy nékem.<br>\nTéged szomjaz a lelkem, testem utánad eped, * mint a puszta tikkadt, kiaszott földje.<br>\nHívek: Hozzád vágyódik szívem, * én Uram, Istenem.<br>\nE: Szentélyedben neked szolgáltam, * hogy erődet és dicsőségedet megláthassam.<br>\nMert irgalmad többet ér, mint az élet, * ezért ajkam dicsőít téged. <br>\nH: Hozzád vágyódik szívem, * én Uram, Istenem.<br>\nE: Neked mondok áldást, amíg csak élek, * a te nevedben tárom imára kezemet.<br>\nMint dús lakomával, teljék be lelkem, * ajkam ujjong, szám dicsőít téged.<br>\nH: Hozzád vágyódik szívem, * én Uram, Istenem."
-                },
+                [
+                    {
+                        "short_title": "olvasmány",
+                        "ref": "Sir 51,17-27",
+                        "teaser": "Dicsőítem Istent, aki bölcsességet adott nekem. ",
+                        "title": "OLVASMÁNY Sirák fiának könyvéből",
+                        "text": "Magasztalom, dicsőítem és áldom az Úr nevét.<br>\nIfjúkoromban, mielőtt utakra indultam, nyíltan bölcsességet kértem imáimban.<br>\nA templom kapujában könyörögtem érte, és mindmáig törekszem utána.<br>\nAmikor kivirágzott, mint a korán érő szőlő, örömét lelte benne a szívem.<br>\nA helyes úton mentem, amikor ifjúkoromtól a nyomában jártam.<br>\nHa egy kissé feléje fordítottam fülemet és befogadtam, nagy bölcsességet szereztem, és nagy előmenetelt tettem benne.<br>\nDicsőítem Istenemet, aki nekem bölcsességet adott.<br>\nElhatároztam, hogy be is gyakorlom.<br>\nBuzgón törekedtem a jóra, és nem vallok szégyent.<br>\nKeményen küzdött érte a lelkem, és buzgólkodtam a törvény megtartásában.<br>\nMagasba emeltem kezemet, és ráébredtem tudatlanságomra.<br>\nLelkemet a bölcsességre irányítottam, és amikor szívem megtisztult, rátaláltam.",
+                        "ending": "Ez az Isten igéje.",
+                        "cause": "I. évben"
+                    },
+                    {
+                        "short_title": "szentlecke",
+                        "ref": "Júd 17,20b-25",
+                        "teaser": "Istennek hatalma van megőrizni minket a bűntől, hogy az ítélet napján boldog örömmel álljunk szent színe előtt. ",
+                        "title": "SZENTLECKE Szent Júdás apostol leveléből",
+                        "text": "Testvéreim! <br>\nGondoljatok a tanításra, amelyet Urunk Jézus Krisztus apostolai előre megmondottak nektek! Épüljetek szent hitetek alapjára! Imádkozzatok a Szentlélekben! Tartsatok ki Isten szeretetében, és várjatok Urunk Jézus Krisztus örök életet adó irgalmára!<br>\nKönyörüljetek a tévelygőkön. Másokat mentsetek meg, kiragadva őket a tűzből. A többieket pedig félelemmel és rettegéssel szánjátok, és mint a fertőzött ruhától, tartsátok magatokat távol tőlük!<br>\nIstennek azonban van hatalma megőrizni titeket a bűntől és (Krisztus eljövetelekor) szeplőtelenül és boldog örömmel dicsőséges színe elé állítani. Egyedül üdvözítő Istenünknek, Urunk Jézus Krisztus által legyen dicsőség és magasztalás, uralkodás és hatalom, amint az idő kezdete előtt, most és mindörökké! Ámen.",
+                        "ending": "Ez az Isten igéje."
+                    }
+                ],
+                [
+                    {
+                        "short_title": "zsoltár",
+                        "ref": "Zsolt 18,8.9.10.11",
+                        "teaser": "Válasz: <b>Amit az Úr megszabott, * öröm a szívnek.</b> (9a. vers. - 2. tónus) ",
+                        "text": "Válasz: <b>Amit az Úr megszabott, * öröm a szívnek.</b> (9a. vers. - 2. tónus) <br>\nElőénekes: Tökéletes az Úr törvénye: * megújítja a lelket.<br>\nAz Úr rendelése megbízható: * bölcsességet ad a kicsinyeknek. <br>\nHívek: Amit az Úr megszabott, * öröm a szívnek.<br>\nE: Az Úr végzése igaz: * megvidámítja a szívet.<br>\nAz Úr parancsa világos: * fényt gyújt a szemnek.<br>\nH: Amit az Úr megszabott, * öröm a szívnek.<br>\nE: Az Úr félelme tiszta: * örökké megmarad.<br>\nAz Úr ítéletei igazak, * és egytől egyig igazságosak.<br>\nH: Amit az Úr megszabott, * öröm a szívnek.<br>\nE: Értékesebb az aranynál, * és a legdrágább drágakőnél.<br>\nÉdesebb a méznél, * a csorduló lépes méznél.<br>\nH: Amit az Úr megszabott, * öröm a szívnek.",
+                        "cause": "I. évben"
+                    },
+                    {
+                        "short_title": "zsoltár",
+                        "ref": "Zsolt 62,2.3-4.5-6",
+                        "teaser": "Válasz: <b>Hozzád vágyódik szívem, * én Uram, Istenem.</b> (Vö. 2b. vers. - 7. b tónus)",
+                        "text": "Válasz: <b>Hozzád vágyódik szívem, * én Uram, Istenem.</b> (Vö. 2b. vers. - 7. b tónus)<br>\nElőénekes: Uram, Istenem, virrasztva kereslek, * az én Istenem te vagy nékem.<br>\nTéged szomjaz a lelkem, testem utánad eped, * mint a puszta tikkadt, kiaszott földje.<br>\nHívek: Hozzád vágyódik szívem, * én Uram, Istenem.<br>\nE: Szentélyedben neked szolgáltam, * hogy erődet és dicsőségedet megláthassam.<br>\nMert irgalmad többet ér, mint az élet, * ezért ajkam dicsőít téged. <br>\nH: Hozzád vágyódik szívem, * én Uram, Istenem.<br>\nE: Neked mondok áldást, amíg csak élek, * a te nevedben tárom imára kezemet.<br>\nMint dús lakomával, teljék be lelkem, * ajkam ujjong, szám dicsőít téged.<br>\nH: Hozzád vágyódik szívem, * én Uram, Istenem."
+                    }
+                ],
                 {
                     "short_title": "alleluja",
                     "ref": null,
