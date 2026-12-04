@@ -1,6 +1,6 @@
 # generate.py konzolkimenet tisztítása + CI job summary a figyelmeztetésekről
 
-> Állapot: kész · 2026-12-04
+> Állapot: kész · 2026-12-04 (két utólagos finomítással kiegészítve)
 
 ## Cél
 
@@ -66,6 +66,46 @@ Kész állapot:
 - **A CI summary sosem buktatja el a buildet** - tisztán informatív lépés,
   nem változik az `error_count`/exit code logika.
 
+### Utólagos finomítás 1: kategória szerinti csoportosítás (nem pontos szövegegyezés)
+
+A felhasználó konkrét példákkal kérte, hogy a csak a kódban/névben
+különböző, de egyébként ugyanolyan FAJTA hibák (pl. "Ez az olvasmánykód
+(X) hiányzik..." bármilyen X-re) egy csoportba kerüljenek, "{dátum}
+{részlet}" páronként felsorolva, ne külön 1x csoportokként szóródjanak
+szét. Megoldás: `lib/error_handler.py`-ban `_KNOWN_ERROR_PATTERNS` (a
+kódban lévő konkrét error()-sablonokhoz regex + kategória-címke +
+részlet-formátum), `_generalize_message()` (ismert sablon, vagy
+általános heurisztika: az első idézőjeles/zárójeles rész a "részlet"),
+és `summarize_errors()` (csoportosítás + dátum szerinti rendezés
+csoportonként). Ezt a `generate.py` és a `validate_igenaptar.py` is
+ugyanonnan hívja (nincs duplikált logika). `format_error_group()`
+dönt soronkénti (ha van részlet) vagy egysoros (ha csak dátumok)
+megjelenítésről.
+
+### Utólagos finomítás 2: `error()` alapesetben nem ír azonnal konzolra
+
+A felhasználó megkérdezte, biztonságos-e elhagyni a menetközbeni azonnali
+konzol-kiírást, csak a futás végi összefoglalóra hagyatkozva. Válasz:
+igen, mert a fájlba írás és az in-memory gyűjtés továbbra is mindig
+megtörténik - csak a kritikus (`exit_with_error`) esetben kell azonnal
+látni, mert utána a program leáll. Megoldás: `error()` új
+`print_immediately: bool = False` paramétere; `exit_with_error()`
+`print_immediately=True`-val hívja. A ~10 meglévő `error(...)` hívást a
+kódban (reading_processor.py, part_processor.py) nem kellett módosítani.
+Bónusz: mivel a nem-azonnali hibák már nem szakítják meg a progress-sort,
+a konzolon a teljes futás alatt egyetlen, folyamatosan frissülő sor
+látszik, a végén egyből jön az összefoglaló.
+
+### Utólagos finomítás 3: checkpont-sor a napi fájlok után
+
+A felhasználó jelezte, hogy mivel minden napi írás felülírja az előzőt
+(`overwrite=True`), a scrollbackben/log fájlban semmi nyom nem marad
+arról, hogy a `napi_batyuk/` egyáltalán feltöltődött egy évre. Megoldás:
+a napi ciklus után egy megmaradó (newline-os) sor:
+`Write napi_batyuk/{year}-MM-DD.json ({nap szám} nap)... OK` -
+`{year}-MM-DD.json` szándékosan egy minta-szerű, nem valódi fájlnév,
+jelezve, hogy ez az összes napi fájlra vonatkozik.
+
 ## Checklist
 
 - [x] `lib/error_handler.py`: `set_context()`/`_current_context`,
@@ -109,6 +149,33 @@ Kész állapot:
       egy ideiglenes fájlra állítva a markdown helyesen beleíródott; üres
       és nem létező `--errors-log`-gal is hibátlanul futott (nem ír semmit,
       nem crashel).
+
+- [x] `lib/error_handler.py`: `_KNOWN_ERROR_PATTERNS`, `_generalize_message()`,
+      `summarize_errors()` (régi exact-match csoportosítás helyett),
+      `format_error_group()`. `generate.py` és `validate_igenaptar.py`
+      mindkettő ezt hívja (a `validate_igenaptar.py` saját
+      `_group_error_log_entries()`-e törölve) → kész, ha: egy teszt
+      (2 különböző kódú "olvasmánykód hiányzik" + 2 különböző "köznapi
+      olvasmányok nem találhatók" bejegyzéssel) egy-egy közös csoportba
+      kerül, "{dátum} {részlet}" páronként, dátum szerint rendezve.
+- [x] `lib/error_handler.py`: `error()` új `print_immediately: bool =
+      False` paramétere (alapértelmezésben nem ír konzolra, csak naplóz +
+      gyűjt); `exit_with_error()` `print_immediately=True`-val hívja →
+      kész, ha: egy sima `error("x")` hívás nem ír a konzolra, de
+      bekerül a fájlba és a gyűjteménybe; `exit_with_error("x")` azonnal
+      kiír és leáll.
+- [x] `generate.py`: a napi ciklus után egy megmaradó checkpont-sor
+      (`Write napi_batyuk/{year}-MM-DD.json ({nap szám} nap)... OK`) →
+      kész, ha: egy teljes futás után a scrollbackben évente látszik
+      egy ilyen sor, közvetlenül az évi összesítők előtt.
+- [x] Végpróba a finomításokkal: `generate.py` teljes futása - a konzol
+      a teljes futás alatt egyetlen, folyamatosan frissülő sor (nincs
+      megszakító hibasor), a végén 67 figyelmeztetés 6 kategóriába
+      csoportosítva, dátum szerint rendezve, a részletes csoportok
+      soronként, a tiszta-dátum csoportok egy sorban; `readings/errors.txt`
+      továbbra is mind a 67 bejegyzést tartalmazza (a fájl-naplózás nem
+      függ a konzol-kiírástól); `exit_with_error` külön tesztelve:
+      azonnal kiír és leáll.
 
 ## Nyitott kérdések
 

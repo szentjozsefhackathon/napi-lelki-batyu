@@ -41,7 +41,9 @@ import re
 import sys
 import argparse
 from pathlib import Path
-from typing import Dict, List, Tuple
+from typing import List, Tuple
+
+from lib import error_handler
 
 try:
     import jsonschema
@@ -89,21 +91,6 @@ def _parse_error_log(path: Path) -> List[Tuple[str, str]]:
     return entries
 
 
-def _group_error_log_entries(entries: List[Tuple[str, str]]) -> List[Tuple[str, List[str]]]:
-    """
-    (kontextus, üzenet) páronkénti lista csoportosítása pontosan egyező
-    üzenet szerint, darabszám szerint csökkenő sorrendben.
-
-    Returns:
-        List[Tuple[str, List[str]]]: (üzenet, kontextusok listája) páronként
-    """
-    groups: Dict[str, List[str]] = {}
-    for context, message in entries:
-        groups.setdefault(message, []).append(context)
-
-    return sorted(groups.items(), key=lambda kv: -len(kv[1]))
-
-
 def print_error_log_summary(error_log_path: str) -> None:
     """
     A readings/errors.txt (ha létezik és nem üres) csoportosított
@@ -127,13 +114,17 @@ def print_error_log_summary(error_log_path: str) -> None:
         print("   ✓ Nincs naplózott figyelmeztetés a legutóbbi generate.py-futásból")
         return
 
-    grouped = _group_error_log_entries(entries)
+    grouped = error_handler.summarize_errors(entries)
 
-    print(f"   {len(entries)} figyelmeztetés, {len(grouped)} egyedi üzenet:")
-    for message, contexts in grouped:
-        dates = ", ".join(c for c in contexts if c) or "(nincs dátum-kontextus)"
-        print(f"   - {len(contexts)}x: {message}")
-        print(f"        {dates}")
+    print(f"   {len(entries)} figyelmeztetés, {len(grouped)} kategória:")
+    for label, items in grouped:
+        lines, has_detail = error_handler.format_error_group(items)
+        print(f"   - {len(items)}x: {label}")
+        if has_detail:
+            for line in lines:
+                print(f"        {line}")
+        else:
+            print(f"        {'; '.join(lines)}")
 
     summary_path = os.environ.get('GITHUB_STEP_SUMMARY')
     if not summary_path:
@@ -143,13 +134,18 @@ def print_error_log_summary(error_log_path: str) -> None:
         "## ⚠️ Generálási figyelmeztetések",
         "",
         f"A legutóbbi `generate.py`-futás **{len(entries)}** figyelmeztetést "
-        f"naplózott ({len(grouped)} egyedi üzenet). Ez tisztán informatív - "
+        f"naplózott ({len(grouped)} kategória). Ez tisztán informatív - "
         "nem buktatja el a validálást.",
         "",
     ]
-    for message, contexts in grouped:
-        dates = ", ".join(c for c in contexts if c) or "nincs dátum-kontextus"
-        lines.append(f"- **{len(contexts)}×** {message} ({dates})")
+    for label, items in grouped:
+        item_lines, has_detail = error_handler.format_error_group(items)
+        if has_detail:
+            lines.append(f"- **{len(items)}×** {label}:")
+            for line in item_lines:
+                lines.append(f"  - {line}")
+        else:
+            lines.append(f"- **{len(items)}×** {label}: {'; '.join(item_lines)}")
 
     try:
         with open(summary_path, 'a', encoding='utf-8') as f:

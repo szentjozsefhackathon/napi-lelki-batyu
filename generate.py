@@ -32,7 +32,6 @@ from datetime import datetime, timedelta
 import glob
 import os
 import sys
-from typing import Dict, List
 
 from lib import (
     file_handler,
@@ -213,6 +212,11 @@ def generateLelkiBatyuk(year: int) -> dict:
             lelki_batyu
         )
 
+    # A napi fájlok mindegyike felülírta az előzőt (overwrite=True), így
+    # a scrollbackben nem marad nyoma, hogy egyáltalán megtörtént a
+    # napi_batyuk/ feltöltése - ez a sor egy megmaradó checkpontot ad
+    print(f"Write napi_batyuk/{year}-MM-DD.json ({len(calendar_days)} nap)... OK")
+
     # A napi kontextus már nem releváns az évi összesítők írásánál
     error_handler.set_context(None)
 
@@ -276,9 +280,10 @@ def printErrorSummary() -> None:
     A futás során összegyűlt hibák/figyelmeztetések csoportosított
     összefoglalójának kiírása a konzolra.
 
-    A pontosan egyező hibaszövegeket egy csoportba gyűjti (a dátum-
-    kontextusokkal), darabszám szerint csökkenő sorrendben - így ha
-    ugyanaz a hiba több napon/éven ismétlődik, egyben látszik, nem
+    Az azonos FAJTA hibákat (pl. "hiányzó olvasmánykód", függetlenül a
+    konkrét kódtól/névtől - lásd error_handler.summarize_errors) egy
+    csoportba gyűjti, darabszám szerint csökkenő sorrendben - így ha
+    ugyanaz a hibatípus több napon/éven ismétlődik, egyben látszik, nem
     szétszórva a scrollbackben.
     """
     collected = error_handler.get_collected_errors()
@@ -290,17 +295,19 @@ def printErrorSummary() -> None:
         print('=' * 60)
         return
 
-    groups: Dict[str, List[str]] = {}
-    for context, text in collected:
-        groups.setdefault(text, []).append(context)
+    groups = error_handler.summarize_errors(collected)
 
-    print(f"ÖSSZEFOGLALÓ: {len(collected)} figyelmeztetés/hiba, {len(groups)} egyedi üzenet")
+    print(f"ÖSSZEFOGLALÓ: {len(collected)} figyelmeztetés/hiba, {len(groups)} kategória")
     print('=' * 60)
 
-    for text, contexts in sorted(groups.items(), key=lambda kv: -len(kv[1])):
-        dates = ", ".join(c for c in contexts if c) or "(nincs dátum-kontextus)"
-        print(f"\n{len(contexts)}x: {text}")
-        print(f"      {dates}")
+    for label, items in groups:
+        lines, has_detail = error_handler.format_error_group(items)
+        print(f"\n{len(items)}x: {label}")
+        if has_detail:
+            for line in lines:
+                print(f"      {line}")
+        else:
+            print(f"      {'; '.join(lines)}")
 
     print(f"\n{'=' * 60}")
 
