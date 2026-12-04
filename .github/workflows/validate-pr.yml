@@ -19,7 +19,7 @@ jobs:
       - name: Install dependencies
         run: pip install jsonschema
 
-      - name: Validate igenaptar.json and batyuk/
+      - name: Validate igenaptar.json and generated files
         id: validate
         run: python validate_igenaptar.py
         continue-on-error: false

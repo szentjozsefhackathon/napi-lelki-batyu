@@ -30,10 +30,11 @@ napi-lelki-batyu/
 │   ├── commentaries.json                   # Kommentárok
 │   └── errors.txt                          # Feldolgozási hibák napló
 │
-├── batyuk/                       # Generált kimeneti JSON fájlok (commitolt build-eredmény)
-│   │                                        # + a frontend statikus fájljai (kézzel karbantartva,
-│   │                                        # nem a generate.py írja), mert a deploy ugyanebből
-│   │                                        # a mappából tölt fel mindent a GitHub Pages-re:
+├── static/                       # Frontend + a "nagy" generált JSON (commitolt build-eredmény)
+│   │                                        # A frontend-fájlokat kézzel karbantartjuk, a
+│   │                                        # *.json-okat a generate.py írja - együtt vannak,
+│   │                                        # mert a deploy és a lokális teszt is ugyanebből a
+│   │                                        # mappából szolgál ki mindent:
 │   ├── index.html, ma.html, holnap.html,   # Frontend HTML oldalak
 │   │   nap.html, naptar.html
 │   ├── igenaptar.css                       # Frontend stílus
@@ -43,13 +44,15 @@ napi-lelki-batyu/
 │   ├── 2024.json                           # Teljes év (komplex, types-elhöz)
 │   ├── 2024_simple.json                    # Teljes év (egyszerű)
 │   ├── 2024_index.json                     # Indexek (gyors kereséshez)
-│   ├── 2024-01-15.json                     # Egy nap minden ünnepe
-│   ├── igenaptar.json                      # Szűrt verzió (frontend számára)
-│   └── ... (sok 2024-XX-XX.json fájl)
+│   └── igenaptar.json                      # Szűrt verzió (frontend számára)
+│
+├── napi_batyuk/                   # Napi fájlok egyesével (a bulk, ~1000+ fájl,
+│   ├── 2024-01-15.json           # commitolt build-eredmény, de a static/-tól
+│   └── ...                       # elkülönítve, hogy ne vegyüljön a kisebb résszel)
 │
 ├── generate.py                   # Főprogram: napi lelki batyu generálása
 ├── generateparts.py              # CSV feldolgozó (fejlesztéshez)
-├── validate_igenaptar.py         # Igenaptar + batyuk validáló script
+├── validate_igenaptar.py         # Igenaptar + generált fájlok validáló script
 ├── igenaptar-schema.json         # JSON Schema az igenaptar.json-hez
 ├── README.md                     # Rövid áttekintés, saját gépen futtatás
 ├── API.md                        # Az adatok API-ként: fájlok, séma, rangok, színek
@@ -64,9 +67,10 @@ napi-lelki-batyu/
    ├─ van hozzá friss breviarRaw_YYYY.xml? -> lokális konvertálás JSON-ra
    └─ különben: breviar_letoltes.html generálása + leállás
 
-1. RÉGI batyuk/*.json KIMENET TÖRLÉSE
+1. RÉGI GENERÁLT JSON KIMENET TÖRLÉSE (static/*.json, napi_batyuk/*.json)
    └─ hogy a korábbi évek/futások elavult fájljai ne halmozódjanak fel
-      (a batyuk/ alatti nem-JSON frontend-eszközöket nem érinti)
+      (a static/ alatti kézzel karbantartott frontend-fájlokat nem érinti,
+      azok nem .json kiterjesztésűek)
 
 2. ADATOK BETÖLTÉSE
    ├─ breviarData_2024.json → dict
@@ -82,19 +86,20 @@ napi-lelki-batyu/
    └─ Parts feldolgozása (HTML → JSON)
 
 4. FÁJLOK MENTÉSE
-   ├─ batyuk/YYYY-MM-DD.json (minden nap)
-   ├─ batyuk/YYYY.json (teljes év)
-   ├─ batyuk/YYYY_simple.json (egyszerű verzió)
-   ├─ batyuk/YYYY_index.json (indexek)
-   └─ batyuk/igenaptar.json (szűrt verzió)
+   ├─ napi_batyuk/YYYY-MM-DD.json (minden nap - a bulk, külön mappában)
+   ├─ static/YYYY.json (teljes év)
+   ├─ static/YYYY_simple.json (egyszerű verzió)
+   ├─ static/YYYY_index.json (indexek)
+   └─ static/igenaptar.json (szűrt verzió)
 
 5. FRONTEND ÁLTAL HASZNÁLT FÁJLOK
-   ├─ batyuk/igenaptar.json (30 nap múlt + 365 nap jövő)
-   └─ batyuk/YYYY-MM-DD.json (konkrét nap)
+   ├─ static/igenaptar.json (30 nap múlt + 365 nap jövő)
+   └─ napi_batyuk/YYYY-MM-DD.json (konkrét nap - csak élesben, a deploy
+      bemásolja a static/ mellé; lokálisan nem szolgálja ki semmi)
 ```
 
-A `batyuk/` kimenet a repóba commitolt build-eredmény (lásd lent a
-"GitHub Actions Integráció" szakaszt).
+A `static/` és a `napi_batyuk/` kimenet a repóba commitolt
+build-eredmény (lásd lent a "GitHub Actions Integráció" szakaszt).
 
 ## API Modulok
 
@@ -103,7 +108,7 @@ A `batyuk/` kimenet a repóba commitolt build-eredmény (lásd lent a
 from lib import file_handler
 
 # JSON formázott mentése
-file_handler.writeDataFormattedJSONfile(data, "batyuk/2024.json")
+file_handler.writeDataFormattedJSONfile(data, "static/2024.json")
 
 # Fájl öregsség ellenőrzése (adott korlátnál régebbi?)
 if file_handler.isFileOldOrMissing("breviarData_2024.json", max_age_seconds=86400):
@@ -206,9 +211,9 @@ Ez megvédi az alkalmazást attól, hogy hibás adatok kerüljenek az igenaptar.
    - Napok száma (minimum 300 elvárás)
    - Minden naphoz van-e ünnep
    - Ünnepekhez vannak-e olvasmányok
-5. **Batyuk teljesség-ellenőrzés**:
-   - Minden `igenaptar.json`-ban szereplő naphoz megvan-e a `batyuk/{date}.json` napi fájl (érvényes, nem üres JSON)
-   - Minden érintett évhez megvan-e a `batyuk/{year}.json`, `{year}_simple.json`, `{year}_index.json` is
+5. **Generált fájlok teljesség-ellenőrzése**:
+   - Minden `igenaptar.json`-ban szereplő naphoz megvan-e a `napi_batyuk/{date}.json` napi fájl (érvényes, nem üres JSON)
+   - Minden érintett évhez megvan-e a `static/{year}.json`, `{year}_simple.json`, `{year}_index.json` is
 
 ### ⚠️ Hibakezelés
 
@@ -229,8 +234,8 @@ automatikusan. Ezért a munkafolyamat:
 
 1. A `generate.py`-t **lokálisan, kézzel** futtatjuk (a zsolozsma-adat kézi
    letöltésével, lásd a README.md "Zsolozsma-adat biztosítása" szakaszát).
-2. A generált `batyuk/*.json` kimenetet **commitoljuk** a repóba - ez a
-   build-eredmény, nem a CI generálja.
+2. A generált `static/*.json` és `napi_batyuk/*.json` kimenetet
+   **commitoljuk** a repóba - ez a build-eredmény, nem a CI generálja.
 3. A CI (`validate-pr.yml` és `static.yml`) **csak validál**, nem generál:
 
 ```yaml
@@ -239,23 +244,33 @@ automatikusan. Ezért a munkafolyamat:
 - name: Install dependencies
   run: pip install jsonschema
 
-- name: Validate igenaptar.json and batyuk/
+- name: Validate igenaptar.json and generated files
   run: python validate_igenaptar.py
   continue-on-error: false        # Ha validáció fails, workflow leállítódik
 ```
 
+A `static.yml` deploy ezután egy extra lépéssel egyesíti a két mappát
+feltöltés előtt (a napi fájlok a `static/` mellé kerülnek, mert a
+GitHub Pages egy flat URL-térből szolgál ki mindent):
+
+```yaml
+- name: Merge napi_batyuk/ into static/ for deploy
+  run: cp napi_batyuk/*.json static/
+```
+
 **Ez azt jelenti:**
 - Ha az `igenaptar.json` nem valid, vagy hiányzik/üres/sérült egy
-  `batyuk/{date}.json` vagy `batyuk/{year}[._]*.json` fájl, az Actions fails
+  `napi_batyuk/{date}.json` vagy `static/{year}[._]*.json` fájl, az
+  Actions fails
 - **Hibás vagy hiányos adat nem fog publikálódni a GitHub Pages-en**
-- **Fontos korlátozás**: a CI csak a `batyuk/` *szerkezetét* ellenőrzi (van-e
-  elég fájl, érvényes-e, nem üres-e) - azt **nem**, hogy a tartalma
-  naprakész-e a `readings/` vagy a feldolgozó kód (`lib/*.py`) legutóbbi
-  módosításaihoz képest. **Ha egy PR olvasmányt vagy feldolgozólogikát
-  módosít, utána kézzel futtatni kell a `generate.py`-t, és a frissült
-  `batyuk/` fájlokat ugyanabba a PR-be (vagy legalábbis mielőbb utána)
-  commitolni** - a CI ezt nem ellenőrzi automatikusan, zölden átmehet
-  elavult `batyuk/` tartalommal is.
+- **Fontos korlátozás**: a CI csak a generált fájlok *szerkezetét*
+  ellenőrzi (van-e elég fájl, érvényes-e, nem üres-e) - azt **nem**, hogy
+  a tartalma naprakész-e a `readings/` vagy a feldolgozó kód (`lib/*.py`)
+  legutóbbi módosításaihoz képest. **Ha egy PR olvasmányt vagy
+  feldolgozólogikát módosít, utána kézzel futtatni kell a
+  `generate.py`-t, és a frissült fájlokat ugyanabba a PR-be (vagy
+  legalábbis mielőbb utána) commitolni** - a CI ezt nem ellenőrzi
+  automatikusan, zölden átmehet elavult tartalommal is.
 
 ### 🔍 Hibakeresés
 

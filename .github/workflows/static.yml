@@ -37,16 +37,18 @@ jobs:
              python-version: '3.10'
       - name: Install dependencies
         run: pip install jsonschema
-      - name: Validate igenaptar.json and batyuk/
+      - name: Validate igenaptar.json and generated files
         run: python validate_igenaptar.py
         continue-on-error: false
+      - name: Merge napi_batyuk/ into static/ for deploy
+        run: cp napi_batyuk/*.json static/
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v4
         with:
           # Upload entire directory
-          path: 'batyuk/'
+          path: 'static/'
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5

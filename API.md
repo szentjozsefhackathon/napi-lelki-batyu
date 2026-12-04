@@ -1,6 +1,6 @@
 # Napi Lelki Batyu - Adat API
 
-Ez a dokumentum azoknak szól, akik a generált `batyuk/*.json` fájlokat
+Ez a dokumentum azoknak szól, akik a generált JSON fájlokat
 más alkalmazásból, API-ként szeretnék felhasználni (liturgikus appok,
 egyházi oldalak, saját feldolgozás). Ha a projektet magad akarod
 futtatni/fejleszteni, lásd a főoldalt ([README.md](README.md)) és a
@@ -29,7 +29,7 @@ Javasolt felhasználás: KAPP, egyéb liturgikus applikációk, egyházi oldalak
 | `[ÉÉÉÉ]_index.json` | Indexek: nap/hét/szezon szerint, olvasmánykód szerint, ünnepnév szerint | Gyors kereséshez egy év adatai között |
 
 Egy adott `[ÉÉÉÉ]`-re mindig csak azokra az évekre van adat, amiket
-legutóbb generáltak (jelenleg lásd a repo `batyuk/` mappáját) - ha egy
+legutóbb generáltak (jelenleg lásd a repo `static/` mappáját) - ha egy
 általad keresett év hiányzik, az nem hiba a te oldaladon, hanem azt
 jelenti, hogy még nem generálták le.
 

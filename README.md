@@ -17,7 +17,7 @@ https://szentjozsefhackathon.github.io/napi-lelki-batyu/
 
 ## 📚 Az adatok API-ként
 
-A feldolgozás eredménye (a `batyuk/*.json` fájlok) ugyanazon a GitHub
+A feldolgozás eredménye (a generált JSON fájlok) ugyanazon a GitHub
 Pages-en publikusan, közvetlenül is elérhető - más liturgikus
 alkalmazások, egyházi oldalak is felhasználhatják:
 
@@ -66,48 +66,25 @@ cache-re, majd folytatja a generálást.
 python validate_igenaptar.py
 ```
 
-Ellenőrzi, hogy a generált `batyuk/` tartalom érvényes, teljes és
-megfelel a sémának. A `generate.py` kimenete a repóba commitolt
-build-eredmény - lásd a [DEVELOPMENT.md](DEVELOPMENT.md) "GitHub Actions
-Integráció" szakaszát arról, miért ezt kézzel, lokálisan kell futtatni.
+Ellenőrzi, hogy a generált tartalom (`static/igenaptar.json` és a
+hozzá tartozó fájlok) érvényes, teljes és megfelel a sémának. A
+`generate.py` kimenete a repóba commitolt build-eredmény - lásd a
+[DEVELOPMENT.md](DEVELOPMENT.md) "GitHub Actions Integráció" szakaszát
+arról, miért ezt kézzel, lokálisan kell futtatni.
 
 ### 4. Frontend tesztelése lokálisan (opcionális)
 
-A `batyuk/` mappa HTML/JS felülete `fetch()`-csel tölti be a JSON
-fájlokat (pl. `naptar.html` a `2026.json`-t). Ha a HTML-t közvetlenül
-fájlként (`file://`) nyitod meg böngészőben, ez **nem fog működni** - a
-böngésző CORS-szabálya nem engedi, hogy egy lokális fájl egy másik
-lokális fájlt `fetch()`-csel lekérjen.
-
-**Egyszerű megoldás: indíts egy lokális webszervert** a `batyuk/`
-mappából, és onnan nyisd meg:
+A `generate.py` az évi összesítőket és az `igenaptar.json`-t a
+`static/` mappába írja, a frontend HTML/CSS mellé - így egy sima
+lokális webszerver elég (a `static/` mappán kívül eső `napi_batyuk/`-ot
+nem szolgálja ki, így a konkrét napi nézet, `?date=...`, lokálisan nem
+fog adatot találni - élesben ez nem probléma, ott a deploy bemásolja):
 
 ```bash
-cd batyuk
+cd static
 python -m http.server 8000
 ```
 majd: http://localhost:8000/naptar.html
-
-**Ha nem akarsz szervert indítani**, alternatívaként egy ideiglenes,
-kikapcsolt-biztonságú, különálló Chrome-profillal is megnézheted a
-`file://`-ról megnyitott HTML-t:
-
-- **macOS:**
-  ```bash
-  open -na "Google Chrome" --args --disable-web-security --user-data-dir="/tmp/chrome-cors-test"
-  ```
-- **Windows** (cmd/PowerShell):
-  ```powershell
-  "C:\Program Files\Google\Chrome\Application\chrome.exe" --disable-web-security --user-data-dir="C:\temp\chrome-cors-test"
-  ```
-- **Linux:**
-  ```bash
-  google-chrome --disable-web-security --user-data-dir="/tmp/chrome-cors-test"
-  ```
-
-⚠️ Ez a böngésző-instance minden oldalon kikapcsolja a biztonsági
-korlátozásokat - csak ebben a tesztben használd, utána zárd be, és ne
-jelentkezz be benne semmilyen fiókba.
 
 ### Részletesebben
 

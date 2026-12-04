@@ -1,20 +1,20 @@
 #!/usr/bin/env python3
 """
-validate_igenaptar.py - Az igenaptar.json és a batyuk/ fájlok validálása.
+validate_igenaptar.py - Az igenaptar.json és a generált fájlok validálása.
 
 Ez a script ellenőrzi, hogy az igenaptar.json fájl:
 1. Megvan-e (létezik-e az fájl)
 2. Érvényes JSON-e (helyes szintaxis)
 3. Megfelel-e az igenaptar-schema.json sémának
-4. Minden benne szereplő naphoz megvan-e a batyuk/{date}.json napi fájl
-5. Minden érintett évhez megvan-e a batyuk/{year}.json, {year}_simple.json,
+4. Minden benne szereplő naphoz megvan-e a napi_batyuk/{date}.json napi fájl
+5. Minden érintett évhez megvan-e a static/{year}.json, {year}_simple.json,
    {year}_index.json
 
 Ezt a CI (validate-pr.yml, static.yml) a generate.py helyett futtatja: a
-batyuk/ tartalma kézzel, lokálisan generált és commitolt build-eredmény,
-a CI csak a szerkezetét (van-e elég fájl, érvényes-e, nem üres-e) nézi -
-azt NEM, hogy naprakész-e a readings/ vagy a feldolgozó kód legutóbbi
-módosításaihoz képest.
+static/ és napi_batyuk/ generált tartalma kézzel, lokálisan generált és
+commitolt build-eredmény, a CI csak a szerkezetét (van-e elég fájl,
+érvényes-e, nem üres-e) nézi - azt NEM, hogy naprakész-e a readings/
+vagy a feldolgozó kód legutóbbi módosításaihoz képest.
 
 Típushibák vagy sémavégrehajtási hibák esetén a script exit code 1-gyel kilép.
 
@@ -24,8 +24,9 @@ Használat:
     python validate_igenaptar.py --igenaptar custom-igenaptar.json
 
 Opciók:
-    --igenaptar FILE : Az ellenőrizendő JSON fájl (alapértelmezés: batyuk/igenaptar.json)
-    --schema FILE    : A JSON schema fájl (alapértelmezés: igenaptar-schema.json)
+    --igenaptar FILE   : Az ellenőrizendő JSON fájl (alapértelmezés: static/igenaptar.json)
+    --schema FILE      : A JSON schema fájl (alapértelmezés: igenaptar-schema.json)
+    --napi-batyuk DIR  : A napi fájlok mappája (alapértelmezés: napi_batyuk)
 """
 
 import json
@@ -63,19 +64,20 @@ def _check_json_file(path: Path) -> Tuple[bool, str]:
     return True, ''
 
 
-def validate_igenaptar(igenaptar_path: str, schema_path: str) -> bool:
+def validate_igenaptar(igenaptar_path: str, schema_path: str, napi_batyuk_dir: str) -> bool:
     """
     Az igenaptar.json fájl teljes validálása.
-    
+
     Elvégzi a következő ellenőrzéseket:
     1. A fájl léte
     2. Érvényes JSON-e
     3. Megfelel-e az adott JSON schema-nak
-    
+
     Args:
         igenaptar_path (str): Az igenaptar.json fájl elérési útja
         schema_path (str): Az igenaptar-schema.json fájl elérési útja
-    
+        napi_batyuk_dir (str): A napi {date}.json fájlok mappája
+
     Returns:
         bool: True, ha a validálás sikeres, False egyébként
     """
@@ -206,11 +208,12 @@ def validate_igenaptar(igenaptar_path: str, schema_path: str) -> bool:
         print(f"   ⚠ FIGYELMEZTETÉS: {celebrations_without_readings} ünnepnek nincs olvasmánya")
         warning_count += 1
 
-    # 6. Batyuk fájlok teljesség-ellenőrzése: minden naphoz megvan-e a napi
-    # fájl, és minden érintett évhez megvan-e a {year}.json / _simple / _index
-    print(f"\n6. Batyuk fájlok teljesség-ellenőrzése")
+    # 6. Generált fájlok teljesség-ellenőrzése: minden naphoz megvan-e a
+    # napi fájl, és minden érintett évhez megvan-e a {year}.json / _simple / _index
+    print(f"\n6. Generált fájlok teljesség-ellenőrzése")
 
-    batyuk_dir = Path(igenaptar_path).parent
+    year_files_dir = Path(igenaptar_path).parent
+    napi_batyuk_path = Path(napi_batyuk_dir)
 
     missing_daily = []
     invalid_daily = []
@@ -218,17 +221,17 @@ def validate_igenaptar(igenaptar_path: str, schema_path: str) -> bool:
 
     for date_str in igenaptar_data:
         years_seen.add(date_str[:4])
-        ok, reason = _check_json_file(batyuk_dir / f"{date_str}.json")
+        ok, reason = _check_json_file(napi_batyuk_path / f"{date_str}.json")
         if reason == 'missing':
             missing_daily.append(date_str)
         elif reason == 'invalid':
             invalid_daily.append(date_str)
 
     if missing_daily:
-        print(f"   ✗ HIBA: {len(missing_daily)} napi fájl hiányzik (pl. {missing_daily[0]}.json)")
+        print(f"   ✗ HIBA: {len(missing_daily)} napi fájl hiányzik a {napi_batyuk_dir}/ mappából (pl. {missing_daily[0]}.json)")
         error_count += 1
     else:
-        print(f"   ✓ Minden naphoz megvan a napi fájl ({len(igenaptar_data)} db)")
+        print(f"   ✓ Minden naphoz megvan a napi fájl a {napi_batyuk_dir}/ mappában ({len(igenaptar_data)} db)")
 
     if invalid_daily:
         print(f"   ✗ HIBA: {len(invalid_daily)} napi fájl üres vagy hibás JSON (pl. {invalid_daily[0]}.json)")
@@ -239,7 +242,7 @@ def validate_igenaptar(igenaptar_path: str, schema_path: str) -> bool:
 
     for year in sorted(years_seen):
         for suffix in ["", "_simple", "_index"]:
-            year_path = batyuk_dir / f"{year}{suffix}.json"
+            year_path = year_files_dir / f"{year}{suffix}.json"
             ok, reason = _check_json_file(year_path)
             if reason == 'missing':
                 missing_year_files.append(year_path.name)
@@ -281,19 +284,25 @@ def main():
     )
     parser.add_argument(
         '--igenaptar',
-        default='batyuk/igenaptar.json',
-        help='Az igenaptar.json fájl elérési útja (alapértelmezés: batyuk/igenaptar.json)'
+        default='static/igenaptar.json',
+        help='Az igenaptar.json fájl elérési útja (alapértelmezés: static/igenaptar.json)'
     )
     parser.add_argument(
         '--schema',
         default='igenaptar-schema.json',
         help='Az igenaptar-schema.json fájl elérési útja (alapértelmezés: igenaptar-schema.json)'
     )
-    
+    parser.add_argument(
+        '--napi-batyuk',
+        default='napi_batyuk',
+        dest='napi_batyuk',
+        help='A napi {date}.json fájlok mappája (alapértelmezés: napi_batyuk)'
+    )
+
     args = parser.parse_args()
-    
+
     # Validálás futtatása
-    success = validate_igenaptar(args.igenaptar, args.schema)
+    success = validate_igenaptar(args.igenaptar, args.schema, args.napi_batyuk)
     
     # Exit code beállítása
     sys.exit(0 if success else 1)

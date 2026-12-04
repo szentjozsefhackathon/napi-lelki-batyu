@@ -9,12 +9,16 @@ A feldolgozás lépései:
    elavult, a program a feldolgozás elindítása előtt leáll, és megadja,
    mit kell kézzel letölteni (a breviar.sk Cloudflare-védelme miatt nem
    tölthető le automatikusan)
-1. A batyuk/ mappa korábbi JSON kimenetének törlése, hogy a régebbi
-   futások/évek elavult fájljai ne halmozódjanak fel évről évre
+1. A static/ és napi_batyuk/ mappa korábbi JSON kimenetének törlése,
+   hogy a régebbi futások/évek elavult fájljai ne halmozódjanak fel
+   évről évre (a static/ alatti kézzel karbantartott frontend-fájlokat
+   nem érinti)
 2. Zsolozsma naptárának betöltése (breviarData_yyyy.json)
 3. Readings mappában tárolt olvasmányok betöltése
 4. Minden nap feldolgozása: ünnepek transzformálása, olvasmányok keresése
-5. JSON fájlok generálása a batyuk/ mappába
+5. JSON fájlok generálása: napi fájlok a napi_batyuk/ mappába (a bulk,
+   nem kerül a deploy-ba közvetlenül), évi összesítők és az
+   igenaptar.json a static/ mappába (a frontenddel együtt)
 6. Indexek építése a gyors kereséshez
 
 Használat:
@@ -43,22 +47,27 @@ from lib import (
 
 def cleanOldBatyukJsonFiles() -> None:
     """
-    A batyuk/ mappa korábbi JSON kimenetének törlése.
+    A static/ és a napi_batyuk/ mappa korábbi generált JSON kimenetének
+    törlése.
 
     A generálás mindig a teljes, aktuálisan kért évkört írja újra - ha a
     régi fájlokat nem törölnénk előtte, a korábbi évek/futások már nem
     releváns napi és évi fájljai (pl. egy olyan év, ami kiesett a
-    --previous-years/--do-next-year ablakból) örökre a batyuk/ mappában
-    maradnának, és évről évre halmozódnának. A batyuk/ alatti nem-JSON
-    fájlokat (html, css, zip, readme.md - kézzel karbantartott frontend
-    eszközök) nem érinti.
+    --previous-years/--do-next-year ablakból) örökre ott maradnának, és
+    évről évre halmozódnának. A static/*.json glob csak a generált
+    összesítőket/igenaptar.json-t érinti - a kézzel karbantartott
+    frontend-fájlokat (html, css, zip, readme.md) nem, azok nem .json
+    kiterjesztésűek.
     """
-    old_files = glob.glob("batyuk/*.json")
+    # A napi_batyuk/ mappa friss checkoutnál még nem létezik
+    os.makedirs("napi_batyuk", exist_ok=True)
+
+    old_files = glob.glob("static/*.json") + glob.glob("napi_batyuk/*.json")
 
     if not old_files:
         return
 
-    print(f"Régi batyuk/*.json fájlok törlése ({len(old_files)} db)...", end='')
+    print(f"Régi generált JSON fájlok törlése ({len(old_files)} db)...", end='')
     sys.stdout.flush()
 
     for path in old_files:
@@ -184,10 +193,11 @@ def generateLelkiBatyuk(year: int) -> dict:
 
             print("  OK                                  ", end="\r", flush=True)
 
-        # E. Napi fájl mentése
+        # E. Napi fájl mentése (a napi_batyuk/ mappába, elkülönítve a
+        # static/ "nagy" évi összesítőitől)
         file_handler.writeDataFormattedJSONfile(
             lelki_batyu,
-            f"batyuk/{date_iso}.json",
+            f"napi_batyuk/{date_iso}.json",
             ensure_ascii=False
         )
 
@@ -201,11 +211,11 @@ def generateLelkiBatyuk(year: int) -> dict:
             lelki_batyu
         )
 
-    # 5. Összefoglaló JSON-ök mentése
+    # 5. Összefoglaló JSON-ök mentése (a static/ mappába, a frontend mellé)
     # A. Egyszerű verzió (napi adat, celebrationok, de nincs parts feldolgozás)
     file_handler.writeDataFormattedJSONfile(
         lelki_batyuk,
-        f"batyuk/{year}_simple.json",
+        f"static/{year}_simple.json",
         ensure_ascii=False
     )
 
@@ -217,7 +227,7 @@ def generateLelkiBatyuk(year: int) -> dict:
     }
     file_handler.writeDataFormattedJSONfile(
         index,
-        f"batyuk/{year}_index.json",
+        f"static/{year}_index.json",
         ensure_ascii=False
     )
 
@@ -249,7 +259,7 @@ def generateLelkiBatyuk(year: int) -> dict:
     # C. Komplex verzió mentése
     file_handler.writeDataFormattedJSONfile(
         lelki_batyuk_complex,
-        f"batyuk/{year}.json",
+        f"static/{year}.json",
         ensure_ascii=False
     )
 
@@ -311,7 +321,7 @@ def main():
     # kézzel letölteni
     data_loader.ensureBreviarDataReady(years)
 
-    # 1. Régi batyuk/*.json kimenet törlése, hogy a korábbi évek/futások
+    # 1. Régi generált JSON kimenet törlése, hogy a korábbi évek/futások
     # elavult fájljai ne maradjanak ott örökre
     cleanOldBatyukJsonFiles()
 
@@ -334,7 +344,7 @@ def main():
     # Szűrt verzió mentése (a felület használja)
     file_handler.writeDataFormattedJSONfile(
         filtered_lelki_batyuk,
-        "batyuk/igenaptar.json",
+        "static/igenaptar.json",
         ensure_ascii=False
     )
 
