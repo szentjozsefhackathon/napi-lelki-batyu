@@ -1,0 +1,202 @@
+# Napi Lelki Batyu - Adat API
+
+Ez a dokumentum azoknak szól, akik a generált `batyuk/*.json` fájlokat
+más alkalmazásból, API-ként szeretnék felhasználni (liturgikus appok,
+egyházi oldalak, saját feldolgozás). Ha a projektet magad akarod
+futtatni/fejleszteni, lásd a főoldalt ([README.md](README.md)) és a
+[DEVELOPMENT.md](DEVELOPMENT.md)-t.
+
+## Elérés
+
+A fájlok publikusan, közvetlenül elérhetők a GitHub Pages-en:
+
+```
+https://szentjozsefhackathon.github.io/napi-lelki-batyu/[ÉÉÉÉ].json
+https://szentjozsefhackathon.github.io/napi-lelki-batyu/[ÉÉÉÉ]-HH-NN.json
+https://szentjozsefhackathon.github.io/napi-lelki-batyu/igenaptar.json
+```
+
+Javasolt felhasználás: KAPP, egyéb liturgikus applikációk, egyházi oldalak.
+
+## Fájlok
+
+| Fájl | Tartalom | Javasolt felhasználás |
+|------|----------|------------------------|
+| `igenaptar.json` | Szűrt verzió: csak a releváns napok (30 nap múlt + 365 nap jövő, a legutóbbi generálás napjától) | Ez a belépési pont a legtöbb felhasználáshoz (ma + köré) |
+| `[ÉÉÉÉ]-HH-NN.json` | Egy adott nap minden ünnepe, teljes adattal | Egy konkrét nap lekérése |
+| `[ÉÉÉÉ].json` | Teljes naptári év, a `parts`/`parts2` mezők típusjelzésekkel (ld. lent) | Ha egy teljes évet akarsz letölteni és magad feldolgozni |
+| `[ÉÉÉÉ]_simple.json` | Teljes naptári év, egyszerűbb szerkezetben (nincs típusjelzés a parts-on) | Archívum, egyszerűbb feldolgozáshoz |
+| `[ÉÉÉÉ]_index.json` | Indexek: nap/hét/szezon szerint, olvasmánykód szerint, ünnepnév szerint | Gyors kereséshez egy év adatai között |
+
+Egy adott `[ÉÉÉÉ]`-re mindig csak azokra az évekre van adat, amiket
+legutóbb generáltak (jelenleg lásd a repo `batyuk/` mappáját) - ha egy
+általad keresett év hiányzik, az nem hiba a te oldaladon, hanem azt
+jelenti, hogy még nem generálták le.
+
+## Kimeneti fájlformátum
+
+### Legfelső szint - egyéves/napi adat
+
+```json
+{
+  "2024-01-01": { "date": {...}, "celebration": [...] },
+  "2024-01-02": { "date": {...}, "celebration": [...] },
+  ...
+}
+```
+
+Egy napi fájl (`2024-01-15.json`) ugyanezt a struktúrát adja, csak egy
+kulccsal.
+
+### 📅 Date Object (naptári adatok)
+
+Minden naphoz tartozó, liturgiától független alapinformációk:
+
+```json
+{
+  "ISO": "2024-01-15",          // ISO dátum (éééé-hh-nn)
+  "dayOfYear": "15",             // Az év hányadik napja (január 1 = 1)
+  "dayofWeek": "1",              // A hét napja (vasárnap=0, hétfő=1, ... szombat=6)
+  "dayofWeekText": "hétfő"       // Nap neve betűvel
+}
+```
+
+### ⛪ Celebration Object (ünnep/liturgia)
+
+Az adott nap liturgikus információi és olvasmányai:
+
+```json
+{
+  "dateISO": "2024-01-15",                      // Naptári dátum
+  "yearLetter": "A",                            // Liturgikus év betűje (A, B, C)
+  "yearParity": "II",                           // Év paritása (I vagy II köznapokhoz)
+  "week": "2",                                  // Heti sorszám az adott időszakban
+  "dayofWeek": 1,                               // A hét napja (szám)
+  "weekOfPsalter": "2",                         // A zsolozsmában használt zsoltáros hét (1-4)
+
+  "season": "5",                                // Liturgikus időszak azonosítója (ld. lent)
+  "seasonText": "évközi idő",                   // Időszak megnevezése
+  "typeLocal": null,                            // Helyi liturgikus megjegyzés (ha van)
+  "level": "13",                                // Az ünnep rangja (ld. lent)
+  "required": "1",                              // Kötelezőség (0 vagy 1)
+
+  "name": "évközi idő 2. hét, hétfő",           // Az ünnep/köznap megnevezése
+  "title": "évközi idő 2. hét, hétfő",          // A kijelzendő cím (name + rang info)
+  "celebrationType": "köznap",                  // Az ünnep típusa (köznap, főünnep, ünnep, emléknap, stb.)
+
+  "readingsBreviarId": "1A1",                   // Az XML-ből jövő olvasmánykód (belső)
+  "readingsId": "ADV011Hetfo",                  // A readers/...json-ekben keresett kód
+  "ferialReadingsId": "01-01",                  // Az opcionális köznapok olvasmányainak kódja
+
+  "volumeOfBreviary": "III",                    // A 4 kötetes zsolozsma hanyadik kötete (I, II, III, IV)
+  "colorId": "3",                               // Liturgikus szín azonosítója (ld. lent)
+  "colorText": "zöld",                          // Liturgikus szín megnevezése
+  "comunia": null,                              // Közös részek hivatkozása (null vagy lista)
+
+  "celebrationKey": 0,                          // Ha több ünnep van egy napon, a sorszáma
+  "dayOfPenance": 0,                            // Bűnbánati nap szintje (0=nem, 1=péntek, 2=nagyböjti, 3=nagypéntek/hamvazószerda)
+
+  "parts": [...],                               // Az ünnep olvasmányai (lent)
+  "parts2": [...],                              // Opcionális: alternatív olvasmányok (opcionális emléknapokon)
+  "parts2cause": "(Vagy) saját olvasmányok",   // A parts2 magyarázata
+
+  "teaser": "...",                              // Az ünnep rövid bemutatása (opcionális)
+  "commentary": {...},                          // Az ünnepre vonatkozó kommentár (opcionális)
+  "image": "..."                                // Az ünnep képe (opcionális)
+}
+```
+
+### 📖 Parts Array (olvasmányok)
+
+Az ünnephez tartozó olvasmányrészek (evangélium, szentlecke, zsoltár, stb.):
+
+```json
+[
+  {
+    "type": "object",                          // Típus: "object" vagy "array"
+    "short_title": "evangélium",               // Rész típusa: evangélium, olvasmány, szentlecke, zsoltár, passió
+    "title": "EVANGÉLIUM Máté 1:1-17",        // Rész címe
+    "ref": "Mt 1:1-17",                       // Bibliográfiai referencia
+    "teaser": "Jézus Krisztus nemzetségtáblázata...",  // Rövid kivonat az elején
+    "text": "Abraham nemzetsége: Abraham atya volt Izsák atyja...",  // A teljes szöveg
+    "ending": "Ezek az evangélium igéi."      // A záró formula (automatikus olvasmánynál, szentleckénél, evangéliumnál)
+  },
+
+  // Zsoltár: verses szerkezet és opcionális tone
+  {
+    "type": "object",
+    "short_title": "zsoltár",
+    "title": "ZSOLTÁR",
+    "ref": "Zs 23",
+    "verses": [                                // Verses szerkezet (text helyett)
+        "Az <u>Ú</u>r az én pásztorom *<br>Nincs semmib<u>e</u>n hiányom",
+        "Zöld rétekre vezet engem...",
+    ],
+    "answer": "Dicsőség legyen az Atyának...",    // Antifóna/feleletes rész
+    "tone": "8 G",                  // Opcionális: a zsoltár tónusa
+    "ending": null                             // Zsoltárnál nincs automatikus ending
+  },
+
+  // Ha egy rész több verzióban van (I. és II. év):
+  {
+    "type": "array",                          // Array típus
+    "content": [
+      {
+        "type": "object",
+        "short_title": "olvasmány",
+        "title": "1. OLVASMÁNY – I. ÉVBEN",
+        "ref": "1Kor 2:1-5",
+        "text": "...",
+        "ending": "Ez az Isten igéje.",        // Automatikus olvasmánynál
+        "cause": "I. évben"                   // Az oka, hogy miért van ez a lehetőség. Például rövidebb forma.
+      },
+      {
+        "type": "object",
+        "short_title": "szent lecke",
+        "title": "SZENTLECKE – II. ÉVBEN",
+        "ref": "2Kor 1:3-7",
+        "text": "...",
+        "ending": "Ez az Isten igéje.",  // Automatikus olvasmánynál, szentleckénél, evangéliumnál
+        "cause": "II. évben"
+      }
+    ]
+  }
+]
+```
+
+**Megjegyzések:**
+- **Olvasmány, szentlecke, evangélium**: az `ending` mező automatikusan hozzáadódik.
+- **Zsoltár**: a `verses` array helyett használható a `text` mező, valamint van `answer` (antifóna) és opcionális `tone` mező.
+
+## Liturgikus szezonok (`season`)
+
+| ID | Megnevezés | Kötet |
+|----|------------|-------|
+| 0-1 | Advent I-II | I |
+| 2-4 | Karácsony, Karácsony nyolcada, Karácsony II | I |
+| 5 | Évközi idő | III |
+| 6 | Nagyböjti idő | II |
+| 7-9 | Húsvét előtti napok, Húsvét nyolcada | II |
+| 10-11 | Húsvéti idő I-II | II |
+
+## Ünnepek rangja (`level`)
+
+| Level | Típus | Olvasmányok |
+|-------|-------|------------|
+| 1-4 | Főünnep | Saját |
+| 5-8 | Ünnep | Saját |
+| 9 | Emléknap | Saját |
+| 10-12 | Kötelező emléknap | Köznapok + saját (választható) |
+| 13 | Köznap | Szezonhoz kötött köznapok |
+
+## Liturgikus szín (`colorId`)
+
+| ID | Szín |
+|----|------|
+| 1 | Piros (mártírok, adventus) |
+| 2 | Fehér (ünnepek, karácsony) |
+| 3 | Zöld (évközi idő) |
+| 4 | Lila (nagyböjt, advent) |
+| 5 | Rózsaszín (Advent 3. vasárnap, nagyböjt 4. vasárnap) |
+| 6 | Fekete (halottak napja) |
+| 9 | Rózsaszín\|Lila (választható) |
