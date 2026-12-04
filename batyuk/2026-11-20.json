@@ -1,0 +1,166 @@
+{
+    "date": {
+        "ISO": "2026-11-20",
+        "dayOfYear": "324",
+        "dayofWeek": "5",
+        "dayofWeekText": "péntek"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-11-20",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "33",
+            "dayofWeek": 5,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "13",
+            "required": "1",
+            "name": "évközi idő 33. hét, péntek",
+            "readingsBreviarId": "33C5",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "köznap",
+            "title": "évközi idő 33. hét, péntek (köznap)",
+            "colorId": "3",
+            "colorText": "zöld",
+            "comunia": null,
+            "celebrationKey": 0,
+            "readingsId": "EVK335Pentek",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Jel 10,8-11",
+                    "teaser": "Jelképes látomásában Jánosnak le kell nyelnie a könyvet, vagyis teljesen meg kell értenie Isten határozatait, hogy közölhesse embertársaival. ",
+                    "title": "SZENTLECKE a Jelenések könyvéből",
+                    "text": "Én, János, égi hangot hallottam, amely így szólt hozzám:<br>\n„Menj, vedd át a kibontott könyvtekercset az angyal kezéből, aki a tenger és a föld felett áll!” Odamentem az angyalhoz, és kértem, hogy adja át a könyvtekercset. Ő hozzám fordult: „Fogd a könyvtekercset, és nyeld le! Gyomrodban ugyan keserű lesz, de a szádban olyan édes, mint a méz.”<br>\nÁtvettem a könyvtekercset az angyal kezéből, és lenyeltem. Számban édes volt, mint a méz: amikor azonban lenyeltem, a gyomrom keserű lett tőle.<br>\nAztán ezt az utasítást kaptam: „Ismét jövendölnöd kell a nemzetekről, a különböző nyelvet beszélő népekről és királyokról.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,14.24.72.103.111.131",
+                    "teaser": "Válasz: <b>Mily édes ínyemnek * a te szavad, Uram!</b> 103a. vers.",
+                    "text": "Válasz: <b>Mily édes ínyemnek * a te szavad, Uram!</b> 103a. vers.<br>\nElőénekes: Bizonyságaid útján boldogabb vagyok, * mint akármilyen gazdagságban.<br>\nCsak bizonyságaidban gyönyörködöm, * és igaz igéd lesz tanácsadóm.<br>\nHívek: Mily édes ínyemnek * a te szavad, Uram!<br>\nE: Istenem, drágább nekem ajkad törvénye, * sok ezer aranynál, ezüstnél.<br>\nMily édes ínyemnek mindegyik szavad, * számnak édesebb a méznél.<br>\nH: Mily édes ínyemnek * a te szavad, Uram!<br>\nE: Nekem igéd lesz örökrészem mindenkor, * ez tölti el szívemet örömmel.<br>\nReménykedve nyitom fel ajkam, * parancsaid után epedek.<br>\nH: Mily édes ínyemnek * a te szavad, Uram!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † „Juhaim hallgatnak szavamra; * ismerem őket, és ők a nyomomban járnak.” Jn 10,27 – 1 D<sup><small>2</small></sup>. tónus.",
+                    "text": "Jézus mondja: † „Juhaim hallgatnak szavamra; * ismerem őket, és ők a nyomomban járnak.” Jn 10,27 – 1 D<sup><small>2</small></sup>. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 19,45-48",
+                    "teaser": "A templom az imádság háza. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Amikor Jézus Jeruzsálemben tartózkodott, bement a templomba, és kiűzte onnan a kereskedőket. Ezt mondta nekik: „Írva van: »Az én házam az imádság háza. Ti pedig rablóbarlanggá tettétek.«”<br>\nOtt tanított azután mindennap a templomban. A főpapok, az írástudók és a nép vezetői az életére törtek. De nem tudták eldönteni, hogy mit tegyenek vele, mert az egész nép odaadó figyelemmel hallgatta (tanítását).",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2026-11-20",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "33",
+            "dayofWeek": 5,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": "Kassai Főegyházmegye",
+            "level": "11",
+            "required": "1",
+            "name": "Boldog Kolesar Anna szűz és vértanú",
+            "readingsBreviarId": "20.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Boldog Kolesar Anna szűz és vértanú (emléknap)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "vértanú nő",
+                    "@Id": "15"
+                },
+                {
+                    "#text": "szüzek",
+                    "@Id": "11"
+                }
+            ],
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK335Pentek",
+            "readingsId": "11-20",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Jel 10,8-11",
+                    "teaser": "Jelképes látomásában Jánosnak le kell nyelnie a könyvet, vagyis teljesen meg kell értenie Isten határozatait, hogy közölhesse embertársaival. ",
+                    "title": "SZENTLECKE a Jelenések könyvéből",
+                    "text": "Én, János, égi hangot hallottam, amely így szólt hozzám:<br>\n„Menj, vedd át a kibontott könyvtekercset az angyal kezéből, aki a tenger és a föld felett áll!” Odamentem az angyalhoz, és kértem, hogy adja át a könyvtekercset. Ő hozzám fordult: „Fogd a könyvtekercset, és nyeld le! Gyomrodban ugyan keserű lesz, de a szádban olyan édes, mint a méz.”<br>\nÁtvettem a könyvtekercset az angyal kezéből, és lenyeltem. Számban édes volt, mint a méz: amikor azonban lenyeltem, a gyomrom keserű lett tőle.<br>\nAztán ezt az utasítást kaptam: „Ismét jövendölnöd kell a nemzetekről, a különböző nyelvet beszélő népekről és királyokról.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,14.24.72.103.111.131",
+                    "teaser": "Válasz: <b>Mily édes ínyemnek * a te szavad, Uram!</b> 103a. vers.",
+                    "text": "Válasz: <b>Mily édes ínyemnek * a te szavad, Uram!</b> 103a. vers.<br>\nElőénekes: Bizonyságaid útján boldogabb vagyok, * mint akármilyen gazdagságban.<br>\nCsak bizonyságaidban gyönyörködöm, * és igaz igéd lesz tanácsadóm.<br>\nHívek: Mily édes ínyemnek * a te szavad, Uram!<br>\nE: Istenem, drágább nekem ajkad törvénye, * sok ezer aranynál, ezüstnél.<br>\nMily édes ínyemnek mindegyik szavad, * számnak édesebb a méznél.<br>\nH: Mily édes ínyemnek * a te szavad, Uram!<br>\nE: Nekem igéd lesz örökrészem mindenkor, * ez tölti el szívemet örömmel.<br>\nReménykedve nyitom fel ajkam, * parancsaid után epedek.<br>\nH: Mily édes ínyemnek * a te szavad, Uram!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † „Juhaim hallgatnak szavamra; * ismerem őket, és ők a nyomomban járnak.” Jn 10,27 – 1 D<sup><small>2</small></sup>. tónus.",
+                    "text": "Jézus mondja: † „Juhaim hallgatnak szavamra; * ismerem őket, és ők a nyomomban járnak.” Jn 10,27 – 1 D<sup><small>2</small></sup>. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 19,45-48",
+                    "teaser": "A templom az imádság háza. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Amikor Jézus Jeruzsálemben tartózkodott, bement a templomba, és kiűzte onnan a kereskedőket. Ezt mondta nekik: „Írva van: »Az én házam az imádság háza. Ti pedig rablóbarlanggá tettétek.«”<br>\nOtt tanított azután mindennap a templomban. A főpapok, az írástudók és a nép vezetői az életére törtek. De nem tudták eldönteni, hogy mit tegyenek vele, mert az egész nép odaadó figyelemmel hallgatta (tanítását).",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2026-11-20",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "33",
+            "dayofWeek": 5,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": "A székesegyházban; főünnep",
+            "level": "8",
+            "required": "1",
+            "name": "Nyitra: A székesegyház felszentelése",
+            "readingsBreviarId": "20.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "ünnep",
+            "title": "Nyitra: A székesegyház felszentelése (ünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "templomszentelés",
+                    "@Id": "23"
+                }
+            ],
+            "celebrationKey": 2,
+            "readingsId": "11-20",
+            "parts": [],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "(Hitvallás a székesegyházban van, azon kívül nincs)"
+        }
+    ]
+}

@@ -1,0 +1,66 @@
+{
+    "date": {
+        "ISO": "2027-04-20",
+        "dayOfYear": "110",
+        "dayofWeek": "2",
+        "dayofWeekText": "kedd"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-04-20",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "4",
+            "dayofWeek": 2,
+            "weekOfPsalter": "4",
+            "season": "10",
+            "seasonText": "húsvéti idő",
+            "typeLocal": null,
+            "level": "13",
+            "required": "1",
+            "name": "húsvéti idő 4. hét, kedd",
+            "readingsBreviarId": "4V2",
+            "volumeOfBreviary": "II",
+            "celebrationType": "köznap",
+            "title": "húsvéti idő 4. hét, kedd (köznap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": null,
+            "celebrationKey": 0,
+            "readingsId": "HUS042Kedd",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "ApCsel 11,19-26",
+                    "teaser": "Jézus tanítványait először Antióchiában nevezték keresztényeknek. ",
+                    "title": "SZENTLECKE az Apostolok Cselekedeteiből",
+                    "text": "Azok a hívek, akik az István diakónus miatt kitört üldözés elől szétszéledtek, eljutottak egész Föníciáig, Ciprusig és Antióchiáig, az evangéliumot azonban csak a zsidóknak hirdették.<br>\nAkadt azonban köztük néhány ciprusi és cirenei férfi is, akik Antióchiába érve a görögökkel is szóba álltak, és hirdették nekik az Úr Jézusról szóló evangéliumot. Velük volt az Úr segítsége, úgyhogy sokan megtértek, és az Úr hívei lettek.<br>\nEnnek a híre eljutott a jeruzsálemi egyházba is. Ezért elküldték Barnabást Antióchiába. Amikor megérkezett, örvendezve látta az Úr kegyelmét, mindenkit buzdított, hogy őszinte szívvel ragaszkodjék az Úrhoz, mivel derék ember volt, telve Szentlélekkel és hittel. Így aztán nagyon sokan csatlakoztak az Úrhoz.<br>\nBarnabás erre elutazott Tarzusba, hogy fölkeresse Sault. Amikor megtalálta, magával vitte őt Antióchiába. Egy álló esztendőn keresztül részt vettek az összejöveteleken, és nagyon sok embert tanítottak. A tanítványokat először Antióchiában nevezték el krisztusiaknak, azaz keresztényeknek.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 86,1-3.4-5.6-7",
+                    "teaser": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot.</b> (Mk 16,15 - 2. tónus)<br> ",
+                    "text": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot.</b> (Mk 16,15 - 2. tónus)<br> \nVagy:<b> Alleluja.</b> 2. szám.<br>\nElőénekes: Isten a szent hegyekre alapította városát, † mert az Úr szereti Sion kapuit, * jobban, mint Jákob hajlékait. <br>\nDicső dolgokat mondanak rólad, * Isten városa.<br>\nHívek: Menjetek el az egész világra, * és hirdessétek az evangéliumot. <br>\nVagy: Alleluja.<br>\nE: Tisztelőim között említem majd Egyiptomot és Babilont, * itt születtek mindnyájan, a filiszteusok, a tírusziak és a néger népek. <br>\nAzt mondják majd Sionról: † benne született ez is, meg az is, * és a Fölséges maga tette őt erőssé.<br>\nH: Menjetek el az egész világra, * és hirdessétek az evangéliumot. <br>\nVagy: Alleluja.<br>\nE: Az Úr számba veszi a népeket, * ezek mind itt születtek. <br>\nA körtáncot lejtők mind azt dalolják: * „Minden forrásom belőled fakad!”<br>\nH: Menjetek el az egész világra, * és hirdessétek az evangéliumot. <br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † „Juhaim hallgatnak szavamra, * ismerem őket, és ők a nyomomban járnak,” Jn 10,27 – 1 D<sup><small>2</small></sup>. tónus.",
+                    "text": "Jézus mondja: † „Juhaim hallgatnak szavamra, * ismerem őket, és ők a nyomomban járnak,” Jn 10,27 – 1 D<sup><small>2</small></sup>. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 10,22-30",
+                    "teaser": "Részlet Jézus jeruzsálemi beszédéből: „Én és az Atya egy vagyunk.”",
+                    "title": "† EVANGÉLIUM Szent János Könyvéből",
+                    "text": "Abban az időben a templomszentelés ünnepét ülték Jeruzsálemben. Tél volt. Jézus éppen a templomban járt, Salamon oszlopcsarnokában. A zsidók körülvették őt, és megkérdezték: „Meddig tartasz még bizonytalanságban minket? Ha te vagy a Messiás, mondd meg nekünk nyíltan!”<br>\nJézus így felelt: „Mondtam már nektek, de nem hiszitek el. Cselekedeteim, amelyeket Atyám nevében művelek, tanúságot tesznek rólam. De ti nem hisztek, mert nem vagytok juhaim közül valók. Az én juhaim hallgatnak szavamra. Ismerem őket, és ők követnek engem. Én örök életet adok nekik. Nem vesznek el soha, és senki sem ragadja el őket kezemből. Atyám, aki nekem adta őket, hatalmasabb mindenkinél: senki sem ragadhatja el őket Atyám kezéből.<br>\nÉn és az Atya egy vagyunk.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2025-11-12",
+        "dayOfYear": "316",
+        "dayofWeek": "3",
+        "dayofWeekText": "szerda"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-11-12",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "32",
+            "dayofWeek": 3,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Jozafát püspök és vértanú",
+            "readingsBreviarId": "12.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Szent Jozafát püspök és vértanú (emléknap)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "vértanú férfi",
+                    "@Id": "6"
+                },
+                {
+                    "#text": "lelkipásztorok – püspökök",
+                    "@Id": "2"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK323Szerda",
+            "readingsId": "11-12",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bölcs 6,1-11",
+                    "teaser": "Figyelmeztetés azoknak, akik hatalmat kaptak a földön: szentül használják fel a rájuk bízott értékeket, különben félelmetes ítélet vár rájuk. ",
+                    "title": "OLVASMÁNY a Bölcsesség könyvéből",
+                    "text": "Így szól az örök Bölcsesség: Halljátok, királyok, akik a föld népeit kormányozzátok! Figyeljetek, akik a sokaságon uralkodtok, és a népek nagy számával hivalkodtok! A Mindenható adta nektek a hatalmat, és a Magasságbeli az uralmat, aki majd számon kéri tetteiteket, és kivizsgálja szándékaitokat. Jóllehet az ő országának szolgái vagytok, mégsem ítéltetek igazságosan, nem tartottátok meg a törvényt, és nem éltetek Isten akarata szerint. Ezért félelmetesen és hirtelenül eljön majd az Úr, és szigorú ítéletet tart minden hatalmaskodón. A kicsik irgalomból irgalomra lelnek, a hatalmasokra azonban kemény számonkérés vár. Mert a mindenség Ura senkitől sem tart, és nincs nagyság, amelytől félne. Hisz ő teremtette a kicsit és nagyot, és egyaránt gondját viseli mindegyiknek. A hatalmasokra azonban szigorú számonkérés vár. Hozzátok intézem tehát szavamat, ti, királyok, hogy bölcsességet tanuljatok és bűnbe ne essetek. Mert akik a szent dolgokkal szentül bánnak, megszentelődnek, és akik azokat megtanulják, oltalmat találnak. Fogadjátok szívesen tanításomat, vágyódjatok rá, és okuljatok belőle!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 81,3-4.6-7",
+                    "teaser": "Válasz: <b>Kelj föl, Istenünk, * ítéld meg a földet!</b> 8a. vers.",
+                    "text": "Válasz: <b>Kelj föl, Istenünk, * ítéld meg a földet!</b> 8a. vers.<br>\nElőénekes: Védjétek meg a szegény és az árva jogát, * ítéljétek meg igazát az elnyomottnak és a nyomorultnak!<br>\nSzabadítsátok meg a szűkölködőt, * mentsétek ki a szegényt a gonosz hatalmából!<br>\nHívek: Kelj föl, Istenünk, * ítéld meg a földet!<br>\nE: Bár azt mondtam: † „Istenek vagytok, * a Magasságbeli fiai vagytok mindnyájan”,<br>\nmeghaltok mégis, mint a közemberek, * és elhulltok, mint bármelyik főember.<br>\nH: Kelj föl, Istenünk, * ítéld meg a földet!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Adjatok hálát mindenért! * mert Isten ezt kívánja mindnyájatoktól Krisztus Jézusban. 1Tessz 5,18 – 10. tónus.",
+                    "text": "Adjatok hálát mindenért! * mert Isten ezt kívánja mindnyájatoktól Krisztus Jézusban. 1Tessz 5,18 – 10. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 17,11-19",
+                    "teaser": "Mindenért adjunk hálát az Úrnak, és dicsőítsük őt! ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus egyszer útban Jeruzsálem felé áthaladt Szamaria és Galilea határvidékén. Amikor betért az egyik faluba, tíz leprás férfi jött vele szembe. Még messze voltak, amikor megálltak, és hangosan így kiáltottak: „Jézus, Mester! Könyörülj rajtunk!” Ő rájuk tekintett, és így szólt hozzájuk: „Menjetek és mutassátok meg magatokat a papoknak.” Útközben megtisztultak. Az egyik, amikor észrevette, hogy meggyógyult, visszament, hangos szóval dicsőítette Istent, arcra borult Jézus lába előtt, és hálát adott neki. És ez az ember szamaritánus volt. Jézus megkérdezte: „Nemde tízen tisztultak meg? Hol maradt a többi kilenc? Nem akadt más, aki visszajött volna, hogy hálát adjon Istennek, csak ez az idegen?” Aztán hozzá fordult: „Kelj fel és menj! Hited meggyógyított téged.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Ef 4,1-7.11-13",
+                    "teaser": "Mindegyikünk Krisztus ajándékozásának mértéke szerint részesült a kegyelemben. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak az efezusiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nKérlek benneteket, én, aki fogoly vagyok az Úrban, hogy éljetek méltón ahhoz a hivatáshoz, amelyet kaptatok: teljes alázatban, szelídségben és türelemben. Viseljétek el egymást szeretettel. <br> Törekedjetek arra, hogy a béke kötelékével fenntartsátok a lelki egységet. Egy a Test és egy a Lélek, mint ahogy hivatástok is egy reményre szól.<br>\nEgy az Úr, egy a hit, egy a keresztség. Egy az Isten, mindnyájunk Atyja, aki minden fölött áll, mindent áthat és mindenben benne van.<br>\nMindegyikünk Krisztus ajándékozásának mértéke szerint részesült kegyelemben.<br>\nŐ némelyeket apostollá, másokat prófétává, ismét másokat evangélistává, pásztorrá és tanítóvá tett, hogy szolgálatuk betöltésére neveljék a szenteket, és fölépítsék Krisztus testét, amíg mindnyájan el nem jutunk a hitben és az Isten Fia megismerésében az egységre, és meglett emberré nem leszünk, elérve Krisztus teljes életkorának mértékére.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 1,1-2.3.4 és 6",
+                    "teaser": "Válasz: <b>Boldog az a férfi, * aki az Úr törvényében leli örömét.</b> 2a. vers.",
+                    "text": "Válasz: <b>Boldog az a férfi, * aki az Úr törvényében leli örömét.</b> 2a. vers.<br>\nElőénekes: Boldog ember, aki nem követi a gonoszok tanácsát, † nem lép a bűnösök útjára, * a gúnyolódok körében nem foglal helyet,<br>\nhanem az Úr törvényében leli örömét, * az ő parancsairól elmélkedik éjjel és nappal.<br>\nHívek: Boldog az a férfi, * aki az Úr törvényében leli örömét.<br>\nE: Olyan, mint a fa, melyet folyóvíz mellé ültettek, * mely idejében gyümölcsöt érlel.<br>\nNem fonnyad el a lombja, * siker koronázza minden tettét.<br>\nH: Boldog az a férfi, * aki az Úr törvényében leli örömét.<br>\nE: Nem így járnak a gonoszok, nem így, * hanem mint a polyva, melyet szétszór a szél.<br>\nMert az Úr őrzi az igazak útját, * a gonoszok útja pusztulás.<br>\nH: Boldog az a férfi, * aki az Úr törvényében leli örömét."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Maradjatok meg szeretetemben! * Aki bennem marad, és én őbenne, az bőséges termést hoz. Jn 15,9b.5b – 1. tónus.",
+                    "text": "Jézus mondja: † Maradjatok meg szeretetemben! * Aki bennem marad, és én őbenne, az bőséges termést hoz. Jn 15,9b.5b – 1. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 17,20-26",
+                    "teaser": "Azt akarom, hogy ott legyenek velem, ahol én vagyok. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Az utolsó vacsorán Jézus az égre emelte szemét és így imádkozott: „Szent Atyám, nemcsak tanítványaimért könyörgök, hanem azokért is, akik a szavukra hinni fognak bennem. Egy legyenek mindnyájan. Amint te, Atyám bennem vagy és én tebenned, úgy legyenek ők is mibennünk, és így elhiggye a világ, hogy te küldtél engem. Megosztottam velük a dicsőséget, amelyet nekem adtál, hogy egy legyenek, amint mi egy vagyunk: én őbennük, te énbennem, hogy így ők is teljesen egy legyenek, s megtudja a világ, hogy te küldtél engem, és szereted őket, amint engem szerettél. Atyám! Azt akarom, hogy akiket nekem adtál, ott legyenek velem, ahol én vagyok, s lássák dicsőségemet, amelyet nekem adtál, mivel már a világ teremtése előtt szerettél. Én igaz Atyám! A világ nem ismert meg, de én ismerlek, s ők is megismerték, hogy te küldtél engem. Megismertettem velük nevedet, és ezután is megismertetem, hogy a szeretet, amellyel engem szeretsz, bennük legyen, és én is őbennük legyek.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

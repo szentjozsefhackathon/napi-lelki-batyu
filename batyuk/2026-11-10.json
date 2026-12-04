@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2026-11-10",
+        "dayOfYear": "314",
+        "dayofWeek": "2",
+        "dayofWeekText": "kedd"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-11-10",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "32",
+            "dayofWeek": 2,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Nagy Szent Leó pápa és egyháztanító",
+            "readingsBreviarId": "10.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Nagy Szent Leó pápa és egyháztanító (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – pápa",
+                    "@Id": "3"
+                },
+                {
+                    "#text": "egyháztanítók",
+                    "@Id": "4"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK322Kedd",
+            "readingsId": "11-10",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Tit 2,1-8.11-14",
+                    "teaser": "Várjuk mindnyájan szent élettel Megváltónknak, Jézus Krisztusnak dicsőséges eljövetelét! ",
+                    "title": "SZENTLECKE Szent Pál apostolnak Tituszhoz írt leveléből",
+                    "text": "Szeretett Fiam! <br>\nTe azt hirdesd, ami az üdvös tanításnak megfelel! Az idősebb férfiak józanok legyenek, tisztességesek, megfontoltak; a hitben, szeretetben és türelemben erősek. Az idősebb asszonyok szintén legyenek komoly magaviseletűek! Senkit se rágalmazzanak, ne igyanak sok bort, hanem tanítsanak a jóra! A fiatal asszonyokat buzdítsák arra, hogy ragaszkodjanak férjükhöz, szeressék gyermekeiket, legyenek komolyak, tiszták és mértékletesek, háziasak és gyöngédek, a férjük iránt engedelmesek, hogy ne káromolják miattuk Isten igéjét. A fiatalokat is buzdítsd, hogy mindenben fegyelmezetten éljenek! Magad járj elöl jó példával! A tanításban légy kifogástalan és komoly! Beszéded legyen józan és megcáfolhatatlan! Hadd szégyenüljön meg az ellenfél, mert nem találhat semmi rosszat, amit szemünkre vethet. Isten üdvözítő kegyelme megnyilvánult minden ember számára, és arra tanít minket, hogy szakítsunk az istentelenséggel és az evilági vágyakkal. Éljünk becsületesen, buzgón és szentül ezen a világon. Várjuk reményünk boldog beteljesedését: nagy Istenünknek és Üdvözítőnknek, Jézus Krisztusnak dicsőséges eljövetelét. Hiszen ő önmagát adta értünk, hogy minden gonoszságtól megváltson, megtisztítson, és jótettekben buzgólkodó, választott népévé tegyen minket.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 36,3-4.18 és 23.27 és 29",
+                    "teaser": "Válasz: <b>Te vagy, Urunk, Istenünk, * az igazak üdvössége.</b> 39a. vers.",
+                    "text": "Válasz: <b>Te vagy, Urunk, Istenünk, * az igazak üdvössége.</b> 39a. vers.<br>\nElőénekes: Bízzál az Úrban és a jót cselekedd, * így lakhatsz a földeden és biztonságban élhetsz.<br>\nAz Úrban legyen örömed, * és ő teljesíti szíved vágyait.<br>\nHívek: Te vagy, Urunk, Istenünk, * az igazak üdvössége.<br>\nE: Ismeri az Úr az ártatlanok sorsát, * örökségük megmarad örökre. <br>\nAz Úr megszilárdítja az ember lépteit, * akinek útjában kedvét leli.<br>\nH: Te vagy, Urunk, Istenünk, * az igazak üdvössége.<br>\nE: Fordulj el a rossztól, és a jót cselekedd, * és megmaradsz örökkön örökké.<br>\nAz igazak öröklik a földet, * és mindörökké lakni fogják.<br>\nH: Te vagy, Urunk, Istenünk, * az igazak üdvössége."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Aki szeret engem, megfogadja szavamat. * Atyám is szeretni fogja, és hozzá költözünk. Jn 14,23 – 8 G. tónus.",
+                    "text": "Aki szeret engem, megfogadja szavamat. * Atyám is szeretni fogja, és hozzá költözünk. Jn 14,23 – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 17,7-10",
+                    "teaser": "A rossz szolga csak annyit tesz, amennyi a kötelessége. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben Jézus így szólt tanítványaihoz: <br>Melyiktek mondja béresének vagy bojtárjának, amikor a mezőről hazajön: „Gyere ide tüstént, és ülj asztalhoz.” Nem ezt mondja-e inkább: „Készíts nekem vacsorát, övezd fel magadat, és szolgálj ki, amíg eszem és iszom! Aztán majd ehetsz és ihatsz te is?” S talán megköszöni a szolgának, hogy teljesítette parancsait? Így ti is, amikor megteszitek, amit parancsoltak nektek, mondjátok: haszontalan szolgák vagyunk, hiszen csak azt tettük, ami a kötelességünk volt.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Sir 39,8-14",
+                    "teaser": "Eltölti őt az értelem lelkével. ",
+                    "title": "OLVASMÁNY Sirák fia könyvéből\t",
+                    "text": "Ha az Úr, a Hatalmas úgy akarja, akkor eltölti választottját az értelem lelkével. Bölcs szavak törnek elő belőle, mint a zápor, és imádságában dicséri az Urat. Bölcsen gondolkodik és ért a tudományhoz, és Isten titkain elmélkedik.<br>\nNyilvánosságra is hozza tudásának kincseit, és az Úr szövetségének törvényével dicsekszik. Bölcsességét sokan magasztalják, s az nem is múlik el az idők végéig. Emlékezete nem enyészik el, neve fennmarad nemzedékről nemzedékre.<br>\nBölcsességét emlegetik a népek, és a gyülekezet hirdeti dicséretét.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 36,3-4.5-6.30-31",
+                    "teaser": "Válasz: <b>Az igaz ember ajka * hirdeti a bölcsességet!</b> Vö. 30. vers.",
+                    "text": "Válasz: <b>Az igaz ember ajka * hirdeti a bölcsességet!</b> Vö. 30. vers.<br>\nElőénekes: Bízzál az Úrban és a jót cselekedd, * így lakhatsz a földeden és biztonságban élhetsz.<br>\nAz Úrban legyen örömed, * és ő teljesíti szíved vágyait.<br>\nHívek: Az igaz ember ajka * hirdeti a bölcsességet!<br>\nE: Bízd sorsodat az Úrra, benne remélj, * és ő gondoskodik rólad.<br> \nIgazságodat napfényre hozza, * mint a déli nap, úgy ragyog igazad.<br>\nH: Az igaz ember ajka * hirdeti a bölcsességet!<br>\nE: Bölcsességet szól az igaz ajka, * és nyelve az igazságot hirdeti. <br>\nIsten törvénye él a szívében, * nem is ingadoznak soha léptei.<br>\nH: Az igaz ember ajka * hirdeti a bölcsességet!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Jöjjetek, kövessetek engem, * én emberek halászává teszlek benneteket! Mk 1,17 – 5. tónus. ",
+                    "text": "Jézus mondja: † Jöjjetek, kövessetek engem, * én emberek halászává teszlek benneteket! Mk 1,17 – 5. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 16,13-19",
+                    "teaser": "Te Péter vagy, azaz kőszikla, és én erre a sziklára építem Egyházamat. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben amikor Jézus Fülöp Cezáreájának vidékére ért, megkérdezte tanítványaitól: „Kinek tartják az emberek az Emberfiát?” Ezt válaszolták: „Van, aki Keresztelő Jánosnak, van, aki Illésnek, mások Jeremiásnak vagy valamelyik prófétának.”<br>\nŐ tovább kérdezte őket: „Hát ti, kinek tartotok engem?” Simon Péter válaszolt: „Te vagy a Krisztus, az élő Isten Fia.” Erre Jézus azt mondta neki: „Boldog vagy, Simon, Jónás fia, mert nem a test és a vér nyilatkoztatta ki ezt neked, hanem az én mennyei Atyám. Ezért mondom neked, hogy te Péter vagy, és én erre a sziklára építem Egyházamat, s a pokol kapui nem vesznek erőt rajta. Neked adom a mennyek országának kulcsait: Amit megkötsz a földön, meg lesz kötve a mennyben is, és amit feloldasz a földön, fel lesz oldva a mennyben is.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

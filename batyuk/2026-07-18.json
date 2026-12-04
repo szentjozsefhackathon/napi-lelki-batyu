@@ -1,0 +1,103 @@
+{
+    "date": {
+        "ISO": "2026-07-18",
+        "dayOfYear": "199",
+        "dayofWeek": "6",
+        "dayofWeekText": "szombat"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-07-18",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "15",
+            "dayofWeek": 6,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Hedvig királynő",
+            "readingsBreviarId": "18.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Szent Hedvig királynő (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "szent asszonyok",
+                    "@Id": "13"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK156Szombat",
+            "readingsId": "07-18",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Mik 2,1-5",
+                    "teaser": "Isten megbünteti a kapzsi erőszakoskodókat.<br>Ezeknek nincs helyük az Úr közösségében. ",
+                    "title": "OLVASMÁNY Mikeás próféta könyvéből",
+                    "text": "Isten prófétája így figyelmezteti népét: „Jaj, azoknak, akik álnokságot és gaztetteket terveznek fekvőhelyükön, és kora reggel végrehajtják, mert van hozzá hatalmuk!<br>\nMegkívánják és elrabolják a mezőket, a házakat is elveszik, kihasználják az embert és házát, őt magát és birtokát.”<br>\nAzért ezt mondja az Úr: „Most én tervezek rosszat e nemzetség ellen, nem húzhatjátok ki belőle nyakatokat, és nem járhattok kevélyen, mert gonosz idő lesz az!<br>\nAzon a napon gúnydalt költenek, és siratóéneket mondanak rólatok, amely így szól:<br>\n»Végünk van, el kell vesznünk!<br>\nNépünk öröksége gazdát cserél!<br>\nJaj, elveszik tőlünk, és bitorlók közt osztják szét mezeinket!«<br>\nEzért nem is lesz senki, aki az Úr gyülekezetében kimérje neked osztályrészedet.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 9,22-23.24-25.28-29.35",
+                    "teaser": "Válasz: <b>Ne feledkezzél el a szegényekről, * mi Urunk, Istenünk!</b> (12b. vers. - 7. b tónus)",
+                    "text": "Válasz: <b>Ne feledkezzél el a szegényekről, * mi Urunk, Istenünk!</b> (12b. vers. - 7. b tónus)<br>\nElőénekes: Uram, miért vagy olyan messze, * miért rejtőzöl el a nyomorúság válságos napjaiban?<br>\nGyötri a a szegényt a kevély gonosz, * de belehull tervei tőrébe. <br>\nHívek: Ne feledkezzél el a szegényekről, * mi Urunk, Istenünk!<br>\nE: A gonosz dicsekszik bűnös vágyaival, * a kapzsi önmagát magasztalja.<br>\nElbizakodottságában a bűnös semmibe veszi az Urat: * „Nem kéri számon, hisz úgy sincsen Isten!”<br>\nH: Ne feledkezzél el a szegényekről, * mi Urunk, Istenünk! <br>\nE: Telve a szája átokkal, álnoksággal és csalárdsággal, * nyelve bajt okoz és nyomorúságot.<br>\nLeshelyén ül az utak mentén, * hogy titokban ártatlanok vérét ontsa.<br>\nH: Ne feledkezzél el a szegényekről, * mi Urunk, Istenünk!<br>\nE: Uram, te ezt látod, † te minden kínt és könnyet számon tartasz, * ezeket a te kezed utoléri.<br>\nRád hagyatkozik az elhagyatott, * az árvának te vagy segítője.<br>\nH: Ne feledkezzél el a szegényekről, * mi Urunk, Istenünk!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Isten kiengesztelődött Krisztusban a bűnös világgal, * és ránk bízta a kiengesztelődés hirdetését. 2Kor 5,19 – 9. tónus.",
+                    "text": "Isten kiengesztelődött Krisztusban a bűnös világgal, * és ránk bízta a kiengesztelődés hirdetését. 2Kor 5,19 – 9. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 12,14-21",
+                    "teaser": "Jézus meghagyta azoknak, akiket meggyógyított, hogy róla mint Messiásról még ne beszéljenek. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "A fél kezére béna ember szombat napon történt meggyógyítása után a farizeusok kivonultak a zsinagógából, és maguk között arról tanakodtak, hogyan okozhatnák Jézus vesztét. Jézus tudta ezt, ezért eltávozott onnét.<br>\nSokan azonban utána mentek, és ő valamennyiüket meggyógyította, de megtiltotta nekik, hogy nyíltan beszéljenek róla. Így beteljesedett Izajás próféta jövendölése:<br>\n„Ez az én szolgám, akit kiválasztottam, szeretett fiam, akiben kedvem telik.<br>\nKiárasztom rá lelkemet, és ítéletet hirdet a nemzeteknek.<br>\nNem vitatkozik, és nem kiabál; szavát sem hallják a tereken.<br>\nA megroppant nádszálat nem töri el, a pislákoló mécsbelet nem oltja ki, míg csak győzelemre nem viszi az igazságot. Az ő nevében bíznak a nemzetek.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Kor 7,25-35",
+                    "teaser": "A szűz arra gondol, ami az Úré. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből\t",
+                    "text": "Testvéreim! <br>\nAmi a szüzeket illeti, nincs külön parancsom az Úrtól. Tanácsot azonban adok, mivel az Úr irgalma folytán hitelt érdemlek.\nAz a véleményem, hogy a ránk váró megpróbáltatások miatt ez az állapot ajánlható; jó, ha így marad az ember. Feleséghez vagy kötve? Ne gondolj válásra! Feleség nélkül vagy? Ne keress házastársat! De ha megnősülsz, nem vétkezel, és ha a leány férjhez megy, nem vétkezik. Az ilyeneknek azonban testi gyötrelmeik lesznek. Én pedig meg akarlak kímélni ettől titeket.<br>\nAzt mondom tehát, testvérek: Az idő rövid!<br>\nEzért, akinek van felesége, éljen úgy, mintha nem volna, aki sír, mintha nem sírna, aki örül, mintha nem örülne, aki vásárol, mintha meg sem tartaná, s aki felhasználja a világ dolgait, mintha nem élne velük, mert ez a világ elmúlik.<br>\nAzt szeretném, ha mentesek volnátok a gondoktól.<br>\nA nőtlennek arra van gondja, ami az Úré: hogyan járjon az Úr kedvében. A nős azonban világi dolgokkal törődik: hogyan keresse felesége kedvét, ezért meg van osztva. A nem házas asszony és a szűz arra gondol, ami az Úré, hogy testben és lélekben szent legyen, míg a férjes nőt világi gondok kötik le: hogyan járjon férje kedvében.<br>\nEzt javatokra mondom, nem azért, hogy tőrbe csaljalak, hanem hogy feddhetetlen életre és az Úrhoz való osztatlan ragaszkodásra segítselek titeket.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 102,1-2.3-4.8-9.13-14.17-18a",
+                    "teaser": "Válasz: <b>Áldjad, én lelkem, * Urunkat, Istenünket!</b> Vö. 1a. vers. ",
+                    "text": "Válasz: <b>Áldjad, én lelkem, * Urunkat, Istenünket!</b> Vö. 1a. vers. <br>\nElőénekes: Áldjad, lelkem, az Urat, * egész bensőm az ő szent nevét áldja.<br>\nÁldjad, lelkem, az Urat, * és ne feledd, hogy hozzád milyen jó volt.<br>\nHívek: Áldjad, én lelkem, * Urunkat, Istenünket!<br>\nE: Megbocsátja minden vétked, * meggyógyítja minden gyengeséged.<br>\nA pusztulástól megmenti életed, * kegyelmében és irgalmában meg is koronázza.<br>\nH: Áldjad, én lelkem, * Urunkat, Istenünket!<br>\nE: Irgalmas és kegyes a mi Istenünk, * nagy irgalmú és hosszan tűrő.<br>\nNem pöröl velünk szüntelen, * és haragja nem tart mindörökké. <br>\nH: Áldjad, én lelkem, * Urunkat, Istenünket!<br>\nE: Ahogyan az atya megkönyörül fiain, * úgy könyörül meg az Úr az istenfélőn.<br>\nŐ jól tudja, hogy miből formált, * nem felejti, hogy porból lettünk.<br>\nH: Áldjad, én lelkem, * Urunkat, Istenünket!<br>\nE: Örökkévaló az Úr irgalma mindazokon, kik őt félik, * és a fiak fiaival az ő igazsága,<br>\nazokkal, akik szövetségét híven őrzik, * és hűségesen teljesítik parancsait.<br>\nH: Áldjad, én lelkem, * Urunkat, Istenünket!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Imádkozva virrasszatok szüntelen, * hogy az Emberfia elé méltón álljatok. Lk 21,36 – 8 G. tónus.",
+                    "text": "Imádkozva virrasszatok szüntelen, * hogy az Emberfia elé méltón álljatok. Lk 21,36 – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 25,31-40",
+                    "teaser": "Amit legkisebb testvéreim közül eggyel is tettetek, velem tettétek! ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben Jézus így szólt tanítványaihoz:<br>\nAmikor az Emberfia eljön az ő dicsőségében, összes angyalának kíséretében, és helyet foglal dicsőséges trónusán, akkor minden nemzet összesereglik előtte, ő pedig elválasztja őket egymástól, miként a pásztor elválasztja a juhokat a kosoktól; a juhokat a jobbjára állítja, a kosokat pedig a baljára.<br>\nAzután a király így szól a jobbján állókhoz: „Jöjjetek, Atyám áldottál, vegyétek birtokba a világ kezdetétől nektek készített országot! Mert éhes voltam és ti ennem adtatok; szomjas voltam, és ti innom adtatok; idegen voltam, s ti befogadtatok; ruhátlan voltam, és ti betakartatok; beteg voltam, és ti fölkerestetek; börtönben voltam, és ti meglátogattatok!”<br>\nErre megkérdezik tőle az igazak: „Uram, mikor láttunk téged éhezni, hogy enni adtunk volna neked, vagy szomjazni, hogy inni adtunk volna? Mikor láttunk idegenként, hogy befogadtunk volna, vagy ruhátlanul, hogy betakartunk volna téged? Mikor láttunk betegen vagy börtönben, hogy meglátogattunk volna?” Akkor a király így felel: „Bizony, mondom nektek: Amit e legkisebb testvéreim közül eggyel is tettetek, velem tettétek!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

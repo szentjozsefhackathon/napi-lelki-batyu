@@ -1,0 +1,79 @@
+{
+    "date": {
+        "ISO": "2026-07-22",
+        "dayOfYear": "203",
+        "dayofWeek": "3",
+        "dayofWeekText": "szerda"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-07-22",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "16",
+            "dayofWeek": 3,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "7",
+            "required": "1",
+            "name": "Szent Mária Magdolna",
+            "readingsBreviarId": "22.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "ünnep",
+            "title": "Szent Mária Magdolna (ünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "szent asszonyok",
+                    "@Id": "13"
+                }
+            ],
+            "celebrationKey": 0,
+            "readingsId": "07-22",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Én 3,1-4a",
+                    "teaser": "Megtaláltam, akit szeret a lelkem. ",
+                    "title": "OLVASMÁNY az Énekek Énekéből\t",
+                    "text": "Ezt mondja a menyasszony:<br>\nÉjszaka ágyamban kerestem, akit szeret a lelkem; de hiába kerestem, nem találtam. Azért hát fölkelek, bejárom a várost, keresem a tereken és utcákon, keresem, akit szeret a lelkem: Kerestem őt, de nem találtam.<br>\nTalálkoztam az őrökkel, akik a várost járták. „Nem láttátok, akit szeret a lelkem?” Alig mentem tovább, otthagyva őket, megtaláltam, akit szeret a lelkem.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 62,2.3-4.5-6.8-9",
+                    "teaser": "Válasz: <b>Terád szomjas a lelkem, * én Uram, Istenem.</b> (Vö. 2b. vers. - 7. b tónus)",
+                    "text": "Válasz: <b>Terád szomjas a lelkem, * én Uram, Istenem.</b> (Vö. 2b. vers. - 7. b tónus)<br>\nElőénekes: Uram, Istenem, virrasztva kereslek, * az én Istenem te vagy nékem.<br>\nTéged szomjaz a lelkem, testem utánad eped, * mint a puszta tikkadt, kiaszott földje.<br>\nHívek: Terád szomjas a lelkem, * én Uram, Istenem.<br>\nE: Szentélyedben neked szolgáltam, * hogy erődet és dicsőségedet megláthassam.<br>\nMert irgalmad többet ér, mint az élet, * ezért ajkam dicsőít téged.<br>\nH: Terád szomjas a lelkem, * én Uram, Istenem.<br>\nE: Neked mondok áldást, amíg csak élek, * a te nevedben tárom imára kezemet.<br>\nMint dús lakomával, teljék be lelkem, * ajkam ujjong, szám dicsőít téged.<br>\nH: Terád szomjas a lelkem, * én Uram, Istenem.<br>\nE: Te lettél védelmezőm, * és szárnyaid oltalmában örvendezem. <br>\nLelkem szorosan átölel téged, * és a jobbod szilárdan tart fenn engem.<br>\nH: Terád szomjas a lelkem, * én Uram, Istenem."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "2Kor 5,14-17",
+                    "teaser": "Ha Krisztust azelőtt emberi szempontból ismertük is, most már nem úgy ismerjük. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt második leveléből\t",
+                    "text": "Testvéreim! <br>\nKrisztus szeretete sürget minket, hiszen arra a meggyőződésre jutottunk, hogy ha egy meghalt mindenkiért, akkor mindenki meghalt. És ő azért halt meg mindenkiért, hogy akik élnek, ne maguknak éljenek, hanem annak, aki értük meghalt és feltámadt.<br>\nEzután tehát nem ismerünk senkit emberi szempontból. Ha Krisztust azelőtt emberi módon ismertük is, most már nem úgy ismerjük. Mindenki, aki Krisztusban van, új teremtmény. A régi megszűnt, valami új valósult meg.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Mária Magdolna, mondd, mit láttál utadon? * Az élő Krisztusnak sírját: a Föltámadt nagy diadalmát! – 1 D<sup><small>2</small></sup>. tónus.",
+                    "text": "Mária Magdolna, mondd, mit láttál utadon? * Az élő Krisztusnak sírját: a Föltámadt nagy diadalmát! – 1 D<sup><small>2</small></sup>. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 20,1.11-18",
+                    "teaser": "Asszony, miért sírsz? Kit keresel? ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "A hét első napján, (húsvétvasárnap) kora reggel, amikor még sötét volt, Mária Magdolna kiment Jézus sírjához. Odaérve látta, hogy a követ elmozdították a sírtól.<br>\nAmint ott sírdogált, betekintett a sziklasírba, és ahol Jézus holtteste feküdt, két, fehér ruhába öltözött angyalt látott. Ott ültek, az egyik a fejnél, a másik a lábnál.<br>\nÍgy szóltak hozzá: „Asszony, miért sírsz?” „Mert elvitték az én Uramat – felelte –, és nem tudom, hová tették.”<br>\nEzzel hátrafordult, és íme, Jézus állt előtte. Nézte, de nem ismerte föl, hogy ő az.<br>\nJézus megkérdezte: „Asszony, miért sírsz? Kit keresel?” Mária Magdolna azt hitte, hogy a kertész az, és így válaszolt: „Uram, ha te vitted el, mondd meg, hová tetted, hogy magammal vihessem.” Jézus erre megszólította: „Mária!” Mária felkiáltott: „Rabbóni!” – vagyis „Mester”!<br>\n„Ne tartóztass! – felelte Jézus. Még nem mentem föl az Atyához. Te most menj testvéreimhez, és vigyél hírt nekik! Fölmegyek az én Atyámhoz és a ti Atyátokhoz, az én Istenemhez és a ti Istenetekhez.”<br>\nMária Magdolna elsietett. Hírül vitte a tanítványoknak: „Láttam az Urat.” – És elmondta, amit az Úr üzent.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": ""
+        }
+    ]
+}

@@ -1,0 +1,127 @@
+{
+    "date": {
+        "ISO": "2027-12-31",
+        "dayOfYear": "365",
+        "dayofWeek": "5",
+        "dayofWeekText": "péntek"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-12-31",
+            "yearLetter": "C",
+            "yearParity": "II",
+            "week": "1",
+            "dayofWeek": 5,
+            "weekOfPsalter": "1",
+            "season": "2",
+            "seasonText": "karácsony nyolcada",
+            "typeLocal": null,
+            "level": "9",
+            "required": "1",
+            "name": "karácsony nyolcada 1. hét, péntek",
+            "readingsBreviarId": "31.12.",
+            "volumeOfBreviary": "I",
+            "celebrationType": "köznap",
+            "title": "karácsony nyolcada 1. hét, péntek (köznap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": null,
+            "celebrationKey": 0,
+            "readingsId": "12-31",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Jn 2,18-21",
+                    "teaser": "A keresztség és a bérmálás által a Szentlélek kegyelmében részesülünk; ő megtanít mindarra, ami az üdvösségre szükséges.",
+                    "title": "SZENTLECKE Szent János apostol első leveléből",
+                    "text": "Gyermekeim! <br>Itt az utolsó óra! Amint hallottátok, eljön az antikrisztus.\nMár eddig is sok antikrisztus lépett föl. Ebből tudjuk, hogy itt az utolsó óra. Közülünk kerültek ki, de nem tartoztak közénk. Ha közénk tartoztak volna, velünk maradtak volna. De rajtuk kellett nyilvánvalóvá lennie, hogy nem mindenki tartozik közénk.<br>\nTi azonban a Szent(lélek) kenetében részesültetek, és ezt mindannyian tudjátok. Nem azért írtam nektek, mintha nem ismernétek az igazságot, hanem azért, mert ismeritek; és azt is tudjátok, hogy semmiféle hazugság nem származik az igazságból.<br>\n\nEz a Isten igéje.",
+                    "ending": "Ez a Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 95,1-2.11-12.13",
+                    "teaser": "Válasz: <b>Vigadozzanak az egek, * örvendjen az egész világ!</b> 11a. vers.",
+                    "text": "Válasz: <b>Vigadozzanak az egek, * örvendjen az egész világ!</b> 11a. vers.<br>\nElőénekes: Énekeljetek az Úrnak új éneket, * minden föld az Úrnak énekeljen.<br>\nÉnekeljetek az Úrnak, áldjátok nevét, * napról napra hirdessétek üdvösségét.<br>\nHívek: Vigadozzanak az egek, * örvendjen az egész világ!<br>\nE: Örvendjen az ég, a föld rajongjon, * zúgjon a tenger és ami betölti. <br>\nÖrvendjen a mező, * és minden, ami rajta van.<br>\nH: Vigadozzanak az egek, * örvendjen az egész világ!<br>\nE: Ujjongjon az erdő minden fája * az Úr színe előtt, mert eljön.<br>\nJön, hogy ítélje a földet, † igazságosan ítéli meg a földkerekséget, * és a népeket hűsége szerint.<br>\nH: Vigadozzanak az egek, * örvendjen az egész világ!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Az Ige emberré lett és itt élt köztünk, * befogadóinak megadta, hogy Isten fiai legyenek. Jn 1,14 és 12a – 4 g. tónus.",
+                    "text": "Az Ige emberré lett és itt élt köztünk, * befogadóinak megadta, hogy Isten fiai legyenek. Jn 1,14 és 12a – 4 g. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 1,1-18",
+                    "teaser": "Az Ige testté lett, és közöttünk lakott. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből",
+                    "text": "Kezdetben volt az Ige. Az Ige Istennél volt, és Isten volt az Ige. Ő volt kezdetben Istennél. Minden őáltala lett, és nélküle semmi sem lett, ami lett. Őbenne élet volt, és ez az élet volt az emberek világossága. A világosság a sötétségben világít, de a sötétség nem fogadta be.\nFöllépett egy ember, akit Isten küldött: János volt a neve. Azért jött, hogy tanúságot tegyen: tanúságot a világosságról, hogy mindenki higgyen általa. Nem ő volt a világosság, ő csak azért jött, hogy tanúságot tegyen a világosságról.<br>\nAz Ige az igazi világosság volt, amely a világba jött, hogy megvilágítson minden embert. A világban volt, és a világ őáltala lett, de a világ nem ismerte fel őt. A tulajdonába jött, de övéi nem fogadták be. Mindazoknak azonban, akik befogadták, hatalmat adott, hogy Isten gyermekei legyenek; azoknak, akik hisznek benne, akik nem vér szerint, nem a test kívánságából, és nem is a férfi akaratából, hanem Istentől születtek.<br>\nÉs az Ige testté lett, és közöttünk lakott. Mi pedig láttuk az ő dicsőségét, mely az Atya Egyszülöttjének dicsősége, telve kegyelemmel és igazsággal.<br>\nJános tanúságot tett róla, amikor ezt hirdette: „Ő az, akiről mondtam, hogy utánam jön, de megelőz engem, mert előbb volt, mint én.” Hiszen mi mindannyian az ő teljességéből nyertünk kegyelemből kegyelmet. A törvényt ugyanis Mózes által kaptuk, a kegyelem és az igazság azonban Jézus Krisztus által valósult meg.<br>\nIstent soha senki nem látta, Isten Egyszülöttje, aki az Atya kebelén van, ő nyilatkoztatta ki.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "(nincs Hitvallás)"
+        },
+        {
+            "dateISO": "2027-12-31",
+            "yearLetter": "C",
+            "yearParity": "II",
+            "week": "1",
+            "dayofWeek": 5,
+            "weekOfPsalter": "1",
+            "season": "2",
+            "seasonText": "karácsony nyolcada",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Szent I. Szilveszter pápa",
+            "readingsBreviarId": "31.12.",
+            "volumeOfBreviary": "I",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Szent I. Szilveszter pápa (tetszés szerinti emléknap)",
+            "colorId": "2",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – pápa",
+                    "@Id": "3"
+                }
+            ],
+            "celebrationKey": 1,
+            "ferialReadingsId": "12-31",
+            "readingsId": "12-31",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Ez 34,11-16",
+                    "teaser": "Amint a pásztor juharnak gondját viseli, magam gondoskodom nyájamról – mondja az Úr. ",
+                    "title": "OLVASMÁNY Ezekiel próféta könyvéből\t",
+                    "text": "Ezt mondja az Úr, az Isten:<br>\n„Íme, én magam keresem meg juhaimat, és magam gondoskodom róluk. Amint a pásztor számba veszi nyáját azon a napon, amikor megáll szétszéledt juhai között, íme, én is gondjaimba veszem juhaimat, amelyek szétszóródtak. Visszahozom őket mindenünnen, ahová a sötét fellegek napján szétszóródtak. Kivezetem őket a népek közül, összegyűjtöm őket az országokból, és visszaviszem őket saját hazájukba. Izrael hegyein legeltetem őket, a völgyekben és az ország lakott tájain. Jó legelőre terelem majd őket, és Izrael magaslatain lesz a legelőjük. Jó legelőn pihennek majd, kövér legelőn, Izrael hegyein.<br>\nMagam terelgetem majd juhaimat, és magam telepítem le pihenőre őket – mondja az Úr, az Isten. Megkeresem az elveszettet, visszaterelem az elszéledtet, bekötözöm a sérültet, ápolom a beteget, és gondozom a kövéret és egészségeset. Az igazság szerint legeltetem őket.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 22,1-3a.3b-4.5.6",
+                    "teaser": "Válasz: <b>Az Úr nékem pásztorom, * ínséget nem kell látnom.</b> 1. vers.",
+                    "text": "Válasz: <b>Az Úr nékem pásztorom, * ínséget nem kell látnom.</b> 1. vers.<br>\nElőénekes: Az Úr nékem pásztorom, * ínséget nem kell látnom. <br>\nZöldellő mezőkön terelget engem, * csendes vizeken vezet és lelkemet felüdíti.<br>\nHívek: Az Úr nékem pásztorom, * ínséget nem kell látnom. <br>\nE: Az igazság ösvényén vezet engem, * ahogyan ő megígérte.<br>\nA halál sötét völgyében sem félek, mert ott vagy velem, * biztonságot ad vessződ és pásztorbotod.<br>\nH: Az Úr nékem pásztorom, * ínséget nem kell látnom.<br>\nE: Számomra asztalt terítettél, * hogy üldözőimet szégyen érje. <br>\nFejemet megkented olajoddal, * serlegemet csordultig megtöltötted.<br>\nH: Az Úr nékem pásztorom, * ínséget nem kell látnom.<br>\nE: Jóságod és irgalmad nyomon követ, * életemnek minden napján.<br>\nOtthonom lesz az Isten háza, * mindörökké szünet nélkül.<br>\nH: Az Úr nékem pásztorom, * ínséget nem kell látnom."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Jöjjetek, kövessetek engem, * én emberek halászává teszlek benneteket! Mk 1,17 – 5. tónus. ",
+                    "text": "Jézus mondja: † Jöjjetek, kövessetek engem, * én emberek halászává teszlek benneteket! Mk 1,17 – 5. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 16,13-19",
+                    "teaser": "Te Péter vagy, azaz kőszikla, és én erre a sziklára építem Egyházamat. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben:<br>\nAmikor Jézus Fülöp Cezáreájának vidékére ért, megkérdezte tanítványaitól: „Kinek tartják az emberek az Emberfiát?” Ezt válaszolták: „Van, aki Keresztelő Jánosnak, van, aki Illésnek, mások Jeremiásnak vagy valamelyik prófétának. ”<br>\nŐ tovább kérdezte őket: „Hát ti, kinek tartotok engem?” Simon Péter válaszolt: „Te vagy a Krisztus, az élő Isten Fia.” Erre Jézus azt mondta neki: „Boldog vagy, Simon, Jónás fia, mert nem a test és a vér nyilatkoztatta ki ezt neked, hanem az én mennyei Atyám. Ezért mondom neked, hogy te Péter vagy, és én erre a sziklára építem Egyházamat, s a pokol kapui nem vesznek erőt rajta. Neked adom a mennyek országának kulcsait: Amit megkötsz a földön, meg lesz kötve a mennyben is, és amit feloldasz a földön, fel lesz oldva a mennyben is.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": "(nincs Hitvallás)"
+        }
+    ]
+}

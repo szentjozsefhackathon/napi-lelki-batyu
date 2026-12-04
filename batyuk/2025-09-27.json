@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2025-09-27",
+        "dayOfYear": "270",
+        "dayofWeek": "6",
+        "dayofWeekText": "szombat"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-09-27",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "25",
+            "dayofWeek": 6,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Páli Szent Vince áldozópap",
+            "readingsBreviarId": "27.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Páli Szent Vince áldozópap (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – papok",
+                    "@Id": "1"
+                },
+                {
+                    "#text": "jótékonykodó férfiak",
+                    "@Id": "19"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK256Szombat",
+            "readingsId": "09-27",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Zak 2,5-9,14-15a",
+                    "teaser": "Isten prófétája meglátja és leírja az eljövendő Megváltó dicsőségét.<br>Országa felmérhetetlen és boldog ország lesz. ",
+                    "title": "OLVASMÁNY Zakariás próféta könyvéből",
+                    "text": "Zakariás próféta így mondja el látomását:<br>\nFölemeltem tekintetemet,<br>\nés látomásban láttam egy férfiút,<br>\nakinek kezében mérőzsinór volt.<br>\nMegkérdeztem tőle:<br>\n„Hová mégy?”<br>\nAzt felelte: „Megmérem a szent várost, Jeruzsálemet,<br>\nhogy lássam, mennyi a szélessége és mennyi a hosszúsága.”<br>\nAkkor az angyal, aki hozzám beszélt, elindult,<br>\nés egy másik angyal jött eléje.<br>\nAz előző így szólt hozzá:<br>\n„Siess, és mondd el ennek az itt álló ifjúnak:<br>\nNem övezi majd fal Jeruzsálemet a benne lakó emberek<br>\nés állatok sokasága miatt.<br>\nEzt mondja az Úr:<br>\nMagam leszek a tüzes fal körülötte, és én leszek a dicsősége.<br>\nÖrülj és ujjongj, Sion leánya, mert íme, eljövök, hogy nálad lakjam.<br>\nSok nép az Úrhoz tér majd azon a napon, és az ő népévé lesz – mondja az Úr.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Jer 31,10.11-12ab.13",
+                    "teaser": "Válasz: <b>Az Úr úgy őriz minket, * miként nyáját a pásztor.</b> 10d. vers.",
+                    "text": "Válasz: <b>Az Úr úgy őriz minket, * miként nyáját a pásztor.</b> 10d. vers.<br>\nElőénekes: Halljátok az Úr szavát, nemzetek, * a távoli szigeteken is hirdessétek:<br>\n„Aki szétszórta Izraelt, össze is gyűjti, * és őrzi, miként nyáját a pásztor.”<br>\nHívek: Az Úr úgy őriz minket, * miként nyáját a pásztor.<br>\nE: Mert az Úr Jákobot megváltotta, * és kiszabadította a zsarnok kezéből.<br>\nEljönnek és örömükben ujjonganak Sion hegyén, * az Úr javaiért hálát adni jönnek.<br>\nH: Az Úr úgy őriz minket, * miként nyáját a pásztor.<br>\nE: A leányok akkor örömükben körtáncot lejtenek, * az ifjak és öregek velük vigadnak.<br>\nGyászukat örömre fordítom, * fájdalmukban megvigasztalom és felvidítom őket.<br>\nH: Az Úr úgy őriz minket, * miként nyáját a pásztor."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Üdvözítőnk, Jézus Krisztus győzött a halálon, * s az evangéliumban felragyogtatta az örök életet. Vö. 2Tim 1,10b – 12. tónus.",
+                    "text": "Üdvözítőnk, Jézus Krisztus győzött a halálon, * s az evangéliumban felragyogtatta az örök életet. Vö. 2Tim 1,10b – 12. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 9,43b-45",
+                    "teaser": "Jézus újból megjövendöli szenvedését. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Az ördögtől megszállott fiú meggyógyítása után a tanítványok csodálattal tekintettek Jézusra. Ő azonban figyelmeztette őket: „Véssétek szívetekbe, amit most mondok! Eljön az idő, hogy az Emberfiát az emberek kezére adják.”<br>\nDe azok nem értették meg ezt a beszédet, és igazi értelme rejtve maradt előttük. Kérdezni azonban nem merték e szavak értelme felől.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Kor 1,26-31",
+                    "teaser": "Isten azt választotta ki, ami a világ szemében gyönge.",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből",
+                    "text": "Testvéreim!<br>\nGondoljatok csak meghívástokra! Nem sokan vannak köztetek, akik a világ szerint bölcsek, és nem sok a hatalmas, nem sok az előkelő. Isten azonban azt választotta ki, ami a világ szemében balga, hogy megszégyenítse a bölcseket; s ami a világ szemében gyönge, azt választotta ki, hogy megszégyenítse az erőseket. Ami a világ előtt alacsonyrendű és megvetendő, azt választotta ki az Isten, a semminek látszókat, hogy megsemmisítse azokat, akik látszanak valaminek. Így senki sem dicsekedhet Isten előtt.<br>\nÁltala van nektek is életetek Krisztus Jézusban, aki Istentől bölcsességünkké, megigazulásunkká, megszentelődésünkké és megváltásunkká lett. Így teljesül az írás szava: „Aki dicsekszik, az Úrban dicsekedjék!”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 111,1-2.3-4.5-7a.7b-8.9",
+                    "teaser": "Válasz: <b>Boldog az az ember, * aki az Urat féli.</b> 1a. vers.",
+                    "text": "Válasz: <b>Boldog az az ember, * aki az Urat féli.</b> 1a. vers.<br>\nVagy: <b>Alleluja.</b> 6. szám.<br>\nElőénekes: Boldog ember, aki féli az Urat, * aki az Úr törvényében örömét leli.<br>\nHatalmas lesz ivadéka a földön, * áldott lesz az igazak nemzetsége.<br>\nHívek: Boldog az az ember, * aki az Urat féli.<br>\nVagy: Alleluja.<br>\nE: Dicsőség és gazdagság tölti be házát, * igazsága örökre megmarad.<br>\nAz igaz világít, mint fény a sötétségben, * igazságos, jóságos és irgalmas.<br>\nH: Boldog az az ember, * aki az Urat féli.<br>\nVagy: Alleluja.<br>\nE: Boldog ember, aki irgalmas, † és szívesen ad kölcsön, * aki a törvény szerint intézi minden dolgát.<br>\nNem tántorodik meg soha, * az igaz emléke örökké megmarad. <br>\nH: Boldog az az ember, * aki az Urat féli.<br>\nVagy: Alleluja.<br>\nE: Rossz hírtől nem kell félnie, * szíve nyugodt, mert az Úrban bízik.<br>\nSzíve erős, nem ismer félelmet, * ellenségei szégyenben maradnak.<br>\nH: Boldog az az ember, * aki az Urat féli.<br>\nVagy: Alleluja.<br>\nE: Bőséges adományt oszt a szegényeknek, † igazsága megmarad örökre, * feje dicsőségesen felemelkedik.<br>\nH: Boldog az az ember, * aki az Urat féli.<br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem. Jn 10,14 – 8 G. tónus.",
+                    "text": "Jézus mondja: † Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem. Jn 10,14 – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 9,35-38",
+                    "teaser": "Az aratnivaló sok, de a munkás kevés. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Nyilvános működése idején Jézus bejárt minden várost és falut. Tanított a zsinagógákban, hirdette országának örömhírét, meggyógyított minden betegséget és minden bajt. Ahogy végignézett az embereken, megesett a szíve rajtuk, mert olyanok voltak, mint a pásztor nélküli juhok: elcsigázottak és kimerültek.<br>\nAkkor így szólt tanítványaihoz: „Az aratnivaló sok, de a munkás kevés. Kérjétek az aratás Urát, küldjön munkásokat aratásába!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

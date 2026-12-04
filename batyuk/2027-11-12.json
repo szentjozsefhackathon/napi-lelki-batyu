@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2027-11-12",
+        "dayOfYear": "316",
+        "dayofWeek": "5",
+        "dayofWeekText": "péntek"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-11-12",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "32",
+            "dayofWeek": 5,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Jozafát püspök és vértanú",
+            "readingsBreviarId": "12.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Szent Jozafát püspök és vértanú (emléknap)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "vértanú férfi",
+                    "@Id": "6"
+                },
+                {
+                    "#text": "lelkipásztorok – püspökök",
+                    "@Id": "2"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK325Pentek",
+            "readingsId": "11-12",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bölcs 13,1-9",
+                    "teaser": "A teremtő Isten létezését a teremtmények bizonyítják.<br>Balgák azok, akik megrekednek a teremtett szépségeknél. ",
+                    "title": "OLVASMÁNY a Bölcsesség könyvéből",
+                    "text": "Így szól az örök Bölcsesség: Mind balga ember, akiben nincs istenismeret: a látható világ szépségéből nem ismeri fel azt, aki van, és nem fogja fel az alkotásból, hogy van Alkotó. Inkább a tüzet, a szelet, a vizet vagy a csillagok körét, a Holdat s a Napot tartja a világot kormányzó isteneknek. De hogyha isteneknek hitték ezeket elbájoló szépségükért, tudhatták volna, hogy e szépség Alkotója még dicsőbb. S ha megcsodálták mindezeknek munkáját és erejét, miért nem ismerték fel, hogy az Alkotójuk még hatalmasabb? Mert a teremtmények nagyságából, szépségéből összehasonlítás útján felismerhető a Teremtőjük létezése. Az ilyenek ellen mégis kevesebb a panaszunk, mert ők csak tévednek, miközben Istent keresik; hiszen meg akarják találni őt. Amikor ugyanis alkotásaival foglalkoznak és azokat vizsgálják, megejti szívünket azok látása, mert annyira szép az, amit látni lehet. Ezeknek ugyanakkor még sincs mentségük, mert ha tudásban annyira vitték, hogy át tudták kutatni a világot, hogyan lehet, hogy ennek Urát mégsem találták meg?",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 18,2-5",
+                    "teaser": "Válasz: <b>Istenünk dicsőségét * hirdetik az egek.</b> 2a. vers.",
+                    "text": "Válasz: <b>Istenünk dicsőségét * hirdetik az egek.</b> 2a. vers.<br>\nElőénekes: Isten dicsőségét az egek hirdetik, * a mennybolt vallja kezének művét.<br>\nEzt harsogja át egyik nap a másiknak, * erre oktatja éj az éjszakát.<br>\nHívek: Istenünk dicsőségét * hirdetik az egek.<br>\nE: Nem olyan hang ez, nem olyan beszéd, * hogy meg ne értenéd szavát.<br>\nMinden földre elhat szózatuk, * a földkerekség végéig eljut igéjük.<br>\nH: Istenünk dicsőségét * hirdetik az egek."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Nézzetek föl, és emeljétek föl fejeteket * mert elérkezett megváltástok ideje. Lk 21,28 – 10. tónus.",
+                    "text": "Nézzetek föl, és emeljétek föl fejeteket * mert elérkezett megváltástok ideje. Lk 21,28 – 10. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 17,26-37",
+                    "teaser": "Jézus második eljövetele mindenkit személyesen érint. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus így beszélt tanítványaihoz második eljöveteléről: „Mint ahogy Noé korában történt, úgy lesz az Emberfia napjaiban is. Ettek, ittak, házasodtak, férjhez mentek addig a napig, amíg Noé be nem szállt a bárkába. Akkor jött a vízözön, és elpusztította valamennyit. Ugyanígy történt Lót napjaiban is. Ettek és ittak, adtak és vettek, ültettek és építettek. De amelyik napon Lót elhagyta Szodomát, kénköves tűzeső hullott az égből, és elpusztította valamennyit. Ugyanígy lesz azon a napon is, amikor az Emberfia megjelenik. Aki abban az órában a háztetőn tartózkodik, és holmija van lenn a házban, le ne jöjjön érte, hogy elvigye! Aki a mezőn lesz, haza ne jöjjön! Emlékezzetek Lót feleségére! Aki meg akarja menteni életét, elveszíti azt; aki pedig elveszíti, megmenti azt az (örök) életre. Mondom nektek; azon az éjszakán ketten lesznek egy fekvőhelyen; az egyiket felveszik, a másikat otthagyják. Két asszony együtt őröl; az egyiket felveszik, a másikat otthagyják. Ketten lesznek a mezőn; az egyiket felveszik, a másikat otthagyják.” A tanítványok megkérdezték: „Hol lesz ez, Uram?” Azt felelte: „Ahol a holttest van, odagyűlnek a sasok.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Ef 4,1-7.11-13",
+                    "teaser": "Mindegyikünk Krisztus ajándékozásának mértéke szerint részesült a kegyelemben. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak az efezusiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nKérlek benneteket, én, aki fogoly vagyok az Úrban, hogy éljetek méltón ahhoz a hivatáshoz, amelyet kaptatok: teljes alázatban, szelídségben és türelemben. Viseljétek el egymást szeretettel. <br> Törekedjetek arra, hogy a béke kötelékével fenntartsátok a lelki egységet. Egy a Test és egy a Lélek, mint ahogy hivatástok is egy reményre szól.<br>\nEgy az Úr, egy a hit, egy a keresztség. Egy az Isten, mindnyájunk Atyja, aki minden fölött áll, mindent áthat és mindenben benne van.<br>\nMindegyikünk Krisztus ajándékozásának mértéke szerint részesült kegyelemben.<br>\nŐ némelyeket apostollá, másokat prófétává, ismét másokat evangélistává, pásztorrá és tanítóvá tett, hogy szolgálatuk betöltésére neveljék a szenteket, és fölépítsék Krisztus testét, amíg mindnyájan el nem jutunk a hitben és az Isten Fia megismerésében az egységre, és meglett emberré nem leszünk, elérve Krisztus teljes életkorának mértékére.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 1,1-2.3.4 és 6",
+                    "teaser": "Válasz: <b>Boldog az a férfi, * aki az Úr törvényében leli örömét.</b> 2a. vers.",
+                    "text": "Válasz: <b>Boldog az a férfi, * aki az Úr törvényében leli örömét.</b> 2a. vers.<br>\nElőénekes: Boldog ember, aki nem követi a gonoszok tanácsát, † nem lép a bűnösök útjára, * a gúnyolódok körében nem foglal helyet,<br>\nhanem az Úr törvényében leli örömét, * az ő parancsairól elmélkedik éjjel és nappal.<br>\nHívek: Boldog az a férfi, * aki az Úr törvényében leli örömét.<br>\nE: Olyan, mint a fa, melyet folyóvíz mellé ültettek, * mely idejében gyümölcsöt érlel.<br>\nNem fonnyad el a lombja, * siker koronázza minden tettét.<br>\nH: Boldog az a férfi, * aki az Úr törvényében leli örömét.<br>\nE: Nem így járnak a gonoszok, nem így, * hanem mint a polyva, melyet szétszór a szél.<br>\nMert az Úr őrzi az igazak útját, * a gonoszok útja pusztulás.<br>\nH: Boldog az a férfi, * aki az Úr törvényében leli örömét."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Maradjatok meg szeretetemben! * Aki bennem marad, és én őbenne, az bőséges termést hoz. Jn 15,9b.5b – 1. tónus.",
+                    "text": "Jézus mondja: † Maradjatok meg szeretetemben! * Aki bennem marad, és én őbenne, az bőséges termést hoz. Jn 15,9b.5b – 1. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 17,20-26",
+                    "teaser": "Azt akarom, hogy ott legyenek velem, ahol én vagyok. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Az utolsó vacsorán Jézus az égre emelte szemét és így imádkozott: „Szent Atyám, nemcsak tanítványaimért könyörgök, hanem azokért is, akik a szavukra hinni fognak bennem. Egy legyenek mindnyájan. Amint te, Atyám bennem vagy és én tebenned, úgy legyenek ők is mibennünk, és így elhiggye a világ, hogy te küldtél engem. Megosztottam velük a dicsőséget, amelyet nekem adtál, hogy egy legyenek, amint mi egy vagyunk: én őbennük, te énbennem, hogy így ők is teljesen egy legyenek, s megtudja a világ, hogy te küldtél engem, és szereted őket, amint engem szerettél. Atyám! Azt akarom, hogy akiket nekem adtál, ott legyenek velem, ahol én vagyok, s lássák dicsőségemet, amelyet nekem adtál, mivel már a világ teremtése előtt szerettél. Én igaz Atyám! A világ nem ismert meg, de én ismerlek, s ők is megismerték, hogy te küldtél engem. Megismertettem velük nevedet, és ezután is megismertetem, hogy a szeretet, amellyel engem szeretsz, bennük legyen, és én is őbennük legyek.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

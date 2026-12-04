@@ -1,0 +1,157 @@
+{
+    "date": {
+        "ISO": "2027-10-21",
+        "dayOfYear": "294",
+        "dayofWeek": "4",
+        "dayofWeekText": "csütörtök"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-10-21",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "29",
+            "dayofWeek": 4,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "13",
+            "required": "1",
+            "name": "évközi idő 29. hét, csütörtök",
+            "readingsBreviarId": "29C4",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "köznap",
+            "title": "évközi idő 29. hét, csütörtök (köznap)",
+            "colorId": "3",
+            "colorText": "zöld",
+            "comunia": null,
+            "celebrationKey": 0,
+            "readingsId": "EVK294Csutortok",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 6,19-23",
+                    "teaser": "A keresztény szabadság: Isten szolgálata. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nMost olyan egyszerűen akarok hozzátok szólni, hogy mindnyájan könnyen megértsétek. Ahogy egykor a tisztátalanság és gonoszság szolgálatában a bűnre adtátok magatokat, úgy adjátok most magatokat az igazság szolgálatában az életszentségre!<br>\nAmíg ugyanis a bűn szolgái voltatok, Krisztus igazsága szinte semmit sem jelentett számotokra. De mi hasznotok volt abból, ami miatt most szégyenkeztek? Hiszen annak következménye a halál. Most azonban felszabadultatok a bűn hatalmából, és Isten szolgái lettetek. Gyümölcsötök a megszentelődés, célotok az örök élet. A bűn következménye a halál, Isten kegyelmi ajándéka viszont az örök élet Jézus Krisztusban, a mi Urunkban.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 1,1-2.3.4.6",
+                    "teaser": "Válasz: <b>Boldog az az ember, * aki az Úrban bízik.</b> Zsolt 39,5a.",
+                    "text": "Válasz: <b>Boldog az az ember, * aki az Úrban bízik.</b> Zsolt 39,5a.<br>\nElőénekes: Boldog ember, aki nem követi a gonoszok tanácsát, † nem lép a bűnösök útjára, * a gúnyolódok körében nem foglal helyet,<br>\nhanem az Úr törvényében leli örömét, * az ő parancsairól elmélkedik éjjel és nappal.<br>\nHívek: Boldog az az ember, * aki az Úrban bízik.<br>\nE: Olyan, mint a fa, melyet folyóvíz mellé ültettek, * mely idejében gyümölcsöt érlel.<br>\nNem fonnyad el a lombja, * siker koronázza minden tettét.<br>\nH: Boldog az az ember, * aki az Úrban bízik.<br>\nE: Nem így járnak a gonoszok, nem így, * hanem mint a polyva, melyet szétszór a szél.<br>\nMert az Úr őrzi az igazak útját, * a gonoszok útja pusztulás.<br>\nH: Boldog az az ember, * aki az Úrban bízik."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Mindent elvetettem, sőt szemétnek tekintek, * csakhogy Krisztust elnyerjem, és őhozzá tartozzam. Fil 3,8-9 – 6. tónus.",
+                    "text": "Mindent elvetettem, sőt szemétnek tekintek, * csakhogy Krisztust elnyerjem, és őhozzá tartozzam. Fil 3,8-9 – 6. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 12,49-53",
+                    "teaser": "Krisztus evangéliumának sokan ellene mondanak.<br>Innen támad a sok szakadás és békétlenség a világon. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben Jézus így szólt tanítványaihoz:<br>\n„Azért jöttem, hogy tüzet gyújtsak a földön. Mi mást akarnék, mint hogy lángra lobbanjon. Keresztséggel kell megkereszteltetnem. Mennyire várom, hogy ez beteljesedjék!<br>\nAzt gondoljátok, azért jöttem, hogy békét hozzak a földre? Mondom nektek, nem azt, hanem szakadást. Ezentúl, ha öten lesznek egy házban, megoszlanak egymás között: három kettő ellen, és kettő három ellen. Szembekerül apa a fiával és fiú az apjával, anya a lányával és lány az anyjával, anyós a menyével és meny az anyósával.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2027-10-21",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "29",
+            "dayofWeek": 4,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": "Az Esztergom-Budapesti Főegyházmegyében",
+            "level": "12",
+            "required": "1",
+            "name": "Boldog IV. Károly király",
+            "readingsBreviarId": "21.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog IV. Károly király (tetszés szerinti emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "szent férfiak",
+                    "@Id": "10"
+                }
+            ],
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK294Csutortok",
+            "readingsId": "10-21",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 6,19-23",
+                    "teaser": "A keresztény szabadság: Isten szolgálata. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nMost olyan egyszerűen akarok hozzátok szólni, hogy mindnyájan könnyen megértsétek. Ahogy egykor a tisztátalanság és gonoszság szolgálatában a bűnre adtátok magatokat, úgy adjátok most magatokat az igazság szolgálatában az életszentségre!<br>\nAmíg ugyanis a bűn szolgái voltatok, Krisztus igazsága szinte semmit sem jelentett számotokra. De mi hasznotok volt abból, ami miatt most szégyenkeztek? Hiszen annak következménye a halál. Most azonban felszabadultatok a bűn hatalmából, és Isten szolgái lettetek. Gyümölcsötök a megszentelődés, célotok az örök élet. A bűn következménye a halál, Isten kegyelmi ajándéka viszont az örök élet Jézus Krisztusban, a mi Urunkban.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 1,1-2.3.4.6",
+                    "teaser": "Válasz: <b>Boldog az az ember, * aki az Úrban bízik.</b> Zsolt 39,5a.",
+                    "text": "Válasz: <b>Boldog az az ember, * aki az Úrban bízik.</b> Zsolt 39,5a.<br>\nElőénekes: Boldog ember, aki nem követi a gonoszok tanácsát, † nem lép a bűnösök útjára, * a gúnyolódok körében nem foglal helyet,<br>\nhanem az Úr törvényében leli örömét, * az ő parancsairól elmélkedik éjjel és nappal.<br>\nHívek: Boldog az az ember, * aki az Úrban bízik.<br>\nE: Olyan, mint a fa, melyet folyóvíz mellé ültettek, * mely idejében gyümölcsöt érlel.<br>\nNem fonnyad el a lombja, * siker koronázza minden tettét.<br>\nH: Boldog az az ember, * aki az Úrban bízik.<br>\nE: Nem így járnak a gonoszok, nem így, * hanem mint a polyva, melyet szétszór a szél.<br>\nMert az Úr őrzi az igazak útját, * a gonoszok útja pusztulás.<br>\nH: Boldog az az ember, * aki az Úrban bízik."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Mindent elvetettem, sőt szemétnek tekintek, * csakhogy Krisztust elnyerjem, és őhozzá tartozzam. Fil 3,8-9 – 6. tónus.",
+                    "text": "Mindent elvetettem, sőt szemétnek tekintek, * csakhogy Krisztust elnyerjem, és őhozzá tartozzam. Fil 3,8-9 – 6. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 12,49-53",
+                    "teaser": "Krisztus evangéliumának sokan ellene mondanak.<br>Innen támad a sok szakadás és békétlenség a világon. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben Jézus így szólt tanítványaihoz:<br>\n„Azért jöttem, hogy tüzet gyújtsak a földön. Mi mást akarnék, mint hogy lángra lobbanjon. Keresztséggel kell megkereszteltetnem. Mennyire várom, hogy ez beteljesedjék!<br>\nAzt gondoljátok, azért jöttem, hogy békét hozzak a földre? Mondom nektek, nem azt, hanem szakadást. Ezentúl, ha öten lesznek egy házban, megoszlanak egymás között: három kettő ellen, és kettő három ellen. Szembekerül apa a fiával és fiú az apjával, anya a lányával és lány az anyjával, anyós a menyével és meny az anyósával.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "Infó",
+                    "text": "Az Esztergom-Budapesti Főegyházmegyében."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Ef 6,10-13.18",
+                    "teaser": "A gonosz szellem támadásait lelki fegyverekkel kell visszaverni.",
+                    "title": "SZENTLECKE Szent Pál apostolnak az efezusiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nErősödjetek meg az Úrban az ő hatalmas ereje által! Öltsétek magatokra Isten fegyverzetét, hogy megállhassatok a sátán támadásaival szemben! Nem emberi gyengeségeink ellen kell ugyanis küzdenünk, hanem a gonosz szellem túlvilági hatalmasságai és erői ellen, amelyek a sötétség hatalmába akarják hajtani a világot.<br>\nÖltsétek tehát magatokra Isten teljes fegyverzetét, hogy a Gonosz támadása idején ellenállhassatok, és minden tekintetben helytálljatok!<br>\nSzüntelenül esedezzetek bensőséges könyörgéssel és imával a Szentlélekben! Legyetek éberek és állhatatosak az összes testvérekért mondott imádságban!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "",
+                    "teaser": "",
+                    "text": ""
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 7,21-27",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből  <br> ",
+                    "text": " Abban az időben Jézus így szólt tanítványaihoz:<br> A mennyek országába nem jut be mindenki, aki azt mondja nekem: „Uram! Uram!” Csak az, aki mennyei Atyám akaratát cselekszi. Azon a napon sokan mondják majd nekem: „Uram, Uram! Hát nem a te nevedben prófétáltunk? Nem a te nevedben űztük ki az ördögöket? Nem a te nevedben tettünk annyi csodát?” Én akkor kijelentem majd nekik, hogy nem ismertelek soha benneteket. Távozzatok színem elől, ti, gonosztevők!<br> Mert mindaz, aki meghallgatja szavaimat és szerintük cselekszik, ahhoz az okos emberhez hasonlít, aki a házát sziklára építette. Szakadt a zápor, ömlött az ár, süvített a szél, és nekizúdult a háznak, de az nem dőlt össze, mert sziklára épült.<br> Aki viszont hallgatja szavaimat, de nem követi azokat, ahhoz az ostoba emberhez hasonlít, aki a házát homokra építette. Szakadt a zápor, ömlött az ár, süvített a szél, nekizúdult a háznak; az összedőlt, és nagy romhalmaz lett belőle.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

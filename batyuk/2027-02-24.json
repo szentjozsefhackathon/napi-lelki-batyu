@@ -1,0 +1,71 @@
+{
+    "date": {
+        "ISO": "2027-02-24",
+        "dayOfYear": "55",
+        "dayofWeek": "3",
+        "dayofWeekText": "szerda"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-02-24",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "2",
+            "dayofWeek": 3,
+            "weekOfPsalter": "2",
+            "season": "6",
+            "seasonText": "nagyböjti idő",
+            "typeLocal": null,
+            "level": "7",
+            "required": "1",
+            "name": "Szent Mátyás apostol",
+            "readingsBreviarId": "24.2.",
+            "volumeOfBreviary": "II",
+            "celebrationType": "ünnep",
+            "title": "Szent Mátyás apostol (ünnep)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "apostolok",
+                    "@Id": "5"
+                }
+            ],
+            "celebrationKey": 0,
+            "readingsId": "02-24",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "ApCsel 1,15-17.20-26",
+                    "teaser": "A sors Mátyásra esett, így a tizenegy apostolhoz sorolták. ",
+                    "title": "SZENTLECKE az Apostolok Cselekedeteiből\t",
+                    "text": "Jézus mennybemenetele után egy alkalommal, amikor a testvérek mintegy százhúszan lehettek együtt, Péter szólásra emelkedett: „Testvérek, férfiak! Be kellett teljesednie az írásnak, amelyet a Szentlélek előre megmondott Dávid szája által Júdásról, azok vezetőjéről, akik elfogták Jézust. Közénk tartozott, és ő is részt kapott a mi szolgálatunkból. Benne van ugyanis a Zsoltárok könyvében: »Lakóhelyük váljék pusztasággá, ne legyen senki, aki sátrukat lakja«, továbbá: »Tisztségét kapja meg más«. Kell tehát, hogy azok közül a férfiak közül, akik mindig velünk voltak, amikor a mi Urunk, Jézus közöttünk járt-kelt – kezdve János keresztségétől egészen addig a napig, amikor felment a mennybe –, valaki velünk együtt tanúskodjék feltámadásáról.”<br>\nKijelöltek tehát kettőt: Józsefet, akit Barszabbásznak, vagy más néven Jusztusznak is hívtak, és Mátyást. Majd így imádkoztak: „Uram, te ismered mindenkinek a szívét, mutasd meg, kit választasz e kettő közül, hogy átvegye az apostoli szolgálatban azt a helyet, amelyet Júdás hűtlenül elhagyott, hogy az őt megillető helyre kerüljön.” Ezután sorsot vetettek. A sors Mátyásra esett, így őt a tizenegy apostolhoz sorolták.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 112,1-2.3-4.5-6.7-8",
+                    "teaser": "Válasz: <b>Odaültette az Úr őt * népének fejedelmei közé!</b> (4b. vers.) ",
+                    "text": "Válasz: <b>Odaültette az Úr őt * népének fejedelmei közé!</b> (4b. vers.) <br>\nVagy: <b>Alleluja.</b> 2. szám.<br>\nElőénekes: Dicsérjétek az Urat, ti, szolgái, * dicsérjétek az Úr nevét!<br>\nLegyen áldott az Úr neve * most és mindörökké!<br>\nHívek: Odaültette az Úr őt * népének fejedelmei közé!<br>\nVagy: Alleluja.<br>\nE: Dicsértessék az Úr neve, * napkelettől napnyugatig.<br>\nFölséges az Úr minden nép fölött, * dicsősége magasabb az egeknél.<br>\nH: Odaültette az Úr őt * népének fejedelmei közé!<br>\nVagy: Alleluja.<br>\nE: Ki olyan, mint a mi Istenünk, † aki a magasságban trónol, * lehajol, hogy letekintsen az égre és a földre.<br>\nH: Odaültette az Úr őt * népének fejedelmei közé!<br>\nVagy: Alleluja.<br>\nE: Az elhagyottat a porból magához vonja, * fölemeli a szegényt a sárból,<br>\nhogy odaültesse a gazdagok közé, * népének gazdagjai közé.<br>\nH: Odaültette az Úr őt * népének fejedelmei közé!<br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Én választottalak titeket a világból, † hogy menjetek és gyümölcsöt teremjetek, * és gyümölcsötök maradandó legyen, mondja az Úr. Jn 15,16 – 6. tónus.",
+                    "text": "Én választottalak titeket a világból, † hogy menjetek és gyümölcsöt teremjetek, * és gyümölcsötök maradandó legyen, mondja az Úr. Jn 15,16 – 6. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 15,9-17",
+                    "teaser": "Arra rendeltelek benneteket, hogy elmenjetek és gyümölcsöt hozzatok. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Jézus így tanított az utolsó vacsorán:<br>\n„Amint engem szeret az Atya, úgy szeretlek én is titeket. Maradjatok meg az én szeretetemben!<br>\nHa megtartjátok parancsaimat, megmaradtok szeretetemben, ahogy én is megtartottam Atyám parancsait, és megmaradok az ő szeretetében.<br>\nEzeket azért mondtam nektek, hogy az én örömöm legyen bennetek, és örömötök ezzel teljes legyen.<br>\nAz az én parancsom, hogy szeressétek egymást, amint én szerettelek titeket! Nagyobb szeretete senkinek sincs annál, mint annak, aki életét adja barátaiért. Ti barátaim vagytok, ha megteszitek, amit parancsolok nektek.\nNem mondalak titeket többé szolgának, mert a szolga nem tudja, mit tesz az ura. Barátaimnak mondalak benneteket, mert mindazt, amit hallottam Atyámtól, tudtul adtam nektek.<br>\nNem ti választottatok engem, hanem én választottalak titeket; és arra rendeltelek, hogy elmenjetek és gyümölcsöt hozzatok: maradandó gyümölcsöt. Bármit kértek az Atyától az én nevemben, megadja nektek.<br>\nAzt parancsolom nektek, hogy szeressétek egymást!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": ""
+        }
+    ]
+}

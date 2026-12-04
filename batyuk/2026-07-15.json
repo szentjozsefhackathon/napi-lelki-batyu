@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2026-07-15",
+        "dayOfYear": "196",
+        "dayofWeek": "3",
+        "dayofWeekText": "szerda"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-07-15",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "15",
+            "dayofWeek": 3,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Bonaventura püspök és egyháztanító",
+            "readingsBreviarId": "15.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Szent Bonaventura püspök és egyháztanító (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – püspökök",
+                    "@Id": "2"
+                },
+                {
+                    "#text": "egyháztanítók",
+                    "@Id": "4"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK153Szerda",
+            "readingsId": "07-15",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Iz 10,5-7.13-16",
+                    "teaser": "Isten a pogányokat is eszközül használja, hogy nevelje választott népét. ",
+                    "title": "OLVASMÁNY Izajás próféta könyvéből",
+                    "text": "Ezt mondja az Úr: Jaj, Asszíriának, haragom vesszejének; az ő kezére bíztam fenyítő parancsomat.<br>\nElküldtem őt a hűtlen nemzet ellen, parancsot adtam neki a nép ellen, amelyre haragszom,\nhogy zsákmányoljon, fosztogasson, és eltapossa, mint az út sarát.<br>\nDe Asszíria téved, hogyha elbizakodik, és szíve egyre csak azon gondolkodik, hogy eltiporjon és kiirtson nem kevés nemzetet.<br>\nNagy gőgjében ugyanis így gondolkodott: „Mindezt saját erőmből vittem végbe, és mindez bölcsességem műve volt, hogy országok határait tüntettem el, nagy fejedelmek kincseit raboltam el, és trónjaikról letaszítottam királyokat.<br>\nA népek kincseire, mint valami madárfészekre, nyújtottam kezem, és amint összeszednek elhagyott tojásokat, úgy szedtem össze én a földnek kincseit.<br>\nNem volt, aki mozdítani merte volna szárnyait, vagy csipogásra merte volna nyitni száját.” Így szólt akkor az Úr: „A fejsze vajon kérkedik-e azzal szemben, aki vág vele?\nVagy nagyzol-e a fűrész azzal szemben, aki húzza azt?<br>\nTalán bizony a vessző suhogtatja-e azt, aki fölvette, és a bot emeli-e az ember karját?”\nEzért az Úr, a Seregek Ura sorvadással sújtja majd Asszíria hőseit, és emésztő tűzzel hamvasztja el gőgös dicsőségüket.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 93,5-6.7-8.9-10.14-15",
+                    "teaser": "Válasz: <b>Urunk, Istenünk * nem hagyja el az ő népét.</b> (14a. vers. - 2. tónus)",
+                    "text": "Válasz: <b>Urunk, Istenünk * nem hagyja el az ő népét.</b> (14a. vers. - 2. tónus)<br>\nElőénekes: Uram, megalázzák népedet, * sanyargatják örökségedet. <br>\nÖzvegyet és jövevényt megölnek, * és árvákat legyilkolnak. <br>\nHívek: Urunk, Istenünk * nem hagyja el az ő népét.<br>\nE: Azt mondják: „Ezt nem látja az Úr, * ezt nem veszi észre Jákob Istene.”<br>\nÉrtsétek meg végre, ti, balgák a nép között; * ti, esztelenek, mikor tértek észre?<br>\nH: Urunk, Istenünk * nem hagyja el az ő népét.<br>\nE: Aki fület teremt, az nem hallana, * aki formálta szemünket, az ne látna?<br>\nAki népeket fenyít, az ne büntetne, * ő, aki bölcsességre oktatja az embert?<br>\nH: Urunk, Istenünk * nem hagyja el az ő népét.<br>\nE: Az Úr nem taszítja el népét, * és nem hagyja el örökségét, <br>\nmert igazságos lesz az ítélet, * és azt követi minden igaz szívű.<br>\nH: Urunk, Istenünk * nem hagyja el az ő népét."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Áldalak téged, Atyám, mennynek és földnek Istene, * mert feltártad a kicsinyeknek országod titkait. Vö. Mt 11,25 – 8 G. tónus.",
+                    "text": "Áldalak téged, Atyám, mennynek és földnek Istene, * mert feltártad a kicsinyeknek országod titkait. Vö. Mt 11,25 – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 11,25-27",
+                    "teaser": "Istent és az ő igazságait csak jóakaratú, alázatos emberek ismerhetik meg. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Abban az időben Jézus így fejezte be tanítását:<br>\nMagasztallak téged, Atyám, ég és föld Ura, mert elrejtetted mindezt a bölcsek és okosak elől, és kinyilatkoztattad a kicsinyeknek! Igen, Atyám, így tetszett ez neked! Az én Atyám mindent átadott nekem, és nem ismeri a Fiút senki más, csak az Atya, s az Atyát sem ismeri más, csak a Fiú, és akinek a Fiú ki akarja nyilatkoztatni.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Ef 3,14-19",
+                    "teaser": "Adja meg az Atyaisten, hogy megismerhessétek Krisztusnak minden értelmet meghaladó szeretetét. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak az efezusiakhoz írt leveléből ",
+                    "text": "Testvéreim!<br>\nMeghajtom térdemet az Atya előtt: tőle származik minden közösség az égben és a földön. Adja meg nektek dicsőségének gazdagsága szerint, hogy Lelke által megerősödjetek benső emberré, hogy a hittel Krisztus lakjék szívetekben, s gyökeret verjetek és alapot vessetek a szeretetben. Akkor majd fel tudjátok fogni az összes szenttel együtt, mi a szélesség és a hosszúság, a magasság és a mélység; megismeritek Krisztusnak minden értelmet meghaladó szeretetét, és beteltek az Isten egész teljességével.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,9.10.11.12.13.14",
+                    "teaser": "Válasz: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b> 12b. vers.",
+                    "text": "Válasz: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b> 12b. vers.<br>\nElőénekes: Hogyan tisztíthatja meg útját az ifjú? * Úgy, hogy megtartja tanításodat.<br>\nEgész szívemből téged kereslek, * ne engedd, hogy parancsaidtól eltérjek.<br>\nHívek: Én Uram, Istenem, * taníts meg igazságaidra engem! <br>\nE: Szívem mélyére rejtem szavadat, * nehogy vétkezzem ellened.<br> \nÁldott vagy, Uram, Istenem, * taníts meg igazságaidra engem!<br> \nH: Én Uram, Istenem, * taníts meg igazságaidra engem!<br>\nE: Elsorolom ajkammal * szádnak minden rendelését.<br>\nVégzéseid útján nagyobb örömre találok, * mint bármilyen gazdagságban.<br>\nH: Én Uram, Istenem, * taníts meg igazságaidra engem!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Egy a ti Atyátok, a mennyei, * és egy a ti tanítótok, a Krisztus. Mt 23,9b.10b – 8 G. tónus.",
+                    "text": "Egy a ti Atyátok, a mennyei, * és egy a ti tanítótok, a Krisztus. Mt 23,9b.10b – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 23,8-12",
+                    "teaser": "Aki legnagyobb köztetek, legyen a szolgátok. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben Jézus így beszélt a tanítványokhoz:<br>\n„Ti ne hívassátok magatokat mesternek, mert egy a ti Mesteretek, ti pedig mindnyájan testvérek vagytok. De atyának se hívjatok senkit a földön, mert egy a ti Atyátok, a mennyei. És tanítónak se hívassátok magatokat, hisz egy a ti tanítótok: Krisztus. Aki a legnagyobb köztetek, az legyen a többi szolgája. Aki önmagát felmagasztalja, azt megalázzák, és aki önmagát megalázza, azt felmagasztalják.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

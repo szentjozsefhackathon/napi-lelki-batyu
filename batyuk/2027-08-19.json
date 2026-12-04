@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2027-08-19",
+        "dayOfYear": "231",
+        "dayofWeek": "4",
+        "dayofWeekText": "csütörtök"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-08-19",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "20",
+            "dayofWeek": 4,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Bernát apát és egyháztanító",
+            "readingsBreviarId": "19.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Szent Bernát apát és egyháztanító (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "egyháztanítók",
+                    "@Id": "4"
+                },
+                {
+                    "#text": "szerzetes",
+                    "@Id": "9"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK204Csutortok",
+            "readingsId": "08-19",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bír 11,29-39a",
+                    "teaser": "Isten feltétlen Ura minden életnek.<br>A neki tett fogadalom halálosan komoly következményekkel jár.<br>Ez a szinte könyörtelen ősi hit nyilvánul meg Jefte fogadalmában. ",
+                    "title": "OLVASMÁNY a Bírák könyvéből",
+                    "text": "A bírák korában történt. – Az Úr lelke meghívta Jeftét, hogy népének vezére legyen. Ő harcosokat toborzott honfitársai közül, akikkel a pogány ammoniták ellen vonult, és fogadalmat tett az Úrnak: Ha az ammoniták népét most legyőzöm, és harcaimból békességgel hazaérkezem, aki házamból először szembejön velem, azt hálaáldozatul az Úrnak szentelem!<br>\nJefte kivonult a pogány ammoniták ellen, és az Úr győzelemre is segítette őt. Súlyos vereséget mért rájuk, úgyhogy mintegy húsz városon keresztül űzte őket, egészen a szőlőhegyeken túl fekvő Abal városáig. A választott nép fiai ekkor ennyire megalázták az ammonitákat.<br>\nAmikor azután Jefte hazatért, eléje jött egyetlen leánya, hogy zeneszó mellett tánccal köszöntse őt. Más gyermeke nem is volt. Ennek láttán Jefte megszaggatta ruháit, és így siránkozott: Jaj, nekem, leányom!<br>\nJöttöddel balszerencsét hozol rám, a porba taszítottál.<br>\nMert amit megfogadtam s az Úrnak adtam: megmásíthatatlan!<br>\nA leány erre így válaszolt: Ha fogadalmat tettél, atyám, állnod kell szavad!<br>\nTedd velem, amit fogadtál, hiszen megadta az Úr, hogy legyőzd elnyomóidat, az ammonitákat!<br>\nEzután így folytatta: Csak egyetlen kérésemet teljesítsd, atyám: Két hónapra hadd vonuljak a hegyek közé társnőimmel, hogy elsirassam hajadon sorsomat: (férj és gyermek nélküli halálomat!)\nApja el is bocsátotta őt két hónapra. Az pedig leánytársaival kivonult a hegyekbe, hogy elsirassa szomorú hajadon sorsát. Két hónap múlva visszatért atyjához, aki teljesítette fogadalmát.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 39,5.7-8a.8b-9.10",
+                    "teaser": "Válasz: <b>Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.</b> Vö. 8a. és 9a. vers.",
+                    "text": "Válasz: <b>Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.</b> Vö. 8a. és 9a. vers.<br>\nElőénekes: Boldog, aki bizalmát az Úrba veti, * és mit sem vár az álnok embertől.<br>\nHívek: Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.<br>\nE: Sem véres, sem ételáldozat nem kellett neked, * fülemet azonban megnyitottad.<br>\nNem követeltél égő- és engesztelő áldozatot, * így szóltam akkor: „Íme, eljövök.”<br>\nH: Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.<br>\nE: A könyvtekercsben rólam írva áll, * hogy akaratodat teljesítsem. <br>\nErre vágyom, Istenem, * törvényed szívemet örömmel tölti el.<br>\nH: Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz. <br>\nE: Igazságodat hirdetem a nagy közösségben, * ajkam el nem hallgat, Uram, jól tudod.<br>\nH: Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Bár hallgatnátok ma Isten szavára! * Ne legyetek többé keményszívűek! Zsolt 94,8ab – 12. tónus.",
+                    "text": "Bár hallgatnátok ma Isten szavára! * Ne legyetek többé keményszívűek! Zsolt 94,8ab – 12. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 22,1-14",
+                    "teaser": "Isten mindenkit meghív az Egyházba és az örök üdvösségre. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Abban az időben Jézus ismét példabeszédekben szólt a főpapokhoz és a nép véneihez: A mennyek országa olyan, mint amikor egy király menyegzőt rendezett a fiának. Elküldte szolgáit, hogy szóljanak a meghívottaknak, jöjjenek a menyegzőre. Ők azonban nem akartak jönni. Erre más szolgákat küldött: „Mondjátok meg a meghívottaknak: Íme, a lakomát elkészítettem. Ökreim és hizlalt állataim leöltem. Minden készen áll, jöjjetek a menyegzőre!” De azok mindezzel mit sem törődve szétszéledtek: az egyik a földjére ment, a másik az üzlete után nézett. A többiek pedig a szolgáknak estek: összeverték, sőt meg is ölték őket. A király nagy haragra lobbant. Elküldte seregeit, és felkoncoltatta a gyilkosokat, városukat pedig felégette. Azután így szólt a szolgákhoz: „A menyegző kész, de a meghívottak nem voltak rá méltók. Menjetek hát ki az útkereszteződésekre, és akit csak találtok, hívjátok el a menyegzőre!” A szolgák kimentek az utakra és összeszedtek mindenkit, akit csak találtak, gonoszokat és jókat egyaránt. A lakodalmas ház megtelt vendégekkel.<br>\nAmikor a király bejött, hogy megszemlélje a vendégeket, meglátott köztük egy embert, aki nem volt menyegzős ruhába öltözve. Megszólította: „Barátom, hogy jöhettél be ide, ha nincs menyegzős ruhád?” De az csak hallgatott. Erre a király megparancsolta a szolgáknak: „Kezét-lábát kötözzétek meg, és dobjátok ki a külső sötétségre! Ott sírás lesz és fogcsikorgatás!”<br>\nSokan vannak a meghívottak, de kevesen a választottak!",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Sir 15,1-6",
+                    "teaser": "Betölti őt a bölcsesség és értelem lelkével. ",
+                    "title": "OLVASMÁNY Sirák fia könyvéből\t",
+                    "text": "Aki Istent féli, jót cselekszik, és aki kitart az igazság mellett, el is nyeri azt. Az igazság elébe siet, mint tiszteletreméltó anya, és mint ifjú hitves, úgy fogadja őt.<br>\nTáplálja őt az élet és értelem kenyerével, és a bölcsesség üdvöt adó vizével itatja. Az istenfélő támaszra talál a bölcsességben, és meg nem inog, benne reménykedik és meg nem szégyenül. A bölcsesség felmagasztalja őt az emberek előtt.<br>\nAmikor megnyitja száját a gyülekezetben, betölti őt a bölcsesség és az értelem, és a dicsőség ruháját adja reá. Elárasztja örömmel és ujjongással, és örök hírnévvel ajándékozza meg.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,9.10.11.12.13.14",
+                    "teaser": "Válasz: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b> 12b. vers.",
+                    "text": "Válasz: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b> 12b. vers.<br>\nElőénekes: Hogyan tisztíthatja meg útját az ifjú? * Úgy, hogy megtartja tanításodat.<br>\nEgész szívemből téged kereslek, * ne engedd, hogy parancsaidtól eltérjek.<br>\nHívek: Én Uram, Istenem, * taníts meg igazságaidra engem!<br>\nE: Szívem mélyére rejtem szavadat, * nehogy vétkezzem ellened. <br>\nÁldott vagy, Uram, Istenem, * taníts meg igazságaidra engem! <br>\nH: Én Uram, Istenem, * taníts meg igazságaidra engem!<br>\nE: Elsorolom ajkammal * szádnak minden rendelését.<br>\nVégzéseid útján nagyobb örömre találok, * mint bármilyen gazdagságban.<br>\nH: Én Uram, Istenem, * taníts meg igazságaidra engem!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Maradjatok meg szeretetemben! * Aki bennem marad, és én őbenne, az bőséges termést hoz. Jn 15,9b.5b – 1. tónus.",
+                    "text": "Jézus mondja: † Maradjatok meg szeretetemben! * Aki bennem marad, és én őbenne, az bőséges termést hoz. Jn 15,9b.5b – 1. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 17,20-26",
+                    "teaser": "Azt akarom, hogy ott legyenek velem, ahol én vagyok. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Az utolsó vacsorán Jézus az égre emelte szemét és így imádkozott:\n„Szent Atyám, nemcsak tanítványaimért könyörgök, hanem azokért is, akik a szavukra hinni fognak bennem.<br>\nEgy legyenek mindnyájan. Amint te, Atyám bennem vagy és én tebenned, úgy legyenek ők is mibennünk, és így elhiggye a világ, hogy te küldtél engem. Megosztottam velük a dicsőséget, amelyet nekem adtál, hogy egy legyenek, amint mi egy vagyunk: én őbennük, te énbennem, hogy így ők is teljesen egy legyenek, s megtudja a világ, hogy te küldtél engem, és szereted őket, amint engem szerettél.<br>\nAtyám! Azt akarom, hogy akiket nekem adtál, ott legyenek velem, ahol én vagyok, s lássák dicsőségemet, amelyet nekem adtál, mivel már a világ teremtése előtt szerettél.<br>\nÉn igaz Atyám! A világ nem ismert meg, de én ismerlek, s ők is megismerték, hogy te küldtél engem.<br>\nMegismertettem velük nevedet, és ezután is megismertetem, hogy a szeretet, amellyel engem szeretsz, bennük legyen, és én is őbennük legyek.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

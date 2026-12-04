@@ -1,0 +1,71 @@
+{
+    "date": {
+        "ISO": "2027-09-07",
+        "dayOfYear": "250",
+        "dayofWeek": "2",
+        "dayofWeekText": "kedd"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-09-07",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "23",
+            "dayofWeek": 2,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": "A szlovákiai egyházmegyékben: emléknap",
+            "level": "7",
+            "required": "1",
+            "name": "Szent Márk, István és Menyhért áldozópapok, kassai vértanúk",
+            "readingsBreviarId": "7.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "ünnep",
+            "title": "Szent Márk, István és Menyhért áldozópapok, kassai vértanúk (ünnep)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "több vértanú",
+                    "@Id": "7"
+                }
+            ],
+            "celebrationKey": 0,
+            "readingsId": "09-07",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bölcs 3,1-9",
+                    "teaser": "Az igazak halálát Isten úgy fogadja, mint egészen elégő áldozatot. ",
+                    "title": "OLVASMÁNY a Bölcsesség könyvéből\t",
+                    "text": "Így szól az örök Bölcsesség:<br>\nAz igazak lelke Isten kezében van, és a halál kínja nem érheti őket.<br>\nAz esztelenek szemében úgy látszott, hogy meghaltak; a világból való távozásukat balsorsnak vélték, elmenetelüket megsemmisülésnek.<br>\nŐk azonban békességben vannak.<br>\nMert ha az emberek szemében szenvedtek is, a reményük telve volt halhatatlansággal.<br>\nKevés fenyítés után nagy jótéteményekben részesülnek, mert Isten próbára tette és magához méltónak találta őket.<br>\nMint aranyat a kohóban, megvizsgálta és elfogadta őket egészen elégő áldozatul.<br>\nAz (utolsó) ítélet idején majd felragyognak az igazak, és olyanok lesznek, mint a szikra, amely a tarlón tovaharapódzik.<br>\nNemzetek fölött ítélkeznek majd, és népeken uralkodnak: és az Úr lesz a királyuk mindörökre.<br>\nAkik benne bíztak, akkor majd megismerik az igazságot, és akik hűségesek voltak, szeretetben nála maradnak, mert kegyelem és irgalom lesz választottainak osztályrésze.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 125,1-2ab.2cd-3.4-5.6",
+                    "teaser": "Válasz: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b> (5. vers. - 8. G tónus)",
+                    "text": "Válasz: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b> (5. vers. - 8. G tónus)<br>\nElőénekes: Midőn az Úr hazahívta Sionnak foglyait, * olyanok voltunk, mint akik álmodnak.<br>\nMegtelt akkor örömmel az ajkunk, * és a nyelvünk ujjongással. <br>\nHívek: Akik könnyek között vetnek, * majd ujjongva aratnak. <br>\nE: Akkor így beszéltek a nemzetek: * „Az Úr nagy dolgot művelt vélük.”<br>\nHatalmas dolgot művelt az Úr vélünk, * azért szívből ujjongunk.<br>\nH: Akik könnyek között vetnek, * majd ujjongva aratnak.<br>\nE: Fordítsd, Uram, jóra sorsunkat, * amint megárasztod délen a folyókat.<br>\nAkik könnyek között vetnek, * majd ujjongva aratnak.<br>\nH: Akik könnyek között vetnek, * majd ujjongva aratnak.<br>\nE: Sírva viszik a magot, mikor vetni indulnak, * de ujjongva jönnek, jönnek és hozzák kévéiket.<br>\nH: Akik könnyek között vetnek, * majd ujjongva aratnak."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Boldog, aki a kísértést kiállja, † mert miután kiállta a próbát, * elnyeri az örök élet koronáját. Jak 1,12 – 3. tónus.",
+                    "text": "Boldog, aki a kísértést kiállja, † mert miután kiállta a próbát, * elnyeri az örök élet koronáját. Jak 1,12 – 3. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 10,28-33",
+                    "teaser": "Ne féljetek azoktól, akik megölik a testet! ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben Jézus ezt mondta apostolainak ne féljetek azoktól, akik megölik a testet, de a lelket nem tudják megölni. Inkább attól féljetek, aki a lelket is, a testet is a pokolba taszíthatja.<br>\nEgy fillérért ugye két verebet adnak? És mégsem hull a földre egy se közülük Atyátok tudta nélkül! Nektek pedig minden szál hajatokat számon tartják! Ne féljetek hát: sokkal többet értek ti a verebeknél!<br>\nHa valaki megvall engem az emberek előtt, én is megvallom őt Atyám előtt, aki a mennyekben van. De ha valaki megtagad engem az emberek előtt, én is megtagadom őt Atyám előtt, aki a mennyekben van.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": ""
+        }
+    ]
+}

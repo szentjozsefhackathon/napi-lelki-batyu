@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2025-02-05",
+        "dayOfYear": "36",
+        "dayofWeek": "3",
+        "dayofWeekText": "szerda"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-02-05",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "4",
+            "dayofWeek": 3,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Ágota szűz és vértanú",
+            "readingsBreviarId": "5.2.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Szent Ágota szűz és vértanú (emléknap)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "vértanú nő",
+                    "@Id": "15"
+                },
+                {
+                    "#text": "szüzek",
+                    "@Id": "11"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK043Szerda",
+            "readingsId": "02-05",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Zsid 12,4-7.11-15",
+                    "teaser": "Akit szeret az Isten, azt próbára teszi.",
+                    "title": "SZENTLECKE a Zsidókhoz írt levélből",
+                    "text": "Testvéreim! <br>\nA bűn elleni küzdelemben még nem álltatok ellen véretek ontásáig és megfeledkeztetek a vigasztalásról, mely nektek, mint fiaknak szól: Fiam, ne kicsinyeld le az Úr fenyítését, és ne csüggedj el, ha korhol!<br>\nAkit az Úr szeret, megfenyíti, és megostorozza minden fiát, akit kedvel.<br>\nA fenyítések között is maradjatok állhatatosak! Isten úgy bánik veletek, mint fiaival. Melyik az a fiú, akit atyja meg ne fenyítene? A jelenben ugyan minden fenyíték inkább szomorúságot okoz, mint örömet, később azonban az igazi élet és a béke gyümölcsét hozza annak, aki elviselte.<br>\nEzért emeljétek föl a lankadt kezeket, a megroggyant térdet nyújtsátok ki. Járjatok egyenesen, hogy a megbénult tag ki ne ficamodjék, hanem inkább meggyógyuljon! Törekedjetek az életszentségre és a békességre mindenkivel! Enélkül senki sem látja meg az Urat.<br>\nÜgyeljetek arra, hogy Isten kegyelmét senki el ne hanyagolja! És senki se legyen mérgező gyökérré, amely felnövekedve kárt okoz, és megfertőz másokat!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 102,1-2.13-14.17-18a",
+                    "teaser": "Válasz: <b>Örökkévaló az Úr irgalma * mindazokon, kik őt félik.</b> (Vö. 17. vers. - 11. tónus)",
+                    "text": "Válasz: <b>Örökkévaló az Úr irgalma * mindazokon, kik őt félik.</b> (Vö. 17. vers. - 11. tónus)<br>\nElőénekes: Áldjad, lelkem, az Urat, * egész bensőm az ő szent nevét áldja.<br>\nÁldjad, lelkem, az Urat, * és ne feledd, hogy hozzád milyen jó volt.<br>\nHívek: Örökkévaló az Úr irgalma * mindazokon, kik őt félik.<br>\nE: Ahogyan az atya megkönyörül fiain, * úgy könyörül meg az Úr az istenfélőn.<br>\nŐ jól tudja, hogy miből formált, * nem felejti, hogy porból lettünk.<br>\nH: Örökkévaló az Úr irgalma * mindazokon, kik őt félik.<br>\nE: Örökkévaló az Úr irgalma mindazokon, kik őt félik, * és a fiak fiaival az ő igazsága,<br>\nazokkal, akik szövetségét híven őrzik, * és hűségesen teljesítik parancsait.<br>\nH: Örökkévaló az Úr irgalma * mindazokon, kik őt félik."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: „Juhaim hallgatnak szavamra; * ismerem őket, és ők a nyomomban járnak.” Jn 10,27 – 1 D<sup><small>2</small></sup>. tónus.",
+                    "text": "Jézus mondja: „Juhaim hallgatnak szavamra; * ismerem őket, és ők a nyomomban járnak.” Jn 10,27 – 1 D<sup><small>2</small></sup>. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 6,1-6",
+                    "teaser": "A názáretiek nem ismerik fel Jézusban a Megváltót, mert nincs hitük.",
+                    "title": " † EVANGÉLIUM Szent Márk könyvéből ",
+                    "text": "Abban az időben Jézus hazament Názáretbe. Tanítványai elkísérték. Amikor elérkezett a szombat napja, tanítani kezdett a zsinagógában. Sok hallgatták, és csodálkozva mondogatták: „Honnét vette ezt? Miféle bölcsesség ez, amely neki adatott? És a csodák, amelyeket kezével véghezvisz! Nem az ács ez, Mária fia, Jakab, József, Júdás és Simon rokona? S ugye nővérei is itt élnek közöttünk?” És megbotránkoztak benne. Jézus erre megjegyezte: „Nem vetik meg a prófétát, csak a hazájában, rokonai körében, a saját házában.” Nem is tehetett ott csodát, csupán néhány beteget gyógyított meg, kézrátétellel. Maga is csodálkozott hitetlenségükön.",
+                    "ending": " Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Kor 1,26-31",
+                    "teaser": null,
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből\t",
+                    "text": "Testvéreim!<br>\nGondoljatok csak meghívástokra! Nem sokan vannak köztetek, akik a világ szerint bölcsek, és nem sok a hatalmas, nem sok az előkelő. Isten azonban azt választotta ki, ami a világ szemében balga, hogy megszégyenítse a bölcseket; s ami a világ szemében gyönge, azt választotta ki, hogy megszégyenítse az erőseket. Ami a világ előtt alacsonyrendű és megvetendő, azt választotta ki az Isten, a semminek látszókat, hogy megsemmisítse azokat, akik látszanak valaminek. Így senki sem dicsekedhet Isten előtt.<br>\nÁltala van nektek is életetek Krisztus Jézusban, aki Istentől bölcsességünkké, megigazulásunkká, megszentelődésünkké és megváltásunkká lett. Így teljesül az írás szava: „Aki dicsekszik, az Úrban dicsekedjék!”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 30,3cd-4.6 és 8ab.16bc és 17",
+                    "teaser": "Válasz: <b>Én Uram, én Istenem, * kezedbe ajánlom lelkemet.</b> Vö. 6. vers.",
+                    "text": "Válasz: <b>Én Uram, én Istenem, * kezedbe ajánlom lelkemet.</b> Vö. 6. vers.<br>\nElőénekes: Légy oltalmazó sziklaváram és megerősített házam, * hogy megszabadíts engem!<br>\nErősségem és menedékem te vagy nékem, * nevedért vezess és irányíts engem!<br>\nHívek: Én Uram, én Istenem, * kezedbe ajánlom lelkemet.<br>\nE: Kezedbe ajánlom lelkemet, * megváltottál engem, Uram, igazság Istene.<br>\nUjjongok és örvendezem irgalmasságod miatt, * mert kicsiny voltomat tekintetre méltattad.<br>\nH: Én Uram, én Istenem, * kezedbe ajánlom lelkemet.<br>\nE: Ragadj ki az ellenség kezéből, * és azoktól, akik üldöznek engem. <br>\nRagyogjon föl arcod szolgád fölött, * irgalmasságodban szabadíts meg engem. <br>\nH: Én Uram, én Istenem, * kezedbe ajánlom lelkemet."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Boldogok vagytok, ha gyalázatot szenvedtek Krisztusért, * mert Isten Lelke nyugszik rajtatok. 1Pét 4,14 – 10. tónus.",
+                    "text": "Boldogok vagytok, ha gyalázatot szenvedtek Krisztusért, * mert Isten Lelke nyugszik rajtatok. 1Pét 4,14 – 10. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 9,23-26",
+                    "teaser": "Aki nem félti az életét Krisztusért, megmenti azt az örök életre.",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Amikor Péter apostol megvallotta, hogy Jézus a Messiás, akkor az Úr így szólt az egész néphez: „Aki utánam akar jönni, tagadja meg magát, vegye föl mindennap a keresztjét, és úgy kövessen engem! Mert aki meg akarja menteni életét, elveszíti azt. De aki elveszíti életét énmiattam, megmenti azt.<br>\nMit használ az embernek, ha az egész világot megnyeri is, önmagát azonban elveszíti, és romlásba dönti?<br>\nAki ugyanis szégyell engem és szégyelli tanításomat, azt az Emberfia is szégyellni fogja, amikor majd eljön a maga, az Atya és a szent angyalok dicsőségében.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

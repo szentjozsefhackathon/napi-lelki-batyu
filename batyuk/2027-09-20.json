@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2027-09-20",
+        "dayOfYear": "263",
+        "dayofWeek": "1",
+        "dayofWeekText": "hétfő"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-09-20",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "25",
+            "dayofWeek": 1,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Kim Tae-gon Szent András áldozópap, Csong Ha-szang Szent Pál és társaik, koreai vértanúk",
+            "readingsBreviarId": "20.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Kim Tae-gon Szent András áldozópap, Csong Ha-szang Szent Pál és társaik, koreai vértanúk (emléknap)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "több vértanú",
+                    "@Id": "7"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK251Hetfo",
+            "readingsId": "09-20",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Ezd 1,1-6",
+                    "teaser": "A perzsák királya megengedi, hogy a választott nép visszatérjen ősi hazájába, és Jeruzsálemben felépítse az Úr templomát. Megparancsolja, hogy mindenki segítsen a templomépítésben. ",
+                    "title": "OLVASMÁNY Ezdrás könyvéből",
+                    "text": "Kürosz, perzsa király uralkodásának első esztendejében teljesítette az Úr, amit Jeremiás által megjövendölt. Az Úr arra indította ugyanis a király szívét, hogy a következő írásbeli rendelkezést tegye közzé egész birodalmában.\nÍgy szól Kürosz perzsa király parancsa:<br>\n„A föld minden országának urává tett engem az Úr, az ég Istene. Ő hagyta meg nekem, hogy felépítsem templomát Jeruzsálemben, Júdea fővárosában. Aki tehát ebből a népből még országunkban él, sietve induljon Jeruzsálembe, amely Júdeában van! Legyen vele az ő Istene, hogy segítse felépíteni az Úrnak, Izrael Istenének templomát. Ő ugyanis az az Isten, aki Jeruzsálemben lakozik. Országunk többi lakosai viszont mindenütt segítsék a hazatérőket, bárhol lakjanak is: ezüsttel, arannyal, felszereléssel, jószággal – azon felül, amit önként és szabadon felajánlanak Isten jeruzsálemi templomának javára.”<br>\nElindultak erre Júda és Benjámin családjának vezető emberei a papokkal, levitákkal és mindazokkal, akiket Isten arra indított sugallatával, hogy hazatérjenek Jeruzsálembe, felépíteni az Úr templomát. A környező lakosság segítségükre volt minden munkájukban: ezüsttel, arannyal, felszereléssel, jószággal és egyéb holmikkal, azon felül, amit ajándékul adtak a templomra, önkéntesen és szabadon.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 125,1-6",
+                    "teaser": "Válasz: <b>Hatalmas dolgot * művelt az Úr vélünk.</b> 3. vers.",
+                    "text": "Válasz: <b>Hatalmas dolgot * művelt az Úr vélünk.</b> 3. vers.<br>\nElőénekes: Midőn az Úr hazahívta Sionnak foglyait, * olyanok voltunk, mint akik álmodnak.<br>\nMegtelt akkor örömmel az ajkunk, * és a nyelvünk ujjongással.<br>\nHívek: Hatalmas dolgot * művelt az Úr vélünk.<br>\nE: Akkor így beszéltek a nemzetek: * „Az Úr nagy dolgot művelt vélük.”<br>\nHatalmas dolgot művelt az Úr vélünk, * azért szívből ujjongunk.<br>\nH: Hatalmas dolgot * művelt az Úr vélünk.<br>\nE: Fordítsd, Uram, jóra sorsunkat, * amint megárasztod délen a folyókat.<br>\nAkik könnyek között vetnek, * majd ujjongva aratnak.<br>\nH: Hatalmas dolgot * művelt az Úr vélünk.<br>\nE: Sírva viszik a magot, mikor vetni indulnak, * de ujjongva jönnek, jönnek, és hozzák kévéiket.<br>\nH: Hatalmas dolgot * művelt az Úr vélünk."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Úgy világítson a ti világosságtok az emberek körében, * hogy jótetteitek láttán Atyátokat dicsőítsék! Mt 5,16 – 3 a. tónus.",
+                    "text": "Úgy világítson a ti világosságtok az emberek körében, * hogy jótetteitek láttán Atyátokat dicsőítsék! Mt 5,16 – 3 a. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 8,16-18",
+                    "teaser": "A keresztény ember hivatása az, hogy világítson másoknak. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus egyszer így beszélt tanítványaihoz:<br>\nHa valaki lámpát gyújt, nem takarja le, vagy nem rejti az ágy alá. Inkább felteszi a tartójára, hogy aki belép a házba, világosságot találjon.<br>\nSemmi sincs elrejtve, ami nyilvánosságra ne jutna; és nincs olyan titok, ami ki ne derülne, és nyilvánvalóvá ne lenne.<br>\nÜgyeljetek hát, hogy milyen figyelemmel hallgattok! Akinek ugyanis van, az még kap hozzá; akinek pedig nincsen, az még azt is elveszíti, amiről azt vélte, hogy az övé.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "Infó",
+                    "text": "A Notitiae „liturgikus közlöny” 2015-ös száma szerint az olvasmány: Bölcs 3,1-9. A kék Szentek Olvasmányai könyvben viszont még a régi van benne.  "
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Bölcs 3,1-9",
+                    "teaser": "Krisztusért olyanok vagyunk, mint akiket halálra szántak, mégis élnek.",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt második leveléből\t",
+                    "text": "Testvéreim!<br>\nÚgy viselkedünk minden helyzetben, mint Isten szolgái! Nagy türelemmel viseljük a nyomorúságot, a szükséget és a szorongatást! Vállaljuk, hogy megverjenek, börtönbe zárjanak és tüntessenek ellenünk!<br>\nFáradunk, virrasztunk, böjtölünk!<br>\nSzolgálunk feddhetetlen élettel, tudással, türelemmel, a Szentlélekben, őszinte szeretettel!\nHirdetjük az igazságot Isten erejével, harcolunk az igaz ügyért, és védjük minden erőnkkel: akár siker ér, akár kudarc, akár gyalázat, akár dicséret!<br>\nCsalónak mondhatnak, mégis igazak vagyunk; ismeretlenek lehetünk, mégis jól ismernek; meghalhatunk, és mégis élünk; megfenyíthetnek, mégsem halunk bele.<br>\nMegszomoríthatnak, mégis folyton derűsek vagyunk; szegények vagyunk, mégis sok embert gazdagítunk; semmink sincsen, mégis a miénk minden.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 125,l-2ab.2cd-3.4-5.6",
+                    "teaser": "Válasz: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b>  5. vers.",
+                    "text": "Válasz: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b>  5. vers.<br>\nElőénekes: Midőn az Úr hazahívta Sionnak foglyait, * olyanok voltunk, mint akik álmodnak.<br>\nMegtelt akkor örömmel az ajkunk, * és a nyelvünk ujjongással. <br>\nHívek: Akik könnyek között vetnek, * majd ujjongva aratnak.<br>\nE: Akkor így beszéltek a nemzetek: * „Az Úr nagy dolgot művelt vélük.”<br>\nHatalmas dolgot művelt az Úr vélünk, * azért szívből ujjongunk. <br>\nH: Akik könnyek között vetnek, * majd ujjongva aratnak. <br>\nE: Fordítsd, Uram, jóra sorsunkat, * amint megárasztod délen a folyókat.<br>\nAkik könnyek között vetnek, * majd ujjongva aratnak.<br>\nH: Akik könnyek között vetnek, * majd ujjongva aratnak. <br>\nE: Sírva viszik a magot, mikor vetni indulnak, * de ujjongva jönnek, jönnek és hozzák kévéiket.<br>\nH: Akik könnyek között vetnek, * majd ujjongva aratnak."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Menjetek, tegyetek tanítványommá minden népet! * Én veletek vagyok a világ végéig. Mt 28,19a.20b – 5. tónus. ",
+                    "text": "Jézus mondja: † Menjetek, tegyetek tanítványommá minden népet! * Én veletek vagyok a világ végéig. Mt 28,19a.20b – 5. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 9,23-26",
+                    "teaser": "Aki nem félti az életét Krisztusért, megmenti azt az örök életre. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Amikor Péter apostol megvallotta, hogy Jézus a Messiás, akkor az Úr így szólt az egész néphez: „Aki utánam akar jönni, tagadja meg magát, vegye föl mindennap a keresztjét, és úgy kövessen engem! Mert aki meg akarja menteni életét, elveszíti azt. De aki elveszíti életét énmiattam, megmenti azt. <br>\nMit használ az embernek, ha az egész világot megnyeri is, önmagát azonban elveszíti, és romlásba dönti?<br>\nAki ugyanis szégyell engem és szégyelli tanításomat, azt az Emberfia is szégyellni fogja, amikor majd eljön a maga, az Atya és a szent angyalok dicsőségében.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

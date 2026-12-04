@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2025-10-25",
+        "dayOfYear": "298",
+        "dayofWeek": "6",
+        "dayofWeekText": "szombat"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-10-25",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "29",
+            "dayofWeek": 6,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": "A Pécsi Egyházmegyében: az egyházmegye társvédőszentje; főünnep.\nA szlovákiai egyházmegyékben: tetszés szerinti emléknap",
+            "level": "10",
+            "required": "1",
+            "name": "Szent Mór püspök",
+            "readingsBreviarId": "25.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Szent Mór püspök (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – püspökök",
+                    "@Id": "2"
+                },
+                {
+                    "#text": "szerzetes",
+                    "@Id": "9"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK296Szombat",
+            "readingsId": "10-25",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 8,1-11",
+                    "teaser": "A mennyei Atya, aki Jézust is feltámasztotta a halálból, bennünket is életre kelt a Szentlélek erejével. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nNincs semmi ítéletre méltó azokban, akik Jézus Krisztusban élnek. Hiszen a lélek törvénye, amelyet a Jézus Krisztusban való élet ad, felszabadít minket a bűnnek és a halálnak törvényétől.<br>\nAmire ugyanis az ószövetségben adott törvény képtelen volt, mert a test miatt erőtlenné vált, azt Isten végrehajtotta. A bűn miatt tulajdon Fiát küldte, a bűnös testhez hasonló alakban. Ő azért jött, hogy elítélje a testben lévő bűnt, hogy beteljesedjék a törvény rajtunk, akik már nem test, hanem a Lélek szerint élünk.<br>\nAki a test szerint él, testiekre vágyik; aki viszont a Lélek szerint él, lelkiekre törekszik. A test kívánsága a halálra vezet, a lélek törekvése az életre és a békére. A test vágyódása ugyanis Isten ellen van, mert nem veti alá magát Isten törvényének, hiszen nem is képes rá. Aki test szerint él, nem lehet kedves Isten előtt.<br>\nTi azonban nem a test, hanem a lélek szerint éltek, ha valóban Isten Lelke lakik bennetek. De akiben nem lakik Krisztus Lelke, az nem Krisztusé.<br>\nHa Krisztus bennetek lakik, jóllehet a test a bűn miatt halott, a lélek a megigazulás következtében él. Ha pedig bennetek lakik annak Lelke, aki feltámasztotta Jézust a halálból, ő, aki Krisztust feltámasztotta a halottak közül, a ti halandó testeteket is életre kelti a bennetek lakó Lelke által.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 23,1-2.3-4ab.5-6",
+                    "teaser": "Válasz: <b>Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.</b> Vö. 6. vers.",
+                    "text": "Válasz: <b>Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.</b> Vö. 6. vers.<br>\nElőénekes: Az Úré a föld, és ami betölti, * a földkerekség és minden lakója.<br>\nTengerek fölé ő rakta alapját, * s a vizek árján ő tartja szilárdan.<br>\nHívek: Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.<br>\nE: Ki mehet föl az Úr hegyére, * ki állhat meg az ő szent helyén?<br>\nAki ártatlan kezű, tiszta szívű, * akinek az esze nem jár csaláson. <br>\nH: Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.<br>\nE: Az nyer áldást az Úrtól, * és megigazulást üdvözítő Istenétől.<br>\nEz az istenkeresők népe, * amely arcát kutatja Jákob Istenének. <br>\nH: Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Én nem kívánom a bűnös halálát, † mondja a mi Urunk, Istenünk, * hanem hogy a bűnös éljen, és hozzám térjen. Ez 33,11 – 3 a. tónus. ",
+                    "text": "Én nem kívánom a bűnös halálát, † mondja a mi Urunk, Istenünk, * hanem hogy a bűnös éljen, és hozzám térjen. Ez 33,11 – 3 a. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 13,1-9",
+                    "teaser": "Tartsunk mindnyájan bűnbánatot, mert így mentjük meg lelkünket! ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben odajött Jézushoz néhány ember, s azokról a galileaiakról hozott hírt, akiknek vérét Pilátus az áldozat vérével vegyítette.<br>\nErre Jézus megjegyezte: „Azt hiszitek, hogy ezek a galileaiak bűnösebbek voltak, mint a többi galileai, mivel így jártak? Mondom nektek: nem! De ha nem tartotok bűnbánatot, éppúgy elvesztek ti is mindnyájan. Vagy azt gondoljátok, hogy az a tizennyolc ember, akire rádőlt Siloámban a torony és megölte őket, bűnösebbek voltak a Jeruzsálemben élő többi embernél? Mondom nektek: nem! De ha nem tartotok bűnbánatot, éppúgy elvesztek ti is mindnyájan.”<br>\nAztán egy példabeszédet mondott. „Egy embernek fügefa volt a szőlőjében. Kiment, gyümölcsöt keresett rajta, de nem talált. Erre így szólt vincellérjéhez: »Idejárok három év óta, hogy gyümölcsöt keressek ezen a fügefán, de nem találok. Vágd ki! Miért foglalja itt a helyet?« De az így válaszolt: »Uram, hagyd meg még az idén. Körülásom és megtrágyázom, hátha terem majd jövőre. Ha mégsem, akkor kivághatod.«”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 12,3-13",
+                    "teaser": "A nektek juttatott kegyelem szerint segítsetek a szenteken. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nA nekem juttatott kegyelemmel azt mondom mindnyájatoknak: Senki ne becsülje magát a kelleténél többre, hanem józanul gondolkodjatok, mindenki az Istentől nekijuttatott hit mértéke szerint.<br>\nMi egy testet alkotunk Krisztusban, egyenként viszont egymásnak tagjai vagyunk. Az Istentől kapott kegyelemnek megfelelően azonban különböző kegyelmi ajándékaink vannak. Aki a prófétálást kapta feladatul, prófétáljon a hit szabálya szerint! Aki tisztséget kapott, gyakorolja tisztségét! Aki tanításra nyert megbízatást, tanítson! Aki a buzdítás ajándékát kapta, buzdítson! Aki jótékonykodik, tegye egyszerűségben! Aki elöljáró, legyen gondos! Aki irgalmasságot gyakorol, tegye derűsen!<br>\nSzeressetek tettetés nélkül. Irtózzatok a rossztól, ragaszkodjatok a jóhoz. A testvéri szeretetben legyetek gyöngédek egymáshoz, a tiszteletadásban előzzétek meg egymást. A buzgóságban ne lankadjatok! Legyetek tüzes lelkületűek: az Úrnak szolgáltok. A reményben legyetek derűsek, a nyomorúságban béketűrők, az imádságban állhatatosak.<br>\nSegítsetek a szenteken, ha szükségben vannak, gyakoroljátok a vendégszeretetet.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 95,1-2a.2b-3.7-8a.10",
+                    "teaser": "Válasz: <b>Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.</b> Vö. 3. vers.",
+                    "text": "Válasz: <b>Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.</b> Vö. 3. vers.<br>\nElőénekes: Énekeljetek az Úrnak új éneket, * minden föld az Úrnak énekeljen.<br>\nÉnekeljetek az Úrnak, áldjátok nevét, * napról napra hirdessétek üdvösségét.<br>\nHívek: Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.<br>\nE: Hirdessétek dicsőségét a nemzetek között, * és csodatetteit minden népnek.<br>\nH: Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.<br>\nE: Népek családjai, adjatok az Úrnak, † adjatok dicsőséget és tiszteletet az Úrnak, * ismerjétek el az Úr nevének dicsőségét.<br>\nH: Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.<br>\nE: Mondjátok a nemzeteknek: * „Az Úr uralkodik!”<br>\nŐ tette a földet szilárddá, és az meg nem inog, * ő ítélkezik a népek fölött igazságban.<br>\nH: Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Jöjjetek, kövessetek engem, * én emberek halászává teszlek benneteket! Mk 1,17 – 5. tónus. ",
+                    "text": "Jézus mondja: † Jöjjetek, kövessetek engem, * én emberek halászává teszlek benneteket! Mk 1,17 – 5. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 9,35–10,1",
+                    "teaser": "Az aratnivaló sok, de a munkás kevés. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Nyilvános működése idején Jézus bejárt minden várost és falut. Tanított a zsinagógákban, hirdette országának örömhírét, meggyógyított minden betegséget és minden bajt. Ahogy végignézett az embereken, megesett a szíve rajtuk, mert olyanok voltak, mint a pásztor nélküli juhok: elcsigázottak és kimerültek.<br>\nAkkor így szólt tanítványaihoz: „Az aratnivaló sok, de a munkás kevés. Kérjétek az aratás Urát, küldjön munkásokat aratásába!”<br>\nMajd odahívta magához tizenkét tanítványát, és megadta nekik a hatalmat, hogy kiűzzék a tisztátalan szellemeket, és meggyógyítsanak minden bajt és minden betegséget.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": "(Hitvallás az egyházmegyében van, azon kívül nincs)"
+        }
+    ]
+}

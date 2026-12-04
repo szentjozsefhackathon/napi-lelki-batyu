@@ -1,0 +1,150 @@
+{
+    "date": {
+        "ISO": "2027-06-05",
+        "dayOfYear": "156",
+        "dayofWeek": "6",
+        "dayofWeekText": "szombat"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-06-05",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "9",
+            "dayofWeek": 6,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "A Boldogságos Szűz Mária Szeplőtelen Szíve",
+            "readingsBreviarId": "5.6.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "A Boldogságos Szűz Mária Szeplőtelen Szíve (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "Szűz Mária",
+                    "@Id": "8"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK096Szombat",
+            "readingsId": "HUS106Szombat",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Tób 12,1.5-15.20",
+                    "teaser": "Rafael főangyal visszatér Istenhez, akit jótéteményeiért nekünk, embereknek dicsérnünk kell. ",
+                    "title": "OLVASMÁNY Tóbiás könyvéből",
+                    "text": "Miután befejeződött Tóbiás és Sára menyegzője, Tóbit hívta fiát, Tóbiást, és ezt mondta neki: „Adjuk ki a bérét annak az embernek, aki veled ment, és toldjuk is meg azt a bért!”<br>\nAkkor Tóbit hívta Rafaelt, és így szólt hozzá: „Szolgálatod jutalmaként fogadd el a felét mindannak, amit magaddal hoztál, és menj békében.”<br>\nErre Rafael félrehívta mindkettőt, és ezt mondta nekik: „Dicsőítsétek Istent, és minden élőlény előtt adjatok neki hálát mindazért a jóért, amit tett: Áldjátok és dicsőítsétek nevét. Hirdessétek Isten tetteit, és ne szűnjetek meg magasztalni őt. A király titkát jó dolog elrejteni, Isten tetteit azonban dicséretes felfedni és megvallani. Tegyétek a jót, és akkor a gonosz nem árthat nektek. Jobb az imádság böjttel, az alamizsna pedig igazságossággal társulva. Többet ér a kevés, ha igazságosság társul hozzá, mint a sok, ha igazságtalanság tapad hozzá. Jobb alamizsnát adni, mint aranykincset gyűjteni. Az alamizsna megment a haláltól és megtisztít minden bűntől. Akik jótékonykodnak, életet nyernek, de akik bűnt és igazságtalanságot cselekszenek, ellenségei saját maguknak.<br>\nFeltárom a teljes igazságot, és semmit sem titkolok el előttetek. Mondtam már nektek: A király titkát jó dolog elrejteni, Isten tetteit azonban dicséretes fölfedni. Nos tehát, amikor imádkoztál, te és Sára, imádságotokat Isten fölséges színe elé vittem, hasonlóképpen azt is, hogy eltemetted a halottakat. Mivel nem késlekedtél fölkelni és otthagyni ebédedet, és elmentél, hogy eltemesd a halottat, megbízást kaptam, hogy próbára tegyelek. Ugyanakkor elküldött Isten azért is, hogy meggyógyítsalak téged és menyedet, Sárát. Én Rafael vagyok, egy a hét szent angyal közül, akik készen állunk, hogy az Úr fölséges színe elé lépjünk.<br>\nEzért dicsőítsétek az Urat ezen a földön, és magasztaljátok Istent. Most visszatérek ahhoz, aki küldött engem. Írjatok le mindent, ami történt veletek!” Ezzel fölemelkedett a mennybe.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Tób 13,2.6.7.8",
+                    "teaser": "Válasz: <b>Áldott legyen az élő Isten, * áldott legyen mindörökké!</b> (2a. vers. - 8. G tónus)",
+                    "text": "Válasz: <b>Áldott legyen az élő Isten, * áldott legyen mindörökké!</b> (2a. vers. - 8. G tónus)<br>\nElőénekes: Nagy vagy, Uram, örökké, * a te uralmad mindörökké fennmarad.<br>\nMegversz, de meg is gyógyítasz, † letaszítasz az alvilágba, de erőd onnan is kihozhat, * és nincs, aki elmenekülhet kezedből.<br>\nHívek: Áldott legyen az élő Isten, * áldott legyen mindörökké!<br>\nE: Nézzétek meg, hogy mit tett velünk, † félve és rettegve dicsérjétek őt, * tetteitekkel magasztaljátok az örök királyt.<br>\nH: Áldott legyen az élő Isten, * áldott legyen mindörökké! <br>\nE: Én pedig rabságom földjén áldom őt, * mert megmutatta nagylelkűségét a bűnös népen.<br>\nH: Áldott legyen az élő Isten, * áldott legyen mindörökké! <br>\nE: Térjetek meg tehát, bűnösök, † Isten előtt igazságban járjatok, * higgyétek, hogy jóságát megmutatja rajtatok!<br>\nH: Áldott legyen az élő Isten, * áldott legyen mindörökké!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Boldogok, akik lélekben szegények: * övék a mennyek országa. Mt 5,3 – 4 g. tónus.",
+                    "text": "Boldogok, akik lélekben szegények: * övék a mennyek országa. Mt 5,3 – 4 g. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 12,38-44",
+                    "teaser": "Az adakozó lelkülete a fontos, nem az adomány nagysága. ",
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Egy alkalommal, amikor Jézus tanított, ezt mondta a tömegnek: „Óvakodjatok az írástudóktól, akik szívesen járnak hosszú köntösben, és szeretik, ha nyilvános tereken köszöntik őket. Örömest elfoglalják a zsinagógában és a lakomákon a főhelyeket. Felélik az özvegyek házát, és közben színleg nagyokat imádkoznak. Ezért keményebb ítélet vár rájuk.”<br>\nEzután leült szemben a templompersellyel, és figyelte, hogy a nép hogyan dobja a pénzt a perselybe. Sok gazdag sokat dobott be. De egy szegény özvegyasszony is odajött, és csak két fillért dobott be.<br>\nErre Jézus magához hívta tanítványait, és így szólt hozzájuk: „Bizony, mondom nektek, ez a szegény özvegy többet adott mindenkinél, aki csak dobott a perselybe. Mert ők a feleslegükből adakoztak, ez pedig mindent odaadott, amije csak volt, egész vagyonát.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "RUBRIKA",
+                    "teaser": "Szentek olvasmányai (2001) 186. o.",
+                    "text": "Saját evangéliuma van a többi Boldogságos Szűz Mária közös olvasmányaiból, Szentek olvasmányai, 569. o."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 2,41-51a",
+                    "teaser": "Mária, Jézus minden szavát megőrizte szívében.",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Jézus szülei minden évben fölmentek Jeruzsálembe a húsvét ünnepére. Amikor Jézus tizenkét éves lett, szintén fölmentek, az ünnepi szokás szerint. Az ünnepnapok elteltével hazafelé indultak. A gyermek Jézus azonban Jeruzsálemben maradt anélkül, hogy szülei észrevették volna. Abban a hitben, hogy az úti társaságban van, már egy napig mentek, amikor keresni kezdték a rokonok és ismerősök között. Mivel nem találták, visszafordultak Jeruzsálembe, hogy ott keressék.<br>\nHárom nap múlva találtak rá a templomban, amint a tanítók közt ült, hallgatta és kérdezgette őket. Akik csak hallgatták, mind csodálkoztak okosságán és feleletein. Amikor a szülei meglátták őt, nagyon meglepődtek.<br>\nAnyja így szólt hozzá: „Gyermekem, miért tetted ezt velünk? Lásd, atyád és én bánkódva kerestünk téged.”<br>\nŐ azt felelte: „Miért kerestetek? Nem tudtátok, hogy nekem Atyám dolgaiban kell lennem?”<br>\nÁm ők nem értették mit akar ezzel mondani.<br>\nAkkor hazatért velük Názáretbe, és engedelmes volt nekik. Szavait anyja mind megőrizte szívében.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2027-06-05",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "9",
+            "dayofWeek": 6,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": "A székesegyházban; főünnep",
+            "level": "8",
+            "required": "1",
+            "name": "Debrecen-Nyíregyháza: A székesegyház felszentelése",
+            "readingsBreviarId": "5.6.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "ünnep",
+            "title": "Debrecen-Nyíregyháza: A székesegyház felszentelése (ünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "templomszentelés",
+                    "@Id": "23"
+                }
+            ],
+            "celebrationKey": 1,
+            "readingsId": "06-05",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "ApCsel 26,19-23",
+                    "teaser": "Krisztus világosságot hirdet népének és a pogányoknak. ",
+                    "title": "SZENTLECKE az Apostolok Cselekedeteiből\t",
+                    "text": "Agrippa király előtt Pál apostol így beszélt:<br>\nAmikor Damaszkusz előtt megjelent nekem az Úr, nem kételkedtem a mennyei látomásban. Először a Damaszkuszban levőknek, aztán Jeruzsálemben és Júdea egész tartományában, végül a pogányoknak hirdettem, hogy tartsanak bűnbánatot, és térjenek Istenhez, végezzék a bűnbánat méltó cselekedeteit.<br>\nEmiatt fogtak el a zsidók, amikor a (jeruzsálemi) templomban voltam, és meg akartak ölni.\nDe Isten oltalma megsegített, és a mai napig helytálltam mint tanú, kicsik és nagyok előtt. Nem mondok semmit sem azon kívül, amiről Mózes és a próféták, mint eljövendő dolgokról beszéltek: hogy Krisztus szenvedni fog, elsőnek támad fel a halottak közül, és világosságot fog hirdetni az ő népének és a pogányoknak.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 116,1.2",
+                    "teaser": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> (Mk 16,15)",
+                    "text": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> (Mk 16,15)<br>\nVagy: <b>Alleluja.</b> 4. szám.<br>\nElőénekes: Dicsérjétek az Urat, minden népek, * magasztaljátok őt minden nemzetek.<br>\nHívek: Menjetek el az egész világra, * és hirdessétek az evangéliumot!<br>\nVagy: Alleluja.<br>\nE: Mert erős rajtunk az ő irgalma, * és az Úr hűsége örökké megmarad.<br>\nH: Menjetek el az egész világra, * és hirdessétek az evangéliumot!<br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem. Jn 10,14 – 8 G. tónus.",
+                    "text": "Jézus mondja: † Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem. Jn 10,14 – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 10,11-16",
+                    "teaser": "A jó Pásztor életét adja juhaiért.",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Abban az időben Jézus így szólt:<br>\nÉn vagyok a jó pásztor. A jó pásztor életét adja a juhokért. A béres azonban, aki nem pásztor, akinek a juhok nem a sajátjai, otthagyja a juhokat, és elfut, amikor látja, hogy jön a farkas. A farkas aztán elragadja és szétkergeti őket. A béres azért fut el, mert béres, és nem törődik a juhokkal.<br>\nÉn vagyok a jó pásztor. Ismerem enyéimet, és enyéim is ismernek engem, – mint ahogy az Atya ismer engem, és én ismerem az Atyát. Életemet adom a juhokért. De más juhaim is vannak, amelyek nem ebből az akolból valók. Ezeket is vezetnem kell. Hallgatni fognak szavamra, és egy nyáj lesz és egy pásztor.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "(Hitvallás a székesegyházban van, azon kívül nincs)"
+        }
+    ]
+}

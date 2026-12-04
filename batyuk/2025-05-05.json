@@ -1,0 +1,66 @@
+{
+    "date": {
+        "ISO": "2025-05-05",
+        "dayOfYear": "125",
+        "dayofWeek": "1",
+        "dayofWeekText": "hétfő"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-05-05",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "3",
+            "dayofWeek": 1,
+            "weekOfPsalter": "3",
+            "season": "10",
+            "seasonText": "húsvéti idő",
+            "typeLocal": null,
+            "level": "13",
+            "required": "1",
+            "name": "húsvéti idő 3. hét, hétfő",
+            "readingsBreviarId": "3V1",
+            "volumeOfBreviary": "II",
+            "celebrationType": "köznap",
+            "title": "húsvéti idő 3. hét, hétfő (köznap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": null,
+            "celebrationKey": 0,
+            "readingsId": "HUS031Hetfo",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "ApCsel 6,8-15",
+                    "teaser": "Szent István szerpap oly bölcsen beszélt a Szentlélek által, hogy nem tudtak ellenállni neki. ",
+                    "title": "SZENTLECKE az Apostolok Cselekedeteiből",
+                    "text": "Azokban a napokban István diakónust kegyelem és erő töltötte el, és nagy csodajeleket művelt a nép között.<br>\nA zsinagóga hívei közül többen felléptek ellene. A libertínusok, ciréneiek, alexandriaiak és a Kilikiából meg a Kis-Ázsiából jött zsidók vitába szálltak Istvánnal. Ő azonban oly bölcsen beszélt a Szentlélek által, hogy nem tudtak ellenállni neki.<br>\nErre felbujtattak néhány embert, akik azt állították: „Hallottuk, amint káromló szavakat mondott Mózes és Isten ellen!”<br>\nÍgy aztán annyira felizgatták a népet, a véneket és az írástudókat, hogy végül is rárontottak, megragadták, és a főtanács elé hurcolták. Ott hamis tanúkat szólaltattak meg, akik azt állították: „Ez az ember minduntalan a szent hely és a mózesi törvény ellen beszél. Hallottuk ugyanis, amikor azt hangoztatta, hogy a názáreti Jézus romba dönti ezt a helyet, és megváltoztatja a Mózestől ránk hagyott szokásokat.”<br>\nA főtanács valamennyi tagja Istvánt figyelte, és olyannak találták arcát, mintha egy angyalé volna.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,23-24.26-27.29-30",
+                    "teaser": "Válasz: <b>Boldog az az ember, * aki az Úr törvényét megtartja.</b> (1b. vers. - 4 g. tónus)",
+                    "text": "Válasz: <b>Boldog az az ember, * aki az Úr törvényét megtartja.</b> (1b. vers. - 4 g. tónus)<br>\nVagy: <b>Alleluja.</b> 4. szám.<br>\nElőénekes: A fejedelmek cselt szőhetnek és vádolhatnak engem, * szolgád akkor is törvényeidről elmélkedik, <br>\nmert örömömre vannak, * és igaz végzésed a tanácsadóm.<br>\nHívek: Boldog az az ember, * aki az Úr törvényét megtartja. <br>\nVagy: Alleluja.<br>\nE: Utaidat feltártam előtted és te meghallgattál, * igaz végzéseidre taníts meg engem.<br>\nAdd, hogy megértsem parancsaid útját, * és elgondolkozzam csodáidon.<br>\nH: Boldog az az ember, * aki az Úr törvényét megtartja. <br>\nVagy: Alleluja.<br>\nE: Tarts távol a hazugság útjától, * jóságosan add nekem törvényedet.<br>\nAz igazság útját választottam, * végzéseidhez tartom magam.<br>\nH: Boldog az az ember, * aki az Úr törvényét megtartja. <br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Nemcsak kenyérrel él az ember, * hanem minden igével is, mely Isten ajkáról való. Mt 4,4b – 2. tónus.",
+                    "text": "Nemcsak kenyérrel él az ember, * hanem minden igével is, mely Isten ajkáról való. Mt 4,4b – 2. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 6,22-29",
+                    "teaser": "Jézus Kafarnaumban az Oltáriszentség szerzéséről beszél. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből",
+                    "text": "A csodálatos kenyérszaporítás utáni napon a Genezáreti-tó túlsó partján maradt népnek eszébe jutott, hogy csak egy bárka volt ott. Tudták, hogy Jézus nem szállt a bárkába tanítványaival; tanítványai ugyanis egyedül hajóztak el.<br>\nKözben Tibériásból több bárka jött a hely közelébe, ahol az Úrtól megáldott kenyeret ették.<br>\nAmikor tehát a nép nem találta Jézust, sem a tanítványait, bárkába szálltak, és elmentek Kafarnaumba, hogy megkeressék Jézust. Amikor a tó túlsó partján megtalálták, megkérdezték tőle: „Mester, mikor jöttél ide?”<br>\n„Bizony, bizony, mondom nektek – felelte Jézus –, nem azért kerestetek, mert csodajeleket láttatok, hanem mert ettetek a kenyérből és jóllaktatok. Ne olyan eledelért fáradozzatok, amely megromlik, hanem olyanért, amely megmarad az örök életre. Ezt az Emberfia adja nektek, – őt ugyanis az Atya igazolta.”<br>\nErre megkérdezték tőle: „Mit tegyünk, hogy Istennek tetsző dolgot cselekedjünk?”<br>\n„Istennek az tetszik – válaszolta Jézus –, ha hisztek abban, akit küldött.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

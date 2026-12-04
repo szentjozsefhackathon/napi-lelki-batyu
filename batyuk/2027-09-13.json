@@ -1,0 +1,190 @@
+{
+    "date": {
+        "ISO": "2027-09-13",
+        "dayOfYear": "256",
+        "dayofWeek": "1",
+        "dayofWeekText": "hétfő"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-09-13",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "24",
+            "dayofWeek": 1,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Aranyszájú (Krizosztomosz) Szent János püspök és egyháztanító",
+            "readingsBreviarId": "13.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Aranyszájú (Krizosztomosz) Szent János püspök és egyháztanító (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – püspökök",
+                    "@Id": "2"
+                },
+                {
+                    "#text": "egyháztanítók",
+                    "@Id": "4"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK241Hetfo",
+            "readingsId": "09-13",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Tim 2,1-8",
+                    "teaser": "Könyörögjetek minden emberért Istenhez, aki azt akarja, hogy mindenki üdvözüljön! ",
+                    "title": "SZENTLECKE Szent Pál apostolnak Timóteushoz írt első leveléből",
+                    "text": "Szeretett Fiam!<br>\nMindenekelőtt arra kérlek, végezzetek imát, könyörgést, esedezést és hálaadást minden emberért, a királyokért és az összes elöljárókért, hogy békés, nyugodt életet élhessünk, szentségben és tisztességben. Ez jó és kedves üdvözítő Istenünk szemében, aki azt akarja, hogy minden ember üdvözüljön és eljusson az igazság ismeretére.<br>\nHiszen egy az Isten, s egy a közvetítő Isten és ember között: az ember Krisztus Jézus, aki váltságul adta magát mindenkiért, és tanúságot tett a meghatározott időben. Ezért kaptam a küldetést, hogy hírnök és apostol legyek – igazat mondok, nem hazudok –, a pogányok tanítója hitre és igazságra. Azt kívánom tehát, hogy a férfiak mindenütt tiszta lélekkel emeljék imára kezüket, ne haragos és viszálykodó érzülettel.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 27,2.7-9",
+                    "teaser": "Válasz: <b>Áldott legyen a mi Urunk, * mert meghallgatta könyörgő szavamat!</b> 6. vers.",
+                    "text": "Válasz: <b>Áldott legyen a mi Urunk, * mert meghallgatta könyörgő szavamat!</b> 6. vers.<br>\nElőénekes: Hallgasd meg könyörgő szavamat, amikor hozzád kiáltok, * kezemet szent templomod felé tárom.<br>\nHívek: Áldott legyen a mi Urunk, * mert meghallgatta könyörgő szavamat!<br>\nE: Az Úr az én erőm és védőpajzsom, * szívem benne bízott, és ő megsegített.<br>\nÖrvendezik az én szívem, * énekemmel adok hálát neki.<br>\nH: Áldott legyen a mi Urunk, * mert meghallgatta könyörgő szavamat!<br>\nE: Népének erőssége az Úr, * Fölkentjének szabadulása és menedéke.<br>\nSzabadítsd meg, Uram, néped, * áldd meg a te örökséged.<br>\nTe légy néped pásztora, * és te vezesd mindörökké!<br>\nH: Áldott legyen a mi Urunk, * mert meghallgatta könyörgő szavamat!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Isten úgy szerette a világot, hogy egyszülött Fiát adta érte, * hogy örökké éljen minden őbenne hívő. Jn 3,16 – 1 D<sup><small>2</small></sup>. tónus.",
+                    "text": "Isten úgy szerette a világot, hogy egyszülött Fiát adta érte, * hogy örökké éljen minden őbenne hívő. Jn 3,16 – 1 D<sup><small>2</small></sup>. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 7,1-10",
+                    "teaser": "Jézus példaképül állítja elénk a kafarnaumi százados hitét.",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Amikor Jézus a néphez intézett beszédét befejezte, Kafarnaumba ment. Ott betegen feküdt egy századosnak a szolgája, akit ura nagyon kedvelt. A szolga már a halálán volt. A százados, aki hallott Jézusról, elküldte hozzá a zsidók véneit azzal a kéréssel, hogy jöjjön el, és gyógyítsa meg a szolgáját.<br>\nAmikor ezek odaértek Jézushoz, kérlelték őt: „Megérdemli, hogy megtedd ezt neki, mert szereti népünket, és a zsinagógát is ő építtette nekünk.”<br>\nJézus tehát velük ment. Amikor már nem messze voltak a háztól, a százados eléje küldte barátait ezzel az üzenettel: „Uram, ne fáradj! Nem vagyok méltó, hogy hajlékomba jöjj. Éppen ezért nem tartottam magamat méltónak arra sem, hogy hozzád menjek. Csak egy szót szólj, és meggyógyul a szolgám. Bár magam is alárendelt ember vagyok, alattam is szolgálnak katonák. S ha azt mondom az egyiknek: »Menj!« – akkor elmegy, ha a másiknak meg azt mondom: »Jöjj ide!« – akkor odajön, vagy ha a szolgámnak szólok: »Tedd meg ezt!« – akkor megteszi.”<br>\nAmikor Jézus ezt hallotta, elcsodálkozott. Megfordult, és így szólt az őt követő tömegnek: „Mondom nektek, nem találtam ekkora hitet Izraelben.” Amikor a küldöttek hazaértek, a beteg szolgát egészségesnek találták.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Ef 4,1-7.11-13",
+                    "teaser": "Mindegyikünk Krisztus ajándékozásának mértéke szerint részesült a kegyelemben. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak az efezusiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nKérlek benneteket, én, aki fogoly vagyok az Úrban, hogy éljetek méltón ahhoz a hivatáshoz, amelyet kaptatok: teljes alázatban, szelídségben és türelemben. Viseljétek el egymást szeretettel. Törekedjetek arra, hogy a béke kötelékével fenntartsátok a lelki egységet. Egy a Test és egy a Lélek, mint ahogy hivatástok is egy reményre szól.<br>\nEgy az Úr, egy a hit, egy a keresztség. Egy az Isten, mindnyájunk Atyja, aki minden fölött áll, mindent áthat és mindenben benne van.\nMindegyikünk Krisztus ajándékozásának mértéke szerint részesült kegyelemben.<br>\nŐ némelyeket apostollá, másokat prófétává, ismét másokat evangélistává, pásztorrá és tanítóvá tett, hogy szolgálatuk betöltésére neveljék a szenteket, és fölépítsék Krisztus testét, amíg mindnyájan el nem jutunk a hitben és az Isten Fia megismerésében az egységre, és meglett emberré nem leszünk, elérve Krisztus teljes életkorának mértékére.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 39,2.4ab.7-8a.8b-9.10",
+                    "teaser": "Válasz: <b>Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.</b> Vö. 8a és 9a. vers.",
+                    "text": "Válasz: <b>Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.</b> Vö. 8a és 9a. vers.<br>\nElőénekes: Várva vártam az Urat, * és ő lehajolt hozzám.<br>\nÚj éneket adott az ajkamra, * Istenünknek zengő éneket.<br>\nHívek: Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.<br>\nE: Sem véres, sem ételáldozat nem kellett neked, * fülemet azonban megnyitottad.<br>\nNem követeltél égő- és engesztelő áldozatot, * így szóltam akkor: „Íme, eljövök.”<br>\nH: Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz. <br>\nE: A könyvtekercsben rólam írva áll, * hogy akaratodat teljesítsem.<br>\nErre vágyom, Istenem, * törvényed szívemet örömmel tölti el. <br>\nH: Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz. <br>\nE: Igazságodat hirdetem a nagy közösségben, * ajkam el nem hallgat, Uram, jól tudod.<br>\nH: Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Isten igéje a mag, Krisztus a magvető, * mindaz, ki reá talál, örökké élni fog. – 5. tónus.",
+                    "text": "Isten igéje a mag, Krisztus a magvető, * mindaz, ki reá talál, örökké élni fog. – 5. tónus."
+                },
+                [
+                    {
+                        "short_title": "evangélium",
+                        "ref": "Mk 4,1-10.13-20",
+                        "teaser": "Kiment a magvető vetni. ",
+                        "title": "† EVANGÉLIUM Szent Márk könyvéből\t",
+                        "text": "Amikor Jézus a Genezáreti-tó partján tanított, nagy tömeg gyűlt köréje. Ezért hajóba szállt, és egy kissé beljebb ment a parttól, a tömeg pedig a tó partján maradt. Ekkor példabeszédekben sok mindenről beszélt nekik. Így kezdte tanítását: „Halljátok csak! Kiment a magvető vetni. Amint vetett, némely szem az útfélre esett. Odaszálltak az égi madarak, és fölcsipegették. Némely mag köves helyre esett, ahol nem volt elég talaja. Itt hamar kikelt, mert nem jutott mélyen a földbe. Amikor azonban kisütött a nap, megperzselődött, és mivel nem volt elég erős gyökere, elszáradt. Némely mag pedig tövisek közé hullott. Amint a tövisek felnőttek, elfojtották, úgyhogy nem hozott termést. A többi mag jó földbe hullott, kikelt, felnőtt, és harmincszoros, hatvanszoros, sőt százszoros termést hozott.” Jézus így fejezte be szavait: „Akinek füle van, hallja meg!”<br>\nAmikor egyedül maradt, tanítványai és a tizenkét apostol megkérdezték tőle, mi a példabeszéd értelme. Így válaszolt nekik:<br>\n„Nem értitek ezt a példabeszédet? Hogyan fogjátok a többi példabeszédet megérteni? A magvető az, aki az igét hirdeti. Azok, akikben útfélre hull a tanítás, meghallgatják ugyan, de rögtön jön a sátán, és kitépi szívükből az elvetett igét. Azok, akiknél köves talajra hullt a mag, amikor hallják a tanítást, szívesen hajlanak rá; de nem ver bennük gyökeret, mert (állhatatlanok), csak a pillanatnak élnek. Ezért, ha szorongatás vagy üldözés éri őket az Isten igéje miatt, hamarosan meginognak. Azok pedig, akikben tövisek közé esik (az Isten igéje), meghallgatják ugyan a tanítást, de a világi gondok, a csalóka gazdagság és a többi földi szenvedély rabul ejtik őket; és elfojtják az igét, úgyhogy nem hoz bennük gyümölcsöt.<br>\nVégül vannak olyanok, akikben az ige jó földbe hullott. Hallják a tanítást, magukévá is teszik, és harmincszoros, hatvanszoros, sőt százszoros termést hoznak.”<br>\n",
+                        "ending": "Ezek az evangélium igéi."
+                    },
+                    {
+                        "short_title": "evangélium",
+                        "ref": "Mk 4,1-9",
+                        "teaser": "Kiment a magvető vetni. ",
+                        "title": "† EVANGÉLIUM Szent Márk könyvéből\t",
+                        "text": "Amikor Jézus a Genezáreti-tó partján tanított, nagy tömeg gyűlt köréje. Ezért hajóba szállt, és egy kissé beljebb ment a parttól, a tömeg pedig a tó partján maradt. Ekkor példabeszédekben sok mindenről beszélt nekik. Így kezdte tanítását: „Halljátok csak! Kiment a magvető vetni. Amint vetett, némely szem az útfélre esett. Odaszálltak az égi madarak, és fölcsipegették. Némely mag köves helyre esett, ahol nem volt elég talaja. Itt hamar kikelt, mert nem jutott mélyen a földbe. Amikor azonban kisütött a nap, megperzselődött, és mivel nem volt elég erős gyökere, elszáradt. Némely mag pedig tövisek közé hullott. Amint a tövisek felnőttek, elfojtották, úgyhogy nem hozott termést. A többi mag jó földbe hullott, kikelt, felnőtt, és harmincszoros, hatvanszoros, sőt százszoros termést hozott.” Jézus így fejezte be szavait: „Akinek füle van, hallja meg!”",
+                        "ending": "Ezek az evangélium igéi.",
+                        "cause": "Rövidebb forma"
+                    }
+                ]
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2027-09-13",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "24",
+            "dayofWeek": 1,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": "A székesegyházban; főünnep",
+            "level": "8",
+            "required": "1",
+            "name": "Győr: A székesegyház felszentelése",
+            "readingsBreviarId": "13.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "ünnep",
+            "title": "Győr: A székesegyház felszentelése (ünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "templomszentelés",
+                    "@Id": "23"
+                }
+            ],
+            "celebrationKey": 1,
+            "readingsId": "09-13",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Ef 4,1-7.11-13",
+                    "teaser": "Mindegyikünk Krisztus ajándékozásának mértéke szerint részesült a kegyelemben. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak az efezusiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nKérlek benneteket, én, aki fogoly vagyok az Úrban, hogy éljetek méltón ahhoz a hivatáshoz, amelyet kaptatok: teljes alázatban, szelídségben és türelemben. Viseljétek el egymást szeretettel. Törekedjetek arra, hogy a béke kötelékével fenntartsátok a lelki egységet. Egy a Test és egy a Lélek, mint ahogy hivatástok is egy reményre szól.<br>\nEgy az Úr, egy a hit, egy a keresztség. Egy az Isten, mindnyájunk Atyja, aki minden fölött áll, mindent áthat és mindenben benne van.\nMindegyikünk Krisztus ajándékozásának mértéke szerint részesült kegyelemben.<br>\nŐ némelyeket apostollá, másokat prófétává, ismét másokat evangélistává, pásztorrá és tanítóvá tett, hogy szolgálatuk betöltésére neveljék a szenteket, és fölépítsék Krisztus testét, amíg mindnyájan el nem jutunk a hitben és az Isten Fia megismerésében az egységre, és meglett emberré nem leszünk, elérve Krisztus teljes életkorának mértékére.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 39,2.4ab.7-8a.8b-9.10",
+                    "teaser": "Válasz: <b>Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.</b> Vö. 8a és 9a. vers.",
+                    "text": "Válasz: <b>Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.</b> Vö. 8a és 9a. vers.<br>\nElőénekes: Várva vártam az Urat, * és ő lehajolt hozzám.<br>\nÚj éneket adott az ajkamra, * Istenünknek zengő éneket.<br>\nHívek: Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.<br>\nE: Sem véres, sem ételáldozat nem kellett neked, * fülemet azonban megnyitottad.<br>\nNem követeltél égő- és engesztelő áldozatot, * így szóltam akkor: „Íme, eljövök.”<br>\nH: Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz. <br>\nE: A könyvtekercsben rólam írva áll, * hogy akaratodat teljesítsem.<br>\nErre vágyom, Istenem, * törvényed szívemet örömmel tölti el. <br>\nH: Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz. <br>\nE: Igazságodat hirdetem a nagy közösségben, * ajkam el nem hallgat, Uram, jól tudod.<br>\nH: Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Isten igéje a mag, Krisztus a magvető, * mindaz, ki reá talál, örökké élni fog. – 5. tónus.",
+                    "text": "Isten igéje a mag, Krisztus a magvető, * mindaz, ki reá talál, örökké élni fog. – 5. tónus."
+                },
+                [
+                    {
+                        "short_title": "evangélium",
+                        "ref": "Mk 4,1-10.13-20",
+                        "teaser": "Kiment a magvető vetni. ",
+                        "title": "† EVANGÉLIUM Szent Márk könyvéből\t",
+                        "text": "Amikor Jézus a Genezáreti-tó partján tanított, nagy tömeg gyűlt köréje. Ezért hajóba szállt, és egy kissé beljebb ment a parttól, a tömeg pedig a tó partján maradt. Ekkor példabeszédekben sok mindenről beszélt nekik. Így kezdte tanítását: „Halljátok csak! Kiment a magvető vetni. Amint vetett, némely szem az útfélre esett. Odaszálltak az égi madarak, és fölcsipegették. Némely mag köves helyre esett, ahol nem volt elég talaja. Itt hamar kikelt, mert nem jutott mélyen a földbe. Amikor azonban kisütött a nap, megperzselődött, és mivel nem volt elég erős gyökere, elszáradt. Némely mag pedig tövisek közé hullott. Amint a tövisek felnőttek, elfojtották, úgyhogy nem hozott termést. A többi mag jó földbe hullott, kikelt, felnőtt, és harmincszoros, hatvanszoros, sőt százszoros termést hozott.” Jézus így fejezte be szavait: „Akinek füle van, hallja meg!”<br>\nAmikor egyedül maradt, tanítványai és a tizenkét apostol megkérdezték tőle, mi a példabeszéd értelme. Így válaszolt nekik:<br>\n„Nem értitek ezt a példabeszédet? Hogyan fogjátok a többi példabeszédet megérteni? A magvető az, aki az igét hirdeti. Azok, akikben útfélre hull a tanítás, meghallgatják ugyan, de rögtön jön a sátán, és kitépi szívükből az elvetett igét. Azok, akiknél köves talajra hullt a mag, amikor hallják a tanítást, szívesen hajlanak rá; de nem ver bennük gyökeret, mert (állhatatlanok), csak a pillanatnak élnek. Ezért, ha szorongatás vagy üldözés éri őket az Isten igéje miatt, hamarosan meginognak. Azok pedig, akikben tövisek közé esik (az Isten igéje), meghallgatják ugyan a tanítást, de a világi gondok, a csalóka gazdagság és a többi földi szenvedély rabul ejtik őket; és elfojtják az igét, úgyhogy nem hoz bennük gyümölcsöt.<br>\nVégül vannak olyanok, akikben az ige jó földbe hullott. Hallják a tanítást, magukévá is teszik, és harmincszoros, hatvanszoros, sőt százszoros termést hoznak.”<br>\n",
+                        "ending": "Ezek az evangélium igéi."
+                    },
+                    {
+                        "short_title": "evangélium",
+                        "ref": "Mk 4,1-9",
+                        "teaser": "Kiment a magvető vetni. ",
+                        "title": "† EVANGÉLIUM Szent Márk könyvéből\t",
+                        "text": "Amikor Jézus a Genezáreti-tó partján tanított, nagy tömeg gyűlt köréje. Ezért hajóba szállt, és egy kissé beljebb ment a parttól, a tömeg pedig a tó partján maradt. Ekkor példabeszédekben sok mindenről beszélt nekik. Így kezdte tanítását: „Halljátok csak! Kiment a magvető vetni. Amint vetett, némely szem az útfélre esett. Odaszálltak az égi madarak, és fölcsipegették. Némely mag köves helyre esett, ahol nem volt elég talaja. Itt hamar kikelt, mert nem jutott mélyen a földbe. Amikor azonban kisütött a nap, megperzselődött, és mivel nem volt elég erős gyökere, elszáradt. Némely mag pedig tövisek közé hullott. Amint a tövisek felnőttek, elfojtották, úgyhogy nem hozott termést. A többi mag jó földbe hullott, kikelt, felnőtt, és harmincszoros, hatvanszoros, sőt százszoros termést hozott.” Jézus így fejezte be szavait: „Akinek füle van, hallja meg!”",
+                        "ending": "Ezek az evangélium igéi.",
+                        "cause": "Rövidebb forma"
+                    }
+                ]
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "(Hitvallás a székesegyházban van, azon kívül nincs)"
+        }
+    ]
+}

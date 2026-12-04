@@ -1,0 +1,115 @@
+{
+    "date": {
+        "ISO": "2027-07-29",
+        "dayOfYear": "210",
+        "dayofWeek": "4",
+        "dayofWeekText": "csütörtök"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-07-29",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "17",
+            "dayofWeek": 4,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Márta, Szent Mária és Szent Lázár",
+            "readingsBreviarId": "29.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Szent Márta, Szent Mária és Szent Lázár (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "több szent férfi",
+                    "@Id": "21"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK174Csutortok",
+            "readingsId": "07-29",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Kiv 40,16-21.34-38",
+                    "teaser": "Amikor elkészült a szent sátor, felhő födte be, és Isten dicsősége töltötte be a sátrat. ",
+                    "title": "OLVASMÁNY Mózes második könyvéből",
+                    "text": "Mózes megtett mindent, amit az Úr parancsolt neki. A második esztendő első hónapjának első napján el is készült a szent sátor. Mózes felállította a hajlékot: elhelyezte a deszkákat, a talpfákat és a reteszrudakat; felállította az oszlopokat; rájuk terítette a sátorlapot, arra meg a takarót tette, ahogyan az Úr parancsolta neki. Majd a ládában elhelyezte a tízparancsolat tábláit; rátette a rudakat, felülre pedig a kiengesztelődés tábláját. Aztán bevitte a ládát a szent hajlékba, felerősítette eléje a függönyt, hogy így teljesítse az Úr parancsát.<br>\nEkkor felhő takarta be a szent sátort, és betöltötte az Úr dicsősége. Mózes nem is tudott bemenni a szövetség sátrába, mert a felhő mindent befödött, és az Úr dicsősége tündöklött benne.<br>\nValahányszor a felhő felemelkedett a szent sátorról, a nép útnak indult. Ez így történt egész vándorlása idején. Ha viszont nem mozdult a felhő, nem indultak el addig a napig, amíg a felhő fel nem emelkedett. Nappal ugyanis az Úr felhője lebegett a sátor felett, éjszaka pedig tűz, amelyet a nép egész vándorlása idején láthatott.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 83,3.4.5-6a.és 8a.11",
+                    "teaser": "Válasz: <b>Mily kedves a te hajlékod, * Seregek Ura, Istene!</b> (2. vers. - 5. tónus)",
+                    "text": "Válasz: <b>Mily kedves a te hajlékod, * Seregek Ura, Istene!</b> (2. vers. - 5. tónus)<br>\nElőénekes: Sóvárog és vágyódik lelkem * az Úr udvarába,<br> szívem és testem * örvendezik az élő Istenben.<br>\nHívek: Mily kedves a te hajlékod, * Seregek Ura, Istene!<br>\nE: Még a veréb is otthont talál magának, * és a gerle fészket, ahová fiait helyezze;<br>\na te oltárodnál, Seregek Ura, * én Istenem és Királyom!<br>\nH: Mily kedves a te hajlékod, * Seregek Ura, Istene!<br>\nE: Boldogok, akik a te házadban laknak, * örökkön örökké dicsérnek téged.<br>\nBoldog az az ember, kinek segítsége tőled van; * újult erővel halad az úton.<br>\nH: Mily kedves a te hajlékod, * Seregek Ura, Istene! <br>\nE: Bizony, egy nap a te házadban * ezernyi másnál többet ér.<br>\nInkább szeretnék az Úr házának küszöbén állni, * mint lakni a gonoszok sátraiban.<br>\nH: Mily kedves a te hajlékod, * Seregek Ura, Istene!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Uram, nyisd meg szívünket, * hogy meghallgassuk Fiad igéit! Vö. ApCsel 16,14b – 8 G. tónus.",
+                    "text": "Uram, nyisd meg szívünket, * hogy meghallgassuk Fiad igéit! Vö. ApCsel 16,14b – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 13,47-53",
+                    "teaser": "Példabeszéd a tengerbe vetett hálóról. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Abban az időben Jézus így szólt tanítványaihoz:<br>\n„A mennyek országa olyan, mint amikor a hálót a tengerbe vetik és az mindenféle halat összefog. Mihelyt megtelik, a partra vonják, és nekiülve kiválogatják: a javát edényekbe rakják, a hitványát pedig kidobják. Így lesz a világ végén is. Kivonulnak az angyalok, a gonoszokat elválasztják az igazaktól és tüzes kemencébe vetik, ott sírás lesz és fogcsikorgatás.<br>\nÉrtitek-e mindezt?”<br>\n„Igen!” – felelték. Erre így folytatta: „Minden írástudó, aki jártas a mennyek országáról szóló tanításban, olyan, mint a családapa, aki kincseiből régit és újat vesz elő.”<br>\nAmikor Jézus befejezte példabeszédeit, más helyre ment onnét.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "Infó",
+                    "text": "Ennek az emléknapnak saját olvasmányai vannak."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Jn 4,7-16",
+                    "teaser": "Ha szeretjük egymást, bennünk marad az Isten. ",
+                    "title": "SZENTLECKE Szent János apostol első leveléből\t",
+                    "text": "Testvéreim!<br>\nSzeressük egymást, mert a szeretet Istentől van! Mindenki, aki szeret, Istentől való, és ismeri az Istent. Aki nem szeret, nem ismeri az Istent, mert Isten a szeretet. Isten szeretete abban nyilvánult meg, hogy az Isten elküldte a világba egyszülött Fiát, hogy éljünk általa. A szeretet nem abban áll, hogy mi szeretjük Istent, hanem hogy ő szeret minket, és elküldte Fiát bűneinkért engesztelésül.<br>\nSzeretteim! Ha Isten így szeretett minket, nekünk is szeretnünk kell egymást. Istent soha senki nem látta. Ha szeretjük egymást, Isten bennünk marad, és szeretete tökéletes lesz bennünk. Abból tudjuk, hogy benne élünk, ő pedig bennünk, hogy a Lelkéből adott nekünk. Mi láttuk és tanúságot teszünk róla, hogy az Atya elküldte a Fiút, mint a világ Üdvözítőjét. Aki vallja, hogy Jézus az Isten Fia, abban az Isten benne marad, és ő is az Istenben. Megismertük a szeretetet, amelyet Isten helyezett belénk, és hittünk benne. Az Isten szeretet, és aki megmarad a szeretetben, az az Istenben marad, s az Isten őbenne.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 33,2-3.4-5.6-7.8-9.10-11",
+                    "teaser": "Válasz: <b>Hálát adok az Úrnak * minden időben!</b> (2a. vers. - 4. g tónus)",
+                    "text": "Válasz: <b>Hálát adok az Úrnak * minden időben!</b> (2a. vers. - 4. g tónus)<br>\nVagy: <b>Ízleljétek és lássátok, * milyen édes az Úr.</b> 9a. vers.<br>\nElőénekes: Minden időben áldom az Urat, * dicséretét szüntelenül zengi ajkam.<br>\nLelkem az Úrban dicsekszik, * hallják meg ezt a szelídek és örvendezzenek.<br>\nHívek: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr.<br>\nE: Magasztaljátok az Urat énvelem, * dicsőítsük az ő nevét mindnyájan.<br>\nKerestem az Urat, és ő meghallgatott engem, * és kiragadott minden rettegésből.<br>\nH: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr.<br>\nE: Megvilágosultok, ha az Úrra néztek, * és arcotokat nem éri szégyen.<br>\nAz Úr meghallgatta a szegényt, aki hozzá kiáltott, * és minden szorongatásából kiszabadította.<br>\nH: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr.<br>\nE: Az Úr angyala minden istenfélőt körülsáncol, * és megszabadítja őt.<br>\nÍzleljétek és lássátok, milyen édes az Úr, * boldog az az ember, aki őbenne bízik.<br>\nH: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr.<br>\nE: Féljétek az Urat, ti, szentjei, * mert semmit sem nélkülöznek az istenfélők.<br>\nA gazdagok nyomorognak és éheznek, * de akik az Urat keresik, nem szűkölködnek.<br>\nH: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Én a világ világossága vagyok –, mondja a mi Urunk. * Aki engem követ, övé lesz az élet világossága. Jn 8,12 – 4 g. tónus. ",
+                    "text": "Én a világ világossága vagyok –, mondja a mi Urunk. * Aki engem követ, övé lesz az élet világossága. Jn 8,12 – 4 g. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 11,19-27 vagy Lk 10,38-42",
+                    "teaser": "Igen, Uram! Hiszem, hogy te vagy a Krisztus, az élő Isten Fia. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Abban az időben a zsidók közül sokan jöttek Máriához és Mártához, hogy vigasztalják őket testvérük miatt.<br>\nAmint Márta meghallotta, hogy Jézus jön, eléje sietett, míg Mária otthon maradt. Márta így szólt Jézushoz: „Uram, ha itt lettél volna, nem halt volna meg a testvérem! De tudom, hogy most is, bármit kérsz Istentől, megadja neked.” Jézus ezt felelte neki: „Testvéred fel fog támadni!” Erre Márta így szólt: „Tudom, hogy feltámad a feltámadáskor, az utolsó napon.”<br>\nJézus folytatta: „Én vagyok a feltámadás és az élet. Aki hisz bennem, még ha meghal is, élni fog. Mindaz, aki él és hisz énbennem, az nem hal meg örökre. Hiszed ezt?” Márta ezt válaszolta neki: „Igen, Uram! Hiszem, hogy te vagy a Messiás, az Isten Fia, aki a világba jön!”",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 11,19-27 vagy Lk 10,38-42",
+                    "teaser": "Jézust egy Márta nevű asszony látta vendégül; Mária a jobbik részt választotta.",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Abban az időben Jézus és tanítványai betértek az egyik faluba. Egy Márta nevű asszony befogadta őt házába. Ennek nővére, Mária odaült az Úr lábához és hallgatta szavait.<br>\nMárta meg sürgött-forgott a sok házi dologban. Egyszer csak megállt: „Uram – méltatlankodott –, nem törődöl vele, hogy nővérem egyedül hagy szolgálni? Szólj neki, hogy segítsen nekem.” Az Úr azonban így válaszolt: „Márta, Márta, te sok mindennel törődöl, és téged sok minden nyugtalanít, pedig csak egy a szükséges. Mária a jobbik részt választotta. Nem is veszíti el soha.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

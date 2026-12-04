@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2025-10-15",
+        "dayOfYear": "288",
+        "dayofWeek": "3",
+        "dayofWeekText": "szerda"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-10-15",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "28",
+            "dayofWeek": 3,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "A Jézusról nevezett (Avilai) Szent Teréz szűz és egyháztanító",
+            "readingsBreviarId": "15.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "A Jézusról nevezett (Avilai) Szent Teréz szűz és egyháztanító (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "szüzek",
+                    "@Id": "11"
+                },
+                {
+                    "#text": "egyháztanítók nő",
+                    "@Id": "27"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK283Szerda",
+            "readingsId": "10-15",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 2,1-11",
+                    "teaser": "Isten mindenkit tettei alapján jutalmaz vagy büntet. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\n(Annak, aki az Isten választott népéhez való tartozás tudatában gőgösen és elbizakodottan megítéli a bűnös és eltévelyedett pogányokat, a következőket mondom:) Nincs mentség számodra, bárki légy is, te, ember, aki másokat megítélsz. Amikor ugyanis mást megítélsz, önmagadat marasztalod el. Te bírónak érzed magad, de ugyanúgy viselkedel, mint akit megítélsz. Márpedig tudjuk, hogy Isten ítélete igazságosan sújt azokra, akik ilyesmit tesznek.<br>\nTe, ember, aki megítéled mások bűnös tetteit, de magad ugyanazt megteszed, azt hiszed, hogy megmenekülhetsz Isten ítélete elől? Vagy semmibe veszed Isten végtelen jóságát, türelmét és elnézését? Nem jut eszedbe, hogy irgalma bűnbánatra akar vezetni téged?<br>\nPedig konokságoddal és megrögzött szíveddel csak büntetést vonsz magadra, a haragnak és Isten igazságos ítéletének napjára. Ő megfizet kinek-kinek tettei szerint: örök élettel annak, aki a jó cselekedetekben kitartva halhatatlan dicsőségre és tiszteletre törekszik; haraggal és megtorlással annak, aki szembeszáll vele, és nem hajlik az igazságra, hanem a gonoszsággal tart. Mindenkit, aki gonoszat művel, utolér a kín és a gyötrelem: elsősorban a zsidót, azután a pogányt. Viszont dicsőség, tisztelet és békesség mindenkinek, aki jót tesz, elsősorban a zsidónak, aztán a pogánynak. Isten ugyanis nem személyválogató.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 61,2-3.6-7.9",
+                    "teaser": "Válasz: <b>Uram, te megfizetsz minden embernek, * amiként cselekedett.</b> 13b. vers.",
+                    "text": "Válasz: <b>Uram, te megfizetsz minden embernek, * amiként cselekedett.</b> 13b. vers.<br>\nElőénekes: Csak Istenben keress megnyugvást, lelkem, * csak tőle jön üdvösségem.<br>\nMert ő az üdvösségem, ő az oltalmam, * ő a sziklaváram, nem fogok többé meginogni.<br>\nHívek: Uram, te megfizetsz minden embernek, * amiként cselekedett.<br>\nE: Lelkem, nyugodj meg teljesen Istenben, * hagyatkozz rá türelemmel.<br>\nMert ő az én üdvösségem, ő az én Istenem, * ő a sziklaváram, nem fogok meginogni.<br>\nH: Uram, te megfizetsz minden embernek, * amiként cselekedett.<br>\nE: Minden népek, benne bízzatok, * tárjátok fel szíveteket őelőtte, mert Isten a mi menedékünk.<br>\nH: Uram, te megfizetsz minden embernek, * amiként cselekedett."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † „Juhaim hallgatnak szavamra; * ismerem őket, és ők a nyomomban járnak.” Jn 10,27 – 1 D<sup><small>2</small></sup>. tónus.",
+                    "text": "Jézus mondja: † „Juhaim hallgatnak szavamra; * ismerem őket, és ők a nyomomban járnak.” Jn 10,27 – 1 D<sup><small>2</small></sup>. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 11,42-46",
+                    "teaser": "Jézus elítéli a hamis, farizeusi lelkületet. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből ",
+                    "text": "Egy farizeus lakomáján így beszélt Jézus az asztalnál ülőkhöz:<br>\n„Jaj, nektek, farizeusok! Tizedet adtok mentából, rutából és minden apró veteményből, de elhanyagoljátok az igazságosságot és az Isten szeretetét. Ezt meg kell tenni, azt meg nem szabad elhagyni!<br>\nJaj, nektek, farizeusok! Szeretitek a fő helyeket a zsinagógában, és a köszöntéseket a nyilvános tereken.<br>\nJaj, nektek! Olyanok vagytok, mint azok a sírok, amelyeket kívülről nem lehet észrevenni. Az emberek fölöttük járnak – anélkül, hogy tudnák.”<br>\nErre egy törvénytudó méltatlankodni kezdett: „Mester, ha ilyeneket mondasz, minket is gyalázol.” Ő azonban így folytatta: „Jaj, nektek is, törvénytudók! Elviselhetetlen terheket raktok az emberekre, ti magatok azonban még egy ujjal sem segítetek azokat a terheket hordozni.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 8,22-27",
+                    "teaser": "A Szentlélek maga jár közben értünk, szavakba nem foglalható sóhajtásokkal. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nAz egész teremtett világ mindmáig sóvárogva vágyakozik, hogy a mulandóság szolgai állapotából felszabaduljon. De nemcsak a természet, hanem mi magunk is, akik a Lélek csíráit bensőnkben hordozzuk. Sóhajtozunk mi is, és várjuk a fogadott fiúság megvalósulását, testünk megváltását. Mert megváltásunk még csak reménybeli. De a remény, amelyet már teljesedni látunk, nem is remény többé. Ha tehát reméljük, amit még nem látunk, várjunk állhatatosan!<br>\nGyöngeségünkben pedig segítségünkre siet a Lélek, hisz mi még azt sem tudjuk, hogy hogyan kell helyesen imádkozni. A Lélek azonban maga könyörög bennünk, emberi szóval ki nem fejezhető fohászkodással. Isten pedig, aki szívünket vizsgálja, tudja, hogy mit kíván bennünk a Lélek, mert ő Isten tetszése szerint jár közben a szentekért.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 18,8.9.10.11",
+                    "teaser": "Válasz: <b>Az Úr ítéletei igazak, * és mind egyaránt jogosak.</b> 10b. vers.",
+                    "text": "Válasz: <b>Az Úr ítéletei igazak, * és mind egyaránt jogosak.</b> 10b. vers.<br>\nVagy: <b>A te tanításod, Uram, * lélek és élet.</b> Jn 6, 64b. vers.<br>\nElőénekes: Tökéletes az Úr törvénye, * megújítja a lelket.<br>\nAz Úr tanúságában bízhatunk, * bölcsességet ad a kicsinyeknek.<br> \nHívek: Az Úr ítéletei igazak, * és mind egyaránt jogosak. <br>\nVagy: A te tanításod, Uram, * lélek és élet.<br>\nE: Az Úr végzése igaz, * megvidámítja a szívet.<br>\nAz Úr parancsa világos, * fényt gyújt a szemnek.<br>\nH: Az Úr ítéletei igazak, * és mind egyaránt jogosak.<br>\nVagy: A te tanításod, Uram, * lélek és élet.<br>\nE: Az Úr félelme tiszta, * örökké megmarad.<br>\nAz Úr ítéletei igazak, * és mind egyaránt jogosak.<br>\nH: Az Úr ítéletei igazak, * és mind egyaránt jogosak.<br>\nVagy: A te tanításod, Uram, * lélek és élet.<br>\nE: Értékesebb az aranynál, * a legdrágább drágakőnél.<br>\nÉdesebb a méznél, * a csorduló lépes méznél.<br>\nH: Az Úr ítéletei igazak, * és mind egyaránt jogosak.<br>\nVagy: A te tanításod, Uram, * lélek és élet."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Maradjatok meg szeretetemben! * Aki bennem marad, és én őbenne, az bőséges termést hoz. Jn 15,9b.5b – 1. tónus.",
+                    "text": "Jézus mondja: † Maradjatok meg szeretetemben! * Aki bennem marad, és én őbenne, az bőséges termést hoz. Jn 15,9b.5b – 1. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 15,1-8",
+                    "teaser": "Aki bennem marad és én őbenne, az bő termést hoz. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Abban az időben Jézus ezt mondta tanítványainak:<br>\nÉn vagyok az igazi szőlőtő, Atyám a szőlőműves. Minden szőlővesszőt, amely nem hoz gyümölcsöt bennem, lemetsz rólam, azt pedig, amely gyümölcsöt hoz, megtisztítja, hogy még többet teremjen. Ti már tiszták vagytok a tanítás által, amelyet hirdettem nektek. Maradjatok bennem, akkor én is bennetek maradok. Miként a szőlővessző nem hozhat gyümölcsöt magától, ha nem marad a szőlőtőn, úgy ti sem, ha nem maradtok bennem.<br>\nÉn vagyok a szőlőtő, ti a szőlővesszők. Aki bennem marad, és én őbenne, az bő termést hoz. Mert nélkülem semmit sem tehettek.\nAki nem marad bennem, azt kivetik, mint a szőlővesszőt, és elszárad. Összeszedik, tűzre vetik és elégetik. Ha bennem maradtok, és szavaim is bennetek maradnak, akkor bármit akartok, kérjétek, és megkapjátok. Azáltal dicsőül meg Atyám, hogy bő termést hoztok, és a tanítványaim lesztek.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

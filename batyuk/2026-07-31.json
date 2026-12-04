@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2026-07-31",
+        "dayOfYear": "212",
+        "dayofWeek": "5",
+        "dayofWeekText": "péntek"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-07-31",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "17",
+            "dayofWeek": 5,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Loyolai Szent Ignác áldozópap",
+            "readingsBreviarId": "31.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Loyolai Szent Ignác áldozópap (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – papok",
+                    "@Id": "1"
+                },
+                {
+                    "#text": "szerzetes",
+                    "@Id": "9"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK175Pentek",
+            "readingsId": "07-31",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Jer 26,1-9",
+                    "teaser": "Fenyegető jövendölései miatt meg akarja ölni Jeremiást a papság és a nép. ",
+                    "title": "OLVASMÁNY Jeremiás próféta könyvéből",
+                    "text": "Jojakimnak, Jozia fiának, Júda királyának uralkodása kezdetén ezt a szózatot intézte az Úr Jeremiáshoz: „Ezt mondja az Úr: Állj oda az Úr házának udvarába, és azokat a szavakat mind, amelyeknek a hirdetésére parancsot adtam neked, hirdesd Júda városai lakóinak, akik imádkozni jönnek az Úr házába.<br>\nNe hallgass el egyetlen szót sem!<br>\nHátha szót fogadnak, és megtérnek gonosz útjaikról.<br>\nAkkor én is visszavonom azt a veszedelmet, amelyet rájuk akarok hozni tetteik gonoszsága miatt.<br>\nÍgy beszélj hozzájuk: Ezt mondja az Úr: Ha nem hallgattok rám, és nem jártok törvényeim szerint, amelyeket elétek tártam, és nem figyeltek szolgáimnak, a prófétáknak szavára, akiket én folyton-folyvást küldtem hozzátok, de ti soha nem hallgattatok rájuk, akkor ezt a templomot Silóhoz teszem hasonlóvá, ezt a várost pedig gyalázni fogja a föld összes nemzete.”<br>\nA papok, az álpróféták és az egész nép hallotta, amint Jeremiás elmondta ezt a beszédet az Úr házának udvarán. Amikor tehát Jeremiás mind elmondta, amit az Úr parancsára el kellett mondania az egész népnek, a papok és az álpróféták megragadták, és így szóltak: „Halállal kell lakolnod!<br>\nMiért jövendöltél az Úr nevében így: »Ez a templom Siló hegyéhez lesz hasonlóvá, ez a város meg úgy elpusztul, hogy lakója sem marad!«?”<br>\nErre az Úr házában az egész nép egybegyűlt Jeremiás ellen.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 68,5.8-10.14",
+                    "teaser": "Válasz: <b>Uram, hallgass meg engem * nagy irgalmasságod szerint!</b> (14c. vers. - 2. tónus)",
+                    "text": "Válasz: <b>Uram, hallgass meg engem * nagy irgalmasságod szerint!</b> (14c. vers. - 2. tónus)<br>\nElőénekes: Hajam szálánál is többen vannak, * akik ok nélkül gyűlölnek engem.<br>\nÜldözőim, gonosz ellenségeim nagy erőre kaptak, * amit el sem vettem, azt kell megfizetnem.<br>\nHívek: Uram, hallgass meg engem * nagy irgalmasságod szerint!<br>\nE: A gyalázatot érted viselem, * arcomat érted borítja szégyen. <br>\nTestvéreim előtt idegenné lettem, * anyám fiai sem ismernek reám.<br>\nA házadért való buzgóság emészt engem, * rám hull a gyalázat, ha téged gyaláznak.<br>\nH: Uram, hallgass meg engem * nagy irgalmasságod szerint! <br>\nE: Hozzád imádkozom, Uram, * hallgass meg kegyelmed idején, Istenem.<br>\nMérhetetlen jóságodban hallgass meg, * hűséged szerint segíts rajtam.<br>\nH: Uram, hallgass meg engem * nagy irgalmasságod szerint!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Az Úr igéje örökké megmarad, * ez az a tanítás, amelyet hirdettek nektek. 1Pét 1,25 – 12. tónus.",
+                    "text": "Az Úr igéje örökké megmarad, * ez az a tanítás, amelyet hirdettek nektek. 1Pét 1,25 – 12. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 13,54-58",
+                    "teaser": "A názáretiek hitetlen magatartása Jézussal szemben. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Tanító körútján Jézus az ő városába, Názáretbe érkezett, és ott tanított a zsinagógában.<br>\nHallgatói csodálkoztak, és így beszéltek róla: „Honnan van ennek a bölcsessége és csodatevő ereje? Hát nem az ács fia ez? És nem Mária az anyja? Nemde Jakab, József, Simon és Júdás az (unoka)fivérei? És nem itt élnek-e közöttünk az (unoka)nővérei is? Honnét vette hát mindezt?” És csak botránkoztak rajta.\nJézus erre így szólt: „Sehol sem becsülik kevesebbre a prófétát, mint szülőföldjén és otthonában.”<br>\nHitetlenségük miatt nem is művelt ott sok csodát. ",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Kor 10,31–11,1",
+                    "teaser": "Szent Ignác az ő jelmondatát Szent Pál apostoltól vette: „Mindent Isten nagyobb dicsőségére!” ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből\t",
+                    "text": "Testvéreim! <br>\nAkár esztek, akár isztok, vagy bármi mást tesztek, tegyetek mindent Isten dicsőségére.<br>\nSe zsidót, se pogányt, se Isten egyházát ne botránkoztassátok meg, mint ahogy én is mindenkinek kedvében járok. Nem azt keresem, ami nekem hasznos, hanem ami másoknak van javára, hogy üdvözüljenek.\nLegyetek követőim, mint ahogy én Krisztus követője vagyok!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 33,2-3.4-5.6-7.8-9.10-11",
+                    "teaser": "Válasz: <b>Hálát adok az Úrnak * minden időben!</b> 2a. vers.",
+                    "text": "Válasz: <b>Hálát adok az Úrnak * minden időben!</b> 2a. vers.<br>\nVagy: <b>Ízleljétek és lássátok, * milyen édes az Úr.</b> 9a. vers.<br>\nElőénekes: Minden időben áldom az Urat, * dicséretét szüntelenül zengi ajkam.<br>\nLelkem az Úrban dicsekszik, * hallják meg ezt a szelídek és örvendezzenek.<br>\nHívek: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr.<br>\nE: Magasztaljátok az Urat énvelem, * dicsőítsük az ő nevét mindnyájan.<br>\nKerestem az Urat, és ő meghallgatott engem, * és kiragadott minden rettegésből.<br>\nH: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr.<br>\nE: Megvilágosultok, ha az Úrra néztek, * és arcotokat nem éri szégyen.<br>\nAz Úr meghallgatta a szegényt, aki hozzá kiáltott, * és minden szorongatásából kiszabadította.<br>\nH: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr,<br>\nE: Az Úr angyala minden istenfélőt körülsáncol, * és megszabadítja őt.<br>\nÍzleljétek és lássátok, milyen édes az Úr, * boldog az az ember, aki őbenne bízik.<br>\nH: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr.<br>\nE: Féljétek az Urat, ti, szentjei, * mert semmit sem nélkülöznek az istenfélők.<br>\nA gazdagok nyomorognak és éheznek, * de akik az Urat keresik, nem szűkölködnek.<br>\nH: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Boldogok a lélekben szegények, * mert övék a mennyek országa. Mt 5,3 – 1 D<sup><small>2</small></sup>. tónus.",
+                    "text": "Boldogok a lélekben szegények, * mert övék a mennyek országa. Mt 5,3 – 1 D<sup><small>2</small></sup>. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 14,25-33",
+                    "teaser": "Aki közületek nem mond le mindenről, amije csak van, nem lehet az én tanítványom. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Abban az időben amikor Jézust nagy népsokaság követte, ő hozzájuk fordult, és így szólt: „Aki hozzám jön, de nem gyűlöli apját, anyját, feleségét, gyermekeit, fivéreit és nővéreit, sőt még saját magát is, nem lehet az én tanítványom.<br>\nAki tehát nem hordozza keresztjét, és nem így követ, nem lehet az én tanítványom. Ha valaki közületek tornyot akar építeni, vajon nem ül le előbb, hogy kiszámítsa a költségeket, hogy van-e miből befejeznie? Mert ha az alapokat lerakta, de (az építkezést) befejezni nem tudta, mindenki, aki csak látja, gúnyolni kezdi: »Ez az ember építkezésbe fogott, de nem tudta befejezni.«<br>\nVagy, ha egy király hadba vonul egy másik király ellen, előbb leül és számot vet, vajon a maga tízezer katonájával szembe tud-e szállni azzal, aki húszezerrel jön ellene? Mert ha nem, követséget küld hozzá még akkor, amikor messze jár, és békét kér tőle.<br>\nTehát mindaz, aki közületek nem mond le mindarról, amije van, nem lehet az én tanítványom.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

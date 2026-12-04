@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2026-01-24",
+        "dayOfYear": "24",
+        "dayofWeek": "6",
+        "dayofWeekText": "szombat"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-01-24",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "2",
+            "dayofWeek": 6,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szalézi Szent Ferenc püspök és egyháztanító",
+            "readingsBreviarId": "24.1.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Szalézi Szent Ferenc püspök és egyháztanító (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – püspökök",
+                    "@Id": "2"
+                },
+                {
+                    "#text": "egyháztanítók",
+                    "@Id": "4"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK026Szombat",
+            "readingsId": "01-24",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "2Sám 1,1-4.11-12.19.23-27",
+                    "teaser": "Dávid megsiratja Saul királyt, és barátját, Jonatánt.",
+                    "title": "OLVASMÁNY Sámuel második könyvéből",
+                    "text": "A Gelboe hegyén vívott nagy csatában Saul is elesett. Dávid az amalekiták legyőzése után visszatérve már két napot töltött Ciklagban, midőn a harmadik napon megjelent előtte egy ember megszaggatott ruhában, porral behintett fejjel. Saul táborából jött.<br>\nAmikor Dávid elé ért, a földre vetette magát, és arcra borult. Dávid megkérdezte tőle: „Honnan jössz?” Azt felelte: „Izrael táborából menekültem.” Dávid faggatni kezdte: „Mi történt? Mondd már el!” Az pedig így felelt: „Megfutamodott a nép a harcban. Sokan elestek közülük, és meghaltak. Sőt Saul és a fia, Jonatán is elesett.”<br>\nEkkor Dávid és az emberek, akik vele voltak, megszaggatták ruháikat. Aztán egész estig siránkozva és böjtölve gyászolták Sault, a fiát Jonatánt, meg az Úr népét és Izrael házát amiatt, hogy kard által elestek. Majd Dávid ezt a gyászdalt énekelte:<br>\n„Izrael, hegyeiden véget ért dicsőséged!<br>\nHogyan is eshettek el ekkora hősök?<br>\nSaul és Jonatán, kik életükben úgy szerették és becsülték egymást, holtukban sem váltak el.<br>\nSasoknál gyorsabbak, oroszlánoknál bátrabbak voltak.<br>\nSirassátok Sault, Izrael lányai, ki titeket pompás bíborba öltöztetett, és ruhátokra arany ékszert tűzött.\nÓ jaj, a harcban elestek a hősök; a halmokon megölték Jonatánt! Drága voltál nekem, testvérem, Jonatán.\nMiattad gyász nekem az élet.<br>\nSzereteted nagyobb volt irányomban az asszonyok szerelménél.<br>\nÓ, elestek a hősök!<br>\nElvesztek a harci fegyverek!”",
+                    "ending": "Ez a Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 79,2-3.5-7",
+                    "teaser": "Válasz: <b>Ragyogjon ránk az arcod, Istenünk, * és mi szabadok leszünk!</b> (4b. vers. - 4. g tónus)",
+                    "text": "Válasz: <b>Ragyogjon ránk az arcod, Istenünk, * és mi szabadok leszünk!</b> (4b. vers. - 4. g tónus)<br>\nElőénekes: Figyelj ránk, Izrael pásztora, * aki József népét nyájadként vezeted.<br>\nAki a kerubok fölött trónolsz, ragyogj fel * Efraim, Benjámin és Manassze előtt.<br>\nMutasd meg hatalmadat, * jöjj, hogy megszabadíts minket.<br>\nHívek. Ragyogjon ránk az arcod, Istenünk, * és mi szabadok leszünk!<br>\nE: Urunk, mindenható Istenünk, * meddig haragszol még néped imádsága ellenére.<br>\nKönnyek kenyerével táplálsz minket, * és italul könnyeink árját adod nekünk.<br>\nEllentmondássá lettünk szomszédaink előtt, * ellenségeink gúnyolódnak rajtunk.<br>\nH: Ragyogjon ránk az arcod, Istenünk, * és mi szabadok leszünk!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Uram, nyisd meg szívünket, * hogy meghallgassuk Fiad igéit! Vö. ApCsel 16,14b – 8 G. tónus.",
+                    "text": "Uram, nyisd meg szívünket, * hogy meghallgassuk Fiad igéit! Vö. ApCsel 16,14b – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 3,20-21",
+                    "teaser": "Jézus igazi küldetését még rokonai sem értik meg.",
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Jézus az apostolok kiválasztása után tanítványaival együtt hazatért (Kafarnaumba, Péter házába). Ott azonnal nagy tömeg verődött össze, úgyhogy még evésre sem volt idejük.<br>\nAmikor rokonai ezt meghallották, elindultak, hogy erőnek erejével magukkal vigyék, mert az volt róla a szóbeszéd, hogy eszét vesztette.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Ef 3,8-12",
+                    "teaser": "Csodálatraméltó hivatás, hirdetni a pogányok között Krisztus felfoghatatlan gazdagságát. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak az efezusiakhoz írt leveléből ",
+                    "text": "Testvéreim! <br>\nNekem, az összes szent közül a legkisebbnek jutott osztályrészül a kegyelem, hogy Krisztus felfoghatatlan gazdagságát hirdessem a pogányoknak, és megvilágosítsak minden embert, hogyan valósult meg ez a titok, amely kezdettől fogva el volt rejtve a mindent teremtő Istenben, hogy most az Egyház által az Isten szerfölött sokrétű bölcsessége nyilvánvalóvá legyen a mennyei fejedelemségek és hatalmasságok előtt. Ez volt az ő örök szándéka, amelyet Krisztus Jézusban, a mi Urunkban megvalósított. A benne való hit által van reményünk és biztonságos utunk Istenhez.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 36,3-4.5-6.30-31",
+                    "teaser": "Válasz: <b>Az igaz ember ajka * hirdeti a bölcsességet!</b> Vö. 30. vers.",
+                    "text": "Válasz: <b>Az igaz ember ajka * hirdeti a bölcsességet!</b> Vö. 30. vers.<br>\nElőénekes: Bízzál az Úrban és a jót cselekedd, * így lakhatsz a földeden és biztonságban élhetsz.<br>\nAz Úrban legyen örömed, * és ő teljesíti szíved vágyait.<br>\nHívek: Az igaz ember ajka * hirdeti a bölcsességet!<br>\nE: Bízd sorsodat az Úrra, benne remélj, * és ő gondoskodik rólad. <br>\nIgazságodat napfényre hozza, * mint a déli nap, úgy ragyog igazad.<br>\nH: Az igaz ember ajka * hirdeti a bölcsességet!<br>\nE: Bölcsességet szól az igaz ajka, * és nyelve az igazságot hirdeti. <br>\nIsten törvénye él a szívében, * nem is ingadoznak soha léptei.<br>\nH: Az igaz ember ajka * hirdeti a bölcsességet!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † „Új parancsot adok nektek: * Szeressétek egymást, ahogy én szeretlek titeket!” (Jn 13,34 – 8 G. tónus.)",
+                    "text": "Jézus mondja: † „Új parancsot adok nektek: * Szeressétek egymást, ahogy én szeretlek titeket!” (Jn 13,34 – 8 G. tónus.)"
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 15,9-17",
+                    "teaser": "Ti barátaim vagytok, ha megteszitek, amit parancsolok nektek. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Jézus így tanított az utolsó vacsorán: Amint engem szeret az Atya, úgy szeretlek én is titeket. Maradjatok meg az én szeretetemben! Ha megtartjátok parancsaimat, megmaradtok szeretetemben, ahogy én is megtartottam Atyám parancsait, és megmaradok az ő szeretetében. Ezeket azért mondtam nektek, hogy az én örömöm legyen bennetek, és örömötök ezzel teljes legyen. Az az én parancsom, hogy szeressétek egymást, amint én szerettelek titeket! Nagyobb szeretete senkinek sincs annál, mint annak, aki életét adja barátaiért. Ti barátaim vagytok, ha megteszitek, amit parancsolok nektek. Nem mondalak titeket többé szolgának, mert a szolga nem tudja, mit tesz az ura. Barátaimnak mondalak benneteket, mert mindazt, amit hallottam Atyámtól, tudtul adtam nektek. Nem ti választottatok engem, hanem én választottalak titeket; és arra rendeltelek, hogy elmenjetek és gyümölcsöt hozzatok: maradandó gyümölcsöt. Bármit kértek az Atyától az én nevemben, megadja nektek. Azt parancsolom nektek, hogy szeressétek egymást!",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

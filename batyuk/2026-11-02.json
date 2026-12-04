@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2026-11-02",
+        "dayOfYear": "306",
+        "dayofWeek": "1",
+        "dayofWeekText": "hétfő"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-11-02",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "31",
+            "dayofWeek": 1,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "3",
+            "required": "1",
+            "name": "Halottak napja",
+            "readingsBreviarId": "2.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "saját szöveg",
+            "title": "Halottak napja (saját szöveg)",
+            "colorId": "7",
+            "colorText": "lila|fekete",
+            "comunia": [
+                {
+                    "#text": "halottakért",
+                    "@Id": "24"
+                }
+            ],
+            "celebrationKey": 0,
+            "readingsId": "11-02",
+            "parts": [
+                {
+                    "short_title": "Infó",
+                    "text": "Az olvasmányokat a <b>Szentmise Olvasmányai Gyászmisékhez</b> c. könyvből szabadon vehetjük. Ezekből közlünk itt két-két változatot."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Iz 25,6a.7-9",
+                    "teaser": "Azon a napon majd megsemmisül a zord halál is.",
+                    "title": "OLVASMÁNY Izajás próféta könyvéből",
+                    "text": "Sion hegyén a Seregek Ura bőséges lakomát rendez minden nemzetnek. <br>\nSzent hegyén leveszi róluk a gyászleplet, amely minden népet betakart, és a fátyolt, amely minden nemzetet elborított. Örökre megsemmisíti a halált. Istenünk, az Úr letörli a könnyet minden arcról, lemossa népéről a gyalázatot, lemossa az egész földön. Ő, az Úr mondta ezt.<br>\nAzon a napon majd így beszélnek: Íme, a mi Istenünk! Benne reméltünk, hogy ő megszabadít minket. Ő az Úr, s mi benne bíztunk. Örüljünk és ujjongjunk szabadításának!<br>\nEz az Isten igéje.<br><br>\n<i> vagy</i><br>7.<br>\nOLVASMÁNY a Makkabeusok második könyvéből<br>\n<i>Jól és hívő lélekkel gondolkodott a feltámadásról.</i><br>\nA harcok befejeztével Makkabeus Júdás, a választott nép bátor vezére, gyűjtést rendezett, és tizenkétezer ezüst drachmát küldött Jeruzsálembe, hogy engesztelő áldozatot mutassanak be a megholtakért. Jól és hívő lélekkel gondolkodott a feltámadásról. Ha ugyanis nem hitte volna, hogy azok, akik elestek a harcban, egykor feltámadnak, fölöslegesnek és hiábavalónak tartotta volna, hogy a halottakért imádkozzék. Ő azonban fontolóra vette, milyen nagy jutalom vár azokra, akik vallásos lelkülettel pihentek el a halálban.<br>\nSzent és üdvös dolog tehát imádkozni a halottakért, hogy feloldozást nyerjenek bűneiktől.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "2Mak 12,43-46",
+                    "teaser": "Jól és hívő lélekkel gondolkodott a feltámadásról.",
+                    "title": "OLVASMÁNY a Makkabeusok második könyvéből",
+                    "text": "A harcok befejeztével Makkabeus Júdás, a választott nép bátor vezére, gyűjtést rendezett, és tizenkétezer ezüst drachmát küldött Jeruzsálembe, hogy engesztelő áldozatot mutassanak be a megholtakért. Jól és hívő lélekkel gondolkodott a feltámadásról. Ha ugyanis nem hitte volna, hogy azok, akik elestek a harcban, egykor feltámadnak, fölöslegesnek és hiábavalónak tartotta volna, hogy a halottakért imádkozzék. Ő azonban fontolóra vette, milyen nagy jutalom vár azokra, akik vallásos lelkülettel pihentek el a halálban.<br>\nSzent és üdvös dolog tehát imádkozni a halottakért, hogy feloldozást nyerjenek bűneiktől.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 22,1 és 22,1-3.4.5.6 vagy 36,39a és 102,8. és 10.13-14.15-16.17-18",
+                    "teaser": "<i>vagy</i>",
+                    "text": "<i>vagy</i><br>\nVÁLASZ: <b>Az Úr nékem pásztorom, * semmiben nincs hiányom.</b> (1. tónus)<br>\nElőénekes: Az Úr az én pásztorom, nincs is semmiben hiányom: * zöldellő mezőkön ad helyet nékem;<br>\nCsöndes vizekhez vezet engem, * és lelkemet felüdíti.<br>\nAz igazság ösvényén vezet engem, * híven az ő szent nevéhez.<br>\nHívek: Az Úr nékem pásztorom, * semmiben nincs hiányom.<br>\nE: Járjak bár halál-sötét völgyekben, † nem félek én semmi bajtól, * hiszen te velem vagy.<br>\nA te vessződ és a pásztorbotod, * engemet megvigasztalnak.<br>\nH: Az Úr nékem pásztorom, * semmiben nincs hiányom.<br>\nE: Asztalt terítesz nékem, * ellenségeim szeme előtt. <br>\nFejemet megkened olajjal, * serlegem színültig megtöltötted.<br>\nH: Az Úr nékem pásztorom, * semmiben nincs hiányom.<br>\nE: Jóságod és irgalmad nyomon követ * életemnek minden napján;<br>\nés az Úr házában lakhatom * időtlen időkön át.<br>\nH: Az Úr nékem pásztorom, * semmiben nincs hiányom.<br>\n<br>\n<i>vagy</i><br>\nVÁLASZ: <b>Az igazak lelkének * az Úr ad üdvösséget.</b> (2. tónus)<br>\nElőénekes: Irgalmas az Úr és jóságos, * hosszan tűrő és nagy irgalmú.<br>\nNem bűneink szerint bánik velünk, * és nem gonoszságunk szerint fizet vissza.<br>\nHívek: Az igazak lelkének * az Úr ad üdvösséget.<br>\nE: Ahogyan az atya könyörül fiain, * úgy könyörül az Úr azokon, akik félik őt.<br>\nJól tudja ő, hogy miből alkotott minket, * megemlékezik arról, hogy csak por vagyunk.<br>\nH: Az igazak lelkének * az Úr ad üdvösséget.<br>\nE: Az ember napjai a fűhöz hasonlók, * virul, mint a mező virága,<br>\nRáfúj a szél és nincs már többé, * helyét sem lehet többé felismerni.<br>\nH: Az igazak lelkének * az Úr ad üdvösséget.<br>\nE: Az Úr irgalma azonban öröktől tart, † mindörökké az őt félőkön, * s azok fiainak fiain az ő igazsága.<br>\nAzokon, akik szövetségét híven őrzik, * és hűségesen teljesítik parancsát.<br>\nH: Az igazak lelkének * az Úr ad üdvösséget."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 14,7-9.10b-12 vagy 1Tessz 4,13-18",
+                    "teaser": "Életünkben és halálunkban egyaránt az Úréi vagyunk.",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim!<br>\nEgyikünk sem él csak önmagának, és egyikünk sem hal meg csak önmagának. Amíg élünk, Istennek élünk, és ha meghalunk, Istennek halunk meg. Tehát akár élünk, akár meghalunk, mindig az Úréi vagyunk. Krisztus ugyanis azért halt meg és azért támadt fel, hogy mind a holtaknak, mind az élőknek Ura legyen.<br>\nMindnyájan Isten ítélőszéke elé jutunk. A Szentírásban ugyanis ezt olvassuk: „Amint igaz, hogy élek – mondja az Úr –, előttem meghajlik minden térd, és minden nyelv magasztalja az Istent!”<br>\nTehát mindegyikünk számot ad magáról Istennek.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 14,7-9.10b-12 vagy 1Tessz 4,13-18",
+                    "teaser": "Az örökkévalóságban együtt leszünk Krisztussal és szeretteinkkel.",
+                    "title": "SZENTLECKE Szent Pál apostolnak a tesszaloniki hívekhez írt első leveléből",
+                    "text": "Testvéreim!<br>\nAz elhunytak sorsáról nem akarunk tájékozatlanságban hagyni benneteket, hogy ne szomorkodjatok, mint a többiek, akiknek nincs reményük.<br>\nHa Jézus – mint ahogy hisszük – meghalt, és feltámadt, akkor Isten vele együtt feltámasztja azokat is, akik Jézusban hunytak el.<br>\nAz Úr tanítása alapján ugyanis ezt mondjuk nektek: Mi, élők, akik az Úr eljöveteléig megmaradunk, nem előzzük meg az elhunytakat. A parancsszóra, a főangyal kiáltására, Isten harsonájának szavára az Úr maga száll le a mennyből. Először a Krisztusban elhunytak támadnak fel, azután mi élők, akik életben maradunk, velük együtt elragadtatunk a magasba, hogy találkozzunk Krisztussal, és örökké az Úrral legyünk.<br>\nVigasztaljátok egymást ezzel a tanítással!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Áldlak téged, Atyám, mennynek és földnek Ura, * mert föltártad a kicsinyeknek országod titkait!<br>\n<i>vagy</i><br>\nAz az akarata Atyámnak, † hogy aki hisz bennem, annak örök élete legyen. * Én feltámasztom őt az utolsó napon.",
+                    "text": "Áldlak téged, Atyám, mennynek és földnek Ura, * mert föltártad a kicsinyeknek országod titkait!<br>\n<i>vagy</i><br>\nAz az akarata Atyámnak, † hogy aki hisz bennem, annak örök élete legyen. * Én feltámasztom őt az utolsó napon."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 11,25-30 vagy Jn 14,1-6",
+                    "teaser": "Istent és az ő igazságait csak jóakaratú, alázatos emberek ismerhetik meg.",
+                    "title": "EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Jézus egy alkalommal így fejezte be tanítását:<br>\n„Magasztallak téged, Atyám, ég és föld Ura, mert elrejtetted mindezt a bölcsek és okosak elől, és kinyilatkoztattad a kicsinyeknek! Igen, Atyám, így tetszett ez neked! Az én Atyám mindent átadott nekem, és nem ismeri a Fiút senki más, csak az Atya, s az Atyát sem ismeri más, csak a Fiú, és akinek a Fiú ki akarja nyilatkoztatni.<br>\nJöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: én felüdítlek titeket.<br>\nVegyétek magatokra igámat, és tanuljatok tőlem, mert én szelíd vagyok és alázatos szívű, – és nyugalmat talál lelketek. Mert az én igám édes, s az én terhem könnyű.”",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 11,25-30 vagy Jn 14,1-6",
+                    "teaser": "Jézus lakóhelyet készít nekünk mennyei Atyánknál.",
+                    "title": "EVANGÉLIUM Szent János könyvéből",
+                    "text": "Az utolsó vacsorán Jézus így búcsúzott tanítványaitól:\n„Ne nyugtalankodjék szívetek! Higgyetek az Istenben, és bennem is higgyetek! Atyám házában sok hely van. Ha nem így lenne, mondtam volna-e: Elmegyek és helyet készítek nektek!?<br>\nHa majd elmegyek és helyet készítek nektek, ismét eljövök, és magammal viszlek titeket, hogy ti is ott legyetek, ahol én vagyok. Hiszen ismeritek az utat oda, ahova én megyek!”<br>\nEkkor Tamás így szólt: „Uram, mi nem tudjuk, hogy hova mégy; hogyan ismerhetnénk hát az utat?”<br>\nJézus ezt felelte: „Én vagyok az út, az igazság és az élet. Senki sem juthat el az Atyához, csak általam.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

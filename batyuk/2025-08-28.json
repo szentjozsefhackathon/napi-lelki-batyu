@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2025-08-28",
+        "dayOfYear": "240",
+        "dayofWeek": "4",
+        "dayofWeekText": "csütörtök"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-08-28",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "21",
+            "dayofWeek": 4,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Ágoston püspök és egyháztanító",
+            "readingsBreviarId": "28.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Szent Ágoston püspök és egyháztanító (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – püspökök",
+                    "@Id": "2"
+                },
+                {
+                    "#text": "egyháztanítók",
+                    "@Id": "4"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK214Csutortok",
+            "readingsId": "08-28",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Tessz 3,7-13",
+                    "teaser": "Az Úr mindnyájunkat gyarapítson és gazdagítson szeretetben, egymás és mindenki iránt! ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a tesszaloniki hívekhez írt első leveléből",
+                    "text": "Testvéreim! <br>\nMinden bajban és szenvedésben megvigasztal minket a ti hitetek. Most is erőt ad az a tudat, hogy hűségesek vagytok az Úrhoz. Hogyan is róhatnánk le hálánkat Istennek azért a nagy örömért, amellyel örvendezünk miattatok Isten előtt? Éjjel-nappal buzgón imádkozunk, hogy szemtől szembe láthassunk titeket, és megerősíthessünk benneteket a hitben.<br>\nIsten, a mi Atyánk, és Urunk Jézus Krisztus vezesse hozzátok utunkat! Titeket pedig gyarapítson és gazdagítson az Úr a szeretetben egymás és mindenki iránt, mint ahogy mi is szeretünk titeket. Tegye állhatatossá szíveteket, hogy feddhetetlen szentségben állhassatok Istenünk és Atyánk elé, amikor Urunk, Jézus majd eljön, összes szentjének kíséretében.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 89,3-4.12-13.14 és 17",
+                    "teaser": "Válasz: <b>Uram, menedékünk lettél * nemzedékről nemzedékre.</b> 1. vers.",
+                    "text": "Válasz: <b>Uram, menedékünk lettél * nemzedékről nemzedékre.</b> 1. vers.<br>\nElőénekes: Te a halandót ismét porrá teszed, * így szólsz: „Térjetek vissza, emberek fiai!”<br>\nA te szemedben ezer év, akár a tegnap, * úgy tűnik tova, mint egy őrállás éjszaka.<br>\nHívek: Uram, menedékünk lettél * nemzedékről nemzedékre.<br>\nE: Taníts meg számot vetni napjaink sorával, * hogy bölcsességre neveljük szívünket.<br>\nTérj hozzánk, Urunk, meddig vársz még? * Légy könyörületes szolgáidhoz!<br>\nH: Uram, menedékünk lettél * nemzedékről nemzedékre.<br>\nE: Áraszd ránk irgalmadat, * hogy mindenkor örvendjünk és ujjongjunk!<br>\nRagyogjon fölöttünk Urunknak, Istenünknek jósága, † áldott legyen kezünk minden műve, * kísérje áldásod kezünk munkáját! <br>\nH: Uram, menedékünk lettél * nemzedékről nemzedékre."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Virrasszatok és álljatok készen, * mert nem tudjátok, hogy az Emberfia mikor érkezik! Mt 24,42a és 44 – 2. tónus. ",
+                    "text": "Virrasszatok és álljatok készen, * mert nem tudjátok, hogy az Emberfia mikor érkezik! Mt 24,42a és 44 – 2. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 24,42-51",
+                    "teaser": "Krisztus váratlanul jön el az ítéletre.<br>Vigyázzunk, hogy készen találjon minket! ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Amikor Jézus a világ végéről beszélt, így szólt tanítványaihoz:<br>\nVirrasszatok, mert nem tudhatjátok, mely napon jön el a ti Uratok! Mert nyilvánvaló, hogy ha a ház gazdája tudná, hogy melyik órában jön a tolvaj, fenn virrasztana, és nem hagyná, hogy betörjenek a házba. Legyetek tehát ti is készen, mert az Emberfia abban az órában jön el, amikor nem is gondoljátok.<br>\nMit gondoltok? Ki a hű és okos szolga, akit gazdája háza népe fölé rendelt, hogy kellő időben élelmet adjon nekik? Boldog az a szolga, akit hazatérő ura ebben a munkában talál. Bizony, mondom nektek: rábízza egész vagyonát.<br>\nHa azonban az a szolga gonosz, és azt mondja magában: „Késik a gazdám!”, aztán verni kezdi szolgatársait, és együtt eszik-iszik a részegeskedőkkel; s megjön ennek a szolgának ura azon a napon, amikor nem várja, és abban az órában, amikor nem is sejti, – ura kegyetlenül megbünteti, és a képmutatók sorsára juttatja. Ott aztán sírás és fogcsikorgatás lesz.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Jn 4,7-16",
+                    "teaser": "Ha szeretjük egymást, bennünk marad az Isten. ",
+                    "title": "SZENTLECKE Szent János apostol első leveléből\t",
+                    "text": "Testvéreim! <br>\nSzeressük egymást, mert a szeretet Istentől van! Mindenki, aki szeret, Istentől való, és ismeri az Istent. Aki nem szeret, nem ismeri az Istent, mert Isten a szeretet. Isten szeretete abban nyilvánult meg, hogy az Isten elküldte a világba egyszülött Fiát, hogy éljünk általa. A szeretet nem abban áll, hogy mi szeretjük Istent, hanem hogy ő szeret minket, és elküldte Fiát bűneinkért engesztelésül.<br>\nSzeretteim! <br>\nHa Isten így szeretett minket, nekünk is szeretnünk kell egymást. Istent soha senki nem látta. Ha szeretjük egymást, Isten bennünk marad, és a szeretete tökéletes lesz bennünk. Abból tudjuk, hogy benne élünk, ő pedig bennünk, hogy a Lelkéből adott nekünk. Mi láttuk és tanúságot teszünk róla, hogy az Atya elküldte a Fiút, mint a világ Üdvözítőjét. Aki vallja, hogy Jézus az Isten Fia, abban az Isten benne marad, és ő is az Istenben. Megismertük a szeretetet, amelyet Isten helyezett belénk, és hittünk benne. Az Isten szeretet, és aki megmarad a szeretetben, az az Istenben marad, s az Isten őbenne.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,9.10.11.12.13.14",
+                    "teaser": "Válasz: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b> 12b. vers.",
+                    "text": "Válasz: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b> 12b. vers.<br>\nElőénekes: Hogyan tisztíthatja meg útját az ifjú? * Úgy, hogy megtartja tanításodat.<br>\nEgész szívemből téged kereslek, * ne engedd, hogy parancsaidtól eltérjek.<br>\nHívek: Én Uram, Istenem, * taníts meg igazságaidra engem!<br>\nE: Szívem mélyére rejtem szavadat, * nehogy vétkezzem ellened. <br>\nÁldott vagy Uram, Istenem, * taníts meg igazságaidra engem! <br>\nH: Én Uram, Istenem, * taníts meg igazságaidra engem!<br>\nE: Elsorolom ajkammal * szádnak minden rendelését.<br>\nVégzéseid útján nagyobb örömre találok, * mint bármilyen gazdagságban.<br>\nH: Én Uram, Istenem, * taníts meg igazságaidra engem!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Egy a ti Atyátok, a mennyei, * és egy a ti tanítótok, a Krisztus. Mt 23,9b.10b – 8 G. tónus.",
+                    "text": "Egy a ti Atyátok, a mennyei, * és egy a ti tanítótok, a Krisztus. Mt 23,9b.10b – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 23,8-12",
+                    "teaser": "Aki legnagyobb köztetek, legyen a szolgátok. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben Jézus így beszélt a tanítványokhoz:<br>\n„Ti ne hívassátok magatokat mesternek, mert egy a ti Mesteretek, ti pedig mindnyájan testvérek vagytok. De atyának se hívjatok senkit a földön, mert egy a ti Atyátok, a mennyei. És tanítónak se hívassátok magatokat, hisz egy a ti tanítótok: Krisztus. Aki a legnagyobb köztetek, az legyen a többi szolgája. Aki önmagát felmagasztalja, azt megalázzák, és aki önmagát megalázza, azt felmagasztalják.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

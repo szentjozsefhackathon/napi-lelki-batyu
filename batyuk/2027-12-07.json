@@ -1,0 +1,103 @@
+{
+    "date": {
+        "ISO": "2027-12-07",
+        "dayOfYear": "341",
+        "dayofWeek": "2",
+        "dayofWeekText": "kedd"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-12-07",
+            "yearLetter": "C",
+            "yearParity": "II",
+            "week": "2",
+            "dayofWeek": 2,
+            "weekOfPsalter": "2",
+            "season": "0",
+            "seasonText": "adventi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Ambrus püspök és egyháztanító",
+            "readingsBreviarId": "7.12.",
+            "volumeOfBreviary": "I",
+            "celebrationType": "emléknap",
+            "title": "Szent Ambrus püspök és egyháztanító (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "egyháztanítók",
+                    "@Id": "4"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "ADV022Kedd",
+            "readingsId": "12-07",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Iz 40,1-11",
+                    "teaser": "Vigasztaló jövendölés: a jó Pásztor érkezik. Ő a Megváltó.Egyengessétek útját – bűnbánattal! ",
+                    "title": "OLVASMÁNY Izajás próféta könyvéből",
+                    "text": "„Vigasztaljátok meg népemet, vigasztaljátok meg” – ezt mondja Istenetek. „Szóljatok Jeruzsálem szívéhez és kiáltsátok oda neki: Véget ért szolgaságának ideje, bocsánatot nyert gonoszsága, hiszen az Úr keze kétszeresen sújtotta minden bűnéért.” Egy hang kiált: „Készítsetek utat az Úrnak a pusztában, egyengessétek Istenünk ösvényét a sivatagon át. Minden völgy emelkedjék föl, minden hegy és halom süllyedjen alá. Ami egyenetlen, váljék egyenessé, és sima úttá, ami göröngyös. Akkor megnyilvánul az Úr dicsősége, és meglátják azt mindenek. Igen, az Úr szája mondta ezt így.” Egy hang kiált: „Hirdesd!” Erre megkérdeztem: „Mit hirdessek?”   „Minden test olyan, mint a fű, és minden szépsége, mint a mező virága. Kiszárad a fű, elhervad a virág, ha az Úr lehelete éri. Valóban, olyan a nép, mint a fű! Kiszárad a fű, elhervad a virág, de Istenünk szava örökké megmarad.” Menj föl egy magas hegyre, te, aki jó hírt viszel Sionnak, emeld föl erősen hangodat, te, aki jó hírt viszel Jeruzsálemnek. Emeld föl hangodat! Ne félj! Hirdesd Júda városainak: „Íme, a ti Istenetek! Íme, a ti Uratok, Istenetek eljön hatalommal, karjával mindent uralma alá vet. Vele van győzelmének jutalma, és színe előtt a bőséges zsákmány. Úgy legelteti nyáját, mint a pásztor. Karjaiba veszi bárányait, ölében hordozza őket, az anyajuhokat pedig nagy gonddal vezeti.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 95,1-2.3 és l0ac.11-12.13",
+                    "teaser": "Válasz: <b>Íme, a mi <u>Is</u>tenünk * erővel és hatalom<u>mal</u> érkezik hozzánk.</b> (Vö. Iz 40,9-10 - 11. tónus)",
+                    "text": "Válasz: <b>Íme, a mi <u>Is</u>tenünk * erővel és hatalom<u>mal</u> érkezik hozzánk.</b> (Vö. Iz 40,9-10 - 11. tónus)<br>\nElőénekes: Énekeljetek az Úrnak új <u>é</u>neket, * minden föld az Úr<u>nak</u> énekeljen!<br>\nÉnekeljetek az Úrnak, áldjátok <u>ne</u>vét, * napról napra hirdessé<u>tek</u> üdvösségét.<br>\nHívek: <b>Íme, a mi <u>Is</u>tenünk * erővel és hatalom<u>mal</u> érkezik hozzánk.</b><br>\nE: Hirdessétek dicsőségét a nemzetek <u>kö</u>zött, * és csodatette<u>it</u> minden népnek.<br>\nMondjátok a nemzetek<u>nek</u>: † „Az Úr uralk<u>od</u>ik”, * a népek fölött igazság<u>ban</u> ítélkezik.<br>\nH: <b>Íme, a mi <u>Is</u>tenünk * erővel és hatalom<u>mal</u> érkezik hozzánk.</b><br>\nE: Örvendjen az ég, a föld <u>uj</u>jongjon, * zúgjon a tenger <u>és</u> ami betölti. <br>\nÖrvendjen a mező és minden, ami <u>raj</u>ta van, * ujjongjon az erdő minden fája az <u>Úr</u> színe előtt.<br>\nH: <b>Íme, a mi <u>Is</u>tenünk * erővel és hatalom<u>mal</u> érkezik hozzánk.</b><br>\nE: Mert eljön, bizony jön, hogy ítélje a <u>föl</u>det, * igazságosan ítéli meg a földkerekséget, és a népe<u>ket</u> hűsége szerint.<br>\nH: <b>Íme, a mi <u>Is</u>tenünk * erővel és hatalom<u>mal</u> érkezik hozzánk.</b>"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Az Úr napja <u>kö</u>zel van, * eljön, hogy üdvö<u>zít</u>sen minket. (8 G. tónus.)",
+                    "text": "Az Úr napja <u>kö</u>zel van, * eljön, hogy üdvö<u>zít</u>sen minket. (8 G. tónus.)"
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 18,12-14",
+                    "teaser": "A jó Pásztor nem akarja a gyengék és a bűnösök vesztét. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Egy alkalommal Jézus ezt a példabeszédet mondta tanítványainak: „Mit gondoltok? Ha valakinek száz juha van, és egy elcsatangol közülük, nem hagyja-e ott a kilencvenkilencet a hegyen, és nem megy-e, hogy megkeresse az eltévedtet? Ha aztán szerencsésen megtalálja, bizony mondom nektek: jobban örül neki, mint az el nem tévedt kilencvenkilencnek. Éppen így mennyei Atyátok sem akarja, hogy csak egy is elvesszen e kicsinyek közül.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Ef 3,8-12",
+                    "teaser": "Csodálatraméltó hivatás, hirdetni a pogányok között Krisztus felfoghatatlan gazdagságát. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak az efezusiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nNekem, az összes szent közül a legkisebbnek jutott osztályrészül az a kegyelem, hogy Krisztus felfoghatatlan gazdagságát hirdessem a pogányoknak, és megvilágosítsak minden embert, hogyan valósult meg ez a titok, amely kezdettől fogva el volt rejtve a mindent teremtő Istenben, hogy most az Egyház által az Isten szerfölött sokrétű bölcsessége nyilvánvalóvá legyen a mennyei fejedelemségek és hatalmasságok előtt. Ez volt az ő örök szándéka, amelyet Krisztus Jézusban, a mi Urunkban megvalósított. A benne való hit által van reményünk és biztonságos utunk Istenhez.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 88,2-3.4-5.21-22.25 és 27",
+                    "teaser": "Válasz: <b>Hadd énekeljem örökké * Urunknak irgalmas jóságát.</b> Vö. 2. vers.",
+                    "text": "Válasz: <b>Hadd énekeljem örökké * Urunknak irgalmas jóságát.</b> Vö. 2. vers.<br>\nElőénekes: A Úr irgalmáról éneklek örökkön-örökké, * hűségedet nemzedékről nemzedékre hirdeti ajkam.<br>\nÍgy szóltál: † „Irgalmam szilárdan áll mindörökké.” * Valóban, a te hűséged erős, miként a mennybolt.<br>\nHívek: Hadd énekeljem örökké * Urunknak irgalmas jóságát.<br>\nE: Választottammal szövetséget kötöttem, * megesküdtem szolgámnak, Dávidnak.<br>\nMegerősítem ivadékodat örökre, * és megszilárdítom trónodat nemzedékről nemzedékre.<br>\nH: Hadd énekeljem örökké * Urunknak irgalmas jóságát.<br>\nE: Kiválasztottam szolgámat, Dávidot, * szent olajommal felkentem.<br>\nBiztos támasza kezem lesz, * karom teszi őt erőssé.<br>\nH: Hadd énekeljem örökké * Urunknak irgalmas jóságát.<br>\nE: Vele lesz hűségem és kegyelmem, * magasra emelkedik feje az én nevemben.<br>\nÍgy szólít majd engem: † „Atyám vagy nékem, * Istenem és üdvöm sziklája.”<br>\nH: Hadd énekeljem örökké * Urunknak irgalmas jóságát."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem. Jn 10,14 – 8 G. tónus.",
+                    "text": "Jézus mondja: † Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem. Jn 10,14 – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 10,11-16",
+                    "teaser": "A jó Pásztor életét adja juhaiért. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Abban az időben Jézus így szólt:<br>\nÉn vagyok a jó pásztor. A jó pásztor életét adja a juhokért. A béres azonban, aki nem pásztor, akinek a juhok nem a sajátjai, otthagyja a juhokat, és elfut, amikor látja, hogy jön a farkas. A farkas aztán elragadja és szétkergeti őket. A béres azért fut el, mert béres, és nem törődik a juhokkal.<br>\nÉn vagyok a jó pásztor. Ismerem enyéimet, és enyéim is ismernek engem, – mint ahogy az Atya ismer engem, és én ismerem az Atyát. Életemet adom a juhokért. De más juhaim is vannak, amelyek nem ebből az akolból valók. Ezeket is vezetnem kell. Hallgatni fognak szavamra, és egy nyáj lesz és egy pásztor.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

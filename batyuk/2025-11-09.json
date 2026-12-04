@@ -1,0 +1,83 @@
+{
+    "date": {
+        "ISO": "2025-11-09",
+        "dayOfYear": "313",
+        "dayofWeek": "0",
+        "dayofWeekText": "vasárnap"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-11-09",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "32",
+            "dayofWeek": 0,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "5",
+            "required": "1",
+            "name": "A lateráni bazilika felszentelése",
+            "readingsBreviarId": "9.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "ünnep",
+            "title": "A lateráni bazilika felszentelése (ünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "templomszentelés",
+                    "@Id": "23"
+                }
+            ],
+            "celebrationKey": 0,
+            "readingsId": "11-09",
+            "parts": [
+                {
+                    "short_title": "Infó",
+                    "text": "Amikor ez az ünnep nem vasárnapra esik, az evangélium előtt csak egy olvasmányt olvasunk, bármelyiket választva az itt következők közül"
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Ez 47,1-2.8-9.12",
+                    "teaser": "Láttam a templomból fakadt vizet, és akikhez eljutott ez a víz, meggyógyultak.",
+                    "title": "OLVASMÁNY Ezekiel próféta könyvéből",
+                    "text": "Száműzetésünk huszonötödik esztendejében az Úr eljött isteni látomásban, és egy angyal odavezetett a jeruzsálemi templom kapuja elé. Láttam, hogy a küszöb alól víz fakadt, a ház keleti oldalán, keletre nézett ugyanis a templom főbejárata. A víz az épülettől jobbra folyt le, az oltártól dél felé. Azután az angyal kivitt az északi kapun, s a külső kapun kívül fekvő útra vezetett, amely keletre visz. És íme, jobbról forrás tört elő! <br>\nKísérőm így szólt: „A keleti vidék felé indul ez a víz, tehát keletre, onnét majd lehömpölyög a sivatag felé; a sivatagtól zúg tovább le a Holt-tengerig. Ez a víz a sós tengervizet is egészségessé teszi. Amerre árad e folyó, minden lény élni fog! Ahová eljut ez a víz, igen sok lesz a hal; amit csak öntöz e folyó, minden virulni fog! A folyó mentén mindkét parton sok gyümölcsfa nő: lombjuk le nem hull, és gyümölcsük nem fogy el. Havonként érik friss gyümölcsük, mert vizük a szentélyből fakad, gyümölcsük étel, lombjuk pedig orvosság lesz.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 45,2-3.5-6.8-9",
+                    "teaser": "Válasz: <b>Csörgedező patakok vidítják Isten városát, * a Magasságbelinek Szentséges lakóhelyét.</b> (Vö. 5. vers. - 9. tónus)",
+                    "text": "Válasz: <b>Csörgedező patakok vidítják Isten városát, * a Magasságbelinek Szentséges lakóhelyét.</b> (Vö. 5. vers. - 9. tónus)<br>\nElőénekes: Isten az erőnk és menedékünk, * biztos segítségünk, mikor minket szorongatnak.<br>\nEzért nem félünk, ha megrendül a föld alattunk, * és a hegyek elmerülnek a mély tengerbe.<br>\nHívek: Csörgedező patakok vidítják Isten városát, * a Magasságbelinek Szentséges lakóhelyét.<br>\nE: A folyók ágai vidítják Isten városát, * a fölséges Isten szent hajlékát.<br>\nMeg nem inog, mert Isten lakja, * kora hajnaltól oltalmazza.<br>\nH: Csörgedező patakok vidítják Isten városát, * a Magasságbelinek Szentséges lakóhelyét.<br>\nE: Velünk van az erős Isten: * Jákob Istene a menedékünk.<br>\nJöjjetek és lássátok az Úrnak tetteit, * melyeket végbevitt az egész földön.<br>\nH: Csörgedező patakok vidítják Isten városát, * a Magasságbelinek Szentséges lakóhelyét."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Kor 3,9c-11.16-17",
+                    "teaser": "Ti Isten temploma vagytok! ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből",
+                    "text": "Testvéreim! <br>\nTi Isten épülete vagytok. Mint bölcs építőmester az Istentől nekem juttatott kegyelemmel megvetettem az alapokat; de más épít rá. Ügyeljen azonban mindenki, hogyan épít rá! A lerakott alapon kívül, amely Jézus Krisztus, mást senki sem rakhat.<br>\nNem tudjátok, hogy ti Isten temploma vagytok, és Isten Lelke lakik bennetek? És aki Isten templomát lerontja, azt Isten elpusztítja. Isten temploma ugyanis szent, és ti vagytok az!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Az Úr mondja: † Kiválasztottam és megszenteltem ezt a helyet, * hogy benne legyen nevem mindörökre! 2Krón 7,16 – 6. tónus. ",
+                    "text": "Az Úr mondja: † Kiválasztottam és megszenteltem ezt a helyet, * hogy benne legyen nevem mindörökre! 2Krón 7,16 – 6. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 2,13-22",
+                    "teaser": "Jézus saját teste templomáról beszélt. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Abban az időben mivel közel volt a zsidók húsvétja, Jézus fölment Jeruzsálembe. A templomban árusokat talált, akik ökröt, juhot és galambot árultak, valamint pénzváltókat, akik ott ültek. Ekkor kötelekből ostort font, és kikergette mindnyájukat a templomból, ugyanígy a juhokat és az ökröket is, a pénzváltók pénzét pedig szétszórta. Az asztalokat felforgatta, a galambárusoknak meg azt mondta: „Vigyétek innét ezeket, ne tegyétek Atyám házát vásárcsarnokká!” Tanítványainak eszébe jutott, hogy írva van: „Emészt a házadért való buzgóság.”<br>\nA zsidók erre így szóltak: „Miféle csodajelet mutatsz, hogy ezeket teszed?”<br>\nJézus azt válaszolta: „Romboljátok le ezt a templomot, és én három nap alatt fölépítem!”<br>\nA zsidók azt felelték: „Negyvenhat esztendeig épült ez a templom, és te három nap alatt fölépíted azt?”<br>\nŐ azonban testének templomáról beszélt. Amikor feltámadt a halálból, tanítványainak eszébe jutott, hogy ezt mondta, s hittek az írásnak és Jézus szavainak.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van"
+        }
+    ]
+}

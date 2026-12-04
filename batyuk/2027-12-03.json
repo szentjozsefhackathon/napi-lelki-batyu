@@ -1,0 +1,103 @@
+{
+    "date": {
+        "ISO": "2027-12-03",
+        "dayOfYear": "337",
+        "dayofWeek": "5",
+        "dayofWeekText": "péntek"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-12-03",
+            "yearLetter": "C",
+            "yearParity": "II",
+            "week": "1",
+            "dayofWeek": 5,
+            "weekOfPsalter": "1",
+            "season": "0",
+            "seasonText": "adventi idő",
+            "typeLocal": "Besztercebánya: az egyházmegye védőszentje; főünnep",
+            "level": "10",
+            "required": "1",
+            "name": "Xavéri Szent Ferenc áldozópap",
+            "readingsBreviarId": "3.12.",
+            "volumeOfBreviary": "I",
+            "celebrationType": "emléknap",
+            "title": "Xavéri Szent Ferenc áldozópap (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – papok",
+                    "@Id": "1"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "ADV015Pentek",
+            "readingsId": "12-03",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Iz 29,17-24",
+                    "teaser": "Hamarosan eljön a Megváltó, hogy megnyissa a vakok szemét, és megszabadítsa választott népét. ",
+                    "title": "OLVASMÁNY Izajás próféta könyvéből",
+                    "text": "Prófétája által szól az Úr: Még egy nagyon kis idő, és nemde gyümölcsöskert lesz a Libanon, a gyümölcsöskert meg erdővé terebélyesedik?<br>\nAzon a napon a siketek is meghallják az írás szavát, a vakok szeme pedig látásra nyílik a sötét homály után.<br>\nA szelídek ismét örvendeznek az Úrban, és a szegények ujjonganak Izrael Szentjében.<br>\nMert a zsarnok elvész, a gúnyolódó kipusztul, és kiirtatnak mindazok, akik gonoszat forralnak, akik gonoszul megrágalmaznak másokat, akik becsapják a bírót, ha pörre mennek, és az igazat alaptalanul megfosztják jogától.<br>\nEzért mondja az Úr, Jákob házának Istene, aki megváltotta Ábrahámot: „Nem szégyenül meg többé Jákob, és arca nem sápad el többé, mert látni fogja, amit kezem végbevitt körükben, és szentnek hirdeti nevemet.”\nValóban, szentnek magasztalják majd Jákob Szentjét, és félve tisztelik Izrael Istenét.<br>\nAkkor a tévelygő lelkűek bölcsességet tanulnak, és a zúgolódók elfogadják a fegyelmet.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 26,1.4.13-14",
+                    "teaser": "Válasz: <b>Világosságom az Isten, * ő az üdvösségem</b>. (1a. vers. - 2. tónus) ",
+                    "text": "Válasz: <b>Világosságom az Isten, * ő az üdvösségem</b>. (1a. vers. - 2. tónus) <br>\nElőénekes: Világosságom és üdvösségem az Úr, * kitől félnék? <br>\nÉletem oltalmazója az Úr, * kitől rettegnék?<br>\nHívek: Világosságom az Isten, * ő az üdvösségem.<br>\nE: Egyet kérek az Úrtól, csak egy a vágyam, * hogy az Úr házában lakjam életem minden napján.<br>\nHogy élvezhessem az Úr örömét, * és szemlélhessem szent templomát.<br>\nH: Világosságom az Isten, * ő az üdvösségem.<br>\nE: Hiszem, hogy meglátom az Úr javait, * az élők földjén.<br>\nRemélj az Úrban, bátran cselekedj, * szíved legyen erős, és bízzál az Úrban.<br>\nH: Világosságom az Isten, * ő az üdvösségem."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Íme, Istenünk hatalommal érkezik, * és megadja szolgáinak a tisztánlátást. (2. tónus.)",
+                    "text": "Íme, Istenünk hatalommal érkezik, * és megadja szolgáinak a tisztánlátást. (2. tónus.)"
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 9,27-31",
+                    "teaser": "A Jézusban hívő vakok visszanyerik látásukat. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Tanító útján egyik alkalommal két vak követte Jézust. Egyre ezt kiáltozták: „Könyörülj rajtunk, Dávid fia!”<br>\nAmint hazaérkezett, bementek hozzá a vakok. Jézus megkérdezte tőlük: „Hiszitek-e, hogy tudok segíteni rajtatok?”<br>\n„Hisszük, Uram!” – felelték azok.<br>\nAkkor megérintette szemüket, és így szólt: „Legyen a hitetek szerint!”\nErre megnyílt a szemük. Jézus pedig rájuk parancsolt: „Vigyázzatok, ezt senki meg ne tudja!”<br>\nÁm azok elmenvén, elhíresztelték a dolgot az egész vidéken.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Kor 9,16-19.22-23",
+                    "teaser": "Jaj nekem, ha nem hirdetem az evangéliumot! ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből",
+                    "text": "Testvéreim! <br>\nHogy az evangéliumot hirdetem, azzal nem dicsekedhetem, hiszen ez kényszerű kötelességem. Jaj nekem ugyanis, ha nem hirdetem az evangéliumot!<br>\nHa önszántamból teszem, jutalmam lesz, ha nem önszántamból, csak megbízott hivatalnok vagyok. Mi tehát a jutalmam? Az, hogy mint az evangélium hirdetője, ingyen nyújtsam az evangéliumot, és ne éljek az evangéliumban gyökerező jogommal.<br>\nBár mindenkitől független voltam, mégis mindenkinek szolgája lettem, hogy minél több embert megnyerjek. A gyöngék közt gyönge lettem, hogy megnyerjem a gyöngéket. Mindenkinek mindene lettem, hogy mindenkit üdvösségre vezessek. Mindezt az evangéliumért teszem, hogy nekem is részem legyen benne.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 116,1.2",
+                    "teaser": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> (Mk 16,15)",
+                    "text": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> (Mk 16,15)<br>\nVagy: <b>Alleluja.</b> 4. szám.<br>\nElőénekes: Dicsérjétek az Urat, minden népek, * magasztaljátok őt, minden nemzetek.<br>\nHívek: Menjetek el az egész világra, * és hirdessétek az evangéliumot!<br>\nVagy: Alleluja.<br>\nE: Mert erős rajtunk az ő irgalma, * s az Úr hűsége örökké megmarad.<br>\nH: Menjetek el az egész világra, * és hirdessétek az evangéliumot!<br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Menjetek, tegyetek tanítványommá minden népet! * Én veletek vagyok a világ végéig. Mt 28,19a.20b – 5. tónus. ",
+                    "text": "Jézus mondja: † Menjetek, tegyetek tanítványommá minden népet! * Én veletek vagyok a világ végéig. Mt 28,19a.20b – 5. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 16,15-20",
+                    "teaser": "Menjetek el az egész világra és hirdessétek az evangéliumot! ",
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből\t",
+                    "text": "Abban az időben: Jézus megjelent a Tizenegynek, és így szólt hozzájuk:<br>\n„Menjetek el az egész világra, és hirdessétek az evangéliumot minden teremtménynek! Aki hisz és megkeresztelkedik, az üdvözül, aki nem hisz, az elkárhozik. A híveket ezek a jelek fogják kísérni: A nevemben ördögöket űznek ki, új nyelveken beszélnek, kígyókat vehetnek a kezükbe, és ha valami mérget isznak, nem árt nekik. Ráteszik a kezüket a betegekre, és azok meggyógyulnak.”<br>\nAz Úr Jézus, miután ezeket elmondta nekik, felvétetett a mennybe, és helyet foglalt az Isten jobbján. Ők pedig elmentek, és mindenütt hirdették az evangéliumot. Az Úr együtt munkálkodott velük, és az igehirdetést megerősítette a jelek által, amelyek kísérték őket.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": "(Hitvallás az egyházmegyében van, azon kívül nincs)"
+        }
+    ]
+}

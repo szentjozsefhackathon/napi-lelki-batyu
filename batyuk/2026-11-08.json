@@ -1,0 +1,85 @@
+{
+    "date": {
+        "ISO": "2026-11-08",
+        "dayOfYear": "312",
+        "dayofWeek": "0",
+        "dayofWeekText": "vasárnap"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-11-08",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "32",
+            "dayofWeek": 0,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "6",
+            "required": "1",
+            "name": "évközi 32. vasárnap",
+            "readingsBreviarId": "32C",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "köznap",
+            "title": "évközi 32. vasárnap",
+            "colorId": "3",
+            "colorText": "zöld",
+            "comunia": null,
+            "celebrationKey": 0,
+            "readingsId": "AEVK32",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bölcs 6,12-16",
+                    "teaser": "A bölcsességre rátalálnak, akik keresik.",
+                    "title": "OLVASMÁNY a Bölcsesség könyvéből",
+                    "text": "A bölcsesség ragyogó és hervadhatatlan, könnyen felismerik, akik szeretik, és rátalálnak, akik keresik. Már előre megmutatkozik azoknak, akik vágyódnak rá. Aki korán reggel keresni kezdi, nem kell fáradnia, mert ajtajánál ülve találja. Róla elmélkedni tökéletes okosság, aki érte virraszt, hamar megszabadul a gondtól. Hisz maga megy, s megkeresi azokat, akik méltók rá, barátságosan megjelenik nekik az utakon, és minden szándékukban találkozik velük.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 62,2.3-4.5-6.7-8",
+                    "teaser": "Válasz: <b>Hozzád <u>vá</u>gyódik szívem, * én <u>U</u>ram, Istenem.</b> (7b. tónus.)",
+                    "text": "Válasz: <b>Hozzád <u>vá</u>gyódik szívem, * én <u>U</u>ram, Istenem.</b> (7b. tónus.)\n<br>\nElőénekes: Uram, Istenem, <u>vir</u>rasztva kereslek, * az én Istenem <u>te</u> vagy nékem.<br>\nTéged szomjaz a lelkem, testem <u>u</u>tánad eped, * mint a puszta tikkadt, <u>ki</u>aszott földje.<br>\nHívek: <b>Hozzád <u>vá</u>gyódik szívem, * én <u>U</u>ram, Istenem.</b>\n<br>\nE: Szentélyedben <u>ne</u>ked szolgáltam, * hogy erődet és dicsőségedet <u>meg</u>láthassam.<br>\nMert irgalmad többet ér, <u>mint</u> az élet, * ezért ajkam <u>di</u>csőít téged.<br>\nH: <b>Hozzád <u>vá</u>gyódik szívem, * én <u>U</u>ram, Istenem.</b>\n<br>\nE: Neked mondok áldást, <u>a</u>míg csak élek, * a te nevedben tárom <u>i</u>mára kezemet.<br>\nMint dús lakomával, <u>tel</u>jék be lelkem, * ajkam ujjong, szám <u>di</u>csőít téged.<br>\nH: <b>Hozzád <u>vá</u>gyódik szívem, * én <u>U</u>ram, Istenem.</b>\n<br>\nE: Még fekvőhelyemen is <u>rád</u> gondolok, * hajnalig rólad <u>el</u>mélkedem.<br>\nValóban te lettél <u>vé</u>delmezőm, * szárnyaid oltalmában <u/>ör</u>vendezem.<br>\nH: <b>Hozzád <u>vá</u>gyódik szívem, * én <u>U</u>ram, Istenem.</b>"
+                },
+                [
+                    {
+                        "short_title": "szentlecke",
+                        "ref": "1Tessz 4,13-18",
+                        "teaser": "Isten feltámasztja azokat, akik Jézusban hunytak el.",
+                        "title": "SZENTLECKE Szent Pál apostolnak a tesszaloniki hívekhez írt első leveléből.",
+                        "text": "Testvéreim!<br>\nAz elhunytak sorsáról nem akarunk tájékozatlanságban hagyni benneteket, hogy ne szomorkodjatok, mint a többiek, akiknek nincs reményük. Ha Jézus, mint ahogy hisszük, meghalt és feltámadt, akkor Isten vele együtt feltámasztja azokat is, akik Jézusban hunytak el. <br>\nAz Úr tanítása alapján ugyanis ezt mondjuk nektek: Mi élők, akik az Úr eljöveteléig megmaradunk, nem előzzük meg az elhunytakat. A parancsszóra, a főangyal kiáltására, Isten harsonájának szavára az Úr maga száll le a mennyből. Először a Krisztusban elhunytak támadnak fel, azután mi élők, akik életben maradunk, velük együtt elragadtatunk a magasba, hogy találkozzunk Krisztussal, és örökké az Úrral legyünk.",
+                        "ending": "Ez az Isten igéje."
+                    },
+                    {
+                        "cause": "rövidebb forma",
+                        "short_title": "szentlecke",
+                        "ref": "1Tessz 4,13-14",
+                        "teaser": "Isten feltámasztja azokat, akik Jézusban hunytak el.",
+                        "title": "SZENTLECKE Szent Pál apostolnak a tesszaloniki hívekhez írt első leveléből.",
+                        "text": "Testvéreim!<br>\nAz elhunytak sorsáról nem akarunk tájékozatlanságban hagyni benneteket, hogy ne szomorkodjatok, mint a többiek, akiknek nincs reményük. Ha Jézus, mint ahogy hisszük, meghalt és feltámadt, akkor Isten vele együtt feltámasztja azokat is, akik Jézusban hunytak el.",
+                        "ending": "Ez az Isten igéje."
+                    }
+                ],
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Virrasszatok és készen álljatok, * mert nem tudjátok, hogy az Emberfia melyik órában érkezik. Mt 24,42a és 44 – 8G. tónus.",
+                    "text": "Virrasszatok és készen álljatok, * mert nem tudjátok, hogy az Emberfia melyik órában érkezik. Mt 24,42a és 44 – 8G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 25,1-13",
+                    "teaser": "Íme, jön a Vőlegény! Menjetek eléje!",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Abban az időben Jézus a következő példabeszédet mondta tanítványainak:<br>\nA mennyek országa olyan, mint az a tíz szűz, akik vették lámpáikat, és kimentek a vőlegény elé. Öten közülük balgák voltak, öten pedig okosak. A balgák fogták a lámpásukat, de olajat nem vittek magukkal; az okosak azonban korsóikban olajat is vittek lámpásaikhoz. Késett a vőlegény, s ők mind elálmosodtak és elaludtak. Az éjszaka közepén egyszerre kiáltás hangzott: „Íme, a vőlegény! Menjetek eléje!” Erre a szüzek mindnyájan fölébredtek, és felszították lámpásaikat. A balgák kérték az okosakat: „Adjatok az olajotokból, mert  lámpásaink kialvóban vannak!” Az okosak ezt válaszolták: „Nem lehet, nehogy nekünk is, nektek is kevés legyen. Inkább menjetek el a kereskedőkhöz, és vegyetek magatoknak!” Míg azok vásárolni mentek, megérkezett a vőlegény, és akik készen voltak, bementek vele a menyegzőre; az ajtó pedig bezárult.<br>\nKésőbb megérkezett a többi szűz is. Így szóltak: „Uram, uram! Nyiss ajtót nekünk!” De ő így válaszolt: „Bizony mondom nektek, nem ismerlek titeket!” Virrasszatok tehát, mert nem ismeritek sem a napot, sem az órát!",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van"
+        }
+    ]
+}

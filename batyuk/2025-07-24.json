@@ -1,0 +1,103 @@
+{
+    "date": {
+        "ISO": "2025-07-24",
+        "dayOfYear": "205",
+        "dayofWeek": "4",
+        "dayofWeekText": "csütörtök"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-07-24",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "16",
+            "dayofWeek": 4,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Árpád-házi Szent Kinga szűz",
+            "readingsBreviarId": "24.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Árpád-házi Szent Kinga szűz (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "szüzek",
+                    "@Id": "11"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK164Csutortok",
+            "readingsId": "07-24",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Kiv 19,1-2.9-11.16-20b",
+                    "teaser": "A szabadító Isten leszállott népe előtt a Sínai-hegyre, hogy szövetséget kössön velük. ",
+                    "title": "OLVASMÁNY Mózes második könyvéből",
+                    "text": "A választott nép, miután Egyiptomból kivonult, a harmadik hónapban, ugyanazon a napon eljutott a Sínai-pusztába. Refidimből indultak, és amikor megérkeztek a Sínai-pusztába, tábort ütöttek azon a helyen. A nép itt a heggyel szemben ütötte fel sátrait.<br>\nEkkor az Úr ezt mondta Mózesnek: „Íme, sűrű felhőben jövök el hozzád, hogy hallja a nép, amikor veled beszélek, hogy mindenkor higgyen neked.” Amikor Mózes jelentette az Úrnak a nép ígéretét, az Úr azt mondta neki: „Menj vissza a néphez, aztán tartsanak megszentelődést ma meg holnap, és mossák ki a ruháikat! Készüljenek a harmadik napra, mert a harmadik napon leszáll az Úr az egész nép szeme láttára a Sínai-hegyre.”<br>\nAmikor aztán eljött a harmadik nap, és felvirradt a reggel, mennydörögni és villámlani kezdett; sűrű felhő ereszkedett a hegyre, egyre erősödő harsonaszó hallatszott, úgyhogy a táborban megrémült az egész nép.<br>\nEkkor Mózes kivezette őket a táborból Isten elé, és ők odaálltak a hegy tövébe. Az egész Sínai-hegyet beborította a füst, mivel az Úr tűzben szállott le rája. Úgy szállt belőle a füst fölfelé, mint az olvasztókemencének füstje, és az egész hegy félelmetesen rengett. A harsonaszó egyre jobban erősödött: Mózes beszélt, és az Úr mennydörgés közepette válaszolt neki.<br>\nEkkor az Úr leszállt a Sínai-hegyre, a hegy csúcsára, és felhívta Mózest a hegy tetejére.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Dán 3,52.53.54.55.56",
+                    "teaser": "Válasz: * <b>dicséretre méltó és magasztos örökkön örökké.</b> (52b. vers. - 6. tónus)",
+                    "text": "Válasz: * <b>dicséretre méltó és magasztos örökkön örökké.</b> (52b. vers. - 6. tónus)<br>\nElőénekes: Áldott vagy, Urunk, atyáink Istene, *<br>\nHívek: * dicséretre méltó és magasztos örökkön örökké.<br>\nE: Áldott a te dicsőséges szent neved, *<br>\nH: * dicséretre méltó és magasztos örökkön örökké.<br>\nE: Áldott vagy templomodban, dicsőséged szent helyén, *<br>\nH: * dicséretre méltó és magasztos örökkön örökké.<br>\nE: Áldott vagy királyi trónodon, *<br>\nH: * dicséretre méltó és magasztos örökkön örökké.<br>\nE: Áldott vagy, aki a mélységekbe tekintesz, † és a kerubok fölött trónolsz, *<br>\nH: * dicséretre méltó és magasztos örökkön örökké.<br>\nE: Áldott vagy az égbolt fölött, *<br>\nH: * dicséretre méltó és magasztos örökkön örökké."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Áldalak téged, Atyám, mennynek és földnek Istene, * mert feltártad a kicsinyeknek országod titkait. Vö. Mt 11,25 – 8 G. tónus.",
+                    "text": "Áldalak téged, Atyám, mennynek és földnek Istene, * mert feltártad a kicsinyeknek országod titkait. Vö. Mt 11,25 – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 13,10-17",
+                    "teaser": "Isten országának titkait csak a jóakaratú ember ismeri meg. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "A tanítványok egyszer odamentek Jézushoz, és megkérdezték tőle: „Miért szólsz a néphez példabeszédekben?” Ő így válaszolt: „Nektek megadatott, hogy megismerjétek a mennyek országa titkait, nekik ez nem adatott meg. Mert akinek van, annak még adnak, hogy bővelkedjék; de akinek nincs, attól még azt is elveszik, amije van. Azért beszélek hozzájuk példabeszédekben, hogy nézzenek, de ne lássanak, hallgassanak, de ne halljanak, és ne értsenek, és így beteljesedjék rajtuk Izajás próféta jövendölése:<br>\nHallván hallotok, és mégsem értetek, nézvén néztek, de mégsem láttok; megkérgesedett ugyanis e népnek szíve:<br>\nFülükkel restül hallanak, szemüket behunyják, hogy a szemükkel ne lássanak, fülükkel ne halljanak, és a szívükkel ne értsenek, s meg ne térjenek, hogy meggyógyítsam őket.<br>\nDe boldog a ti szemetek, mert lát, és boldog a ti fületek, mert hall! Bizony, mondom nektek, sok próféta és igaz vágyott látni, amit ti láttok, – és nem látta; vágyott hallani, amit ti hallotok, – és nem hallotta.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Sir 26,1-4.16-21",
+                    "teaser": "Mint a felkelő nap, olyan a derék asszony. ",
+                    "title": "OLVASMÁNY Sirák fiának könyvéből\t",
+                    "text": "A jó asszonynak boldog a férje, s kétszer annyi lesz éveinek száma. A derék asszony jóltartja férjét, és az békességben töltheti be éveit.<br>\nA jó feleség nagy ajándék: aki féli Istent – jótettei jutalmául –, az részesül benne. Akár gazdag, akár szegény, a szíve jókedvű, és mindig vidámság tükröződik arcán.<br>\nA szorgos asszony kedvessége elbájolja férjét, okossága erőt önt tagjaiba. Az értelmes és hallgatag asszony Isten ajándéka, a derék asszonyt nem lehet megfizetni.<br>\nA szent és szemérmes asszony igen nagy kegyelem, és a mértékletes asszonynak nincs ellenértéke.<br>\nAmi a felkelő nap Isten magas egén a világnak, olyan a jó asszony szépsége, házának ékességére.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 15,1-2a és 5.17-8.11",
+                    "teaser": "Válasz: <b>Istenem, te vagy nékem * az én örökségem!</b> Vö. 5a. vers.",
+                    "text": "Válasz: <b>Istenem, te vagy nékem * az én örökségem!</b> Vö. 5a. vers.<br>\nElőénekes: Istenem, oltalmazz engem, mert benned bízom! * Azt mondom Uramnak: „Istenem te vagy nékem.”<br>\nIsten az én osztályrészem és sorsom kelyhe: * örökségemet tőle várom.<br>\nHívek: Istenem, te vagy nékem * az én örökségem!<br>\nE: Áldom az Urat, mert tanácsot adott nekem, * éjjel-nappal erre tanít szívem mélye.<br>\nMindenkor Istent tartom szemem előtt; * jobbomon ő áll, semmitől sem félek.<br>\nH: Istenem, te vagy nékem * az én örökségem!<br>\nE: Megmutatod nekem az élet útját, * és a végtelen boldogságot, midőn szent orcád látom.<br>\nGyönyörűségre hívtál engem, * jobbod mellett szünet nélkül.<br>\nH: Istenem, te vagy nékem * az én örökségem!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Boldogok a lélekben szegények, * mert övék a mennyek országa. Mt 5,3 – 1 D<sup><small>2</small></sup>. tónus.",
+                    "text": "Boldogok a lélekben szegények, * mert övék a mennyek országa. Mt 5,3 – 1 D<sup><small>2</small></sup>. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 12,32-34",
+                    "teaser": "Atyátok úgy látta jónak, hogy nektek adja az ő Országát.",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Abban az időben Jézus így szólt tanítványaihoz:<br>\n„Ne félj, te kisded nyáj, hisz Atyátok úgy látta jónak, hogy nektek adja az Országot.<br>\nAdjátok el, amitek van, és osszátok ki a rászorulóknak. Készítsetek magatoknak kimeríthetetlen erszényt, kifogyhatatlan kincset a mennyben, ahol tolvaj nem fér hozzá, és a moly nem rágja szét. Ahol a kincsetek, ott a szívetek is.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

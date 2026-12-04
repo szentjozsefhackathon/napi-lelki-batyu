@@ -1,0 +1,103 @@
+{
+    "date": {
+        "ISO": "2026-01-17",
+        "dayOfYear": "17",
+        "dayofWeek": "6",
+        "dayofWeekText": "szombat"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-01-17",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "1",
+            "dayofWeek": 6,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Antal apát",
+            "readingsBreviarId": "17.1.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Szent Antal apát (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "szerzetes",
+                    "@Id": "9"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK016Szombat",
+            "readingsId": "01-17",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "1Sám 9,1-4.17-19;10,1a",
+                    "teaser": null,
+                    "title": "OLVASMÁNY Sámuel első könyvéből",
+                    "text": "Sámuel próféta bíráskodásának utolsó napjaiban élt egy Benjámin törzséből származó derék és vitéz férfiú, akinek Kis volt a neve. Atyja a benjaminita Ábiel volt; ősei pedig Szeror, Bekorát meg Áfia. Volt neki egy Saul nevű kiváló és derék fia. Nem volt annál derekabb ember Izrael összes fiai között: fejjel magasabb volt mindenkinél.<br>\nÉppen ebben az időben elvesztek Kisnek, Saul atyjának szamarai. Kis ezért azt mondta fiának: „Vedd magad mellé az egyik szolgalegényt, indulj útnak, és keresd meg a szamarakat!”<br>\nBejárták Efraim hegységét és Salisa földjét, de nem találták meg azokat. Jártak Sáálim földjén is, de hiába. Majd bejárták Benjámin területét is, mégse találták meg az állatokat.<br>\nVégül a szolgalegény tanácsára Sámuelhez indultak, hogy az ő segítségét kérjék. A város kapujában találkoztak vele. Mihelyt Sámuel meglátta Sault, az Úr így szólt hozzá: „Íme, ez az az ember, akiről szólottam néked! Ő lesz népem uralkodója.”<br>\nEkkor Saul a kapuban Sámuel elé lépett, és megkérdezte: „Mondd, kérlek, hol van a próféta háza?” Sámuel azt felelte neki: „Én vagyok a próféta. Menj fel előttem oda a dombtetőre, és tartsatok velem a mai napon! Reggel aztán elbocsátalak benneteket, és megmondom neked mindazt, amit tudni szeretnél.”<br>\nMásnap reggel Sámuel fogott egy korsó olajat, ráöntötte Saul fejére, majd megcsókolta őt, és kijelentette neki: „Íme, az Úr téged kent fel népe fejedelmévé, és te szabadítod meg népét ellenségeinek kezéből, akik körülveszik.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 20,2-7",
+                    "teaser": "Válasz: <b>Hatalmadnak, Uram, * örvend a király.</b> (2a. vers. - 2. tónus)",
+                    "text": "Válasz: <b>Hatalmadnak, Uram, * örvend a király.</b> (2a. vers. - 2. tónus)<br>\nElőénekes: Hatalmadnak, Uram, örvend a király, * és ujjongva ujjong segítséged miatt.<br>\nBetöltötted szíve vágyát, * nem tagadtad meg ajkának kérését.<br> \nHívek: Hatalmadnak, Uram, * örvend a király.<br>\nE: Boldogító áldásoddal elébe siettél, * színarany koronát tettél a fejére.<br>\nÉletet kért tőled, és te megadtad néki; * a napok hosszú sorát mindörökre.<br>\nH: Hatalmadnak, Uram, * örvend a király.<br>\nE: Jóvoltodból körülveszi őt a dicsőség, * fönséggel és dicsőséggel övezted.<br>\nÁldássá tetted őt minden időkre, * örömmel töltötted el színed előtt.<br>\nH: Hatalmadnak, Uram, * örvend a király."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Az Úr elküldött, hogy a szegényeknek örömhírt vigyek, * és a bűn rabjainak szabad életet hirdessek. Lk4,18-19 – 6. tónus.",
+                    "text": "Az Úr elküldött, hogy a szegényeknek örömhírt vigyek, * és a bűn rabjainak szabad életet hirdessek. Lk4,18-19 – 6. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 2,13-17",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Miután Jézus meggyógyított egy bénát, kiment a Tibériás-tó partjára. Nagy sokaság tódult hozzá, ő pedig tanította őket.<br>\nAmint Jézus elhaladt a vám mellett, észrevette, hogy ott ül Lévi, aki Alfeus fia volt. Odaszólt neki: „Kövess engem!” Lévi (akit Máténak is hívtak) felállt, és követte.<br>\nKésőbb Jézus elment vendégségbe Lévi házába. Ott Jézussal és tanítványaival együtt sok vámos és nyilvános bűnös is asztalhoz telepedett, mert sokan oda is elkísérték. Amikor a farizeusok közül való írástudók látták, hogy Jézus együtt eszik a nyilvános bűnösökkel és a vámosokkal, ezzel a kérdéssel fordultak a tanítványokhoz: „Miért eszik és iszik a ti Mesteretek együtt a vámosokkal és a nyilvános bűnösökkel?”<br>\nEnnek hallatára Jézus ezt válaszolta nekik: „Nem az egészségeseknek van szükségük orvosra, hanem a betegeknek. Én nem azért jöttem, hogy az igazakat hívjam, hanem a bűnösöket.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Ef 6,10-13.18",
+                    "teaser": "A gonosz szellem támadásait lelki fegyverekkel kell visszaverni. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak az efezusiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nErősödjetek meg az Úrban az ő hatalmas ereje által! Öltsétek magatokra Isten fegyverzetét, hogy megállhassatok a sátán támadásaival szemben! Nem emberi gyengeségeink ellen kell ugyanis küzdenünk, hanem a gonosz szellem túlvilági hatalmasságai és erői ellen, amelyek a sötétség hatalmába akarják hajtani a világot.<br>\nÖltsétek tehát magatokra Isten teljes fegyverzetét, hogy a Gonosz támadása idején ellenállhassatok, és minden tekintetben helytálljatok!<br>\nSzüntelenül esedezzetek bensőséges könyörgéssel és imával a Szentlélekben! Legyetek éberek és állhatatosak az összes testvérekért mondott imádságban!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 15,1-2a.5.7-8.11",
+                    "teaser": "Válasz: <b>Istenem, te vagy nékem * az én örökségem!</b> Vö. 5a. vers.",
+                    "text": "Válasz: <b>Istenem, te vagy nékem * az én örökségem!</b> Vö. 5a. vers.<br>\nElőénekes: Istenem, oltalmazz engem, mert benned bízom! * Azt mondom Uramnak: „Istenem te vagy nékem.”<br>\nIsten az én osztályrészem és sorsom kelyhe: * örökségemet tőle várom.<br>\nHívek: Istenem, te vagy nékem * az én örökségem!<br>\nE: Áldom az Urat, mert tanácsot adott nekem, * éjjel-nappal erre tanít szívem mélye.<br>\nMindenkor Istent tartom szemem előtt; * jobbomon ő áll, semmitől sem félek.<br>\nH: Istenem, te vagy nékem * az én örökségem!<br>\nE: Megmutatod nekem az élet útját, * és a végtelen boldogságot, midőn szent orcád látom.<br>\nGyönyörűségre hívtál engem, * jobbod mellett szünet nélkül. <br>\nH: Istenem, te vagy nékem * az én örökségem!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Ha megmaradtok tanításomban, valóban tanítványaim lesztek, * és megismeritek az Igazságot – mondja a mi Urunk. (Jn 8, 31b-32 – 10. tónus.)",
+                    "text": "Ha megmaradtok tanításomban, valóban tanítványaim lesztek, * és megismeritek az Igazságot – mondja a mi Urunk. (Jn 8, 31b-32 – 10. tónus.)"
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 19,16-21",
+                    "teaser": "Ha tökéletes akarsz lenni menj, add el, amid van; aztán jöjj, kövess engem. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Egy alkalommal Jézushoz járult egy gazdag ifjú, és megkérdezte: „Mester, mi jót kell tennem, hogy eljussak az örök életre?”<br>\nJézus így válaszolt neki: „Miért kérdezel engem a jóról? Csak egyedül Isten a jó. Ha pedig el akarsz jutni az életre, tartsd meg a parancsokat!” Az ifjú tovább kérdezte: „Melyeket?” Jézus felsorolta: „Ne ölj, ne paráználkodjál, ne lopj, hamisan ne tanúskodjál,atyádat és anyádat tiszteld, és szeresd felebarátodat úgy, mint önmagadat!”<br>\nAz ifjú erre kijelentette: „Ezt mind megtartottam. Mit kell még tennem?” Jézus így felelt: „Ha tökéletes akarsz lenni, menj, add el mindenedet, és árát oszd szét a szegények között, így kincsed lesz a mennyben. Azután jöjj, és kövess engem!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2025-11-22",
+        "dayOfYear": "326",
+        "dayofWeek": "6",
+        "dayofWeekText": "szombat"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-11-22",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "33",
+            "dayofWeek": 6,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Cecília szűz és vértanú",
+            "readingsBreviarId": "22.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Szent Cecília szűz és vértanú (emléknap)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "vértanú nő",
+                    "@Id": "15"
+                },
+                {
+                    "#text": "szüzek",
+                    "@Id": "11"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK336Szombat",
+            "readingsId": "11-22",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "1Mak 6,1-13",
+                    "teaser": "Antiokusz Epifánész az Isten népe ellen elkövetett gonoszságai miatt idegen földön, halállal bűnhődik. ",
+                    "title": "OLVASMÁNY a Makkabeusok első könyvéből",
+                    "text": "Amikor Antiokusz király a keleti országokat járta, hallotta, hogy az akkor perzsa uralom alatt álló Elámban van egy ezüstben, aranyban bővelkedő város. Temploma is nagyon gazdag. Ebben őrzik azokat az arany páncélokat, vérteket és pajzsokat is, amelyeket annak idején Nagy Sándor ott hagyott. Elindult tehát, hogy kifossza ezt a várost, de nem bírt vele. A város lakói ugyanis előre értesültek tervéről, és fölvették vele a harcot, úgyhogy menekülni volt kénytelen. Nagy szomorúságában visszatért Babilonba.<br>\nAkkortájt valaki azt a hírt hozta neki, hogy a Júdeába küldött seregei megfutamodtak. Alvezére, Líziász is, aki hatalmas sereg élén a választott nép ellen vonult, szintén menekülni kényszerült. A választott nép fiai ugyanis megerősödtek abból a sok fegyverből és a gazdag zsákmányból, amelyet a megvert seregektől vettek el. Azt a hatalmas bálványt pedig, melyet a jeruzsálemi templom oltárán ő emeltetett, lerombolták. Sőt még magas falakkal is körülvették a szent helyet, miként azelőtt is volt. Ugyanígy vették körül az ő városát, Bétszurát is.<br>\nAmikor a király erről értesült, megrendült, és nagy haragra gerjedt. Ágynak dőlt és beteggé lett, mert nem az történt, amit ő akart. Hosszú ideig betegágyában maradt, és folyton megújuló siránkozással azt hajtogatta, hogy meg kell halnia. Hívatta barátait, és így szólt hozzájuk: „Szememre nem jön álom. A bánat szinte elemészti szívemet. Azon töprengek egyre: milyen nyomorult vagyok, s a bánat tengerében milyen mélyre merülök. Pedig sokaknak voltam kedves, és mint uralkodót szerettek is. De most eszembe jutnak gonosztetteim, amelyeket Jeruzsálemben véghezvittem: elhurcoltam onnan minden arany- és ezüstedényt, és Júdeában - ok nélkül - ki akartam irtani minden embert. Tudom, hogy ezért zúdultak rám e nagy bajok; s nagy bánatomra most idegenben kell elpusztulnom.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 9,2-4 és 6.16b és 19",
+                    "teaser": "Válasz: <b>Ujjongva Örvendek, Istenem, * mert megszabadítottál engem!</b> 16a. vers.",
+                    "text": "Válasz: <b>Ujjongva Örvendek, Istenem, * mert megszabadítottál engem!</b> 16a. vers.<br>\nElőénekes: Hálát adok, Uram, teljes szívemből, * összes csodádat elbeszélem.<br>\nUjjongok és örvendezem benned, * nevedről szól énekem, fölséges Istenem!<br>\nHívek: Ujjongva Örvendek, Istenem, * mert megszabadítottál engem!<br>\nE: Ellenségeim meghátráltak előtted, * elgyengültek és elpusztultak színed előtt.<br>\nMegfenyítetted a népeket, † megsemmisítetted a gonoszt, * még nevüket is eltörölted mindörökre.<br>\nH: Ujjongva Örvendek, Istenem, * mert megszabadítottál engem!<br>\nE: Lábuk fennakadt a hurokban, * amelyet ők elrejtettek.<br>\nMert a szegényekről nem feledkezel meg végleg, * az elesettek reménye nem vész el örökre.<br>\nH: Ujjongva Örvendek, Istenem, * mert megszabadítottál engem!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Üdvözítőnk, Jézus Krisztus győzött a halálon, * és az evangéliumban felragyogtatta az örök életet. Vö. 2Tim 1,10 – 4 g. tónus.",
+                    "text": "Üdvözítőnk, Jézus Krisztus győzött a halálon, * és az evangéliumban felragyogtatta az örök életet. Vö. 2Tim 1,10 – 4 g. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 20,27-40",
+                    "teaser": "Krisztus a feltámadásban örök életet ad nekünk. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben odajárultak Jézushoz néhányan a szadduceusok közül, akik azt tartják, hogy nincs feltámadás, és megkérdezték tőle: „Mester! Mózes meghagyta nekünk: Ha valakinek meghal a testvére, és asszonyt hagy maga után, gyermeket azonban nem, akkor a testvér vegye el az özvegyet, és támasszon utódot testvérének.<br>\nVolt hét testvér. Az első megnősült, aztán meghalt utód nélkül. Az asszonyt elvette a második, aztán a harmadik, majd sorra mind a hét. De mind úgy halt meg, hogy nem maradt utód utána. Végül az asszony is meghalt. A feltámadáskor vajon kié lesz az asszony? Hisz mind a hétnek felesége volt.”<br>\nJézus ezt válaszolta nekik: „A világ fiai nősülnek és férjhez mennek. Akik pedig méltók rá, hogy eljussanak a másik világba és a halálból való feltámadásra, nem nősülnek, s nem is mennek férjhez. Hiszen már meg se halhatnak többé, mert az angyalokhoz hasonlítanak, és az Istennek a fiai, mert feltámadtak. Arról, hogy a halottak feltámadnak, már Mózes is beszélt a csipkebokorról szóló részben, ahol az Urat Ábrahám Istenének, Izsák Istenének és Jákob Istenének nevezi. Isten azonban nem a holtaké, hanem az élőké, hiszen mindenki érte él.”\nErre néhány írástudó megjegyezte: „Mester, helyesen válaszoltál.” Nem is mertek többé tőle semmit sem kérdezni.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Oz 2,16b.17b.21-22",
+                    "teaser": "Eljegyezlek magamnak örökre.",
+                    "title": "OLVASMÁNY Ozeás próféta könyvéből\t",
+                    "text": "Ezt mondja az Úr:<br>\nÍme, én kivezetem őt a pusztába, hogy a szívéhez szóljak, hogy úgy válaszoljon, mint ifjúsága napjaiban; mint azokban a napokban amikor feljött Egyiptom földjéről.<br>\nEljegyezlek magamnak örökre, eljegyezlek igazsággal és igazságossággal, jósággal és könyörülettel; eljegyezlek magamnak hűséggel, és te majd megtudod, hogy én vagyok az Úr!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 44,11-12.14-15.16-17",
+                    "teaser": "Válasz: <b>Halljad, leányom, és figyelj, * füledet hajlítsd szavamra!</b> 11. vers.",
+                    "text": "Válasz: <b>Halljad, leányom, és figyelj, * füledet hajlítsd szavamra!</b> 11. vers.<br>\nVagy: <b>Íme, jön a Vőlegény: * menjetek az Úr Krisztus elé!</b> (Vö. Mt 25,6).<br>\nElőénekes: Halljad, leányom, figyelj szavamra, * felejtsd el népedet és atyád házát.<br>\nSzépségedet kívánja a király, * mert ő a te urad, hódolj előtte. <br>\nHívek: Halljad, leányom, és figyelj, * füledet hajlítsd szavamra!<br>\nVagy: Íme, jön a Vőlegény: * menjetek az Úr Krisztus elé!<br>\nE: Belül a királylány csupa szépség, * arannyal van átszőve ruhája. <br>\nSzínpompás ruhában vezetik a királyhoz, * szüzek követik, és barátnői kísérik útján.<br>\nH: Halljad, leányom, és figyelj, * füledet hajlítsd szavamra!<br> \nVagy: Íme, jön a Vőlegény: * menjetek az Úr Krisztus elé!<br>\nE: Ujjongó örömmel vonulnak, * bevonulnak a király házába. <br>\nAtyáid helyett fiaid lesznek, * az egész földön fejedelmekké teszed őket.<br>\nH: Halljad, leányom, és figyelj, * füledet hajlítsd szavamra!<br>\nVagy: Íme, jön a Vőlegény: * menjetek az Úr Krisztus elé!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Íme, az okos szűz, † akit az Úr ébren talált, * és amikor megérkezett az Úr, bement vele a menyegzőre. – 5. tónus. ",
+                    "text": "Íme, az okos szűz, † akit az Úr ébren talált, * és amikor megérkezett az Úr, bement vele a menyegzőre. – 5. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 25,1-13",
+                    "teaser": "Íme, jön a Vőlegény! Menjetek eléje! ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben Jézus a következő példabeszédet mondta tanítványainak:<br>\nA mennyek országa olyan, mint az a tíz szűz, akik vették lámpáikat, és kimentek a vőlegény elé. Öten közülük balgák voltak, öten pedig okosak. A balgák fogták a lámpásukat, de olajat nem vittek magukkal; az okosak azonban korsóikban olajat is vittek lámpásaikhoz. Késett a vőlegény, s ők mind elálmosodtak és elaludtak. Az éjszaka közepén egyszerre kiáltás hangzott: „Íme, a vőlegény! Menjetek eléje!” Erre a szüzek mindnyájan fölébredtek és felszították lámpásaikat. A balgák kérték az okosakat: „Adjatok az olajotokból, mert lámpásaink kialvóban vannak!” Az okosak ezt válaszolták: „Nem lehet, nehogy nekünk is, nektek is kevés legyen. Inkább menjetek el a kereskedőkhöz, és vegyetek magatoknak!” Míg azok vásárolni mentek, megérkezett a vőlegény, és akik készen voltak, bementek vele a menyegzőre; az ajtó pedig bezárult. Később megérkezett a többi szűz is. Így szóltak: „Uram, Uram! Nyiss ajtót nekünk!” De ő így válaszolt: „Bizony, mondom nektek, nem ismerlek titeket!”<br>\nVirrasszatok tehát, mert nem ismeritek sem a napot, sem az órát!",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2025-09-03",
+        "dayOfYear": "246",
+        "dayofWeek": "3",
+        "dayofWeekText": "szerda"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-09-03",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "22",
+            "dayofWeek": 3,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Nagy Szent Gergely pápa és egyháztanító",
+            "readingsBreviarId": "3.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Nagy Szent Gergely pápa és egyháztanító (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – pápa",
+                    "@Id": "3"
+                },
+                {
+                    "#text": "egyháztanítók",
+                    "@Id": "4"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK223Szerda",
+            "readingsId": "09-03",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Kol 1,1-8",
+                    "teaser": "Az evangélium igaz tanítása eljutott a kolosszei hívekhez, és eljut minden emberhez. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a kolosszeiekhez írt leveléből",
+                    "text": "Pál, Isten akaratából Jézus Krisztus apostola és Timóteus testvér, (üdvözletét küldi) a Krisztusban hívő testvéreknek, a szenteknek, akik Kolosszében élnek. Kegyelem nektek és békesség Atyánktól az Istentől (és Urunktól Jézus Krisztustól)!<br>\nValahányszor imádkozunk értetek, hálát adunk Istennek, Urunk Jézus Krisztus Atyjának, mivel hallottunk a Jézus Krisztusba vetett hitetekről és arról a szeretetről, amely eltölt titeket valamennyi szent iránt, a mennyei jutalom reményében. Erről a reményről szól az evangélium igaz tanítása, amely eljutott hozzátok, és munkálkodik az egész világon. Gyümölcsöt is hoz és gyarapszik úgy, mint nálatok, mióta a maga igazságában hallottátok és megismertétek az Isten kegyelmét.<br>\nÍgy tanultátok ezt szeretett szolgatársunktól Epafrásztól, aki Krisztusnak hűséges szolgája köztetek. Ő értesített minket arról az irántunk érzett szeretetről, amelyet a Szentlélektől kaptatok.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 51,10.11",
+                    "teaser": "Válasz: <b>Isten irgalmában bízom * mindörökké.</b> 10b. vers.",
+                    "text": "Válasz: <b>Isten irgalmában bízom * mindörökké.</b> 10b. vers.<br>\nElőénekes: Mint viruló olajfa Isten házában, * Isten irgalmában bízom mindenkor és mindörökké!<br>\nHívek: Isten irgalmában bízom * mindörökké.<br>\nE: Örökké áldalak azért, amit tettél, * nevedben reménykedem, mert jóságos vagy híveidhez.<br>\nH: Isten irgalmában bízom * mindörökké."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Az Úr Lelke van rajtam: * elküldött, hogy a szegényeknek örömhírt vigyek. Lk 4,18 – 6. tónus.",
+                    "text": "Az Úr Lelke van rajtam: * elküldött, hogy a szegényeknek örömhírt vigyek. Lk 4,18 – 6. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 4,38-44",
+                    "teaser": "Jézus tanítói küldetése minden emberhez szól. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből ",
+                    "text": "Kafarnaumi tartózkodása idején Jézus a zsinagógából jövet betért Simon (Péter) házába. Simon anyósa éppen magas lázban szenvedett. Mindjárt szóltak is neki az érdekében. Jézus a beteg fölé hajolt, parancsolt a láznak, és a láz megszűnt. A beteg azonnal fölkelt, és szolgált nekik.\nNapnyugtakor mindnyájan odavitték Jézushoz a betegeket, akik különféle bajokban szenvedtek. Mindegyikre rátette kezét, és meggyógyította őket. Sokakból gonosz lelkek mentek ki, és ezt kiáltozták: „Te vagy az Isten Fia!” Jézus azonban rájuk parancsolt, és nem engedte, hogy beszéljenek; azok ugyanis tudták, hogy ő a Krisztus.<br>\nAmikor megvirradt, Jézus kiment egy magányos helyre; a népsokaság pedig keresésére indult, és meg is találta. Tartóztatták, hogy ne menjen el tőlük. Jézus azonban így válaszolt: „Más városoknak is hirdetnem kell Isten országának evangéliumát, mert ez a küldetésem.” Azután folytatta tanítását Galilea zsinagógáiban.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "2Kor 4,1-2.5-7",
+                    "teaser": "Jézus Krisztust hirdetjük, magunkat pedig úgy minta ti szolgátokat. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt második leveléből\t ",
+                    "text": "Testvéreim!<br>\nMivel Isten irgalmából kaptuk a szolgálatot, nem csüggedünk el. Elutasítjuk a gyalázatos alattomosságot, nem élünk álnokságban, és nem hamisítjuk meg az Isten igéjét, hanem az Isten színe előtt nyíltan hirdetjük az igazságot, és így ajánljuk magunkat a jóakaratú embereknek.<br>\nMi ugyanis nem magunkat hirdetjük, hanem Jézus Krisztust, az Urat, magunkat pedig mint a ti szolgátokat Jézusért. Isten ugyanis, aki azt mondta: „A sötétségből támadjon világosság”, a mi szívünkben is világosságot támasztott, hogy felragyogjon számunkra Isten dicsőségének ismerete Jézus Krisztus arcán.<br>\nEzt a kincset azonban törékeny cserépedényben őrizzük, hogy ezt a rendkívüli erőt ne magunknak, hanem Istennek tulajdonítsuk.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 95,1-2a.2b-3.7-8a.10",
+                    "teaser": "Válasz: <b>Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.</b> Vö. 3. vers.",
+                    "text": "Válasz: <b>Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.</b> Vö. 3. vers.<br>\nElőénekes: Énekeljetek az Úrnak új éneket, * minden föld az Úrnak énekeljen.<br>\nÉnekeljetek az Úrnak, áldjátok nevét, * napról napra hirdessétek üdvösségét.<br>\nHívek: Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.<br>\nE: Hirdessétek dicsőségét a nemzetek között, * és csodatetteit minden népnek.<br>\nH: Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.<br>\nE: Népek családjai, adjatok az Úrnak, † adjatok dicsőséget és tiszteletet az Úrnak, * ismerjétek el az Úr nevének dicsőségét,<br>\nH: Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.<br>\nE: Mondjátok a nemzeteknek: * „Az Úr uralkodik!”<br>\nŐ tette a földet szilárddá, és az meg nem inog, * ő ítélkezik a népek fölött igazságban.<br>\nH: Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Így szól az Úr: † Barátaimnak mondalak titeket, * mert tudtul adtam nektek mindent, amit Atyámtól hallottam. Jn 15,15b – 7 b. tónus.",
+                    "text": "Így szól az Úr: † Barátaimnak mondalak titeket, * mert tudtul adtam nektek mindent, amit Atyámtól hallottam. Jn 15,15b – 7 b. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 22,24-30",
+                    "teaser": "Nektek adom az országot, mint ahogy Atyám nekem adta. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Az utolsó vacsorán versengés támadt az apostolok között, hogy melyikük a nagyobb.<br>\nErre Jézus azt mondta nekik: „A királyok uralkodnak a népeken, s akik hatalmat gyakorolnak fölöttük, jótevőiknek hívatják magukat. Közöttetek ne így legyen. A legnagyobb legyen olyan, mintha a legkisebb volna, az elöljáró pedig mintha a szolga volna. Mert ki a nagyobb, aki az asztalnál ül, vagy aki felszolgál? Nyilván az, aki az asztalnál ül. Én mégis úgy vagyok köztetek, mint aki szolgál.<br>\nTi kitartottatok velem megpróbáltatásaimban. Ezért nektek adom az országot, mint ahogy Atyám nekem adta, hogy majd asztalomnál egyetek és igyatok országomban, és trónon ülve ítélkezzetek Izrael tizenkét törzse fölött.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

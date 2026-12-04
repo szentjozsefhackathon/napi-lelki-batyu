@@ -1,0 +1,103 @@
+{
+    "date": {
+        "ISO": "2026-12-03",
+        "dayOfYear": "337",
+        "dayofWeek": "4",
+        "dayofWeekText": "csütörtök"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-12-03",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "1",
+            "dayofWeek": 4,
+            "weekOfPsalter": "1",
+            "season": "0",
+            "seasonText": "adventi idő",
+            "typeLocal": "Besztercebánya: az egyházmegye védőszentje; főünnep",
+            "level": "10",
+            "required": "1",
+            "name": "Xavéri Szent Ferenc áldozópap",
+            "readingsBreviarId": "3.12.",
+            "volumeOfBreviary": "I",
+            "celebrationType": "emléknap",
+            "title": "Xavéri Szent Ferenc áldozópap (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – papok",
+                    "@Id": "1"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "ADV014Csutortok",
+            "readingsId": "12-03",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Iz 26,1-6",
+                    "teaser": "Isten országába csak a szelídek juthatnak be; a gőgös kint marad, és megszégyenül. ",
+                    "title": "OLVASMÁNY Izajás próféta könyvéből",
+                    "text": "Prófétája által szól az Úr: <br>\nAzon a napon ezt az éneket éneklik Júda földjén: Erős városunk van nekünk, védelmül kőfal és bástya van benne.<br>\nNyissátok ki a kapukat!<br>\nHadd vonuljon be az igaz nép, amely megőrzi a hűséget, amely meg van győződve arról, hogy az Úr megőrzi békében, mivel benne bízott.<br>\nBízzatok az Úrban örökkön-örökké, mert az Úr örökké megmaradó Szikla! Letaszította a magasban lakókat, és a büszke várost megalázta, földig alázta, a porba sújtotta, úgyhogy most láb tiporja, a szegénynek lába, a szűkölködők talpa.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 117,1 és 8-9.19-21.25-27",
+                    "teaser": "Válasz: <b>Áldott, aki jön az <u>Úr</u> nevében, * áldott legyen <u>meg</u>váltó Királyunk.</b> (Vö. 26a. vers. - 6. tónus)",
+                    "text": "Válasz: <b>Áldott, aki jön az <u>Úr</u> nevében, * áldott legyen <u>meg</u>váltó Királyunk.</b> (Vö. 26a. vers. - 6. tónus)<br>\nVagy: <b>Alleluja.</b> 6. szám.<br>\nElőénekes: Adjatok hálát az Úr<u>nak</u>, mert jó, * mivel irgalma <u>ö</u>rökké megmarad.<br>\nJobb az Úrnál keres<u>ni</u> oltalmat, * mint emberek<u>ben</u> bizakodni. <br>\nJobb az Úrnál keres<u>ni</u> oltalmat, * mint hatalmasok<u>ban</u> reménykedni.<br>\nHívek: <b>Áldott, aki jön az <u>Úr</u> nevében, * áldott legyen <u>meg</u>váltó Királyunk.</b> <br>\nVagy: Alleluja.<br>\nE: Nyissátok meg nekem az igaz<u>ság</u> kapuit, * hadd menjek be, hogy az Úr<u>nak</u> hálát adjak.<br>\nEz az <u>Úr</u> kapuja, * de csak az igazak <u>lép</u>nek be rajta.<br>\nHálát adok neked, mert meghallgat<u>tál</u> engem, * és te let<u>tél</u> szabadítom.<br>\nH: <b>Áldott, aki jön az <u>Úr</u> nevében, * áldott legyen <u>meg</u>váltó Királyunk.</b> <br>\nVagy: Alleluja.<br>\nE: Uram, szabadíts <u>meg</u> engem, * ó, Uram, <u>adj</u> nekünk bőséget! <br>\nÁldott, aki jön az Úr ne<u>vé</u>ben, † az Úr házából megál<u>dunk</u> titeket, * Isten az Úr, ő <u>ra</u>gyog fölöttünk.<br>\nH: <b>Áldott, aki jön az <u>Úr</u> nevében, * áldott legyen <u>meg</u>váltó Királyunk.</b> <br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Keressétek az Urat, amíg rá nem <u>ta</u>láltok, * hívjátok segítségül, amíg kö<u>zel</u> van hozzátok! (Iz 55,6 – 8 G. tónus.)",
+                    "text": "Keressétek az Urat, amíg rá nem <u>ta</u>láltok, * hívjátok segítségül, amíg kö<u>zel</u> van hozzátok! (Iz 55,6 – 8 G. tónus.)"
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 7,21.24-27",
+                    "teaser": "Aki az Atya akaratát cselekszi, az eljut a mennyek országába. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "A hegyi beszédben Jézus így szólt tanítványaihoz:<br>\n„Nem mindaz, aki azt mondja nekem: Uram, Uram! – jut be a mennyek országába, hanem csak az, aki teljesíti mennyei Atyám akaratát.<br>\nAki hallgatja tanításomat, és tettekre is váltja, hasonlít a bölcs emberhez, aki házát sziklára építette. Szakadt a zápor, ömlött az ár, süvöltött a szél és rázúdult a házra, de az nem dőlt össze, mert sziklára épült.<br>\nMindaz pedig, aki hallgatja ugyan tanításomat, de tettekre nem váltja, hasonlít a balga emberhez, aki házát homokra építette. Szakadt a zápor, ömlött az ár, süvöltött a szél és rázúdult a házra. Az összedőlt, és nagy romhalmaz lett belőle.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Kor 9,16-19.22-23",
+                    "teaser": "Jaj nekem, ha nem hirdetem az evangéliumot! ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből",
+                    "text": "Testvéreim! <br>\nHogy az evangéliumot hirdetem, azzal nem dicsekedhetem, hiszen ez kényszerű kötelességem. Jaj nekem ugyanis, ha nem hirdetem az evangéliumot!<br>\nHa önszántamból teszem, jutalmam lesz, ha nem önszántamból, csak megbízott hivatalnok vagyok. Mi tehát a jutalmam? Az, hogy mint az evangélium hirdetője, ingyen nyújtsam az evangéliumot, és ne éljek az evangéliumban gyökerező jogommal.<br>\nBár mindenkitől független voltam, mégis mindenkinek szolgája lettem, hogy minél több embert megnyerjek. A gyöngék közt gyönge lettem, hogy megnyerjem a gyöngéket. Mindenkinek mindene lettem, hogy mindenkit üdvösségre vezessek. Mindezt az evangéliumért teszem, hogy nekem is részem legyen benne.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 116,1.2",
+                    "teaser": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> (Mk 16,15)",
+                    "text": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> (Mk 16,15)<br>\nVagy: <b>Alleluja.</b> 4. szám.<br>\nElőénekes: Dicsérjétek az Urat, minden népek, * magasztaljátok őt, minden nemzetek.<br>\nHívek: Menjetek el az egész világra, * és hirdessétek az evangéliumot!<br>\nVagy: Alleluja.<br>\nE: Mert erős rajtunk az ő irgalma, * s az Úr hűsége örökké megmarad.<br>\nH: Menjetek el az egész világra, * és hirdessétek az evangéliumot!<br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Menjetek, tegyetek tanítványommá minden népet! * Én veletek vagyok a világ végéig. Mt 28,19a.20b – 5. tónus. ",
+                    "text": "Jézus mondja: † Menjetek, tegyetek tanítványommá minden népet! * Én veletek vagyok a világ végéig. Mt 28,19a.20b – 5. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 16,15-20",
+                    "teaser": "Menjetek el az egész világra és hirdessétek az evangéliumot! ",
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből\t",
+                    "text": "Abban az időben: Jézus megjelent a Tizenegynek, és így szólt hozzájuk:<br>\n„Menjetek el az egész világra, és hirdessétek az evangéliumot minden teremtménynek! Aki hisz és megkeresztelkedik, az üdvözül, aki nem hisz, az elkárhozik. A híveket ezek a jelek fogják kísérni: A nevemben ördögöket űznek ki, új nyelveken beszélnek, kígyókat vehetnek a kezükbe, és ha valami mérget isznak, nem árt nekik. Ráteszik a kezüket a betegekre, és azok meggyógyulnak.”<br>\nAz Úr Jézus, miután ezeket elmondta nekik, felvétetett a mennybe, és helyet foglalt az Isten jobbján. Ők pedig elmentek, és mindenütt hirdették az evangéliumot. Az Úr együtt munkálkodott velük, és az igehirdetést megerősítette a jelek által, amelyek kísérték őket.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": "(Hitvallás az egyházmegyében van, azon kívül nincs)"
+        }
+    ]
+}

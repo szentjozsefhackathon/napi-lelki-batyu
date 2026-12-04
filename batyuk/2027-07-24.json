@@ -1,0 +1,103 @@
+{
+    "date": {
+        "ISO": "2027-07-24",
+        "dayOfYear": "205",
+        "dayofWeek": "6",
+        "dayofWeekText": "szombat"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-07-24",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "16",
+            "dayofWeek": 6,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Árpád-házi Szent Kinga szűz",
+            "readingsBreviarId": "24.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Árpád-házi Szent Kinga szűz (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "szüzek",
+                    "@Id": "11"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK166Szombat",
+            "readingsId": "07-24",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Kiv 24,3-8",
+                    "teaser": "Mózes meghinti a népet az áldozati állat vérével, annak a szövetségnek megpecsételésére, amelyet az Úr kötött választott népével. ",
+                    "title": "OLVASMÁNY Mózes második könyvéből",
+                    "text": "Miután az Úr közölte a feltételeket, amelyek alapján szövetséget akart kötni népével, Mózes lejött a hegyről, s kihirdette a népnek az Úr minden szavát és parancsát. Az egész nép egy szívvel felelte: „Az Úr minden szavát megtartjuk.”<br>\nEzután Mózes leírta az Úr valamennyi törvényét. Másnap reggel a hegy lábánál felállított egy oltárt és tizenkét emlékoszlopot, Izrael tizenkét törzsének megfelelően. Azután megbízott néhány fiatalt Izrael népéből, hogy égőáldozatot mutassanak be, és bikákat ajánljanak fel az Úrnak békeáldozatul.<br>\nMózes vette a vér felét és áldozati csészékbe öntötte, a vér másik felét pedig az oltárra hintette. Majd fogta a szövetség könyvét, és felolvasta a népnek. Ők kijelentették: „Követjük és megtartjuk, amit az Úr parancsol.”<br>\nErre Mózes vette a vért, meghintette vele a népet, és így szólt: „Ez annak a szövetségnek vére, amelyet az Úr mindezen igék alapján kötött veletek.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 49,1-2.5-6.14-15",
+                    "teaser": "Válasz: <b>A dicséret áldozatát * ajánld föl Istenednek!</b> (14a. vers. - 9. tónus)",
+                    "text": "Válasz: <b>A dicséret áldozatát * ajánld föl Istenednek!</b> (14a. vers. - 9. tónus)<br>\nElőénekes: Szólott az Úr, az istenek Istene, † hívta a földet napkelettől napnyugatig, * a szépséges Sionból felragyogott Isten dicsősége.<br>\nHívek: A dicséret áldozatát * ajánld föl Istenednek!<br>\nE: „Gyűjtsétek körém szentjeimet, * akik szövetségre léptek velem az áldozatban.”<br>\nIsten igazságosságát az egek hirdetik, * Isten maga tart ítéletet.<br>\nH: A dicséret áldozatát * ajánld föl Istenednek!<br>\nE: „Ajánld föl Istennek a dicséret áldozatát, * és teljesítsd a Fölséges előtt fogadalmad!<br>\nA gyötrelem napján engem hívjál, * megmentelek és áldasz engem.”<br>\nH: A dicséret áldozatát * ajánld föl Istenednek!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Fogadjátok tanulékony lélekkel a belétek oltott tanítást, * amely megmentheti telketeket. Jak 1,21bc – 8 G. tónus.",
+                    "text": "Fogadjátok tanulékony lélekkel a belétek oltott tanítást, * amely megmentheti telketeket. Jak 1,21bc – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 13,24-30",
+                    "teaser": "A jók és a rosszak szétválasztása az ítélet napján következik be. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Jézus egy alkalommal ezt a példabeszédet mondta a népnek: A mennyek országa hasonlít ahhoz az emberhez, aki jó magot vetett földjébe. Amíg azonban az emberek aludtak, eljött ellensége, konkolyt hintett a búza közé, aztán elment.<br>\nAmikor felnövekedett a vetés, és már kalászba szökkent, akkor előtűnt a konkoly is. Erre elmentek a szolgák a gazdához, és megkérdezték tőle: „Uram, nemde jó magot vetettél földedbe? Honnét van tehát a konkoly?” Mire a gazda így felelt: „Ellenséges ember cselekedte ezt.”<br>\nA szolgák tovább kérdezték: „Akarod-e, hogy elmenjünk és kiszedjük belőle?” Azt válaszolta nekik: „Nem! Nehogy a konkolyt gyomlálva kitépjétek vele együtt a búzát is. Hagyjátok, hadd nőjön fel mindkettő az aratásig! Aratáskor majd megmondom az aratóknak: Előbb a konkolyt szedjétek össze, és kössétek kévébe, hogy tűzre kerüljön. A búzát pedig gyűjtsétek csűrömbe!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Sir 26,1-4.16-21",
+                    "teaser": "Mint a felkelő nap, olyan a derék asszony. ",
+                    "title": "OLVASMÁNY Sirák fiának könyvéből\t",
+                    "text": "A jó asszonynak boldog a férje, s kétszer annyi lesz éveinek száma. A derék asszony jóltartja férjét, és az békességben töltheti be éveit.<br>\nA jó feleség nagy ajándék: aki féli Istent – jótettei jutalmául –, az részesül benne. Akár gazdag, akár szegény, a szíve jókedvű, és mindig vidámság tükröződik arcán.<br>\nA szorgos asszony kedvessége elbájolja férjét, okossága erőt önt tagjaiba. Az értelmes és hallgatag asszony Isten ajándéka, a derék asszonyt nem lehet megfizetni.<br>\nA szent és szemérmes asszony igen nagy kegyelem, és a mértékletes asszonynak nincs ellenértéke.<br>\nAmi a felkelő nap Isten magas egén a világnak, olyan a jó asszony szépsége, házának ékességére.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 15,1-2a és 5.17-8.11",
+                    "teaser": "Válasz: <b>Istenem, te vagy nékem * az én örökségem!</b> Vö. 5a. vers.",
+                    "text": "Válasz: <b>Istenem, te vagy nékem * az én örökségem!</b> Vö. 5a. vers.<br>\nElőénekes: Istenem, oltalmazz engem, mert benned bízom! * Azt mondom Uramnak: „Istenem te vagy nékem.”<br>\nIsten az én osztályrészem és sorsom kelyhe: * örökségemet tőle várom.<br>\nHívek: Istenem, te vagy nékem * az én örökségem!<br>\nE: Áldom az Urat, mert tanácsot adott nekem, * éjjel-nappal erre tanít szívem mélye.<br>\nMindenkor Istent tartom szemem előtt; * jobbomon ő áll, semmitől sem félek.<br>\nH: Istenem, te vagy nékem * az én örökségem!<br>\nE: Megmutatod nekem az élet útját, * és a végtelen boldogságot, midőn szent orcád látom.<br>\nGyönyörűségre hívtál engem, * jobbod mellett szünet nélkül.<br>\nH: Istenem, te vagy nékem * az én örökségem!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Boldogok a lélekben szegények, * mert övék a mennyek országa. Mt 5,3 – 1 D<sup><small>2</small></sup>. tónus.",
+                    "text": "Boldogok a lélekben szegények, * mert övék a mennyek országa. Mt 5,3 – 1 D<sup><small>2</small></sup>. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 12,32-34",
+                    "teaser": "Atyátok úgy látta jónak, hogy nektek adja az ő Országát.",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Abban az időben Jézus így szólt tanítványaihoz:<br>\n„Ne félj, te kisded nyáj, hisz Atyátok úgy látta jónak, hogy nektek adja az Országot.<br>\nAdjátok el, amitek van, és osszátok ki a rászorulóknak. Készítsetek magatoknak kimeríthetetlen erszényt, kifogyhatatlan kincset a mennyben, ahol tolvaj nem fér hozzá, és a moly nem rágja szét. Ahol a kincsetek, ott a szívetek is.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

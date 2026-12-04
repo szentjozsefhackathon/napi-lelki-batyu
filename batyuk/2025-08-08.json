@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2025-08-08",
+        "dayOfYear": "220",
+        "dayofWeek": "5",
+        "dayofWeekText": "péntek"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-08-08",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "18",
+            "dayofWeek": 5,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Domonkos áldozópap",
+            "readingsBreviarId": "8.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Szent Domonkos áldozópap (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – papok",
+                    "@Id": "1"
+                },
+                {
+                    "#text": "szerzetes",
+                    "@Id": "9"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK185Pentek",
+            "readingsId": "08-08",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "MTörv 4,32-40",
+                    "teaser": "Isten megkülönböztetett szeretettel szerette választott népét. ",
+                    "title": "OLVASMÁNY Mózes ötödik könyvéből",
+                    "text": "Az Egyiptomból való kivonulás után a negyvenedik esztendőben Mózes ezt a beszédet intézte a néphez: „Kutasd a régi időket, amelyek előtted voltak, attól a naptól kezdve, hogy Isten embert teremtett a földre! Vajon az ég egyik határától a másikig történt-e valaha ilyen nagy dolog, lehetett-e hallani hasonlót? Van-e olyan nép, amelyik hallotta az élő Istent lángok közül beszélni, ahogy te hallottad, – és életben maradt? Volt-e valaha is olyan Isten, aki megtette, hogy egy népet kivezessen egy másik nép köréből megpróbáltatásokkal, jelekkel és csodákkal, háborúsággal, erős kézzel és kinyújtott karral, nagy csapásokkal, ahogy az Úr, a ti Istenetek veletek tette Egyiptomban a szemetek láttára?<br>\nMindezt azért tette, hogy megtudjad, hogy az Úr az Isten, és rajta kívül nincs más Isten. Az égből szavát hallatta, hogy oktasson téged; a földön hatalmas tüzet mutatott neked, és hallottad oktatását a tűz közepéből.<br>\nMindezt azért tette, mert szerette atyáidat, és választott népévé tette utódaikat. Éppen azért az ő nagy erejével kihozott Egyiptomból, és előtted járt, hogy igen nagy és nálad erősebb nemzeteket eltöröljön utadból, és téged vigyen be a helyükre, és nektek adja földjüket birtokul, ahogyan ezt ma láthatod.<br>\nTudd meg hát és vésd szívedbe, hogy fönn az égben és lenn a földön az Úr az Isten, senki más! Tartsd meg parancsait és törvényeit, amelyeket ma parancsolok neked, hogy jól menjen sorod, és majd utánad gyermekeidnek is, és hogy sokáig élj azon a földön, amelyet az Úr, a te Istened neked ad örökre!”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 76,12-13.14-15.16 és 21",
+                    "teaser": "Válasz: <b>Szüntelenül arra gondolok, * amit értünk tettél.</b> (12a. vers. - 3. a tónus)",
+                    "text": "Válasz: <b>Szüntelenül arra gondolok, * amit értünk tettél.</b> (12a. vers. - 3. a tónus)<br>\nElőénekes: Istenem tetteiről megemlékezem, * emlékezem kezdettől adott csodáidról.<br>\nElmélkedem minden művedről, * nagyszerű tetteidről gondolkodom.<br>\nHívek: Szüntelenül arra gondolok, * amit értünk tettél.<br>\nE: Isten, szent a te utad, * ki olyan nagy isten, mint a mi Istenünk? <br>\nTe vagy az Isten, aki csodákat tehet, * megismertetted hatalmadat a népek között.<br>\nH: Szüntelenül arra gondolok, * amit értünk tettél.<br>\nE: Megváltottad népedet erős karoddal, * Jákob és József nemzetségét.<br>\nNépedet mint nyájat vezetted * Mózes és Áron keze által.<br>\nH: Szüntelenül arra gondolok, * amit értünk tettél."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Boldogok, akik üldözést szenvednek az igazságért, * mert övék a mennyek országa. Mt 5,10 – 7 b. tónus.",
+                    "text": "Boldogok, akik üldözést szenvednek az igazságért, * mert övék a mennyek országa. Mt 5,10 – 7 b. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 16,24-28",
+                    "teaser": "Aki követni akarja Jézust, vegye fel keresztjét! ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Egy alkalommal Jézus így szólt tanítványaihoz:<br>\nHa valaki követni akar engem, tagadja meg magát, vegye föl keresztjét, és kövessen! Mert mindaz, aki meg akarja menteni életét, elveszíti azt; és aki énérettem elveszíti életét, megtalálja azt.<br>\nMert mit használ az embernek, ha az egész világot megnyeri is, de a lelke kárt szenved? Mit is adhatna az ember cserébe saját lelkéért?<br>\nAz Emberfia pedig el fog jönni Atyjának dicsőségében, angyalai kíséretében, és megfizet mindenkinek tettei szerint.<br>\nBizony, mondom nektek: Az itt állók közül néhányan nem halnak meg, amíg meg nem látják az Emberfiát, amint eljön országában.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Kor 2,1-10a",
+                    "teaser": "Isten titokzatos; elrejtett bölcsességét hirdetjük. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből ",
+                    "text": "Testvéreim! <br>\nAmikor nálatok jártam, nem választékos beszéddel vagy emberi bölcsességgel akartam hirdetni nektek Isten titkát. Elhatároztam ugyanis, hogy nem akarok másról tudni köztetek, csak Jézus Krisztusról, a megfeszítettről.<br>\nGyöngeségem tudatában félve és nagyon elfogódva mentem hozzátok. Tanításom és igehirdetésem ezért nem a bölcsesség elragadó szavaiból állt, hanem a lélek és az erő bizonyságából, hogy hiteteknek ne emberi bölcsesség, hanem Isten ereje legyen az alapja.\nMi bölcsességet hirdetünk, de csak a tökéleteseknek. Nem e világnak és pusztulásra ítélt fejedelmeinek bölcsességét, hanem Isten titokzatos, elrejtett bölcsességét, amelyet Isten öröktől fogva a mi megdicsőülésünkre rendelt.<br>\nA világ fejedelmei közül ezt senki sem értette meg, mert ha megértették volna, nem feszítették volna keresztre a dicsőség Urát. Így érvényre jut az írás szava:\nSzem nem látta, fül nem hallotta, emberi szív fel nem fogta, amit Isten azoknak készített, akik szeretik őt.<br>\nNekünk azonban Szentlelke által kinyilatkoztatta ezt Isten, mert a Lélek mindent ismer, még Isten mélységeit is.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 95,1-2a.2b-3.7-8a.10",
+                    "teaser": "Válasz: <b>Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.</b> Vö. 3. vers.",
+                    "text": "Válasz: <b>Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.</b> Vö. 3. vers.<br>\nElőénekes: Énekeljetek az Úrnak új éneket, * minden föld az Úrnak énekeljen.<br>\nÉnekeljetek az Úrnak, áldjátok nevét, * napról napra hirdessétek üdvösségét.<br>\nHívek: Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.<br>\nE: Hirdessétek dicsőségét a nemzetek között, * és csodatetteit minden népnek.<br>\nH: Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.<br>\nE: Népek családjai, adjatok az Úrnak, † adjatok dicsőséget és tiszteletet az Úrnak, * ismerjétek el az Úr nevének dicsőségét.<br>\nH: Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.<br>\nE: Mondjátok a nemzeteknek: * „Az Úr uralkodik!”<br>\nŐ tette a földet szilárddá, és az meg nem inog, * ő ítélkezik a népek fölött igazságban.<br>\nH: Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "„Én a világ világossága vagyok”, mondja a mi Urunk. * „Aki engem követ, övé lesz az élet világossága.” Jn 8,12 – 4g. tónus. ",
+                    "text": "„Én a világ világossága vagyok”, mondja a mi Urunk. * „Aki engem követ, övé lesz az élet világossága.” Jn 8,12 – 4g. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 9,57-62",
+                    "teaser": "Követlek téged, bárhová mégy. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Amikor már közel voltak Jézus szenvedésének és megdicsőülésének napjai, útközben valaki így szólt hozzá: „Követlek, bárhová mégy.” Jézus így válaszolt: „A rókának van odúja, az ég madarainak fészke, de az Emberfiának nincs hová fejét lehajtania.”<br>\nEgy másikat Jézus szólított fel: „Kövess engem!” Az így válaszolt: „Uram, engedd meg, hogy előbb elmenjek és eltemessem apámat.” „Hagyd a holtakra, hadd temessék el halottaikat – mondta neki –, te pedig menj, és hirdesd az Isten országát.”<br>\nEgy harmadik ezt mondta neki: „Uram, követlek téged, de engedd meg, hogy előbb elbúcsúzzam a családomtól.” Jézus így válaszolt: „Aki kezét az eke szarvára tette, és mégis hátratekint, nem alkalmas az Isten országára.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

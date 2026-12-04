@@ -1,0 +1,85 @@
+{
+    "date": {
+        "ISO": "2027-10-10",
+        "dayOfYear": "283",
+        "dayofWeek": "0",
+        "dayofWeekText": "vasárnap"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-10-10",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "28",
+            "dayofWeek": 0,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "6",
+            "required": "1",
+            "name": "évközi 28. vasárnap",
+            "readingsBreviarId": "28C",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "köznap",
+            "title": "évközi 28. vasárnap",
+            "colorId": "3",
+            "colorText": "zöld",
+            "comunia": null,
+            "celebrationKey": 0,
+            "readingsId": "BEVK28",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bölcs 7,7-11",
+                    "teaser": null,
+                    "title": "OLVASMÁNY a Bölcsesség könyvéből",
+                    "text": "Könyörögtem, és megkaptam az okosságot; esdekeltem, és leszállt rám a bölcsesség lelke. Többre becsültem a jogarnál és a trónnál, és hozzá mérten semminek tartottam a gazdagságot. A fölbecsülhetetlen drágakövet sem állítottam vele egy sorba, mert mellette minden arany csak egy marék homok, és vele összemérve az ezüst csak sárnak számít. Jobban szerettem az egészségnél és a szépségnél, és birtoklását a világosságnál is többre tartottam; mert a fény, amely belőle árad, nem alszik ki soha. De a bölcsességgel együtt a többi javak is mind hozzám jöttek, és mérhetetlen gazdagságot kaptam tőle.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 89,12-13.14-15.16-17",
+                    "teaser": "Válasz: <b>Áraszd ránk irgal<u>ma</u>dat, Urunk, * hogy mindenkor uj<u>jong</u>junk.</b> (4g. tónus.)",
+                    "text": "Válasz: <b>Áraszd ránk irgal<u>ma</u>dat, Urunk, * hogy mindenkor uj<u>jong</u>junk.</b> (4g. tónus.)<br>\n\nElőénekes: Taníts meg számot vetni nap<u>ja</u>ink sorával, * hogy bölcsességre neveljük szí<u>vün</u>ket.<br>\nTérj hozzánk, Urunk, <u>med</u>dig vársz még? * Légy könyörületes szolgáid<u>hoz</u>.<br>\nHívek: <b>Áraszd ránk irgal<u>ma</u>dat, Urunk, * hogy mindenkor uj<u>jong</u>junk.</b><br>\n\nE: Áraszd ránk <u>ir</u>galmadat, * hogy mindenkor örvendjünk és uj<u>jong</u>junk!<br>\nVidámíts fel a napokért, melyeken mega<u>láz</u>tál minket, * az évekért, amikor sok bajt lát<u>tunk</u>.<br>\nH: <b>Áraszd ránk irgal<u>ma</u>dat, Urunk, * hogy mindenkor uj<u>jong</u>junk.</b><br>\n\nE: Lássák meg, amit szolgá<u>i</u>dért műveltél, * dicsőséged tárd fel gyermekeik e<u>lőtt</u>.<br>\nRagyogjon fölöttünk Urunknak, Istenünknek jó<u>sá</u>ga, † áldott legyen kezünk <u>min</u>den műve, * kísérje áldásod kezünk minden mun<u>ká</u>ját!<br>\nH: <b>Áraszd ránk irgal<u>ma</u>dat, Urunk, * hogy mindenkor uj<u>jong</u>junk.</b>"
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Zsid 4,12-13",
+                    "teaser": null,
+                    "title": "SZENTLECKE a Zsidókhoz írt levélből",
+                    "text": "Testvéreim! <br>\nAz Isten szava eleven, átható, és minden kétélű kardnál élesebb, behatol a lélek és a szellem, az íz és a velő gyökeréig, megítéli a szív gondolatait és érzéseit. Semmilyen teremtett dolog nem marad előtte rejtve.\nMinden föl van fedve és nyitva van az előtt, akinek számadással tartozunk.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Boldogok, akik lélekben szegények, * mert övék a mennyek országa. (Mt 5,3 – 4g. tónus.)",
+                    "text": "Boldogok, akik lélekben szegények, * mert övék a mennyek országa. (Mt 5,3 – 4g. tónus.)"
+                },
+                [
+                    {
+                        "short_title": "evangélium",
+                        "ref": "Mk 10,17-30",
+                        "teaser": null,
+                        "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                        "text": "Abban az időben amikor Jézus útnak indult, odasietett hozzá valaki, térdre borult előtte, és úgy kérdezte: „Jó Mester! Mit tegyek, hogy elnyerjem az örök életet?”<br>\nJézus megkérdezte: „Miért mondasz engem jónak? Senki sem jó, csak az Isten. Ismered a parancsokat: Ne ölj! Ne törj házasságot! Ne lopj! Ne tanúskodj hamisan! Ne csalj! Tiszteld apádat és anyádat!”<br>\nEkkor az így válaszolt: „Mester, ezeket mind megtartottam kora ifjúságomtól fogva.”<br>\nJézus ránézett és megkedvelte. Ezt mondta neki: „Valami hiányzik még belőled. Menj, add el, amid van, oszd szét a szegények közt, és így kincsed lesz az égben. Aztán gyere és kövess engem!”<br>\nEnnek hallatára ő elszomorodott, és leverten távozott, mert nagy vagyona volt.<br>\nJézus ekkor körülnézett, és így szólt tanítványaihoz: „Milyen nehezen jut be a gazdag az Isten országába!” A tanítványok megdöbbentek szavain. Jézus azonban megismételte: „Fiaim, milyen nehéz bejutni a gazdagoknak az Isten országába! Könnyebb a tevének átmenni a tű fokán, mint a gazdagnak bejutni az Isten országába.”<br>\nAzok még jobban csodálkoztak, és kérdezgették egymást: „Hát akkor ki üdvözülhet?”<br>\nJézus rájuk nézett és folytatta: „Embernek lehetetlen ez, de Istennek nem. Mert Istennek minden lehetséges.”<br>\nEkkor Péter megszólalt és ezt mondta neki: „Nézd, mi mindent elhagytunk, és követtünk téged.”<br>\nJézus így válaszolt: „Bizony mondom nektek, mindenki, aki értem és az evangéliumért elhagyja otthonát, testvéreit, anyját, apját, gyermekeit vagy földjét, százannyit kap, most, ezen a világon otthont, testvért, anyát, apát, gyermeket és földet – bár üldözések közepette –, az eljövendő világban pedig örök életet.”",
+                        "ending": "Ezek az evangélium igéi."
+                    },
+                    {
+                        "cause": "rövidebb forma",
+                        "short_title": "evangélium",
+                        "ref": "Mk 10,17-27",
+                        "teaser": null,
+                        "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                        "text": "Abban az időben amikor Jézus útnak indult, odasietett hozzá valaki, térdre borult előtte, és úgy kérdezte: „Jó Mester! Mit tegyek, hogy elnyerjem az örök életet?”<br>\nJézus megkérdezte: „Miért mondasz engem jónak? Senki sem jó, csak az Isten. Ismered a parancsokat: Ne ölj! Ne törj házasságot! Ne lopj! Ne tanúskodj hamisan! Ne csalj! Tiszteld apádat és anyádat!”<br>\nEkkor az így válaszolt: „Mester, ezeket mind megtartottam kora ifjúságomtól fogva.”<br>\nJézus ránézett és megkedvelte. Ezt mondta neki: „Valami hiányzik még belőled. Menj, add el, amid van, oszd szét a szegények közt, és így kincsed lesz az égben. Aztán gyere és kövess engem!”<br>\nEnnek hallatára ő elszomorodott, és leverten távozott, mert nagy vagyona volt.<br>\nJézus ekkor körülnézett, és így szólt tanítványaihoz: „Milyen nehezen jut be a gazdag az Isten országába!” A tanítványok megdöbbentek szavain. Jézus azonban megismételte: „Fiaim, milyen nehéz bejutni a gazdagoknak az Isten országába! Könnyebb a tevének átmenni a tű fokán, mint a gazdagnak bejutni az Isten országába.”<br>\nAzok még jobban csodálkoztak, és kérdezgették egymást: „Hát akkor ki üdvözülhet?”<br>\nJézus rájuk nézett és folytatta: „Embernek lehetetlen ez, de Istennek nem. Mert Istennek minden lehetséges.”",
+                        "ending": "Ezek az evangélium igéi."
+                    }
+                ]
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van"
+        }
+    ]
+}

@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2026-11-12",
+        "dayOfYear": "316",
+        "dayofWeek": "4",
+        "dayofWeekText": "csütörtök"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-11-12",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "32",
+            "dayofWeek": 4,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Jozafát püspök és vértanú",
+            "readingsBreviarId": "12.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Szent Jozafát püspök és vértanú (emléknap)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "vértanú férfi",
+                    "@Id": "6"
+                },
+                {
+                    "#text": "lelkipásztorok – püspökök",
+                    "@Id": "2"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK324Csutortok",
+            "readingsId": "11-12",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Filem 7-20",
+                    "teaser": "Az apostol arra kéri Filemont, hogy szökött rabszolgáját, aki időközben keresztény lett, úgy fogadja, mint szeretett testvérét. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak Filemonhoz írt leveléből",
+                    "text": "Szeretett Testvérem! <br>\nNagy örömmel és vigasztalással töltött el, amit szeretetedről hallottam, mert megnyugvást szereztél a hívek szívének. Ezért – bár Jézus Krisztusra hivatkozva meg is parancsolhatnám azt, ami úgyis kötelességed, mégis – a szeretet alapján inkább kérlek, én, az öreg Pál, aki most Krisztus Jézusért fogságot szenvedek. Fiamért, Onezimuszért könyörgök, akinek bilincseimben én adtam életet (Krisztusban). Egykor haszontalan volt számodra, most azonban számodra is, számomra is hasznos. Úgy küldöm vissza hozzád, mint saját szívemet. Szerettem volna magam mellett tartani, hogy helyetted szolgáljon nekem fogságomban, amelyet az evangéliumért viselek.<br>\nBeleegyezésed nélkül azonban mégsem teszem, hogy jótéteményed ne kényszerből fakadjon, hanem önként vállald. Talán éppen azért hagyott ott egy időre, hogy egyszer s mindenkorra visszakapjad, de már nem mint szolgát, hanem többet: mint szeretett testvért. Mert nekem teljesen az, de neked még inkább: test szerint is, az Úrban is. Ha tehát együtt érzel velem, fogadd őt úgy, mint engem. Amennyiben pedig megkárosított vagy tartozik valamivel, írd az én terhemre. Én, Pál – saját kezűleg írom – én térítem meg. Arról nem is szólok, hogy önmagaddal is nekem tartozol. Bizony, így van ez, testvér! Szeretném, ha örömömre szolgálnál az Úrban. Teljesítsd hát szívem vágyát Krisztusban!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 145,7-10",
+                    "teaser": "Válasz: <b>Boldog az az ember, * akinek segítője Jákob Istene!</b> Vö. 5a. Vers.",
+                    "text": "Válasz: <b>Boldog az az ember, * akinek segítője Jákob Istene!</b> Vö. 5a. Vers.<br>\nVagy: <b>Alleluja.</b> 4. szám.<br>\nElőénekes: Isten igaz marad örökké, * az elnyomottaknak igazságot szolgáltat.<br>\nAz éhezőknek ő ad kenyeret, * kiszabadítja az Úr a foglyokat. <br>\nHívek: Boldog az az ember, * akinek segítője Jákob Istene! <br>\nVagy: Alleluja.<br>\nE: Az Úr megnyitja a vakok szemét, * és fölemeli azt, aki elesett.<br>\nAz Úr szereti az igaz embert, * a jövevényt megvédi.<br>\nH: Boldog az az ember, * akinek segítője Jákob Istene! <br>\nVagy: Alleluja.<br>\nE: Az Úr támogatja az árvát és özvegyet, * és elpusztítja a gonoszok útját.<br>\nAz Úr uralkodik örökké, * a te Istened, ó, Sión, nemzedékről nemzedékre.<br>\nH: Boldog az az ember, * akinek segítője Jákob Istene! <br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † „Én vagyok a szőlőtő, ti pedig a szőlővesszők. * Aki bennem marad, és én őbenne, az bő termést hoz.” Vö. Jn 15,5 – 9. tónus.",
+                    "text": "Jézus mondja: † „Én vagyok a szőlőtő, ti pedig a szőlővesszők. * Aki bennem marad, és én őbenne, az bő termést hoz.” Vö. Jn 15,5 – 9. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 17,20-25",
+                    "teaser": "Isten országa bennünk jön el. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "A farizeusok egyszer megkérdezték Jézustól, mikor jön el az Isten országa. Ő ezt válaszolta: „Isten országa nem jön el szembetűnő módon. Nem lehet azt mondani: »Nézd itt van, vagy amott!« Isten országa köztetek van.”<br>\nAzután tanítványaihoz fordult: „Jönnek napok, amikor az Emberfiának egyetlen napját is szívesen látnátok, de nem látjátok. Mondják majd nektek: »Nézzétek, itt van, vagy amott!« Oda ne menjetek, és ne higgyétek! Mert ahogy a cikázó villám az ég egyik felétől a másikig villan, úgy jön el azon a napon az Emberfia is. Előbb azonban sokat kell szenvednie, és megvetésben kell részesülnie ettől a nemzedéktől.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Ef 4,1-7.11-13",
+                    "teaser": "Mindegyikünk Krisztus ajándékozásának mértéke szerint részesült a kegyelemben. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak az efezusiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nKérlek benneteket, én, aki fogoly vagyok az Úrban, hogy éljetek méltón ahhoz a hivatáshoz, amelyet kaptatok: teljes alázatban, szelídségben és türelemben. Viseljétek el egymást szeretettel. <br> Törekedjetek arra, hogy a béke kötelékével fenntartsátok a lelki egységet. Egy a Test és egy a Lélek, mint ahogy hivatástok is egy reményre szól.<br>\nEgy az Úr, egy a hit, egy a keresztség. Egy az Isten, mindnyájunk Atyja, aki minden fölött áll, mindent áthat és mindenben benne van.<br>\nMindegyikünk Krisztus ajándékozásának mértéke szerint részesült kegyelemben.<br>\nŐ némelyeket apostollá, másokat prófétává, ismét másokat evangélistává, pásztorrá és tanítóvá tett, hogy szolgálatuk betöltésére neveljék a szenteket, és fölépítsék Krisztus testét, amíg mindnyájan el nem jutunk a hitben és az Isten Fia megismerésében az egységre, és meglett emberré nem leszünk, elérve Krisztus teljes életkorának mértékére.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 1,1-2.3.4 és 6",
+                    "teaser": "Válasz: <b>Boldog az a férfi, * aki az Úr törvényében leli örömét.</b> 2a. vers.",
+                    "text": "Válasz: <b>Boldog az a férfi, * aki az Úr törvényében leli örömét.</b> 2a. vers.<br>\nElőénekes: Boldog ember, aki nem követi a gonoszok tanácsát, † nem lép a bűnösök útjára, * a gúnyolódok körében nem foglal helyet,<br>\nhanem az Úr törvényében leli örömét, * az ő parancsairól elmélkedik éjjel és nappal.<br>\nHívek: Boldog az a férfi, * aki az Úr törvényében leli örömét.<br>\nE: Olyan, mint a fa, melyet folyóvíz mellé ültettek, * mely idejében gyümölcsöt érlel.<br>\nNem fonnyad el a lombja, * siker koronázza minden tettét.<br>\nH: Boldog az a férfi, * aki az Úr törvényében leli örömét.<br>\nE: Nem így járnak a gonoszok, nem így, * hanem mint a polyva, melyet szétszór a szél.<br>\nMert az Úr őrzi az igazak útját, * a gonoszok útja pusztulás.<br>\nH: Boldog az a férfi, * aki az Úr törvényében leli örömét."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Maradjatok meg szeretetemben! * Aki bennem marad, és én őbenne, az bőséges termést hoz. Jn 15,9b.5b – 1. tónus.",
+                    "text": "Jézus mondja: † Maradjatok meg szeretetemben! * Aki bennem marad, és én őbenne, az bőséges termést hoz. Jn 15,9b.5b – 1. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 17,20-26",
+                    "teaser": "Azt akarom, hogy ott legyenek velem, ahol én vagyok. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Az utolsó vacsorán Jézus az égre emelte szemét és így imádkozott: „Szent Atyám, nemcsak tanítványaimért könyörgök, hanem azokért is, akik a szavukra hinni fognak bennem. Egy legyenek mindnyájan. Amint te, Atyám bennem vagy és én tebenned, úgy legyenek ők is mibennünk, és így elhiggye a világ, hogy te küldtél engem. Megosztottam velük a dicsőséget, amelyet nekem adtál, hogy egy legyenek, amint mi egy vagyunk: én őbennük, te énbennem, hogy így ők is teljesen egy legyenek, s megtudja a világ, hogy te küldtél engem, és szereted őket, amint engem szerettél. Atyám! Azt akarom, hogy akiket nekem adtál, ott legyenek velem, ahol én vagyok, s lássák dicsőségemet, amelyet nekem adtál, mivel már a világ teremtése előtt szerettél. Én igaz Atyám! A világ nem ismert meg, de én ismerlek, s ők is megismerték, hogy te küldtél engem. Megismertettem velük nevedet, és ezután is megismertetem, hogy a szeretet, amellyel engem szeretsz, bennük legyen, és én is őbennük legyek.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

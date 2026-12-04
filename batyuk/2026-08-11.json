@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2026-08-11",
+        "dayOfYear": "223",
+        "dayofWeek": "2",
+        "dayofWeekText": "kedd"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-08-11",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "19",
+            "dayofWeek": 2,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Klára szűz",
+            "readingsBreviarId": "11.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Szent Klára szűz (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "szüzek",
+                    "@Id": "11"
+                },
+                {
+                    "#text": "apáca",
+                    "@Id": "12"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK192Kedd",
+            "readingsId": "08-11",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Ez 2,8–3,4",
+                    "teaser": "Az Isten igéjének szolgálata sok keserűséggel is jár, de végül mindent édessé tesz az Úr. ",
+                    "title": "OLVASMÁNY Ezekiel próféta könyvéből",
+                    "text": "Így intette az Úr a prófétát az első látomás után: „Emberfia, hallgass reám, és minden szóra figyelj!<br>\nTe ne légy ellenszegülő, mint ez a lázongó nép.<br>\nNyisd ki a szádat, és edd meg, amit most adok!”<br>\nErre láttam, hogy egy kéz nyúlt felém, a kézben könyvtekercs, amelyet szétnyitott nekem a kéz.<br>\nA tekercs mindkét oldalára írva volt; az írás csupa jajkiáltás, gyászének és siralom.<br>\nMajd ezt mondta nekem az Úr: „Jöjj, edd meg ezt, emberfia!<br>\nHa megetted a tekercset, beszélj a nép előtt!”<br>\nÉn számat felnyitottam, ő meg lenyelette a könyvtekercset velem.<br>\nAzután így folytatta: „Emberfia, a gyomrod vegye be, és egész belső részed teljék el vele, teljék be a könyvtekerccsel, amelyet én adok!”<br>\nMegettem tehát a könyvtekercset, és olyan édes lett a számban, mint a méz.<br>\nEkkor azt mondta nekem: „Emberfia, menj Izrael házához, és hirdesd nekik az én szavaimat.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,14.24.72.103.111.131",
+                    "teaser": "Válasz: <b>Mily édes ínyemnek * a te szavad, Uram!</b> (103a. vers. - 4. g tónus)",
+                    "text": "Válasz: <b>Mily édes ínyemnek * a te szavad, Uram!</b> (103a. vers. - 4. g tónus)<br>\nElőénekes: Bizonyságaid útján boldogabb vagyok, * mint akármilyen gazdagságban.<br>\nCsak bizonyságaidban gyönyörködöm, * és igaz igéd lesz tanácsadóm.<br>\nHívek: Mily édes ínyemnek * a te szavad, Uram!<br>\nE: Istenem, drágább nekem ajkad törvénye * sok ezer aranynál, ezüstnél.<br>\nMily édes ínyemnek mindegyik szavad, * számnak édesebb a méznél.<br>\nH: Mily édes ínyemnek * a te szavad, Uram!<br>\nE: Nekem igéd lesz örökrészem mindenkor, * ez tölti el szívemet örömmel.<br>\nReménykedve nyitom fel ajkam, * parancsaid után epedek.<br>\nH: Mily édes ínyemnek * a te szavad, Uram!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Vegyétek magatokra igámat, és tanuljatok tőlem, * mert szelíd vagyok és alázatos szívű! Mt 11,29ab",
+                    "text": "Vegyétek magatokra igámat, és tanuljatok tőlem, * mert szelíd vagyok és alázatos szívű! Mt 11,29ab"
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 18,1-5.10.12-14",
+                    "teaser": "Gyermeki lelkület nélkül nem juthatunk be a mennyek országába. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "A tanítványok egyszer ezzel a kérdéssel fordultak Jézushoz: „Mit gondolsz, ki a legnagyobb a mennyek országában?”<br>\nErre Jézus odahívott egy gyermeket, közéjük állította, és így szólt: „Bizony, mondom nektek: ha meg nem változtok, és nem lesztek olyanok, mint a gyermekek, nem mentek be a mennyek országába. Aki tehát olyan kicsinnyé lesz, mint ez a gyermek, az a legnagyobb a mennyek országában. Aki pedig befogad egy ilyen gyermeket az én nevemben, az engem fogad be.<br>\nVigyázzatok, meg ne vessetek egyet sem e kicsinyek közül! Mondom nektek: Angyalaik az égben szüntelenül látják mennyei Atyám arcát.<br>\nMit gondoltok? Ha valakinek száz juha van, s egy elkóborol közülük, nem hagyja-e ott a kilencvenkilencet a hegyoldalon, és nem megy-e, hogy megkeresse az eltévedtet? Ha aztán szerencsésen megtalálja, bizony, mondom nektek: Jobban örül annak, mint az el nem tévedt kilencvenkilencnek.<br>\nÉppen így mennyei Atyátok sem akarja, hogy csak egy is elvesszen e kicsinyek közül.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Fil 3,8-14",
+                    "teaser": "Törekszem a cél felé, annak a hivatásnak jutalmáért, amelyet Isten onnan felülről adott Jézus Krisztusban. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a filippiekhez írt leveléből ",
+                    "text": "Testvéreim! <br>\nKrisztus Jézusnak fönséges ismeretéhez mérten mindent hátránynak tartok. Érte mindent elvetettem, sőt szemétnek tekintek, csakhogy Krisztust elnyerhessem és hozzá tartozzam. Hiszen nem a törvény útján váltam igazzá, hanem a Jézus Krisztusba vetett hit révén. Isten ugyanis a hit által tett igazzá, hogy megismerjem őt és feltámadásának erejét, de a szenvedésben is vállaljam vele a közösséget. Így hasonló akarok lenni hozzá halálában, hogy ezáltal eljussak a halálból a feltámadásra is.<br>\nNem mintha már elértem volna, vagy már a célban lennék, de futok utána, hogy magamhoz ragadjam, ahogy Krisztus is megragadott engem.<br>\nTestvéreim, nem gondolom, hogy máris magamhoz ragadtam, de azt igen, hogy elfelejtem, ami mögöttem van, és nekilendülök annak, ami előttem van. Futok a kitűzött cél felé, az égi hivatás jutalmáért, amelyre Isten meghívott Krisztusban.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 15,1-2a és 5.7-8.11",
+                    "teaser": "Válasz: <b>Istenem, te vagy nékem * az én örökségem!</b> Vö. 5a. vers.",
+                    "text": "Válasz: <b>Istenem, te vagy nékem * az én örökségem!</b> Vö. 5a. vers.<br>\nElőénekes: Istenem, oltalmazz engem, mert benned bízom! * Azt mondom Uramnak: „Istenem te vagy nékem.”<br>\nIsten az én osztályrészem és sorsom kelyhe: * örökségemet tőle várom.<br>\nHívek: Istenem, te vagy nékem * az én örökségem!<br>\nE: Áldom az Urat, mert tanácsot adott nekem, * éjjel-nappal erre tanít szívem mélye.<br>\nMindenkor Istent tartom szemem előtt; * jobbomon ő áll, semmitől sem félek.<br>\nH: Istenem, te vagy nékem * az én örökségem!<br>\nE: Megmutatod nekem az élet útját, * és a végtelen boldogságot, midőn szent orcád látom.<br>\nGyönyörűségre hívtál engem, * jobbod mellett szünet nélkül.<br>\nH: Istenem, te vagy nékem * az én örökségem!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Boldogok a lélekben szegények, * mert övék a mennyek országa. Mt 5,3 – 1 D<sup><small>2</small></sup>. tónus.",
+                    "text": "Boldogok a lélekben szegények, * mert övék a mennyek országa. Mt 5,3 – 1 D<sup><small>2</small></sup>. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 19,27-29",
+                    "teaser": "Ti, akik elhagytatok mindent és követtetek engem, százannyit kaptok. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Egy alkalommal Péter megkérdezte: „Nézd, mi mindenünket elhagytuk, és követtünk téged. Mi lesz a jutalmunk?” Jézus így válaszolt: „Bizony, mondom nektek: ti, akik követtetek engem: a világ megújulásakor, amikor az Emberfia dicsőséges trónjára ül, együtt ültök majd vele tizenkét trónon, hogy ítélkezzetek Izrael tizenkét törzse felett. Sőt mindaz, aki elhagyja értem otthonát, testvéreit, nővéreit, atyját, anyját, gyermekeit vagy földjét, százannyit kap, és elnyeri majd az örök életet.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

@@ -1,0 +1,103 @@
+{
+    "date": {
+        "ISO": "2027-09-30",
+        "dayOfYear": "273",
+        "dayofWeek": "4",
+        "dayofWeekText": "csütörtök"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-09-30",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "26",
+            "dayofWeek": 4,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Jeromos áldozópap és egyháztanító",
+            "readingsBreviarId": "30.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Szent Jeromos áldozópap és egyháztanító (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "egyháztanítók",
+                    "@Id": "4"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK264Csutortok",
+            "readingsId": "09-30",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Neh 8,1-4a.5-6.7b-12",
+                    "teaser": "A babiloni fogságból való visszatérés örömére nagy hálaünnepet ült a választott nép:<br> meghallgatta Isten tanítását, és boldog örömében nem feledkezett meg a szűkölködőről sem. ",
+                    "title": "OLVASMÁNY Nehemiás könyvéből",
+                    "text": "Azokban a napokban, amikor a zsidók visszatértek a babiloni fogságból, az egész nép egy emberként összegyűlt a Víz-kapu előtti téren. Akkor Ezdrás pap a gyülekezet elé tárta a Törvényt, a férfiak, a nők és mindazok elé, akik meg tudták érteni. A hetedik hónap első napja volt. A Víz-kapu előtti térségen reggeltől délig felolvasott a férfiaknak, a nőknek és mindazoknak, akik meg tudták érteni. Az egész nép figyelt a Törvény könyvére.<br>\nEzdrás írástudó felállt egy erre a célra készített faemelvényre. Kinyitotta a könyvet az egész nép szeme láttára – magasabban állt ugyanis, mint a nép –, és amikor kinyitotta, az egész nép felállt. Akkor Ezdrás áldotta az Urat, a nagy Istent, s az egész nép felemelt kézzel ráfelelte: „Ámen, ámen.” Majd mélyen meghajoltak, és a földre borulva imádták az Urat. Azután a nép állva maradt a helyén, miközben szakaszonként felolvastak az Isten törvényének könyvéből, megmagyarázva az értelmét, úgyhogy meg is értették, amit felolvastak. Akkor Nehemiás, a kormányzó, Ezdrás, a pap és írástudó, valamint a leviták, akik a népet tanították, így szóltak az egész néphez: „Ez a nap az Úrnak, a ti Isteneteknek van szentelve. Ne szomorkodjatok hát és ne sírjatok!” Amikor ugyanis a Törvény szavait hallotta, sírt az egész nép. Ezután Ezdrás így szólt hozzájuk: „Menjetek, egyetek jó falatokat, és igyatok édes bort! Küldjetek belőle azoknak is, akik nem készítettek! Mert a mi Urunk szent napja ez. Ne szomorkodjatok, hiszen az Úrban való örvendezés a ti erősségetek.” Majd csendre intették a leviták az egész népet, ezekkel a szavakkal: „Hallgassatok el, szent ez a nap, ne szomorkodjatok!” Erre az egész nép eltávozott, hogy egyék-igyék, s az étel-italból juttasson a szegényeknek, és nagy örömünnepet üljön, mert megértették a szavakat, amelyekre oktatták őket.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 18,8-11",
+                    "teaser": "Válasz: <b>Amit az Úr megszabott, * öröm a szívnek.</b> 9a. vers.",
+                    "text": "Válasz: <b>Amit az Úr megszabott, * öröm a szívnek.</b> 9a. vers.<br>\nElőénekes: Tökéletes az Úr törvénye, * megújítja a lelket.<br>\nAz Úr tanúságában bízhatunk, * bölcsességet ad a kicsinyeknek.<br>\nHívek: Amit az Úr megszabott, * öröm a szívnek.<br>\nE: Az Úr végzése igaz, * megvidámítja a szívet.<br>\nAz Úr parancsa világos, * fényt gyújt a szemnek.<br>\nH: Amit az Úr megszabott, * öröm a szívnek.<br>\nE: Az Úr félelme tiszta, * örökké megmarad.<br>\nAz Úr ítéletei igazak, * és mind egyaránt jogosak.<br>\nH: Amit az Úr megszabott, * öröm a szívnek.<br>\nE: Értékesebb az aranynál, * és a legdrágább drágakőnél. <br>\nÉdesebb a méznél, * a csorduló lépes méznél.<br>\nH: Amit az Úr megszabott, * öröm a szívnek."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Közel van az Isten országa, * tartsatok bűnbánatot, és higgyetek az evangéliumban. Mk 1,15 – 2. tónus.",
+                    "text": "Közel van az Isten országa, * tartsatok bűnbánatot, és higgyetek az evangéliumban. Mk 1,15 – 2. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 10,1-12",
+                    "teaser": "Jézus apostoli munkára küldi a hetvenkét tanítványt. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Az apostolok kiválasztása után Jézus kiválasztott más hetvenkét tanítványt, és elküldte őket kettesével maga előtt minden városba és helységbe, ahová menni szándékozott.<br>\nÍgy szólt hozzájuk: „Az aratnivaló sok, de a munkás kevés. Kérjétek hát az aratás Urát, küldjön munkásokat aratásába.<br>\nMenjetek! Úgy küldelek titeket, mint bárányokat a farkasok közé. Ne vigyetek magatokkal se erszényt, se tarisznyát, se sarut. Az úton senkit se köszöntsetek.\nHa betértek egy házba, először is ezt mondjátok: »Békesség e háznak!« Ha békesség fia lakik ott, rászáll a ti békességtek, ha nem, visszaszáll rátok. Maradjatok ugyanabban a házban, és azt egyétek és igyátok, amijük van. Mert méltó a munkás a maga bérére. Ne járjatok házról házra.<br>\nHa egy városba érkeztek, és szívesen látnak titeket, egyétek, amit elétek adnak. Gyógyítsátok meg ott a betegeket, és hirdessétek: »Elérkezett hozzátok az Isten országa!«<br>\nDe ha betértek valamelyik városba, és nem látnak titeket szívesen, menjetek ki az utcára, és mondjátok: »Még a port is lerázzuk, ami városotokban a lábunkra tapadt, de tudjátok meg: Elérkezett hozzátok az Isten országa!« Bizony, mondom nektek: Szodomának könnyebb sorsa lesz azon a napon, mint ennek a városnak.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "2Tim 3,14-17",
+                    "teaser": "Minden írás, amelyet Isten sugalmazott, jól használható a tanításra. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak Timóteushoz írt második leveléből",
+                    "text": "Szeretett Fiam!<br>\nTarts ki amellett, amit tanultál, s amiről meggyőződtél, hiszen tudod, kitől tanultad. Gyermekkorod óta ismered a Szentírást: ez megadja neked az útmutatást ahhoz, hogy a Krisztus Jézusba vetett hit által eljuss az üdvösségre.<br>\nMinden írás, amelyet az Isten sugalmazott, jól használható a tanításra, az érvelésre, a feddésre s az igaz életre való nevelésre, hogy az Isten embere tökéletes és minden jóra kész legyen.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,9.10.11.12.13.14",
+                    "teaser": "Válasz: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b> 12b. vers.",
+                    "text": "Válasz: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b> 12b. vers.<br>\nElőénekes: Hogyan tisztíthatja meg útját az ifjú? * Úgy, hogy megtartja tanításodat.<br>\nEgész szívemből téged kereslek, * ne engedd, hogy parancsaidtól eltérjek.<br>\nHívek: Én Uram, Istenem, * taníts meg igazságaidra engem!<br>\nE: Szívem mélyére rejtem szavadat, * nehogy vétkezzem ellened.<br>\nÁldott vagy, Uram, Istenem, * taníts meg igazságaidra engem! <br>\nH: Én Uram, Istenem, * taníts meg igazságaidra engem!<br>\nE: Elsorolom ajkammal * szádnak minden rendelését.<br>\nVégzéseid útján nagyobb örömre találok, * mint bármilyen gazdagságban.<br>\nH: Én Uram, Istenem, * taníts meg igazságaidra engem!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Uram, nyisd meg szívünket, * hogy meghallgassuk Fiad igéit! Vö. ApCsel 16,14b – 2. tónus.",
+                    "text": "Uram, nyisd meg szívünket, * hogy meghallgassuk Fiad igéit! Vö. ApCsel 16,14b – 2. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 13,47-52",
+                    "teaser": "Minden írástudó újat és régit hoz elő kincseiből. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben ezt mondta Jézus a tömegnek:<br>\nA mennyek országa olyan, mint amikor a hálót a tengerbe vetik és az mindenféle halat összefog. Mihelyt megtelik, a partra vonják, és nekiülve kiválogatják: a javát edényekbe rakják, a hitványát pedig kidobják. Így lesz a világ végén is. Kivonulnak az angyalok, a gonoszokat elválasztják az igazaktól és tüzes kemencébe vetik, ott sírás lesz és fogcsikorgatás.<br>\nÉrtitek-e mindezt?<br>\n„Igen!” – felelték. Erre így folytatta: Minden írástudó, aki jártas a mennyek országáról szóló tanításban, olyan, mint egy családapa, aki kincseiből régit és újat vesz elő.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

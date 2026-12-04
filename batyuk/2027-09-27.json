@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2027-09-27",
+        "dayOfYear": "270",
+        "dayofWeek": "1",
+        "dayofWeekText": "hétfő"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-09-27",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "26",
+            "dayofWeek": 1,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Páli Szent Vince áldozópap",
+            "readingsBreviarId": "27.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Páli Szent Vince áldozópap (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – papok",
+                    "@Id": "1"
+                },
+                {
+                    "#text": "jótékonykodó férfiak",
+                    "@Id": "19"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK261Hetfo",
+            "readingsId": "09-27",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Zak 8,1-8",
+                    "teaser": "Féltékeny szeretettel szereti népét az Úr:<br>a világ minden részéről összegyűjti, és boldoggá teszi őket. ",
+                    "title": "OLVASMÁNY Zakariás próféta könyvéből",
+                    "text": "Prófétája által szól a Seregek Ura: Féltékeny, forró szeretettel szeretem én szent városomat, Siont, és miatta gerjedtem haragra.<br>\nÍgy szól a Seregek Ura: Én visszatérek Sionra, és Jeruzsálemben lesz lakóhelyem.\nJeruzsálemet a hűség városának fogják nevezni, a Seregek Urának hegyét meg szent hegynek.\nEzt ígéri most a Seregek Ura: Ülnek még öreg emberek és öreg asszonyok Jeruzsálem utcáin, és kinek-kinek bot lesz a kezében napjainak nagy száma miatt.<br>\nA város terei tele lesznek fiúkkal és leányokkal, akik játszadoznak majd terein.\nÍgy szól a Seregek Ura: Ha azokban a napokban ez nehéznek is látszik a megmaradt nép szemében, vajon nekem is nehéz lesz ezt megvalósítanom?<br>\nÍgy szól a Seregek Ura: Íme, én kiszabadítom népemet napkelet és napnyugat földjéről, s városomba hazahozom őket, hogy Jeruzsálemben lakjanak.<br>\nŐk lesznek az én népem, én pedig az ő Istenük leszek, hűségben és igazságban.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 101,16-21.29 és 22-23",
+                    "teaser": "Válasz: <b>Felépíti az Úr Siont, * és megjelenik dicsőségben.</b> 17. vers.",
+                    "text": "Válasz: <b>Felépíti az Úr Siont, * és megjelenik dicsőségben.</b> 17. vers.<br>\nElőénekes: A te nevedet, Uram, a nemzetek majd félve tisztelik, * és a föld minden királya vallja dicsőséged, <br>\nmert felépíti az Úr Sion városát, * és megjelenik dicsőségben.<br>\nMeghallgatja a szegények imáját, * nem veti meg kérésüket.<br>\nHívek: Felépíti az Úr Siont, * és megjelenik dicsőségben.<br>\nE: Az eljövendő nemzedéknek írják le mindezt, * a születendő nép is az Urat magasztalja.<br>\nFölséges szentélyéből Isten letekint, * az Úr a mennyből földünkre rátekintett,<br>\nhogy meghallja a rabok sóhaját, * és a halál fiait megmentse fogságukból.<br>\nH: Felépíti az Úr Siont, * és megjelenik dicsőségben.<br>\nE: Itt lakhatnak szolgáid fiai, * és biztonságban él ivadékuk színed előtt,<br>\nhogy az Úr nevét hirdessék Sionban, * és Jeruzsálemben dicsőségét,<br>\namikor egybegyűlnek ott a népek, * és az országok, hogy az Úrnak szolgáljanak.<br>\nH: Felépíti az Úr Siont, * és megjelenik dicsőségben."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Az Emberfia azért jött, hogy szolgáljon, * és életét sokakért váltságul adja. Mk 10,45 – 5. tónus.",
+                    "text": "Az Emberfia azért jött, hogy szolgáljon, * és életét sokakért váltságul adja. Mk 10,45 – 5. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 9,46-50",
+                    "teaser": "Jézus szemében a szolgáló szeretet teszi naggyá az embert. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Egyszer az a kérdés merült fel a tanítványok között, hogy ki a legnagyobb közülük.<br>\nMivel Jézus ismerte szívük gondolatait, odahívott egy gyermeket, maga mellé állította, és így szólt tanítványaihoz: „Aki befogadja ezt a gyermeket az én nevemben, engem fogad be. Aki pedig engem befogad, azt fogadja be, aki engem küldött. Mert aki a legkisebb köztetek, az a legnagyobb.”<br>\nEkkor János vette át a szót: „Mester, láttunk valakit, aki ördögöt űzött ki a te nevedben. Megtiltottuk neki, mert nem követ téged velünk együtt.” Jézus így válaszolt: „Ne tiltsátok meg, mert aki nincs ellenetek, az veletek van.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Kor 1,26-31",
+                    "teaser": "Isten azt választotta ki, ami a világ szemében gyönge.",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből",
+                    "text": "Testvéreim!<br>\nGondoljatok csak meghívástokra! Nem sokan vannak köztetek, akik a világ szerint bölcsek, és nem sok a hatalmas, nem sok az előkelő. Isten azonban azt választotta ki, ami a világ szemében balga, hogy megszégyenítse a bölcseket; s ami a világ szemében gyönge, azt választotta ki, hogy megszégyenítse az erőseket. Ami a világ előtt alacsonyrendű és megvetendő, azt választotta ki az Isten, a semminek látszókat, hogy megsemmisítse azokat, akik látszanak valaminek. Így senki sem dicsekedhet Isten előtt.<br>\nÁltala van nektek is életetek Krisztus Jézusban, aki Istentől bölcsességünkké, megigazulásunkká, megszentelődésünkké és megváltásunkká lett. Így teljesül az írás szava: „Aki dicsekszik, az Úrban dicsekedjék!”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 111,1-2.3-4.5-7a.7b-8.9",
+                    "teaser": "Válasz: <b>Boldog az az ember, * aki az Urat féli.</b> 1a. vers.",
+                    "text": "Válasz: <b>Boldog az az ember, * aki az Urat féli.</b> 1a. vers.<br>\nVagy: <b>Alleluja.</b> 6. szám.<br>\nElőénekes: Boldog ember, aki féli az Urat, * aki az Úr törvényében örömét leli.<br>\nHatalmas lesz ivadéka a földön, * áldott lesz az igazak nemzetsége.<br>\nHívek: Boldog az az ember, * aki az Urat féli.<br>\nVagy: Alleluja.<br>\nE: Dicsőség és gazdagság tölti be házát, * igazsága örökre megmarad.<br>\nAz igaz világít, mint fény a sötétségben, * igazságos, jóságos és irgalmas.<br>\nH: Boldog az az ember, * aki az Urat féli.<br>\nVagy: Alleluja.<br>\nE: Boldog ember, aki irgalmas, † és szívesen ad kölcsön, * aki a törvény szerint intézi minden dolgát.<br>\nNem tántorodik meg soha, * az igaz emléke örökké megmarad. <br>\nH: Boldog az az ember, * aki az Urat féli.<br>\nVagy: Alleluja.<br>\nE: Rossz hírtől nem kell félnie, * szíve nyugodt, mert az Úrban bízik.<br>\nSzíve erős, nem ismer félelmet, * ellenségei szégyenben maradnak.<br>\nH: Boldog az az ember, * aki az Urat féli.<br>\nVagy: Alleluja.<br>\nE: Bőséges adományt oszt a szegényeknek, † igazsága megmarad örökre, * feje dicsőségesen felemelkedik.<br>\nH: Boldog az az ember, * aki az Urat féli.<br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem. Jn 10,14 – 8 G. tónus.",
+                    "text": "Jézus mondja: † Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem. Jn 10,14 – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 9,35-38",
+                    "teaser": "Az aratnivaló sok, de a munkás kevés. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Nyilvános működése idején Jézus bejárt minden várost és falut. Tanított a zsinagógákban, hirdette országának örömhírét, meggyógyított minden betegséget és minden bajt. Ahogy végignézett az embereken, megesett a szíve rajtuk, mert olyanok voltak, mint a pásztor nélküli juhok: elcsigázottak és kimerültek.<br>\nAkkor így szólt tanítványaihoz: „Az aratnivaló sok, de a munkás kevés. Kérjétek az aratás Urát, küldjön munkásokat aratásába!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

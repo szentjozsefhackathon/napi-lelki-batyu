@@ -1,0 +1,192 @@
+{
+    "date": {
+        "ISO": "2025-09-06",
+        "dayOfYear": "249",
+        "dayofWeek": "6",
+        "dayofWeekText": "szombat"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-09-06",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "22",
+            "dayofWeek": 6,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "13",
+            "required": "1",
+            "name": "évközi idő 22. hét, szombat",
+            "readingsBreviarId": "22C6",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "köznap",
+            "title": "évközi idő 22. hét, szombat (köznap)",
+            "colorId": "3",
+            "colorText": "zöld",
+            "comunia": null,
+            "celebrationKey": 0,
+            "readingsId": "EVK226Szombat",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Kol 1,21-23",
+                    "teaser": "Krisztus az ö halála által kiengesztelt minket az Atyával, hogy szentek és szeplőtelenek legyünk. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a kolosszeiekhez írt leveléből",
+                    "text": "Testvéreim! <br>\nEgykor idegenek voltatok, és gonosz tetteitek miatt ellenséges érzülettel voltatok Istennel szemben; de Krisztus most értetek is engesztelést nyújtott emberi testében az ő halála által, hogy az Atya előtt szentek, szeplőtelenek és feddhetetlenek legyetek.<br>\nCsak tartsatok ki szilárdan és rendületlenül a hitben, és el ne tántorodjatok az evangéliumi reménységtől, amelyet hallottatok és az ég alatt minden teremtménynek hirdettek. Ennek vagyok én, Pál is a szolgája.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 53,3-4.6.8",
+                    "teaser": "Válasz: <b>Isten megsegít engem, * az Úr oltalmazója életemnek.</b> Vö. 6. vers.",
+                    "text": "Válasz: <b>Isten megsegít engem, * az Úr oltalmazója életemnek.</b> Vö. 6. vers.<br>\nElőénekes: Istenem, szent nevedért védj meg engem, * szolgáltass nekem igazságot hatalmaddal.<br>\nHalld meg könyörgésemet, Istenem, * hajlítsd füledet ajkam szavára.<br>\nHívek: Isten megsegít engem, * az Úr oltalmazója életemnek. <br>\nE: Mert idegenek keltek föl ellenem, † a hatalmasok életemre törtek, * és nem tartották Istent szemük előtt.<br>\nH: Isten megsegít engem, * az Úr oltalmazója életemnek.<br>\nE: De íme, Isten megsegít engem, * az Úr oltalmazója életemnek. <br>\nÁldozatomat szívesen meghozom, * magasztalom nevedet, Uram, mert jó vagy.<br>\nH: Isten megsegít engem, * az Úr oltalmazója életemnek."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † „Én vagyok az út, az igazság és az élet. * Senki sem jut Atyámhoz, csak általam.” Jn 14,6 – 4 g. tónus.",
+                    "text": "Jézus mondja: † „Én vagyok az út, az igazság és az élet. * Senki sem jut Atyámhoz, csak általam.” Jn 14,6 – 4 g. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 6,1-5",
+                    "teaser": "Jézus ura az ószövetségi törvénynek is. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Amikor Jézus Galileában tanított, az egyik szombaton vetések között járt. Tanítványai tépdesni kezdték a kalászokat, és kezükkel morzsolgatva eszegették. Néhány farizeus rájuk szólt: „Miért tesztek olyant, ami szombaton tilos?”<br>\nJézus válaszolt nekik: „Nem olvastátok, mit tett Dávid, amikor társaival együtt éhezett? Bement az Isten házába, fogta a szent kenyereket, evett, és adott belőlük a többieknek is; pedig azokat csak a papoknak lett volna szabad megenniük.” Majd hozzátette: „Az Emberfia ura a szombatnak is.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2025-09-06",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "22",
+            "dayofWeek": 6,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": "A főszékesegyházban; főünnep",
+            "level": "8",
+            "required": "1",
+            "name": "Kassa: A székesegyház felszentelése",
+            "readingsBreviarId": "6.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "ünnep",
+            "title": "Kassa: A székesegyház felszentelése (ünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "templomszentelés",
+                    "@Id": "23"
+                }
+            ],
+            "celebrationKey": 1,
+            "readingsId": "SzekesegyhazFelszentelése",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "teaser": "Olvasmányok a templomszentelés évfordulójáról.",
+                    "text": "Választható olvasmányok megtalálhatóak: Szentek miseolvasmányai (2001), 555-568. o."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "(Hitvallás a székesegyházban van, azon kívül nincs)"
+        },
+        {
+            "dateISO": "2025-09-06",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "22",
+            "dayofWeek": 6,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Szűz Mária szombati emléknapja",
+            "readingsBreviarId": "22C6",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Szűz Mária szombati emléknapja (tetszés szerinti emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": null,
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK226Szombat",
+            "readingsId": "EVK226Szombat",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Kol 1,21-23",
+                    "teaser": "Krisztus az ö halála által kiengesztelt minket az Atyával, hogy szentek és szeplőtelenek legyünk. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a kolosszeiekhez írt leveléből",
+                    "text": "Testvéreim! <br>\nEgykor idegenek voltatok, és gonosz tetteitek miatt ellenséges érzülettel voltatok Istennel szemben; de Krisztus most értetek is engesztelést nyújtott emberi testében az ő halála által, hogy az Atya előtt szentek, szeplőtelenek és feddhetetlenek legyetek.<br>\nCsak tartsatok ki szilárdan és rendületlenül a hitben, és el ne tántorodjatok az evangéliumi reménységtől, amelyet hallottatok és az ég alatt minden teremtménynek hirdettek. Ennek vagyok én, Pál is a szolgája.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 53,3-4.6.8",
+                    "teaser": "Válasz: <b>Isten megsegít engem, * az Úr oltalmazója életemnek.</b> Vö. 6. vers.",
+                    "text": "Válasz: <b>Isten megsegít engem, * az Úr oltalmazója életemnek.</b> Vö. 6. vers.<br>\nElőénekes: Istenem, szent nevedért védj meg engem, * szolgáltass nekem igazságot hatalmaddal.<br>\nHalld meg könyörgésemet, Istenem, * hajlítsd füledet ajkam szavára.<br>\nHívek: Isten megsegít engem, * az Úr oltalmazója életemnek. <br>\nE: Mert idegenek keltek föl ellenem, † a hatalmasok életemre törtek, * és nem tartották Istent szemük előtt.<br>\nH: Isten megsegít engem, * az Úr oltalmazója életemnek.<br>\nE: De íme, Isten megsegít engem, * az Úr oltalmazója életemnek. <br>\nÁldozatomat szívesen meghozom, * magasztalom nevedet, Uram, mert jó vagy.<br>\nH: Isten megsegít engem, * az Úr oltalmazója életemnek."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † „Én vagyok az út, az igazság és az élet. * Senki sem jut Atyámhoz, csak általam.” Jn 14,6 – 4 g. tónus.",
+                    "text": "Jézus mondja: † „Én vagyok az út, az igazság és az élet. * Senki sem jut Atyámhoz, csak általam.” Jn 14,6 – 4 g. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 6,1-5",
+                    "teaser": "Jézus ura az ószövetségi törvénynek is. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Amikor Jézus Galileában tanított, az egyik szombaton vetések között járt. Tanítványai tépdesni kezdték a kalászokat, és kezükkel morzsolgatva eszegették. Néhány farizeus rájuk szólt: „Miért tesztek olyant, ami szombaton tilos?”<br>\nJézus válaszolt nekik: „Nem olvastátok, mit tett Dávid, amikor társaival együtt éhezett? Bement az Isten házába, fogta a szent kenyereket, evett, és adott belőlük a többieknek is; pedig azokat csak a papoknak lett volna szabad megenniük.” Majd hozzátette: „Az Emberfia ura a szombatnak is.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Kol 1,21-23",
+                    "teaser": "Krisztus az ö halála által kiengesztelt minket az Atyával, hogy szentek és szeplőtelenek legyünk. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a kolosszeiekhez írt leveléből",
+                    "text": "Testvéreim! <br>\nEgykor idegenek voltatok, és gonosz tetteitek miatt ellenséges érzülettel voltatok Istennel szemben; de Krisztus most értetek is engesztelést nyújtott emberi testében az ő halála által, hogy az Atya előtt szentek, szeplőtelenek és feddhetetlenek legyetek.<br>\nCsak tartsatok ki szilárdan és rendületlenül a hitben, és el ne tántorodjatok az evangéliumi reménységtől, amelyet hallottatok és az ég alatt minden teremtménynek hirdettek. Ennek vagyok én, Pál is a szolgája.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 53,3-4.6.8",
+                    "teaser": "Válasz: <b>Isten megsegít engem, * az Úr oltalmazója életemnek.</b> Vö. 6. vers.",
+                    "text": "Válasz: <b>Isten megsegít engem, * az Úr oltalmazója életemnek.</b> Vö. 6. vers.<br>\nElőénekes: Istenem, szent nevedért védj meg engem, * szolgáltass nekem igazságot hatalmaddal.<br>\nHalld meg könyörgésemet, Istenem, * hajlítsd füledet ajkam szavára.<br>\nHívek: Isten megsegít engem, * az Úr oltalmazója életemnek. <br>\nE: Mert idegenek keltek föl ellenem, † a hatalmasok életemre törtek, * és nem tartották Istent szemük előtt.<br>\nH: Isten megsegít engem, * az Úr oltalmazója életemnek.<br>\nE: De íme, Isten megsegít engem, * az Úr oltalmazója életemnek. <br>\nÁldozatomat szívesen meghozom, * magasztalom nevedet, Uram, mert jó vagy.<br>\nH: Isten megsegít engem, * az Úr oltalmazója életemnek."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † „Én vagyok az út, az igazság és az élet. * Senki sem jut Atyámhoz, csak általam.” Jn 14,6 – 4 g. tónus.",
+                    "text": "Jézus mondja: † „Én vagyok az út, az igazság és az élet. * Senki sem jut Atyámhoz, csak általam.” Jn 14,6 – 4 g. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 6,1-5",
+                    "teaser": "Jézus ura az ószövetségi törvénynek is. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Amikor Jézus Galileában tanított, az egyik szombaton vetések között járt. Tanítványai tépdesni kezdték a kalászokat, és kezükkel morzsolgatva eszegették. Néhány farizeus rájuk szólt: „Miért tesztek olyant, ami szombaton tilos?”<br>\nJézus válaszolt nekik: „Nem olvastátok, mit tett Dávid, amikor társaival együtt éhezett? Bement az Isten házába, fogta a szent kenyereket, evett, és adott belőlük a többieknek is; pedig azokat csak a papoknak lett volna szabad megenniük.” Majd hozzátette: „Az Emberfia ura a szombatnak is.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

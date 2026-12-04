@@ -1,0 +1,115 @@
+{
+    "date": {
+        "ISO": "2025-08-14",
+        "dayOfYear": "226",
+        "dayofWeek": "4",
+        "dayofWeekText": "csütörtök"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-08-14",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "19",
+            "dayofWeek": 4,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Maximilián Mária Kolbe áldozópap és vértanú",
+            "readingsBreviarId": "14.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Szent Maximilián Mária Kolbe áldozópap és vértanú (emléknap)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – papok",
+                    "@Id": "1"
+                },
+                {
+                    "#text": "vértanú férfi",
+                    "@Id": "6"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK194Csutortok",
+            "readingsId": "08-14",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Józs 3,7-10a.11.13-17",
+                    "teaser": "A választott nép megérkezik az ígéret földjére, és száraz lábbal átkel a Jordán folyón. ",
+                    "title": "OLVASMÁNY Józsue könyvéből",
+                    "text": "Mózes halála után az Úr így szólt Józsuéhoz: „Mától fogva felmagasztallak az egész nép előtt: Tudják meg, hogy veled leszek, mint ahogy Mózessel is voltam. Add ki a parancsot a Szövetség ládáját vivő papoknak, hogy álljanak meg a vízben, ha eljutnak a Jordán partjához!”<br>\nJózsue ekkor így szólt a néphez: „Jöjjetek ide, és halljátok az Úrnak, a ti Isteneteknek szavát!” Majd így folytatta: „Abból fogjátok megtudni, hogy az Úr, az élő Isten közöttetek van, és elűzi színetek elől a kananeusokat, hogy íme, az egész földkerekség Urának Szövetségládája előttetek megy át a Jordánon. Amint a papok, akik az Úrnak, a földkerekség Istenének ládáját viszik, talpukkal a Jordán folyó vizét érintik, a lefelé folyó víz lefolyik és elfogy, a felülről jövő pedig egy tömegben megáll.”<br>\nA nép tehát elindult sátraiból, hogy átkeljen a Jordánon, a Szövetség ládáját vivő papok pedig előttük mentek. Éppen aratás ideje volt, és a Jordán vize teljesen betöltötte a medrét. Amint a papok beléptek a Jordánba, és lábukat bemártották a vízbe, a felülről jövő víz egy helyben megállott, és Adom városától egészen Szártánig úgy feltornyosodott, mintha gátak között lenne; a lefelé folyó víz pedig lefolyt a Puszta tengerébe, amelyet most Holt-tengernek neveznek, míg egészen el nem fogyott. Ekkor a nép átment Jerikó felé, míg a Szövetség ládáját vivő papok száraz talajon mozdulatlanul álltak a Jordán közepén, és az egész nép átkelt a száraz folyómedren.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 113a,1-2.3-4.5-6",
+                    "teaser": "Válasz: <b>Alleluja.</b> (1. szám. - 9. tónus)",
+                    "text": "Válasz: <b>Alleluja.</b> (1. szám. - 9. tónus)<br>\nElőénekes: Amikor Izrael kivonult Egyiptomból, * a barbár nép közül Jákob háza,<br>\nakkor lett Júda az ő szentélye, * és Izrael az ő országa.<br>\nHívek: Alleluja.<br>\nE: Ezt látva meghátrált a tenger árja, * és a Jordán vize visszafordult, <br>\na nagy hegyek, mint a kosok ugrándoztak, * és a halmok, mint a kis bárányok.<br>\nH: Alleluja.<br>\nE: Mi lelt téged, tenger, hogy meghátráltál, * és téged, Jordán vize, hogy megfordultál?<br>\nTi, hegyek, miért ugrándoztok, mint a kosok, * és ti, halmok, mint a kis bárányok?<br>\nH: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Ragyogtasd szolgád fölé arcodat, * igazságaidra taníts meg engem! Zsolt 118,135 – 6. tónus.",
+                    "text": "Ragyogtasd szolgád fölé arcodat, * igazságaidra taníts meg engem! Zsolt 118,135 – 6. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 18,21-19,1",
+                    "teaser": "Bocsássunk meg egymásnak, ahogy Isten is megbocsát nekünk! ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Abban az időben Péter odament Jézushoz, és megkérdezte: „Uram, ha vétkezik ellenem testvérem, hányszor kell megbocsátanom neki? Talán hétszer?” Jézus így felelt: „Nem mondom, hogy hétszer, hanem hetvenszer hétszer.<br>\nA mennyek országa olyan, mint amikor egy király el akart számolni szolgáival. Amikor elkezdte, odahozták egyik adósát, aki tízezer talentummal tartozott. Mivel nem volt miből megfizetnie, az úr megparancsolta, hogy adják el őt, a feleségét, a gyermekeit, és mindenét, amije csak van, és így törlessze adósságát. De a szolga leborult előtte, és úgy kérlelte: »Légy türelemmel irántam, mindent megfizetek.« Az úr szíve megesett a szolgán: szabadon bocsátotta őt, sőt még az adósságát is elengedte.<br>\nA szolga kiment, és találkozott egyik szolgatársával, aki neki száz dénárral tartozott. Elkapta és fojtogatni kezdte: »Add meg, amivel tartozol!« Szolgatársa térdre hullott előtte, és kérlelte: »Légy türelmes irántam, mindent megfizetek!« De ő nem engedett, hanem ment, és börtönbe vetette, míg meg nem fizeti tartozását.<br>\nAmikor szolgatársai látták a történteket, nagyon elszomorodtak. Elmentek és elbeszélték uruknak. Akkor az úr magához hívatta őt, és így szólt hozzá: »Te, gonosz szolga! Amikor kérleltél, én minden tartozásodat elengedtem neked. Nem kellett volna neked is megkönyörülnöd szolgatársadon, mint ahogy én megkönyörültem rajtad?« És az úr nagy haraggal átadta őt az őröknek, míg meg nem fizet mindent, amivel tartozik.<br>\nAz én mennyei Atyám is így tesz veletek, ha tiszta szívből meg nem bocsát mindegyiktek a testvérének.”<br>\nAmikor Jézus ezt a tanítását befejezte, elindult Galileából, és Júdea vidékére ment a Jordánon túlra.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bölcs 3,1-9",
+                    "teaser": "Az igazak halálát Isten úgy fogadja, mint egészen elégő áldozatot. ",
+                    "title": "OLVASMÁNY a Bölcsesség könyvéből\t",
+                    "text": "Így szól az örök Bölcsesség:<br>\nAz igazak lelke Isten kezében van, és a halál kínja nem érheti őket.\nAz esztelenek szemében úgy látszott, hogy meghaltak; a világból való távozásukat balsorsnak vélték, elmenetelüket megsemmisülésnek.\nŐk azonban békességben vannak.<br>\nMert ha az emberek szemében szenvedtek is, a reményük telve volt halhatatlansággal.<br>\nKevés fenyítés után nagy jótéteményekben részesülnek, mert Isten próbára tette és magához méltónak találta őket.<br>\nMint aranyat a kohóban, megvizsgálta és elfogadta őket egészen elégő áldozatul.\nAz (utolsó) ítélet idején majd felragyognak az igazak, és olyanok lesznek, mint a szikra, amely a tarlón tovaharapódzik.<br>\nNemzetek fölött ítélkeznek majd, és népeken uralkodnak: és az Úr lesz a királyuk mindörökre.<br>\nAkik benne bíztak, akkor majd megismerik az igazságot, és akik hűségesek voltak, szeretetben nála maradnak, mert kegyelem és irgalom lesz választottainak osztályrésze.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Jn 3,13-18",
+                    "teaser": "Nekünk is életünket kell adni testvéreinkért.",
+                    "title": "SZENTLECKE Szent János apostol első leveléből",
+                    "text": "Szeretteim! <br>\nNe csodálkozzatok azon, hogy a világ gyűlöl titeket. Mi tudjuk, hogy a (lelki) halálból új életre keltünk, mert szeretjük testvéreinket. Akiben nincs szeretet, az a (lelki) halálban marad. Aki pedig gyűlöli testvérét, az gyilkos. Viszont tudjátok, hogy egyetlen gyilkosnak sem lehet része az örök boldogságban.<br>\nAbból ismerjük meg (Isten) szeretetét, hogy életét adta érettünk. Nekünk is életünket kell adnunk testvéreinkért. De megvan-e bennünk az Isten szeretete, ha azt látjuk, hogy valamelyik testvérünk szükséget szenved, és elzárjuk előle szívünket, pedig módunkban állna, hogy segítsünk rajta?<br>\nSzeretteim, ne csak szóval és beszéddel szeressünk, hanem tettel és igazsággal!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 115,10-11.12-13.16-17",
+                    "teaser": "Válasz: <b>Drága dolog az Úr színe előtt * szentjei dicső halála.</b> 15. vers.",
+                    "text": "Válasz: <b>Drága dolog az Úr színe előtt * szentjei dicső halála.</b> 15. vers.<br>\nElőénekes: Erős az én hitem, bár gyakran mondtam: * „Engem nagyon megaláztak.”<br>\nÉs keservemben így is szóltam: * „Hazug minden ember!”<br>\nHívek: Drága dolog az Úr színe előtt * szentjei dicső halála.<br> \nE: Az Úrnak mit adhatnék, * mindazért, amit nékem adott?<br>\nVeszem az üdvösség kelyhét, * és az Úr nevét hívom segítségül. <br>\nH: Drága dolog az Úr színe előtt * szentjei dicső halála.<br>\nE: Szolgád vagyok, Uram, és szolgálód gyermeke, * bilincseimet széjjeltörted.<br>\nBemutatom néked a dicséret áldozatát, * és az Úr nevét hívom segítségül.<br>\nH: Drága dolog az Úr színe előtt * szentjei dicső halála."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Aki gyűlöli életét ebben a világban * az megmenti azt az örök életre. Jn 12,25 – 8 G. tónus. ",
+                    "text": "Aki gyűlöli életét ebben a világban * az megmenti azt az örök életre. Jn 12,25 – 8 G. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 15,12-16",
+                    "teaser": "Jézus új parancsolata: szeressétek egymást, amint én szerettelek titeket! ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Jézus így tanított az utolsó vacsorán:<br>\n„Az az én parancsom, hogy szeressétek egymást, amint én szerettelek titeket! Nagyobb szeretete senkinek sincs annál, mint annak, aki életét adja barátaiért. Ti barátaim vagytok, ha megteszitek, amit parancsolok nektek.<br>\nNem mondalak titeket többé szolgának, mert a szolga nem tudja, mit tesz az ura. Barátaimnak mondalak benneteket, mert mindazt, amit hallottam Atyámtól, tudtul adtam nektek.<br>\nNem ti választottatok engem, hanem én választottalak titeket; és arra rendeltelek, hogy elmenjetek és gyümölcsöt hozzatok: maradandó gyümölcsöt. Bármit kértek az Atyától az én nevemben, megadja nektek.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

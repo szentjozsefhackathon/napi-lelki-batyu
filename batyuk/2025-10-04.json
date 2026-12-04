@@ -1,0 +1,103 @@
+{
+    "date": {
+        "ISO": "2025-10-04",
+        "dayOfYear": "277",
+        "dayofWeek": "6",
+        "dayofWeekText": "szombat"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-10-04",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "26",
+            "dayofWeek": 6,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": "A ferences templomokban: a rendalapító ünnepe; főünnep",
+            "level": "10",
+            "required": "1",
+            "name": "Assisi Szent Ferenc",
+            "readingsBreviarId": "4.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Assisi Szent Ferenc (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "szerzetes",
+                    "@Id": "9"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK266Szombat",
+            "readingsId": "10-04",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bár 4,5-12.27-29",
+                    "teaser": "Az Úr, aki hitetlenségünk miatt sebeket osztott nekünk, be is kötözi, csak térjünk vissza hozzá. ",
+                    "title": "OLVASMÁNY Báruk próféta könyvéből",
+                    "text": "Száműzetésben élő népének így üzen prófétája által az Úr: Bízzál, népem!<br>\nVálasztott nemzetem, emlékezzél rám! Nem azért lettetek pogány népek prédája, hogy végleg elvesszetek! De mert haragra ingereltétek Istent, ellenségeitek kezére adott titeket.<br>\nFelingereltétek Alkotótokat, az örök Istent azzal, hogy gonosz szellemeknek áldoztatok, és nem neki.<br>\nElfelejtettétek Istent, aki táplált titeket, és megszomorítottátok dajkátokat, Jeruzsálemet.<br>\nŐ látta Istennek rátok törő haragját, és kiáltott: <br>\n„Halljátok ti, Sion szomszédai! Isten nagy szomorúságot küldött rám: láttam népem számkivetését, fiaim és leányaim fogságát, amelyet rájuk hozott az Örökkévaló. Boldogan fölneveltem őket, de sírva és gyászba öltözötten néztem, amint messzire távoztak. Ne gúnyoljon engem senki, hogy özvegy lettem és egyedül hagytak; gyermekeim bűnei miatt lettem ugyanis elhagyatott, mert ők hagyták el az Úr parancsait!<br>\nDe bízzatok, fiaim, és kiáltsatok Istenhez!<br>\nAki elvitt, az vissza is hoz, mert megemlékezik rólatok. Amint egykor elmétek távol járt az Úrtól, most térjetek hozzá, és tízszer jobban keressétek őt újra! Mert, aki rátok hozta a csapásokat, megszabadulástokkal örökre megörvendeztet majd titeket.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 68,33-37",
+                    "teaser": "Válasz: <b>A szegények imáját * meghallgatta Isten.</b> 34a. vers.",
+                    "text": "Válasz: <b>A szegények imáját * meghallgatta Isten.</b> 34a. vers.<br>\nElőénekes: Az alázatosak látják ezt, és örülnek. * Keressétek Istent, és szívetek újra éled,<br>\nmert az Úr meghallgat minden szegényt, * és foglyait nem hagyja magukra.<br>\nHívek: A szegények imáját * meghallgatta Isten.<br>\nE: Dicsérje őt az ég, a föld és a tenger, * és bennük minden élőlény, <br>\nmert Isten megszabadítja Siont, * Júda városait újra felépíti.<br>\nSzolgáinak fiai örökségül kapják, * és ott laknak majd, kik nevét szeretik.<br>\nH: A szegények imáját * meghallgatta Isten."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Áldalak téged, Atyám, mennynek és földnek Istene, * mert feltártad a kicsinyeknek országod titkait. Vö. Mt 11,25 – 8 G. tónus.",
+                    "text": "Áldalak téged, Atyám, mennynek és földnek Istene, * mert feltártad a kicsinyeknek országod titkait. Vö. Mt 11,25 – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 10,17-24",
+                    "teaser": "Az apostoli munkajutalma: öröm a Szentlélekben. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "A hetvenkét tanítvány, akiket Jézus az evangélium hirdetésére küldött, nagy örömmel tért vissza. „Uram – mondták Jézusnak –, a te nevedre még a gonosz lelkek is engedelmeskedtek nekünk.” Ő így válaszolt: „Láttam a sátánt: mint a villám, úgy bukott le az égből. Hatalmat adtam nektek, hogy kígyókon és skorpiókon járjatok, hogy minden ellenséges erőn úrrá legyetek: Semmi sem fog ártani nektek.<br>\nMindazonáltal ne annak örüljetek, hogy a gonosz lelkek engedelmeskedtek nektek. Inkább annak örüljetek, hogy nevetek föl van írva a mennyben.”<br>\nAbban az órában Jézus felujjongott a Szentlélekben, és így imádkozott: „Magasztallak téged, Atyám, ég és föld Ura, mivel elrejtetted ezeket a bölcsek és az okosak elől, és feltártad az egyszerűeknek, így van ez, Atyám, mert így tetszett neked.<br>\nAz Atya mindent átadott nekem. Senki más nem ismeri a Fiút, csak az Atya, és az Atyát sem ismeri más, csak a Fiú, és az, akinek a Fiú ki akarja nyilatkoztatni.”<br>\nJézus azután tanítványaihoz fordult, és így szólt: „Boldog az a szem, amely látja, amit ti láttok. Mondom nektek: Sok próféta és király szerette volna látni, amit ti láttok, de nem látta; szerette volna hallani, amit ti hallotok, de nem hallotta.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Gal 6,14-18",
+                    "teaser": "Krisztus által keresztre szegeztetett nekem a világ, és én a világnak. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a galatákhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nNem akarok mással dicsekedni, mint a mi Urunk, Jézus Krisztus keresztjével. Általa keresztre szegezték nekem a világot, és engem is a világnak.<br>\nMert sem a körülmetéltség nem ér semmit, sem a körülmetéletlenség, hanem csak az új teremtmény. Béke és irgalom mindazoknak, akik ezt a szabályt követik, Isten (igaz) Izraelének!\nEzután senki ne okozzon kellemetlenséget nekem, mert Jézus jegyeit viselem testemen. A mi Urunk, Jézus Krisztus kegyelme legyen lelketekkel, testvérek! Ámen.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 15,1-2a és 5.7-8.11",
+                    "teaser": "Válasz: <b>Urunk, jóságos Atyánk, * szereteteddel tölts el minket!</b>",
+                    "text": "Válasz: <b>Urunk, jóságos Atyánk, * szereteteddel tölts el minket!</b><br>\nElőénekes: Istenem, oltalmazz engem, mert benned bízom! * Azt mondom Uramnak: „Istenem te vagy nékem.”<br>\nIsten az én osztályrészem és sorsom kelyhe: * örökségemet tőle várom.<br>\nHívek: Urunk, jóságos Atyánk, * szereteteddel tölts el minket!<br>\nE: Áldom az Urat, mert tanácsot adott nekem, * éjjel-nappal erre tanít szívem mélye.<br>\nMindenkor Istent tartom szemem előtt; * jobbomon ő áll, semmitől sem félek.<br>\nH: Urunk, jóságos Atyánk, * szereteteddel tölts el minket! <br>\nE: Megmutatod nekem az élet útját, * és a végtelen boldogságot, midőn szent orcád látom.<br>\nGyönyörűségre hívtál engem, * jobbod mellett szünet nélkül. <br>\nH: Urunk, jóságos Atyánk, * szereteteddel tölts el minket!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Áldalak téged, Atyám, mennynek és földnek Istene, * mert feltártad a kicsinyeknek országod titkait. Vö. Mt 11,25 – 8 G. tónus. ",
+                    "text": "Áldalak téged, Atyám, mennynek és földnek Istene, * mert feltártad a kicsinyeknek országod titkait. Vö. Mt 11,25 – 8 G. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 11,25-30",
+                    "teaser": "Országa titkait a mennyei Atya elrejtette a bölcsek és okosak elől, de feltárta a kicsinyeknek. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben Jézus megszólalt, és ezt mondta:<br>\nMagasztallak téged, Atyám, ég és föld Ura, mert elrejtetted mindezt a bölcsek és okosak elől, és kinyilatkoztattad a kicsinyeknek! Igen, Atyám, így tetszett ez neked! Az én Atyám mindent átadott nekem, és nem ismeri a Fiút senki más, csak az Atya, s az Atyát sem ismeri más, csak a Fiú, és akinek a Fiú ki akarja nyilatkoztatni.<br>\nJöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: én felüdítlek titeket! Vegyétek magatokra igámat, és tanuljatok tőlem, mert én szelíd vagyok és alázatos szívű – és nyugalmat talál lelketek. Mert az én igám édes, s az én terhem könnyű.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

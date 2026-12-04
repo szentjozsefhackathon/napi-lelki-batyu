@@ -1,0 +1,103 @@
+{
+    "date": {
+        "ISO": "2025-06-21",
+        "dayOfYear": "172",
+        "dayofWeek": "6",
+        "dayofWeekText": "szombat"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-06-21",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "11",
+            "dayofWeek": 6,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Gonzága Szent Alajos szerzetes",
+            "readingsBreviarId": "21.6.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Gonzága Szent Alajos szerzetes (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "szerzetes",
+                    "@Id": "9"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK116Szombat",
+            "readingsId": "06-21",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "2Kor 12,1-10",
+                    "teaser": "Az apostol örömest dicsekszik gyengeségeivel.",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt második leveléből",
+                    "text": "Testvéreim!<br>\nHa dicsekedni kell, bár az semmit sem ér, rátérek a látomásokra és az Úr kinyilatkoztatásaira.<br>\nTudok egy Krisztusban élő emberről, aki tizennégy évvel ezelőtt – testben-e, nem tudom, testen kívül-e, nem tudom, Isten a tudója – elragadtatott a harmadik égig. És tudom, hogy ez az ember – testben-e vagy testen kívül, nem tudom, Isten a tudója – elragadtatott a Paradicsomba, és titokzatos szavakat hallott, amelyeket az embernek nem szabad elmondania.<br>\nAz ilyesmivel dicsekszem, de magammal nem dicsekszem, hacsak gyöngeségeimmel nem. Pedig ha dicsekedni akarnék, nem volnék oktalan, hiszen igazat mondanék. Ám ettől óvakodom, hogy valaki többre ne becsüljön annál, mint amit rajtam lát, vagy tőlem hall.<br>\nHogy azonban a rendkívüli kinyilatkoztatások önhitté ne tegyenek, tövist kaptam testembe, a sátán angyalát, hogy szüntelenül zaklasson, és el ne bízzam magamat. Háromszor kértem az Urat, hogy szűnjék meg (a zaklatás), de azt felelte: „Elég neked az én kegyelmem, mert az erő a te gyöngeségedben lesz teljessé.”<br>\nÖrömest dicsekszem tehát gyengeségeimmel, hogy Krisztus ereje lakozzék bennem. Azért telik kedvem a Krisztusért való gyöngeségben, gyalázatban, nélkülözésben, üldöztetésben és szorongattatásban, mert amikor gyönge vagyok, akkor vagyok erős.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 33,8-9.10-11.12-13",
+                    "teaser": "Válasz: <b>Ízleljétek és lássátok, * milyen édes az Úr!</b> (9a. vers. - 4. g tónus)",
+                    "text": "Válasz: <b>Ízleljétek és lássátok, * milyen édes az Úr!</b> (9a. vers. - 4. g tónus)<br>\nElőénekes: Az Úr angyala minden istenfélőt körülsáncol, * és megszabadítja őt.<br>\nÍzleljétek és lássátok, milyen édes az Úr, * boldog az az ember, aki őbenne bízik.<br>\nHívek: Ízleljétek és lássátok, * milyen édes az Úr!<br>\nE: Féljétek az Urat, ti, szentjei, * mert semmit sem nélkülöznek az istenfélők.<br>\nA gazdagok nyomorognak és éheznek, * de akik az Urat keresik nem szűkölködnek.<br>\nH: Ízleljétek és lássátok, * milyen édes az Úr!<br>\nE: Jertek, fiaim, és hallgassatok engem, * az Úr félelmére tanítlak titeket.<br>\nKi az az ember, aki élni vágyik, * és szeretne jó napokat látni?<br>\nH: Ízleljétek és lássátok, * milyen édes az Úr!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus Krisztus vállalta a szegénységet, ámbár gazdag volt, * hogy gazdaggá tegyen titeket szegénysége által. 2Kor 8,9 – 2. tónus. ",
+                    "text": "Jézus Krisztus vállalta a szegénységet, ámbár gazdag volt, * hogy gazdaggá tegyen titeket szegénysége által. 2Kor 8,9 – 2. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 6,24-34",
+                    "teaser": "Bízzunk a mennyei Atya gondviselő jóságában! ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Jézus a hegyi beszédben ezt mondta tanítványainak:<br>\nSenki sem szolgálhat két úrnak: Vagy gyűlöli az egyiket, a másikat pedig szereti, vagy ragaszkodik az egyikhez, a másikat pedig megveti. Nem szolgálhattok az Istennek is, a mammonnak is.<br>\nEzért azt mondom nektek: Ne aggódjatok az életetek miatt, hogy mit esztek vagy mit isztok, sem testetek miatt, hogy mibe öltöztök. Nem több az élet az ételnél, és a test a ruhánál? Nézzétek az ég madarait! Nem vetnek, nem is aratnak, és magtárakba sem gyűjtenek, hanem a ti mennyei Atyátok táplálja őket. Nem értek ti sokkal többet azoknál? Ti aggodalmaskodók, melyiktek tudja életét egyetlen lépésnyivel is megtoldani?<br>\nÉs a ruházat miatt miért aggodalmaskodtok? Figyeljétek a mezők liliomait, hogyan nőnek, pedig nem fáradoznak és nem is szőnek. Mondom nektek: Salamon még dicsősége teljében sem öltözött úgy, mint egy ezek közül! Ha a mezei virágot, amely ma virul és holnap a kemencébe kerül, így öltözteti az Isten, akkor titeket nem sokkal inkább, kicsinyhitűek?<br>\nNe aggodalmaskodjatok hát, hogy „Mit együnk?” vagy: „Mit igyunk?” vagy: „Mibe öltözzünk?”! Ezeket a pogányok keresik. Mert a ti mennyei Atyátok jól tudja, hogy minderre szükségetek van. Ti elsősorban az Isten országát és annak igazságát keressétek, és ezeket mind megkapjátok hozzá. Ne aggódjatok hát a holnap miatt! A holnap majd gondoskodik magáról! Elég a mának a maga baja.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Jn 5,1-5",
+                    "teaser": "Aki hiszi, hogy Jézus az Isten Fia, legyőzi a világot. ",
+                    "title": "SZENTLECKE Szent János apostol első leveléből\t",
+                    "text": "Testvéreim! <br>\nMindenki, aki hiszi, hogy Jézus a Krisztus, az az Isten szülötte; aki pedig a szülőt szereti, szereti a szülöttét is. Abból tudjuk meg, hogy szeretjük Isten gyermekeit, ha szeretjük az Istent, és eleget teszünk parancsainak. Mert az az Isten iránti szeretet, hogy megtartjuk parancsait. Az ő parancsai nem nehezek.<br>\nMert mindenki, aki az Istentől született, legyőzi a világot. És ez a győzelem – győzelem a világ fölött! – a mi hitünk. Ki győzi le a világot, ha nem az, aki hiszi, hogy Jézus az Isten Fia?",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 15,1-2a és 5.7-8.11",
+                    "teaser": "Válasz: <b>Istenem, te vagy nékem * az én örökségem!</b> Vö. 5a. vers.",
+                    "text": "Válasz: <b>Istenem, te vagy nékem * az én örökségem!</b> Vö. 5a. vers.<br>\nElőénekes: Istenem, oltalmazz engem, mert benned bízom! * Azt mondom Uramnak: „Istenem te vagy nékem.”<br>\nIsten az én osztályrészem és sorsom kelyhe: * örökségemet tőle várom.<br>\nHívek: Istenem, te vagy nékem * az én örökségem!<br>\nE: Áldom az Urat, mert tanácsot adott nekem, * éjjel-nappal erre tanít szívem mélye.<br>\nMindenkor Istent tartom szemem előtt; * jobbomon ő áll, semmitől sem félek.<br>\nH: Istenem, te vagy nékem * az én örökségem!<br>\nE: Megmutatod nekem az élet útját, * és a végtelen boldogságot, midőn szent orcád látom.<br>\nGyönyörűségre hívtál engem, * jobbod mellett szünet nélkül. <br>\nH: Istenem, te vagy nékem * az én örökségem!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Új parancsot adok nektek: * Szeressétek egymást, ahogy én szeretlek titeket. Jn 13,34 – 8 G. tónus. ",
+                    "text": "Jézus mondja: † Új parancsot adok nektek: * Szeressétek egymást, ahogy én szeretlek titeket. Jn 13,34 – 8 G. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 22,34-40",
+                    "teaser": "Szeresd Uradat Istenedet, és szeresd felebarátodat, mint saját magadat. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben amikor a farizeusok meghallották, hogy Jézus hogyan hallgattatta el a szadduceusokat, köréje gyűltek és egyikük, egy törvénytudó alattomos szándékkal a következő kérdést tette fel neki: „Mester, melyik a legfőbb parancs a törvényben?” Jézus így válaszolt: „Szeresd az Urat, a te Istenedet teljes szíveddel, teljes lelkeddel és egész értelmeddel. Ez az első és legfőbb parancsolat. A második hasonló ehhez: Szeresd felebarátodat, mint saját magadat. E két parancson nyugszik az egész törvény és a próféták.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

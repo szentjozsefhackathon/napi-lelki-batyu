@@ -1,0 +1,104 @@
+{
+    "date": {
+        "ISO": "2026-11-28",
+        "dayOfYear": "332",
+        "dayofWeek": "6",
+        "dayofWeekText": "szombat"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-11-28",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "34",
+            "dayofWeek": 6,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "13",
+            "required": "1",
+            "name": "évközi idő 34. hét, szombat",
+            "readingsBreviarId": "34C6",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "köznap",
+            "title": "évközi idő 34. hét, szombat",
+            "colorId": "3",
+            "colorText": "zöld",
+            "comunia": null,
+            "celebrationKey": 0,
+            "readingsId": "EVK346Szombat",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2026-11-28",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "34",
+            "dayofWeek": 6,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": "A Szeged-Csanádi Egyházmegyében",
+            "level": "11",
+            "required": "1",
+            "name": "Marchiai Szent Jakab áldozópap",
+            "readingsBreviarId": "28.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Marchiai Szent Jakab áldozópap (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – papok",
+                    "@Id": "1"
+                }
+            ],
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK346Szombat",
+            "readingsId": "11-28",
+            "parts": [],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2026-11-28",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "34",
+            "dayofWeek": 6,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Szűz Mária szombati emléknapja",
+            "readingsBreviarId": "34C6",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Szűz Mária szombati emléknapja (tetszés szerinti emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": null,
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK346Szombat",
+            "readingsId": "EVK346Szombat",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "teaser": "Olvasmányok a Boldogságos Szűz Mária közös olvasmányaiból",
+                    "text": "A Boldogságos Szűz Mária közös olvasmányai megtalálhatóak a <i>Szentek miseolvasmányai</i> kötetből 569-592",
+                    "ending": "Ez az Isten igéje"
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

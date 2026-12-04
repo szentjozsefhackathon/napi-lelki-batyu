@@ -1,0 +1,66 @@
+{
+    "date": {
+        "ISO": "2027-05-08",
+        "dayOfYear": "128",
+        "dayofWeek": "6",
+        "dayofWeekText": "szombat"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-05-08",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "6",
+            "dayofWeek": 6,
+            "weekOfPsalter": "2",
+            "season": "10",
+            "seasonText": "húsvéti idő",
+            "typeLocal": null,
+            "level": "13",
+            "required": "1",
+            "name": "húsvéti idő 6. hét, szombat",
+            "readingsBreviarId": "6V6",
+            "volumeOfBreviary": "II",
+            "celebrationType": "köznap",
+            "title": "húsvéti idő 6. hét, szombat (köznap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": null,
+            "celebrationKey": 0,
+            "readingsId": "HUS066Szombat",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "ApCsel 18,23-28",
+                    "teaser": "A zsidó származású Apolló ékesszólóan hirdeti a Szentírás nyomán, hogy Jézus a Megváltó. ",
+                    "title": "SZENTLECKE az Apostolok Cselekedeteiből",
+                    "text": "Pál apostol egy ideig a szíriai Antióchiában tartózkodott, majd sorra bejárta a galaták földjét és Frígiát, lelket öntve valamennyi tanítványba.<br>\nEközben egy Apolló nevű alexandriai származású zsidó érkezett Efezusba. Ékesszóló és az írásokban igen jártas ember volt. Már kapott valami oktatást az Úr tanításáról. Buzgón és helyesen beszélt és tanított Jézusról, de még csak a János által hirdetett bűnbánati keresztségről tudott. Bátor bizalommal kezdett beszélni a zsinagógában.<br>\nAmikor ezt Priszcilla és Akvilász meghallották, magukhoz hívták, és még behatóbban elmagyarázták neki Isten igéjét. Mivel Ahájába akart menni, a testvérek buzdították, és írtak a tanítványoknak, hogy fogadják őt szívesen.<br>\nOdaérkezve nagy segítségére volt a híveknek. A nyilvánosság előtt eredményesen cáfolta a zsidókat: a Szentírásból bizonyította ugyanis, hogy Jézus a Messiás.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 46,2-3.8-9.10",
+                    "teaser": "Válasz: <b>Az egész világnak * az Úr a királya és Istene.</b> (8a. vers. - 5. tónus)",
+                    "text": "Válasz: <b>Az egész világnak * az Úr a királya és Istene.</b> (8a. vers. - 5. tónus)<br>\nVagy: <b>Alleluja.</b> 5. szám.<br>\nElőénekes: Tapsoljatok, nemzetek, mindnyájan, * ujjongjatok Istennek dicsérő szóval,<br>\nmert félelmetes az Úr, a fölséges Isten; * nagy király az egész földön.<br>\nHívek: Az egész világnak * az Úr a királya és Istene.<br>\nVagy: Alleluja.<br>\nE: Mivel Isten az egész föld királya, * bölcsességgel neki éneket zengjetek.<br>\nIsten országol a nemzetek fölött, * szent trónusán ül az Isten.<br>\nH: Az egész világnak * az Úr a királya és Istene.<br>\nVagy: Alleluja.<br>\nE: A népek fejedelmei egybegyűlnek * Ábrahám Istenének népével, <br>\nmert Istené a földön minden hatalom, * fölségesebb senki sincs nála.<br>\nH: Az egész világnak * az Úr a királya és Istene.<br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Az Atyától jöttem a világba: † de most itt hagyom a világot, * és visszatérek az Atyához. Jn 16,28 – 8 G. tónus.",
+                    "text": "Az Atyától jöttem a világba: † de most itt hagyom a világot, * és visszatérek az Atyához. Jn 16,28 – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 16,23b-28",
+                    "teaser": "A Jézusban hívőket az Atya is szereti. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből",
+                    "text": "Búcsúbeszédében Jézus így szólt tanítványaihoz:<br>\nBizony, bizony, mondom nektek: Bármit kértek majd az én nevemben az Atyától, megadja nektek. Mindeddig semmit sem kértetek az én nevemben. Kérjetek, és kaptok, hogy örömötök teljes legyen!<br>\nEzeket hasonlatokban mondtam nektek. Eljön az óra, amikor már nem hasonlatokban szólok, hanem nyíltan beszélek az Atyáról.<br>\nAzon a napon majd az én nevemben kértek, és nem mondom azt nektek, hogy én kérem értetek az Atyát. Hiszen az Atya szeret titeket, mivel ti is szerettetek engem, és hittétek, hogy az Istentől jöttem.<br>\nEljöttem az Atyától és a világba jöttem. Most elhagyom a világot, és visszatérek az Atyához.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

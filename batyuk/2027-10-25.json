@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2027-10-25",
+        "dayOfYear": "298",
+        "dayofWeek": "1",
+        "dayofWeekText": "hétfő"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-10-25",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "30",
+            "dayofWeek": 1,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": "A Pécsi Egyházmegyében: az egyházmegye társvédőszentje; főünnep.\nA szlovákiai egyházmegyékben: tetszés szerinti emléknap",
+            "level": "10",
+            "required": "1",
+            "name": "Szent Mór püspök",
+            "readingsBreviarId": "25.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Szent Mór püspök (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – püspökök",
+                    "@Id": "2"
+                },
+                {
+                    "#text": "szerzetes",
+                    "@Id": "9"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK301Hetfo",
+            "readingsId": "10-25",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 8,12-17",
+                    "teaser": "A mennyei Atya a bennünk lakó Szentlélek által fiaivá fogadott, és országának örököseivé tett minket. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nNem tartozunk a testnek azzal, hogy test szerint éljünk. Mert ha test szerint éltek, biztosan meghaltok, de ha a lélekkel elfojtjátok a test szerinti tetteket, élni fogtok.<br>\nAkiket Isten Lelke vezérel, azok Isten fiai. Nem a szolgaság lelkét kaptátok ugyanis, hogy ismét félelemben éljetek, hanem a fogadott fiúság Lelkét nyertétek el. Általa szólítjuk őt így: „Abba, Atya!”<br>\nA (Szent)lélek maga tesz tanúságot lelkünkben, hogy Isten gyermekei vagyunk. Ha pedig gyermekei, akkor örökösei is: Istennek örökösei, Krisztusnak pedig társörökösei. Előbb azonban szenvednünk kell vele együtt, hogy vele együtt meg is dicsőüljünk.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 67,2 és 4.6-7ab.20-21",
+                    "teaser": "Válasz: <b>A mi Urunk, Istenünk * üdvösséget adó Isten.</b> 21a. vers.",
+                    "text": "Válasz: <b>A mi Urunk, Istenünk * üdvösséget adó Isten.</b> 21a. vers.<br>\nElőénekes: Fölkel az Isten és szétszóródnak ellenségei, * színe elől gyűlölői szertefutnak.<br>\nÖrvendjenek az igazak és ujjongjanak Isten színe előtt, * és örömükben ujjongjanak.<br>\nHívek: A mi Urunk, Istenünk * üdvösséget adó Isten.<br>\nE: Árváknak atyja és özvegyek gyámola * Isten az ő Szentséges templomában.<br>\nIsten a hontalannak otthont készít, * a rabnak visszaadja szabadságát.<br>\nH: A mi Urunk, Istenünk * üdvösséget adó Isten.<br>\nE: Áldott legyen az Úr mindennap, * üdvösségünk Istene, ő visel ránk gondot.<br>\nIstenünk ő, szabadító Istenünk, * az Úr, a mi Urunk, kivezet minket a halálból.<br>\nH: A mi Urunk, Istenünk * üdvösséget adó Isten."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Uram, a te szavad igazság, * tégy szentté minket igazságod által! Vö. Jn 17,17b és a – 4 g. tónus.",
+                    "text": "Uram, a te szavad igazság, * tégy szentté minket igazságod által! Vö. Jn 17,17b és a – 4 g. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 13,10-17",
+                    "teaser": "Jót mindennap tehetünk: Jézus szombaton is meggyógyítja a beteg asszonyt. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből ",
+                    "text": "Jézus szombatonként a zsinagógában tanított. Volt ott egy asszony, akit a betegség lelke már tizennyolc éve hatalmában tartott. Annyira meggörnyedt, hogy egyáltalán nem tudott felegyenesedni.<br>\nAmikor Jézus meglátta, magához hívta, és így szólt hozzá: „Asszony, megszabadultál betegségedtől.” Közben rátette a kezét. Az rögtön felegyenesedett, és dicsőítette az Istent.<br>\nA zsinagóga elöljárója méltatlankodott azért, hogy Jézus szombaton gyógyított, és a sokasághoz fordult: „Hat napotok van a munkára. Akkor jöjjetek gyógyulást keresni, ne szombaton!”<br>\nJézus feléje fordult, és megfelelt neki: „Képmutatók! Van-e köztetek egy is, aki nem oldja el a jászoltól ökrét vagy szamarát szombati napon, hogy megitassa? Ábrahámnak ezt a lányát pedig a sátán tartotta megkötözve immár tizennyolc éve. Nem kellett-e őt feloldani kötelékétől akár szombaton is?”<br>\nEllenfelei e szavakra szégyenükben elpirultak. A nép pedig örvendezett, hogy Jézus ilyen csodát művelt.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 12,3-13",
+                    "teaser": "A nektek juttatott kegyelem szerint segítsetek a szenteken. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nA nekem juttatott kegyelemmel azt mondom mindnyájatoknak: Senki ne becsülje magát a kelleténél többre, hanem józanul gondolkodjatok, mindenki az Istentől nekijuttatott hit mértéke szerint.<br>\nMi egy testet alkotunk Krisztusban, egyenként viszont egymásnak tagjai vagyunk. Az Istentől kapott kegyelemnek megfelelően azonban különböző kegyelmi ajándékaink vannak. Aki a prófétálást kapta feladatul, prófétáljon a hit szabálya szerint! Aki tisztséget kapott, gyakorolja tisztségét! Aki tanításra nyert megbízatást, tanítson! Aki a buzdítás ajándékát kapta, buzdítson! Aki jótékonykodik, tegye egyszerűségben! Aki elöljáró, legyen gondos! Aki irgalmasságot gyakorol, tegye derűsen!<br>\nSzeressetek tettetés nélkül. Irtózzatok a rossztól, ragaszkodjatok a jóhoz. A testvéri szeretetben legyetek gyöngédek egymáshoz, a tiszteletadásban előzzétek meg egymást. A buzgóságban ne lankadjatok! Legyetek tüzes lelkületűek: az Úrnak szolgáltok. A reményben legyetek derűsek, a nyomorúságban béketűrők, az imádságban állhatatosak.<br>\nSegítsetek a szenteken, ha szükségben vannak, gyakoroljátok a vendégszeretetet.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 95,1-2a.2b-3.7-8a.10",
+                    "teaser": "Válasz: <b>Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.</b> Vö. 3. vers.",
+                    "text": "Válasz: <b>Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.</b> Vö. 3. vers.<br>\nElőénekes: Énekeljetek az Úrnak új éneket, * minden föld az Úrnak énekeljen.<br>\nÉnekeljetek az Úrnak, áldjátok nevét, * napról napra hirdessétek üdvösségét.<br>\nHívek: Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.<br>\nE: Hirdessétek dicsőségét a nemzetek között, * és csodatetteit minden népnek.<br>\nH: Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.<br>\nE: Népek családjai, adjatok az Úrnak, † adjatok dicsőséget és tiszteletet az Úrnak, * ismerjétek el az Úr nevének dicsőségét.<br>\nH: Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.<br>\nE: Mondjátok a nemzeteknek: * „Az Úr uralkodik!”<br>\nŐ tette a földet szilárddá, és az meg nem inog, * ő ítélkezik a népek fölött igazságban.<br>\nH: Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Jöjjetek, kövessetek engem, * én emberek halászává teszlek benneteket! Mk 1,17 – 5. tónus. ",
+                    "text": "Jézus mondja: † Jöjjetek, kövessetek engem, * én emberek halászává teszlek benneteket! Mk 1,17 – 5. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 9,35–10,1",
+                    "teaser": "Az aratnivaló sok, de a munkás kevés. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Nyilvános működése idején Jézus bejárt minden várost és falut. Tanított a zsinagógákban, hirdette országának örömhírét, meggyógyított minden betegséget és minden bajt. Ahogy végignézett az embereken, megesett a szíve rajtuk, mert olyanok voltak, mint a pásztor nélküli juhok: elcsigázottak és kimerültek.<br>\nAkkor így szólt tanítványaihoz: „Az aratnivaló sok, de a munkás kevés. Kérjétek az aratás Urát, küldjön munkásokat aratásába!”<br>\nMajd odahívta magához tizenkét tanítványát, és megadta nekik a hatalmat, hogy kiűzzék a tisztátalan szellemeket, és meggyógyítsanak minden bajt és minden betegséget.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": "(Hitvallás az egyházmegyében van, azon kívül nincs)"
+        }
+    ]
+}

@@ -1,0 +1,103 @@
+{
+    "date": {
+        "ISO": "2025-10-23",
+        "dayOfYear": "296",
+        "dayofWeek": "4",
+        "dayofWeekText": "csütörtök"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-10-23",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "29",
+            "dayofWeek": 4,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": "Katonai Ordinariátus: Az Ordinariátus védőszentje; főünnep",
+            "level": "10",
+            "required": "1",
+            "name": "Kapisztrán Szent János áldozópap",
+            "readingsBreviarId": "23.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Kapisztrán Szent János áldozópap (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – papok",
+                    "@Id": "1"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK294Csutortok",
+            "readingsId": "10-23",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 6,19-23",
+                    "teaser": "A keresztény szabadság: Isten szolgálata. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nMost olyan egyszerűen akarok hozzátok szólni, hogy mindnyájan könnyen megértsétek. Ahogy egykor a tisztátalanság és gonoszság szolgálatában a bűnre adtátok magatokat, úgy adjátok most magatokat az igazság szolgálatában az életszentségre!<br>\nAmíg ugyanis a bűn szolgái voltatok, Krisztus igazsága szinte semmit sem jelentett számotokra. De mi hasznotok volt abból, ami miatt most szégyenkeztek? Hiszen annak következménye a halál. Most azonban felszabadultatok a bűn hatalmából, és Isten szolgái lettetek. Gyümölcsötök a megszentelődés, célotok az örök élet. A bűn következménye a halál, Isten kegyelmi ajándéka viszont az örök élet Jézus Krisztusban, a mi Urunkban.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 1,1-2.3.4.6",
+                    "teaser": "Válasz: <b>Boldog az az ember, * aki az Úrban bízik.</b> Zsolt 39,5a.",
+                    "text": "Válasz: <b>Boldog az az ember, * aki az Úrban bízik.</b> Zsolt 39,5a.<br>\nElőénekes: Boldog ember, aki nem követi a gonoszok tanácsát, † nem lép a bűnösök útjára, * a gúnyolódok körében nem foglal helyet,<br>\nhanem az Úr törvényében leli örömét, * az ő parancsairól elmélkedik éjjel és nappal.<br>\nHívek: Boldog az az ember, * aki az Úrban bízik.<br>\nE: Olyan, mint a fa, melyet folyóvíz mellé ültettek, * mely idejében gyümölcsöt érlel.<br>\nNem fonnyad el a lombja, * siker koronázza minden tettét.<br>\nH: Boldog az az ember, * aki az Úrban bízik.<br>\nE: Nem így járnak a gonoszok, nem így, * hanem mint a polyva, melyet szétszór a szél.<br>\nMert az Úr őrzi az igazak útját, * a gonoszok útja pusztulás.<br>\nH: Boldog az az ember, * aki az Úrban bízik."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Mindent elvetettem, sőt szemétnek tekintek, * csakhogy Krisztust elnyerjem, és őhozzá tartozzam. Fil 3,8-9 – 6. tónus.",
+                    "text": "Mindent elvetettem, sőt szemétnek tekintek, * csakhogy Krisztust elnyerjem, és őhozzá tartozzam. Fil 3,8-9 – 6. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 12,49-53",
+                    "teaser": "Krisztus evangéliumának sokan ellene mondanak.<br>Innen támad a sok szakadás és békétlenség a világon. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben Jézus így szólt tanítványaihoz:<br>\n„Azért jöttem, hogy tüzet gyújtsak a földön. Mi mást akarnék, mint hogy lángra lobbanjon. Keresztséggel kell megkereszteltetnem. Mennyire várom, hogy ez beteljesedjék!<br>\nAzt gondoljátok, azért jöttem, hogy békét hozzak a földre? Mondom nektek, nem azt, hanem szakadást. Ezentúl, ha öten lesznek egy házban, megoszlanak egymás között: három kettő ellen, és kettő három ellen. Szembekerül apa a fiával és fiú az apjával, anya a lányával és lány az anyjával, anyós a menyével és meny az anyósával.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "2Kor 5,14-20",
+                    "teaser": "Isten ránk bízta a kiengesztelődés szolgálatát. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt második leveléből\t",
+                    "text": "Testvéreim! <br>\nKrisztus szeretete sürget minket, hiszen arra a meggyőződésre jutottunk, hogy ha egy meghalt mindenkiért, akkor mindenki meghalt. És ő azért halt meg mindenkiért, hogy akik élnek, ne maguknak éljenek, hanem annak, aki értük meghalt és feltámadt.<br>\nEzután tehát nem ismerünk senkit emberi szempontból. Ha Krisztust azelőtt emberi módon ismertük is, most már nem úgy ismerjük. Mindenki, aki Krisztusban van, új teremtmény. A régi megszűnt, valami új valósult meg. De ezt Isten viszi végbe, akit Krisztus kiengesztelt irántunk, és aki megbízott minket a kiengesztelődés szolgálatával. Isten ugyanis Krisztusban kiengesztelődött a világgal. Nem tartja számon vétkeinket. Sőt, ránk bízta a kiengesztelődés tanítását. Tehát Krisztus követségében járunk: Isten maga int benneteket általunk. Krisztus nevében kérünk: engesztelődjetek ki Istennel!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 15,1-2a és 5.7-8.11",
+                    "teaser": "Válasz: <b>Istenem, te vagy nékem * az én örökségem!</b> Vö. 5a. vers.",
+                    "text": "Válasz: <b>Istenem, te vagy nékem * az én örökségem!</b> Vö. 5a. vers.<br>\nElőénekes: Istenem, oltalmazz engem, mert benned bízom! * Azt mondom Uramnak: „Istenem te vagy nékem.”<br>\nIsten az én osztályrészem és sorsom kelyhe: * örökségemet tőle várom.<br>\nHívek: Istenem, te vagy nékem * az én örökségem!<br>\nE: Áldom az Urat, mert tanácsot adott nekem, * éjjel-nappal erre tanít szívem mélye.<br>\nMindenkor Istent tartom szemem előtt; * jobbomon ő áll, semmitől sem félek.<br>\nH: Istenem, te vagy nékem * az én örökségem!<br>\nE: Megmutatod nekem az élet útját, * és a végtelen boldogságot, midőn szent orcád látom.<br>\nGyönyörűségre hívtál engem, * jobbod mellett szünet nélkül.<br>\nH: Istenem, te vagy nékem * az én örökségem!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Én a világ világossága vagyok –, mondja a mi Urunk. * Aki engem követ, övé lesz az élet világossága. Jn 8,12 – 4 g. tónus. ",
+                    "text": "Én a világ világossága vagyok –, mondja a mi Urunk. * Aki engem követ, övé lesz az élet világossága. Jn 8,12 – 4 g. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 9,57-62",
+                    "teaser": "Követlek téged, bárhová mégy.",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Amikor már közel voltak Jézus szenvedésének és megdicsőülésének napjai, útközben valaki így szólt hozzá: „Követlek, bárhová mégy.” Jézus így válaszolt: „A rókának van odúja, az ég madarainak fészke, de az Emberfiának nincs hová fejét lehajtania.”<br>\nEgy másikat Jézus szólított fel: „Kövess engem!” Az így válaszolt: „Uram, engedd meg, hogy előbb elmenjek és eltemessem apámat.” „Hagyd a holtakra, hadd temessék el halottaikat – mondta neki –, te pedig menj, és hirdesd az Isten országát.”<br>\nEgy harmadik ezt mondta neki: „Uram, követlek téged, de engedd meg, hogy előbb elbúcsúzzam a családomtól” Jézus így válaszolt: „Aki kezét az eke szarvára tette, és mégis hátratekint, nem alkalmas az Isten országára.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": "(Hitvallás az egyházmegyében van, azon kívül nincs)"
+        }
+    ]
+}

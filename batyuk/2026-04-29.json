@@ -1,0 +1,75 @@
+{
+    "date": {
+        "ISO": "2026-04-29",
+        "dayOfYear": "119",
+        "dayofWeek": "3",
+        "dayofWeekText": "szerda"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-04-29",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "4",
+            "dayofWeek": 3,
+            "weekOfPsalter": "4",
+            "season": "10",
+            "seasonText": "húsvéti idő",
+            "typeLocal": null,
+            "level": "7",
+            "required": "1",
+            "name": "Sienai Szent Katalin szűz és egyháztanító, Európa társvédőszentje",
+            "readingsBreviarId": "29.4.",
+            "volumeOfBreviary": "II",
+            "celebrationType": "ünnep",
+            "title": "Sienai Szent Katalin szűz és egyháztanító, Európa társvédőszentje (ünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "szüzek",
+                    "@Id": "11"
+                },
+                {
+                    "#text": "egyháztanítók nő",
+                    "@Id": "27"
+                }
+            ],
+            "celebrationKey": 0,
+            "readingsId": "04-29",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Jn 1,5–2,2",
+                    "teaser": "Jézus Krisztusnak vére megtisztít minket minden bűntől. ",
+                    "title": "SZENTLECKE Szent János apostol első leveléből",
+                    "text": "Szeretteim! <br>\nAz üzenet, amelyet Jézus Krisztustól hallottunk és nektek hirdetünk, ez: Az Isten világosság és nincs benne semmi sötétség. Ha azt állítjuk, hogy közösségben vagyunk vele és sötétségben élünk, akkor hazudunk, és nem cselekszünk az igazság szerint. De ha világosságban járunk, mint ahogy ő is világosságban van, akkor közösségben vagyunk egymással, és Fiának, Jézusnak vére megtisztít minket minden bűntől.<br>\nHa azt állítjuk, hogy nincs bűnünk, saját magunkat vezetjük félre, és nincs meg bennünk az igazság. Ha megvalljuk bűneinket, akkor mivel jó és igazságos, megbocsátja bűneinket, és minden gonoszságtól megtisztít minket. Ha azt állítjuk, hogy nem vétkeztünk, hazugnak tüntetjük fel, és tanítása nincs bennünk.<br>\nGyermekeim! Ezeket azért írom, hogy ne kövessetek el bűnt. De ha valaki bűnbe esett, van szószólónk az Atyánál: Jézus Krisztus, az Igaz. Ő az engesztelő áldozat bűneinkért, nemcsak a mieinkért, hanem az egész világ bűneiért is.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 102,1-2.3-4.8-9.13-14.17-18a",
+                    "teaser": "Válasz: <b>Áldjad, én lelkem, * Urunkat, Istenünket!</b> (Vö. 1a. vers. - 11. tónus)",
+                    "text": "Válasz: <b>Áldjad, én lelkem, * Urunkat, Istenünket!</b> (Vö. 1a. vers. - 11. tónus)<br>\nElőénekes: Áldjad, lelkem, az Urat, * egész bensőm az ő szent nevét áldja.<br>\nÁldjad, lelkem, az Urat, * és ne feledd, hogy hozzád milyen jó volt.<br>\nHívek: Áldjad, én lelkem, * Urunkat, Istenünket!<br>\nE: Megbocsátja minden vétked, * meggyógyítja minden gyengeséged.<br>\nA pusztulástól megmenti életed, * kegyelmében és irgalmában meg is koronázza.<br>\nH: Áldjad, én lelkem, * Urunkat, Istenünket!<br>\nE: Irgalmas és kegyes a mi Istenünk, * nagy irgalmú és hosszan tűrő.<br>\nNem pöröl velünk szüntelen, * és haragja nem tart mindörökké. <br>\nH: Áldjad, én lelkem, * Urunkat, Istenünket!<br>\nE: Ahogyan az atya megkönyörül fiain, * úgy könyörül meg az Úr az istenfélőn.<br>\nŐ jól tudja, hogy miből formált, * nem felejti, hogy porból lettünk.<br>\nH: Áldjad, én lelkem, * Urunkat, Istenünket!<br>\nE: Örökkévaló az Úr irgalma mindazokon, kik őt félik, * és a fiak fiaival az ő igazsága,<br>\nazokkal, akik szövetségét híven őrzik, * és hűségesen teljesítik parancsait.<br>\nH: Áldjad, én lelkem, * Urunkat, Istenünket!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Áldalak téged, Atyám, mennynek és földnek Istene, * mert feltártad a kicsinyeknek országod titkait. Vö. Mt 11, 25 – 8 G. tónus.",
+                    "text": "Áldalak téged, Atyám, mennynek és földnek Istene, * mert feltártad a kicsinyeknek országod titkait. Vö. Mt 11, 25 – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 11,25-30",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben Jézus megszólalt, és ezt mondta:\nMagasztallak téged, Atyám, ég és föld Ura, mert elrejtetted mindezt a bölcsek és okosak elől, és kinyilatkoztattad a kicsinyeknek! Igen, Atyám, így tetszett ez neked! Az én Atyám mindent átadott nekem, és nem ismeri a Fiút senki más, csak az Atya, s az Atyát sem ismeri más, csak a Fiú, és akinek a Fiú ki akarja nyilatkoztatni.<br>\nJöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: én felüdítlek titeket! Vegyétek magatokra igámat, és tanuljatok tőlem, mert én szelíd vagyok és alázatos szívű – és nyugalmat talál lelketek. Mert az én igám édes, s az én terhem könnyű.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": ""
+        }
+    ]
+}

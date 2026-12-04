@@ -1,0 +1,103 @@
+{
+    "date": {
+        "ISO": "2025-12-03",
+        "dayOfYear": "337",
+        "dayofWeek": "3",
+        "dayofWeekText": "szerda"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-12-03",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "1",
+            "dayofWeek": 3,
+            "weekOfPsalter": "1",
+            "season": "0",
+            "seasonText": "adventi idő",
+            "typeLocal": "Besztercebánya: az egyházmegye védőszentje; főünnep",
+            "level": "10",
+            "required": "1",
+            "name": "Xavéri Szent Ferenc áldozópap",
+            "readingsBreviarId": "3.12.",
+            "volumeOfBreviary": "I",
+            "celebrationType": "emléknap",
+            "title": "Xavéri Szent Ferenc áldozópap (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – papok",
+                    "@Id": "1"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "ADV013Szerda",
+            "readingsId": "12-03",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Iz 25,6-10a",
+                    "teaser": "Jelképes lakomát készít az Úr a szent hegyen. Költői képben fejezi ki, hogy meghív minden népet a Megváltó eljövetelének ünneplésére. ",
+                    "title": "OLVASMÁNY Izajás próféta könyvéből",
+                    "text": "A Seregek Ura bőséges lakomát rendez minden nemzetnek az ő szent hegyén, lakomát, ahol lesz finom bor, zsíros, legjava falat, és erős színbor. Ezen a hegyen leveszi a leplet, amely minden népet betakart, és a fátyolt, amely minden nemzetet elborított. Örökre megsemmisíti a halált. Istenünk, az Úr letörli a könnyet minden arcról, lemossa népéről a gyalázatot, lemossa az egész földön. Ő, az Úr mondta ezt. Azon a napon majd így beszélnek: Íme, a mi Istenünk! Benne reméltünk, hogy ő megszabadít minket. Ő az Úr, s mi benne bíztunk. Örüljünk és ujjongjunk szabadításának! Lám az Úr keze megpihen e hegyen.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 22,1-3a.3b-4.5.6",
+                    "teaser": "Válasz: <b>Otthonom lesz <u>az</u> Isten háza * mindörök<u>ké</u> szünet nélkül.</b> (Vö. 6cd. vers. - 9. tónus)",
+                    "text": "Válasz: <b>Otthonom lesz <u>az</u> Isten háza * mindörök<u>ké</u> szünet nélkül.</b> (Vö. 6cd. vers. - 9. tónus)<br>\nElőénekes: Az <u>Úr</u> nékem pásztorom, * ínsé<u>get</u> nem kell látnom. <br>\nZöldellő mező<u>kön</u> terelget engem, * csendes vizeken vezet és lelke<u>met</u> felüdíti.<br>\nHívek: <b>Otthonom lesz <u>az</u> Isten háza * mindörök<u>ké</u> szünet nélkül.</b><br>\nE: Az igazság ösvé<u>nyén</u> vezet engem, * ahogyan <u>ő</u> megígérte.<br>\nA halál sötét völgyében sem félek, <u>mert</u> ott vagy velem, * biztonságot ad vessződ <u>és</u> pásztorbotod.<br>\nH: <b>Otthonom lesz <u>az</u> Isten háza * mindörök<u>ké</u> szünet nélkül.</b><br>\nE: Számomra asz<u>talt</u> terítettél, * hogy üldözői<u>met</u> szégyen érje.<br> \nFejemet megken<u>ted</u> olajoddal, * serlegemet csordul<u>tig</u> megtöltötted.<br>\nH: <b>Otthonom lesz <u>az</u> Isten háza * mindörök<u>ké</u> szünet nélkül.</b><br>\nE: Jóságod és irgal<u>mad</u> nyomon követ, * életem<u>nek</u> minden napján.<br>\nOtthonom lesz <u>az</u> Isten háza * mindörök<u>ké</u> szünet nélkül.<br>\nH: <b>Otthonom lesz <u>az</u> Isten háza * mindörök<u>ké</u> szünet nélkül.</b>"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Íme, jön már az Úr, hogy <u>né</u>pét megváltsa, * boldog, aki készen áll, hogy talál<u>koz</u>zék véle. – 1 D<sup><small>2</small></sup>. tónus.",
+                    "text": "Íme, jön már az Úr, hogy <u>né</u>pét megváltsa, * boldog, aki készen áll, hogy talál<u>koz</u>zék véle. – 1 D<sup><small>2</small></sup>. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 15,29-37",
+                    "teaser": "Jézus sokakat meggyógyít, és megsokasítja a kenyeret. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Abban az időben Jézus a Galileai-tengerhez érkezett. Fölment egy hegyre, és leült. Nagy sokaság jött hozzá. Hoztak magukkal sántákat, bénákat, vakokat, némákat meg sok más beteget, és lába elé tették őket. Valamennyiüket meggyógyította.<br>\nAmikor a nép látta, hogy a némák beszélnek, a bénák meggyógyulnak, a sánták járnak és a vakok látnak, elámult, és magasztalta Izrael Istenét.<br>\nJézus akkor összehívta tanítványait, és így szólt hozzájuk: „Sajnálom a népet. Már harmadnapja kitartanak mellettem, és nincs mit enniük. Nem akarom étlen hazaküldeni őket, hogy ki ne dőljenek az úton.”\nA tanítványok erre megjegyezték: „De honnan szerzünk itt a pusztában annyi kenyeret, hogy ekkora tömeget ellássunk?”<br>\nJézus megkérdezte tőlük: „Hány kenyeretek van?”<br>\n„Hét, és néhány apró halunk” – felelték.<br>\nErre meghagyta a népnek, hogy telepedjék le a földre. Aztán fogta a hét kenyeret és a halakat, hálát adott, megtörte és odaadta tanítványainak, a tanítványok pedig a népnek. Miután mindnyájan ettek és jóllaktak, hét kosár kenyérmaradékot szedtek össze.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Kor 9,16-19.22-23",
+                    "teaser": "Jaj nekem, ha nem hirdetem az evangéliumot! ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből",
+                    "text": "Testvéreim! <br>\nHogy az evangéliumot hirdetem, azzal nem dicsekedhetem, hiszen ez kényszerű kötelességem. Jaj nekem ugyanis, ha nem hirdetem az evangéliumot!<br>\nHa önszántamból teszem, jutalmam lesz, ha nem önszántamból, csak megbízott hivatalnok vagyok. Mi tehát a jutalmam? Az, hogy mint az evangélium hirdetője, ingyen nyújtsam az evangéliumot, és ne éljek az evangéliumban gyökerező jogommal.<br>\nBár mindenkitől független voltam, mégis mindenkinek szolgája lettem, hogy minél több embert megnyerjek. A gyöngék közt gyönge lettem, hogy megnyerjem a gyöngéket. Mindenkinek mindene lettem, hogy mindenkit üdvösségre vezessek. Mindezt az evangéliumért teszem, hogy nekem is részem legyen benne.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 116,1.2",
+                    "teaser": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> (Mk 16,15)",
+                    "text": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> (Mk 16,15)<br>\nVagy: <b>Alleluja.</b> 4. szám.<br>\nElőénekes: Dicsérjétek az Urat, minden népek, * magasztaljátok őt, minden nemzetek.<br>\nHívek: Menjetek el az egész világra, * és hirdessétek az evangéliumot!<br>\nVagy: Alleluja.<br>\nE: Mert erős rajtunk az ő irgalma, * s az Úr hűsége örökké megmarad.<br>\nH: Menjetek el az egész világra, * és hirdessétek az evangéliumot!<br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Menjetek, tegyetek tanítványommá minden népet! * Én veletek vagyok a világ végéig. Mt 28,19a.20b – 5. tónus. ",
+                    "text": "Jézus mondja: † Menjetek, tegyetek tanítványommá minden népet! * Én veletek vagyok a világ végéig. Mt 28,19a.20b – 5. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 16,15-20",
+                    "teaser": "Menjetek el az egész világra és hirdessétek az evangéliumot! ",
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből\t",
+                    "text": "Abban az időben: Jézus megjelent a Tizenegynek, és így szólt hozzájuk:<br>\n„Menjetek el az egész világra, és hirdessétek az evangéliumot minden teremtménynek! Aki hisz és megkeresztelkedik, az üdvözül, aki nem hisz, az elkárhozik. A híveket ezek a jelek fogják kísérni: A nevemben ördögöket űznek ki, új nyelveken beszélnek, kígyókat vehetnek a kezükbe, és ha valami mérget isznak, nem árt nekik. Ráteszik a kezüket a betegekre, és azok meggyógyulnak.”<br>\nAz Úr Jézus, miután ezeket elmondta nekik, felvétetett a mennybe, és helyet foglalt az Isten jobbján. Ők pedig elmentek, és mindenütt hirdették az evangéliumot. Az Úr együtt munkálkodott velük, és az igehirdetést megerősítette a jelek által, amelyek kísérték őket.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": "(Hitvallás az egyházmegyében van, azon kívül nincs)"
+        }
+    ]
+}

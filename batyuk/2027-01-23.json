@@ -1,0 +1,218 @@
+{
+    "date": {
+        "ISO": "2027-01-23",
+        "dayOfYear": "23",
+        "dayofWeek": "6",
+        "dayofWeekText": "szombat"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-01-23",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "2",
+            "dayofWeek": 6,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "13",
+            "required": "1",
+            "name": "évközi idő 2. hét, szombat",
+            "readingsBreviarId": "2C6",
+            "volumeOfBreviary": "III",
+            "celebrationType": "köznap",
+            "title": "évközi idő 2. hét, szombat (köznap)",
+            "colorId": "3",
+            "colorText": "zöld",
+            "comunia": null,
+            "celebrationKey": 0,
+            "readingsId": "EVK026Szombat",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Zsid 9,2-3.11-14",
+                    "teaser": "Jézuss saját vérével lépett be egyszer s mindenkorra<br>\na mennyei szentélybe, hogy megtisztítsa lelkünket.",
+                    "title": "SZENTLECKE a Zsidókhoz írt levélből",
+                    "text": "Testvéreim!<br>\nA szent sátor első részében állt a gyertyatartó és az asztal a felajánlott kenyerekkel. Ezt a részt nevezték szentélynek. A második függöny mögött volt a legszentebb sátorrész, a Szentek szentje.<br>\nKrisztus a ránk váró javak főpapjaként jelent meg, és belépett abba a nagyobb és tökéletesebb sátorba, amelyet nem emberkéz alkotott, vagyis nem ebből a világból való.<br>\nNem a bakok és bikák vérével, hanem a saját vérével lépett be egyszer s mindenkorra a szentélybe, és örök megváltást szerzett. Ha ugyanis a bakok és bikák vére és az üsző hamva a tisztátalanokra hintve külsőleg megszenteli őket, mennyivel inkább megtisztítja lelkünket a holt cselekedetektől Krisztus vére, aki a Szentlélek által saját magát adta tiszta áldozatul, hogy az élő Istennek szolgáljunk.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 46,2-3.6-7.8-9",
+                    "teaser": "Válasz: <b>Ujjongás közt ment föl Isten, * az Úr égbe emelkedett harsonaszóval.</b> (6. vers. - 5. tónus)",
+                    "text": "Válasz: <b>Ujjongás közt ment föl Isten, * az Úr égbe emelkedett harsonaszóval.</b> (6. vers. - 5. tónus)\n<br>\nElőénekes: Tapsoljatok, nemzetek, mindnyájan, * ujjongjatok Istennek dicsérő szóval,<br>\nmert félelmetes az Úr, a fölséges Isten; * nagy király az egész földön.<br>\nHívek: Ujjongás közt ment föl Isten, * az Úr égbe emelkedett harsonaszóval.<br>\nE: Ujjongás közt ment föl Isten, * az Úr égbe emelkedett harsonaszóval.<br>\nZengjetek dalt Istenünknek, zengjetek, * zengjetek dalt királyunknak, zsoltárt zengjetek!<br>\nH: Ujjongás közt ment föl Isten, * az Úr égbe emelkedett harsonaszóval.<br>\nE: Mivel Isten az egész föld királya, * bölcsességgel neki éneket zengjetek.<br>\nIsten országol a nemzetek fölött, * szent trónusán ül az Isten.<br>\nH: Ujjongás közt ment föl Isten, * az Úr égbe emelkedett harsonaszóval."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Uram, nyisd meg szívünket, * hogy meghallgassuk Fiad igéit! Vö. ApCsel 16,14b – 8 G. tónus.",
+                    "text": "Uram, nyisd meg szívünket, * hogy meghallgassuk Fiad igéit! Vö. ApCsel 16,14b – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 3,20-21",
+                    "teaser": "Jézus igazi küldetését még rokonai sem értik meg.",
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Jézus az apostolok kiválasztása után tanítványaival együtt hazatért (Kafarnaumba, Péter házába). Ott azonnal nagy tömeg verődött össze, úgyhogy még evésre sem volt idejük.<br>\nAmikor rokonai ezt meghallották, elindultak, hogy erőnek erejével magukkal vigyék, mert az volt róla a szóbeszéd, hogy eszét vesztette.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2027-01-23",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "2",
+            "dayofWeek": 6,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": "A pozsonyi főszékesegyházban",
+            "level": "11",
+            "required": "1",
+            "name": "Alamizsnás Szent János",
+            "readingsBreviarId": "23.1.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Alamizsnás Szent János (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – püspökök",
+                    "@Id": "2"
+                }
+            ],
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK026Szombat",
+            "readingsId": "01-23",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Zsid 9,2-3.11-14",
+                    "teaser": "Jézuss saját vérével lépett be egyszer s mindenkorra<br>\na mennyei szentélybe, hogy megtisztítsa lelkünket.",
+                    "title": "SZENTLECKE a Zsidókhoz írt levélből",
+                    "text": "Testvéreim!<br>\nA szent sátor első részében állt a gyertyatartó és az asztal a felajánlott kenyerekkel. Ezt a részt nevezték szentélynek. A második függöny mögött volt a legszentebb sátorrész, a Szentek szentje.<br>\nKrisztus a ránk váró javak főpapjaként jelent meg, és belépett abba a nagyobb és tökéletesebb sátorba, amelyet nem emberkéz alkotott, vagyis nem ebből a világból való.<br>\nNem a bakok és bikák vérével, hanem a saját vérével lépett be egyszer s mindenkorra a szentélybe, és örök megváltást szerzett. Ha ugyanis a bakok és bikák vére és az üsző hamva a tisztátalanokra hintve külsőleg megszenteli őket, mennyivel inkább megtisztítja lelkünket a holt cselekedetektől Krisztus vére, aki a Szentlélek által saját magát adta tiszta áldozatul, hogy az élő Istennek szolgáljunk.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 46,2-3.6-7.8-9",
+                    "teaser": "Válasz: <b>Ujjongás közt ment föl Isten, * az Úr égbe emelkedett harsonaszóval.</b> (6. vers. - 5. tónus)",
+                    "text": "Válasz: <b>Ujjongás közt ment föl Isten, * az Úr égbe emelkedett harsonaszóval.</b> (6. vers. - 5. tónus)\n<br>\nElőénekes: Tapsoljatok, nemzetek, mindnyájan, * ujjongjatok Istennek dicsérő szóval,<br>\nmert félelmetes az Úr, a fölséges Isten; * nagy király az egész földön.<br>\nHívek: Ujjongás közt ment föl Isten, * az Úr égbe emelkedett harsonaszóval.<br>\nE: Ujjongás közt ment föl Isten, * az Úr égbe emelkedett harsonaszóval.<br>\nZengjetek dalt Istenünknek, zengjetek, * zengjetek dalt királyunknak, zsoltárt zengjetek!<br>\nH: Ujjongás közt ment föl Isten, * az Úr égbe emelkedett harsonaszóval.<br>\nE: Mivel Isten az egész föld királya, * bölcsességgel neki éneket zengjetek.<br>\nIsten országol a nemzetek fölött, * szent trónusán ül az Isten.<br>\nH: Ujjongás közt ment föl Isten, * az Úr égbe emelkedett harsonaszóval."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Uram, nyisd meg szívünket, * hogy meghallgassuk Fiad igéit! Vö. ApCsel 16,14b – 8 G. tónus.",
+                    "text": "Uram, nyisd meg szívünket, * hogy meghallgassuk Fiad igéit! Vö. ApCsel 16,14b – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 3,20-21",
+                    "teaser": "Jézus igazi küldetését még rokonai sem értik meg.",
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Jézus az apostolok kiválasztása után tanítványaival együtt hazatért (Kafarnaumba, Péter házába). Ott azonnal nagy tömeg verődött össze, úgyhogy még evésre sem volt idejük.<br>\nAmikor rokonai ezt meghallották, elindultak, hogy erőnek erejével magukkal vigyék, mert az volt róla a szóbeszéd, hogy eszét vesztette.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": "(Hitvallás a székesegyházban van, azon kívül nincs)"
+        },
+        {
+            "dateISO": "2027-01-23",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "2",
+            "dayofWeek": 6,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Szűz Mária szombati emléknapja",
+            "readingsBreviarId": "2C6",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Szűz Mária szombati emléknapja (tetszés szerinti emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": null,
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK026Szombat",
+            "readingsId": "EVK026Szombat",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Zsid 9,2-3.11-14",
+                    "teaser": "Jézuss saját vérével lépett be egyszer s mindenkorra<br>\na mennyei szentélybe, hogy megtisztítsa lelkünket.",
+                    "title": "SZENTLECKE a Zsidókhoz írt levélből",
+                    "text": "Testvéreim!<br>\nA szent sátor első részében állt a gyertyatartó és az asztal a felajánlott kenyerekkel. Ezt a részt nevezték szentélynek. A második függöny mögött volt a legszentebb sátorrész, a Szentek szentje.<br>\nKrisztus a ránk váró javak főpapjaként jelent meg, és belépett abba a nagyobb és tökéletesebb sátorba, amelyet nem emberkéz alkotott, vagyis nem ebből a világból való.<br>\nNem a bakok és bikák vérével, hanem a saját vérével lépett be egyszer s mindenkorra a szentélybe, és örök megváltást szerzett. Ha ugyanis a bakok és bikák vére és az üsző hamva a tisztátalanokra hintve külsőleg megszenteli őket, mennyivel inkább megtisztítja lelkünket a holt cselekedetektől Krisztus vére, aki a Szentlélek által saját magát adta tiszta áldozatul, hogy az élő Istennek szolgáljunk.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 46,2-3.6-7.8-9",
+                    "teaser": "Válasz: <b>Ujjongás közt ment föl Isten, * az Úr égbe emelkedett harsonaszóval.</b> (6. vers. - 5. tónus)",
+                    "text": "Válasz: <b>Ujjongás közt ment föl Isten, * az Úr égbe emelkedett harsonaszóval.</b> (6. vers. - 5. tónus)\n<br>\nElőénekes: Tapsoljatok, nemzetek, mindnyájan, * ujjongjatok Istennek dicsérő szóval,<br>\nmert félelmetes az Úr, a fölséges Isten; * nagy király az egész földön.<br>\nHívek: Ujjongás közt ment föl Isten, * az Úr égbe emelkedett harsonaszóval.<br>\nE: Ujjongás közt ment föl Isten, * az Úr égbe emelkedett harsonaszóval.<br>\nZengjetek dalt Istenünknek, zengjetek, * zengjetek dalt királyunknak, zsoltárt zengjetek!<br>\nH: Ujjongás közt ment föl Isten, * az Úr égbe emelkedett harsonaszóval.<br>\nE: Mivel Isten az egész föld királya, * bölcsességgel neki éneket zengjetek.<br>\nIsten országol a nemzetek fölött, * szent trónusán ül az Isten.<br>\nH: Ujjongás közt ment föl Isten, * az Úr égbe emelkedett harsonaszóval."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Uram, nyisd meg szívünket, * hogy meghallgassuk Fiad igéit! Vö. ApCsel 16,14b – 8 G. tónus.",
+                    "text": "Uram, nyisd meg szívünket, * hogy meghallgassuk Fiad igéit! Vö. ApCsel 16,14b – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 3,20-21",
+                    "teaser": "Jézus igazi küldetését még rokonai sem értik meg.",
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Jézus az apostolok kiválasztása után tanítványaival együtt hazatért (Kafarnaumba, Péter házába). Ott azonnal nagy tömeg verődött össze, úgyhogy még evésre sem volt idejük.<br>\nAmikor rokonai ezt meghallották, elindultak, hogy erőnek erejével magukkal vigyék, mert az volt róla a szóbeszéd, hogy eszét vesztette.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Zsid 9,2-3.11-14",
+                    "teaser": "Jézuss saját vérével lépett be egyszer s mindenkorra<br>\na mennyei szentélybe, hogy megtisztítsa lelkünket.",
+                    "title": "SZENTLECKE a Zsidókhoz írt levélből",
+                    "text": "Testvéreim!<br>\nA szent sátor első részében állt a gyertyatartó és az asztal a felajánlott kenyerekkel. Ezt a részt nevezték szentélynek. A második függöny mögött volt a legszentebb sátorrész, a Szentek szentje.<br>\nKrisztus a ránk váró javak főpapjaként jelent meg, és belépett abba a nagyobb és tökéletesebb sátorba, amelyet nem emberkéz alkotott, vagyis nem ebből a világból való.<br>\nNem a bakok és bikák vérével, hanem a saját vérével lépett be egyszer s mindenkorra a szentélybe, és örök megváltást szerzett. Ha ugyanis a bakok és bikák vére és az üsző hamva a tisztátalanokra hintve külsőleg megszenteli őket, mennyivel inkább megtisztítja lelkünket a holt cselekedetektől Krisztus vére, aki a Szentlélek által saját magát adta tiszta áldozatul, hogy az élő Istennek szolgáljunk.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 46,2-3.6-7.8-9",
+                    "teaser": "Válasz: <b>Ujjongás közt ment föl Isten, * az Úr égbe emelkedett harsonaszóval.</b> (6. vers. - 5. tónus)",
+                    "text": "Válasz: <b>Ujjongás közt ment föl Isten, * az Úr égbe emelkedett harsonaszóval.</b> (6. vers. - 5. tónus)\n<br>\nElőénekes: Tapsoljatok, nemzetek, mindnyájan, * ujjongjatok Istennek dicsérő szóval,<br>\nmert félelmetes az Úr, a fölséges Isten; * nagy király az egész földön.<br>\nHívek: Ujjongás közt ment föl Isten, * az Úr égbe emelkedett harsonaszóval.<br>\nE: Ujjongás közt ment föl Isten, * az Úr égbe emelkedett harsonaszóval.<br>\nZengjetek dalt Istenünknek, zengjetek, * zengjetek dalt királyunknak, zsoltárt zengjetek!<br>\nH: Ujjongás közt ment föl Isten, * az Úr égbe emelkedett harsonaszóval.<br>\nE: Mivel Isten az egész föld királya, * bölcsességgel neki éneket zengjetek.<br>\nIsten országol a nemzetek fölött, * szent trónusán ül az Isten.<br>\nH: Ujjongás közt ment föl Isten, * az Úr égbe emelkedett harsonaszóval."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Uram, nyisd meg szívünket, * hogy meghallgassuk Fiad igéit! Vö. ApCsel 16,14b – 8 G. tónus.",
+                    "text": "Uram, nyisd meg szívünket, * hogy meghallgassuk Fiad igéit! Vö. ApCsel 16,14b – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 3,20-21",
+                    "teaser": "Jézus igazi küldetését még rokonai sem értik meg.",
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Jézus az apostolok kiválasztása után tanítványaival együtt hazatért (Kafarnaumba, Péter házába). Ott azonnal nagy tömeg verődött össze, úgyhogy még evésre sem volt idejük.<br>\nAmikor rokonai ezt meghallották, elindultak, hogy erőnek erejével magukkal vigyék, mert az volt róla a szóbeszéd, hogy eszét vesztette.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

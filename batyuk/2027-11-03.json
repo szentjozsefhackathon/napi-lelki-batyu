@@ -1,0 +1,159 @@
+{
+    "date": {
+        "ISO": "2027-11-03",
+        "dayOfYear": "307",
+        "dayofWeek": "3",
+        "dayofWeekText": "szerda"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-11-03",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "31",
+            "dayofWeek": 3,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "13",
+            "required": "1",
+            "name": "évközi idő 31. hét, szerda",
+            "readingsBreviarId": "31C3",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "köznap",
+            "title": "évközi idő 31. hét, szerda (köznap)",
+            "colorId": "3",
+            "colorText": "zöld",
+            "comunia": null,
+            "celebrationKey": 0,
+            "readingsId": "EVK313Szerda",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 13,8-10",
+                    "teaser": "A törvény tökéletes teljesítése a szeretet. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből ",
+                    "text": "Testvéreim! <br>\nNe tartozzatok senkinek semmivel, csak kölcsönös szeretettel! Mert aki a másikat szereti, teljesíti a többi parancsot is. Hiszen a parancsok: „Ne ölj, ne törj házasságot, ne lopj, a másét ne kívánd”, és ami egyéb parancs még van, ebben az egyben foglalhatók össze: „Szeresd felebarátodat, mint önmagadat!”<br>\nA szeretet nem tesz rosszat felebarátjának. A törvény teljessége tehát a szeretet.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 111,1-2.4-5.9",
+                    "teaser": "Válasz: <b>Boldog az az ember, * aki irgalmas szívvel segíti társait.</b> 5a. vers.",
+                    "text": "Válasz: <b>Boldog az az ember, * aki irgalmas szívvel segíti társait.</b> 5a. vers.<br>\nElőénekes: Boldog ember, aki féli az Urat, * aki az Úr törvényében örömét leli.<br>\nHatalmas lesz ivadéka a földön, * áldott lesz az igazak nemzetsége.<br>\nHívek: Boldog az az ember, * aki irgalmas szívvel segíti társait.<br>\nE: Az igaz világít, mint fény a sötétségben, * igazságos, jóságos és irgalmas.<br>\nBoldog ember, aki irgalmas, † és szívesen ad kölcsön, * aki a törvény szerint intézi minden dolgát.<br>\nH: Boldog az az ember, * aki irgalmas szívvel segíti társait.<br>\nE: Bőséges adományt oszt a szegényeknek, † igazsága megmarad örökre, * feje dicsőségesen felemelkedik.<br>\nH: Boldog az az ember, * aki irgalmas szívvel segíti társait."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Boldogok vagytok, ha gyalázatot szenvedtek Krisztusért, * mert Isten Lelke nyugszik rajtatok. 1Pét 4,14 – 10. tónus. ",
+                    "text": "Boldogok vagytok, ha gyalázatot szenvedtek Krisztusért, * mert Isten Lelke nyugszik rajtatok. 1Pét 4,14 – 10. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 14,25-33",
+                    "teaser": "Csak az lehet Jézus tanítványa, aki vele együtt vállalja a keresztet is.",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben amikor Jézust nagy népsokaság követte, ő hozzájuk fordult, és így szólt: „Aki hozzám jön, de nem gyűlöli apját, anyját, feleségét, gyermekeit, fivérét és nővéreit, sőt még saját magát is, nem lehet az én tanítványom.<br>\nAki tehát nem hordozza keresztjét, és nem így követ engem, nem lehet az én tanítványom. Ha valaki közületek tornyot akar építeni, vajon nem ül le előbb, hogy kiszámítsa a költségeket, hogy van-e miből befejeznie? Mert ha az alapokat lerakta, de (az építkezést) befejezni nem tudta, mindenki, aki csak látja, gúnyolni kezdi: »Ez az ember építkezésbe fogott, de nem tudta befejezni.«<br>\nVagy, ha egy király hadba vonul egy másik király ellen, előbb leül és számot vet, vajon a maga tízezer katonájával szembe tud-e szállni azzal, aki húszezerrel jön ellene? Mert ha nem, követséget küld hozzá, amikor még messze van, és békét kér tőle.<br>\nTehát mindaz, aki közületek nem mond le mindarról, amije van, nem lehet az én tanítványom.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2027-11-03",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "31",
+            "dayofWeek": 3,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Porres Szent Márton szerzetes",
+            "readingsBreviarId": "3.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Porres Szent Márton szerzetes (tetszés szerinti emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "szerzetes",
+                    "@Id": "9"
+                }
+            ],
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK313Szerda",
+            "readingsId": "11-03",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 13,8-10",
+                    "teaser": "A törvény tökéletes teljesítése a szeretet. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből ",
+                    "text": "Testvéreim! <br>\nNe tartozzatok senkinek semmivel, csak kölcsönös szeretettel! Mert aki a másikat szereti, teljesíti a többi parancsot is. Hiszen a parancsok: „Ne ölj, ne törj házasságot, ne lopj, a másét ne kívánd”, és ami egyéb parancs még van, ebben az egyben foglalhatók össze: „Szeresd felebarátodat, mint önmagadat!”<br>\nA szeretet nem tesz rosszat felebarátjának. A törvény teljessége tehát a szeretet.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 111,1-2.4-5.9",
+                    "teaser": "Válasz: <b>Boldog az az ember, * aki irgalmas szívvel segíti társait.</b> 5a. vers.",
+                    "text": "Válasz: <b>Boldog az az ember, * aki irgalmas szívvel segíti társait.</b> 5a. vers.<br>\nElőénekes: Boldog ember, aki féli az Urat, * aki az Úr törvényében örömét leli.<br>\nHatalmas lesz ivadéka a földön, * áldott lesz az igazak nemzetsége.<br>\nHívek: Boldog az az ember, * aki irgalmas szívvel segíti társait.<br>\nE: Az igaz világít, mint fény a sötétségben, * igazságos, jóságos és irgalmas.<br>\nBoldog ember, aki irgalmas, † és szívesen ad kölcsön, * aki a törvény szerint intézi minden dolgát.<br>\nH: Boldog az az ember, * aki irgalmas szívvel segíti társait.<br>\nE: Bőséges adományt oszt a szegényeknek, † igazsága megmarad örökre, * feje dicsőségesen felemelkedik.<br>\nH: Boldog az az ember, * aki irgalmas szívvel segíti társait."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Boldogok vagytok, ha gyalázatot szenvedtek Krisztusért, * mert Isten Lelke nyugszik rajtatok. 1Pét 4,14 – 10. tónus. ",
+                    "text": "Boldogok vagytok, ha gyalázatot szenvedtek Krisztusért, * mert Isten Lelke nyugszik rajtatok. 1Pét 4,14 – 10. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 14,25-33",
+                    "teaser": "Csak az lehet Jézus tanítványa, aki vele együtt vállalja a keresztet is.",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben amikor Jézust nagy népsokaság követte, ő hozzájuk fordult, és így szólt: „Aki hozzám jön, de nem gyűlöli apját, anyját, feleségét, gyermekeit, fivérét és nővéreit, sőt még saját magát is, nem lehet az én tanítványom.<br>\nAki tehát nem hordozza keresztjét, és nem így követ engem, nem lehet az én tanítványom. Ha valaki közületek tornyot akar építeni, vajon nem ül le előbb, hogy kiszámítsa a költségeket, hogy van-e miből befejeznie? Mert ha az alapokat lerakta, de (az építkezést) befejezni nem tudta, mindenki, aki csak látja, gúnyolni kezdi: »Ez az ember építkezésbe fogott, de nem tudta befejezni.«<br>\nVagy, ha egy király hadba vonul egy másik király ellen, előbb leül és számot vet, vajon a maga tízezer katonájával szembe tud-e szállni azzal, aki húszezerrel jön ellene? Mert ha nem, követséget küld hozzá, amikor még messze van, és békét kér tőle.<br>\nTehát mindaz, aki közületek nem mond le mindarról, amije van, nem lehet az én tanítványom.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Fil 4,4-9",
+                    "teaser": "Arra irányuljanak gondolataitok, ami szent! ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a filippiekhez írt leveléből",
+                    "text": "Testvéreim! <br>\nÖrüljetek az Úrban szüntelenül! Újra csak azt mondom, örüljetek. Emberszerető jóságotokat ismerje meg mindenki! Az Úr közel van. Ne aggódjatok semmiért, hanem minden imádságotokban és könyörgésetekben terjesszétek kéréseteket hálaadással az Úr elé.\nAkkor Isten békéje, amely minden értelmet meghalad, megőrzi szíveteket és értelmeteket Krisztus Jézusban.<br>\nEgyébként, testvéreim, arra irányuljanak gondolataitok, ami igaz, tisztességes és igazságos; arra, ami ártatlan, kedves, dicséretre méltó, ami erényes és magasztos. Amit tanultatok és elfogadtatok, amit hallottatok és példámon láttatok, azt váltsátok is tettekre, és veletek lesz a béke Istene!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 130,1.2.3",
+                    "teaser": "Válasz: <b>Őrizd meg lelkemet * a te békédben, Uram!</b>",
+                    "text": "Válasz: <b>Őrizd meg lelkemet * a te békédben, Uram!</b><br>\nElőénekes: Szívemben nincs nagyravágyás, Uram, * szememben sincsen kérkedés.<br>\nNagy dolgok után nem töröm magam, * sem erőmet meghaladó feltűnő csodák után.<br>\nHívek: Őrizd meg lelkemet * a te békédben, Uram!<br>\nE: Valóban lecsendesítettem lelkemet és megnyugtattam, † miként a kisded anyja ölében, * úgy pihent meg a lelkem.<br>\nH: Őrizd meg lelkemet * a te békédben, Uram!<br>\nE: Bízzál, Izrael, az Úrban, * mostantól fogva mindörökké!<br>\nH: Őrizd meg lelkemet * a te békédben, Uram!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † „Új parancsot adok nektek: Szeressétek egymást, ahogy én szeretlek titeket. Jn 13,34 – 8 G tónus ",
+                    "text": "Jézus mondja: † „Új parancsot adok nektek: Szeressétek egymást, ahogy én szeretlek titeket. Jn 13,34 – 8 G tónus "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 22,34-40",
+                    "teaser": "Szeresd Uradat; Istenedet, és szeresd felebarátodat, mint saját magadat. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Abban az időben amikor a farizeusok meghallották, hogy Jézus hogyan hallgattatta el a szadduceusokat, köréje gyűltek és egyikük, egy törvény tudó alattomos szándékkal a következő kérdést tette fel neki: „Mester, melyik a legfőbb parancs a törvényben?”<br>\nJézus így válaszolt: „Szeresd az Urat, a te Istenedet teljes szíveddel, teljes lelkeddel és egész értelmeddel. Ez az első és legfőbb parancsolat. A második hasonló ehhez: Szeresd felebarátodat, mint saját magadat. E két parancson nyugszik az egész törvény és a próféták.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

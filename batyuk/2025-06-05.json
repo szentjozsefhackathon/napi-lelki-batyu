@@ -1,0 +1,229 @@
+{
+    "date": {
+        "ISO": "2025-06-05",
+        "dayOfYear": "156",
+        "dayofWeek": "4",
+        "dayofWeekText": "csütörtök"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-06-05",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "7",
+            "dayofWeek": 4,
+            "weekOfPsalter": "3",
+            "season": "11",
+            "seasonText": "húsvéti idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Bonifác püspök és vértanú",
+            "readingsBreviarId": "5.6.",
+            "volumeOfBreviary": "II",
+            "celebrationType": "emléknap",
+            "title": "Szent Bonifác püspök és vértanú (emléknap)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "vértanú férfi",
+                    "@Id": "6"
+                },
+                {
+                    "#text": "lelkipásztorok – püspökök",
+                    "@Id": "2"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "HUS074Csutortok",
+            "readingsId": "06-05",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "ApCsel 22,30;23,6-11",
+                    "teaser": "A fogságban lévő Pál apostolt Jézus megerősíti, hogy Rómában is tanúságot tegyen róla bátorságával. ",
+                    "title": "SZENTLECKE az Apostolok Cselekedeteiből",
+                    "text": "(Amikor a kis-ázsiai zsidók észrevették Pál apostolt a jeruzsálemi templomban, annyira felizgatták ellene a népet, hogy csak a Jeruzsálemben állomásozó római őrség ezredese menthette meg a haláltól. Letartóztatta ugyanis, és kettős börtönbe vetette.)<br>\nMásnap azután az ezredes szerette volna pontosabban megtudni, hogy a zsidók mivel vádolják. Ezért levétette Pál bilincseit, összehívta a főpapokat és az egész főtanácsot, azután elővezettette Pált, és eléjük állította.<br>\nMivel pedig Pál jól tudta, hogy (a tanács tagjainak) egyik része a szadduceusok, másik része viszont a farizeusok közül való, ezért így kiáltott fel a főtanács előtt: „Férfiak, testvérek! Én farizeus vagyok, farizeusok ivadéka. A holtak feltámadásába vetett hitem miatt állok a bíróság előtt.”<br>\nAlighogy elhangzottak szavai, vita támadt a farizeusok és a szadduceusok között. A főtanács két táborra szakadt. A szadduceusok ugyanis azt állítják, hogy nincs se feltámadás, se angyal, se lélek; a farizeusok viszont mindezt vallják. Ezért nagy lárma keletkezett.<br>\nA farizeusok pártjából fölemelkedett néhány törvénytudó, és hevesen tiltakozott: „Semmi rosszat sem találunk ebben az emberben. Hátha valami szellem vagy egy angyal szólt hozzá?”<br>\nA vita úgy elfajult, hogy az ezredes már attól félt, hogy Pált széttépik. Ezért katonaságot hívott, hogy kiragadja őt közülük, és fölvezesse a várba. <br>\nA következő éjszaka az Úr megjelent Pálnak, és így szólt: „Légy állhatatos! Mert ahogy Jeruzsálemben tanúságot tettél rólam, úgy kell tanúságot tenned Rómában is.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 15,1-2a és 5.7-8.9-10.11",
+                    "teaser": "Válasz: <b>Védelmezz engem, Istenem, * hiszen tebenned bízom.</b> (Vö. 1. vers. – 1 D<sup><small>2</small></sup> tónus) ",
+                    "text": "Válasz: <b>Védelmezz engem, Istenem, * hiszen tebenned bízom.</b> (Vö. 1. vers. – 1 D<sup><small>2</small></sup> tónus) <br>\nVagy: <b>Alleluja.</b> 1. szám.<br>\nElőénekes: Istenem, oltalmazz engem, mert benned bízom! * Azt mondom Uramnak: „Istenem te vagy nékem.”<br>\nIsten az én osztályrészem és sorsom kelyhe: * örökségemet tőle várom.<br>\nHívek: Védelmezz engem, Istenem, * hiszen tebenned bízom. <br>\nVagy: Alleluja.<br>\nE: Áldom az Urat, mert tanácsot adott nekem, * éjjel-nappal erre tanít szívem mélye.<br>\nMindenkor Istent tartom szemem előtt; * jobbomon ő áll, semmitől sem félek.<br>\nH: Védelmezz engem, Istenem, * hiszen tebenned bízom. <br>\nVagy: Alleluja.<br>\nE: Örvend a szívem, és dalt zeng a lelkem, * sőt testem is megnyugszik bízva,<br>\nmert nem hagyod lelkem az alvilág mélyén, * és testemnek romlás nem árthat.<br>\nH: Védelmezz engem, Istenem, * hiszen tebenned bízom. <br>\nVagy: Alleluja.<br>\nE: Megmutatod nekem az élet útját, * és a végtelen boldogságot, midőn szent orcád látom.<br>\nGyönyörűségre hívtál engem, * jobbod mellett szünet nélkül.<br>\nH: Védelmezz engem, Istenem, * hiszen tebenned bízom. <br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † „Legyenek mindnyájan egy: amint te, Atyám bennem vagy és én tebenned, * s így elhiggye a világ, hogy te küldtél engem!” Jn 17,21 – tónus.",
+                    "text": "Jézus mondja: † „Legyenek mindnyájan egy: amint te, Atyám bennem vagy és én tebenned, * s így elhiggye a világ, hogy te küldtél engem!” Jn 17,21 – tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 17,20-26",
+                    "teaser": "Legyenek egy, amint mi egy vagyunk!",
+                    "title": "† EVANGÉLIUM Szent János könyvéből",
+                    "text": "Abban a időben Jézus az égre emelte szemét és így imádkozott:<br>\nSzent Atyám, nemcsak tanítványaimért könyörgök, hanem azokért is, akik a szavukra hinni fognak bennem.<br>\nEgy legyenek mindnyájan! Amint te, Atyám, bennem vagy és én tebenned, úgy legyenek ők is mibennünk, és így elhiggye a világ, hogy te küldtél engem. Megosztottam velük a dicsőséget, amelyet nekem adtál, hogy egy legyenek, amint mi egy vagyunk: én őbennük, te énbennem, hogy így ők is teljesen egy legyenek, s megtudja a világ, hogy te küldtél engem, és szereted őket, amint engem szerettél.<br>\nAtyám! Azt akarom, hogy akiket nekem adtál, ott legyenek velem, ahol én vagyok s lássák dicsőségemet, amelyet nekem adtál, mivel már a világ teremtése előtt szerettél engem.<br>\nÉn igaz Atyám! A világ nem ismert meg, de én ismerlek, s ők is megismerték, hogy te küldtél engem.<br>\nMegismertettem velük nevedet, és ezután is megismertetem, hogy a szeretet, amellyel engem szeretsz, bennük legyen, és én is őbennük legyek.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "ApCsel 26,19-23",
+                    "teaser": "Krisztus világosságot hirdet népének és a pogányoknak. ",
+                    "title": "SZENTLECKE az Apostolok Cselekedeteiből\t",
+                    "text": "Agrippa király előtt Pál apostol így beszélt:<br>\nAmikor Damaszkusz előtt megjelent nekem az Úr, nem kételkedtem a mennyei látomásban. Először a Damaszkuszban levőknek, aztán Jeruzsálemben és Júdea egész tartományában, végül a pogányoknak hirdettem, hogy tartsanak bűnbánatot, és térjenek Istenhez, végezzék a bűnbánat méltó cselekedeteit.<br>\nEmiatt fogtak el a zsidók, amikor a (jeruzsálemi) templomban voltam, és meg akartak ölni.\nDe Isten oltalma megsegített, és a mai napig helytálltam mint tanú, kicsik és nagyok előtt. Nem mondok semmit sem azon kívül, amiről Mózes és a próféták, mint eljövendő dolgokról beszéltek: hogy Krisztus szenvedni fog, elsőnek támad fel a halottak közül, és világosságot fog hirdetni az ő népének és a pogányoknak.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 116,1.2",
+                    "teaser": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> (Mk 16,15)",
+                    "text": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> (Mk 16,15)<br>\nVagy: <b>Alleluja.</b> 4. szám.<br>\nElőénekes: Dicsérjétek az Urat, minden népek, * magasztaljátok őt minden nemzetek.<br>\nHívek: Menjetek el az egész világra, * és hirdessétek az evangéliumot!<br>\nVagy: Alleluja.<br>\nE: Mert erős rajtunk az ő irgalma, * és az Úr hűsége örökké megmarad.<br>\nH: Menjetek el az egész világra, * és hirdessétek az evangéliumot!<br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem. Jn 10,14 – 8 G. tónus.",
+                    "text": "Jézus mondja: † Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem. Jn 10,14 – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 10,11-16",
+                    "teaser": "A jó Pásztor életét adja juhaiért.",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Abban az időben Jézus így szólt:<br>\nÉn vagyok a jó pásztor. A jó pásztor életét adja a juhokért. A béres azonban, aki nem pásztor, akinek a juhok nem a sajátjai, otthagyja a juhokat, és elfut, amikor látja, hogy jön a farkas. A farkas aztán elragadja és szétkergeti őket. A béres azért fut el, mert béres, és nem törődik a juhokkal.<br>\nÉn vagyok a jó pásztor. Ismerem enyéimet, és enyéim is ismernek engem, – mint ahogy az Atya ismer engem, és én ismerem az Atyát. Életemet adom a juhokért. De más juhaim is vannak, amelyek nem ebből az akolból valók. Ezeket is vezetnem kell. Hallgatni fognak szavamra, és egy nyáj lesz és egy pásztor.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2025-06-05",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "7",
+            "dayofWeek": 4,
+            "weekOfPsalter": "3",
+            "season": "11",
+            "seasonText": "húsvéti idő",
+            "typeLocal": "A székesegyházban; főünnep",
+            "level": "8",
+            "required": "1",
+            "name": "Debrecen-Nyíregyháza: A székesegyház felszentelése",
+            "readingsBreviarId": "5.6.",
+            "volumeOfBreviary": "II",
+            "celebrationType": "ünnep",
+            "title": "Debrecen-Nyíregyháza: A székesegyház felszentelése (ünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "templomszentelés",
+                    "@Id": "23"
+                }
+            ],
+            "celebrationKey": 1,
+            "readingsId": "06-05",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "ApCsel 26,19-23",
+                    "teaser": "Krisztus világosságot hirdet népének és a pogányoknak. ",
+                    "title": "SZENTLECKE az Apostolok Cselekedeteiből\t",
+                    "text": "Agrippa király előtt Pál apostol így beszélt:<br>\nAmikor Damaszkusz előtt megjelent nekem az Úr, nem kételkedtem a mennyei látomásban. Először a Damaszkuszban levőknek, aztán Jeruzsálemben és Júdea egész tartományában, végül a pogányoknak hirdettem, hogy tartsanak bűnbánatot, és térjenek Istenhez, végezzék a bűnbánat méltó cselekedeteit.<br>\nEmiatt fogtak el a zsidók, amikor a (jeruzsálemi) templomban voltam, és meg akartak ölni.\nDe Isten oltalma megsegített, és a mai napig helytálltam mint tanú, kicsik és nagyok előtt. Nem mondok semmit sem azon kívül, amiről Mózes és a próféták, mint eljövendő dolgokról beszéltek: hogy Krisztus szenvedni fog, elsőnek támad fel a halottak közül, és világosságot fog hirdetni az ő népének és a pogányoknak.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 116,1.2",
+                    "teaser": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> (Mk 16,15)",
+                    "text": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> (Mk 16,15)<br>\nVagy: <b>Alleluja.</b> 4. szám.<br>\nElőénekes: Dicsérjétek az Urat, minden népek, * magasztaljátok őt minden nemzetek.<br>\nHívek: Menjetek el az egész világra, * és hirdessétek az evangéliumot!<br>\nVagy: Alleluja.<br>\nE: Mert erős rajtunk az ő irgalma, * és az Úr hűsége örökké megmarad.<br>\nH: Menjetek el az egész világra, * és hirdessétek az evangéliumot!<br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem. Jn 10,14 – 8 G. tónus.",
+                    "text": "Jézus mondja: † Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem. Jn 10,14 – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 10,11-16",
+                    "teaser": "A jó Pásztor életét adja juhaiért.",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Abban az időben Jézus így szólt:<br>\nÉn vagyok a jó pásztor. A jó pásztor életét adja a juhokért. A béres azonban, aki nem pásztor, akinek a juhok nem a sajátjai, otthagyja a juhokat, és elfut, amikor látja, hogy jön a farkas. A farkas aztán elragadja és szétkergeti őket. A béres azért fut el, mert béres, és nem törődik a juhokkal.<br>\nÉn vagyok a jó pásztor. Ismerem enyéimet, és enyéim is ismernek engem, – mint ahogy az Atya ismer engem, és én ismerem az Atyát. Életemet adom a juhokért. De más juhaim is vannak, amelyek nem ebből az akolból valók. Ezeket is vezetnem kell. Hallgatni fognak szavamra, és egy nyáj lesz és egy pásztor.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "(Hitvallás a székesegyházban van, azon kívül nincs)"
+        },
+        {
+            "dateISO": "2025-06-05",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "7",
+            "dayofWeek": 4,
+            "weekOfPsalter": "3",
+            "season": "11",
+            "seasonText": "húsvéti idő",
+            "typeLocal": "A székesegyházban; főünnep",
+            "level": "8",
+            "required": "1",
+            "name": "Nagybecskerek: A székesegyház felszentelése",
+            "readingsBreviarId": "5.6.",
+            "volumeOfBreviary": "II",
+            "celebrationType": "ünnep",
+            "title": "Nagybecskerek: A székesegyház felszentelése (ünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "templomszentelés",
+                    "@Id": "23"
+                }
+            ],
+            "celebrationKey": 2,
+            "readingsId": "06-05",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "ApCsel 26,19-23",
+                    "teaser": "Krisztus világosságot hirdet népének és a pogányoknak. ",
+                    "title": "SZENTLECKE az Apostolok Cselekedeteiből\t",
+                    "text": "Agrippa király előtt Pál apostol így beszélt:<br>\nAmikor Damaszkusz előtt megjelent nekem az Úr, nem kételkedtem a mennyei látomásban. Először a Damaszkuszban levőknek, aztán Jeruzsálemben és Júdea egész tartományában, végül a pogányoknak hirdettem, hogy tartsanak bűnbánatot, és térjenek Istenhez, végezzék a bűnbánat méltó cselekedeteit.<br>\nEmiatt fogtak el a zsidók, amikor a (jeruzsálemi) templomban voltam, és meg akartak ölni.\nDe Isten oltalma megsegített, és a mai napig helytálltam mint tanú, kicsik és nagyok előtt. Nem mondok semmit sem azon kívül, amiről Mózes és a próféták, mint eljövendő dolgokról beszéltek: hogy Krisztus szenvedni fog, elsőnek támad fel a halottak közül, és világosságot fog hirdetni az ő népének és a pogányoknak.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 116,1.2",
+                    "teaser": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> (Mk 16,15)",
+                    "text": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> (Mk 16,15)<br>\nVagy: <b>Alleluja.</b> 4. szám.<br>\nElőénekes: Dicsérjétek az Urat, minden népek, * magasztaljátok őt minden nemzetek.<br>\nHívek: Menjetek el az egész világra, * és hirdessétek az evangéliumot!<br>\nVagy: Alleluja.<br>\nE: Mert erős rajtunk az ő irgalma, * és az Úr hűsége örökké megmarad.<br>\nH: Menjetek el az egész világra, * és hirdessétek az evangéliumot!<br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem. Jn 10,14 – 8 G. tónus.",
+                    "text": "Jézus mondja: † Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem. Jn 10,14 – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 10,11-16",
+                    "teaser": "A jó Pásztor életét adja juhaiért.",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Abban az időben Jézus így szólt:<br>\nÉn vagyok a jó pásztor. A jó pásztor életét adja a juhokért. A béres azonban, aki nem pásztor, akinek a juhok nem a sajátjai, otthagyja a juhokat, és elfut, amikor látja, hogy jön a farkas. A farkas aztán elragadja és szétkergeti őket. A béres azért fut el, mert béres, és nem törődik a juhokkal.<br>\nÉn vagyok a jó pásztor. Ismerem enyéimet, és enyéim is ismernek engem, – mint ahogy az Atya ismer engem, és én ismerem az Atyát. Életemet adom a juhokért. De más juhaim is vannak, amelyek nem ebből az akolból valók. Ezeket is vezetnem kell. Hallgatni fognak szavamra, és egy nyáj lesz és egy pásztor.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "(Hitvallás a székesegyházban van, azon kívül nincs)"
+        }
+    ]
+}

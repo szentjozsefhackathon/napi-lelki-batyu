@@ -1,0 +1,71 @@
+{
+    "date": {
+        "ISO": "2025-02-14",
+        "dayOfYear": "45",
+        "dayofWeek": "5",
+        "dayofWeekText": "péntek"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-02-14",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "5",
+            "dayofWeek": 5,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "7",
+            "required": "1",
+            "name": "Szent Cirill szerzetes és Szent Metód püspök, Európa társvédőszentjei",
+            "readingsBreviarId": "14.2.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "ünnep",
+            "title": "Szent Cirill szerzetes és Szent Metód püspök, Európa társvédőszentjei (ünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "több lelkipásztor",
+                    "@Id": "14"
+                }
+            ],
+            "celebrationKey": 0,
+            "readingsId": "02-14",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "ApCsel 13,46-49",
+                    "teaser": "Isten üdvösségre szóló hívása minden néphez szól. ",
+                    "title": "SZENTLECKE az Apostolok Cselekedeteiből\t",
+                    "text": "Pál apostolnak a pizídiai Antiochiában mondott beszéde féltékennyé tette a zsidókat. Ezért Pál és Barnabás bátran megfeleltek nekik:<br>\n„Először nektek kellett hirdetnünk az Isten igéjét. De mivel ti visszautasítjátok, és nem tartjátok magatokat méltónak az örök életre, most a pogányokhoz fordulunk. Ezt a parancsot adta nekünk az Úr:<br>\nA pogányok világosságává rendeltelek téged, hogy üdvösségük légy egészen a föld végső határáig.<br>\n”A pogányok ennek hallatára örvendezve magasztalták az Úr tanítását. Hittek is mindazok, akik az örök életre voltak rendelve. Az Úr igéje így az egész környéken elterjedt.<br>\nEz az isten igéje.",
+                    "ending": "Ez az isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 116,1.2",
+                    "teaser": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> (Mk 16,15 - 4. a tónus)",
+                    "text": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> (Mk 16,15 - 4. a tónus)<br>\nVagy: <b>Alleluja.</b> 4. szám.<br>\nElőénekes: Dicsérjétek az Urat, minden népek, * magasztaljátok öt, minden nemzetek.<br>\nHívek: Menjetek el az egész világra, * és hirdessétek az evangéliumot!<br>\nVagy: Alleluja.<br>\nE: Mert erős rajtunk az ő irgalma, * és az Úr hűsége örökké megmarad.<br>\nH: Menjetek el az egész világra, * és hirdessétek az evangéliumot!<br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Az Úr elküldött engem, hogy a szegényeknek örömhírt vigyek, * és a bűn rabjainak szabad életet hirdessek. Lk 4,18 – 7 b. tónus. ",
+                    "text": "Az Úr elküldött engem, hogy a szegényeknek örömhírt vigyek, * és a bűn rabjainak szabad életet hirdessek. Lk 4,18 – 7 b. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 10,1-9",
+                    "teaser": "Az aratnivaló sok, a munkás pedig kevés. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Az apostolok kiválasztása után Jézus kiválasztott más hetvenkét tanítványt, és elküldte őket kettesével maga előtt minden városba és helységbe, ahová menni szándékozott.<br>\nÍgy szólt hozzájuk: „Az aratnivaló sok, de a munkás kevés. Kérjétek hát az aratás Urát, küldjön munkásokat aratásába.<br>\nMenjetek! Úgy küldelek titeket, mint bárányokat a farkasok közé. Ne vigyetek magatokkal se erszényt, se tarisznyát, se sarut. Az úton senkit se köszöntsetek.<br>\nHa betértek egy házba, először is ezt mondjátok: »Békesség e háznak!« Ha békesség fia lakik ott, rászáll a ti békességtek, ha nem, visszaszáll rátok. Maradjatok ugyanabban a házban, és azt egyétek és igyátok, amijük van. Mert méltó a munkás a maga bérére. Ne járjatok házról házra.<br>\nHa egy városba érkeztek, és szívesen látnak titeket, egyétek, amit elétek adnak. Gyógyítsátok meg ott a betegeket, és hirdessétek: »Elérkezett hozzátok az Isten országa!«”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": ""
+        }
+    ]
+}

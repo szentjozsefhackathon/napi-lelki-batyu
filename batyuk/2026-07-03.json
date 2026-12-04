@@ -1,0 +1,71 @@
+{
+    "date": {
+        "ISO": "2026-07-03",
+        "dayOfYear": "184",
+        "dayofWeek": "5",
+        "dayofWeekText": "péntek"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-07-03",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "13",
+            "dayofWeek": 5,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "7",
+            "required": "1",
+            "name": "Szent Tamás apostol",
+            "readingsBreviarId": "3.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "ünnep",
+            "title": "Szent Tamás apostol (ünnep)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "apostolok",
+                    "@Id": "5"
+                }
+            ],
+            "celebrationKey": 0,
+            "readingsId": "07-03",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Ef 2,19-22",
+                    "teaser": "Apostolokra alapozott épület vagytok. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak az efezusiakhoz írt leveléből",
+                    "text": "Testvéreim!<br>\nNem vagytok már idegenek és jövevények, hanem a szentek polgártársai és Isten háza népe. Apostolokra és prófétákra alapozott épület vagytok, amelynek szegletköve maga Jézus Krisztus. Benne kapcsolódik egybe az egész épület, és emelkedik az Úr szent templomává. Őbenne épültök egybe ti is, és lesztek a Szentlélek közreműködésével Isten hajlékává.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 116,1.2",
+                    "teaser": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> (Mk 16,15 - 4. a tónus)",
+                    "text": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> (Mk 16,15 - 4. a tónus)<br>\nVagy: <b>Alleluja.</b> 4. szám.<br>\nElőénekes: Dicsérjétek az Urat, minden népek, * magasztaljátok őt, minden nemzetek.<br>\nHívek: Menjetek el az egész világra, * és hirdessétek az evangéliumot!<br>\nVagy: Alleluja.<br>\nE: Mert erős rajtunk az ő irgalma, * és az Úr hűsége örökké megmarad.<br>\nH: Menjetek el az egész világra, * és hirdessétek az evangéliumot!<br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † „Most már hiszel, Tamás, mert láttál engem. * Boldogok, akik nem láttak és mégis hittek.” Jn 20,29 – 5. tónus. ",
+                    "text": "Jézus mondja: † „Most már hiszel, Tamás, mert láttál engem. * Boldogok, akik nem láttak és mégis hittek.” Jn 20,29 – 5. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 20,24-29",
+                    "teaser": "Én Uram, én Istenem! ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "(Húsvétvasárnap este) a tizenkettő közül az egyik, Tamás, vagy melléknevén Iker, nem volt velük, amikor Jézus megjelent nekik. Később a tanítványok elmondták neki: „Láttuk az Urat.” De ő így szólt: „Hacsak nem látom kezén a szegek nyomát, ha nem érintem ujjaimat a szegek helyéhez, és nem tapintom meg kezemmel oldalát, én nem hiszem!”<br>\nNyolc nap múlva ismét együtt voltak a tanítványok. Tamás is ott volt velük. Ekkor újra megjelent Jézus, bár az ajtó zárva volt. Belépett és köszöntötte őket: „Békesség nektek!” Tamásnak pedig ezt mondta: „Nyújtsd ide az ujjadat és nézd a kezemet! Nyújtsd ki a kezedet és érintsd meg oldalamat! Ne légy hitetlen, hanem hívő!” Tamás így válaszolt: „Én Uram, én Istenem!” Jézus ezt mondta neki: „Most már hiszel, Tamás, mert láttál engem. Boldogok, akik nem láttak, és mégis hisznek!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": ""
+        }
+    ]
+}

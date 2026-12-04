@@ -1,0 +1,103 @@
+{
+    "date": {
+        "ISO": "2027-12-14",
+        "dayOfYear": "348",
+        "dayofWeek": "2",
+        "dayofWeekText": "kedd"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-12-14",
+            "yearLetter": "C",
+            "yearParity": "II",
+            "week": "3",
+            "dayofWeek": 2,
+            "weekOfPsalter": "3",
+            "season": "0",
+            "seasonText": "adventi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Keresztes Szent János áldozópap és egyháztanító",
+            "readingsBreviarId": "14.12.",
+            "volumeOfBreviary": "I",
+            "celebrationType": "emléknap",
+            "title": "Keresztes Szent János áldozópap és egyháztanító (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "egyháztanítók",
+                    "@Id": "4"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "ADV032Kedd",
+            "readingsId": "12-14",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Szof 3,1-2.9-13",
+                    "teaser": "Isten megígéri a Megváltót, mint a szegények Szabadítóját és Üdvözítőjét. – De jaj a nagyhangú kevélyeknek! ",
+                    "title": "OLVASMÁNY Szofoniás próféta könyvéből",
+                    "text": "Prófétája által feddően szól az Úr: Jaj a lázadó és tisztátalan városnak, a hatalmaskodónak! Nem hallgatott a szóra, nem fogadta el a figyelmeztetést. Nem bízott az Úrban, Istenéhez nem közeledett! Igen, akkor majd tiszta ajkat adok a népeknek, hogy mindannyian segítségül hívhassák az Úr nevét, és egy szívvel szolgáljanak neki. Etiópia folyóin túlról is hoznak majd nekem áldozatot az én híveim, a szétszóratás fiai. Azon a napon nem kell majd szégyenkezned a tetteid miatt, amelyeket ellenem elkövettél. Mert akkor majd eltávolítom körödből azokat, akik gőgösek és hivalkodnak. Nem fogsz többé kérkedni szent hegyemen. Nem hagyok meg belőled mást, csak egy szerény kis népet, amely az Úr nevében reménykedik: Izrael maradékát. Nem művelnek többé gonoszságot, nem beszélnek hazugságot, és nem ejtenek álnok szavakat. Legelnek, delelnek, és senki sem háborgatja őket.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "33,2-3.6-7.17-18.19 és 23",
+                    "teaser": "Válasz: <b>A szegény az Úrhoz kiáltott, * és az Úr meghallgatta őt.</b> (7a. vers. - 4. g tónus)",
+                    "text": "Válasz: <b>A szegény az Úrhoz kiáltott, * és az Úr meghallgatta őt.</b> (7a. vers. - 4. g tónus)<br>\nElőénekes: Minden időben áldom az Urat, * dicséretét szüntelenül zengi ajkam.<br>\nLelkem az Úrban dicsekszik, * hallják meg ezt a szelídek és örvendezzenek.<br>\nHívek: A szegény az Úrhoz kiáltott, * és az Úr meghallgatta őt.<br>\nE: Megvilágosultok, ha az Úrra néztek, * és arcotokat nem éri szégyen.<br>\nAz Úr meghallgatta a szegényt, aki hozzá kiáltott, * és minden szorongatásból kiszabadította.<br>\nH: A szegény az Úrhoz kiáltott, * és az Úr meghallgatta őt.<br>\nE: Közel van az Úr azokhoz, akik töredelmes szívűek, * szabadulást hoz a megtört lelkeknek.<br>\nAz Úr megváltja szolgáinak lelkét, * és nem bűnhődnek, akik őbenne bíznak,<br>\nH: A szegény az Úrhoz kiáltott, * és az Úr meghallgatta őt."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jöjj, és ne késlekedjél, Urunk, * oldozd fel néped bűneit. (2. tónus.)",
+                    "text": "Jöjj, és ne késlekedjél, Urunk, * oldozd fel néped bűneit. (2. tónus.)"
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 21,28-32",
+                    "teaser": "Ne szavakkal, hanem tettekkel szeressük az Istent! ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Abban az időben Jézus ezt mondta a főpapoknak és a nép véneinek; „Erről mi a véleményetek? Egy embernek két fia volt. Odament az egyikhez, és így szólt hozzá: »Fiam, menj ki ma, és dolgozz a szőlőben!« A fiú azt válaszolta: »Nincs kedvem!«, de később megbánta, és mégis kiment. Odament a másikhoz, és annak is szólt. Az így válaszolt: »Szívesen, uram!« menni azonban nem ment. Kettőjük közül melyikük teljesítette az apa akaratát?”<br>\nAzt felelték: „Az első.”<br>\nErre Jézus így szólt hozzájuk: „Bizony mondom nektek: A vámosok és utcanők megelőznek titeket Isten országában. Mert eljött hozzátok János az igazságosság útján járva, és ti nem hittetek neki, a vámosok és utcanők viszont hittek neki. De ti, akik mindezt láttátok, még ezután sem tértetek jobb belátásra, hogy higgyetek neki!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Kor 2,1-10a",
+                    "teaser": "Isten titokzatos, elrejtett bölcsességét hirdetjük. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből",
+                    "text": "Testvéreim! <br>\nAmikor nálatok jártam, nem választékos beszéddel vagy emberi bölcsességgel akartam hirdetni nektek Isten titkát. Elhatároztam ugyanis, hogy nem akarok másról tudni köztetek, csak Jézus Krisztusról, a megfeszítettről.<br>\nGyöngeségem tudatában félve és nagyon elfogódva mentem hozzátok. Tanításom és igehirdetésem ezért nem a bölcsesség elragadó szavaiból állt, hanem a lélek és az erő bizonyságából, hogy hiteteknek ne emberi bölcsesség, hanem Isten ereje legyen az alapja.<br>\nMi bölcsességet hirdetünk, de csak a tökéleteseknek. Nem e világnak és pusztulásra ítélt fejedelmeinek bölcsességét, hanem Isten titokzatos, elrejtett bölcsességét, amelyet Isten öröktől fogva a mi megdicsőülésünkre rendelt.<br>\nA világ fejedelmei közül ezt senki sem értette meg, mert ha megértették volna, nem feszítették volna keresztre a dicsőség Urát. Így érvényre jut az írás szava:<br>\nSzem nem látta, fül nem hallotta, emberi szív fel nem fogta, amit Isten azoknak készített, akik szeretik őt.<br>\nNekünk azonban Szentlelke által kinyilatkoztatta ezt Isten, mert a Lélek mindent ismer, még Isten mélységeit is.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 36,3-4.5-6.30-31",
+                    "teaser": "Válasz: <b>Az igaz ember ajka * hirdeti a bölcsességet!</b> Vö. 30. vers.",
+                    "text": "Válasz: <b>Az igaz ember ajka * hirdeti a bölcsességet!</b> Vö. 30. vers.<br>\nElőénekes: Bízzál az Úrban és a jót cselekedd, * így lakhatsz a földeden és biztonságban élhetsz.<br>\nAz Úrban legyen örömed, * és ő teljesíti szíved vágyait.<br>\nHívek: Az igaz ember ajka * hirdeti a bölcsességet!<br>\nE: Bízd sorsodat az Úrra, benne remélj, * és ő gondoskodik rólad. <br>\nIgazságodat napfényre hozza, * mint a déli nap, úgy ragyog igazad.<br>\nH: Az igaz ember ajka * hirdeti a bölcsességet!<br>\nE: Bölcsességet szól az igaz ajka, * és nyelve az igazságot hirdeti. <br>\nIsten törvénye él a szívében, * nem is ingadoznak soha léptei. <br>\nH: Az igaz ember ajka * hirdeti a bölcsességet!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Boldogok a lélekben szegények, * mert övék a mennyek országa. Mt 5,3 – 1 D<sup><small>2</small></sup>. tónus.",
+                    "text": "Boldogok a lélekben szegények, * mert övék a mennyek országa. Mt 5,3 – 1 D<sup><small>2</small></sup>. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 14,25-33",
+                    "teaser": "Aki közületek nem mond le mindenről amije csak van, nem lehet az én tanítványom. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Abban az időben:<br>\nAmikor Jézust nagy népsokaság követte, ő hozzájuk fordult, és így szólt: „Aki hozzám jön, de nem gyűlöli apját, anyját, feleségét, gyermekeit, fivéreit és nővéreit, sőt még saját magát is, nem lehet az én tanítványom.<br>\nAki tehát nem hordozza keresztjét, és nem így követ, nem lehet az én tanítványom. Ha valaki közületek tornyot akar építeni, vajon nem ül le előbb, hogy kiszámítsa a költségeket, hogy van-e miből befejeznie? Mert ha az alapokat lerakta, de (az építkezést) befejezni nem tudta, mindenki, aki csak látja, gúnyolni kezdi: »Ez az ember építkezésbe fogott, de nem tudta befejezni.«<br>\nVagy, ha egy király hadba vonul egy másik király ellen, előbb leül és számot vet, vajon a maga tízezer katonájával szembe tud-e szállni azzal, aki húszezerrel jön ellene? Mert ha nem, követséget küld hozzá még akkor, amikor messze jár, és békét kér tőle.<br>\nTehát mindaz, aki közületek nem mond le mindarról, amije van, nem lehet az én tanítványom.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

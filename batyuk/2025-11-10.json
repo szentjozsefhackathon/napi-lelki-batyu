@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2025-11-10",
+        "dayOfYear": "314",
+        "dayofWeek": "1",
+        "dayofWeekText": "hétfő"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-11-10",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "32",
+            "dayofWeek": 1,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Nagy Szent Leó pápa és egyháztanító",
+            "readingsBreviarId": "10.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Nagy Szent Leó pápa és egyháztanító (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – pápa",
+                    "@Id": "3"
+                },
+                {
+                    "#text": "egyháztanítók",
+                    "@Id": "4"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK321Hetfo",
+            "readingsId": "11-10",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bölcs 1,1-7",
+                    "teaser": "Az isteni Bölcsesség ad értelmet életünknek, tehát ezt kell keresnünk; Isten Lelke betölti a mindenséget, tehát mindenki megtalálhatja, aki tiszta szívből keresi. ",
+                    "title": "OLVASMÁNY a Bölcsesség könyvéből",
+                    "text": "Így szól az örök Bölcsesség: Szeressétek az igazságot, ti, föld kormányzói! Gondoljatok az Úrra jó lélekkel, keressétek őt szívetek egyszerűségében, mert azok találnak rá, akik nem kísértik, és azoknak nyilvánítja ki magát, akik bíznak benne! Az aljas gondolatok ugyanis eltávolítanak Istentől; aki pedig Isten hatalmával balgán szembeszáll, elnyeri büntetését. Mert nem tér be a Bölcsesség gonosz szándékú lélekbe, és nem vesz lakást olyan testben, amely a bűnnek szolgál. Hisz a fegyelem szent lelke menekül a hamisságtól, távol tartja magát az esztelen gondolatoktól, és visszariad, ha igaztalanság közelít. A Bölcsesség emberbarát lélek ugyan, de nem hagyja büntetlenül a káromló ember ajkának vétkét, mert Isten belelát a veséjébe, ismeri szívét, és hallja szavait. Az Úr Lelke ugyanis betölti a földkerekséget, és aki egybefogja a mindenséget, az tud is minden szóról!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 138,1-10",
+                    "teaser": "Válasz: <b>Vezess engem, Uram, * az örök élet biztos útján!</b> 24b. vers.",
+                    "text": "Válasz: <b>Vezess engem, Uram, * az örök élet biztos útján!</b> 24b. vers.<br>\nElőénekes: Uram, te megvizsgálsz, és jól ismersz engem, * tudod, ha leülök, vagy ha fölkelek.<br>\nGondolataimat messziről is ismered, † szemmel tartod jártomat-keltemet, * jól látod minden utamat.<br>\nHívek: Vezess engem, Uram, * az örök élet biztos útján!<br>\nE: Szavam még el sem éri nyelvemet, * íme, te már ismered, Uram. <br>\nMinden oldalról körülfogtál, * és kezedet rajtam nyugtatod. <br>\nCsodálatos ezt tudnom, * oly magasztos, hogy fel sem foghatom.<br>\nH: Vezess engem, Uram, * az örök élet biztos útján!<br>\nE: Lelked elől ugyan hová mehetnék? * Színed elől hová futhatnék? <br>\nHa fölszállnék az égbe, te ott vagy, * ha a holtak hazájában pihennék, ott is jelen vagy.<br>\nH: Vezess engem, Uram, * az örök élet biztos útján!<br>\nE: Ha felölteném a hajnal szárnyait, * és a tenger túlsó végén laknék,<br>\noda is a te kezed vezetne, * és jobbod tartana engem.<br>\nH: Vezess engem, Uram, * az örök élet biztos útján!<br>\nE: Egész bensőmet te alkottad, * anyám méhében te szőttél egybe engem.<br>\nMagasztallak, hogy oly csodásán alkottál, † csodálatos minden műved, * lelkem jól tudja mindezt.<br>\nH: Vezess engem, Uram, * az örök élet biztos útján!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Úgy ragyogtok, mint csillagok az égen, * ha megtartjátok az élet igéit. Fil 2,15d-16a – 6. tónus.",
+                    "text": "Úgy ragyogtok, mint csillagok az égen, * ha megtartjátok az élet igéit. Fil 2,15d-16a – 6. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 17,1-6",
+                    "teaser": "A megtérőnek mindig meg kell bocsátanunk. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Egy alkalommal Jézus így beszélt tanítványaihoz:<br>\n„Lehetetlen, hogy botrányok ne forduljanak elő; de jaj annak, aki azokat okozza! Jobb lenne, ha malomkövet kötnének a nyakára, és a tengerbe dobnák, mint hogy egyet is megbotránkoztasson ezek közül a kicsinyek közül. Vigyázzatok magatokra!<br>\nHa vét ellened testvéred, fedd meg! De ha megbánja, bocsáss meg neki! Még ha napjában hétszer vét is ellened, de hétszer fordul hozzád, és azt mondja: Megbántam, – bocsáss meg neki!”<br>\nAz apostolok kérték az Urat: „Növeld bennünk a hitet!”<br>\nAz Úr így válaszolt: „Ha csak akkora hitetek lesz is, mint a mustármag, és azt mondjátok ennek a szederfának: Szakadj ki tövestől, és verj gyökeret a tengerben! – engedelmeskedik nektek.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Sir 39,8-14",
+                    "teaser": "Eltölti őt az értelem lelkével. ",
+                    "title": "OLVASMÁNY Sirák fia könyvéből\t",
+                    "text": "Ha az Úr, a Hatalmas úgy akarja, akkor eltölti választottját az értelem lelkével. Bölcs szavak törnek elő belőle, mint a zápor, és imádságában dicséri az Urat. Bölcsen gondolkodik és ért a tudományhoz, és Isten titkain elmélkedik.<br>\nNyilvánosságra is hozza tudásának kincseit, és az Úr szövetségének törvényével dicsekszik. Bölcsességét sokan magasztalják, s az nem is múlik el az idők végéig. Emlékezete nem enyészik el, neve fennmarad nemzedékről nemzedékre.<br>\nBölcsességét emlegetik a népek, és a gyülekezet hirdeti dicséretét.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 36,3-4.5-6.30-31",
+                    "teaser": "Válasz: <b>Az igaz ember ajka * hirdeti a bölcsességet!</b> Vö. 30. vers.",
+                    "text": "Válasz: <b>Az igaz ember ajka * hirdeti a bölcsességet!</b> Vö. 30. vers.<br>\nElőénekes: Bízzál az Úrban és a jót cselekedd, * így lakhatsz a földeden és biztonságban élhetsz.<br>\nAz Úrban legyen örömed, * és ő teljesíti szíved vágyait.<br>\nHívek: Az igaz ember ajka * hirdeti a bölcsességet!<br>\nE: Bízd sorsodat az Úrra, benne remélj, * és ő gondoskodik rólad.<br> \nIgazságodat napfényre hozza, * mint a déli nap, úgy ragyog igazad.<br>\nH: Az igaz ember ajka * hirdeti a bölcsességet!<br>\nE: Bölcsességet szól az igaz ajka, * és nyelve az igazságot hirdeti. <br>\nIsten törvénye él a szívében, * nem is ingadoznak soha léptei.<br>\nH: Az igaz ember ajka * hirdeti a bölcsességet!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Jöjjetek, kövessetek engem, * én emberek halászává teszlek benneteket! Mk 1,17 – 5. tónus. ",
+                    "text": "Jézus mondja: † Jöjjetek, kövessetek engem, * én emberek halászává teszlek benneteket! Mk 1,17 – 5. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 16,13-19",
+                    "teaser": "Te Péter vagy, azaz kőszikla, és én erre a sziklára építem Egyházamat. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben amikor Jézus Fülöp Cezáreájának vidékére ért, megkérdezte tanítványaitól: „Kinek tartják az emberek az Emberfiát?” Ezt válaszolták: „Van, aki Keresztelő Jánosnak, van, aki Illésnek, mások Jeremiásnak vagy valamelyik prófétának.”<br>\nŐ tovább kérdezte őket: „Hát ti, kinek tartotok engem?” Simon Péter válaszolt: „Te vagy a Krisztus, az élő Isten Fia.” Erre Jézus azt mondta neki: „Boldog vagy, Simon, Jónás fia, mert nem a test és a vér nyilatkoztatta ki ezt neked, hanem az én mennyei Atyám. Ezért mondom neked, hogy te Péter vagy, és én erre a sziklára építem Egyházamat, s a pokol kapui nem vesznek erőt rajta. Neked adom a mennyek országának kulcsait: Amit megkötsz a földön, meg lesz kötve a mennyben is, és amit feloldasz a földön, fel lesz oldva a mennyben is.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

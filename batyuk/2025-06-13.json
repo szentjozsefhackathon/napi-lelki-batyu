@@ -1,0 +1,111 @@
+{
+    "date": {
+        "ISO": "2025-06-13",
+        "dayOfYear": "164",
+        "dayofWeek": "5",
+        "dayofWeekText": "péntek"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-06-13",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "10",
+            "dayofWeek": 5,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Páduai Szent Antal áldozópap és egyháztanító",
+            "readingsBreviarId": "13.6.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Páduai Szent Antal áldozópap és egyháztanító (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – papok",
+                    "@Id": "1"
+                },
+                {
+                    "#text": "egyháztanítók",
+                    "@Id": "4"
+                },
+                {
+                    "#text": "szerzetes",
+                    "@Id": "9"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK105Pentek",
+            "readingsId": "06-13",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "2Kor 4,7-15",
+                    "teaser": "Isten, aki Jézust feltámasztotta, minket is feltámaszt Jézussal együtt. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt második leveléből",
+                    "text": "Testvéreim! <br>\nA hit és a kegyelem kincsét törékeny cserépedényben őrizzük, hogy a rendkívüli erőt Istennek tulajdonítsuk, és ne önmagunknak. Mindenfelől szorongatnak minket, de agyon nem nyomnak; bizonytalanságban vagyunk, de nem esünk kétségbe; üldözést szenvedünk, de elhagyatottak nem vagyunk; földre terítenek, de el nem veszünk; állandóan hordozzuk testünkben Jézus halálát, hogy Jézus élete is nyilvánvaló legyen testünkben. Mert minket, akik élünk, szüntelenül halálra adnak Jézusért, hogy Jézus élete is nyilvánvaló legyen halandó testünkön. Bennünk tehát a halál munkálkodik, bennetek pedig az élet.<br>\nMivel azonban a hitnek ugyanaz a lelke van bennünk, mint amelyről írva van: „Hittem, azért szóltam”, mi is hiszünk, és ezért beszélünk. Hiszen tudjuk, hogy aki az Úr Jézust feltámasztotta, Jézussal együtt minket is feltámaszt majd, és veletek együtt elébe állít. Mert minden értetek van, hogy a kegyelem bőséges kiáradásáért egyre többen adjanak hálát Isten dicsőségére.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 115,10-11.15-16.17-18",
+                    "teaser": "Válasz: <b>Bemutatom néked, Uram, * a dicséret áldozatát.</b> (Vö. 17b. vers. - 4. g tónus)",
+                    "text": "Válasz: <b>Bemutatom néked, Uram, * a dicséret áldozatát.</b> (Vö. 17b. vers. - 4. g tónus)<br>\nElőénekes: Erős az én hitem, bár gyakran mondtam: * „Engem nagyon megaláztak.”<br>\nFélelmemben így szóltam: * „Hazug minden ember!”<br>\nHívek: Bemutatom néked, Uram, * a dicséret áldozatát.<br>\nE: Drága dolog az Úr színe előtt, * szentjei dicső halála.<br>\nÓ, Uram, én a te szolgád vagyok, * szolgád vagyok és szolgálód gyermeke.<br>\nH: Bemutatom néked, Uram, * a dicséret áldozatát.<br>\nE: Bilincseimet széjjeltörted, † bemutatom néked a dicséret áldozatát, * és az Úr nevét hívom segítségül.<br>\nMegadom az Úrnak, amit fogadtam, * egész népének színe előtt. <br>\nH: Bemutatom néked, Uram, * a dicséret áldozatát."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Úgy ragyogtok, mint csillagok az égen, * ha megtartjátok az élet igéit. Fil 2,15d-16a – 6. tónus.",
+                    "text": "Úgy ragyogtok, mint csillagok az égen, * ha megtartjátok az élet igéit. Fil 2,15d-16a – 6. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 5,27-32",
+                    "teaser": "Jézus tanítása a házastársi hűségről. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Jézus a hegyi beszédben így szólt tanítványaihoz:<br>\nHallottátok a parancsot: „Ne törj házasságot!” Én pedig azt mondom nektek, hogy aki bűnös vággyal asszonyra néz, szívében már vétkezett vele. Ha a jobb szemed bűnre visz, vájd ki, és vesd el magadtól. Jobb neked, ha elvész egy testrészed, minthogy egész tested a kárhozatra kerüljön. Ha a jobb kezed visz bűnbe, vágd le azt, és vesd el magadtól. Mert jobb neked, ha egy testrészed vész el, minthogy egész tested a kárhozatra jusson.<br>\nÉs ezt is mondták: „Aki elküldi feleségét, adjon neki válólevelet.” Én pedig azt mondom nektek, hogy aki elküldi feleségét – kivéve hűtlenség esetét –, okot ad neki a házasságtörésre, és aki az elbocsátott nőt veszi feleségül, házasságtörést követ el.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Iz 61,1-3a",
+                    "teaser": "Az Úr kent föl engem, hogy örömhírt vigyek a szegényeknek. ",
+                    "title": "OLVASMÁNY Izajás próféta könyvéből\t",
+                    "text": "A próféta így beszél: Az Úr Lelke nyugszik rajtam, mert az Úr kent föl engem. Elküldött, hogy örömhírt vigyek a szegényeknek, és meggyógyítsam a megtört szívűeket; hogy hirdessem az Úr kegyelmének esztendejét, és Istenünk bosszújának napját; hogy megvigasztaljam mind a gyászolókat, és koszorút adjak Sion gyászolóinak a hamu helyébe, örömnek olaját a gyászruha helyett, a szomorúság lelke helyett meg ünnepi öröméneket. ",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 88,2-3.4-5.21-22.25 és 27",
+                    "teaser": "Válasz: <b>Hadd énekeljem örökké * Urunknak irgalmas jóságát.</b> Vö. 2. vers.",
+                    "text": "Válasz: <b>Hadd énekeljem örökké * Urunknak irgalmas jóságát.</b> Vö. 2. vers.<br>\nElőénekes: A Úr irgalmáról éneklek örökkön-örökké, * hűségedet nemzedékről nemzedékre hirdeti ajkam.<br>\nÍgy szóltál: † „Irgalmam szilárdan áll mindörökké.” * Valóban, a te hűséged erős, miként a mennybolt.<br>\nHívek: Hadd énekeljem örökké * Urunknak Irgalmas jóságát.<br>\nE: Választottammal szövetséget kötöttem, * megesküdtem szolgámnak, Dávidnak.<br>\nMegerősítem ivadékodat örökre, * és megszilárdítom trónodat nemzedékről nemzedékre.<br>\nH: Hadd énekeljem örökké * Urunknak irgalmas jóságát.<br>\nE: Kiválasztottam szolgámat, Dávidot, * szent olajommal felkentem.<br>\nBiztos támasza kezem lesz, * karom teszi őt erőssé.<br>\nH: Hadd énekeljem örökké * Urunknak irgalmas jóságát.<br>\nE: Vele lesz hűségem és kegyelmem, * magasra emelkedik feje az én nevemben.<br>\nÍgy szólít majd engem: † „Atyám vagy nékem, * Istenem és üdvöm sziklája.”<br>\nH: Hadd énekeljem örökké * Urunknak irgalmas jóságát."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Az Úr elküldött engem, hogy a szegényeknek örömhírt vigyek, * és a bűn rabjainak szabad életet hirdessek. Lk 4,18 – 7 b. tónus. ",
+                    "text": "Az Úr elküldött engem, hogy a szegényeknek örömhírt vigyek, * és a bűn rabjainak szabad életet hirdessek. Lk 4,18 – 7 b. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 10,1-9",
+                    "teaser": "Az aratnivaló sok, a munkás pedig kevés. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Az apostolok kiválasztása után Jézus kiválasztott más hetvenkét tanítványt, és elküldte őket kettesével maga előtt minden városba és helységbe, ahová menni szándékozott.\nÍgy szólt hozzájuk: „Az aratnivaló sok, de a munkás kevés. Kérjétek hát az aratás Urát, küldjön munkásokat aratásába.<br>\nMenjetek! Úgy küldelek titeket, mint bárányokat a farkasok közé. Ne vigyetek magatokkal se erszényt, se tarisznyát, se sarut. Az úton senkit se köszöntsetek.<br>\nHa betértek egy házba, először is ezt mondjátok: »Békesség e háznak!« Ha békesség fia lakik ott, rászáll a ti békességtek, ha nem, visszaszáll rátok. Maradjatok ugyanabban a házban, és azt egyétek és igyátok, amijük van. Mert méltó a munkás a maga bérére. Ne járjatok házról házra.<br>\nHa egy városba érkeztek, és szívesen látnak titeket, egyétek, amit elétek adnak. Gyógyítsátok meg ott a betegeket, és hirdessétek: »Elérkezett hozzátok az Isten országa!«”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

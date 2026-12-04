@@ -1,0 +1,71 @@
+{
+    "date": {
+        "ISO": "2026-08-24",
+        "dayOfYear": "236",
+        "dayofWeek": "1",
+        "dayofWeekText": "hétfő"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-08-24",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "21",
+            "dayofWeek": 1,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "7",
+            "required": "1",
+            "name": "Szent Bertalan apostol",
+            "readingsBreviarId": "24.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "ünnep",
+            "title": "Szent Bertalan apostol (ünnep)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "apostolok",
+                    "@Id": "5"
+                }
+            ],
+            "celebrationKey": 0,
+            "readingsId": "08-24",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Jel 21,9b-14",
+                    "teaser": "Megmutatom neked a menyasszonyt, a Bárány hitvesét. ",
+                    "title": "SZENTLECKE a Jelenések könyvéből\t",
+                    "text": "János apostol így beszél látomásában a megdicsőült Egyházról: Szólt hozzám az angyal és ezt mondta: „Jöjj, megmutatom neked a menyasszonyt, a Bárány jegyesét.”<br>\nA hét angyal egyike lélekben elvitt egy magas hegyre, és ott megmutatta nekem a mennyből, az Istentől alászállt szent várost, Jeruzsálemet. Isten dicsőségét sugározta. Ragyogott, mint a drágakő, mint a kristálytiszta jáspis.<br>\nA városnak széles, magas fala volt, rajta tizenkét kapu. A kapuk fölött tizenkét angyal. A kapukra nevek voltak vésve, mégpedig Izrael fiai tizenkét törzsének a neve. Keleten három kapu volt, északon három kapu, délen három kapu, és nyugaton három kapu. A város falának tizenkét alapköve volt, rajtuk a Bárány tizenkét apostolának tizenkét neve.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 144,10-11.12-13ab.17-18",
+                    "teaser": "Válasz: <b>Szentjeid hirdetik, Uram, * királyságod fölséges dicsőségét.</b> (Vö. 12a. vers. - 5. tónus)",
+                    "text": "Válasz: <b>Szentjeid hirdetik, Uram, * királyságod fölséges dicsőségét.</b> (Vö. 12a. vers. - 5. tónus)<br>\nElőénekes: Magasztaljon téged, Uram, minden műved, * szentjeid áldást mondjanak.<br>\nOrszágod dicsőségéről szóljanak, * és hatalmadat mindenek hirdessék.<br>\nHívek: Szentjeid hirdetik, Uram, * királyságod fölséges dicsőségét.<br>\nE: Hirdessék az emberek hatalmas tetteid, * királyságod fölséges dicsőségét.<br>\nA te országod örökkévaló ország, * uralmad megmarad nemzedékről nemzedékre.<br>\nH: Szentjeid hirdetik, Uram, * királyságod fölséges dicsőségét.<br>\nE: Igazságos az Úr minden útján, * és szent minden művében. <br>\nKözel az Úr mindazokhoz, akik őt hívják, * akik hozzá kiáltanak igaz szívvel.<br>\nH: Szentjeid hirdetik, Uram, * királyságod fölséges dicsőségét."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Rabbi, te vagy az Isten Fia, * te vagy Izrael királya. Jn 1,49b – 6. tónus.",
+                    "text": "Rabbi, te vagy az Isten Fia, * te vagy Izrael királya. Jn 1,49b – 6. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 1,45-51",
+                    "teaser": "Íme, egy igaz izraelita, akiben nincs semmi álnokság. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Egy alkalommal Fülöp találkozott Nátánáellel, és közölte vele: „Megtaláltuk, akiről Mózes törvénye és a próféták szólnak, a názáreti Jézust, József fiát.” „Jöhetne valami jó Názáretből?” – kérdezte Nátánáel. „Jöjj, nézd meg!” – felelte Fülöp.<br>\nAmikor Jézus látta, hogy Nátánáel közeledik hozzá, így szólt: „Nézzétek, ez egy igaz izraelita! Nincs benne kétszínűség!”<br>\nNátánáel megkérdezte: „Honnan ismersz engem?” Jézus így felelt: „Még mielőtt Fülöp hívott volna, láttalak a fügefa alatt.” <br> Nátánáel erre elismerte: „Rabbi, te vagy az Isten Fia, te vagy Izrael Királya.”<br>\nJézus így szólt: „Azért hiszel, mert azt mondtam: Láttalak a fügefa alatt. Nagyobb dolgokat is fogsz látni ennél.” Majd így folytatta: „Bizony, bizony, mondom nektek: látni fogjátok, hogy megnyílik az ég, és Isten angyalai fel-alá szállnak az Emberfia felett.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": ""
+        }
+    ]
+}

@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2027-11-22",
+        "dayOfYear": "326",
+        "dayofWeek": "1",
+        "dayofWeekText": "hétfő"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-11-22",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "34",
+            "dayofWeek": 1,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Cecília szűz és vértanú",
+            "readingsBreviarId": "22.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Szent Cecília szűz és vértanú (emléknap)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "vértanú nő",
+                    "@Id": "15"
+                },
+                {
+                    "#text": "szüzek",
+                    "@Id": "11"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK341Hetfo",
+            "readingsId": "11-22",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Dán 1,1-6.8-20",
+                    "teaser": "Dánielt és három társát a babiloni királyi udvarban is megőrzi az Isten; és nagy méltóságra emelkednek, mert hűségesek maradnak az Úr törvényeihez. ",
+                    "title": "OLVASMÁNY Dániel próféta könyvéből",
+                    "text": "Joákim, júdeai király uralkodásának harmadik esztendejében Nabukodonozor, Babilon királya, ostrom alá vette Jeruzsálemet. Az Úr megengedte neki, mármint a babiloni királynak, hogy Joákimot, Júda királyát elfogja, és az Isten háza edényeiből sokat elvigyen saját hazája istenének templomkincstárába.<br>\nA király azt is meghagyta még udvari főtisztjének, hogy Júda fiai közül válogasson fejedelmi származású, szép testalkatú, éles eszű és minden ismeretben jártas ifjakat, akik a király udvarában alkalmazhatók.<br>\nGondoskodjék továbbá, hogy ezeket az ifjakat szóban és írásban tanítsák a babiloni nyelvre is. A király saját asztaláról utaltatott ki számukra ételt és italt, hogy háromévi ilyen nevelés után majd körülötte szolgálatot teljesítsenek.<br>\nEzek között volt Dániel és három társa: Hananja, Misael és Azarja is. Dániel megfogadta, hogy nem eszik és nem iszik tisztátalant. Kérte tehát az udvari főtisztet, hogy ne kelljen a király asztaláról ennie és innia. Isten rokonszenvet ébresztett a királyi udvar főtisztjében Dániel iránt, de az mégis így szabadkozott: „Félek uramtól, királyomtól, aki számotokra külön ételt és italt írt elő, hogy soványabbak lesztek, mint a többi társatok. A király előtt még veszélybe sodorjátok fejemet.” Ekkor Dániel így beszélt az ő és három társa fölé rendelt tiszthez: „Adj szolgáidnak rövid tíznapnyi próbaidőt! Csupán növényi eledelt adass nekünk, és hozzá friss vizet. Azután nézd meg arcunkat és a többi ifjak arcát, akik a király asztaláról kapják étküket. Amit rajtunk tapasztalsz, aszerint járj el velünk!” Az meg is fogadta Dániel szavát, és próbára tette őket tíz napig. De tíz nap múlva szebbek s fejlettebbek voltak, mint azok, akik a király asztaláról kapták ételüket. Ezek után nem is kellett nekik a király asztaláról enniük és inniuk, hanem növényi eledelt adtak nekik.<br>\nEzek az ifjak bölcsességet és minden tudományban való jártasságot kaptak Istentől, sőt Dániel még külön az álomlátás és az álommegértés képességét is. Amikor azután parancs szerint be kellett menniük a király elé, az udvari tiszt be is vezette őket. A király mindegyikkel elbeszélgetett, s úgy látta: egy sincs köztük olyan, mint Dániel és három társa: Hananja, Misael és Azarja. A király erre udvarába fogadta őket. Minden ügyben, amely bölcsességet igényelt vagy tudományos jártasságot kívánt, a király megkérdezte véleményüket: tízszerte is különbnek tapasztalta őket, mint országa valamennyi bölcsét és varázslóját.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Dán 3,52-56",
+                    "teaser": "Válasz: * <b>Dicséretre méltó és magasztos örökkön örökké.</b> 52b. vers.",
+                    "text": "Válasz: * <b>Dicséretre méltó és magasztos örökkön örökké.</b> 52b. vers.<br>\nElőénekes: Áldott vagy, Urunk, atyáink Istene, *<br>\nHívek: * dicséretre méltó és magasztos örökkön örökké.<br>\nE: Áldott a te dicsőséges szent neved, *<br>\nH: * dicséretre méltó és magasztos örökkön örökké.<br>\nE: Áldott vagy templomodban, dicsőséged szent helyén, *<br>\nH: * dicséretre méltó és magasztos örökkön örökké.<br>\nE: Áldott vagy királyi trónodon, *<br>\nH: * dicséretre méltó és magasztos örökkön örökké.<br>\nE: Áldott vagy, aki a mélységekbe tekintesz, † és a kerubok fölött trónolsz, *<br>\nH: * dicséretre méltó és magasztos örökkön örökké.<br>\nE: Áldott vagy az égbolt fölött, *<br>\nH: * dicséretre méltó és magasztos örökkön örökké."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Virrasszatok és álljatok készen, * mert nem tudjátok, hogy az Emberfia mikor érkezik! Mt 24,42a és 44 – 2. tónus.",
+                    "text": "Virrasszatok és álljatok készen, * mert nem tudjátok, hogy az Emberfia mikor érkezik! Mt 24,42a és 44 – 2. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 21,1-4",
+                    "teaser": "Isten nem az adomány nagyságát, hanem az adakozó lelkét nézi. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus egy alkalommal megfigyelte, hogyan dobják a gazdagok adományaikat a templom perselyébe. Közben észrevette, hogy egy szegény özvegyasszony két fillért dobott be. Erre megjegyezte: „Bizony, mondom nektek, ez a szegény özvegy többet dobott be, mint bárki más. A többiek ugyanis abból adakoztak, amiben bővelkednek, ez azonban mindent odaadott, ami szegénységéből telt: egész megélhetését.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Oz 2,16b.17b.21-22",
+                    "teaser": "Eljegyezlek magamnak örökre.",
+                    "title": "OLVASMÁNY Ozeás próféta könyvéből\t",
+                    "text": "Ezt mondja az Úr:<br>\nÍme, én kivezetem őt a pusztába, hogy a szívéhez szóljak, hogy úgy válaszoljon, mint ifjúsága napjaiban; mint azokban a napokban amikor feljött Egyiptom földjéről.<br>\nEljegyezlek magamnak örökre, eljegyezlek igazsággal és igazságossággal, jósággal és könyörülettel; eljegyezlek magamnak hűséggel, és te majd megtudod, hogy én vagyok az Úr!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 44,11-12.14-15.16-17",
+                    "teaser": "Válasz: <b>Halljad, leányom, és figyelj, * füledet hajlítsd szavamra!</b> 11. vers.",
+                    "text": "Válasz: <b>Halljad, leányom, és figyelj, * füledet hajlítsd szavamra!</b> 11. vers.<br>\nVagy: <b>Íme, jön a Vőlegény: * menjetek az Úr Krisztus elé!</b> (Vö. Mt 25,6).<br>\nElőénekes: Halljad, leányom, figyelj szavamra, * felejtsd el népedet és atyád házát.<br>\nSzépségedet kívánja a király, * mert ő a te urad, hódolj előtte. <br>\nHívek: Halljad, leányom, és figyelj, * füledet hajlítsd szavamra!<br>\nVagy: Íme, jön a Vőlegény: * menjetek az Úr Krisztus elé!<br>\nE: Belül a királylány csupa szépség, * arannyal van átszőve ruhája. <br>\nSzínpompás ruhában vezetik a királyhoz, * szüzek követik, és barátnői kísérik útján.<br>\nH: Halljad, leányom, és figyelj, * füledet hajlítsd szavamra!<br> \nVagy: Íme, jön a Vőlegény: * menjetek az Úr Krisztus elé!<br>\nE: Ujjongó örömmel vonulnak, * bevonulnak a király házába. <br>\nAtyáid helyett fiaid lesznek, * az egész földön fejedelmekké teszed őket.<br>\nH: Halljad, leányom, és figyelj, * füledet hajlítsd szavamra!<br>\nVagy: Íme, jön a Vőlegény: * menjetek az Úr Krisztus elé!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Íme, az okos szűz, † akit az Úr ébren talált, * és amikor megérkezett az Úr, bement vele a menyegzőre. – 5. tónus. ",
+                    "text": "Íme, az okos szűz, † akit az Úr ébren talált, * és amikor megérkezett az Úr, bement vele a menyegzőre. – 5. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 25,1-13",
+                    "teaser": "Íme, jön a Vőlegény! Menjetek eléje! ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben Jézus a következő példabeszédet mondta tanítványainak:<br>\nA mennyek országa olyan, mint az a tíz szűz, akik vették lámpáikat, és kimentek a vőlegény elé. Öten közülük balgák voltak, öten pedig okosak. A balgák fogták a lámpásukat, de olajat nem vittek magukkal; az okosak azonban korsóikban olajat is vittek lámpásaikhoz. Késett a vőlegény, s ők mind elálmosodtak és elaludtak. Az éjszaka közepén egyszerre kiáltás hangzott: „Íme, a vőlegény! Menjetek eléje!” Erre a szüzek mindnyájan fölébredtek és felszították lámpásaikat. A balgák kérték az okosakat: „Adjatok az olajotokból, mert lámpásaink kialvóban vannak!” Az okosak ezt válaszolták: „Nem lehet, nehogy nekünk is, nektek is kevés legyen. Inkább menjetek el a kereskedőkhöz, és vegyetek magatoknak!” Míg azok vásárolni mentek, megérkezett a vőlegény, és akik készen voltak, bementek vele a menyegzőre; az ajtó pedig bezárult. Később megérkezett a többi szűz is. Így szóltak: „Uram, Uram! Nyiss ajtót nekünk!” De ő így válaszolt: „Bizony, mondom nektek, nem ismerlek titeket!”<br>\nVirrasszatok tehát, mert nem ismeritek sem a napot, sem az órát!",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

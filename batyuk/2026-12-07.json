@@ -1,0 +1,103 @@
+{
+    "date": {
+        "ISO": "2026-12-07",
+        "dayOfYear": "341",
+        "dayofWeek": "1",
+        "dayofWeekText": "hétfő"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-12-07",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "2",
+            "dayofWeek": 1,
+            "weekOfPsalter": "2",
+            "season": "0",
+            "seasonText": "adventi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Ambrus püspök és egyháztanító",
+            "readingsBreviarId": "7.12.",
+            "volumeOfBreviary": "I",
+            "celebrationType": "emléknap",
+            "title": "Szent Ambrus püspök és egyháztanító (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "egyháztanítók",
+                    "@Id": "4"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "ADV021Hetfo",
+            "readingsId": "12-07",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Iz 35,1-10",
+                    "teaser": "Jön az Úr, hogy megszabadítsa népét. A fogságból hazatérőknek ő maga épít jó utat. Boldogok, akik azon járhatnak! ",
+                    "title": "OLVASMÁNY Izajás próféta könyvéből",
+                    "text": "Örüljön a puszta és a kiaszott vidék, ujjongjon a sivatag, és viruljon, mint a liliom. Virulva viruljon és örömében ujjongva daloljon! Mert övé a Libanon dicsősége, a Kármel és a Sáron pompája. Meglátják az Úr dicsőségét, Istenünk fönségét.<br>\nErősítsétek meg az elernyedt kezeket, és a roskadozó térdeket szilárdítsátok meg! Mondjátok a csüggedt szívűeknek: „Bátorság! Ne féljetek! Íme, eljön Istenetek, eljön, hogy bosszút álljon és megfizessen. Maga az Isten jön el, hogy szabadulást hozzon nektek.”<br>\nAkkor megnyílik a vakok szeme, és a siketek füle hallani fog. Ugrándozik majd a sánta, mint a szarvas, és a némák nyelve ujjongva ujjong. Mert vizek fakadnak a pusztában, és folyóvizek a sivatagban.<br>\nA száraz vidék tóvá változik, a szomjas föld vizek forrásává. A sakálok egykori lakóhelyén zöldellő fű és nád terem. És egy tiszta út vezet majd át rajta, úgy fogják hívni: a szentek útja. Tisztátalan nem léphet rá, sem a balgák nem bolyongnak rajta.<br>\nNem lesz ott oroszlán, és más ragadozó sem jár arra; a megváltottak vándorolnak rajta, akiknek az Úr szabadulást szerzett, azok térnek vissza rajta. Éneket zengve érnek a Sionra, és örök boldogságot tükröz az arcuk. Öröm és ujjongás jár a nyomukban, mert fájdalom és siralom nem lesz többé.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 84,9ab-10.11-12.13-14",
+                    "teaser": "Válasz: <b>Íme, jön a mi <u>U</u>runk, Istenünk, * és üd<u>vöz</u>ít minket.</b> (Iz 35,4d - 1 D<sup><small>2</small></sup> tónus.)",
+                    "text": "Válasz: <b>Íme, jön a mi <u>U</u>runk, Istenünk, * és üd<u>vöz</u>ít minket.</b> (Iz 35,4d - 1 D<sup><small>2</small></sup> tónus.)<br>\nElőénekes: Hadd halljam, mit mond az én <u>U</u>ram, Istenem, * mert népének és szentjeinek <u>bé</u>két ígér.<br>\nAz istenfélőhöz valóban <u>kö</u>zel az üdvösség, * hogy országukba di<u>cső</u>ség költözzék.<br>\nHívek: <b>Íme, jön a mi <u>U</u>runk, Istenünk, * és üd<u>vöz</u>ít minket.</b><br>\nE: Irgalom és hűség majd <u>egy</u>másra lelnek, * csókot vált az igazság <u>és</u> a béke.<br>\nA földből a <u>hű</u>ség kisarjad, * és az igazságosság tekint <u>le</u> az égből. <br>\nH: <b>Íme, jön a mi <u>U</u>runk, Istenünk, * és üd<u>vöz</u>ít minket.</b><br>\nE: Az Úr az ő jóságát <u>meg</u>mutatja, * földünk is meg<u>hoz</u>za termését. <br>\nIgazság jár az Úr előtt, * és béke a lába nyomában.<br>\nH: <b>Íme, jön a mi <u>U</u>runk, Istenünk, * és üd<u>vöz</u>ít minket.</b>"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Íme, jön a föld Ura s <u>Ki</u>rálya, * leoldja rólunk a <u>bű</u>nök láncát. (5. tónus.)",
+                    "text": "Íme, jön a föld Ura s <u>Ki</u>rálya, * leoldja rólunk a <u>bű</u>nök láncát. (5. tónus.)"
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 5,17-26",
+                    "teaser": "A béna meggyógyítása mutatja, hogy köztünk van a megjövendölt Gyógyító.",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Egyik napon, amikor Jézus tanított, farizeusok és törvénytudók is ültek körülötte, akik Galilea és Júdea különböző falvaiból és Jeruzsálemből jöttek. Az Úr ereje akkor arra indította Jézust, hogy gyógyítson.<br>\nEkkor néhány férfi egy béna embert hozott hordágyon. Be akarták vinni a házba, hogy eléje tegyék, de a tömeg miatt nem fértek hozzá. Ezért fölmentek a tetőre, és azon át bocsátották le ágyastul a középre, Jézus elé. Hitük láttára Jézus így szólt: „Ember, bocsánatot nyertek bűneid.” Erre az írástudók és a farizeusok azt gondolták magukban: „Ki ez, hogy így mer káromkodni? Ki bocsáthatja meg a bűnöket? Nemde egyedül Isten?”<br>\nJézus pedig gondolataikba látva megszólalt: „Miért gondolkodtok így magatokban? Mi könnyebb, ha azt mondom: »Bocsánatot nyertek bűneid!« – vagy azt: »Kelj föl és járj!«? Tudjátok meg tehát, hogy az Emberfiának van hatalma a földön a bűnök megbocsátására.” Ezzel a bénához fordult: „Mondom neked, kelj föl, fogd ágyadat, és menj haza!” Erre ő a szemük láttára tüstént fölkelt. Fogta ágyát, amelyen feküdt, és Istent magasztalva hazament. Erre mindnyájukat ámulat fogta el, magasztalták Istent, és félelemmel eltelve mondogatták: „Csodadolgokat láttunk ma.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Ef 3,8-12",
+                    "teaser": "Csodálatraméltó hivatás, hirdetni a pogányok között Krisztus felfoghatatlan gazdagságát. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak az efezusiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nNekem, az összes szent közül a legkisebbnek jutott osztályrészül az a kegyelem, hogy Krisztus felfoghatatlan gazdagságát hirdessem a pogányoknak, és megvilágosítsak minden embert, hogyan valósult meg ez a titok, amely kezdettől fogva el volt rejtve a mindent teremtő Istenben, hogy most az Egyház által az Isten szerfölött sokrétű bölcsessége nyilvánvalóvá legyen a mennyei fejedelemségek és hatalmasságok előtt. Ez volt az ő örök szándéka, amelyet Krisztus Jézusban, a mi Urunkban megvalósított. A benne való hit által van reményünk és biztonságos utunk Istenhez.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 88,2-3.4-5.21-22.25 és 27",
+                    "teaser": "Válasz: <b>Hadd énekeljem örökké * Urunknak irgalmas jóságát.</b> Vö. 2. vers.",
+                    "text": "Válasz: <b>Hadd énekeljem örökké * Urunknak irgalmas jóságát.</b> Vö. 2. vers.<br>\nElőénekes: A Úr irgalmáról éneklek örökkön-örökké, * hűségedet nemzedékről nemzedékre hirdeti ajkam.<br>\nÍgy szóltál: † „Irgalmam szilárdan áll mindörökké.” * Valóban, a te hűséged erős, miként a mennybolt.<br>\nHívek: Hadd énekeljem örökké * Urunknak irgalmas jóságát.<br>\nE: Választottammal szövetséget kötöttem, * megesküdtem szolgámnak, Dávidnak.<br>\nMegerősítem ivadékodat örökre, * és megszilárdítom trónodat nemzedékről nemzedékre.<br>\nH: Hadd énekeljem örökké * Urunknak irgalmas jóságát.<br>\nE: Kiválasztottam szolgámat, Dávidot, * szent olajommal felkentem.<br>\nBiztos támasza kezem lesz, * karom teszi őt erőssé.<br>\nH: Hadd énekeljem örökké * Urunknak irgalmas jóságát.<br>\nE: Vele lesz hűségem és kegyelmem, * magasra emelkedik feje az én nevemben.<br>\nÍgy szólít majd engem: † „Atyám vagy nékem, * Istenem és üdvöm sziklája.”<br>\nH: Hadd énekeljem örökké * Urunknak irgalmas jóságát."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem. Jn 10,14 – 8 G. tónus.",
+                    "text": "Jézus mondja: † Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem. Jn 10,14 – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 10,11-16",
+                    "teaser": "A jó Pásztor életét adja juhaiért. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Abban az időben Jézus így szólt:<br>\nÉn vagyok a jó pásztor. A jó pásztor életét adja a juhokért. A béres azonban, aki nem pásztor, akinek a juhok nem a sajátjai, otthagyja a juhokat, és elfut, amikor látja, hogy jön a farkas. A farkas aztán elragadja és szétkergeti őket. A béres azért fut el, mert béres, és nem törődik a juhokkal.<br>\nÉn vagyok a jó pásztor. Ismerem enyéimet, és enyéim is ismernek engem, – mint ahogy az Atya ismer engem, és én ismerem az Atyát. Életemet adom a juhokért. De más juhaim is vannak, amelyek nem ebből az akolból valók. Ezeket is vezetnem kell. Hallgatni fognak szavamra, és egy nyáj lesz és egy pásztor.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

@@ -1,0 +1,79 @@
+{
+    "date": {
+        "ISO": "2026-10-08",
+        "dayOfYear": "281",
+        "dayofWeek": "4",
+        "dayofWeekText": "csütörtök"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-10-08",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "27",
+            "dayofWeek": 4,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "3",
+            "required": "1",
+            "name": "Szűz Mária, Magyarok Nagyasszonya, Magyarország főpátronája",
+            "readingsBreviarId": "8.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "főünnep",
+            "title": "Szűz Mária, Magyarok Nagyasszonya, Magyarország főpátronája (főünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "Szűz Mária",
+                    "@Id": "8"
+                }
+            ],
+            "celebrationKey": 0,
+            "readingsId": "10-08",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Sir 24,23-31",
+                    "teaser": "Mária reménységünk az életre és minden erényre. ",
+                    "title": "OLVASMÁNY Sirák fiának könyvéből\t",
+                    "text": "Jó illatot fakasztok én, mint a szőlőtő, és virágaimból pompás, dús gyümölcs terem.<br>\nAnyja vagyok én a szép szeretetnek, az istenfélelemnek, a hitnek és a szent reménynek.<br>\nNálam van az út és az igazság minden kegyelme, nálam az élet és erény minden reménye.<br>\nJertek hozzám mind, akik megkívántok engem, és teljetek el gyümölcseimmel. <br>\nMert lelkem édesebb a méznél, és birtoklásom a lépes méznél!<br>\nEmlékezetem él minden idők nemzedékeiben.<br>\nAkik engem esznek, még inkább éheznek, akik engem isznak, még inkább szomjaznak.<br>\nAki reám hallgat, meg nem szégyenül, akik értem fáradnak, nem esnek bűnbe.<br>\nAkik fényt derítenek rám, örök életet nyernek.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Jud 13,18-19",
+                    "teaser": "Válasz: <b>Szent Fiadat, Boldogasszony, kérd e népért!</b> (SzVU! 287/7. 1 D<sup><small>2</small></sup> tónus)",
+                    "text": "Válasz: <b>Szent Fiadat, Boldogasszony, kérd e népért!</b> (SzVU! 287/7. 1 D<sup><small>2</small></sup> tónus)<br>\nVagy: <b>Alleluja.</b> 1. szám.<br>\nElőénekes: Az Úr, a <u>föl</u>séges Isten, * a föld minden asszonyánál jobban megáldott, <u>le</u>ányom, téged.<br>\nÁldott legyen Isten, az ég és föld <u>al</u>kotója, * aki ellenségeink színe előtt dicsőségessé <u>tett</u> ma téged!<br>\nHívek: <b>Szent Fiadat, Boldogasszony, kérd e népért!</b>\n<br>\nVagy: <b>Alleluja.</b><br>\n\nE: Mert nem szűnik meg dicséreted az <u>em</u>berek ajkán, * akik megemlékeznek az Úr <u>ha</u>talmáról.<br>\nFordítsa ezt Isten örök dicsőségedre, és áldjon meg minden jóval <u>mind</u>örökké, * mivel nem kímélted életedet, amikor megaláztatás<u>ban</u> volt részünk.<br>\nH: <b>Szent Fiadat, Boldogasszony, kérd e népért!</b>\n<br>\nVagy: <b>Alleluja.</b><br>\n\nE: Megakadályoztad néped <u>pusz</u>tulását, * mikor Isten színe előtt az igaz <u>ú</u>ton jártál.<br>\nH: <b>Szent Fiadat, Boldogasszony, kérd e népért!</b>\n<br>\nVagy: <b>Alleluja.</b>"
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Gal 4,4-7",
+                    "teaser": "Isten elküldte Fiát, aki asszonytól született. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a galatákhoz írt leveléből \t",
+                    "text": "Testvéreim! <br>\nAmikor elérkezett az idők teljessége, Isten elküldte Fiát, aki asszonytól született, alávetette magát a mózesi törvénynek, hogy felszabadítson minket a törvény szolgaságából, és a fogadott fiúságot elnyerjük.<br>\nMivel pedig Isten fiai vagyunk, Isten szívünkbe elküldte Fiának Lelkét, aki ezt kiáltja: „Abba! Atyám!”<br>\nNem vagy tehát többé szolga, hanem fiú, és ha fiú, akkor Isten kegyelméből örökös is.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Üdvöz légy, Mária, kegyelemmel teljes, az Úr van véled, * áldottabb vagy te minden asszonynál, Lk 1,28 – 8 G. tónus.",
+                    "text": "Üdvöz légy, Mária, kegyelemmel teljes, az Úr van véled, * áldottabb vagy te minden asszonynál, Lk 1,28 – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 1,26-28",
+                    "teaser": "Isten feltárta örök tervét Mária előtt, hogy őt választotta a Megváltó anyjának. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Abban az időben:<br>\nIsten elküldte Gábor angyalt Galilea Názáret nevű városába egy szűzhöz, aki jegyese volt egy férfinak, a Dávid házából való Józsefnek. A szűz neve Mária volt. Az angyal belépett hozzá és így szólt: „Üdvöz légy, kegyelemmel teljes! Az Úr veled van! Áldottabb vagy te minden asszonynál!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van"
+        }
+    ]
+}

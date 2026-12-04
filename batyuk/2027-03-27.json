@@ -1,0 +1,43 @@
+{
+    "date": {
+        "ISO": "2027-03-27",
+        "dayOfYear": "86",
+        "dayofWeek": "6",
+        "dayofWeekText": "szombat"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-03-27",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "6",
+            "dayofWeek": 6,
+            "weekOfPsalter": "2",
+            "season": "8",
+            "seasonText": "szent három nap",
+            "typeLocal": null,
+            "level": "1",
+            "required": "1",
+            "name": "Nagyszombat",
+            "readingsBreviarId": "6P6",
+            "volumeOfBreviary": "II",
+            "celebrationType": "saját szöveg",
+            "title": "Nagyszombat (saját szöveg)",
+            "colorId": "4",
+            "colorText": "lila",
+            "comunia": null,
+            "celebrationKey": 0,
+            "readingsId": "NAB066Szombat",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "teaser": "Nagyszombaton semmi nincs",
+                    "text": "De igazán semmi de semmi, amit ide leírhatunk"
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

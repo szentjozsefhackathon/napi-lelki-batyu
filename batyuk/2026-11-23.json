@@ -1,0 +1,260 @@
+{
+    "date": {
+        "ISO": "2026-11-23",
+        "dayOfYear": "327",
+        "dayofWeek": "1",
+        "dayofWeekText": "hétfő"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-11-23",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "34",
+            "dayofWeek": 1,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "13",
+            "required": "1",
+            "name": "évközi idő 34. hét, hétfő",
+            "readingsBreviarId": "34C1",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "köznap",
+            "title": "évközi idő 34. hét, hétfő (köznap)",
+            "colorId": "3",
+            "colorText": "zöld",
+            "comunia": null,
+            "celebrationKey": 0,
+            "readingsId": "EVK341Hetfo",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Jel 14,1-3.4b-5",
+                    "teaser": "János a szentek seregét látja a mennyben, akik Krisztus nevét viselik homlokukon. ",
+                    "title": "SZENTLECKE a Jelenések könyvéből",
+                    "text": "Én, János, látomásomban láttam, hogy a Bárány a Sion hegyén állott. Vele volt (az üdvözültek serege), az a száznegyvennégyezer, aki homlokán viselte Jézus nevét és az ő Atyjának nevét.\nSzózatot hallottam az égből, mint nagy vizek zúgását és mint erős mennydörgés robaját. A szózat, amelyet hallottam, úgy hangzott, mint amikor a hárfások hárfáikat pengetik. Új éneket énekeltek Isten trónja, a négy élőlény és a vének előtt. Az éneket nem tudta megtanulni senki más, mint az a száznegyvennégyezer, akik meg vannak váltva a földről.<br>\nA Bárány nyomában járnak, bárhová megy. Ők a megváltottak az emberek közül, akiket Isten elsőknek választott ki magának és a Báránynak. Ajkukon nincsen hazugság: szeplőtlen tisztán állnak Isten trónja előtt.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 23,1-4ab.5-6",
+                    "teaser": "Válasz: <b>Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.</b> Vö. 6. vers.",
+                    "text": "Válasz: <b>Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.</b> Vö. 6. vers.<br>\nElőénekes: Az Úré a föld, és ami betölti, * a földkerekség és minden lakója.<br>\nTengerek fölé ő rakta alapját, * s a vizek árján ő tartja szilárdan.<br>\nHívek: Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.<br>\nE: Ki mehet föl az Úr hegyére, * ki állhat meg az ő szent helyén?<br>\nAki ártatlan kezű, tiszta szívű, * akinek az esze nem jár csaláson.<br>\nH: Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.<br>\nE: Az nyer áldást az Úrtól, * és megigazulást üdvözítő Istenétől.<br>\nEz az istenkeresők népe, * amely arcát kutatja Jákob Istenének.<br>\nH: Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Virrasszatok és álljatok készen, * mert nem tudjátok, hogy az Emberfia mikor érkezik! Mt 24,42a és 44 – 2. tónus.",
+                    "text": "Virrasszatok és álljatok készen, * mert nem tudjátok, hogy az Emberfia mikor érkezik! Mt 24,42a és 44 – 2. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 21,1-4",
+                    "teaser": "Isten nem az adomány nagyságát, hanem az adakozó lelkét nézi. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus egy alkalommal megfigyelte, hogyan dobják a gazdagok adományaikat a templom perselyébe. Közben észrevette, hogy egy szegény özvegyasszony két fillért dobott be. Erre megjegyezte: „Bizony, mondom nektek, ez a szegény özvegy többet dobott be, mint bárki más. A többiek ugyanis abból adakoztak, amiben bővelkednek, ez azonban mindent odaadott, ami szegénységéből telt: egész megélhetését.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2026-11-23",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "34",
+            "dayofWeek": 1,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Szent I. Kelemen pápa és vértanú",
+            "readingsBreviarId": "23.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Szent I. Kelemen pápa és vértanú (tetszés szerinti emléknap)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "vértanú férfi",
+                    "@Id": "6"
+                },
+                {
+                    "#text": "lelkipásztorok – pápa",
+                    "@Id": "3"
+                }
+            ],
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK341Hetfo",
+            "readingsId": "11-23",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Jel 14,1-3.4b-5",
+                    "teaser": "János a szentek seregét látja a mennyben, akik Krisztus nevét viselik homlokukon. ",
+                    "title": "SZENTLECKE a Jelenések könyvéből",
+                    "text": "Én, János, látomásomban láttam, hogy a Bárány a Sion hegyén állott. Vele volt (az üdvözültek serege), az a száznegyvennégyezer, aki homlokán viselte Jézus nevét és az ő Atyjának nevét.\nSzózatot hallottam az égből, mint nagy vizek zúgását és mint erős mennydörgés robaját. A szózat, amelyet hallottam, úgy hangzott, mint amikor a hárfások hárfáikat pengetik. Új éneket énekeltek Isten trónja, a négy élőlény és a vének előtt. Az éneket nem tudta megtanulni senki más, mint az a száznegyvennégyezer, akik meg vannak váltva a földről.<br>\nA Bárány nyomában járnak, bárhová megy. Ők a megváltottak az emberek közül, akiket Isten elsőknek választott ki magának és a Báránynak. Ajkukon nincsen hazugság: szeplőtlen tisztán állnak Isten trónja előtt.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 23,1-4ab.5-6",
+                    "teaser": "Válasz: <b>Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.</b> Vö. 6. vers.",
+                    "text": "Válasz: <b>Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.</b> Vö. 6. vers.<br>\nElőénekes: Az Úré a föld, és ami betölti, * a földkerekség és minden lakója.<br>\nTengerek fölé ő rakta alapját, * s a vizek árján ő tartja szilárdan.<br>\nHívek: Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.<br>\nE: Ki mehet föl az Úr hegyére, * ki állhat meg az ő szent helyén?<br>\nAki ártatlan kezű, tiszta szívű, * akinek az esze nem jár csaláson.<br>\nH: Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.<br>\nE: Az nyer áldást az Úrtól, * és megigazulást üdvözítő Istenétől.<br>\nEz az istenkeresők népe, * amely arcát kutatja Jákob Istenének.<br>\nH: Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Virrasszatok és álljatok készen, * mert nem tudjátok, hogy az Emberfia mikor érkezik! Mt 24,42a és 44 – 2. tónus.",
+                    "text": "Virrasszatok és álljatok készen, * mert nem tudjátok, hogy az Emberfia mikor érkezik! Mt 24,42a és 44 – 2. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 21,1-4",
+                    "teaser": "Isten nem az adomány nagyságát, hanem az adakozó lelkét nézi. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus egy alkalommal megfigyelte, hogyan dobják a gazdagok adományaikat a templom perselyébe. Közben észrevette, hogy egy szegény özvegyasszony két fillért dobott be. Erre megjegyezte: „Bizony, mondom nektek, ez a szegény özvegy többet dobott be, mint bárki más. A többiek ugyanis abból adakoztak, amiben bővelkednek, ez azonban mindent odaadott, ami szegénységéből telt: egész megélhetését.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Pét 5,1-4",
+                    "teaser": "Legeltessétek az Istennek rátok bízott nyáját! ",
+                    "title": "SZENTLECKE Szent Péter apostol első leveléből\t",
+                    "text": "Szeretteim! <br>\nAkik közületek elöljárók, azokat mint magam is elöljáró és Krisztus szenvedéseinek tanúja, s egyszer majd nyilvánvalóvá váló dicsőségének is részese, kérem: legeltessétek az Istennek rátok bízott nyáját; viseljétek gondját ne kényszerből, hanem önként, az Isten szándéka szerint; ne haszonlesésből, hanem buzgóságból. Ne zsarnokoskodjatok a választottak fölött, hanem legyetek a nyájnak példaképei. Ha majd megjelenik a legfőbb Pásztor, elnyeritek a dicsőség hervadhatatlan koszorúját.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 88,2-3.4-5.21-22.25 és 27",
+                    "teaser": "Válasz: <b>Hadd énekeljem örökké * Urunknak irgalmas jóságát.</b> Vö. 2. vers.",
+                    "text": "Válasz: <b>Hadd énekeljem örökké * Urunknak irgalmas jóságát.</b> Vö. 2. vers.<br>\nElőénekes: A Úr irgalmáról éneklek örökkön örökké, * hűségedet nemzedékről nemzedékre hirdeti ajkam.<br>\nÍgy szóltál: † „Irgalmam szilárdan áll mindörökké.” * Valóban, a te hűséged erős, miként a mennybolt.<br>\nHívek: Hadd énekeljem örökké * Urunknak irgalmas jóságát.<br>\nE: Választottammal szövetséget kötöttem, * megesküdtem szolgámnak, Dávidnak.<br>\nMegerősítem ivadékodat örökre, * és megszilárdítom trónodat nemzedékről nemzedékre.<br>\nH: Hadd énekeljem örökké * Urunknak irgalmas jóságát.<br>\nE: Kiválasztottam szolgámat, Dávidot, * szent olajommal felkentem.<br>\nBiztos támasza kezem lesz, * karom teszi őt erőssé.<br>\nH: Hadd énekeljem örökké * Urunknak irgalmas jóságát. <br>\nE: Vele lesz hűségem és kegyelmem, * magasra emelkedik feje az én nevemben.<br>\nÍgy szólít majd engem: † „Atyám vagy nékem, * Istenem és üdvöm sziklája.”<br>\nH: Hadd énekeljem örökké * Urunknak irgalmas jóságát."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Jöjjetek, kövessetek engem, * én emberek halászává teszlek benneteket! Mk 1,17 – 5. tónus. ",
+                    "text": "Jézus mondja: † Jöjjetek, kövessetek engem, * én emberek halászává teszlek benneteket! Mk 1,17 – 5. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 16,13-19",
+                    "teaser": "Te Péter vagy, azaz kőszikla, és én erre a sziklára építem Egyházamat. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben amikor Jézus Fülöp Cezáreájának vidékére ért, megkérdezte tanítványaitól: „Kinek tartják az emberek az Emberfiát?” Ezt válaszolták: „Van, aki Keresztelő Jánosnak, van, aki Illésnek, mások Jeremiásnak vagy valamelyik prófétának.”<br>\nŐ tovább kérdezte őket: „Hát ti, kinek tartotok engem?” Simon Péter válaszolt: „Te vagy a Krisztus, az élő Isten Fia.” Erre Jézus azt mondta neki: „Boldog vagy, Simon, Jónás fia, mert nem a test és a vér nyilatkoztatta ki ezt neked, hanem az én mennyei Atyám. Ezért mondom neked, hogy te Péter vagy, és én erre a sziklára építem Egyházamat, s a pokol kapui nem vesznek erőt rajta. Neked adom a mennyek országának kulcsait: Amit megkötsz a földön, meg lesz kötve a mennyben is, és amit feloldasz a földön, fel lesz oldva a mennyben is.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2026-11-23",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "34",
+            "dayofWeek": 1,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Szent Kolumbán apát",
+            "readingsBreviarId": "23.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Szent Kolumbán apát (tetszés szerinti emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – papok",
+                    "@Id": "1"
+                },
+                {
+                    "#text": "szerzetes",
+                    "@Id": "9"
+                }
+            ],
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK341Hetfo",
+            "readingsId": "11-23",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Jel 14,1-3.4b-5",
+                    "teaser": "János a szentek seregét látja a mennyben, akik Krisztus nevét viselik homlokukon. ",
+                    "title": "SZENTLECKE a Jelenések könyvéből",
+                    "text": "Én, János, látomásomban láttam, hogy a Bárány a Sion hegyén állott. Vele volt (az üdvözültek serege), az a száznegyvennégyezer, aki homlokán viselte Jézus nevét és az ő Atyjának nevét.\nSzózatot hallottam az égből, mint nagy vizek zúgását és mint erős mennydörgés robaját. A szózat, amelyet hallottam, úgy hangzott, mint amikor a hárfások hárfáikat pengetik. Új éneket énekeltek Isten trónja, a négy élőlény és a vének előtt. Az éneket nem tudta megtanulni senki más, mint az a száznegyvennégyezer, akik meg vannak váltva a földről.<br>\nA Bárány nyomában járnak, bárhová megy. Ők a megváltottak az emberek közül, akiket Isten elsőknek választott ki magának és a Báránynak. Ajkukon nincsen hazugság: szeplőtlen tisztán állnak Isten trónja előtt.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 23,1-4ab.5-6",
+                    "teaser": "Válasz: <b>Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.</b> Vö. 6. vers.",
+                    "text": "Válasz: <b>Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.</b> Vö. 6. vers.<br>\nElőénekes: Az Úré a föld, és ami betölti, * a földkerekség és minden lakója.<br>\nTengerek fölé ő rakta alapját, * s a vizek árján ő tartja szilárdan.<br>\nHívek: Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.<br>\nE: Ki mehet föl az Úr hegyére, * ki állhat meg az ő szent helyén?<br>\nAki ártatlan kezű, tiszta szívű, * akinek az esze nem jár csaláson.<br>\nH: Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.<br>\nE: Az nyer áldást az Úrtól, * és megigazulást üdvözítő Istenétől.<br>\nEz az istenkeresők népe, * amely arcát kutatja Jákob Istenének.<br>\nH: Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Virrasszatok és álljatok készen, * mert nem tudjátok, hogy az Emberfia mikor érkezik! Mt 24,42a és 44 – 2. tónus.",
+                    "text": "Virrasszatok és álljatok készen, * mert nem tudjátok, hogy az Emberfia mikor érkezik! Mt 24,42a és 44 – 2. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 21,1-4",
+                    "teaser": "Isten nem az adomány nagyságát, hanem az adakozó lelkét nézi. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus egy alkalommal megfigyelte, hogyan dobják a gazdagok adományaikat a templom perselyébe. Közben észrevette, hogy egy szegény özvegyasszony két fillért dobott be. Erre megjegyezte: „Bizony, mondom nektek, ez a szegény özvegy többet dobott be, mint bárki más. A többiek ugyanis abból adakoztak, amiben bővelkednek, ez azonban mindent odaadott, ami szegénységéből telt: egész megélhetését.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Iz 52,7-10",
+                    "teaser": "Meglátja a föld minden határa, szabadítást szerez Istenünk. ",
+                    "title": "OLVASMÁNY Izajás próféta könyvéből",
+                    "text": "Milyen szép a hegyeken annak a lába, aki jó hírt hoz, aki békét hirdet, örömhírt hoz, kikiáltja a szabadulást, aki azt mondja Sionnak: „Királlyá lett a te Istened” Figyelj csak! Őrszemeid felemelik hangjukat, és mind ujjonganak, mert szemtől szembe látják, hogy visszatér az Úr Sionra.<br>\nUjjongva énekeljetek mindnyájan, Jeruzsálem romjai, mert az Úr megvigasztalja népét és megváltja Jeruzsálemet. Az Úr felemelte szent karját minden nemzet szeme láttára, és meglátja a föld minden határa, hogy szabadítást szerez Istenünk.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 95,1-2a.2b-3.7-8a.10",
+                    "teaser": "Válasz: <b>Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.</b> Vö. 3. vers.",
+                    "text": "Válasz: <b>Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.</b> Vö. 3. vers.<br>\nElőénekes: Énekeljetek az Úrnak új éneket, * minden föld az Úrnak énekeljen.<br>\nÉnekeljetek az Úrnak, áldjátok nevét, * napról napra hirdessétek üdvösségét.<br>\nHívek: Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.<br>\nE: Hirdessétek dicsőségét a nemzetek között, * és csodatetteit minden népnek.<br>\nH: Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.<br>\nE: Népek családjai, adjatok az Úrnak, † adjatok dicsőséget és tiszteletet az Úrnak, * ismerjétek el az Úr nevének dicsőségét.<br>\nH: Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.<br>\nE: Mondjátok a nemzeteknek: * „Az Úr uralkodik!”<br>\nŐ tette a földet szilárddá, és az meg nem inog, * ő ítélkezik a népek fölött igazságban.<br>\nH: Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "„Én a világ világossága vagyok”, mondja a mi Urunk. * „Aki engem követ, övé lesz az élet világossága.” Jn 8,12 – 4 g. tónus. ",
+                    "text": "„Én a világ világossága vagyok”, mondja a mi Urunk. * „Aki engem követ, övé lesz az élet világossága.” Jn 8,12 – 4 g. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 9,57-62",
+                    "teaser": "Követlek téged, bárhová mégy. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Amikor már közel voltak Jézus szenvedésének és megdicsőülésének napjai, útközben valaki így szólt hozzá: „Követlek, bárhová mégy.” Jézus így válaszolt: „A rókának van odúja, az ég madarainak fészke, de az Emberfiának nincs hová fejét lehajtania.”<br>\nEgy másikat Jézus szólított fel: „Kövess engem!” Az így válaszolt: „Uram, engedd meg, hogy előbb elmenjek és eltemessem apámat.” „Hagyd a holtakra, hadd temessék el halottaikat – mondta neki –, te pedig menj, és hirdesd az Isten országát.”<br>\nEgy harmadik ezt mondta neki: „Uram, követlek téged, de engedd meg, hogy előbb elbúcsúzzam a családomtól.” Jézus így válaszolt: „Aki kezét az eke szarvára tette, és mégis hátratekint, nem alkalmas az Isten országára.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

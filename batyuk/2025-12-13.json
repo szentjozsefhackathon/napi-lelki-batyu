@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2025-12-13",
+        "dayOfYear": "347",
+        "dayofWeek": "6",
+        "dayofWeekText": "szombat"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-12-13",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "2",
+            "dayofWeek": 6,
+            "weekOfPsalter": "2",
+            "season": "0",
+            "seasonText": "adventi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Lúcia szűz és vértanú",
+            "readingsBreviarId": "13.12.",
+            "volumeOfBreviary": "I",
+            "celebrationType": "emléknap",
+            "title": "Szent Lúcia szűz és vértanú (emléknap)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "vértanú nő",
+                    "@Id": "15"
+                },
+                {
+                    "#text": "szüzek",
+                    "@Id": "11"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "ADV026Szombat",
+            "readingsId": "12-13",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Sir 48,1-4.9-11",
+                    "teaser": "Illés próféta megjelenése mindig az Úr közeledését jelenti.Ezért várta őt a nép Jézus korában Keresztelő János személyében, és várja a világ végére is. ",
+                    "title": "OLVASMÁNY Sirák fia könyvéből",
+                    "text": "(Isten elküldte népéhez Mózest és az ősatyákat.) Azután, mint a tűzvész, Illés próféta jött, kinek szava lángolt, mint az égő fáklya. Éhínséget hozott rájuk, és haragjában megtizedelte őket. Az Úr szavával elzárta az eget, és tüzet hozott le háromszor az égből. Illés, mily nagy voltál csodatetteiddel! Ki tarthatná magát olyan nagynak, mint te vagy? Tüzes forgószélben magasba ragadtattál, szekéren, amellyel tüzes lovak száguldottak. Rólad írták, hogy az ítélet idején csillapítod az Úr haragját; az apák szívét fiaik felé fordítod, és helyre állítod Jákob törzseit. Boldogok mind, akik téged láttak, akik a te barátságodban hunytak el.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 79,2ac és 3b.15-16.18-19",
+                    "teaser": "Válasz: <b>Téríts meg <u>min</u>ket, Istenünk, * ragyogtasd ránk arcodat, és szabadok le<u>szünk</u>.</b> (4. vers. - 4. g tónus)",
+                    "text": "Válasz: <b>Téríts meg <u>min</u>ket, Istenünk, * ragyogtasd ránk arcodat, és szabadok le<u>szünk</u>.</b> (4. vers. - 4. g tónus)<br>\nElőénekes: Figyelj ránk, Iz<u>ra</u>el pásztora, * ragyogj fel, aki trónolsz a kerubok fö<u>lött</u>.<br>\nMutasd meg <u>ha</u>talmadat, * jöjj, hogy megszabadíts min<u>ket</u>!<br>\nHívek: <b>Téríts meg <u>min</u>ket, Istenünk, * ragyogtasd ránk arcodat, és szabadok le<u>szünk</u>.</b><br>\nE: Seregek Ura, fordulj hozzánk, tekints <u>le</u> az égből, * lásd és látogasd meg ezt a sző<u>lőt</u>.<br>\nVédd meg, amit <u>job</u>bod ültetett, * és az emberfiát, akit magadnak megerősítet<u>tél</u>.<br>\nH: <b>Téríts meg <u>min</u>ket, Istenünk, * ragyogtasd ránk arcodat, és szabadok le<u>szünk</u>.</b><br>\nE: Jobbod embere fölé <u>tárd</u> ki kezedet, * az emberfia fölé, akit magadnak megerősítet<u>tél</u>.<br>\nNem hagyunk el többé, <u>él</u>tess bennünket, * és mi segítségül hívjuk ne<u>ve</u>det.<br>\nH: <b>Téríts meg <u>min</u>ket, Istenünk, * ragyogtasd ránk arcodat, és szabadok le<u>szünk</u>.</b>"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Készítsétek elő az Úr útját, egyengessétek <u>ös</u>vényét, * és minden ember meglátja az Üdvözítőt, akit elküld <u>az</u> Isten. (Lk 3,4 és 6 – 2. tónus.)",
+                    "text": "Készítsétek elő az Úr útját, egyengessétek <u>ös</u>vényét, * és minden ember meglátja az Üdvözítőt, akit elküld <u>az</u> Isten. (Lk 3,4 és 6 – 2. tónus.)"
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 17,10-13",
+                    "teaser": "Keresztelő Jánosban beteljesedik Illés próféta második eljövetele is: de nemcsak az Előhírnököt nem ismeri fel a nép, hanem magát a Megváltót sem. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Színeváltozása után tanítványai megkérdezték Jézust: „Miért mondják az írástudók, hogy előbb Illésnek kell eljönnie?” Ő így felelt: „Illés eljön ugyan, és helyreállít mindent, én azonban azt mondom nektek, hogy Illés már eljött, de nem ismerték föl, és kényük-kedvük szerint bántak vele. Így szenved majd az Emberfia is tőlük.” Ekkor értették meg a tanítványok, hogy Keresztelő Jánosról beszélt nekik.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "2Kor 10,17–11,2",
+                    "teaser": "Eljegyeztelek benneteket egy férfival, hogy mint tiszta szüzeket vezesselek el Krisztushoz. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt második leveléből",
+                    "text": "Testvéreim!<br>\nAki dicsekszik, az Úrban dicsekedjék. Mert nem az a megbízható, aki önmagát ajánlja, hanem akit az Isten ajánl.<br>\nBárcsak eltűrnétek részemről egy kis oktalanságot. Sőt viseljetek el engem is. Én ugyanis Isten szeretetének féltékenységével féltelek titeket, mert eljegyeztelek benneteket egy férfival, hogy mint tiszta szüzeket vezesselek el Krisztushoz benneteket.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 30,3cd-4.6 és 8ab.16bc és 17",
+                    "teaser": "Válasz: <b>Én Uram, én Istenem, * kezedbe ajánlom lelkemet.</b> Vö. 6. vers,",
+                    "text": "Válasz: <b>Én Uram, én Istenem, * kezedbe ajánlom lelkemet.</b> Vö. 6. vers,<br>\nElőénekes: Légy oltalmazó sziklaváram és megerősített házam, * hogy megszabadíts engem!<br>\nErősségem és menedékem te vagy nékem, * nevedért vezess és irányíts engem!<br>\nHívek: Én Uram, én Istenem, * kezedbe ajánlom lelkemet.<br>\nE: Kezedbe ajánlom lelkemet, * megváltottál engem, Uram, igazság Istene.<br>\nUjjongok és örvendezem irgalmasságod miatt, * mert kicsiny voltomat tekintetre méltattad.<br>\nH: Én Uram, én Istenem, * kezedbe ajánlom lelkemet.<br>\nE: Ragadj ki az ellenség kezéből, * és azoktól, akik üldöznek engem.<br>\nRagyogjon föl arcod szolgád fölött, * irgalmasságodban szabadíts meg engem.<br>\nH: Én Uram, én Istenem, * kezedbe ajánlom lelkemet."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Íme, az okos szűz, † akit az Úr ébren talált, * és amikor megérkezett az Úr, bement vele a menyegzőre. – 5. tónus. ",
+                    "text": "Íme, az okos szűz, † akit az Úr ébren talált, * és amikor megérkezett az Úr, bement vele a menyegzőre. – 5. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 25,1-13",
+                    "teaser": "Íme, jön a Vőlegény! Menjetek eléje! ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben Jézus a következő példabeszédet mondta tanítványainak:<br>\nA mennyek országa olyan, mint az a tíz szűz, akik vették lámpáikat, és kimentek a vőlegény elé. Öten közülük balgák voltak, öten pedig okosak. A balgák fogták a lámpásukat, de olajat nem vittek magukkal; az okosak azonban korsóikban olajat is vittek lámpásaikhoz. Késett a vőlegény, s ők mind elálmosodtak és elaludtak. Az éjszaka közepén egyszerre kiáltás hangzott; „Íme, a vőlegény! Menjetek eléje!” Erre a szüzek mindnyájan fölébredtek és felszították lámpásaikat. A balgák kérték az okosakat: „Adjatok az olajotokból, mert lámpásaink kialvóban vannak!” Az okosak ezt válaszolták: „Nem lehet, nehogy nekünk is, nektek is kevés legyen. Inkább menjetek el a kereskedőkhöz, és vegyetek magatoknak!” Míg azok vásárolni mentek, megérkezett a vőlegény, és akik készen voltak, bementek vele a menyegzőre; az ajtó pedig bezárult. Később megérkezett a többi szűz is. Így szóltak: „Uram, Uram! Nyiss ajtót nekünk!” De ő így válaszolt: „Bizony, mondom nektek, nem ismerlek titeket!”<br>\nVirrasszatok tehát, mert nem ismeritek sem a napot, sem az órát! ",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

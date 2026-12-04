@@ -1,0 +1,79 @@
+{
+    "date": {
+        "ISO": "2025-07-02",
+        "dayOfYear": "183",
+        "dayofWeek": "3",
+        "dayofWeekText": "szerda"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-07-02",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "13",
+            "dayofWeek": 3,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "7",
+            "required": "1",
+            "name": "Szűz Mária látogatása Erzsébetnél (Sarlós Boldogasszony)",
+            "readingsBreviarId": "2.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "ünnep",
+            "title": "Szűz Mária látogatása Erzsébetnél (Sarlós Boldogasszony) (ünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "Szűz Mária",
+                    "@Id": "8"
+                }
+            ],
+            "celebrationKey": 0,
+            "readingsId": "07-02",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Szof 3,14-18",
+                    "teaser": "Az Úr, Izrael királya közötted él. ",
+                    "title": "OLVASMÁNY Szofoniás próféta könyvéből\t",
+                    "text": "Dalolj, Sion leánya, zengj éneket, Izrael! Örülj és ujjongj egész szívedből, Jeruzsálem leánya! Nem hajtja végre rajtad az ítéletet az Úr, elűzte ellenségedet, Izraelnek az Úr a királya, ne félj többé semmi rossztól! Azon a napon így szólnak majd Jeruzsálemhez: Ne félj, Sion! Ne lankadjon kezed! Veled van az Úr, a te Istened, az erős Szabadító! Örül majd neked nagy örömmel, újjáéleszt szeretetével, örül majd neked ujjongó örömmel, mintha ünnepet ülne. A balsorsot elfordítottam tőled, hogy ne viseld többé a gyalázatot.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Iz 12,2-3.4bcd.5-6",
+                    "teaser": "Válasz: <b>Nagy a ti körötökben * Izrael szentje!</b> (6 b. vers. - 4. g tónus)",
+                    "text": "Válasz: <b>Nagy a ti körötökben * Izrael szentje!</b> (6 b. vers. - 4. g tónus)<br>\nElőénekes: Íme, Isten az én üdvösségem, * bízom benne, és nem félek.<br>\nMert az Úr az én erősségem és dicsőségem, * ő lett nékem szabadulásom.<br>\nÖrömmel meríttek majd vizet * az üdvösség forrásaiból.<br>\nHívek: Nagy a ti körötökben * Izrael szentje! <br>\nE: Adjatok hálát az Úrnak, * magasztaljátok az ő nevét.<br>\nA népek közt hirdessétek tetteit, * emlékezzetek meg arról, hogy Fölséges az ő neve.<br>\nH: Nagy a ti körötökben * Izrael szentje! <br>\nE: Zengjetek dalt az Úrnak, mert csodás dolgokat művelt: * tudja meg az egész világ!<br>\nUjjongjatok és dicséretet mondjatok, Sion lakói, * mert nagy a ti körötökben Izrael szentje.<br>\nH: Nagy a ti körötökben * Izrael szentje!"
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 12,9-16b",
+                    "teaser": "Segítsetek a szenteken, ha szükségben vannak, gyakoroljátok a vendégszeretetet. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből ",
+                    "text": "Testvéreim! <br>\nSzeressetek tettetés nélkül. Irtózzatok a rossztól, ragaszkodjatok a jóhoz. A testvéri szeretetben legyetek gyöngédek egymáshoz, a tiszteletadásban előzzétek meg egymást. A buzgóságban ne lankadjatok! Legyetek tüzes lelkületűek: az Úrnak szolgáltok. A reményben legyetek derűsek, a nyomorúságban béketűrők, az imádságban állhatatosak.<br>\nSegítsetek a szenteken, ha szükségben vannak, gyakoroljátok a vendégszeretetet. Áldjátok üldözőiteket, áldjátok és ne átkozzátok őket. Azokkal, akik örülnek, örüljetek, és a sírókkal sírjatok. Éljetek egyetértésben. Ne legyetek fennhéjázók, hanem alkalmazkodjatok az egyszerű emberekhez.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Boldog vagy, Szűz Mária, † mert hitted, hogy beteljesedik mindaz, * amit az Úr mondott néked. Vö. Lk 1,45 – 5. tónus. ",
+                    "text": "Boldog vagy, Szűz Mária, † mert hitted, hogy beteljesedik mindaz, * amit az Úr mondott néked. Vö. Lk 1,45 – 5. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 1,39-56",
+                    "teaser": "Erzsébet így szólt: Hogyan lehet az, hogy Uramnak anyja látogat el hozzám? ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Azokban a napokban Mária útra kelt, és a hegyek közé, Júda egyik városába sietett. Belépett Zakariás házába, és köszöntötte Erzsébetet. Amikor Erzsébet meghallotta Mária köszöntését, szíve alatt megmozdult a magzat, és a Szentlélek betöltötte Erzsébetet. Hangos szóval így kiáltott: „Áldott vagy te az asszonyok között, és áldott a te méhednek gyümölcse! De hogyan lehet az, hogy Uramnak anyja látogat el hozzám? Mert íme, amikor fülembe csendült köszöntésed szava, örvendezve felujjongott méhemben a magzat! Boldog, aki hitt annak beteljesedésében, amit az Úr mondott neki.” Mária megszólalt:<br>\n„Magasztalja lelkem az Urat, és szívem ujjong megváltó Istenemben! Mert tekintetre méltatta alázatos szolgálóleányát, lám, ezentúl boldognak hirdet engem minden nemzedék. Nagy dolgokat művelt velem a Hatalmas, Szentséges az ő neve!<br>\nIrgalma nemzedékről nemzedékre száll, mindazokra, akik félik őt. Nagyszerű dolgot tett karja ereje, széjjelszórta mind a gőgös szívűeket. Lesöpörte trónjukról a hatalmasokat, és felmagasztalta az alázatosakat. Az éhezőket elhalmozta minden jóval, de a gazdagokat elküldte üres kézzel. Felkarolta gyermekét, Izraelt, megemlékezve irgalmasságáról, amint atyáinknak megígérte: Ábrahámnak és utódainak mindörökre.” Mária ott maradt még körülbelül három hónapig, azután visszatért az otthonába. ",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": ""
+        }
+    ]
+}

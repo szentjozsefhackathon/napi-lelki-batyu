@@ -1,0 +1,79 @@
+{
+    "date": {
+        "ISO": "2026-08-20",
+        "dayOfYear": "232",
+        "dayofWeek": "4",
+        "dayofWeekText": "csütörtök"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-08-20",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "20",
+            "dayofWeek": 4,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": "Kalocsa-Kecskemét és Szatmár: a (fő)egyházmegye védőszentje; főünnep",
+            "level": "3",
+            "required": "1",
+            "name": "Szent István király, Magyarország fővédőszentje",
+            "readingsBreviarId": "20.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "főünnep",
+            "title": "Szent István király, Magyarország fővédőszentje (főünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "szent férfiak",
+                    "@Id": "10"
+                }
+            ],
+            "celebrationKey": 0,
+            "readingsId": "08-20",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Péld 4,10-15.18-27",
+                    "teaser": "Szent István király intelme: Járjunk az igaz úton. ",
+                    "title": "OLVASMÁNY a Példabeszédek könyvéből\t",
+                    "text": "Hallgasd meg, fiam, fogadd el szavaimat, akkor megsokasodnak életed esztendei.<br>\nMegmutatom neked a bölcsesség útját, egyenes lesz az út, amelyen vezetlek.<br>\nSemmi sem gátolja lépteidet, amikor jársz, és ha gyorsan szaladsz, akkor sem botlasz meg.<br>\nTartsd meg intelmemet, ne tágíts tőle! Őrizd meg, hiszen ez a te életed!<br>\nNe lépj a gonoszok ösvényére, és a gonosztevők útján ne járj!<br>\nHagyd el s ne menj rajta tovább, kanyarodj el tőle, úgy folytasd utadat!<br>\nAz igaz ember útja olyan, mint a hajnal pirkadása, amely egyre világosabb, míg fényes nappal nem lesz.<br>\nA gonoszok útja olyan, mint a sötét éjszaka, maguk sem tudják, miben botlanak meg.<br>\nFiam, figyelj szavaimra, nyisd ki füledet a beszédeimre!<br>\nNe téveszd el őket soha a szemed elől, és őrizd meg a szíved közepében!<br>\nMert élet annak, aki megleli őket, gyógyulás az egész testének.<br>\nNagy gonddal őrizd a szívedet, mert hiszen belőle indul ki az élet.<br>\nTartsd távol magadtól a száj hamisságát, távolítsd el az ajkak álnokságát!<br>\nEgyenest előre nézzen a szemed, legyen egyenes a szemed pillantása.<br>\nEgyengess sima utat a lábadnak, legyenek biztosak mind az útjaid.<br>\nSe jobbra, se balra ne térj le az útról, és a gonosztól tartsd távol a lábad.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 65,1-2.8.9 és 16.17",
+                    "teaser": "Válasz: <b>Légy áldott, Szent István király!</b> (10. tónus, 13. szám.)",
+                    "text": "Válasz: <b>Légy áldott, Szent István király!</b> (10. tónus, 13. szám.)<br>\nVagy: <b>Alleluja, alleluja.</b> 10. szám.<br>\nElőénekes: Minden föld dicsérje Is<u>tent</u>, † dicső nevének zsoltárt <u>zeng</u>jetek, * magasztaló éne<u>ket</u> mondjatok.<br>\nHívek: <b>Légy áldott, Szent István király!</b><br>\nVagy: <b>Alleluja, alleluja.</b><br>\nE: Áldjátok Istenünket, <u>nem</u>zetek, * dicsőségéről éne<u>ket</u> zengjetek. <br>\nH: <b>Légy áldott, Szent István király!</b><br>\nVagy: <b>Alleluja, alleluja.</b><br>\nE: Életet ő ad <u>lel</u>künkbe, * s lábunkat meginog<u>ni</u> nem hagyja.<br>\nH: <b>Légy áldott, Szent István király!</b><br>\nVagy: <b>Alleluja, alleluja.</b><br>\nE: Mindnyájan, kik félitek az Is<u>tent</u>, † jertek, <u>hall</u>játok: * elbeszélem, mily nagy csodákat <u>tett</u> vélem.<br>\nH: <b>Légy áldott, Szent István király!</b><br>\nVagy: <b>Alleluja, alleluja.</b><br>\nE: Ajkam hozzá <u>ki</u>áltott, * nyelvem dicséretet mon<u>dott</u> néki.<br>\nH: <b>Légy áldott, Szent István király!</b><br>\nVagy: <b>Alleluja, alleluja.</b>"
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Ef 4,17-24",
+                    "teaser": "Öltsétek magatokra az új embert, aki Istenhez hasonló! ",
+                    "title": "SZENTLECKE Szent Pál apostolnak az efezusiakhoz írt leveléből",
+                    "text": "Testvéreim!<br> \nAzt mondom nektek, sőt figyelmeztetlek titeket az Úrban: Ne éljetek úgy, mint a pogányok, akik hiábavalóságokon\njártatják az eszüket. Elméjükre sötétség borult, elidegenedtek az istenes élettől tudatlanságukban, amely szívük megátalkodottságának következménye. Lelkileg eltompulva kicsapongásra adták magukat, és kapzsiságból mindenféle ocsmányságot művelnek.<br>\nTi azonban nem ezt tanultátok Krisztustól, ha valóban őrá hallgattok, és megtanultátok, hogy az igazság Jézusban van. Tehát eddigi életmódotokkal ellentétben vessétek le a régi embert, akit a csalóka vágyakozások romlásba döntenek. Újuljatok meg lélekben és érzéseitekben! Öltsétek magatokra az új embert, aki Istenhez hasonló, igaz és valóban szent teremtmény.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Ha megmaradtok tanításomban, valóban az én tanítványaim lesztek, * megismeritek az igazságot, s az igazság tesz szabaddá titeket. Jn 8,31b és 32 – 5. tónus. ",
+                    "text": "Ha megmaradtok tanításomban, valóban az én tanítványaim lesztek, * megismeritek az igazságot, s az igazság tesz szabaddá titeket. Jn 8,31b és 32 – 5. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 7,24-29",
+                    "teaser": "Az okos ember a házát sziklára építette. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben Jézus így szólt tanítványaihoz:<br>\nMindaz, aki meghallgatja szavaimat és szerintük cselekszik, ahhoz az okos emberhez hasonlít, aki a házát sziklára építette. Szakadt a zápor, ömlött az ár, süvített a szél, és nekizúdult a háznak, de az nem dőlt össze, mert sziklára épült.<br>\nAki viszont hallgatja szavaimat, de nem követi azokat, ahhoz az ostoba emberhez hasonlít, aki a házát homokra építette. Szakadt a zápor, ömlött az ár, süvített a szél, nekizúdult a háznak, az összedőlt, és nagy romhalmaz lett belőle.<br>\nEzzel Jézus befejezte beszédét. A nép elragadtatással hallgatta tanítását, mert úgy tanított, mint akinek hatalma van, nem úgy, mint az írástudók.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van"
+        }
+    ]
+}

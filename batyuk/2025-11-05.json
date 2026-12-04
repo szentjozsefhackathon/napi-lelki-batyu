@@ -1,0 +1,79 @@
+{
+    "date": {
+        "ISO": "2025-11-05",
+        "dayOfYear": "309",
+        "dayofWeek": "3",
+        "dayofWeekText": "szerda"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-11-05",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "31",
+            "dayofWeek": 3,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": "Nagyszombat, Besztercebánya, Nyitra, Rozsnyó: tetszés szerinti emléknap",
+            "level": "7",
+            "required": "1",
+            "name": "Szent Imre herceg",
+            "readingsBreviarId": "5.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "ünnep",
+            "title": "Szent Imre herceg (ünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "szent férfiak",
+                    "@Id": "10"
+                }
+            ],
+            "celebrationKey": 0,
+            "readingsId": "11-05",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bölcs 4,7-15",
+                    "teaser": "Az élet igazi értékét nem a hosszú, hanem a feddhetetlen tiszta élet adja. ",
+                    "title": "OLVASMÁNY a Bölcsesség könyvéből\t",
+                    "text": "Az igaz ember akkor is elnyeri a teljes boldogságot, ha fiatalon ragadja el a halál. Az emberi élet értékét ugyanis nem a hosszú öregkor adja meg, és nem az évek számával mérik érdemét. A lelki bölcsesség az igazi ősz haj: a feddhetetlen tiszta élet az igazi öregség. Az Isten kedvét találta benne: szerette és magához vette őt a bűnösök közül, akiknek körében élt. Kiragadta őt közülük, hogy a gonoszság meg ne rontsa gondolkodását, és a hamisság meg ne fertőzze lelkületét. A bűnös élet káprázata ugyanis elvakít, hogy ne lássuk a jót; a szenvedély szédülete elsodorja az ártatlan lelket. Fiatalon halt meg, mégis teljes életpályát futott be. Lelke kedves volt az Isten előtt, azért sietve kimentette őt a bűnösök közül. Az emberek látják ezt, de nem értik, és szívükben sem érzik, hogy Isten jóságos és irgalmas szentjeihez, és választottainak életére gondot visel. Az elhunyt igaz elítéli az életben maradt gonoszokat. A hamar tökéletessé lett ifjúkor pedig a bűnös életét. Látják ugyanis a bölcsnek végét, de nem értik, mit rendelt felőle az Úr, és miért helyezte őt az Úr biztonságba.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,9.10.11.12.13.14",
+                    "teaser": "Válasz: <b>Én Uram, Istenem, * taníts meg tetszésed szerint élnem!</b> (12b. vers. - 4. g tónus)",
+                    "text": "Válasz: <b>Én Uram, Istenem, * taníts meg tetszésed szerint élnem!</b> (12b. vers. - 4. g tónus)<br>\nElőénekes: Hogyan tisztíthatja meg útját az ifjú? * Úgy, hogy megtartja tanításodat.<br>\nEgész szívemből téged kereslek, * ne engedd, hogy parancsaidtól eltérjek.<br>\nHívek: Én Uram, Istenem, * taníts meg tetszésed szerint élnem!<br>\nE: Szívem mélyére rejtem szavadat, * nehogy vétkezzem ellened. <br>\nÁldott vagy, Uram, Istenem, * taníts meg igazságaidra engem! <br>\nH: Én Uram, Istenem, * taníts meg tetszésed szerint élnem! <br>\nE: Elsorolom ajkammal * szádnak minden rendelését.<br>\nVégzéseid útján nagyobb örömre találok, * mint bármilyen gazdagságban.<br>\nH: Én Uram, Istenem, * taníts meg tetszésed szerint élnem!"
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 8,28-30",
+                    "teaser": "Isten arra rendelt minket, hogy fiának képmását öltsük magunkra.",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nTudjuk, hogy az Istent szeretőknek minden a javukra válik, hiszen ő saját elhatározásából választotta ki őket. Akiket ugyanis előre ismert, azokat eleve arra rendelte, hogy Fiának képmását öltsék magukra. Így lesz ő elsőszülött a sok testvér között.<br>\nAkiket előre erre rendelt, azokat meg is hívta, akiket meghívott, azokat igazzá tette, akiket pedig igazzá tett, azokat meg is dicsőítette.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Imádkozva virrasszatok szüntelen, * hogy az Emberfia elé méltón álljatok. Lk 21,36 – 8 G. tónus.",
+                    "text": "Imádkozva virrasszatok szüntelen, * hogy az Emberfia elé méltón álljatok. Lk 21,36 – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 12,35-40",
+                    "teaser": "Álljatok mindig készen! ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Abban az időben Jézus így szólt tanítványaihoz: „Csípőtök legyen felövezve, kezetekben pedig égő gyertya legyen. Hasonlítsatok az olyan emberekhez, akik urukra várnak, hogy mihelyt megérkezik a menyegzőről és zörget, rögtön ajtót nyissanak neki.<br>\nBoldogok azok a szolgák, akiket uruk megérkezésekor ébren talál. Bizony, mondom nektek, felövezi magát, asztalhoz ülteti őket, körüljár és felszolgál nekik. És ha a második vagy a harmadik őrváltáskor érkezve is így találja őket, boldogok azok a szolgák.<br>\nGondoljátok meg: ha tudná a házigazda, hogy melyik órában jön a tolvaj, nem engedné betörni házába. Éberen várjátok tehát az Emberfiát, mert eljön abban az órában, amikor nem is gondoljátok.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": ""
+        }
+    ]
+}

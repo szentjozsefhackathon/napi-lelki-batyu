@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2027-06-11",
+        "dayOfYear": "162",
+        "dayofWeek": "5",
+        "dayofWeekText": "péntek"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-06-11",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "10",
+            "dayofWeek": 5,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Barnabás apostol",
+            "readingsBreviarId": "11.6.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Szent Barnabás apostol (emléknap)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "apostolok",
+                    "@Id": "5"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK105Pentek",
+            "readingsId": "06-11",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "2Kor 4,7-15",
+                    "teaser": "Isten, aki Jézust feltámasztotta, minket is feltámaszt Jézussal együtt. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt második leveléből",
+                    "text": "Testvéreim! <br>\nA hit és a kegyelem kincsét törékeny cserépedényben őrizzük, hogy a rendkívüli erőt Istennek tulajdonítsuk, és ne önmagunknak. Mindenfelől szorongatnak minket, de agyon nem nyomnak; bizonytalanságban vagyunk, de nem esünk kétségbe; üldözést szenvedünk, de elhagyatottak nem vagyunk; földre terítenek, de el nem veszünk; állandóan hordozzuk testünkben Jézus halálát, hogy Jézus élete is nyilvánvaló legyen testünkben. Mert minket, akik élünk, szüntelenül halálra adnak Jézusért, hogy Jézus élete is nyilvánvaló legyen halandó testünkön. Bennünk tehát a halál munkálkodik, bennetek pedig az élet.<br>\nMivel azonban a hitnek ugyanaz a lelke van bennünk, mint amelyről írva van: „Hittem, azért szóltam”, mi is hiszünk, és ezért beszélünk. Hiszen tudjuk, hogy aki az Úr Jézust feltámasztotta, Jézussal együtt minket is feltámaszt majd, és veletek együtt elébe állít. Mert minden értetek van, hogy a kegyelem bőséges kiáradásáért egyre többen adjanak hálát Isten dicsőségére.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 115,10-11.15-16.17-18",
+                    "teaser": "Válasz: <b>Bemutatom néked, Uram, * a dicséret áldozatát.</b> (Vö. 17b. vers. - 4. g tónus)",
+                    "text": "Válasz: <b>Bemutatom néked, Uram, * a dicséret áldozatát.</b> (Vö. 17b. vers. - 4. g tónus)<br>\nElőénekes: Erős az én hitem, bár gyakran mondtam: * „Engem nagyon megaláztak.”<br>\nFélelmemben így szóltam: * „Hazug minden ember!”<br>\nHívek: Bemutatom néked, Uram, * a dicséret áldozatát.<br>\nE: Drága dolog az Úr színe előtt, * szentjei dicső halála.<br>\nÓ, Uram, én a te szolgád vagyok, * szolgád vagyok és szolgálód gyermeke.<br>\nH: Bemutatom néked, Uram, * a dicséret áldozatát.<br>\nE: Bilincseimet széjjeltörted, † bemutatom néked a dicséret áldozatát, * és az Úr nevét hívom segítségül.<br>\nMegadom az Úrnak, amit fogadtam, * egész népének színe előtt. <br>\nH: Bemutatom néked, Uram, * a dicséret áldozatát."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Úgy ragyogtok, mint csillagok az égen, * ha megtartjátok az élet igéit. Fil 2,15d-16a – 6. tónus.",
+                    "text": "Úgy ragyogtok, mint csillagok az égen, * ha megtartjátok az élet igéit. Fil 2,15d-16a – 6. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 5,27-32",
+                    "teaser": "Jézus tanítása a házastársi hűségről. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Jézus a hegyi beszédben így szólt tanítványaihoz:<br>\nHallottátok a parancsot: „Ne törj házasságot!” Én pedig azt mondom nektek, hogy aki bűnös vággyal asszonyra néz, szívében már vétkezett vele. Ha a jobb szemed bűnre visz, vájd ki, és vesd el magadtól. Jobb neked, ha elvész egy testrészed, minthogy egész tested a kárhozatra kerüljön. Ha a jobb kezed visz bűnbe, vágd le azt, és vesd el magadtól. Mert jobb neked, ha egy testrészed vész el, minthogy egész tested a kárhozatra jusson.<br>\nÉs ezt is mondták: „Aki elküldi feleségét, adjon neki válólevelet.” Én pedig azt mondom nektek, hogy aki elküldi feleségét – kivéve hűtlenség esetét –, okot ad neki a házasságtörésre, és aki az elbocsátott nőt veszi feleségül, házasságtörést követ el.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "Infó",
+                    "text": "Ennek az emléknapnak saját olvasmányai vannak."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "ApCsel 11,21b-26;13,1-3",
+                    "teaser": "Barnabás derék ember volt, telve Szentlélekkel és hittel. ",
+                    "title": "SZENTLECKE az Apostolok Cselekedeteiből",
+                    "text": "Azok a hívek, akik az István diakónus miatt kitört üldözés elől szétszéledtek, eljutottak egész Föníciáig, Ciprusig és Antiochiáig.<br>\nVelük volt az Úr segítsége, úgyhogy sokan megtértek, és az Úr hívei lettek.<br>\nEnnek a híre eljutott a jeruzsálemi egyházba is. Ezért elküldték Barnabást Antiochiába. Amikor megérkezett, örvendezve látta az Úr kegyelmét, mindenkit buzdított, hogy őszinte szívvel ragaszkodjék az Úrhoz, mivel derék ember volt, telve Szentlélekkel és hittel. Így aztán nagyon sokan csatlakoztak az Úrhoz.<br>\nBarnabás erre elutazott Tarzusba, hogy fölkeresse Sault. Amikor megtalálta, magával vitte őt Antiochiába. Egy álló esztendőn keresztül részt vettek az összejöveteleken, és nagyon sok embert tanítottak. A tanítványokat először Antiochiában nevezték el krisztusiaknak, azaz keresztényeknek.<br>\nAz antiochiai egyházban több próféta és tanító volt, például Barnabás, a Nigernek nevezett Simon, a cirenei Lúciusz, továbbá Manaén, aki együtt nevelkedett Heródes fejedelemmel, és Saul.\nEgy alkalommal, amikor istentiszteletet tartottak és böjtöltek, így szólt hozzájuk a Szentlélek: „Válasszátok ki Barnabást és Sault arra a munkára, amelyre meghívtam őket!” Erre böjtöltek és imádkoztak, majd rájuk tették kezüket, és útnak indították őket.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 97,1.2-3ab.3cd-4.5-6",
+                    "teaser": "Válasz: <b>Az Úr megmutatta üdvösségét * a nemzetek színe előtt.</b> (Vö. 2b. vers. - 6. tónus)",
+                    "text": "Válasz: <b>Az Úr megmutatta üdvösségét * a nemzetek színe előtt.</b> (Vö. 2b. vers. - 6. tónus)<br>\nElőénekes: Zengjetek az Úrnak új éneket, * csodálatra méltó, amit művelt.<br>\nDiadalt aratott jobbjával, * győzelmet Szentséges karjával.<br>\nHívek: Az Úr megmutatta üdvösségét * a nemzetek színe előtt.<br>\nE: Az Úr megmutatta szabadító erejét, * igazságosságát feltárta a népek előtt.<br>\nEmlékezetébe idézte jóságát és hűségét * Izrael népe iránt.<br>\nH: Az Úr megmutatta üdvösségét * a nemzetek színe előtt. <br>\nE: Meglátta a föld minden határa, * szabadulást Istenünk hozott nekünk.<br>\nMinden földek, zengjetek az Úrnak öröméneket, * ujjongjatok és zsoltárt mondjatok.<br>\nH: Az Úr megmutatta üdvösségét * a nemzetek színe előtt. <br>\nE: Daloljatok az Úrnak citerával, * citerával és zsoltárok hangjával. <br>\nHarsonákkal és zengő kürtökkel * ujjongjatok az Úr és Király előtt.<br>\nH: Az Úr megmutatta üdvösségét * a nemzetek színe előtt."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Menjetek, tegyetek tanítványommá minden népet! * Én veletek vagyok a világ végéig. Mt 28,19a.20b – 5. tónus.",
+                    "text": "Jézus mondja: † Menjetek, tegyetek tanítványommá minden népet! * Én veletek vagyok a világ végéig. Mt 28,19a.20b – 5. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 10,7-13",
+                    "teaser": "Menjetek és hirdessétek: közel van a mennyek országa! ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Jézus e szavakkal küldte a nép közé apostolait:<br>\nMenjetek, és hirdessétek, hogy közel van a mennyek országa! Gyógyítsatok betegeket, támasszatok fel halottakat, tisztítsatok meg leprásokat, és űzzetek ki ördögöket! Ingyen kaptátok, ingyen is adjátok! Ne legyen övetekben se arany, se ezüst, se rézpénz! Ne vigyetek magatokkal úti tarisznyát, se két ruhát, se sarut, se botot! Méltó ugyanis a munkás a kenyerére.<br>\nHa egy városba vagy faluba érkeztek, érdeklődjetek, hogy ki az, aki méltó arra, hogy nála maradjatok, amíg csak el nem távoztok! Amikor pedig beléptek a házba, köszöntsétek a ház népét. Ha érdemes rá a ház, akkor a békétek rászáll; ha pedig érdemtelen, akkor békétek visszaszáll rátok.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

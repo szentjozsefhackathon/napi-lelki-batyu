@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2025-08-01",
+        "dayOfYear": "213",
+        "dayofWeek": "5",
+        "dayofWeekText": "péntek"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-08-01",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "17",
+            "dayofWeek": 5,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Liguori Szent Alfonz Mária püspök és egyháztanító",
+            "readingsBreviarId": "1.8.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Liguori Szent Alfonz Mária püspök és egyháztanító (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – püspökök",
+                    "@Id": "2"
+                },
+                {
+                    "#text": "egyháztanítók",
+                    "@Id": "4"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK175Pentek",
+            "readingsId": "08-01",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Lev 23,1.4-11.15-16.27.34b-37",
+                    "teaser": "A választott népnek mindig meg kell tartania az Úr nagy és szent ünnepeit. ",
+                    "title": "OLVASMÁNY Mózes harmadik könyvéből",
+                    "text": "Az Úr így szólt Mózeshez: „Ezek lesznek az Úr ünnepei, a szent összejövetelek, amelyeket a maguk idejében meg kell tartanotok. Az első hónapban, annak tizennegyedik napján estefelé van az Úr húsvéti átvonulása. A hónap tizenötödik napján pedig a kovásztalan kenyerek ünnepe van az Úr tiszteletére. Hét napon át kovásztalan kenyeret egyetek! Az első nap nagy és szent legyen számotokra, semmiféle szolgai munkát ne végezzetek rajta! Mind a hét napon égőáldozatot mutassatok be az Úrnak! A hetedik nap ismét nagy és szent legyen, semmiféle szolgai munkát ne végezzetek rajta!”<br>\nMajd így beszélt az Úr Mózeshez: „Szólj Izrael fiaihoz, és mondd nekik: Ha majd bejuttok arra a földre, amelyet adok nektek, és learatjátok a termést, vigyetek egy kalászos kévét aratástok zsengéjeként a paphoz, s ő ajánlja fel a szombat után következő napon az Úrnak, és szentelje meg, hogy az Úr kedvesen fogadja tőletek!\nSzámláljatok azután a szombatot követő naptól, amelyen az első kévét felajánlottátok, hét teljes hetet a hetedik hét eltelte után következő napig, azaz ötven napot, és akkor mutassatok be új ételáldozatot az Úrnak!<br>\nA hetedik hónap tizedik napján az engesztelés nagy ünnepe legyen! Nevezzétek szentnek ezt a napot, böjtöljetek, és mutassatok be égőáldozatot az Úrnak!<br>\nA hetedik hónap tizenötödik napjától fogva hét napon át sátoros ünnepet tartsatok az Úrnak! Az első napot nagynak és szentnek hívjátok: semmiféle szolgai munkát ne végezzetek! Mind a hét napon mutassatok be égőáldozatot az Úrnak! A nyolcadik nap ismét nagy és szent legyen! Mutassatok be égőáldozatot az Úrnak, mert az a szent összejövetel napja; semmiféle szolgai munkát ne végezzetek!” Ezek az Úrnak ünnepei, amelyeket nagynak és szentnek kell hívnotok, és amelyeken égőáldozatokat, egészen elégő áldozatokat és ételáldozatokat kell bemutatnotok az Úrnak aszerint, amint azt az egyes napok szertartása megszabja.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 80,3-4.5-6ab.10-11ab",
+                    "teaser": "Válasz: <b>Örvendjetek Istennek, * a mi segítőnknek!</b> (2a. vers. - 5. tónus)",
+                    "text": "Válasz: <b>Örvendjetek Istennek, * a mi segítőnknek!</b> (2a. vers. - 5. tónus)<br>\nElőénekes: Csendüljön a zsoltár, hozzatok dobot, * lágyhangú hárfát citerával.<br>\nFújjátok meg a harsonát újholdkor, * holdtöltekor, a mi nagy ünnepünkön.<br>\nHívek: Örvendjetek Istennek, * a mi segítőnknek!<br>\nE: Izraelben ez a törvény, * így rendelte ezt Jákob Istene.<br>\nŐ hagyta meg ezt Józsefnek, * amikor kivonult Egyiptom földjéről.<br>\nH: Örvendjetek Istennek, * a mi segítőnknek!<br>\nE: Ne legyen soha más istened, * és ne imádj soha idegen istent, <br>\nmert én vagyok a te Urad, Istened, * aki kivezetett téged Egyiptom földjéről.<br>\nH: Örvendjetek Istennek, * a mi segítőnknek!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Az Úr igéje örökké megmarad, * ez az a tanítás, amelyet hirdettek nektek. 1Pét 1,25 – 12. tónus.",
+                    "text": "Az Úr igéje örökké megmarad, * ez az a tanítás, amelyet hirdettek nektek. 1Pét 1,25 – 12. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 13,54-58",
+                    "teaser": "A názáretiek hitetlen magatartása Jézussal szemben. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Tanító körútján Jézus az ő városába, Názáretbe érkezett, és ott tanított a zsinagógában.<br>\nHallgatói csodálkoztak, és így beszéltek róla: „Honnan van ennek a bölcsessége és csodatevő ereje? Hát nem az ács fia ez? És nem Mária az anyja? Nemde Jakab, József, Simon és Júdás az (unoka)fivérei? És nem itt élnek-e közöttünk az (unoka)nővérei is? Honnét vette hát mindezt?” És csak botránkoztak rajta.\nJézus erre így szólt: „Sehol sem becsülik kevesebbre a prófétát, mint szülőföldjén és otthonában.”<br>\nHitetlenségük miatt nem is művelt ott sok csodát. ",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 8,1-4",
+                    "teaser": "A lélek törvénye, amely a Krisztus Jézusban való életből fakad, felszabadít minket a bűnnek és a halálnak törvényétől. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből ",
+                    "text": "Testvéreim! <br>\nNincs semmi ítéletre méltó azokban, akik Jézus Krisztusban élnek. Hiszen a lélek törvénye, amelyet a Jézus Krisztusban való élet ad, felszabadít minket a bűnnek és a halálnak törvényétől.<br>\nAmire ugyanis az Ószövetségben adott törvény képtelen volt, mert a test miatt erőtlenné vált, azt Isten végrehajtotta. A bűn miatt tulajdon Fiát küldte, a bűnös testhez hasonló alakban. Ő azért jött, hogy elítélje a testben lévő bűnt, hogy beteljesedjék a törvény rajtunk, akik már nem a test, hanem a Lélek szerint élünk.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,9.10.11.12.13.14",
+                    "teaser": "Válasz: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b> 12b. vers.",
+                    "text": "Válasz: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b> 12b. vers.<br>\nElőénekes: Hogyan tisztíthatja meg útját az ifjú? * Úgy, hogy megtartja tanításodat.<br>\nEgész szívemből téged kereslek, * ne engedd, hogy parancsaidtól eltérjek.<br>\nHívek: Én Uram, Istenem, * taníts meg igazságaidra engem!<br>\nE: Szívem mélyére rejtem szavadat, * nehogy vétkezzem ellened. <br>\nÁldott vagy, Uram, Istenem, * taníts meg igazságaidra engem! <br>\nH: Én Uram, Istenem, * taníts meg igazságaidra engem!<br>\nE: Elsorolom ajkammal * szádnak minden rendelését.<br>\nVégzéseid útján nagyobb örömre találok, * mint bármilyen gazdagságban.<br>\nH: Én Uram, Istenem, * taníts meg igazságaidra engem!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Úgy világítson a ti világosságotok az emberek előtt, * hogy lássák jótetteiteket, és mennyei Atyátokat dicsőítsék érte! Mt 5,16 – 1 D<sup><small>2</small></sup>. tónus.",
+                    "text": "Úgy világítson a ti világosságotok az emberek előtt, * hogy lássák jótetteiteket, és mennyei Atyátokat dicsőítsék érte! Mt 5,16 – 1 D<sup><small>2</small></sup>. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 5,13-19",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben Jézus így szólt tanítványaihoz:<br>\nTi vagytok a föld sója. De ha a só ízét veszti, mivel sózzák meg? Nem való az egyébre, mint hogy kidobják, s eltapossák az emberek.\nTi vagytok a világ világossága. A hegyen épült várost nem lehet elrejteni. Lámpát sem azért gyújtanak, hogy a véka alá rejtsék, hanem a lámpatartóra teszik, hogy világítson mindenkinek a házban. Úgy világítson a ti világosságtok az emberek előtt, hogy látva jótetteiteket, magasztalják mennyei Atyátokat!<br>\nNe gondoljátok, hogy azért jöttem, hogy megszüntessem a törvényt vagy a prófétákat. Nem megszüntetni jöttem, hanem tökéletessé tenni. Bizony, mondom nektek, amíg az ég és Föld el nem múlik, nem vész el a törvényből sem egy i betű, sem egy vessző, hanem minden érvényben marad. Aki tehát csak egyet is eltöröl akár a legkisebb parancsok közül is, és úgy tanítja az embereket, azt nagyon\nkicsinek fogják hívni a mennyek országában. És mindaz, aki megtartja és tanítja azokat, igen nagy lesz a mennyek országában.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

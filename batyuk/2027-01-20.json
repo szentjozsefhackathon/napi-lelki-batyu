@@ -1,0 +1,349 @@
+{
+    "date": {
+        "ISO": "2027-01-20",
+        "dayOfYear": "20",
+        "dayofWeek": "3",
+        "dayofWeekText": "szerda"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-01-20",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "2",
+            "dayofWeek": 3,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "13",
+            "required": "1",
+            "name": "évközi idő 2. hét, szerda",
+            "readingsBreviarId": "2C3",
+            "volumeOfBreviary": "III",
+            "celebrationType": "köznap",
+            "title": "évközi idő 2. hét, szerda (köznap)",
+            "colorId": "3",
+            "colorText": "zöld",
+            "comunia": null,
+            "celebrationKey": 0,
+            "readingsId": "EVK023Szerda",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Zsid 7,1-3.15-17",
+                    "teaser": null,
+                    "title": "SZENTLECKE a Zsidókhoz írt levélből",
+                    "text": "Testvéreim! Melkizedek, Szálem királya és a fölséges Isten papja volt. Amikor Ábrahám a királyok legyőzése után visszatért, Melkizedek eléje ment, és megáldotta. Ábrahám ezért tizedet adott neki mindenből.<br>\nMelkizedek neve azt jelenti: az igazságosság királya. Mivel pedig Szálem városának királya, ezért a békesség királya is. Nem ismerjük atyját, anyját, családfáját, sem napjainak kezdetét, sem életének végét. Így Isten Fiához hasonlóan pap marad mindörökké.<br>\nMég világosabb ez akkor, ha Melkizedekhez hasonlóan egy másik pap lép föl – (azaz Jézus) –, aki nem a testi származás törvénye szerint lett pappá, hanem a halhatatlan élet erejéből. Így tanúskodik erről a zsoltár:<br>\n„Te pap vagy mindörökké, Melkizedek rendje szerint.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 109,1.2.3.4",
+                    "teaser": "Válasz: <b>Pap vagy te mindörökké * Melkizedek rendje szerint.</b>",
+                    "text": "Válasz: <b>Pap vagy te mindörökké * Melkizedek rendje szerint.</b>\n(Vö. 4bc. vers. - 6. tónus)<br>\nElőénekes: Így szólt az Úr az én Uramhoz: † „Jobbom felől foglalj helyet, * míg minden ellenségedet lábad alá vetem zsámolyul.” <br>\nHívek. Pap vagy te mindörökké * Melkizedek rendje szerint.<br>\nE: Kinyújtja az Úr Sionból hatalmad vesszejét: * „Ellenségeid között uralkodjál.”<br>\nH: Pap vagy te mindörökké * Melkizedek rendje szerint.<br>\nE: „Születésed napjától tied a királyság, * Szentséges fényességében a hajnalcsillag előtt szültelek téged.”<br>\nH: Pap vagy te mindörökké * Melkizedek rendje szerint.<br>\nE: Megesküdött az Úr, és meg nem bánja: * „Pap vagy te mindörökké Melkizedek rendje szerint.”<br>\nH: Pap vagy te mindörökké * Melkizedek rendje szerint."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus hirdette országának örömhírét, * és minden betegséget meggyógyított a nép körében. Mt 4,23 – 2. tónus.",
+                    "text": "Jézus hirdette országának örömhírét, * és minden betegséget meggyógyított a nép körében. Mt 4,23 – 2. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 3,1-6",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Egy szombati napon Jézus betért a kafarnaumi zsinagógába. Volt ott egy fél kezére béna ember. A farizeusok figyelték Jézust, vajon meggyógyítja-e szombaton. Vádaskodni akartak ugyanis ellene.<br>\nJézus felszólította a béna kezű embert: „Állj ide középre!” Aztán megkérdezte a körülállókat: „Szabad-e szombaton jót vagy rosszat tenni, életet menteni vagy veszni hagyni?” Ők azonban hallgattak.<br>\nErre Jézus szívük keménységén elszomorodva haragosan végignézett rajtuk, aztán így szólt az emberhez: „Nyújtsd ki a kezedet!” A beteg kinyújtotta kezét, és meggyógyult.<br>\nErre a farizeusok kimentek, és tanakodni kezdtek a Heródes-pártiakkal, hogy miként okozhatnák Jézus vesztét.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2027-01-20",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "2",
+            "dayofWeek": 3,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Szent Fábián pápa és vértanú",
+            "readingsBreviarId": "20.1.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Szent Fábián pápa és vértanú (tetszés szerinti emléknap)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "vértanú férfi",
+                    "@Id": "6"
+                },
+                {
+                    "#text": "lelkipásztorok – pápa",
+                    "@Id": "3"
+                }
+            ],
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK023Szerda",
+            "readingsId": "01-20",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Zsid 7,1-3.15-17",
+                    "teaser": null,
+                    "title": "SZENTLECKE a Zsidókhoz írt levélből",
+                    "text": "Testvéreim! Melkizedek, Szálem királya és a fölséges Isten papja volt. Amikor Ábrahám a királyok legyőzése után visszatért, Melkizedek eléje ment, és megáldotta. Ábrahám ezért tizedet adott neki mindenből.<br>\nMelkizedek neve azt jelenti: az igazságosság királya. Mivel pedig Szálem városának királya, ezért a békesség királya is. Nem ismerjük atyját, anyját, családfáját, sem napjainak kezdetét, sem életének végét. Így Isten Fiához hasonlóan pap marad mindörökké.<br>\nMég világosabb ez akkor, ha Melkizedekhez hasonlóan egy másik pap lép föl – (azaz Jézus) –, aki nem a testi származás törvénye szerint lett pappá, hanem a halhatatlan élet erejéből. Így tanúskodik erről a zsoltár:<br>\n„Te pap vagy mindörökké, Melkizedek rendje szerint.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 109,1.2.3.4",
+                    "teaser": "Válasz: <b>Pap vagy te mindörökké * Melkizedek rendje szerint.</b>",
+                    "text": "Válasz: <b>Pap vagy te mindörökké * Melkizedek rendje szerint.</b>\n(Vö. 4bc. vers. - 6. tónus)<br>\nElőénekes: Így szólt az Úr az én Uramhoz: † „Jobbom felől foglalj helyet, * míg minden ellenségedet lábad alá vetem zsámolyul.” <br>\nHívek. Pap vagy te mindörökké * Melkizedek rendje szerint.<br>\nE: Kinyújtja az Úr Sionból hatalmad vesszejét: * „Ellenségeid között uralkodjál.”<br>\nH: Pap vagy te mindörökké * Melkizedek rendje szerint.<br>\nE: „Születésed napjától tied a királyság, * Szentséges fényességében a hajnalcsillag előtt szültelek téged.”<br>\nH: Pap vagy te mindörökké * Melkizedek rendje szerint.<br>\nE: Megesküdött az Úr, és meg nem bánja: * „Pap vagy te mindörökké Melkizedek rendje szerint.”<br>\nH: Pap vagy te mindörökké * Melkizedek rendje szerint."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus hirdette országának örömhírét, * és minden betegséget meggyógyított a nép körében. Mt 4,23 – 2. tónus.",
+                    "text": "Jézus hirdette országának örömhírét, * és minden betegséget meggyógyított a nép körében. Mt 4,23 – 2. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 3,1-6",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Egy szombati napon Jézus betért a kafarnaumi zsinagógába. Volt ott egy fél kezére béna ember. A farizeusok figyelték Jézust, vajon meggyógyítja-e szombaton. Vádaskodni akartak ugyanis ellene.<br>\nJézus felszólította a béna kezű embert: „Állj ide középre!” Aztán megkérdezte a körülállókat: „Szabad-e szombaton jót vagy rosszat tenni, életet menteni vagy veszni hagyni?” Ők azonban hallgattak.<br>\nErre Jézus szívük keménységén elszomorodva haragosan végignézett rajtuk, aztán így szólt az emberhez: „Nyújtsd ki a kezedet!” A beteg kinyújtotta kezét, és meggyógyult.<br>\nErre a farizeusok kimentek, és tanakodni kezdtek a Heródes-pártiakkal, hogy miként okozhatnák Jézus vesztét.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Pét 5,1-4",
+                    "teaser": "Legeltessétek az Istennek rátok bízott nyáját! ",
+                    "title": "SZENTLECKE Szent Péter apostol első leveléből\t",
+                    "text": "Szeretteim!<br>\nAkik közületek elöljárók, azokat mint magam is elöljáró és Krisztus szenvedéseinek tanúja, s egyszer majd nyilvánvalóvá váló dicsőségének is részese, kérem: legeltessétek az Istennek rátok bízott nyáját; viseljétek gondját, ne kényszerből, hanem önként, az Isten szándéka szerint; ne haszonlesésből, hanem buzgóságból. Ne zsarnokoskodjatok a választottak fölött, hanem legyetek a nyájnak példaképei. Ha majd megjelenik a legfőbb Pásztor, elnyeritek a dicsőség hervadhatatlan koszorúját.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 39,2.4ab.7-8a.8b-9.10",
+                    "teaser": "Válasz: <b>Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.</b> Vö. 8a és 9a. vers.",
+                    "text": "Válasz: <b>Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.</b> Vö. 8a és 9a. vers.<br>\nElőénekes: Várva vártam az Urat, * és ő lehajolt hozzám.<br>\nÚj éneket adott az ajkamra, * Istenünknek zengő éneket.<br>\nHívek: Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.<br>\nE: Sem véres, sem ételáldozat nem kellett neked, * fülemet azonban megnyitottad.<br>\nNem követeltél égő- és engesztelő áldozatot, * így szóltam akkor: „Íme, eljövök.”<br>\nH: Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz. <br>\nE: A könyvtekercsben rólam írva áll, * hogy akaratodat teljesítsem.<br>\nErre vágyom, Istenem, * törvényed szívemet örömmel tölti el.<br>\nH: Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz. <br>\nE: Igazságodat hirdetem a nagy közösségben, * ajkam el nem hallgat, Uram, jól tudod.<br>\nH: Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem. (Jn 10,14 – 8 G. tónus.)",
+                    "text": "Jézus mondja: † Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem. (Jn 10,14 – 8 G. tónus.)"
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 21,15-17",
+                    "teaser": "Legeltesd bárányaimat! Legeltesd juhaimat! ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Amikor (feltámadása után egy alkalommal) Jézus megjelent tanítványainak és velük étkezett, megkérdezte Simon Pétertől: „Simon, János fia, jobban szeretsz-e engem, mint ezek?” Péter így szólt: „Igen, Uram, te tudod, hogy szeretlek!” Erre Jézus azt mondta neki: „Legeltesd bárányaimat!” Aztán újra megkérdezte tőle: „Simon, János fia, szeretsz te engem?” Ő azt felelte: „Igen, Uram, tudod, hogy szeretlek!” Erre azt mondta neki: „Legeltesd juhaimat!” Majd harmadszor is megkérdezte tőle: „Simon, János fia, szeretsz engem?” Péter elszomorodott, hogy harmadszor is megkérdezte: „Szeretsz engem?”, és ezt válaszolta: „Uram, te mindent tudsz, azt is tudod, hogy szeretlek!” Jézus pedig ismét ezt mondta: „Legeltesd juhaimat!” ",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2027-01-20",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "2",
+            "dayofWeek": 3,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Szent Sebestyén vértanú",
+            "readingsBreviarId": "20.1.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Szent Sebestyén vértanú (tetszés szerinti emléknap)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "vértanú férfi",
+                    "@Id": "6"
+                }
+            ],
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK023Szerda",
+            "readingsId": "01-20",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Zsid 7,1-3.15-17",
+                    "teaser": null,
+                    "title": "SZENTLECKE a Zsidókhoz írt levélből",
+                    "text": "Testvéreim! Melkizedek, Szálem királya és a fölséges Isten papja volt. Amikor Ábrahám a királyok legyőzése után visszatért, Melkizedek eléje ment, és megáldotta. Ábrahám ezért tizedet adott neki mindenből.<br>\nMelkizedek neve azt jelenti: az igazságosság királya. Mivel pedig Szálem városának királya, ezért a békesség királya is. Nem ismerjük atyját, anyját, családfáját, sem napjainak kezdetét, sem életének végét. Így Isten Fiához hasonlóan pap marad mindörökké.<br>\nMég világosabb ez akkor, ha Melkizedekhez hasonlóan egy másik pap lép föl – (azaz Jézus) –, aki nem a testi származás törvénye szerint lett pappá, hanem a halhatatlan élet erejéből. Így tanúskodik erről a zsoltár:<br>\n„Te pap vagy mindörökké, Melkizedek rendje szerint.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 109,1.2.3.4",
+                    "teaser": "Válasz: <b>Pap vagy te mindörökké * Melkizedek rendje szerint.</b>",
+                    "text": "Válasz: <b>Pap vagy te mindörökké * Melkizedek rendje szerint.</b>\n(Vö. 4bc. vers. - 6. tónus)<br>\nElőénekes: Így szólt az Úr az én Uramhoz: † „Jobbom felől foglalj helyet, * míg minden ellenségedet lábad alá vetem zsámolyul.” <br>\nHívek. Pap vagy te mindörökké * Melkizedek rendje szerint.<br>\nE: Kinyújtja az Úr Sionból hatalmad vesszejét: * „Ellenségeid között uralkodjál.”<br>\nH: Pap vagy te mindörökké * Melkizedek rendje szerint.<br>\nE: „Születésed napjától tied a királyság, * Szentséges fényességében a hajnalcsillag előtt szültelek téged.”<br>\nH: Pap vagy te mindörökké * Melkizedek rendje szerint.<br>\nE: Megesküdött az Úr, és meg nem bánja: * „Pap vagy te mindörökké Melkizedek rendje szerint.”<br>\nH: Pap vagy te mindörökké * Melkizedek rendje szerint."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus hirdette országának örömhírét, * és minden betegséget meggyógyított a nép körében. Mt 4,23 – 2. tónus.",
+                    "text": "Jézus hirdette országának örömhírét, * és minden betegséget meggyógyított a nép körében. Mt 4,23 – 2. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 3,1-6",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Egy szombati napon Jézus betért a kafarnaumi zsinagógába. Volt ott egy fél kezére béna ember. A farizeusok figyelték Jézust, vajon meggyógyítja-e szombaton. Vádaskodni akartak ugyanis ellene.<br>\nJézus felszólította a béna kezű embert: „Állj ide középre!” Aztán megkérdezte a körülállókat: „Szabad-e szombaton jót vagy rosszat tenni, életet menteni vagy veszni hagyni?” Ők azonban hallgattak.<br>\nErre Jézus szívük keménységén elszomorodva haragosan végignézett rajtuk, aztán így szólt az emberhez: „Nyújtsd ki a kezedet!” A beteg kinyújtotta kezét, és meggyógyult.<br>\nErre a farizeusok kimentek, és tanakodni kezdtek a Heródes-pártiakkal, hogy miként okozhatnák Jézus vesztét.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Pét 3,14-17",
+                    "teaser": "Fenyegetéseiktől ne féljetek és ne remegjetek! ",
+                    "title": "SZENTLECKE Szent Péter apostol első leveléből\t",
+                    "text": "Szeretteim!<br>\nMég ha szenvedtek is az igazságért, boldogok vagytok, Fenyegetéseiktől ne féljetek és ne remegjetek!<br>\nUrunkat, Krisztust szentül tiszteljétek szívetekben! Legyetek mindig készen arra, hogy mindenkinek válaszolni tudjatok, aki csak kérdezi, mi az alapja reményeteknek. De ezt szelíden, tiszteletteljesen és jó lelkiismerettel tegyétek, hogy akik Krisztusban való szép életetek miatt gyaláznak titeket, szégyenben maradjanak rágalmaikkal.<br>\nJobb ugyanis – ha Isten úgy akarja – jót cselekedve szenvedni, mint rosszat cselekedve.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 33,2-3.4-5.6-7.8-9",
+                    "teaser": "Válasz: <b>Az Úr kiragadott engem * minden rettegésből!</b> 9a. vers.",
+                    "text": "Válasz: <b>Az Úr kiragadott engem * minden rettegésből!</b> 9a. vers.<br>\nElőénekes: Minden időben áldom az Urat, * dicséretét szüntelenül zengi ajkam.<br>\nLelkem az Úrban dicsekszik, * hallják meg ezt a szelídek és örvendezzenek.<br>\nHívek: Az Úr kiragadott engem * minden rettegésből!<br>\nE: Magasztaljátok az Urat énvelem, * dicsőítsük az ő nevét mindnyájan.<br>\nKerestem az Urat, és ő meghallgatott engem, * és kiragadott minden rettegésből.<br>\nH: Az Úr kiragadott engem * minden rettegésből!<br>\nE: Megvilágosultok, ha az Úrra néztek, * és arcotokat nem éri szégyen.<br>\nAz Úr meghallgatta a szegényt, aki hozzá kiáltott, * és minden szorongatásából kiszabadította.<br>\nH: Az Úr kiragadott engem * minden rettegésből!<br>\nE: Az Úr angyala minden istenfélőt körülsáncol, * és megszabadítja őt.<br>\nÍzleljétek és lássátok, milyen édes az Úr, * boldog az az ember, aki őbenne bízik.<br>\nH: Az Úr kiragadott engem * minden rettegésből!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Boldog, aki a kísértést kiállja, † mert miután kiállta a próbát, * elnyeri az örök élet koronáját. (Jak 1,12 – 3 a. tónus.)",
+                    "text": "Boldog, aki a kísértést kiállja, † mert miután kiállta a próbát, * elnyeri az örök élet koronáját. (Jak 1,12 – 3 a. tónus.)"
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 10,28-33",
+                    "teaser": "Ne féljetek azoktól, akik megölik a testet! ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben Jézus ezt mondta apostolainak: Ne féljetek azoktól, akik megölik a testet, de a lelket nem tudják megölni. Inkább attól féljetek, aki a lelket is, a testet is a pokolba taszíthatja.<br>\nEgy fillérért ugye két verebet adnak? És mégsem hull a földre egy se közülük Atyátok tudta nélkül! Nektek pedig minden szál hajatokat számon tartják! Ne féljetek hát: sokkal többet értek ti a verebeknél!<br>\nHa valaki megvall engem az emberek előtt, én is megvallom őt Atyám előtt, aki a mennyekben van. De ha valaki megtagad engem az emberek előtt, én is megtagadom őt Atyám előtt, aki a mennyekben van.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2027-01-20",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "2",
+            "dayofWeek": 3,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Özséb áldozópap",
+            "readingsBreviarId": "20.1.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Özséb áldozópap (tetszés szerinti emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – papok",
+                    "@Id": "1"
+                }
+            ],
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK023Szerda",
+            "readingsId": "01-20",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Zsid 7,1-3.15-17",
+                    "teaser": null,
+                    "title": "SZENTLECKE a Zsidókhoz írt levélből",
+                    "text": "Testvéreim! Melkizedek, Szálem királya és a fölséges Isten papja volt. Amikor Ábrahám a királyok legyőzése után visszatért, Melkizedek eléje ment, és megáldotta. Ábrahám ezért tizedet adott neki mindenből.<br>\nMelkizedek neve azt jelenti: az igazságosság királya. Mivel pedig Szálem városának királya, ezért a békesség királya is. Nem ismerjük atyját, anyját, családfáját, sem napjainak kezdetét, sem életének végét. Így Isten Fiához hasonlóan pap marad mindörökké.<br>\nMég világosabb ez akkor, ha Melkizedekhez hasonlóan egy másik pap lép föl – (azaz Jézus) –, aki nem a testi származás törvénye szerint lett pappá, hanem a halhatatlan élet erejéből. Így tanúskodik erről a zsoltár:<br>\n„Te pap vagy mindörökké, Melkizedek rendje szerint.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 109,1.2.3.4",
+                    "teaser": "Válasz: <b>Pap vagy te mindörökké * Melkizedek rendje szerint.</b>",
+                    "text": "Válasz: <b>Pap vagy te mindörökké * Melkizedek rendje szerint.</b>\n(Vö. 4bc. vers. - 6. tónus)<br>\nElőénekes: Így szólt az Úr az én Uramhoz: † „Jobbom felől foglalj helyet, * míg minden ellenségedet lábad alá vetem zsámolyul.” <br>\nHívek. Pap vagy te mindörökké * Melkizedek rendje szerint.<br>\nE: Kinyújtja az Úr Sionból hatalmad vesszejét: * „Ellenségeid között uralkodjál.”<br>\nH: Pap vagy te mindörökké * Melkizedek rendje szerint.<br>\nE: „Születésed napjától tied a királyság, * Szentséges fényességében a hajnalcsillag előtt szültelek téged.”<br>\nH: Pap vagy te mindörökké * Melkizedek rendje szerint.<br>\nE: Megesküdött az Úr, és meg nem bánja: * „Pap vagy te mindörökké Melkizedek rendje szerint.”<br>\nH: Pap vagy te mindörökké * Melkizedek rendje szerint."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus hirdette országának örömhírét, * és minden betegséget meggyógyított a nép körében. Mt 4,23 – 2. tónus.",
+                    "text": "Jézus hirdette országának örömhírét, * és minden betegséget meggyógyított a nép körében. Mt 4,23 – 2. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 3,1-6",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Egy szombati napon Jézus betért a kafarnaumi zsinagógába. Volt ott egy fél kezére béna ember. A farizeusok figyelték Jézust, vajon meggyógyítja-e szombaton. Vádaskodni akartak ugyanis ellene.<br>\nJézus felszólította a béna kezű embert: „Állj ide középre!” Aztán megkérdezte a körülállókat: „Szabad-e szombaton jót vagy rosszat tenni, életet menteni vagy veszni hagyni?” Ők azonban hallgattak.<br>\nErre Jézus szívük keménységén elszomorodva haragosan végignézett rajtuk, aztán így szólt az emberhez: „Nyújtsd ki a kezedet!” A beteg kinyújtotta kezét, és meggyógyult.<br>\nErre a farizeusok kimentek, és tanakodni kezdtek a Heródes-pártiakkal, hogy miként okozhatnák Jézus vesztét.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Fil 3,8-14",
+                    "teaser": "Krisztus magával ragadott engem. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a filippiekhez írt leveléből\t",
+                    "text": "Testvéreim! <br>\nUramnak, Krisztus Jézusnak fönséges ismeretéhez mérten mindent szemétnek tartok. Érte mindent elvetettem, sőt szemétnek tekintettem, csakhogy Krisztust elnyerhessem, és hozzá tartozzam. Hiszen nem a mózesi törvény útján váltam igazzá, hanem a Jézus Krisztusba vetett hit révén. Isten ugyanis a hit által tett igazzá, hogy megismerjem őt és feltámadásának erejét, de a szenvedésben is vállaljam vele a közösséget. Így hozzá hasonulok a halálban, hogy ezáltal eljuthassak a halálból a feltámadásra is. Nem mintha már elértem volna vagy már célba értem volna, de futok utána, hogy magamhoz ragadjam, ahogy Krisztus is magával ragadott engem. Testvérek, nem gondolom, hogy máris magamhoz ragadtam, de azt igen, hogy elfelejtem, ami mögöttem van, és nekilendülök annak, ami előttem van. Futok a kitűzött cél felé, az égi hivatás jutalmáért, amelyre Isten meghívott Krisztusban.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 15,1-2a és 5.7-8.11",
+                    "teaser": "Válasz: <b>Istenem, te vagy nékem * az én örökségem!</b> Vö. 5a. vers.",
+                    "text": "Válasz: <b>Istenem, te vagy nékem * az én örökségem!</b> Vö. 5a. vers.<br>\nElőénekes: Istenem, oltalmazz engem, mert benned bízom! * Azt mondom Uramnak: „Istenem te vagy nékem.”<br>\nIsten az én osztályrészem és sorsom kelyhe: * örökségemet tőle várom.<br>\nHívek: Istenem, te vagy nékem * az én örökségem!<br>\nE: Áldom az Urat, mert tanácsot adott nekem, * éjjel-nappal erre tanít szívem mélye.<br>\nMindenkor Istent tartom szemem előtt; * jobbomon ő áll, semmitől sem félek. <br>\nH: Istenem, te vagy nékem * az én örökségem!<br>\nE: Megmutatod nekem az élet útját, * és a végtelen boldogságot, midőn szent orcád látom.<br>\nGyönyörűségre hívtál engem, * jobbod mellett szünet nélkül.<br>\nH: Istenem, te vagy nékem * az én örökségem!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Boldogok a lélekben szegények, * mert övék a mennyek országa. (Mt 5,3 – 1 D<sup><small>2</small></sup>. tónus.)",
+                    "text": "Boldogok a lélekben szegények, * mert övék a mennyek országa. (Mt 5,3 – 1 D<sup><small>2</small></sup>. tónus.)"
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 9,57-62",
+                    "teaser": "Követlek, bárhová mégy is. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Amint Jézus és tanítványai mentek az úton, valaki megszólította őt: „Követlek, bárhová mégy is.” Jézus azonban ezt mondta: „A rókáknak van vackuk, az ég madarainak fészkük, de az Emberfiának nincs hová fejét lehajtania.” Egy másikat felszólított: „Kövess engem!” Az így válaszolt: „Uram, engedd meg, hogy előbb elmenjek és eltemessem apámat.” „Hagyd a holtakra, hadd temessék halottaikat – mondta neki –, te meg menj, és hirdesd az Isten országát.” Egy harmadik ezt mondta neki: „Uram, követlek, de engedd meg, hogy előbb elbúcsúzzam a családomtól.” Jézus így válaszolt: „Aki az eke szarvára teszi kezét és hátrafelé néz, nem alkalmas az Isten országára.”<br>\nEzek az evangélium igéi.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

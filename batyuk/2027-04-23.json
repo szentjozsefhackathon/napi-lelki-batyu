@@ -1,0 +1,115 @@
+{
+    "date": {
+        "ISO": "2027-04-23",
+        "dayOfYear": "113",
+        "dayofWeek": "5",
+        "dayofWeekText": "péntek"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-04-23",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "4",
+            "dayofWeek": 5,
+            "weekOfPsalter": "4",
+            "season": "10",
+            "seasonText": "húsvéti idő",
+            "typeLocal": "Az Esztergom-Budapesti Főegyházmegyében: a főegyházmegye védőszentje; főünnep",
+            "level": "10",
+            "required": "1",
+            "name": "Szent Adalbert (Béla) püspök és vértanú",
+            "readingsBreviarId": "23.4.",
+            "volumeOfBreviary": "II",
+            "celebrationType": "emléknap",
+            "title": "Szent Adalbert (Béla) püspök és vértanú (emléknap)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "vértanú férfi",
+                    "@Id": "6"
+                },
+                {
+                    "#text": "lelkipásztorok – püspökök",
+                    "@Id": "2"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "HUS045Pentek",
+            "readingsId": "04-23",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "ApCsel 13,26-33",
+                    "teaser": "Isten a választott népnek tett ígéretét akkor teljesítette, amikor feltámasztotta Jézust. ",
+                    "title": "SZENTLECKE az Apostolok Cselekedeteiből",
+                    "text": "A pizídiai Antióchiában Pál apostol ezeket mondotta: „Férfiak, testvéreim! Ábrahám nemzetségének fiai és a köztetek levő istenfélők! Az üdvösség híre nekünk szól. Jeruzsálem lakói és vezetői azonban nem ismerték el Jézust. Azáltal pedig, hogy elítélték, beteljesítették a próféták szavát, amelyet minden szombaton olvasnak. Bár semmi halálbüntetésre méltót nem találtak benne, Pilátustól mégis kivégzését követelték. Miután minden beteljesedett, amit róla írtak, levették a keresztfáról, és sírba fektették. Isten azonban feltámasztotta Jézust a halálból, és ő több napon át megjelent azoknak, akik vele együtt jöttek föl Galileából Jeruzsálembe. Ezek most is tanúságot tesznek róla a nép előtt.<br>\nMi is ezt az örömhírt hirdetjük nektek: Isten, atyáinknak tett ígéretét nekünk, az ő utódaiknak azáltal teljesítette, hogy feltámasztotta Jézust, amint a második zsoltárban is meg van írva: Fiam vagy nékem, ma adtam neked életet.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 2,6-7.8-9.10-11",
+                    "teaser": "Válasz: <b>Fiam vagy nékem, * ma adtam neked életet.</b> (Vö. 7. vers. - 2. tónus)",
+                    "text": "Válasz: <b>Fiam vagy nékem, * ma adtam neked életet.</b> (Vö. 7. vers. - 2. tónus)<br>\nVagy: <b>Alleluja.</b> 2. szám.<br>\nElőénekes: „Királyommá őt én magam tettem, * szent hegyemen, Sion hegyén.”<br>\nAz Úr szólt hozzám: † „Fiam vagy nékem, * ma adtam neked életet.”<br>\nHívek: Fiam vagy nékem, * ma adtam neked életet. <br>\nVagy: Alleluja.<br>\nE: „Kérd tőlem, és örökségül adom neked a népeket, * az egész földkerekség lesz a birtokod.<br>\nVasvesszővel kormányzod őket, * és mint cserépedényt törheted össze őket.”<br>\nH: Fiam vagy nékem, * ma adtam neked életet. <br>\nVagy: Alleluja.<br>\nE: Királyok, tehát bölcsek legyetek, * föld bírái, értsétek intésemet.<br> \nSzolgáljatok az Úrnak félelemmel, * hódoljatok előtte rettegéssel!<br>\nH: Fiam vagy nékem, * ma adtam neked életet. <br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † „Én vagyok az út, az igazság és az élet. * Senki sem jut Atyámhoz, csak általam.” Jn 14,6 – 4 g. tónus.",
+                    "text": "Jézus mondja: † „Én vagyok az út, az igazság és az élet. * Senki sem jut Atyámhoz, csak általam.” Jn 14,6 – 4 g. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 14,1-6",
+                    "teaser": "Jézus az út, az igazság és az élet. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből",
+                    "text": "Búcsúbeszédében Jézus így szólt tanítványaihoz:<br>\n„Ne nyugtalankodjék a szívetek! Higgyetek az Istenben, és bennem is higgyetek! Atyám házában sok hely van. Ha nem így lenne, mondtam volna-e: »Elmegyek, és helyet készítek nektek?« Ha majd elmegyek, és helyet készítek nektek, ismét eljövök, és magammal viszlek titeket, hogy ti is ott legyetek, ahol én vagyok. Hiszen ismeritek az utat oda, ahová én megyek!”<br>\nEkkor Tamás így szólt: „Uram, mi nem tudjuk, hová mégy; hogyan ismerhetnénk hát az utat?”<br>\nJézus ezt felelte: „Én vagyok az út, az igazság és az élet. Senki sem juthat el az Atyához, csak általam.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Sir 51,1-12",
+                    "teaser": "Isten a legnagyobb megpróbáltatásban sem hagyja el a benne bízókat. ",
+                    "title": "OLVASMÁNY Sirák fia könyvéből",
+                    "text": "Hadd magasztaljalak Uram, Királyom, és hadd dicsérjelek, üdvözítő Istenem. Magasztalom nevedet, mivel segítőm és oltalmazom lettél, s megóvtad testemet az enyészettől, megoltalmaztál a gonosz nyelv tőrétől, a hazugok ajkától, és megsegítettél a támadókkal szemben; megmentettél nagy irgalmasságod szerint és neved dicsősége szerint az ordítozóktól, akik elnyelni készültek engem; azok kezétől, akik életemre törtek; a sok szorongatástól, amely körülvett; a fojtogató lángoktól, amelyek körülvettek engem, úgyhogy meg nem perzselődtem a tűzben; az alvilág ölének mélyétől; az elvetemült nyelvtől és a hazug beszédtől; a gonosz királytól és az álnok nyelvtől.<br>\nMindhalálig áldom az Urat, mert életem közel járt az alvilághoz, odalent.\nKörülvettek engem mindenfelől, és nem volt, aki segítsen. Olyan embert kerestem, aki segít, de hiába. Megemlékeztem, Uram, irgalmadról, és öröktől fogva végbevitt tetteidről. Mert megmented azokat, akik benned bíznak, és megszabadítod őket az ellenség kezéből.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 33,2-3.4-5.6-7.8-9",
+                    "teaser": "Válasz: <b>Az Úr kiragadott engem * minden rettegésből!</b> 9a. vers.",
+                    "text": "Válasz: <b>Az Úr kiragadott engem * minden rettegésből!</b> 9a. vers.<br>\nElőénekes: Minden időben áldom az Urat, * dicséretét szüntelenül zengi ajkam.<br>\nLelkem az Úrban dicsekszik, * hallják meg ezt a szelídek és örvendezzenek.<br>\nHívek: Az Úr kiragadott engem * minden rettegésből!<br>\nE: Magasztaljátok az Urat énvelem, * dicsőítsük az ő nevét mindnyájan.<br>\nKerestem az Urat, és ő meghallgatott engem, * és kiragadott minden rettegésből.<br>\nH: Az Úr kiragadott engem * minden rettegésből!<br>\nE: Megvilágosultok, ha az Úrra néztek, * és arcotokat nem éri szégyen.<br>\nAz Úr meghallgatta a szegényt, aki hozzá kiáltott, * és minden szorongatásából kiszabadította.<br>\nH: Az Úr kiragadott engem * minden rettegésből!<br>\nE: Az Úr angyala minden istenfélőt körülsáncol, * és megszabadítja őt.<br>\nÍzleljétek és lássátok, milyen édes az Úr, * boldog az az ember, aki őbenne bízik.<br>\nH: Az Úr kiragadott engem * minden rettegésből!"
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Jak 1,2-4.12",
+                    "teaser": "Boldog az az ember, aki a kísértést kiállja. ",
+                    "title": "SZENTLECKE Szent Jakab apostol leveléből",
+                    "text": "Testvéreim!<br>\nTartsátok nagy örömnek, ha különféle megpróbál tatás ér benneteket! jól tudjátok, hogy hitetek próbatétele állhatatosságot eredményez. Állhatatosságtok pedig tegye tökéletessé tetteiteket, hogy tökéletesek és feddhetetlenek legyetek, és így semmilyen tekintetben ne essetek kifogás alá!<br>\nBoldog, aki a kísértést kiállja, mert miután kiállta a próbát, elnyeri az örök élet koronáját, amelyet Isten az őt szeretőknek megígért.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Téged, Isten, dicsérünk, * téged Úrnak ismerünk! Jeles mártírseregek * magasztalnak tégedet. – 6. tónus.",
+                    "text": "Téged, Isten, dicsérünk, * téged Úrnak ismerünk! Jeles mártírseregek * magasztalnak tégedet. – 6. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 15,18-21",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Búcsúbeszédében Jézus így szólt övéihez:<br>\n„Ha a világ gyűlöl titeket, tudjátok meg: engem előbb gyűlölt. Ha a világból volnátok, szeretne titeket a világ, mint övéit. De ti nem vagytok a világból, mert kiválasztottalak titeket a világból: ezért gyűlöl benneteket a világ. Emlékezzetek vissza tanításomra: nem nagyobb a szolga uránál! Ha engem üldöztek, titeket is üldözni fognak. Ha az én tanításomat megtartották, a tiéteket is megtartják.<br>\nMindezt miattam teszik veletek, mert nem ismerik azt, aki küldött engem.\"",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": "(Hitvallás az egyházmegyében van, azon kívül nincs)"
+        }
+    ]
+}

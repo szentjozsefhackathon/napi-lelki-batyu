@@ -1,0 +1,103 @@
+{
+    "date": {
+        "ISO": "2027-09-23",
+        "dayOfYear": "266",
+        "dayofWeek": "4",
+        "dayofWeekText": "csütörtök"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-09-23",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "25",
+            "dayofWeek": 4,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Pietrelcinai Szent Pió áldozópap",
+            "readingsBreviarId": "23.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Pietrelcinai Szent Pió áldozópap (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – papok",
+                    "@Id": "1"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK254Csutortok",
+            "readingsId": "09-23",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Agg 1,1-8",
+                    "teaser": "Nem szabad késlekednünk a templom felépítésével!<br>Ha ebben hanyagok vagyunk, egyéb munkánk is gyümölcstelen lesz. ",
+                    "title": "OLVASMÁNY Aggeus próféta könyvéből",
+                    "text": "Dárius uralkodásának második esztendejében történt. Zorobábelhez, Júdea helytartójához és Józsue főpaphoz Aggeus próféta által szólt az Úr.<br>\n„Ezt üzeni az ég Ura:<br>\nA nép azt hajtogatja: »Nincs még itt az ideje, hogy újra felépítsük az Úr templomát.«<br>\nDe Aggeus próféta által kérdi most az Úr:<br>\nhát annak vajon eljött már az ideje,<br>\nhogy ti díszes palotákban lakjatok,<br>\nmíg az Úr temploma romokban hever?<br>\nÍgy szól az ég Ura:<br>\nGondolkodjatok csak el sorsotokról:<br>\nSokat vetettetek, de keveset takarítottatok be.<br>\nEttetek, de nem laktatok jól.<br>\nIttatok, de nem részegültetek meg.<br>\nVolt ugyan ruhátok, de nem védett meg a hidegtől.<br>\nPénzt ugyan kerestetek, de lyukas erszénybe tettétek,<br>\nígy szól most a Seregek Ura:<br>\nFontoljátok meg sorsotokat!<br>\nInduljatok hát fel a hegyre!<br>\nHozzatok fát, és építsetek templomot,<br>\nhogy kedvemet és dicsőségemet találjam benne. – mondja az Úr.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 149,1-6a és 9b",
+                    "teaser": "Válasz: <b>Népében az Úr kedvét találja, * üdvösségre vezeti a szelídeket.</b> 4a. vers. ",
+                    "text": "Válasz: <b>Népében az Úr kedvét találja, * üdvösségre vezeti a szelídeket.</b> 4a. vers. <br>\nVagy: <b>Alleluja.</b> 3. szám.<br>\nElőénekes: Az Úrnak új dalt énekeljetek, * a szentek közösségében zengjen dicsérete.<br>\nTeremtőjének örvendjen Izrael, * és Sion gyermekei ujjongjanak királyuknak.<br>\nHívek: Népében az Úr kedvét találja, * üdvösségre vezeti a szelídeket. <br>\nVagy: Alleluja.<br>\nE: Nevét körtánccal dicsérjék: * zengjen a zsoltár dobbal és citerával.<br>\nNépében az Úr kedvét találja, * üdvösségre vezeti a szelídeket.<br>\nH: Népében az Úr kedvét találja, * üdvösségre vezeti a szelídeket. <br>\nVagy: Alleluja.<br>\nE: Örvendjenek a szentek dicsőségükben, * pihenőhelyükön is ujjongjanak.<br>\nIsten magasztalása zeng az ajkukon, * összes szentjeinek ez lesz dicsősége.<br>\nH: Népében az Úr kedvét találja, * üdvösségre vezeti a szelídeket. <br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † „Én vagyok az út, az igazság és az élet. * Senki sem jut Atyámhoz, csak általam.” Jn 14,6 – 4 g. tónus.",
+                    "text": "Jézus mondja: † „Én vagyok az út, az igazság és az élet. * Senki sem jut Atyámhoz, csak általam.” Jn 14,6 – 4 g. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 9,7-9",
+                    "teaser": "Heródes Antipászt – aki megölette Keresztelő Jánost – nyugtalanítják a Jézusról kapott hírek. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Heródes, a negyedes fejedelem mindenről értesült, amit Jézus tett és hirdetett.<br>\nNyugtalanság fogta el, mert egyesek azt mondták: János támadt fel a halálból.” Mások szerint: „Illés jelent meg újra.” Voltak, akik azt állították: „A régi próféták közül kelt életre valamelyik.”<br>\nHeródes így töprengett: „Jánost lefejeztettem... Ki lehet hát az, akiről ilyeneket hallok?” És kereste az alkalmat, hogy személyesen láthassa Jézust.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Gal 2,19-20",
+                    "teaser": "Élek, de már nem én, hanem Krisztus él bennem. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a galatákhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nA törvény által meghaltam a törvénynek, hogy Istennek éljek, mert Krisztussal engem is keresztre feszítettek. Élek, de\nmár nem én, hanem Krisztus él énbennem.<br>\nMinthogy azonban most még testben élek, Isten Fiának hitében\nélek, aki szeretett engem, és feláldozta magát értem.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 127,1-2.3.4-5",
+                    "teaser": "Válasz: <b>Boldogok mindazok, * akik az Urat félik.</b> Vö. 1a. vers.",
+                    "text": "Válasz: <b>Boldogok mindazok, * akik az Urat félik.</b> Vö. 1a. vers.<br>\nElőénekes: Boldog mindaz, ki féli az Urat, * aki az ő útjain jár.<br>\nKezed munkájából élhetsz, * boldog leszel, és jól megy sorod.<br>\nHívek: Boldogok mindazok, * akik az Urat félik.<br>\nE: Feleséged olyan, mint a termő szőlőtő, * a te házad bensejében.<br>\nFiaid olyanok, mint az olajfacsemeték, * úgy veszik körül asztalodat.<br>\nH: Boldogok mindazok, * akik az Urat félik.<br>\nE: Íme, ilyen áldásban részesül az az ember, * aki féli az Urat.<br>\nÁldjon meg az Úr Sionból, * hogy lásd Jeruzsálem jólétét életed minden napján.<br>\nH: Boldogok mindazok, * akik az Urat félik."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Imádkozva virrasszatok szüntelen, * hogy az Emberfia elé méltón álljatok. Lk 21,36 – 8 G. tónus.",
+                    "text": "Imádkozva virrasszatok szüntelen, * hogy az Emberfia elé méltón álljatok. Lk 21,36 – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 16,24-27",
+                    "teaser": "Aki elveszíti életét érettem, megtalálja azt. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Abban az időben Jézus így szólt tanítványaihoz:<br>\n„Ha valaki követni akar engem, tagadja meg magát, vegye föl keresztjét és kövessen. Mert mindaz, aki meg akarja menteni életét, elveszíti azt; és aki énértem elveszíti életét, megtalálja azt. Mert mit\nhasznál az embernek, ha az egész világot megnyeri is, de a lelke\nkárt szenved? Mit is adhatna az ember cserébe saját lelkéért?<br>\nAz Emberfia ugyanis el fog jönni Atyjának dicsőségében, angyalai\nkíséretében, és megfizet mindenkinek tettei szerint.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

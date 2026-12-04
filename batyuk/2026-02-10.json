@@ -1,0 +1,109 @@
+{
+    "date": {
+        "ISO": "2026-02-10",
+        "dayOfYear": "41",
+        "dayofWeek": "2",
+        "dayofWeekText": "kedd"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-02-10",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "5",
+            "dayofWeek": 2,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Skolasztika szűz",
+            "readingsBreviarId": "10.2.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Szent Skolasztika szűz (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "szüzek",
+                    "@Id": "11"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK052Kedd",
+            "readingsId": "02-10",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "1Kir 8,22-23.27-30",
+                    "teaser": "Salamon király imája a jeruzsálemi templom szentelésekor.",
+                    "title": "OLVASMÁNY a Királyok első könyvéből",
+                    "text": "Miután a frigyszekrényt átvitték az új templomba, Salamon király Izrael egész gyülekezete előtt odalépett az Úr oltára elé. Kezét kitárta az ég felé, és így imádkozott:<br>\n„Uram, Izrael Istene! Nincs hozzád hasonló Isten sem fenn az égben, sem lenn a földön. Te megtartod szövetségedet és irgalmasságodat szolgáid iránt, akik őszinte szívvel járnak előtted.<br>\nDe hát valóban lehetséges-e, hogy az Isten itt lakozzék a földön? Hiszen a menny és az egek egei sem képesek téged befogadni. Mennyivel kevésbé fogadhat be ez a ház, amelyet én építettem.<br>\nTekints mégis szolgád imájára és könyörgésére, Uram Istenem! Hallgasd meg a dicsérő és kérő imát, amelyet szolgád ma eléd terjeszt! Legyen szemed éjjel és nappal nyitva e ház felett; e hely felett, amelyről kijelentetted: Ott lesz az én lakásom! Hallgasd meg az imádságot, amelyet szolgád e helyen hozzád intéz, és hallgasd meg szolgádnak és választott népednek könyörgését, bármiért is imádkoznak majd ezen a helyen! Halld meg égi lakóhelyedről; és ha meghallod, légy irgalmas!”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 83,3.4.5 és 10.11",
+                    "teaser": "Válasz: <b>Mily kedves a te hajlékod, * Seregek Ura, Istene.</b> (2. vers. - 5. tónus)",
+                    "text": "Válasz: <b>Mily kedves a te hajlékod, * Seregek Ura, Istene.</b> (2. vers. - 5. tónus)<br>\nElőénekes: Szívem és testem * örvendezik az élő Istenben.<br>\nMég a veréb is otthont talál magának, * és a gerle fészket, ahová fiait helyezze.<br>\nHívek: Mily kedves a te hajlékod, * Seregek Ura, Istene.<br>\nE: Boldogok, akik a te házadban laknak, * örökkön-örökké dicsérnek téged.<br>\nIstenünk, oltalmazónk, nézz reánk, * tekints a te fölkented arcára.<br>\nH: Mily kedves a te hajlékod, * Seregek Ura, Istene.<br>\nE: Jobb egy nap a te házadban, * mint ezer nap máshol.<br>\nInkább álljak az Úr házának küszöbén, * minthogy a bűnösök sátrában lakjam.<br>\nH: Mily kedves a te hajlékod, * Seregek Ura, Istene."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Hajlítsd szívemet döntéseidre, Istenem, * jóságosan add nekem törvényedet!\nZsolt 118,36a és 29b – 2. tónus.",
+                    "text": "Hajlítsd szívemet döntéseidre, Istenem, * jóságosan add nekem törvényedet!\nZsolt 118,36a és 29b – 2. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 7,1-13",
+                    "teaser": "Jézus szemére veti a farizeusoknak és az írástudóknak, hogy őseik hagyományai miatt nem tartják meg Isten parancsait.",
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Abban az időben összegyűltek Jézus köré a farizeusok és néhány írástudó Jeruzsálemből. Látták, hogy egyik-másik tanítványa tisztátalan, vagyis mosatlan kézzel eszi a kenyeret. A farizeusok és általában a zsidók ugyanis nem esznek addig, amíg meg nem mossák a kezüket könyékig, így tartják meg az ősök hagyományait. És ha piacról jönnek, addig nem esznek, míg meg nem mosakszanak. S még sok más hagyományhoz is ragaszkodnak: így például a poharak, korsók, rézedények leöblítéséhez.<br>\nA farizeusok és írástudók tehát megkérdezték: „Miért nem követik tanítványaid az ősök hagyományait, miért étkeznek tisztátalan kézzel?”<br>\nEzt a választ adta nekik: „Képmutatók! Találóan jövendölt rólatok Izajás, amint írva van:<br>\nEz a nép ajkával tisztel engem, ám a szíve távol van tőlem.<br>\nHamisan tisztelnek, olyan tanokat tanítván, amelyek csak emberi parancsok.<br>\nAz Isten parancsait nem tartjátok meg, de az emberi hagyományokhoz ragaszkodtok.”<br>\nAzután így folytatta: „Ügyesen kijátsszátok Isten parancsait, hogy a magatok hagyományait megtarthassátok. Mózes azt hirdette: Tiszteld atyádat és anyádat, és aki atyját vagy anyját átkozza, halállal bűnhődjék! Ti ellenben azt tanítjátok: Ha valaki azt mondja atyjának vagy anyjának: amivel segíthetnélek téged, az »korbán« vagyis Istennek szentelt áldozati adomány, annak nem engeditek meg, hogy bármit is tegyen apja vagy anyja érdekében. Így a magatok hagyományával kijátsszátok Isten parancsát, és még sok más ehhez hasonlót tesztek.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "commentary": {
+                "type": "object",
+                "short_title": "Élete",
+                "text": "Szent Skolasztika a nyugati szerzetesség alapítójának, Szent Benedeknek volt az ikertestvére. Fiatalon az Úr szolgálatára adta magát. Eleinte otthon élt, majd testvére példájára kolostorba kívánkozott. Benedek Piombariolában egy kis zárdát épített számára, de ez rövidesen kicsinek bizonyult. Sokat böjtölt, imádkozott, és fáradhatatlanul tevékenykedett az irgalmasság cselekedeteinek gyakorlásában. Szerette a magányt, még testvérével is évente csak egyszer találkozott. Életét Nagy Szent Gergely pápa örökítette meg.<br>Szent Skolasztika megértette és követte az Úr szavát. "
+            },
+            "image": "0210_skolasztika.jpg",
+            "parts2": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Én 8,6-7",
+                    "teaser": "Erős a szerelem, mint a halál. ",
+                    "title": "OLVASMÁNY az Énekek Énekéből",
+                    "text": "Tégy engem mint pecsétet a szívedre, mint pecsétet a karodra! Mert a szerelem erős, mint a halál, könyörtelen a féltékenység, mint az alvilág. Nyila tüzes nyíl, az Úrnak lángja.<br>\nTengernyi víz sem olthatja el a szerelmet, egész folyamok sem tudnák elsodorni. Ha valaki háza egész vagyonát felkínálná is a szerelemért, azt is kevesellnék!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 148,1-2.11-13a.13c-14",
+                    "teaser": "Válasz: <b>Ifjak és szüzek, * dicsérjétek az Úr nevét!</b> 11a. vers.<br> ",
+                    "text": "Válasz: <b>Ifjak és szüzek, * dicsérjétek az Úr nevét!</b> 11a. vers.<br> \nVagy: <b>Alleluja.</b> 8. szám.<br>\nElőénekes: Dicsérjétek az Urat a mennyből, * dicsérjétek őt a magasságban.<br>\nDicsérjétek mindnyájan, angyalok, * dicsérjétek összes mennyei karok.<br>\nHívek: Ifjak és szüzek, * dicsérjétek az Úr nevét! <br>\nVagy: Alleluja.<br>\nE: Föld királyai és minden népek, * fejedelmek és a föld minden bírája, <br>\nifjak és leányok, * öregek és gyermekek, dicsérjétek az Úr nevét. <br>\nH: Ifjak és szüzek, * dicsérjétek az Úr nevét! <br>\nVagy: Alleluja.<br>\nE: Fölsége felülmúlja az eget és a földet, * és ő emeli fel népe fejét. <br>\nDicsérő ének ez minden szentjének, * Izrael fiainak, a népnek, amely közel áll hozzá.<br>\nH: Ifjak és szüzek, * dicsérjétek az Úr nevét!<br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Aki szeret engem, megfogadja szavamat. * Atyám is szeretni fogja, és hozzá költözünk. Jn 14,23 - 8 G. tónus. ",
+                    "text": "Jézus mondja: † Aki szeret engem, megfogadja szavamat. * Atyám is szeretni fogja, és hozzá költözünk. Jn 14,23 - 8 G. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 10,38-42",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t<br> ",
+                    "text": "Abban az időben: Jézus és tanítványai betértek az egyik faluba. Egy Márta nevű asszony befogadta őt házába. Ennek nővére, Mária odaült az Úr lábához és hallgatta szavait.<br>\nMárta meg sürgött-forgott a sok házi dologban. Egyszer csak megállt: „Uram – méltatlankodott –, nem törődöl vele, hogy nővérem egyedül hagy szolgálni? Szólj neki, hogy segítsen nekem.”<br>\nAz Úr azonban így válaszolt: „Márta, Márta, te sok mindennel törődöl, és téged sok minden nyugtalanít, pedig csak egy a szükséges. Mária a jobbik részt választotta. Nem is veszíti el soha.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

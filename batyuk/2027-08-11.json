@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2027-08-11",
+        "dayOfYear": "223",
+        "dayofWeek": "3",
+        "dayofWeekText": "szerda"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-08-11",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "19",
+            "dayofWeek": 3,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Klára szűz",
+            "readingsBreviarId": "11.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Szent Klára szűz (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "szüzek",
+                    "@Id": "11"
+                },
+                {
+                    "#text": "apáca",
+                    "@Id": "12"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK193Szerda",
+            "readingsId": "08-11",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "MTörv 34,1-12",
+                    "teaser": "Nébó hegyén meghal Mózes, Izrael vezére és legnagyobb prófétája. ",
+                    "title": "OLVASMÁNY Mózes ötödik könyvéből",
+                    "text": "Ama napokban Mózes fölment Moáb síkságáról Nébó hegyére, a Jerikóval szemben fekvő Fászga hegység csúcsára. Az Úr megmutatta neki az egész országot: Gálaádot egészen Dán földjéig, egész Neftalit, Efraim és Manassze földjét, Júda egész területét a tenger partjáig, a Délvidéket és a pálmafák városának, Jerikónak terjedelmes rónaságát egészen Szegorig.<br>\nMajd így szólt hozzá az Úr: „Ez az a föld, amelyet esküvel ígértem Ábrahámnak, Izsáknak és Jákobnak, hogy utódaiknak adom. Szemeddel láthatod, de oda be nem mehetsz.”\nAz Úr rendelése szerint ott, Moáb földjén halt meg Mózes, az Úr szolgája. Az Úr temette el Moáb földjén egy völgyben, Bethfegorral szemben. Ezért nem ismeri senki se a sírját mind a mai napig.<br>\nMózes százhúsz esztendős volt, amikor meghalt. Szeme nem volt homályos, és ereje nem fogyatkozott meg. Népe harminc napig siratta őt Moáb síkságán, míg le nem teltek siratásának és gyászolásának napjai.<br>\nEkkor Józsue, Nun fia eltelt a bölcsesség lelkével, mert Mózes rátette a kezét. A nép hallgatott is rá, vagyis úgy cselekedtek, ahogyan az Úr megparancsolta Mózesnek.\nDe olyan próféta nem támadt többé Izraelben, mint Mózes, akivel az Úr szemtől szemben találkozott. Nem volt hozzá hasonló, akit az Úr azért küldött, hogy jeleket és csodákat műveljen Egyiptom egész földjén a fáraó és annak összes szolgái előtt, és aki hatalmas erővel nagy csodajeleket vitt végbe az egész nép szeme láttára.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 65,l-3a.5 és 8.16-17",
+                    "teaser": "Válasz: <b>Áldott legyen az Isten, * aki életre hívta lelkemet!</b> (Vö. 20a. és 9a. - 8. G tónus)",
+                    "text": "Válasz: <b>Áldott legyen az Isten, * aki életre hívta lelkemet!</b> (Vö. 20a. és 9a. - 8. G tónus)<br>\nElőénekes: Minden föld dicsérje az Istent, * dicső nevének zsoltárt zengjetek.<br>\nMagasztaló énekkel mondjátok Istennek: * „Mily csodásak a te műveid!”<br>\nHívek: Áldott legyen az Isten, * aki életre hívta lelkemet!<br>\nE: Jöjjetek, és lássátok Isten műveit, * csodálatos, amit végbevitt. <br>\nÁldjátok Istenünket, nemzetek, * dicsőségéről éneket zengjetek!<br>\nH: Áldott legyen az Isten, * aki életre hívta lelkemet!<br>\nE: Mindnyájan, kik félitek az Istent, † jertek, halljátok: * elbeszélem, mily nagy csodákat tett vélem.<br>\nAjkam hozzá kiáltott, * nyelvem dicséretet mondott néki.<br>\nH: Áldott legyen az Isten, * aki életre hívta lelkemet!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Isten kiengesztelődött Krisztusban a bűnös világgal, * és ránk bízta a kiengesztelődés hirdetését. 2Kor 5,19",
+                    "text": "Isten kiengesztelődött Krisztusban a bűnös világgal, * és ránk bízta a kiengesztelődés hirdetését. 2Kor 5,19"
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 18,15-20",
+                    "teaser": "Testvéri intéssel megmenthetjük hibázó embertársunkat. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Jézus egy alkalommal így oktatta tanítványait:<br>\n„Ha testvéred vétkezik ellened, menj, és figyelmeztesd őt négyszemközt! Ha hallgat rád, megnyerted testvéredet. Ha azonban nem hallgat rád, vigyél magaddal egy vagy két társat, hogy »kettőnek a tanúbizonysága vagy háromé tanúsítsa a dolgot«. Ha rájuk sem hallgat, mondd meg a hívek közösségének! Ha a hívek közösségére sem hallgat, vedd úgy, mintha pogány volna vagy vámos.<br>\nBizony, mondom nektek: Amit megköttök a földön, meg lesz kötve a mennyben is; és amit feloldotok a földön, fel lesz oldva a mennyben is.<br>\nÉs bizony, mondom nektek: Ha ketten közületek valamiben egyetértenek a földön, és úgy kérik, megkapják azt mennyei Atyámtól. Mert ahol ketten vagy hárman összejönnek az én nevemben, ott vagyok közöttük.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Fil 3,8-14",
+                    "teaser": "Törekszem a cél felé, annak a hivatásnak jutalmáért, amelyet Isten onnan felülről adott Jézus Krisztusban. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a filippiekhez írt leveléből ",
+                    "text": "Testvéreim! <br>\nKrisztus Jézusnak fönséges ismeretéhez mérten mindent hátránynak tartok. Érte mindent elvetettem, sőt szemétnek tekintek, csakhogy Krisztust elnyerhessem és hozzá tartozzam. Hiszen nem a törvény útján váltam igazzá, hanem a Jézus Krisztusba vetett hit révén. Isten ugyanis a hit által tett igazzá, hogy megismerjem őt és feltámadásának erejét, de a szenvedésben is vállaljam vele a közösséget. Így hasonló akarok lenni hozzá halálában, hogy ezáltal eljussak a halálból a feltámadásra is.<br>\nNem mintha már elértem volna, vagy már a célban lennék, de futok utána, hogy magamhoz ragadjam, ahogy Krisztus is megragadott engem.<br>\nTestvéreim, nem gondolom, hogy máris magamhoz ragadtam, de azt igen, hogy elfelejtem, ami mögöttem van, és nekilendülök annak, ami előttem van. Futok a kitűzött cél felé, az égi hivatás jutalmáért, amelyre Isten meghívott Krisztusban.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 15,1-2a és 5.7-8.11",
+                    "teaser": "Válasz: <b>Istenem, te vagy nékem * az én örökségem!</b> Vö. 5a. vers.",
+                    "text": "Válasz: <b>Istenem, te vagy nékem * az én örökségem!</b> Vö. 5a. vers.<br>\nElőénekes: Istenem, oltalmazz engem, mert benned bízom! * Azt mondom Uramnak: „Istenem te vagy nékem.”<br>\nIsten az én osztályrészem és sorsom kelyhe: * örökségemet tőle várom.<br>\nHívek: Istenem, te vagy nékem * az én örökségem!<br>\nE: Áldom az Urat, mert tanácsot adott nekem, * éjjel-nappal erre tanít szívem mélye.<br>\nMindenkor Istent tartom szemem előtt; * jobbomon ő áll, semmitől sem félek.<br>\nH: Istenem, te vagy nékem * az én örökségem!<br>\nE: Megmutatod nekem az élet útját, * és a végtelen boldogságot, midőn szent orcád látom.<br>\nGyönyörűségre hívtál engem, * jobbod mellett szünet nélkül.<br>\nH: Istenem, te vagy nékem * az én örökségem!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Boldogok a lélekben szegények, * mert övék a mennyek országa. Mt 5,3 – 1 D<sup><small>2</small></sup>. tónus.",
+                    "text": "Boldogok a lélekben szegények, * mert övék a mennyek országa. Mt 5,3 – 1 D<sup><small>2</small></sup>. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 19,27-29",
+                    "teaser": "Ti, akik elhagytatok mindent és követtetek engem, százannyit kaptok. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Egy alkalommal Péter megkérdezte: „Nézd, mi mindenünket elhagytuk, és követtünk téged. Mi lesz a jutalmunk?” Jézus így válaszolt: „Bizony, mondom nektek: ti, akik követtetek engem: a világ megújulásakor, amikor az Emberfia dicsőséges trónjára ül, együtt ültök majd vele tizenkét trónon, hogy ítélkezzetek Izrael tizenkét törzse felett. Sőt mindaz, aki elhagyja értem otthonát, testvéreit, nővéreit, atyját, anyját, gyermekeit vagy földjét, százannyit kap, és elnyeri majd az örök életet.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

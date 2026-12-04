@@ -1,0 +1,105 @@
+{
+    "date": {
+        "ISO": "2027-10-26",
+        "dayOfYear": "299",
+        "dayofWeek": "2",
+        "dayofWeekText": "kedd"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-10-26",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "30",
+            "dayofWeek": 2,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "13",
+            "required": "1",
+            "name": "évközi idő 30. hét, kedd",
+            "readingsBreviarId": "30C2",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "köznap",
+            "title": "évközi idő 30. hét, kedd (köznap)",
+            "colorId": "3",
+            "colorText": "zöld",
+            "comunia": null,
+            "celebrationKey": 0,
+            "readingsId": "EVK302Kedd",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 8,18-25",
+                    "teaser": "Az egész természet a végső megdicsőülést várja. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nÚgy gondolom, hogy ennek az életnek a szenvedései nem mérhetők az eljövendő dicsőséghez, melynek részesei leszünk. Maga a természet is sóvárogva várja Isten fiainak megnyilvánulását. A természet ugyanis mulandóságnak van alávetve, de nem önként, hanem Isten akaratából, abban a reményben, hogy a mulandóság szolgai állapotából felszabadul az Isten fiainak dicsőséges szabadságára. Tudjuk ugyanis, hogy addig az egész természet sóvárogva vágyakozik.<br>\nDe nemcsak a természet, hanem mi magunk is, akik a Lélek zsengéit bensőnkben hordozzuk. Sóhajtozunk mi is, és várjuk a fogadott fiúság megvalósulását, testünk megváltását. Mert megváltásunk még csak reménybeli. De a remény, amelyet már teljesedni látunk, nem is remény többé. Hiszen amit már lát valaki, azt miért kellene remélnie? Ha tehát reméljük, amit még nem látunk, várjunk állhatatosan!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 125,l-2ab.2cd-3.4-5.6",
+                    "teaser": "Válasz: <b>Hatalmas dolgot * művelt az Úr vélünk.</b> 3. vers.",
+                    "text": "Válasz: <b>Hatalmas dolgot * művelt az Úr vélünk.</b> 3. vers.<br>\nElőénekes: Midőn az Úr hazahívta Sionnak foglyait, * olyanok voltunk, mint akik álmodnak.<br>\nMegtelt akkor örömmel az ajkunk, * és a nyelvünk ujjongással. <br>\nHívek: Hatalmas dolgot * művelt az Úr vélünk.<br>\nE: Akkor így beszéltek a nemzetek: * „Az Úr nagy dolgot művelt vélük.”<br>\nHatalmas dolgot művelt az Úr vélünk, * azért szívből ujjongunk. <br>\nH: Hatalmas dolgot * művelt az Úr vélünk.<br>\nE: Fordítsd, Uram, jóra sorsunkat, * amint megárasztod délen a folyókat.<br>\nAkik könnyek között vetnek, * majd ujjongva aratnak.<br>\nH: Hatalmas dolgot * művelt az Úr vélünk.<br>\nE: Sírva viszik a magot, mikor vetni indulnak, * de ujjongva jönnek, jönnek és hozzák kévéiket.<br>\nH: Hatalmas dolgot * művelt az Úr vélünk."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Áldalak téged, Atyám, mennynek és földnek Istene, * mert feltártad a kicsinyeknek országod titkait. Vö. Mt 11,25 – 8 G. tónus.",
+                    "text": "Áldalak téged, Atyám, mennynek és földnek Istene, * mert feltártad a kicsinyeknek országod titkait. Vö. Mt 11,25 – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 13,18-21",
+                    "teaser": "A kis magból terebélyes fa lesz: Isten országa is ugyanígy fejlődik. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus egy alkalommal így beszélt a néphez az Isten országáról: „Mihez hasonlít az Isten országa? Mihez is hasonlítsam? Hasonló a mustármaghoz. Az ember fogja, és elveti kertjében. Ott felnő, és nagy fává lesz. Az ég madarai megpihennek ágai között.”<br>\nMajd így folytatta: „Mihez hasonlítsam az Isten országát? Hasonlít a kovászhoz, amelyet fog az asszony, és elvegyít három véka lisztben. Az egész megkel tőle.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2027-10-26",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "30",
+            "dayofWeek": 2,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": "csak a felszentelt templomokban",
+            "level": "4",
+            "required": "1",
+            "name": "A saját templom felszentelése (ha annak napja nem ismeretes)",
+            "readingsBreviarId": "26.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "főünnep",
+            "title": "A saját templom felszentelése (ha annak napja nem ismeretes) (főünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "templomszentelés",
+                    "@Id": "23"
+                }
+            ],
+            "celebrationKey": 1,
+            "readingsId": "10-26",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "teaser": "...",
+                    "text": "...bizony...",
+                    "ending": "Ez az Isten igéje"
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": ""
+        }
+    ]
+}

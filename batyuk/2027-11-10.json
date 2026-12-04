@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2027-11-10",
+        "dayOfYear": "314",
+        "dayofWeek": "3",
+        "dayofWeekText": "szerda"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-11-10",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "32",
+            "dayofWeek": 3,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Nagy Szent Leó pápa és egyháztanító",
+            "readingsBreviarId": "10.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Nagy Szent Leó pápa és egyháztanító (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – pápa",
+                    "@Id": "3"
+                },
+                {
+                    "#text": "egyháztanítók",
+                    "@Id": "4"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK323Szerda",
+            "readingsId": "11-10",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bölcs 6,1-11",
+                    "teaser": "Figyelmeztetés azoknak, akik hatalmat kaptak a földön: szentül használják fel a rájuk bízott értékeket, különben félelmetes ítélet vár rájuk. ",
+                    "title": "OLVASMÁNY a Bölcsesség könyvéből",
+                    "text": "Így szól az örök Bölcsesség: Halljátok, királyok, akik a föld népeit kormányozzátok! Figyeljetek, akik a sokaságon uralkodtok, és a népek nagy számával hivalkodtok! A Mindenható adta nektek a hatalmat, és a Magasságbeli az uralmat, aki majd számon kéri tetteiteket, és kivizsgálja szándékaitokat. Jóllehet az ő országának szolgái vagytok, mégsem ítéltetek igazságosan, nem tartottátok meg a törvényt, és nem éltetek Isten akarata szerint. Ezért félelmetesen és hirtelenül eljön majd az Úr, és szigorú ítéletet tart minden hatalmaskodón. A kicsik irgalomból irgalomra lelnek, a hatalmasokra azonban kemény számonkérés vár. Mert a mindenség Ura senkitől sem tart, és nincs nagyság, amelytől félne. Hisz ő teremtette a kicsit és nagyot, és egyaránt gondját viseli mindegyiknek. A hatalmasokra azonban szigorú számonkérés vár. Hozzátok intézem tehát szavamat, ti, királyok, hogy bölcsességet tanuljatok és bűnbe ne essetek. Mert akik a szent dolgokkal szentül bánnak, megszentelődnek, és akik azokat megtanulják, oltalmat találnak. Fogadjátok szívesen tanításomat, vágyódjatok rá, és okuljatok belőle!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 81,3-4.6-7",
+                    "teaser": "Válasz: <b>Kelj föl, Istenünk, * ítéld meg a földet!</b> 8a. vers.",
+                    "text": "Válasz: <b>Kelj föl, Istenünk, * ítéld meg a földet!</b> 8a. vers.<br>\nElőénekes: Védjétek meg a szegény és az árva jogát, * ítéljétek meg igazát az elnyomottnak és a nyomorultnak!<br>\nSzabadítsátok meg a szűkölködőt, * mentsétek ki a szegényt a gonosz hatalmából!<br>\nHívek: Kelj föl, Istenünk, * ítéld meg a földet!<br>\nE: Bár azt mondtam: † „Istenek vagytok, * a Magasságbeli fiai vagytok mindnyájan”,<br>\nmeghaltok mégis, mint a közemberek, * és elhulltok, mint bármelyik főember.<br>\nH: Kelj föl, Istenünk, * ítéld meg a földet!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Adjatok hálát mindenért! * mert Isten ezt kívánja mindnyájatoktól Krisztus Jézusban. 1Tessz 5,18 – 10. tónus.",
+                    "text": "Adjatok hálát mindenért! * mert Isten ezt kívánja mindnyájatoktól Krisztus Jézusban. 1Tessz 5,18 – 10. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 17,11-19",
+                    "teaser": "Mindenért adjunk hálát az Úrnak, és dicsőítsük őt! ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus egyszer útban Jeruzsálem felé áthaladt Szamaria és Galilea határvidékén. Amikor betért az egyik faluba, tíz leprás férfi jött vele szembe. Még messze voltak, amikor megálltak, és hangosan így kiáltottak: „Jézus, Mester! Könyörülj rajtunk!” Ő rájuk tekintett, és így szólt hozzájuk: „Menjetek és mutassátok meg magatokat a papoknak.” Útközben megtisztultak. Az egyik, amikor észrevette, hogy meggyógyult, visszament, hangos szóval dicsőítette Istent, arcra borult Jézus lába előtt, és hálát adott neki. És ez az ember szamaritánus volt. Jézus megkérdezte: „Nemde tízen tisztultak meg? Hol maradt a többi kilenc? Nem akadt más, aki visszajött volna, hogy hálát adjon Istennek, csak ez az idegen?” Aztán hozzá fordult: „Kelj fel és menj! Hited meggyógyított téged.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Sir 39,8-14",
+                    "teaser": "Eltölti őt az értelem lelkével. ",
+                    "title": "OLVASMÁNY Sirák fia könyvéből\t",
+                    "text": "Ha az Úr, a Hatalmas úgy akarja, akkor eltölti választottját az értelem lelkével. Bölcs szavak törnek elő belőle, mint a zápor, és imádságában dicséri az Urat. Bölcsen gondolkodik és ért a tudományhoz, és Isten titkain elmélkedik.<br>\nNyilvánosságra is hozza tudásának kincseit, és az Úr szövetségének törvényével dicsekszik. Bölcsességét sokan magasztalják, s az nem is múlik el az idők végéig. Emlékezete nem enyészik el, neve fennmarad nemzedékről nemzedékre.<br>\nBölcsességét emlegetik a népek, és a gyülekezet hirdeti dicséretét.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 36,3-4.5-6.30-31",
+                    "teaser": "Válasz: <b>Az igaz ember ajka * hirdeti a bölcsességet!</b> Vö. 30. vers.",
+                    "text": "Válasz: <b>Az igaz ember ajka * hirdeti a bölcsességet!</b> Vö. 30. vers.<br>\nElőénekes: Bízzál az Úrban és a jót cselekedd, * így lakhatsz a földeden és biztonságban élhetsz.<br>\nAz Úrban legyen örömed, * és ő teljesíti szíved vágyait.<br>\nHívek: Az igaz ember ajka * hirdeti a bölcsességet!<br>\nE: Bízd sorsodat az Úrra, benne remélj, * és ő gondoskodik rólad.<br> \nIgazságodat napfényre hozza, * mint a déli nap, úgy ragyog igazad.<br>\nH: Az igaz ember ajka * hirdeti a bölcsességet!<br>\nE: Bölcsességet szól az igaz ajka, * és nyelve az igazságot hirdeti. <br>\nIsten törvénye él a szívében, * nem is ingadoznak soha léptei.<br>\nH: Az igaz ember ajka * hirdeti a bölcsességet!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Jöjjetek, kövessetek engem, * én emberek halászává teszlek benneteket! Mk 1,17 – 5. tónus. ",
+                    "text": "Jézus mondja: † Jöjjetek, kövessetek engem, * én emberek halászává teszlek benneteket! Mk 1,17 – 5. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 16,13-19",
+                    "teaser": "Te Péter vagy, azaz kőszikla, és én erre a sziklára építem Egyházamat. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben amikor Jézus Fülöp Cezáreájának vidékére ért, megkérdezte tanítványaitól: „Kinek tartják az emberek az Emberfiát?” Ezt válaszolták: „Van, aki Keresztelő Jánosnak, van, aki Illésnek, mások Jeremiásnak vagy valamelyik prófétának.”<br>\nŐ tovább kérdezte őket: „Hát ti, kinek tartotok engem?” Simon Péter válaszolt: „Te vagy a Krisztus, az élő Isten Fia.” Erre Jézus azt mondta neki: „Boldog vagy, Simon, Jónás fia, mert nem a test és a vér nyilatkoztatta ki ezt neked, hanem az én mennyei Atyám. Ezért mondom neked, hogy te Péter vagy, és én erre a sziklára építem Egyházamat, s a pokol kapui nem vesznek erőt rajta. Neked adom a mennyek országának kulcsait: Amit megkötsz a földön, meg lesz kötve a mennyben is, és amit feloldasz a földön, fel lesz oldva a mennyben is.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

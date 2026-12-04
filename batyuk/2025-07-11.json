@@ -1,0 +1,71 @@
+{
+    "date": {
+        "ISO": "2025-07-11",
+        "dayOfYear": "192",
+        "dayofWeek": "5",
+        "dayofWeekText": "péntek"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-07-11",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "14",
+            "dayofWeek": 5,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": "A Pannonhalmi Területi Főapátságban: főünnep",
+            "level": "7",
+            "required": "1",
+            "name": "Szent Benedek apát, Európa fővédőszentje",
+            "readingsBreviarId": "11.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "ünnep",
+            "title": "Szent Benedek apát, Európa fővédőszentje (ünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "szerzetes",
+                    "@Id": "9"
+                }
+            ],
+            "celebrationKey": 0,
+            "readingsId": "07-11",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Péld 2,1-9",
+                    "teaser": "Tárd ki szívedet az okosság megismerésére. ",
+                    "title": "OLVASMÁNY a Példabeszédek könyvéből\t",
+                    "text": "Fiam, ha megfogadod szavaimat, és megtartod parancsaimat, ha füledet megnyitod a bölcsesség előtt, és szívedet kitárod az okosság megismerésére, sőt ha hívod is a bölcsességet és szívedet az okosságra hajtod, ha keresed azt, mint az ezüstöt, és kutatod, mint rejtett kincset, akkor érted meg az Úr félelmét, és nyered el az Isten ismeretét. Mert csak az Úr adhat bölcsességet, az ő szájából származik a tudás és az értelem.<br>\nKész üdvöt adni az igazaknak, védőpajzsuk azoknak, akik jámborul élnek. Védelmezi az igazság ösvényét és őrködik azok felett, akik hűek hozzá. Ha szívedbe fogadod a bölcsességet, akkor megérted az igazságosságot, a törvényt, a becsületet, a helyes utat.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 33,2-3.4-5.6-7.8-9.10-11",
+                    "teaser": "Válasz: <b>Hálát adok az Úrnak * minden időben!</b> (2a. vers. - 4. g tónus)",
+                    "text": "Válasz: <b>Hálát adok az Úrnak * minden időben!</b> (2a. vers. - 4. g tónus)<br>\nVagy: <b>Ízleljétek és lássátok, * milyen édes az Úr.</b> 9a. vers.<br>\nElőénekes: Minden időben áldom az Urat, * dicséretét szüntelenül zengi ajkam.<br>\nLelkem az Úrban dicsekszik, * hallják meg ezt a szelídek és örvendezzenek.<br>\nHívek: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr.<br>\nE: Magasztaljátok az Urat énvelem, * dicsőítsük az ő nevét mindnyájan.<br>\nKerestem az Urat, és ő meghallgatott engem, * és kiragadott minden rettegésből.<br>\nH: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr.<br>\nE: Megvilágosultok, ha az Úrra néztek, * és arcotokat nem éri szégyen.<br>\nAz Úr meghallgatta a szegényt, aki hozzá kiáltott, * és minden szorongatásából kiszabadította.<br>\nH: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr.<br>\nE: Az Úr angyala minden istenfélőt körülsáncol, * és megszabadítja őt.<br>\nÍzleljétek és lássátok, milyen édes az Úr, * boldog az az ember, aki őbenne bízik.<br>\nH: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr.<br>\nE: Féljétek az Urat, ti, szentjei, * mert semmit sem nélkülöznek az istenfélők.<br>\nA gazdagok nyomorognak és éheznek, * de akik az Urat keresik, nem szűkölködnek.<br>\nH: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Boldogok a lélekben szegények, * mert övék a mennyek országa. Mt 5,3 – 1 D<sup><small>2</small></sup>. tónus.",
+                    "text": "Boldogok a lélekben szegények, * mert övék a mennyek országa. Mt 5,3 – 1 D<sup><small>2</small></sup>. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 19,27-29",
+                    "teaser": "Ti, akik elhagytatok mindent és követtetek engem, százannyit kaptok. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Egy alkalommal Péter megkérdezte: „Nézd, mi mindenünket elhagytuk, és követtünk téged. Mi lesz a jutalmunk?” Jézus így válaszolt: „Bizony, mondom nektek: ti, akik követtetek engem: a világ megújulásakor, amikor az Emberfia dicsőséges trónjára ül, együtt ültök majd vele tizenkét trónon, hogy ítélkezzetek Izrael tizenkét törzse felett. Sőt mindaz, aki elhagyja értem otthonát, testvéreit, nővéreit, atyját, anyját, gyermekeit vagy földjét, százannyit kap, és elnyeri majd az örök életet.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": ""
+        }
+    ]
+}

@@ -1,0 +1,71 @@
+{
+    "date": {
+        "ISO": "2025-10-18",
+        "dayOfYear": "291",
+        "dayofWeek": "6",
+        "dayofWeekText": "szombat"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-10-18",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "28",
+            "dayofWeek": 6,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "7",
+            "required": "1",
+            "name": "Szent Lukács evangélista",
+            "readingsBreviarId": "18.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "ünnep",
+            "title": "Szent Lukács evangélista (ünnep)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "apostolok",
+                    "@Id": "5"
+                }
+            ],
+            "celebrationKey": 0,
+            "readingsId": "10-18",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "2Tim 4,10-17b",
+                    "teaser": "Lukács; az orvos, mindvégig kitartott Pál apostol mellett.",
+                    "title": "SZENTLECKE Szent Pál apostolnak Timóteushoz írt második leveléből\t",
+                    "text": "Szeretett Fiam!<br>\nDémász elhagyott a világ kedvéért és Tesszalonikába ment, Kreszcensz Galáciába, Titusz meg Dalmáciába. Csak Lukács van mellettem. Márkot is vedd magad mellé és hozd el, jó szolgálatot tenne nekem. Tichikuszt elküldtem Efezusba. Köpenyemet Troászban hagytam Kárpusznál, ha jössz, hozd magaddal. A könyveket is, főleg a pergamentekercseket.<br>\nAlexander, a bronzműves sokat ártott nekem, az Úr megfizet majd neki tettei szerint. Te is óvakodj tőle, nagyon ellenszegül tanításunknak.<br>\nElső védekezésem alkalmával senki sem állt pártomra, mindenki cserben hagyott. Ne számítson nekik bűnül! Ám az Úr mellém állt és erőt öntött belém, hogy befejezzem az evangélium hirdetését és tudomást szerezzen róla minden pogány.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 144,10-11.12-13ab.17-18",
+                    "teaser": "Válasz: <b>Szentjeid hirdetik, Uram, * királyságod fölséges dicsőségét.</b> (Vö. 12a. vers. - 5. tónus)",
+                    "text": "Válasz: <b>Szentjeid hirdetik, Uram, * királyságod fölséges dicsőségét.</b> (Vö. 12a. vers. - 5. tónus)<br>\nElőénekes: Magasztaljon téged, Uram, minden műved, * szentjeid áldást mondjanak.<br>\nOrszágod dicsőségéről szóljanak, * és hatalmadat mindenek hirdessék.<br>\nHívek: Szentjeid hirdetik, Uram, * királyságod fölséges dicsőségét.<br>\nE: Hirdessék az emberek hatalmas tetteid, * királyságod fölséges dicsőségét.<br>\nA te országod örökkévaló ország, * uralmad megmarad nemzedékről nemzedékre.<br>\nH: Szentjeid hirdetik, Uram, * királyságod fölséges dicsőségét.<br>\nE: Igazságos az Úr minden útján, * és szent minden művében. <br>\nKözel az Úr mindazokhoz, akik őt hívják, * akik hozzá kiáltanak igaz szívvel.<br>\nH: Szentjeid hirdetik, Uram, * királyságod fölséges dicsőségét."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Én választottalak titeket a világból, † hogy menjetek és gyümölcsöt teremjetek, * és gyümölcsötök maradandó legyen, mondja az Úr. Jn 15,16 – 6. tónus.",
+                    "text": "Én választottalak titeket a világból, † hogy menjetek és gyümölcsöt teremjetek, * és gyümölcsötök maradandó legyen, mondja az Úr. Jn 15,16 – 6. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 10,1-9",
+                    "teaser": "Az aratnivaló sok, a munkás pedig kevés. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Az apostolok kiválasztása után Jézus kiválasztott más hetvenkét tanítványt, és elküldte őket kettesével maga előtt minden városba és helységbe, ahová menni szándékozott.<br>\nÍgy szólt hozzájuk: „Az aratnivaló sok, de a munkás kevés. Kérjétek hát az aratás Urát, küldjön munkásokat aratásába.<br>\nMenjetek! Úgy küldelek titeket, mint bárányokat a farkasok közé. Ne vigyetek magatokkal se erszényt, se tarisznyát, se sarut. Az úton senkit se köszöntsetek.<br>\nHa betértek egy házba, először is ezt mondjátok: »Békesség e háznak!« Ha békesség fia lakik ott, rászáll a ti békességtek, ha nem, visszaszáll rátok. Maradjatok ugyanabban a házban, és azt egyétek és igyátok, amijük van. Mert méltó a munkás a maga bérére. Ne járjatok házról házra.<br>\nHa egy városba érkeztek, és szívesen látnak titeket, egyétek, amit elétek adnak. Gyógyítsátok meg ott a betegeket, és hirdessétek: »Elérkezett hozzátok az Isten országa!«”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": ""
+        }
+    ]
+}

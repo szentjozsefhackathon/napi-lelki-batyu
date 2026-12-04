@@ -1,0 +1,103 @@
+{
+    "date": {
+        "ISO": "2026-09-23",
+        "dayOfYear": "266",
+        "dayofWeek": "3",
+        "dayofWeekText": "szerda"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-09-23",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "25",
+            "dayofWeek": 3,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Pietrelcinai Szent Pió áldozópap",
+            "readingsBreviarId": "23.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Pietrelcinai Szent Pió áldozópap (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – papok",
+                    "@Id": "1"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK253Szerda",
+            "readingsId": "09-23",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Péld 30,5-9",
+                    "teaser": "Csak Isten hűségében bízhatunk, rajta kívül nincs biztos út. ",
+                    "title": "OLVASMÁNY a Példabeszédek könyvéből",
+                    "text": "A szent ősök bölcsessége így tanít: Az Isten minden szava színtiszta igazság, megvédi azt, aki szüntelenül benne bízik.<br>\nSzavához ne tégy hozzá semmit, hogy meg ne feddjen, és hazugságban ne maradj.<br>\nKét dolgot kérek, ezt add meg, Uram, mielőtt meghalok: a csalárd hazugságtól óvd meg lelkemet; és ne adj nekem se gazdagságot, se nyomort!<br>\nCsak annyit adj, Uram, hogy épp elég legyen, hogy jóllakván meg ne tagadjalak; és azt ne mondjam, hogy: „Vajon ki az Úr?”, és szükségből se lopjak, meggyalázva Istenem nevét.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,29.72.89.101.104.163",
+                    "teaser": "Válasz: <b>Lámpás a te igéd, Uram, * az én lábaim előtt.</b> 105a. vers.",
+                    "text": "Válasz: <b>Lámpás a te igéd, Uram, * az én lábaim előtt.</b> 105a. vers.<br>\nElőénekes: Tarts távol engem a hazugok útjától, * jóságodban add nekem törvényedet.<br>\nIstenem, drágább nekem ajkad törvénye * sok ezer aranynál, ezüstnél.<br>\nHívek: Lámpás a te igéd, Uram, * az én lábaim előtt.<br>\nE: Léted örökkévaló, Uram, * igéd is örökké szilárd, mint az ég.<br> \nMinden gonosz úttól távol tartom lábamat, * hogy megtarthassam szavadat.<br>\nH: Lámpás a te igéd, Uram, * az én lábaim előtt.<br>\nE: Mivel parancsaid értelmessé tettek, * azért gyűlölöm a hazugságnak minden útját.<br>\nViszolygok a hazugságtól és megvetem, * de törvényedet szeretem.<br>\nH: Lámpás a te igéd, Uram, * az én lábaim előtt."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Közel van az Isten országa, * tartsatok bűnbánatot, és higgyetek az evangéliumban. Mk 1,15 – 2. tónus.",
+                    "text": "Közel van az Isten országa, * tartsatok bűnbánatot, és higgyetek az evangéliumban. Mk 1,15 – 2. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 9,1-6",
+                    "teaser": "Jézus önálló apostoli munkára küldi tizenkét tanítványát. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus összehívta a tizenkét apostolt. Erőt és hatalmat adott nekik az ördögök felett és a betegségek gyógyítására.<br>\nAztán szétküldte őket, hogy hirdessék Isten országát, és gyógyítsák meg a betegeket. Meghagyta nekik: „Semmit se vigyetek az útra: se botot, se tarisznyát, se kenyeret, se pénzt! Két ruhátok se legyen!<br>\nHa valahol betértek egy házba, maradjatok ott, amíg tovább nem utaztok! De ha nem fogadnak be, hagyjátok el a várost, és a port is rázzátok le lábatokról vádképpen ellenük!”\nAzok útra keltek, bejárták a falvakat. Hirdették mindenütt az evangéliumot, és meggyógyították a betegeket.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Gal 2,19-20",
+                    "teaser": "Élek, de már nem én, hanem Krisztus él bennem. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a galatákhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nA törvény által meghaltam a törvénynek, hogy Istennek éljek, mert Krisztussal engem is keresztre feszítettek. Élek, de\nmár nem én, hanem Krisztus él énbennem.<br>\nMinthogy azonban most még testben élek, Isten Fiának hitében\nélek, aki szeretett engem, és feláldozta magát értem.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 127,1-2.3.4-5",
+                    "teaser": "Válasz: <b>Boldogok mindazok, * akik az Urat félik.</b> Vö. 1a. vers.",
+                    "text": "Válasz: <b>Boldogok mindazok, * akik az Urat félik.</b> Vö. 1a. vers.<br>\nElőénekes: Boldog mindaz, ki féli az Urat, * aki az ő útjain jár.<br>\nKezed munkájából élhetsz, * boldog leszel, és jól megy sorod.<br>\nHívek: Boldogok mindazok, * akik az Urat félik.<br>\nE: Feleséged olyan, mint a termő szőlőtő, * a te házad bensejében.<br>\nFiaid olyanok, mint az olajfacsemeték, * úgy veszik körül asztalodat.<br>\nH: Boldogok mindazok, * akik az Urat félik.<br>\nE: Íme, ilyen áldásban részesül az az ember, * aki féli az Urat.<br>\nÁldjon meg az Úr Sionból, * hogy lásd Jeruzsálem jólétét életed minden napján.<br>\nH: Boldogok mindazok, * akik az Urat félik."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Imádkozva virrasszatok szüntelen, * hogy az Emberfia elé méltón álljatok. Lk 21,36 – 8 G. tónus.",
+                    "text": "Imádkozva virrasszatok szüntelen, * hogy az Emberfia elé méltón álljatok. Lk 21,36 – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 16,24-27",
+                    "teaser": "Aki elveszíti életét érettem, megtalálja azt. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Abban az időben Jézus így szólt tanítványaihoz:<br>\n„Ha valaki követni akar engem, tagadja meg magát, vegye föl keresztjét és kövessen. Mert mindaz, aki meg akarja menteni életét, elveszíti azt; és aki énértem elveszíti életét, megtalálja azt. Mert mit\nhasznál az embernek, ha az egész világot megnyeri is, de a lelke\nkárt szenved? Mit is adhatna az ember cserébe saját lelkéért?<br>\nAz Emberfia ugyanis el fog jönni Atyjának dicsőségében, angyalai\nkíséretében, és megfizet mindenkinek tettei szerint.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

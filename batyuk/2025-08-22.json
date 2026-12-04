@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2025-08-22",
+        "dayOfYear": "234",
+        "dayofWeek": "5",
+        "dayofWeekText": "péntek"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-08-22",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "20",
+            "dayofWeek": 5,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Boldogságos Szűz Mária Királynő",
+            "readingsBreviarId": "22.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Boldogságos Szűz Mária Királynő (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "Szűz Mária",
+                    "@Id": "8"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK205Pentek",
+            "readingsId": "08-22",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Rut 1,1.3-6.14b-16.22",
+                    "teaser": "A pogány népből származó Rut megismeri az igaz Istent.<br>Megható hűséggel ragaszkodik anyósáhozés rajta keresztül a választott néphez. ",
+                    "title": "OLVASMÁNY Rut könyvéből",
+                    "text": "A bírák korában éhínség támadt a választott nép földjén. Ekkor a júdeai Betlehemből elindult egy ember, hogy a pogány moábiták országában telepedjék le feleségével és két fiával együtt. (Mindnyájan efrataiak voltak, a júdeai Betlehemből valók.)<br>\nTörtént, hogy a moábiták földjén a férfi meghalt. Így felesége, Noémi, magára maradt két fiával. Ezek moábita nőket vettek feleségül. Egyiknek a feleségét Orfának, a másikét Rutnak hívták.<br>\nTízéves ott-tartózkodásuk idején meghalt a két fia is. Így azután Noémi most már nemcsak férjétől, hanem két fiától is megfosztva magára maradt. Két menyével együtt fölkerekedett, és elindult, hogy a pogány moábiták földjéről visszatérjen hazájába. Hallotta ugyanis, hogy az Úr megkönyörült népén, és nincs már éhínség otthon.<br>\nÚtközben Orfa elbúcsúzott anyósától, és visszatért a moábitákhoz. Rut azonban hűségesen kitartott anyósa mellett. Noémi így biztatta:<br>\n„Látod, sógornőd visszatért népéhez és vallásához. Menj te is vele!”<br>\nRut azonban így felelt:<br>\n„Hogy elhagyjalak, arra ne is kényszeríts, mert bárhová mégy, én úgyis veled megyek.<br>\nAhol te megtelepszel, én is ott lakom:<br>\nnéped az én népem, és Istened az én Istenem lesz.”<br>\nÍgy jött el Noémi a moábita Ruttal idegen földről Betlehembe, ahol éppen akkor kezdték aratni az árpát.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 145,5-6.7.8-9a.9bc-10",
+                    "teaser": "Válasz: <b>Áldjad, lelkem, az Urat, * dicsőítsed az Istent!</b> 2a. vers.",
+                    "text": "Válasz: <b>Áldjad, lelkem, az Urat, * dicsőítsed az Istent!</b> 2a. vers.<br>\nElőénekes: Boldog, akinek segítője Jákob Istene, * és akinek Istenben, az Úrban van reménye.<br>\nŐ alkotta az eget és a földet, * a tengert és mindazt, ami benne él. <br>\nHívek: Áldjad, lelkem, az Urat, * dicsőítsed az Istent!<br>\nE: Isten igaz marad örökké, * az elnyomottaknak igazságot szolgáltat.<br>\nAz éhezőknek ő ad kenyeret, * kiszabadítja az Úr a foglyokat.<br>\nH: Áldjad, lelkem, az Urat, * dicsőítsed az Istent!<br>\nE: Az Úr megnyitja a vakok szemét, * és fölemeli azt, aki elesett.<br>\nAz Úr szereti az igaz embert, * a jövevényt megvédi.<br>\nH: Áldjad, lelkem, az Urat, * dicsőítsed az Istent!<br>\nE: Az Úr támogatja az árvát és özvegyet, * és elpusztítja a gonoszok útját.<br>\nAz Úr uralkodik örökké, * a te Istened, ó, Sion, nemzedékről nemzedékre.<br>\nH: Áldjad, lelkem, az Urat, * dicsőítsed az Istent!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Taníts meg ösvényeidre, Uram, * igazságod szerint vezess engem! Zsolt 24,4b és 5a – 8. G. tónus.",
+                    "text": "Taníts meg ösvényeidre, Uram, * igazságod szerint vezess engem! Zsolt 24,4b és 5a – 8. G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 22,34-40",
+                    "teaser": "Legfontosabb dolgunk a földön: szeretni Istent és az embereket. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Abban az időben amikor a farizeusok meghallották, hogy Jézus hogyan hallgattatta el a szadduceusokat, köréje gyűltek, és egyikük, egy törvénytudó alattomos szándékkal a következő kérdést tette fel neki: „Mester, melyik a legfőbb parancs a törvényben?”<br>\nJézus így válaszolt: „Szeresd az Urat, a te Istenedet teljes szíveddel, teljes lelkeddel és egész értelmeddel. Ez az első és legfőbb parancsolat. A második hasonló ehhez: Szeresd felebarátodat, mint saját magadat. E két parancson nyugszik az egész törvény és a próféták.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "Infó",
+                    "text": "Ennek az emléknapnak saját olvasmányai vannak."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Iz 9,1-6",
+                    "teaser": "Gyermek születik és Fiú adatik nekünk.",
+                    "title": "OLVASMÁNY Izajás próféta könyvéből",
+                    "text": "A nép, amely sötétségben jár, nagy fényességet lát. Akik a halál árnyékának országában laknak, azoknak nagy világosság támad. Nagy ujjongással töltöd el őket, kitörő örömet adsz nekik. Úgy örülnek majd színed előtt, ahogy aratáskor szoktak örülni, s ahogy akkor örülnek, amikor a zsákmányt osztják. Mert terhes igáját, a vállára nehezedő rudat, sanyargatója botját összetörted, mint Midián idejében.<br>\nMert gyermek születik nékünk, fiú adatik nékünk, s az ő vállára kerül az uralom. Így fogják hívni: Csodálatos Tanácsadó, Erős Isten, Örök Atya, Béke Fejedelme. Messzire kiterjed majd uralma, és a békének nem lesz vége Dávid trónján és királyságában, amelyet a jog és az igazság által megerősít és megszilárdít mostantól fogva mindörökké. Ezt teszi a Seregek Urának féltő szeretete.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 112,1-2.3-4.5-6.7-8",
+                    "teaser": "Válasz: <b>Legyen áldott az Úr neve * most és mindörökké!</b> (2. vers. - 2. tónus)",
+                    "text": "Válasz: <b>Legyen áldott az Úr neve * most és mindörökké!</b> (2. vers. - 2. tónus)<br>\nElőénekes: Dicsérjétek az Urat, ti, szolgái, * dicsérjétek az Úr nevét!<br>\nLegyen áldott az Úr neve * most és mindörökké!<br>\nHívek: Legyen áldott az Úr neve * most és mindörökké!<br>\nE: Dicsértessék az Úr neve, * napkelettől napnyugatig.<br>\nFölséges az Úr minden nép fölött, * dicsősége magasabb az egeknél.<br>\nH: Legyen áldott az Úr neve * most és mindörökké!<br>\nE: Ki olyan, mint a mi Istenünk, † aki a magasságban trónol, * lehajol, hogy letekintsen az égre és a földre.<br>\nH: Legyen áldott az Úr neve * most és mindörökké!<br>\nE: Az elhagyottat a porból magához vonja, * fölemeli a szegényt a sárból,<br>\nhogy odaültesse a gazdagok közé, * népének gazdagjai közé.<br>\nH: Legyen áldott az Úr neve * most és mindörökké!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Üdvöz légy, Mária, kegyelemmel teljes, az Úr van véled, * áldottabb vagy te minden asszonynál. Lk 1,28 – 8 G. tónus.",
+                    "text": "Üdvöz légy, Mária, kegyelemmel teljes, az Úr van véled, * áldottabb vagy te minden asszonynál. Lk 1,28 – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 1,26-38",
+                    "teaser": "Isten feltárta örök tervét Mária előtt, hogy őt választotta a Megváltó anyjának. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Abban az időben Isten elküldte Gábor angyalt Galilea Názáret nevű városába egy szűzhöz, aki jegyese volt egy férfinak, a Dávid házából való Józsefnek. A szűz neve Mária volt. Az angyal belépett hozzá és így szólt: „Üdvöz légy, kegyelemmel teljes! Az Úr veled van! Áldottabb vagy te minden asszonynál!” Ennek hallatára Mária zavarba jött, és gondolkodóba esett, hogy miféle köszöntés ez.<br>\nAz angyal azonban folytatta: Ne félj, Mária! Hisz kegyelmet találtál Istennél!<br>\nMert íme, gyermeket fogansz méhedben és fiút szülsz, s Jézusnak fogod őt nevezni! <br>Nagy lesz ő: a Magasságbeli Fiának fogják hívni.<br>Az Úristen neki adja atyjának, Dávidnak trónját. Uralkodni fog Jákob házán mindörökké, és uralmának soha nem lesz vége!<br>\nMária ekkor megkérdezte az angyalt: „Hogyan történhet meg ez, amikor én férfit nem ismerek?” Az angyal ezt válaszolta neki: „A Szentlélek száll le rád, és a Magasságbeli ereje borít be árnyékával. Ezért szent lesz az, ki tőled születik: Isten Fiának fogják őt hívni. Lásd, rokonod, Erzsébet is gyermeket fogant öregségében, sőt, már a hatodik hónapban van, bár magtalannak tartják az emberek. Istennél semmi sem lehetetlen.”<br>\nErre Mária így szólt: „Íme, az Úr szolgálóleánya: történjék velem szavaid szerint!” Ezután az angyal eltávozott.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

@@ -1,0 +1,72 @@
+{
+    "date": {
+        "ISO": "2025-10-28",
+        "dayOfYear": "301",
+        "dayofWeek": "2",
+        "dayofWeekText": "kedd"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-10-28",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "30",
+            "dayofWeek": 2,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "7",
+            "required": "1",
+            "name": "Szent Simon és Szent Júdás Tádé apostolok",
+            "readingsBreviarId": "28.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "ünnep",
+            "title": "Szent Simon és Szent Júdás Tádé apostolok (ünnep)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "apostolok",
+                    "@Id": "5"
+                }
+            ],
+            "celebrationKey": 0,
+            "readingsId": "10-28",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Ef 2,19-22",
+                    "teaser": "Apostolokra alapozott épület vagytok. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak az efezusiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nNem vagytok már idegenek és jövevények, hanem a szentek polgártársai és Isten háza népe.<br>\nApostolokra és prófétákra alapozott épület vagytok, amelynek szegletköve maga Jézus Krisztus. Benne kapcsolódik egybe az egész épület, és emelkedik az Úr szent templomává. Őbenne épültök egybe ti is, és lesztek a Szentlélek közreműködésével Isten hajlékává.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 18,2-3.4-5",
+                    "teaser": "Válasz: <b>Minden földre * elhat szózatuk.</b> (2a. vers. - 2. tónus)",
+                    "text": "Válasz: <b>Minden földre * elhat szózatuk.</b> (2a. vers. - 2. tónus)<br>\nElőénekes: Isten dicsőségét az egek hirdetik, * a mennybolt vallja kezének művét.<br>\nEzt harsogja át egyik nap a másiknak, * erre oktatja éj az éjszakát.<br>\nHívek: Minden földre * elhat szózatuk.<br>\nE: Nem olyan hang ez, nem olyan beszéd, * hogy meg ne értenéd szavát.<br>\nMinden földre elhat szózatuk, * a földkerekség végéig eljut igéjük.<br>\nH: Minden földre * elhat szózatuk."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Téged, Isten, dicsérünk, * téged Úrnak ismerünk! Téged dicsér, egek Ura, * apostolok boldog kara. – 6. tónus.",
+                    "text": "Téged, Isten, dicsérünk, * téged Úrnak ismerünk! Téged dicsér, egek Ura, * apostolok boldog kara. – 6. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 6,12-19",
+                    "teaser": "Tanítványai közül Jézus kiválasztott tizenkettőt, s elnevezte őket apostoloknak. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Jézus egyszer fölment egy hegyre imádkozni. Az egész éjszakát Isten imádásában töltötte.<br>\nMásnap magához hívta tanítványait, és kiválasztott közülük tizenkettőt, akiket apostoloknak nevezett: Simont, akit Péternek is hívott, és testvérét, Andrást; Jakabot és Jánost, Fülöpöt és Bertalant, Mátét és Tamást; Jakabot, Alfeus fiát és a buzgó Simont; Júdást, Jakab fiát, továbbá karióti Júdást, aki később elárulta őt.<br>\nAzután lement velük, és egy sík mezőn megállt. Ott nagy csoport tanítvány sereglett köréje, és hatalmas tömeg vette körül Júdeából, Jeruzsálemből, Tirusz és Szidon tengerparti vidékéről. Ezek azért gyűltek össze, hogy hallgassák őt, és gyógyulást nyerjenek betegségükből. Meggyógyultak azok is, akiket tisztátalan lelkek gyötörtek. Az egész tömeg érinteni akarta őt, mert erő áradt ki belőle, és mindenkit meggyógyított.",
+                    "ending": "Ezek az evangélium igéi.",
+                    "cause": "A szent apostolokról mondott votív misében is a fenti olvasmányokat vesszük."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": ""
+        }
+    ]
+}

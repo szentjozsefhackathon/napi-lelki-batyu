@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2027-05-26",
+        "dayOfYear": "146",
+        "dayofWeek": "3",
+        "dayofWeekText": "szerda"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-05-26",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "8",
+            "dayofWeek": 3,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Néri Szent Fülöp áldozópap",
+            "readingsBreviarId": "26.5.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Néri Szent Fülöp áldozópap (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – papok",
+                    "@Id": "1"
+                },
+                {
+                    "#text": "szerzetes",
+                    "@Id": "9"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK083Szerda",
+            "readingsId": "05-26",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Sir 36,1-2a.5-6.13-19",
+                    "teaser": "Hadd tudják meg a nemzetek, hogy nincs más isten, csak a mi Istenünk! ",
+                    "title": "OLVASMÁNY Sirák fiának könyvéből",
+                    "text": "Könyörülj rajtunk, mindenség Istene, tekints le ránk; és mutasd meg nekünk irgalmad világosságát.<br>\nAdd, hogy félve tiszteljenek azok a nemzetek is, amelyek nem keresnek téged!<br>\nHadd tudják meg, hogy nincs más Isten rajtad kívül.<br>\nHadd ismerjék meg, amit mi már tudunk, hogy nincs más Isten rajtad kívül, Urunk!<br>\nAdj újból jeleket, művelj újból csodákat, gyújtsd egybe Jákob minden törzsét, tekintsd őket örökségednek, úgy mint egykoron!<br>\nKönyörülj népeden, amely nevedet viseli, népeden, amelyet elsőszülöttként szerettél!<br>\nKönyörülj szent városodon, Jeruzsálemen, ahol köztünk lakozol szent templomodban!<br>\nTöltsd be Sion hegyét fenségeddel, és templomodat dicsőségeddel!<br>\nTégy bizonyságot azok mellett, akiket kezdettől fogva a magadénak teremtettél!<br>\nTeljesítsd be a jövendöléseket, amelyeket a régi próféták a te nevedben ígértek!<br>\nJutalmazd meg azokat, akik benned bíznak, hogy prófétáid igazmondóknak bizonyuljanak!<br>\nHallgasd meg szolgáid könyörgését, hiszen szereted a te népedet.<br>\nVezess minket az igazság útján, hadd tudja meg a föld minden lakója, hogy te vagy az örökkévaló Isten!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 78,8.9.11.13",
+                    "teaser": "Válasz: <b>Mutasd meg nekünk, Istenünk, * irgalmasságod fényét.</b> (Sir 36,1b - 2. tónus)",
+                    "text": "Válasz: <b>Mutasd meg nekünk, Istenünk, * irgalmasságod fényét.</b> (Sir 36,1b - 2. tónus)<br>\nElőénekes: Ne emlékezzél atyáink vétkeire, † irgalmaddal siess elénk, * mert igen nyomorultak lettünk.<br>\nHívek: Mutasd meg nekünk, Istenünk, * irgalmasságod fényét.<br>\nE: Segíts rajtunk, szabadító Istenünk, † neved dicsőségéért ments meg minket, * és nevedért bocsásd meg bűneinket.<br>\nH: Mutasd meg nekünk, Istenünk, * irgalmasságod fényét.<br>\nE: Jusson elődbe a foglyok jajszava, * karod erejével tartsd meg az életnek a halál fiait.<br>\nH: Mutasd meg nekünk, Istenünk, * irgalmasságod fényét.<br>\nE: Mi pedig, a te néped és legelőd juhai, † mindörökké áldunk, * nemzedékről nemzedékre hirdetjük dicsőségedet.<br>\nH: Mutasd meg nekünk, Istenünk, * irgalmasságod fényét."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Az Emberfia azért jött, hogy szolgáljon, * és életét sokakért váltságul adja. Mk 10,45 – 5. tónus.",
+                    "text": "Az Emberfia azért jött, hogy szolgáljon, * és életét sokakért váltságul adja. Mk 10,45 – 5. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 10,32-45",
+                    "teaser": "Aki mások felett áll, legyen szolgája embertársainak, ahogyan a Megváltó is életét adta a világért! ",
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Abban az időben Jézus és a tanítványok úton voltak Jeruzsálem felé. Jézus elöl ment, a tanítványok pedig aggódva követték őt.<br>\nJézus ismét magához hívta a tizenkettőt, és arról kezdett nekik beszélni, hogy mi vár reá. „Íme, felmegyünk Jeruzsálembe, és az Emberfiát átadják a főpapoknak és írástudóknak. Halálra ítélik, kiszolgáltatják a pogányoknak, és azok kicsúfolják, leköpdösik, megostorozzák és megölik. De harmadnapra feltámad.”<br>\nAkkor Zebedeus fiai, Jakab és János, odamentek Jézushoz, és ezt mondták neki: „Mester, szeretnénk, ha megtennéd nekünk, amit kérünk!”<br>\nŐ megkérdezte: „Mit kívántok, mit tegyek nektek?”<br>\nEzt felelték: „Add meg nekünk, hogy egyikünk a jobbodon, másikunk a bal oldaladon üljön a te dicsőségedben.”<br>\nJézus így válaszolt: „Nem tudjátok, mit kértek! Tudtok-e inni a kehelyből, amelyből én iszom, vagy meg tudtok-e keresztelkedni a keresztséggel, amellyel én megkeresztelkedem?”<br>\nAzt felelték: „Meg tudjuk tenni!”<br>\nJézus így folytatta: „A kehelyből, amelyből én iszom, ti is inni fogtok, s a keresztséggel, amellyel megkeresztelkedem, ti is megkeresztelkedtek. De hogy a jobb és a bal oldalamon ki üljön, azt nem én döntöm el. Az a hely azokat illeti, akiknek készült.”<br>\nAmikor a többi tíz ezt meghallotta, megnehezteltek Jakabra és Jánosra. Ezért Jézus odahívta őket magához, és így szólt hozzájuk: „Tudjátok, hogy akiket a világ urainak tartanak, azok zsarnokoskodnak a népeken, és vezető embereik éreztetik velük hatalmukat. De köztetek ez ne így legyen! Ha valaki közületek ki akar tűnni, és ha valaki közületek első akar lenni, legyen mindenkinek a szolgája! Hisz az Emberfia nem azért jött, hogy szolgáljanak neki, hanem hogy ő szolgáljon, és életét adja váltságul sokakért.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Fil 4,4-9",
+                    "teaser": "Arra irányuljanak gondolataitok, ami szent! ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a filippiekhez írt leveléből ",
+                    "text": "Testvéreim! <br>\nÖrüljetek az Úrban szüntelenül! Újra csak azt mondom, örüljetek. Emberszerető jóságotokat ismerje meg mindenki! Az Úr közel van. Ne aggódjatok semmiért, hanem minden imádságotokban és könyörgésetekben terjesszétek kéréseteket hálaadással az Úr elé.<br>\nAkkor Isten békéje, amely minden értelmet meghalad, megőrzi szíveteket és értelmeteket Krisztus Jézusban.<br>\nEgyébként, testvéreim, arra irányuljanak gondolataitok, ami igaz, tisztességes és igazságos; arra, ami ártatlan, kedves, dicséretre méltó, ami erényes és magasztos. Amit tanultatok és elfogadtatok, amit hallottatok és példámon láttatok, azt váltsátok is tettekre, és veletek lesz a béke Istene!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 33,2-3.4-5.6-7.8-9.10-11",
+                    "teaser": "Válasz: <b>Hálát adok az Úrnak * minden időben!</b> 2a. vers.",
+                    "text": "Válasz: <b>Hálát adok az Úrnak * minden időben!</b> 2a. vers.<br>\nVagy: <b>Ízleljétek és lássátok, * milyen édes az Úr.</b> 9a. vers.<br>\nElőénekes: Minden időben áldom az Urat, * dicséretét szüntelenül zengi ajkam.<br>\nLelkem az Úrban dicsekszik, * hallják meg ezt a szelídek és örvendezzenek.<br>\nHívek: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr.<br>\nE: Magasztaljátok az Urat énvelem, * dicsőítsük az ő nevét mindnyájan.<br>\nKerestem az Urat, és ő meghallgatott engem, * és kiragadott minden rettegésből.<br>\nH: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr.<br>\nE: Megvilágosultok, ha az Úrra néztek, * és arcotokat nem éri szégyen.<br>\nAz Úr meghallgatta a szegényt, aki hozzá kiáltott, * és minden szorongatásából kiszabadította.<br>\nH: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr.<br>\nE: Az Úr angyala minden istenfélőt körülsáncol, * és megszabadítja őt.<br>\nÍzleljétek és lássátok, milyen édes az Úr, * boldog az az ember, aki őbenne bízik.<br>\nH: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr.<br>\nE: Féljétek az Urat, ti, szentjei, * mert semmit sem nélkülöznek az istenfélők.<br>\nA gazdagok nyomorognak és éheznek, * de akik az Urat keresik, nem szűkölködnek.<br>\nH: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Maradjatok meg szeretetemben! * Aki bennem marad, és én őbenne, az bőséges termést hoz. Jn 15,9b.5b – 1. tónus.",
+                    "text": "Jézus mondja: † Maradjatok meg szeretetemben! * Aki bennem marad, és én őbenne, az bőséges termést hoz. Jn 15,9b.5b – 1. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 17,20-26",
+                    "teaser": "Azt akarom, hogy ott legyenek velem, ahol én vagyok. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Az utolsó vacsorán Jézus az égre emelte szemét és így imádkozott:<br>\n„Szent Atyám, nemcsak tanítványaimért könyörgök, hanem azokért is, akik a szavukra hinni fognak bennem.<br>\nEgy legyenek mindnyájan. Amint te, Atyám bennem vagy és én tebenned, úgy legyenek ők is mibennünk, és így elhiggye a világ, hogy te küldtél engem. Megosztottam velük a dicsőséget, amelyet nekem adtál, hogy egy legyenek, amint mi egy vagyunk: én őbennük, te énbennem, hogy így ők is teljesen egy legyenek, s megtudja a világ, hogy te küldtél engem, és szereted őket, amint engem szerettél.<br>\nAtyám! Azt akarom, hogy akiket nekem adtál, ott legyenek velem, ahol én vagyok, s lássák dicsőségemet, amelyet nekem adtál, mivel már a világ teremtése előtt szerettél.\nÉn igaz Atyám! A világ nem ismert meg, de én ismerlek, s ők is megismerték, hogy te küldtél engem.<br>\nMegismertettem velük nevedet, és ezután is megismertetem, hogy a szeretet, amellyel engem szeretsz, bennük legyen, és én is őbennük legyek.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

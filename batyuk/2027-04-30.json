@@ -1,0 +1,159 @@
+{
+    "date": {
+        "ISO": "2027-04-30",
+        "dayOfYear": "120",
+        "dayofWeek": "5",
+        "dayofWeekText": "péntek"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-04-30",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "5",
+            "dayofWeek": 5,
+            "weekOfPsalter": "1",
+            "season": "10",
+            "seasonText": "húsvéti idő",
+            "typeLocal": null,
+            "level": "13",
+            "required": "1",
+            "name": "húsvéti idő 5. hét, péntek",
+            "readingsBreviarId": "5V5",
+            "volumeOfBreviary": "II",
+            "celebrationType": "köznap",
+            "title": "húsvéti idő 5. hét, péntek (köznap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": null,
+            "celebrationKey": 0,
+            "readingsId": "HUS055Pentek",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "ApCsel 15,22-31",
+                    "teaser": "Az apostolok kihirdetik, amit a Szentlélek nevében helyesnek és szükségesnek tartottak a pogányok közül megtért keresztény testvérek számára. ",
+                    "title": "SZENTLECKE az Apostolok Cselekedeteiből",
+                    "text": "Az apostoli zsinaton az apostolok és a presbiterek az egész közösséggel együtt elhatározták, hogy néhány férfit kiválasztanak maguk közül, és Pállal meg Barnabással Antióchiába küldik: mégpedig Júdást, más néven Barszabbást meg Szilást, akik vezető szerepet töltöttek be a testvérek között. Ezt az írást küldték velük:<br>\n„Az apostolok és a presbiterek testvéri üdvözletüket küldik az Antióchiában, Szíriában és Kilikiában élő, pogányok közül megtért testvéreknek.<br>\nHallottuk, hogy közülünk néhányan – megbízásunk nélkül tanítva – megzavartak titeket, és földúlták lelketeket. Ezért megállapodásra jutva, jónak láttuk, hogy kiválasszunk és hozzátok küldjünk néhány férfit a számunkra igen kedves Barnabással és Pállal, akik egészen a mi Urunknak, Jézus Krisztusnak szentelték magukat. Elküldtük tehát Júdást és Szilást, akik személyesen, élő szóval is tudtotokra adják a következőket: A Szentlélek és mi magunk azt tartottuk helyesnek, hogy ne rakjunk rátok több terhet, mint ami szükséges. Tartózkodjatok ezért a bálványoknak bemutatott áldozati állatok evésétől, a vér és fojtott állat fogyasztásától, valamint a paráznaságtól! Ha ezektől őrizkedtek, helyesen cselekedtek. Üdvözlünk titeket.”<br>\nA küldötteket útra bocsátották, és ezek lementek Antióchiába. Itt egybegyűjtötték a közösséget, és átadták a levelet. A hívek örömmel olvasták a megnyugtató sorokat.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 56,8-9.10-12",
+                    "teaser": "Válasz: <b>Hadd magasztaljalak, Uram, * minden nép között!</b> (10a. vers. - 2. tónus)",
+                    "text": "Válasz: <b>Hadd magasztaljalak, Uram, * minden nép között!</b> (10a. vers. - 2. tónus)<br>\nVagy: <b>Alleluja.</b> 2. szám.<br>\nElőénekes: Kész az én szívem, Istenem, † kész az én szívem, * hadd daloljak, hadd ujjongjak.<br>\nKelj föl dicsőségem, † kelj föl, lantom, citerám, * hadd ébresszem így a hajnalt.<br>\nHívek: Hadd magasztaljalak, Uram, * minden nép között! <br>\nVagy: Alleluja.<br>\nE: Dicsőítelek a népek között, Uram, * a nemzetek előtt neked szól énekem.<br>\nSzerető jóságod felér az égig, * és hűséged a fellegekig.<br>\nEmelkedj, Istenem, az egek fölé, * és a te dicsőséged az egész föld fölé.<br>\nH: Hadd magasztaljalak, Uram, * minden nép között! <br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Barátaimnak mondalak titeket, mondja az Úr, * mert elmondtam nektek mindent, amit Atyámtól hallottam. Jn 15,15b – 7 b. tónus. ",
+                    "text": "Barátaimnak mondalak titeket, mondja az Úr, * mert elmondtam nektek mindent, amit Atyámtól hallottam. Jn 15,15b – 7 b. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 15,12-17",
+                    "teaser": "Jézus új parancsolata: szeressétek egymást, amint én szerettelek titeket! ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből",
+                    "text": "Jézus így tanított az utolsó vacsorán:<br>\n„Az az én parancsom, hogy szeressétek egymást, amint én szerettelek titeket! Nagyobb szeretete senkinek sincs annál, mint annak, aki életét adja barátaiért. Ti barátaim vagytok, ha megteszitek, amit parancsolok nektek.<br>\nNem mondalak titeket többé szolgának, mert a szolga nem tudja, mit tesz az ura. Barátaimnak mondalak benneteket, mert mindazt, amit hallottam Atyámtól, tudtul adtam nektek.<br>\nNem ti választottatok engem, hanem én választottalak titeket; és arra rendeltelek, hogy elmenjetek és gyümölcsöt hozzatok: maradandó gyümölcsöt. Bármit kértek az Atyától az én nevemben, megadja nektek.\nAzt parancsolom nektek, hogy szeressétek egymást!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2027-04-30",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "5",
+            "dayofWeek": 5,
+            "weekOfPsalter": "1",
+            "season": "10",
+            "seasonText": "húsvéti idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Szent V. Piusz pápa",
+            "readingsBreviarId": "30.4.",
+            "volumeOfBreviary": "II",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Szent V. Piusz pápa (tetszés szerinti emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – pápa",
+                    "@Id": "3"
+                }
+            ],
+            "celebrationKey": 1,
+            "ferialReadingsId": "HUS055Pentek",
+            "readingsId": "04-30",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "ApCsel 15,22-31",
+                    "teaser": "Az apostolok kihirdetik, amit a Szentlélek nevében helyesnek és szükségesnek tartottak a pogányok közül megtért keresztény testvérek számára. ",
+                    "title": "SZENTLECKE az Apostolok Cselekedeteiből",
+                    "text": "Az apostoli zsinaton az apostolok és a presbiterek az egész közösséggel együtt elhatározták, hogy néhány férfit kiválasztanak maguk közül, és Pállal meg Barnabással Antióchiába küldik: mégpedig Júdást, más néven Barszabbást meg Szilást, akik vezető szerepet töltöttek be a testvérek között. Ezt az írást küldték velük:<br>\n„Az apostolok és a presbiterek testvéri üdvözletüket küldik az Antióchiában, Szíriában és Kilikiában élő, pogányok közül megtért testvéreknek.<br>\nHallottuk, hogy közülünk néhányan – megbízásunk nélkül tanítva – megzavartak titeket, és földúlták lelketeket. Ezért megállapodásra jutva, jónak láttuk, hogy kiválasszunk és hozzátok küldjünk néhány férfit a számunkra igen kedves Barnabással és Pállal, akik egészen a mi Urunknak, Jézus Krisztusnak szentelték magukat. Elküldtük tehát Júdást és Szilást, akik személyesen, élő szóval is tudtotokra adják a következőket: A Szentlélek és mi magunk azt tartottuk helyesnek, hogy ne rakjunk rátok több terhet, mint ami szükséges. Tartózkodjatok ezért a bálványoknak bemutatott áldozati állatok evésétől, a vér és fojtott állat fogyasztásától, valamint a paráznaságtól! Ha ezektől őrizkedtek, helyesen cselekedtek. Üdvözlünk titeket.”<br>\nA küldötteket útra bocsátották, és ezek lementek Antióchiába. Itt egybegyűjtötték a közösséget, és átadták a levelet. A hívek örömmel olvasták a megnyugtató sorokat.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 56,8-9.10-12",
+                    "teaser": "Válasz: <b>Hadd magasztaljalak, Uram, * minden nép között!</b> (10a. vers. - 2. tónus)",
+                    "text": "Válasz: <b>Hadd magasztaljalak, Uram, * minden nép között!</b> (10a. vers. - 2. tónus)<br>\nVagy: <b>Alleluja.</b> 2. szám.<br>\nElőénekes: Kész az én szívem, Istenem, † kész az én szívem, * hadd daloljak, hadd ujjongjak.<br>\nKelj föl dicsőségem, † kelj föl, lantom, citerám, * hadd ébresszem így a hajnalt.<br>\nHívek: Hadd magasztaljalak, Uram, * minden nép között! <br>\nVagy: Alleluja.<br>\nE: Dicsőítelek a népek között, Uram, * a nemzetek előtt neked szól énekem.<br>\nSzerető jóságod felér az égig, * és hűséged a fellegekig.<br>\nEmelkedj, Istenem, az egek fölé, * és a te dicsőséged az egész föld fölé.<br>\nH: Hadd magasztaljalak, Uram, * minden nép között! <br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Barátaimnak mondalak titeket, mondja az Úr, * mert elmondtam nektek mindent, amit Atyámtól hallottam. Jn 15,15b – 7 b. tónus. ",
+                    "text": "Barátaimnak mondalak titeket, mondja az Úr, * mert elmondtam nektek mindent, amit Atyámtól hallottam. Jn 15,15b – 7 b. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 15,12-17",
+                    "teaser": "Jézus új parancsolata: szeressétek egymást, amint én szerettelek titeket! ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből",
+                    "text": "Jézus így tanított az utolsó vacsorán:<br>\n„Az az én parancsom, hogy szeressétek egymást, amint én szerettelek titeket! Nagyobb szeretete senkinek sincs annál, mint annak, aki életét adja barátaiért. Ti barátaim vagytok, ha megteszitek, amit parancsolok nektek.<br>\nNem mondalak titeket többé szolgának, mert a szolga nem tudja, mit tesz az ura. Barátaimnak mondalak benneteket, mert mindazt, amit hallottam Atyámtól, tudtul adtam nektek.<br>\nNem ti választottatok engem, hanem én választottalak titeket; és arra rendeltelek, hogy elmenjetek és gyümölcsöt hozzatok: maradandó gyümölcsöt. Bármit kértek az Atyától az én nevemben, megadja nektek.\nAzt parancsolom nektek, hogy szeressétek egymást!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Kor 4,1-5",
+                    "teaser": null,
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből\t",
+                    "text": "Testvéreim!<br>\nÚgy tekintsenek minket az emberek, mint Krisztus szolgáit és Isten titkainak intézőit. Az intézőktől csak azt kívánják, hogy hűségesek legyenek.<br>\nA magam részéről nem törődöm azzal, hogy ti vagy más emberi bíróság hogyan ítélkezik fölöttem, hiszen én még önmagam felett sem ítélkezem. Nem érzem ugyan magam semmiben sem bűnösnek, de ez még nem jelenti azt, hogy igaz vagyok: az Úr mond fölöttem ítéletet.<br>\nNe ítélkezzetek hát időnap előtt, amíg el nem jön az Úr. Ő majd megvilágítja a sötétség titkait, és feltárja a szívek szándékait. Akkor mindenki megkapja az elismerést Istentől.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 109,1.2.3.4",
+                    "teaser": "Válasz: <b>Pap vagy te mindörökké * Melkizedek rendje szerint.</b> Vö. 4bc. vers.",
+                    "text": "Válasz: <b>Pap vagy te mindörökké * Melkizedek rendje szerint.</b> Vö. 4bc. vers.<br>\nElőénekes: így szólt az Úr az én Uramhoz: † „Jobbom felől foglalj helyet, * míg minden ellenségedet lábad alá vetem zsámolyul.” <br>\nHívek: Pap vagy te mindörökké * Melkizedek rendje szerint. <br>\nE: Kinyújtja az Úr Sionból hatalmad vesszejét: * „Ellenségeid között uralkodjál.<br>\nH: Pap vagy te mindörökké * Melkizedek rendje szerint.<br>\nE: Nálad van az uralom hatalmad napján, * szent fényességben a hajnalcsillag előtt szültelek téged.”<br>\nH: Pap vagy te mindörökké * Melkizedek rendje szerint.<br>\nE: Megesküdött az Úr, és meg nem bánja: * „Pap vagy te mindörökké Melkizedek rendje szerint.”<br>\nH: Pap vagy te mindörökké * Melkizedek rendje szerint."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem. Jn 10,14 – 8 G. tónus.",
+                    "text": "Jézus mondja: † Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem. Jn 10,14 – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 21,15-17",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Amikor (feltámadása után egy alkalommal) Jézus megjelent tanítványainak és velük étkezett, megkérdezte Simon Pétertől: „Simon, János fia, jobban szeretsz-e engem, mint ezek?” Péter így szólt: „Igen, Uram, te tudod, hogy szeretlek!” Erre Jézus azt mondta neki: „Legeltesd bárányaimat!”<br>\nAztán újra megkérdezte tőle: „Simon, János fia, szeretsz te engem?” Ő azt felelte: „Igen, Uram, tudod, hogy szeretlek!” Erre azt mondta neki: „Legeltesd juhaimat!”<br>\nMajd harmadszor is megkérdezte tőle: „Simon, János fia, szeretsz engem?” Péter elszomorodott, hogy harmadszor is megkérdezte: „Szeretsz engem?”, és ezt válaszolta: „Uram, te mindent tudsz, azt is tudod, hogy szeretlek!” Jézus pedig ismét ezt mondta: „Legeltesd juhaimat!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

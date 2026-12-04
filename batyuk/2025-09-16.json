@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2025-09-16",
+        "dayOfYear": "259",
+        "dayofWeek": "2",
+        "dayofWeekText": "kedd"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-09-16",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "24",
+            "dayofWeek": 2,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Kornél pápa és Szent Ciprián püspök vértanúk",
+            "readingsBreviarId": "16.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Szent Kornél pápa és Szent Ciprián püspök vértanúk (emléknap)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "több vértanú",
+                    "@Id": "7"
+                },
+                {
+                    "#text": "több lelkipásztor",
+                    "@Id": "14"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK242Kedd",
+            "readingsId": "09-16",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Tim 3,1-13",
+                    "teaser": "Az Egyház szolgái feddhetetlenek legyenek, és őrizzék meg tiszta lelkiismerettel hitünk tanítását!",
+                    "title": "SZENTLECKE Szent Pál apostolnak Timóteushoz írt első leveléből",
+                    "text": "Szeretett Fiam! <br>\nIgaz beszéd ez: Aki püspökségre törekszik, magasztos dolgot kíván. A püspöknek ezért feddhetetlennek, egyszer nősültnek, józannak, megfontoltnak, udvariasnak, vendégszeretőnek és tanításra termettnek kell lennie. Ne legyen iszákos, erőszakos vagy kapzsi, hanem megértő, békeszerető. Saját házának jó gazdája legyen, aki gyermekeit fegyelemre és teljes tisztességre neveli. Aki ugyanis saját házát nem tudja rendben tartani, hogyan tudná gondját viselni Isten egyházának? Újonnan megtért se legyen, nehogy felfuvalkodjék, és a sátán sorsára jusson! A kívülállók előtt is jó híre legyen, hogy meg ne szólják, és az ördög kelepcéjébe ne essék!<br>\nA szerpapok hasonlóképpen legyenek tisztességesek! Nem kétszínűek, borisszák vagy piszkos haszonra lesők. A hit tanítását őrizzék meg tiszta lelkiismerettel! A szerpapokat előbb ki kell próbálni, és csak akkor szolgáljanak, ha kifogástalanok!<br>\nA feleségük szintén legyen tisztességes; nem rágalmazó, hanem mértéktartó és mindenben megbízható. A szerpapok is egyszer nősült férfiak legyenek, gyermekeiknek és otthonuknak gondos vezetői. Aki ugyanis jól végzi szolgálatát, megbecsülésben részesül, és bizalmat szerez magának a Jézus Krisztusba vetett hit által.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 100,l-3b.5.6",
+                    "teaser": "Válasz: <b>Uram, Istenem, * az ártatlanság útján akarok járni!</b> 2b. vers.",
+                    "text": "Válasz: <b>Uram, Istenem, * az ártatlanság útján akarok járni!</b> 2b. vers.<br>\nElőénekes: Jóságról és igazságról dalolok, * Uram, neked szól énekem.<br>\nAz ártatlanság útján akarok járni; * mikor jössz el hozzám.<br>\nHívek: Uram, Istenem, * az ártatlanság útján akarok járni!<br>\nE: Tiszta szívvel akarok élni * házamnak belsejében.<br>\nNem jár eszem hitvány dolgokon, * a törvényszegőt megvetem.<br>\nH: Uram, Istenem, * az ártatlanság útján akarok járni!<br>\nE: Aki embertársát titkon gyalázza, * azt én elnémítom.<br>\nA gőgös szemet és a felfuvalkodott szívet * nem bírom elviselni.<br>\nH: Uram, Istenem, * az ártatlanság útján akarok járni!<br>\nE: Szemem a hűségeseket keresi * azok laknak majd velem.<br>\nCsak aki a szeplőtelen úton jár, * az szolgálhat nékem.<br>\nH: Uram, Istenem, * az ártatlanság útján akarok járni!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Nagy próféta támadt köztünk: * Isten meglátogatta az ő népét. Lk 7,16 – 2. tónus.",
+                    "text": "Nagy próféta támadt köztünk: * Isten meglátogatta az ő népét. Lk 7,16 – 2. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 7,11-17",
+                    "teaser": "Jézus megsajnálja a síró édesanyát, és feltámasztja annak fiát. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben Jézus elment Naim városába. Vele mentek tanítványai és nyomukban nagy népsokaság.<br>\nAmikor a város kapujához közeledett, halottat hoztak ki, egy özvegyasszony egyetlen fiát. Az édesanyát sokan kísérték a városból.<br>\nAmikor az Úr meglátta, megesett rajta a szíve, és így szólt hozzá: „Ne sírj!” Azután odalépett a koporsóhoz, és megérintette azt. Erre a halottvivők megálltak. Ő pedig így szólt: „Ifjú, mondom neked, kelj föl!” A halott felült, és beszélni kezdett. Ekkor Jézus átadta őt anyjának.<br>\nMindnyájukat elfogta a félelem, és így magasztalták Istent: „Nagy próféta támadt közöttünk.” „Isten meglátogatta népét.” Ennek híre elterjedt egész Júdeában és mindenfelé a környéken.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "2Kor 4,7-15",
+                    "teaser": "Testünkben Jézus szenvedését hordozzuk szüntelen. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt második leveléből\t",
+                    "text": "Testvéreim! <br>\nA hit és a kegyelem kincsét törékeny cserépedényben őrizzük, hogy a rendkívüli erőt ne magunknak, hanem Istennek tulajdonítsuk. Mindenfelől szorongatnak minket, de agyon nem nyomnak; bizonytalanságban vagyunk, de nem esünk kétségbe; üldözést szenvedünk, de elhagyatottak nem vagyunk; földre terítenek, de el nem veszünk; állandóan hordozzuk testünkben Jézus halálát, hogy Jézus élete is nyilvánvaló legyen testünkben. Mert minket, akik élünk, szüntelenül halálra adnak Jézusért, hogy Jézus élete is nyilvánvaló legyen halandó testünkön. Bennünk tehát a halál munkálkodik, bennetek pedig az élet.<br>\nMivel azonban a hitnek ugyanaz a lelke van bennünk, mint amelyről írva van: „Hittem, azért szóltam”, mi is hiszünk, és ezért beszélünk. Hiszen tudjuk, hogy aki az Úr Jézust feltámasztotta, Jézussal együtt minket is feltámaszt majd, és veletek együtt elébe állít. Mert minden értetek van, hogy a kegyelem bőséges kiáradásáért egyre többen adjanak hálát Isten dicsőségére.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 125,l-2ab.2cd-3.4-5.6",
+                    "teaser": "Válasz: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b>  5. vers.",
+                    "text": "Válasz: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b>  5. vers.<br>\nElőénekes: Midőn az Úr hazahívta Sionnak foglyait, * olyanok voltunk, mint akik álmodnak.<br>\nMegtelt akkor örömmel az ajkunk, * és a nyelvünk ujjongással. <br>\nHívek: Akik könnyek között vetnek, * majd ujjongva aratnak.<br>\nE: Akkor így beszéltek a nemzetek: * „Az Úr nagy dolgot művelt vélük.”<br>\nHatalmas dolgot művelt az Úr vélünk, * azért szívből ujjongunk. <br>\nH: Akik könnyek között vetnek, * majd ujjongva aratnak. <br>\nE: Fordítsd, Uram, jóra sorsunkat, * amint megárasztod délen a folyókat.<br>\nAkik könnyek között vetnek, * majd ujjongva aratnak.<br>\nH: Akik könnyek között vetnek, * majd ujjongva aratnak. <br>\nE: Sírva viszik a magot, mikor vetni indulnak, * de ujjongva jönnek, jönnek és hozzák kévéiket.<br>\nH: Akik könnyek között vetnek, * majd ujjongva aratnak."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Áldott legyen az Isten, a minden vigasztalás Istene! * Ő megvigasztal minket minden szomorúságunkban. 2Kor 1,3b.4a – 4 g. tónus.",
+                    "text": "Áldott legyen az Isten, a minden vigasztalás Istene! * Ő megvigasztal minket minden szomorúságunkban. 2Kor 1,3b.4a – 4 g. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 17,11b-19",
+                    "teaser": "A világ gyűlölte őket. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Abban az időben Jézus az égre emelte szemét, és így imádkozott: Szent Atyám, tartsd meg a te nevedben azokat, akiket nekem adtál, hogy egy legyenek, ahogyan mi. Amíg velük voltam, megőriztem nevedben azokat, akiket nekem adtál. Megtartottam őket, és senki más nem veszett el közülük, csak a kárhozat fia, hogy beteljesedjék az írás.<br>\nMost tehozzád megyek, ezeket pedig elmondom a világban, hogy az én örömöm teljes legyen bennük. Átadtam nekik igédet, de a világ gyűlölte őket, mert nem a világból valók, amint én sem vagyok a világból való. Nem azt kérem tőled, hogy vedd el őket a világból, hanem hogy óvd meg őket a gonosztól. Hiszen nem a világból valók, amint én sem vagyok a világból.<br>\nSzenteld meg őket az igazságban, mert a te igéd igazság. Amint te elküldtél engem a világba, úgy küldöm én is őket a világba. Én értük szentelem magamat, hogy ők is megszentelődjenek az igazságban.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

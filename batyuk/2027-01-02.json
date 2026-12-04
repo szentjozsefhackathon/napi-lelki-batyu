@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2027-01-02",
+        "dayOfYear": "2",
+        "dayofWeek": "6",
+        "dayofWeekText": "szombat"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-01-02",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "1",
+            "dayofWeek": 6,
+            "weekOfPsalter": "1",
+            "season": "3",
+            "seasonText": "karácsonyi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Nagy Szent Vazul és Nazianzi Szent Gergely püspökök és egyháztanítók",
+            "readingsBreviarId": "2.1.",
+            "volumeOfBreviary": "I",
+            "celebrationType": "emléknap",
+            "title": "Nagy Szent Vazul és Nazianzi Szent Gergely püspökök és egyháztanítók (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "több lelkipásztor",
+                    "@Id": "14"
+                },
+                {
+                    "#text": "egyháztanítók",
+                    "@Id": "4"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "01-02",
+            "readingsId": "01-02",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Jn 2,22-28",
+                    "teaser": null,
+                    "title": "SZENTLECKE Szent János apostol első leveléből",
+                    "text": "<i>Maradjatok hűségesek a keresztény tanításhoz! </i><br>\nSzeretteim!<br>\nMindaz, aki tagadja, hogy Jézus a Messiás, az hazug. Az antikrisztus az, aki tagadja az Atyát és a Fiút. Mindenki, aki tagadja a Fiút, nem ismeri el az Atyát sem, és aki megvallja a Fiút, elismeri az Atyát is.<br>\nAmit kezdettől fogva hallottatok, az maradjon meg bennetek! Ha megmarad bennetek a tanítás, amelyet kezdettől fogva hallottatok, akkor ti is megmaradtok a Fiúban és az Atyában. Az ígéret pedig, amelyet (Jézus) ehhez fűzött: az örök élet.<br>\nEzt azok miatt írtam, akik félrevezetnek titeket. Maradjon meg bennetek a tőle kapott Kenet, (vagyis a Szentlélek), akkor nincs szükségtek más tanítóra, hiszen az ő Kenete megtanít benneteket mindenre, és ez igaz, s nem hazugság. Maradjatok tehát őbenne, amint tanította!<br>\nGyermekeim! Maradjatok meg most őbenne, hogy amikor majd megjelenik, bizalommal lehessünk iránta, és ne szégyenüljünk meg az ő eljövetelekor!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 97,1.2-3ab.3cd-4",
+                    "teaser": "Válasz: <b>A föld minden határa látta * üdvözítő Urunknak jóságát.</b> (3cd. vers. - 6. tónus)",
+                    "text": "Válasz: <b>A föld minden határa látta * üdvözítő Urunknak jóságát.</b> (3cd. vers. - 6. tónus)<br>\nElőénekes: Zengjetek az Úrnak új éneket, * csodálatra méltó, amit művelt.<br>\nDiadalt aratott jobbjával, * győzelmet szentséges karjával.<br>\nHívek: A föld minden határa látta * üdvözítő Urunknak jóságát.<br>\nE: Az Úr megmutatta szabadító erejét, * igazságosságát feltárta a népek előtt.<br>\nEmlékezetébe idézte jóságát és hűségét * Izrael népe iránt.<br>\nH: A föld minden határa látta * üdvözítő Urunknak jóságát.<br>\nE: Meglátta a föld minden határa, * szabadulást Istenünk hozott nekünk.<br>\nMinden földek, zengjetek az Úrnak öröméneket, * ujjongjatok és zsoltárt mondjatok.<br>\nH: A föld minden határa látta * üdvözítő Urunknak jóságát."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Sok ízben szólt az ősatyákhoz egykor az Isten, * Végül a beteljesedés napjaiban Fia által szólt hozzánk. Zsid 1,1-2 – 6. tónus.",
+                    "text": "Sok ízben szólt az ősatyákhoz egykor az Isten, * Végül a beteljesedés napjaiban Fia által szólt hozzánk. Zsid 1,1-2 – 6. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 1,19-28",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent János könyvéből",
+                    "text": "<i>Keresztelő János tanúsága a Messiásról. </i><br>\n\nKeresztelő János így tett tanúságot:<br>\nA zsidók papokat és levitákat küldtek hozzá Jeruzsálemből, hogy megkérdezzék öt: „Ki vagy te?” Erre megvallotta, nem tagadta, hanem megvallotta: „Nem én vagyok a Messiás.”<br>\nEzért megkérdezték tőle: „Hát akkor? Talán Illés vagy?”<br>\n„Nem vagyok” – felelte.<br>\n„A próféta vagy?”<br>\nErre is nemmel válaszolt.<br>\n\nAzt mondták tehát neki: „Akkor ki vagy? Mert választ kell vinnünk azoknak, akik küldtek minket. Mit mondasz magadról?”<br>\nJános ezt felelte: „A pusztában kiáltó hangja vagyok: Egyengessétek az Úr útját”, amint Izajás próféta mondta.<br>\nA küldöttek a farizeusoktól jöttek, ezért megkérdezték: „Miért keresztelsz hát, ha nem te vagy a Messiás, sem Illés, sem pedig a próféta?”<br>\nJános így válaszolt: „Én csak vízzel keresztelek. De köztetek áll az, akit nem ismertek, aki utánam jön, s akinek még a saruszíját sem vagyok méltó megoldani.”<br>\nEz Betániában történt, a Jordánon túl, ahol János tartózkodott és keresztelt.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Ef 4,1-7.11-13",
+                    "teaser": "Mindegyikünk Krisztus ajándékozásának mértéke szerint részesült a kegyelemben. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak az efezusiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nKérlek benneteket, én, aki fogoly vagyok az Úrban, hogy éljetek méltón ahhoz a hivatáshoz, amelyet kaptatok; teljes alázatban, szelídségben és türelemben. Viseljétek el egymást szeretettel. Törekedjetek arra, hogy a béke kötelékével fenntartsátok a lelki egységet. Egy a Test és egy a Lélek, mint ahogy hivatástok is egy reményre szól.<br>\nEgy az Úr, egy a hit, egy a keresztség. Egy az Isten, mindnyájunk Atyja, aki minden fölött áll, mindent áthat és mindenben benne van.\nMindegyikünk Krisztus ajándékozásának mértéke szerint részesült kegyelemben.<br>\nŐ némelyeket apostollá, másokat prófétává, ismét másokat evangélistává, pásztorrá és tanítóvá tett, hogy szolgálatuk betöltésére neveljék a szenteket, és fölépítsék Krisztus testét, amíg mindnyájan el nem jutunk a hitben és az Isten Fia megismerésében az egységre, és meglett emberré nem leszünk, elérve Krisztus teljes életkorának mértékére.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 22,1-3a.3b-4.5.6",
+                    "teaser": "Válasz: <b>Az Úr nékem pásztorom, * ínséget nem kell látnom.</b>",
+                    "text": "Válasz: <b>Az Úr nékem pásztorom, * ínséget nem kell látnom.</b>\n1. vers.<br>\nElőénekes: Az Úr nékem pásztorom, * ínséget nem kell látnom. <br>\nZöldellő mezőkön terelget engem, * csendes vizeken vezet és lelkemet felüdíti.<br>\nHívek: Az Úr nékem pásztorom, * ínséget nem kell látnom. <br>\nE: Az igazság ösvényén vezet engem, * ahogyan ő megígérte.<br>\nA halál sötét völgyében sem félek, mert ott vagy velem, * biztonságot ad vessződ és pásztorbotod.<br>\nH: Az Úr nékem pásztorom, * ínséget nem kell látnom.<br>\nE: Számomra asztalt terítettél, * hogy üldözőimet szégyen érje. <br>\nFejemet megkented olajoddal, * serlegemet csordultig megtöltötted.<br>\nH: Az Úr nékem pásztorom, * ínséget nem kell látnom.<br>\nE: Jóságod és irgalmad nyomon követ, * életemnek minden napján. <br>\nOtthonom lesz az Isten háza, * mindörökké szünet nélkül.<br>\nH: Az Úr nékem pásztorom, * ínséget nem kell látnom."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Egy a ti Atyátok, a mennyei, * és egy a ti tanítótok, a Krisztus. (Mt 23,9b.10b – 8 G. tónus.)",
+                    "text": "Egy a ti Atyátok, a mennyei, * és egy a ti tanítótok, a Krisztus. (Mt 23,9b.10b – 8 G. tónus.)"
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 23,8-12",
+                    "teaser": "Aki legnagyobb köztetek, legyen a szolgátok. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben Jézus így beszélt a tanítványokhoz:\n„Ti ne hívassátok magatokat mesternek, mert egy a ti Mesteretek, ti pedig mindnyájan testvérek vagytok. De atyának se hívjatok senkit a földön, mert egy a ti Atyátok, a mennyei. És tanítónak se hívassátok magatokat, hisz egy a ti tanítótok: Krisztus. Aki a legnagyobb köztetek, az legyen a többi szolgája. Aki önmagát felmagasztalja, azt megalázzák, és aki önmagát megalázza, azt felmagasztalják.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

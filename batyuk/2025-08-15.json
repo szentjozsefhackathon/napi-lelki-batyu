@@ -1,0 +1,142 @@
+{
+    "date": {
+        "ISO": "2025-08-15",
+        "dayOfYear": "227",
+        "dayofWeek": "5",
+        "dayofWeekText": "péntek"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-08-15",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "19",
+            "dayofWeek": 5,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": "Győr és Székesfehérvár: az egyházmegye védőszentje; főünnep",
+            "level": "3",
+            "required": "0",
+            "name": "Vigília - Szűz Mária mennybevétele (Nagyboldogasszony)",
+            "readingsBreviarId": "15.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "főünnep",
+            "title": "Vigília - Szűz Mária mennybevétele (Nagyboldogasszony) (főünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "Szűz Mária",
+                    "@Id": "8"
+                }
+            ],
+            "readingsId": "VIG08-15",
+            "celebrationKey": 0,
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "1Krón 15,3-4.15-16;16,1-2",
+                    "teaser": "Bevitték az Isten ládáját, és elhelyezték a sátor közepén.",
+                    "title": "OLVASMÁNY a Krónikák első könyvéből",
+                    "text": "Abban az időben Dávid összehívta Jeruzsálemben egész Izraelt, hogy az Úr ládáját vigyék a helyére, amelyet készített neki. Dávid Áron fiait és a levitákat is odarendelte.<br>\nA leviták a vállukon hozták a ládát rudakon, ahogy Mózes az Úr parancsára elrendelte. Dávid megparancsolta a leviták vezetőinek, hogy állítsák sorba testvéreiket, az énekeseket – hangszerekkel, hárfákkal, citerákkal és cintányérokkal fölszerelve –, és hallassanak örömrivalgást.<br>\nAz Isten ládáját bevitték és elhelyezték a sátor közepén, amelyet Dávid emelt neki. Azután égőáldozatot és közösségi áldozatot mutattak be Istennek. Amikor Dávid befejezte az égő- és közösségi áldozat bemutatását, megáldotta a népet az Úr nevében.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 131,6-7.9-10.13-14",
+                    "teaser": "(A zsoltárverseket a Szent István Társulati Bibliából közöljük, a válasz nélkül.)",
+                    "text": "(A zsoltárverseket a Szent István Társulati Bibliából közöljük, a válasz nélkül.)<br>\nLám, hallottunk róla Efratában, megtaláltuk Jaar mezején. Most hát vonuljunk hajlékához, boruljunk le lába zsámolya előtt.<br>\nPapjaid öltözzenek igazságba, akik hűek hozzád, örömükben ujjongjanak! Szolgádnak, Dávidnak kedvéért, ne vesd meg fölkented arcát!<br>\nAz Úr kiválasztotta Siont, lakóhelyéül kiszemelte. „Ez nyugalmam helye örökre. Itt fogok lakni, ezt választottam ki.”"
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Kor 15,54-57",
+                    "teaser": "Isten győzelemre segít minket Jézus Krisztus, a mi Urunk által.",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből",
+                    "text": "Testvérek! Amikor a romlandó magára ölti a romlatlanságot, a halandó a halhatatlanságot, akkor teljesedik az Írás szava: A győzelem elnyelte a halált. Halál, hol a te győzelmed? Halál, hol a te fullánkod?<br>\nA halál fullánkja a bűn, a bűn ereje pedig a törvény. De legyen hála Istennek, mert ő győzelemre segít minket, Jézus Krisztus, a mi Urunk által.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 11,27-28",
+                    "teaser": "Jézus arról tanít, hogy ki lehet igazán boldog. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Egy alkalommal, amikor Jézus tanított, felkiáltott egy asszony a tömegből: „Boldog a méh, mely hordozott téged, és az emlő, amely táplált!”<br>\nErre ő így válaszolt: „És még milyen boldogok azok, akik Isten szavát hallgatják és meg is tartják!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van"
+        },
+        {
+            "dateISO": "2025-08-15",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "19",
+            "dayofWeek": 5,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": "Győr és Székesfehérvár: az egyházmegye védőszentje; főünnep",
+            "level": "3",
+            "required": "0",
+            "name": "Szűz Mária mennybevétele (Nagyboldogasszony)",
+            "readingsBreviarId": "15.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "főünnep",
+            "title": "Szűz Mária mennybevétele (Nagyboldogasszony) (főünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "Szűz Mária",
+                    "@Id": "8"
+                }
+            ],
+            "celebrationKey": 1,
+            "readingsId": "08-15",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Jel 11,19a;12,1-6a.10ab",
+                    "teaser": "Az égen nagy jel tűnt fel: egy asszony. ",
+                    "title": "OLVASMÁNY a Jelenések könyvéből\t",
+                    "text": "Én, János láttam, hogy az égben feltárult az Isten temploma, és láthatóvá vált a szövetség ládája. Az égen nagy jel tűnt fel: egy asszony, kinek öltözete a nap volt, lába alatt a hold, fején pedig tizenkét csillagból álló korona. Áldott állapotban volt, kiáltozott gyötrelmében és szülési fájdalmában.<br>\nMajd egy másik jel tűnt fel az égen: egy nagy, vörös sárkány. Hét feje volt és tíz szarva, és mindegyik fején korona. Farkával lesöpörte és a földre szórta az ég csillagainak egyharmadát.<br>\nAzután a sárkány odaállt a szülő asszony elé, hogy mihelyt megszül, elnyelje a gyermekét. Az asszony fiút szült. Fiúgyermeket, aki majd vaspálcával kormányozza az összes nemzetet. A gyermeket elragadták, és Isten trónja elé tették, az asszony pedig a pusztába menekült, ahol az Isten helyet készített számára.<br>\nEkkor harsány hangot hallottam az égben: „Eljött Istenünk üdvössége, ereje és országa! Eljött az ő Fölkentjének uralma!”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 44,10bc.11.12ab.16",
+                    "teaser": "Válasz: <b>Uram, jobbodon áll a <u>ki</u>rálynő * aran<u>nyal</u> átszőtt ruhában.</b> ",
+                    "text": "Válasz: <b>Uram, jobbodon áll a <u>ki</u>rálynő * aran<u>nyal</u> átszőtt ruhában.</b> \n(Vö. 10b. vers. - 11. tónus)\n<br>\nElőénekes: Jobbodon áll a <u>ki</u>rálynő, * Ofir aranyá<u>val</u> ékesítve.<br>\nHívek: <b>Uram, jobbodon áll a <u>ki</u>rálynő * aran<u>nyal</u> átszőtt ruhában.</b><br>\n\nE: Halljad, leányom, figyelj <u>sza</u>vamra, * felejtsd el népedet <u>és</u> atyád házát.<br>\nH: <b>Uram, jobbodon áll a <u>ki</u>rálynő * aran<u>nyal</u> átszőtt ruhában.</b><br>\n\nE: Szépségedet kívánja a <u>ki</u>rály, * mert ő a te u<u>rad</u>, hódolj előtte. <br>\nH: <b>Uram, jobbodon áll a <u>ki</u>rálynő * aran<u>nyal</u> átszőtt ruhában.</b><br>\n\nE: Ujjongó örömmel <u>vo</u>nulnak, * bevonulnak <u>a</u> király házába.<br>\nH: <b>Uram, jobbodon áll a <u>ki</u>rálynő * aran<u>nyal</u> átszőtt ruhában.</b>"
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Kor 15,20-27",
+                    "teaser": "Először Krisztus támadt fel, majd azok, akik Krisztushoz tartoznak. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből ",
+                    "text": "Testvéreim! <br>\nKrisztus feltámadt a halálból, elsőként a holtak közül. Egy ember által jött a halál, és egy ember által jön a holtak feltámadása is. Amint ugyanis Ádámban mindenki meghalt, úgy Krisztusban mindenki életre kel. Mindenki akkor támad fel, amikor sorra kerül: először Krisztus, majd amikor ő eljön, azok is mindannyian, akik Krisztushoz tartoznak.<br>\nAzután következik a vég, amikor Krisztus átadja az Istennek, az Atyának az uralmat, miután minden felsőbbséget, hatalmat és erőt megsemmisített. Addig kell ugyanis uralkodnia, amíg ellenségeit mind lába alá nem veti.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Máriát fölvette az Úr a mennybe. * Örvendezik az angyalok kórusa. – 5. tónus. ",
+                    "text": "Máriát fölvette az Úr a mennybe. * Örvendezik az angyalok kórusa. – 5. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 1,39-56",
+                    "teaser": "Nagy dolgokat művelt a hatalmas Isten felmagasztalta az alázatosakat. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Azokban a napokban Mária útra kelt, és a hegyek közé, Júda egyik városába sietett. Belépett Zakariás házába, és köszöntötte Erzsébetet. Amikor Erzsébet meghallotta Mária köszöntését, szíve alatt megmozdult a magzat, és a Szentlélek betöltötte Erzsébetet. Hangos szóval így kiáltott: „Áldott vagy te az asszonyok között, és áldott a te méhednek gyümölcse! De hogyan lehet az, hogy Uramnak anyja látogat el hozzám? Mert íme, amikor fülembe csendült köszöntésed szava, örvendezve felujjongott méhemben a magzat! Boldog, aki hitt annak beteljesedésében, amit az Úr mondott neki!” Mária megszólalt: <br>„Magasztalja lelkem az Urat, és szívem ujjong megváltó Istenemben!<br>\nMert tekintetre méltatta alázatos szolgálóleányát, lám, ezentúl boldognak hirdet engem minden nemzedék.<br>\nNagy dolgokat művelt velem a Hatalmas, Szentséges az ő neve!<br>\nIrgalma nemzedékről nemzedékre száll, mindazokra, akik félik őt.<br>\nNagyszerű dolgot tett karja ereje, széjjelszórta mind a gőgös szívűeket.<br>\nLesöpörte trónjukról a hatalmasokat, és felmagasztalta az alázatosakat.<br>\nAz éhezőket elhalmozta minden jóval, de a gazdagokat elküldte üres kézzel.<br>\nFelkarolta gyermekét, Izraelt, megemlékezve irgalmasságáról, amint atyáinknak megígérte: Ábrahámnak és utódainak mindörökre!”<br>\nMária ott maradt még körülbelül három hónapig, azután visszatért az otthonába.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van"
+        }
+    ]
+}

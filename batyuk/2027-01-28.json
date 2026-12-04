@@ -1,0 +1,103 @@
+{
+    "date": {
+        "ISO": "2027-01-28",
+        "dayOfYear": "28",
+        "dayofWeek": "4",
+        "dayofWeekText": "csütörtök"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-01-28",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "3",
+            "dayofWeek": 4,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Aquinói Szent Tamás áldozópap és egyháztanító",
+            "readingsBreviarId": "28.1.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Aquinói Szent Tamás áldozópap és egyháztanító (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "egyháztanítók",
+                    "@Id": "4"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK034Csutortok",
+            "readingsId": "01-28",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Zsid 10,19-25",
+                    "teaser": "Tartsunk ki rendíthetetlenül reménységünk megvallásában, és buzdítsuk egymást szeretetre!",
+                    "title": "SZENTLECKE a Zsidókhoz írt levélből",
+                    "text": "Testvéreim! <br>Krisztus vérének erejében bízva megvan a reményünk, hogy beléphetünk a mennyei Szentélybe. Ezt az élethez vezető új utat Krisztus a szentély függönyén, vagyis saját testén keresztül nyitotta meg nekünk. Ő a mi Főpapunk, akit Isten az ő háza népe fölé rendelt.<br>\nJáruljunk hozzá őszinte szívvel, hitből fakadó bizalommal! Hiszen szívünk megtisztult a rossz lelkiismerettől, és testünket is tiszta víz mosta le.<br>\nTartsunk ki rendíthetetlenül reménységünk megvallásában, mert hűséges az Isten, aki az ígéretet tette! Legyen gondunk arra, hogy buzdítsuk egymást szeretetre és jótettekre!<br>\nÖsszejöveteleinkről ne maradjatok el, mint némelyek szoktak! Hanem annál inkább bátorítsátok egymást, minél inkább látjátok (Krisztus) napját közeledni!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 23,1-2.3-4ab.5-6",
+                    "teaser": "Válasz: <b>Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.</b> (Vö. 6. vers. - 5. tónus)",
+                    "text": "Válasz: <b>Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.</b> (Vö. 6. vers. - 5. tónus)<br>\nElőénekes: Az Úré a föld, és ami betölti, * a földkerekség, és minden lakója.<br>\nTengerek fölé ő rakta alapját, * s a vizek árján ő tartja szilárdan. <br>\nHívek: Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.<br>\nE: Ki mehet föl az Úr hegyére, * ki állhat meg az ő szent helyén.<br>\nAki ártatlan kezű, tiszta szívű, * akinek az esze nem jár csaláson.<br>\nH: Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.<br>\nE: Az nyer áldást az Úrtól, * és megigazulást üdvözítő Istenétől.<br>\nEz az istenkeresők népe, * amely arcát kutatja Jákob Istenének.<br>\nH: Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Lámpás a te igéd lábam előtt, * és ösvényem világossága.\nZsolt 118,105 – 1 D<sup><small>2</small></sup>. tónus.",
+                    "text": "Lámpás a te igéd lábam előtt, * és ösvényem világossága.\nZsolt 118,105 – 1 D<sup><small>2</small></sup>. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 4,21-25",
+                    "teaser": "Keresztény életünk példájával világítanunk kell embertársainknak.",
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Egy alkalommal Jézus így beszélt hallgatóihoz: „Vajon azért gyújtanak-e lámpát, hogy a véka alá vagy az ágy alá rejtsék? Nem azért-e, hogy a lámpatartóra tegyék? Semmi sincs elrejtve, hacsak nem azért, hogy nyilvánosságra jusson; és semmi sem történik titokban, hacsak nem azért, hogy napfényre kerüljön. Akinek füle van a hallásra, hallja meg!”<br>\nMajd így folytatta: „Figyeljetek arra, amit hallotok! Amilyen mértékkel mértek, olyan mértékkel mérnek majd nektek is. Sőt ráadást is adnak hozzá. Mert akinek van, még kap; akinek pedig nincs, attól még azt is elveszik, amije van.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bölcs 7,7-10.15-16",
+                    "teaser": "Egészségnél és szépségnél jobban szerettem a bölcsességet. ",
+                    "title": "OLVASMÁNY a Bölcsesség könyvéből\t",
+                    "text": "Könyörögtem, és megkaptam az okosságot; esdekeltem, és leszállt rám a bölcsesség lelke.<br>\nTöbbre becsültem a jogarnál és a trónnál, és hozzá mérten semminek tartottam a gazdagságot.<br>\nA fölbecsülhetetlen drágakövet sem állítottam vele egy sorba, mert mellette minden arany csak egy marék homok, és vele összemérve az ezüst csak sárnak számít.<br>\nJobban szerettem az egészségnél és a szépségnél, és birtoklását a világosságnál is többre tartottam; mert a fény, amely belőle árad, nem alszik ki soha.<br>\nNekem pedig adja meg Isten, hogy bölcsen beszéljek, és ahhoz méltóan gondolkodjam, aminek részese lettem. Mert ő a bölcsesség vezére és a bölcsek irányítója. Hiszen a kezében vagyunk mi magunk, a szavaink, egész bölcsességünk és minden ügyességünk.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,9.10.11.12.13.14",
+                    "teaser": "Válasz: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b>",
+                    "text": "Válasz: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b>\n12b. vers.<br>\nElőénekes: Hogyan tisztíthatja meg útját az ifjú? * Úgy, hogy megtartja tanításodat.<br>\nEgész szívemből téged kereslek, * ne engedd, hogy parancsaidtól eltérjek.<br>\nHívek: Én Uram, Istenem, * taníts meg igazságaidra engem!<br>\nE: Szívem mélyére rejtem szavadat, * nehogy vétkezzem ellened. <br>\nÁldott vagy, Uram, Istenem, * taníts meg igazságaidra engem! <br>\nH: Én Uram, Istenem, * taníts meg igazságaidra engem!<br>\nE: Elsorolom ajkammal * szádnak minden rendelését.<br>\nVégzéseid útján nagyobb örömre találok, * mint bármilyen gazdagságban.<br>\nH: Én Uram, Istenem, * taníts meg igazságaidra engem!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Egy a ti Atyátok, a mennyei, * és egy a ti tanítótok, a Krisztus. (Mt 23,9b.10b – 8 G. tónus.)",
+                    "text": "Egy a ti Atyátok, a mennyei, * és egy a ti tanítótok, a Krisztus. (Mt 23,9b.10b – 8 G. tónus.)"
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 23,8-12",
+                    "teaser": "Ne hívassátok magatokat tanítónak, mert egy a ti tanítótok: Krisztus. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben Jézus így beszélt a tanítványokhoz: „Ti ne hívassátok magatokat mesternek, mert egy a ti Mesteretek, ti pedig mindnyájan testvérek vagytok. De atyának se hívjatok senkit a földön, mert egy a ti Atyátok, a mennyei. És tanítónak se hívassátok magatokat, hisz egy a ti tanítótok: Krisztus. Aki a legnagyobb köztetek, az legyen a többi szolgája. Aki önmagát felmagasztalja, azt megalázzák, és aki önmagát megalázza, azt felmagasztalják.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

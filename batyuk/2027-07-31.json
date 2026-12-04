@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2027-07-31",
+        "dayOfYear": "212",
+        "dayofWeek": "6",
+        "dayofWeekText": "szombat"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-07-31",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "17",
+            "dayofWeek": 6,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Loyolai Szent Ignác áldozópap",
+            "readingsBreviarId": "31.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Loyolai Szent Ignác áldozópap (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – papok",
+                    "@Id": "1"
+                },
+                {
+                    "#text": "szerzetes",
+                    "@Id": "9"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK176Szombat",
+            "readingsId": "07-31",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Lev 25,1.8-17",
+                    "teaser": null,
+                    "title": "OLVASMÁNY Mózes harmadik könyvéből",
+                    "text": "mindenki visszakapja eredeti birtokát. </i><br>\n A Sínai-hegyen így szólt Mózeshez az Úr:<br>\n„Számlálj hét évhetet, azaz hétszer hét esztendőt, tehát negyvenkilenc évet. Ennek az évnek hetedik hónapjában a tizedik napon, az engesztelés napján, fúvasd meg a harsonákat az egész országban! Szenteljétek meg az ötvenedik esztendőt! Hirdessetek szabadulást lakóhelyetek minden lakójának, mert örvendetes esztendő ez. Kapja vissza mindenki a birtokát, és térjen vissza ki-ki saját családjához! Ez az ötvenedik esztendő legyen számotokra jubileumi év!<br>\nEbben az évben ne vessetek! Ami a szántóföldeteken magától terem, le ne arassátok; a meg nem metszett szőlőtőkék termését be ne takarítsátok! Így szenteljétek meg az örvendetes esztendőt, és azt egyétek, amit a mezőn találtok!<br>\nAz örvendetes esztendőben kapja vissza mindenki a maga birtokát! Ha eladsz valamit honfitársadnak, vagy veszel valamit tőle, egymást be ne csapjátok! Az örvendetes esztendőt követő évek száma szerint vásárolj felebarátodtól, ő pedig a termés éveinek száma szerint adjon el neked! Minél több esztendő van még hátra a következő örvendetes esztendőig, annál nagyobb legyen az ár; és minél kevesebb van hátra, annál olcsóbb legyen a vételár, mert csak a termésidőt adja el neked.<br>\nMeg ne csaljátok honfitársaitokat! Mindenki félje az Urat; mert én, az Úr vagyok a ti Istenetek!”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 66,2-3.5.7-8",
+                    "teaser": "Válasz: <b>Magasztaljanak téged a népek, Istenünk, * magasztaljanak téged az összes nemzetek!</b> (4. vers. - 5. tónus)",
+                    "text": "Válasz: <b>Magasztaljanak téged a népek, Istenünk, * magasztaljanak téged az összes nemzetek!</b> (4. vers. - 5. tónus)<br>\nElőénekes: Könyörüljön rajtunk az Isten és áldjon meg minket, * ragyogtassa fel arcát fölöttünk,<br>\nhogy megismerjék a földön utadat, * és üdvösségedet az összes nemzetek.<br>\nHívek: Magasztaljanak téged a népek, Istenünk, * magasztaljanak téged az összes nemzetek! <br>\nE: Örvendjenek és ujjongjanak a nemzetek, † mert igazságosan ítéled a népeket, * és te vezérled őket a földön.<br>\nH: Magasztaljanak téged a népek, Istenünk, * magasztaljanak téged az összes nemzetek! <br>\nE: Földünk megadta gyümölcsét, * a mi Istenünk megáldott minket. <br>\nÁldjon meg minket az Isten, * félve tisztelje őt a föld minden határa.<br>\nH: Magasztaljanak téged a népek, Istenünk, * magasztaljanak téged az összes nemzetek!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Boldogok, akik üldözést szenvednek az igazságért, * mert övék a mennyek országa. Mt 5,10 – 7 b. tónus.",
+                    "text": "Boldogok, akik üldözést szenvednek az igazságért, * mert övék a mennyek országa. Mt 5,10 – 7 b. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 14,1-12",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Amikor Heródes Antipász, a negyedes fejedelem meghallotta a Jézusról szóló híreket, azt mondta szolgáinak: „Ez Keresztelő János: ő támadt fel a halálból, azért van ilyen csodatevő ereje.”<br>\nHeródes ugyanis annak idején elfogatta Jánost, bilincsbe verette és börtönbe vetette Heródiás miatt, aki fivérének, Fülöpnek a felesége volt. János ugyanis figyelmeztette: „Nem szabad őt feleségül venned!” Heródes emiatt ki akarta végeztetni Jánost, de félt a néptől, mert prófétának tartották őt.<br>\nAmikor Heródesnek születésnapja volt, Heródiás leánya a vendégek előtt táncolt. Ez nagyon megtetszett Heródesnek, ezért esküvel ígérte, hogy bármit is kér, megadja neki. A leány, mivel anyja már előre kioktatta, így szólt: „Add nekem egy tálon Keresztelő János fejét!” Erre a király elszomorodott, de esküje és a jelenlevő vendégek miatt megparancsolta, hogy adják oda neki (Keresztelő János fejét).<br>\nErre elküldvén lefejeztette Jánost a börtönben. Fejét elhozták egy tálon, és odaadták a leánynak; ő meg elvitte anyjának.<br>\nAkkor János tanítványai eljöttek, elvitték a holttestet, és eltemették. Majd felkeresték Jézust, és mindezt hírül adták neki.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Kor 10,31–11,1",
+                    "teaser": "Szent Ignác az ő jelmondatát Szent Pál apostoltól vette: „Mindent Isten nagyobb dicsőségére!” ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből\t",
+                    "text": "Testvéreim! <br>\nAkár esztek, akár isztok, vagy bármi mást tesztek, tegyetek mindent Isten dicsőségére.<br>\nSe zsidót, se pogányt, se Isten egyházát ne botránkoztassátok meg, mint ahogy én is mindenkinek kedvében járok. Nem azt keresem, ami nekem hasznos, hanem ami másoknak van javára, hogy üdvözüljenek.\nLegyetek követőim, mint ahogy én Krisztus követője vagyok!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 33,2-3.4-5.6-7.8-9.10-11",
+                    "teaser": "Válasz: <b>Hálát adok az Úrnak * minden időben!</b> 2a. vers.",
+                    "text": "Válasz: <b>Hálát adok az Úrnak * minden időben!</b> 2a. vers.<br>\nVagy: <b>Ízleljétek és lássátok, * milyen édes az Úr.</b> 9a. vers.<br>\nElőénekes: Minden időben áldom az Urat, * dicséretét szüntelenül zengi ajkam.<br>\nLelkem az Úrban dicsekszik, * hallják meg ezt a szelídek és örvendezzenek.<br>\nHívek: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr.<br>\nE: Magasztaljátok az Urat énvelem, * dicsőítsük az ő nevét mindnyájan.<br>\nKerestem az Urat, és ő meghallgatott engem, * és kiragadott minden rettegésből.<br>\nH: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr.<br>\nE: Megvilágosultok, ha az Úrra néztek, * és arcotokat nem éri szégyen.<br>\nAz Úr meghallgatta a szegényt, aki hozzá kiáltott, * és minden szorongatásából kiszabadította.<br>\nH: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr,<br>\nE: Az Úr angyala minden istenfélőt körülsáncol, * és megszabadítja őt.<br>\nÍzleljétek és lássátok, milyen édes az Úr, * boldog az az ember, aki őbenne bízik.<br>\nH: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr.<br>\nE: Féljétek az Urat, ti, szentjei, * mert semmit sem nélkülöznek az istenfélők.<br>\nA gazdagok nyomorognak és éheznek, * de akik az Urat keresik, nem szűkölködnek.<br>\nH: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Boldogok a lélekben szegények, * mert övék a mennyek országa. Mt 5,3 – 1 D<sup><small>2</small></sup>. tónus.",
+                    "text": "Boldogok a lélekben szegények, * mert övék a mennyek országa. Mt 5,3 – 1 D<sup><small>2</small></sup>. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 14,25-33",
+                    "teaser": "Aki közületek nem mond le mindenről, amije csak van, nem lehet az én tanítványom. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Abban az időben amikor Jézust nagy népsokaság követte, ő hozzájuk fordult, és így szólt: „Aki hozzám jön, de nem gyűlöli apját, anyját, feleségét, gyermekeit, fivéreit és nővéreit, sőt még saját magát is, nem lehet az én tanítványom.<br>\nAki tehát nem hordozza keresztjét, és nem így követ, nem lehet az én tanítványom. Ha valaki közületek tornyot akar építeni, vajon nem ül le előbb, hogy kiszámítsa a költségeket, hogy van-e miből befejeznie? Mert ha az alapokat lerakta, de (az építkezést) befejezni nem tudta, mindenki, aki csak látja, gúnyolni kezdi: »Ez az ember építkezésbe fogott, de nem tudta befejezni.«<br>\nVagy, ha egy király hadba vonul egy másik király ellen, előbb leül és számot vet, vajon a maga tízezer katonájával szembe tud-e szállni azzal, aki húszezerrel jön ellene? Mert ha nem, követséget küld hozzá még akkor, amikor messze jár, és békét kér tőle.<br>\nTehát mindaz, aki közületek nem mond le mindarról, amije van, nem lehet az én tanítványom.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

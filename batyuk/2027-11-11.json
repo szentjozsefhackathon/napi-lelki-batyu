@@ -1,0 +1,103 @@
+{
+    "date": {
+        "ISO": "2027-11-11",
+        "dayOfYear": "315",
+        "dayofWeek": "4",
+        "dayofWeekText": "csütörtök"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-11-11",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "32",
+            "dayofWeek": 4,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": "Szombathely, Pannonhalma, Kismarton, Munkács és Pozsony: az egyházmegye/főapátság védőszentje; főünnep",
+            "level": "10",
+            "required": "1",
+            "name": "Tours-i Szent Márton püspök",
+            "readingsBreviarId": "11.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Tours-i Szent Márton püspök (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – püspökök",
+                    "@Id": "2"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK324Csutortok",
+            "readingsId": "11-11",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bölcs 7,22–8,1",
+                    "teaser": "Az isteni Bölcsesség az örök világosság ragyogása, örök dicsőségének tiszta tükre. Valljuk, hogy a megtestesült örök Bölcsesség: Jézus Krisztus. ",
+                    "title": "OLVASMÁNY a Bölcsesség könyvéből",
+                    "text": "Önmagáról így tanít az örök Bölcsesség: A szent Bölcsesség lelke egy, és mégis sokszerű. Mert szent, értelmes, szépen szóló, gyors, szeplőtelen, és mindig kedves, biztos, éles, a jót kedvelő; emberbarát, szilárd, jóságos és megbízható. Mindenható, ki mindent lát, és bátran áthat mindenen. Mert minden gyors között is leggyorsabb a Bölcsesség, és tisztasága gyorsan átjuttatja mindenen. Nem más a Bölcsesség, mint Isten szent lehelete, a Mindenható dicsőségének tiszta csordulása, ezért nem érheti semmi szenny. Ő ugyanis az örök világosság sugára, Isten fölségének szeplőtelen tükre, és benne Isten jóságának képe tündököl. Csak egymagában van, de mindent megtehet. Mindent megújít, minden korban szenteket nevel. Isten barátja, prófétája lesz az, akit fölavat, mert Isten is a bölcsesség bizalmasait kedveli. A napnál ékesebb, minden csillagnál fényesebb. Az éj elől kitér a fény. – Nem így a Bölcsesség! Sötét gonoszság rajta erőt nem vehet soha. Hatalmas erejében átfog minden láthatárt, s a mindenséget üdvösen igazgatja.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,89-91.130.135.175",
+                    "teaser": "Válasz: <b>A te igéd örök igazság, * én Uram, Istenem.</b> 89a. vers.",
+                    "text": "Válasz: <b>A te igéd örök igazság, * én Uram, Istenem.</b> 89a. vers.<br>\nElőénekes: Léted örökkévaló, Uram, * igéd is örökké szilárd, mint az ég.<br>\nLeghűségesebb vagy nemzedékről nemzedékre, * megszilárdítottad a földet, és az megmarad.<br>\nHívek: A te igéd örök igazság, * én Uram, Istenem.<br>\nE: Léteznek ezek ma is végzéseid szerint, * neked szolgál a mindenség.<br>\nRagyogva világít szavad fénye, * értelmessé teszi a kicsinyeket.<br>\nH: A te igéd örök igazság, * én Uram, Istenem.<br>\nE: Ragyogtasd szolgád fölé arcodat, * taníts meg rendelkezéseidre. <br>\nZengem dicsőséged, csak életem tartsd meg, * ítéleteid segítenek engem.<br>\nH: A te igéd örök igazság, * én Uram, Istenem."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † „Én vagyok a szőlőtő, ti pedig a szőlővesszők. * Aki bennem marad, és én őbenne, az bő termést hoz.” Vö. Jn 15,5 – 9. tónus.",
+                    "text": "Jézus mondja: † „Én vagyok a szőlőtő, ti pedig a szőlővesszők. * Aki bennem marad, és én őbenne, az bő termést hoz.” Vö. Jn 15,5 – 9. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 17,20-25",
+                    "teaser": "Isten országa bennünk jön el. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "A farizeusok egyszer megkérdezték Jézustól, mikor jön el az Isten országa. Ő ezt válaszolta: „Isten országa nem jön el szembetűnő módon. Nem lehet azt mondani: »Nézd itt van, vagy amott!« Isten országa köztetek van.”<br>\nAzután tanítványaihoz fordult: „Jönnek napok, amikor az Emberfiának egyetlen napját is szívesen látnátok, de nem látjátok. Mondják majd nektek: »Nézzétek, itt van, vagy amott!« Oda ne menjetek, és ne higgyétek! Mert ahogy a cikázó villám az ég egyik felétől a másikig villan, úgy jön el azon a napon az Emberfia is. Előbb azonban sokat kell szenvednie, és megvetésben kell részesülnie ettől a nemzedéktől.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Iz 61,1-3a",
+                    "teaser": "Az Úr kent föl engem, hogy örömhírt vigyek a szegényeknek. ",
+                    "title": "OLVASMÁNY Izajás próféta könyvéből",
+                    "text": "A próféta így beszél:<br>\nAz Úr Lelke nyugszik rajtam, mert az Úr kent föl engem. Elküldött, hogy örömhírt vigyek a szegényeknek, és meggyógyítsam a megtört szívűeket; hogy hirdessem az Úr kegyelmének esztendejét, és Istenünk bosszújának napját; hogy megvigasztaljam mind a gyászolókat, és koszorút adjak Sion gyászolóinak a hamu helyébe, örömnek olaját a gyászruha helyett, a szomorúság lelke helyett meg ünnepi öröméneket.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 88,2-3.4-5.21-22.25 és 27",
+                    "teaser": "Válasz: <b>Hadd énekeljem örökké * Urunknak irgalmas jóságát.</b> Vö. 2. vers.",
+                    "text": "Válasz: <b>Hadd énekeljem örökké * Urunknak irgalmas jóságát.</b> Vö. 2. vers.<br>\nElőénekes: A Úr irgalmáról éneklek örökkön örökké, * hűségedet nemzedékről nemzedékre hirdeti ajkam.<br>\nÍgy szóltál: † „Irgalmam szilárdan áll mindörökké.” * Valóban, a te hűséged erős, miként a mennybolt. <br>\nHívek: Hadd énekeljem örökké * Urunknak irgalmas jóságát.<br>\nE: Választottammal szövetséget kötöttem, * megesküdtem szolgámnak, Dávidnak.<br>\nMegerősítem ivadékodat örökre, * és megszilárdítom trónodat nemzedékről nemzedékre.<br>\nH: Hadd énekeljem örökké * Urunknak irgalmas jóságát.<br>\nE: Kiválasztottam szolgámat, Dávidot, * szent olajommal felkentem,<br>\nBiztos támasza kezem lesz, * karom teszi őt erőssé.<br>\nH: Hadd énekeljem örökké * Urunknak irgalmas jóságát. <br>\nE: Vele lesz hűségem és kegyelmem, * magasra emelkedik feje az én nevemben.<br>\nÍgy szólít majd engem: † „Atyám vagy nékem, * Istenem és üdvöm sziklája.”<br>\nH: Hadd énekeljem örökké * Urunknak irgalmas jóságát."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Új parancsot adok nektek:\t* Szeressétek egymást, ahogy én szeretlek titeket. Jn 13,34 – 8 G. tónus. ",
+                    "text": "Jézus mondja: † Új parancsot adok nektek:\t* Szeressétek egymást, ahogy én szeretlek titeket. Jn 13,34 – 8 G. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 25,31-40",
+                    "teaser": "Amit legkisebb testvéreim közül eggyel is tettetek, velem tettétek! ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben Jézus így szólt tanítványaihoz:<br>\nAmikor az Emberfia eljön az ő dicsőségében, összes angyalának kíséretében, és helyet foglal dicsőséges trónusán, akkor minden nemzet összesereglik előtte, ő pedig elválasztja őket egymástól, miként a pásztor elválasztja a juhokat a kosoktól; a juhokat a jobbjára állítja, a kosokat pedig a baljára.<br>\nAzután a király így szól a jobbján állókhoz: „Jöjjetek, Atyám áldottál, vegyétek birtokba a világ kezdetétől nektek készített országot! Mert éhes voltam és ti ennem adtatok; szomjas voltam, és ti innom adtatok; idegen voltam, s ti befogadtatok; ruhátlan voltam, és ti betakartatok; beteg voltam, és ti fölkerestetek; börtönben voltam, és ti meglátogattatok!”<br>\nErre megkérdezik tőle az igazak: „Uram, mikor láttunk téged éhezni, hogy enni adtunk volna neked, vagy szomjazni, hogy inni adtunk volna? Mikor láttunk idegenként, hogy befogadtunk volna, vagy ruhátlanul, hogy betakartunk volna téged? Mikor láttunk betegen vagy börtönben, hogy meglátogattunk volna?” Akkor a király így felel: „Bizony, mondom nektek: Amit e legkisebb testvéreim közül eggyel is tettetek, velem tettétek!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": "(Hitvallás az egyházmegyében van, azon kívül nincs)"
+        }
+    ]
+}

@@ -1,0 +1,164 @@
+{
+    "date": {
+        "ISO": "2027-08-21",
+        "dayOfYear": "233",
+        "dayofWeek": "6",
+        "dayofWeekText": "szombat"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-08-21",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "20",
+            "dayofWeek": 6,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent X. Piusz pápa",
+            "readingsBreviarId": "21.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Szent X. Piusz pápa (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – pápa",
+                    "@Id": "3"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK206Szombat",
+            "readingsId": "08-21",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Rut 2,1-3.8-11;4,13-17",
+                    "teaser": "Rut hűségének nagy jutalma:<br>Ősanyja lehet Dávid királynak, a Megváltó ősének.<br>Noémi családja is fennmarad. ",
+                    "title": "OLVASMÁNY Rut könyvéből",
+                    "text": "Rut apósának, Elimeleknek egy igen tekintélyes és gazdag rokona élt Betlehemben. Boóznak hívták.<br>\nA moábi Rut egy alkalommal így szólt anyósához, Noémihez: „Engedd meg, hogy kimenjek a mezőre, kalászokat szedegessek, és irgalmas szívű gazdát keressek!” Az így felelt neki: „Menj, leányom!”<br>\nŐ el is ment, hogy összeszedegesse a kalászokat az aratók után. Az a föld történetesen Boózé, Rut apósának rokonáé volt. Boóz megszólította Rutot:<br>\n„Hallod-e, leányom, ne keress te más mezőt! Maradj itt, és szedegess az én aratóim után! Csak mindenütt a szolgálóimat kövesd! Meghagytam szolgáimnak is, hogy senki se bántson, s ha szomjazol, a korsójukból inni adjanak.”<br>\nRut erre földig hajolt Boóz előtt, és azt kérdezte: „Mivel szolgáltam rá e nagy kegyre én? És honnan ismersz, hiszen idegen asszony vagyok?”<br>\nAz viszont így válaszolt: „Elmondtak rólad mindent, hogy mit teszel a férjed holta után is anyósodért: elhagytad szüleidet, szülőföldedet, és olyan nép közé jöttél, amelyet azelőtt nem ismertél.”<br>\nBoóz végül is felségül vette Rutot, akinek az Úr kegyes jósága folytán fia született. Az asszonyok ekkor így szóltak Rut anyósához, Noémihez: „Áldott az Úr, aki most utódot adott neked. Így fennmarad köztünk családod és neved. Ha megöregszel, van vigaszod, támaszod, hisz menyed szülte, aki szeret téged, és sokkal többet ér neked, mintha hét fiad lenne.”<br>\nNoémi erre ölébe vette a gyermeket. Ezzel fejezte ki, hogy sajátjaként fogja dajkálni és fölnevelni. A szomszédasszonyok szerencsét kívántak neki, és ezt mondták: „Fia született Noéminek.” A fiút Obednek nevezték el. Ő lett atyja Dávid atyjának, Izájnak.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 127,1-2.3.4-5",
+                    "teaser": "Válasz: <b>Íme, ilyen áldásban részesül, * aki féli az Urat.</b> Vö. 4. vers.",
+                    "text": "Válasz: <b>Íme, ilyen áldásban részesül, * aki féli az Urat.</b> Vö. 4. vers.<br>\nElőénekes: Boldog mindaz, ki féli az Urat, * aki az ő útjain jár.<br>\nKezed munkájából élhetsz, * boldog leszel, és jól megy sorod. <br>\nHívek: Íme, ilyen áldásban részesül, * aki féli az Urat.<br>\nE: Feleséged olyan, mint a termő szőlőtő, * a te házad bensejében.<br>\nFiaid olyanok, mint az olajfacsemeték, * úgy veszik körül asztalodat.<br>\nH: Íme, ilyen áldásban részesül, * aki féli az Urat.<br>\nE: Íme, ilyen áldásban részesül az az ember, * aki féli az Urat.<br>\nÁldjon meg az Úr Sionból, * hogy lásd Jeruzsálem jólétét életed minden napján.<br>\nH: Íme, ilyen áldásban részesül, * aki féli az Urat."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Egy a ti Atyátok, a mennyei, * egy a ti tanítótok, Krisztus. Mt 23,9b.10b – 6. tónus.",
+                    "text": "Egy a ti Atyátok, a mennyei, * egy a ti tanítótok, Krisztus. Mt 23,9b.10b – 6. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 23,1-12",
+                    "teaser": "Krisztus követőitől távol álljon a képmutatás! ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Egy alkalommal Jézus e szavakkal fordult a néphez és tanítványaihoz:<br>\nMózes tanítószékében az írástudók és a farizeusok ülnek. Tegyetek meg és tartsatok meg ezért mindent, amit mondanak nektek, de tetteikben ne kövessétek őket, mert tanítják ugyan, de maguk nem teszik azt. Súlyos, sőt elviselhetetlen terheket kötöznek össze és helyeznek az emberek vállára, de maguk egy ujjal sem hajlandók mozdítani rajta. Amit tesznek, azért teszik, hogy lássák őket az emberek. Szélesre szabják imaszíjukat, és köntösükön megnagyobbítják a bojtokat. Vendégségben szeretnek a főhelyekre ülni, a zsinagógában pedig az első székekbe. Elvárják, hogy az emberek köszönjenek nekik a főtereken, és hogy rabbinak, azaz mesternek szólítsák őket.<br>\nTi ne hívassátok magatokat Mesternek, mert egy a ti Mesteretek, ti pedig mindnyájan testvérek vagytok. De Atyának se hívjatok senkit a földön, mert egy a ti Atyátok, a mennyei. És Tanítónak se hívassátok magatokat, hisz egy a ti Tanítótok: Krisztus. Aki a legnagyobb köztetek, az legyen a többi szolgája. Aki önmagát magasztalja, azt megalázzák, és aki önmagát megalázza, azt felmagasztalják.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Tessz 2,2b-8",
+                    "teaser": "Az apostol nemcsak Isten evangéliumát, hanem saját életét is híveinek adja. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a tesszalonikai hívekhez írt első leveléből ",
+                    "text": "Testvéreim! <br>\nIstenünkben bízva, a sok nehézség ellenére is hirdetni mertük Isten evangéliumát. A mi tanításunk nem megtévesztésből vagy hamis szándékból származik, nem is csalásból, hanem úgy beszélünk, mint akit Isten alkalmasnak ítélt az evangélium hirdetésére. Nem is az embereknek akarunk tetszeni, hanem Istennek, aki szívünket vizsgálja.<br>\nAzt is tudjátok, hogy nem szoktunk hízelegni, és kapzsiság sem vezetett minket soha, Isten rá a tanúnk. Emberi elismerést sohasem kerestünk, sem a tietekét, sem másokét. És bár – mint Krisztus apostolai – követelményeket is támaszthattunk volna veletek szemben, mégis olyan gyengédek voltunk hozzátok, mint a gyermekét dajkáló anya. Annyira közel álltatok szívünkhöz, hogy nemcsak Isten evangéliumát, hanem életünket is nektek akartuk adni, annyira megszerettünk benneteket.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 88,2-3.4-5.21-22.25 és 27",
+                    "teaser": "Válasz: <b>Hadd énekeljem örökké * Urunknak irgalmas jóságát.</b> Vö. 2. vers. ",
+                    "text": "Válasz: <b>Hadd énekeljem örökké * Urunknak irgalmas jóságát.</b> Vö. 2. vers. <br>\nElőénekes: A Úr irgalmáról éneklek örökkön-örökké, * hűségedet nemzedékről nemzedékre hirdeti ajkam.<br>\nÍgy szóltál: † „Irgalmam szilárdan áll mindörökké.” * Valóban, a te hűséged erős, miként a mennybolt.<br>\nHívek: Hadd énekeljem örökké * Urunknak irgalmas jóságát. <br>\nE: Választottammal szövetséget kötöttem, * megesküdtem szolgámnak, Dávidnak.<br>\nMegerősítem ivadékodat örökre, * és megszilárdítom trónodat nemzedékről nemzedékre.<br>\nH: Hadd énekeljem örökké * Urunknak irgalmas jóságát.<br>\nE: Kiválasztottam szolgámat, Dávidot, * szent olajommal felkentem.<br> \nBiztos támasza kezem lesz, * karom teszi őt erőssé.<br>\nH: Hadd énekeljem örökké * Urunknak irgalmas jóságát. <br>\nE: Vele lesz hűségem és kegyelmem, * magasra emelkedik feje az én nevemben.<br>\nÍgy szólít majd engem: † „Atyám vagy nékem, * Istenem és üdvöm sziklája.”<br>\nH: Hadd énekeljem örökké * Urunknak irgalmas jóságát."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem. Jn 10,14 – 8 G. tónus.",
+                    "text": "Jézus mondja: † Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem. Jn 10,14 – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 21,15-17",
+                    "teaser": "Legeltesd bárányaimat! Legeltesd juhaimat! ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Amikor (feltámadása után egy alkalommal) Jézus megjelent tanítványainak és velük étkezett, megkérdezte Simon Pétertől: „Simon, János fia, jobban szeretsz-e engem, mint ezek?” Péter így szólt: „Igen, Uram, te tudod, hogy szeretlek!” Erre Jézus azt mondta neki: „Legeltesd bárányaimat!”<br>\nAztán újra megkérdezte tőle: „Simon, János fia, szeretsz te engem?” Ő azt felelte: „Igen, Uram, tudod, hogy szeretlek!” Erre azt mondta neki: „Legeltesd juhaimat!”<br>\nMajd harmadszor is megkérdezte tőle: „Simon, János fia, szeretsz engem?” Péter elszomorodott, hogy harmadszor is megkérdezte: „Szeretsz engem?”, és ezt válaszolta: „Uram, te mindent tudsz, azt is tudod, hogy szeretlek!” Jézus pedig ismét ezt mondta: „Legeltesd juhaimat!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2027-08-21",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "20",
+            "dayofWeek": 6,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": "A székesegyházban; főünnep",
+            "level": "8",
+            "required": "1",
+            "name": "Szatmár: A székesegyház felszentelése",
+            "readingsBreviarId": "21.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "ünnep",
+            "title": "Szatmár: A székesegyház felszentelése (ünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "templomszentelés",
+                    "@Id": "23"
+                }
+            ],
+            "celebrationKey": 1,
+            "readingsId": "08-21",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Tessz 2,2b-8",
+                    "teaser": "Az apostol nemcsak Isten evangéliumát, hanem saját életét is híveinek adja. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a tesszalonikai hívekhez írt első leveléből ",
+                    "text": "Testvéreim! <br>\nIstenünkben bízva, a sok nehézség ellenére is hirdetni mertük Isten evangéliumát. A mi tanításunk nem megtévesztésből vagy hamis szándékból származik, nem is csalásból, hanem úgy beszélünk, mint akit Isten alkalmasnak ítélt az evangélium hirdetésére. Nem is az embereknek akarunk tetszeni, hanem Istennek, aki szívünket vizsgálja.<br>\nAzt is tudjátok, hogy nem szoktunk hízelegni, és kapzsiság sem vezetett minket soha, Isten rá a tanúnk. Emberi elismerést sohasem kerestünk, sem a tietekét, sem másokét. És bár – mint Krisztus apostolai – követelményeket is támaszthattunk volna veletek szemben, mégis olyan gyengédek voltunk hozzátok, mint a gyermekét dajkáló anya. Annyira közel álltatok szívünkhöz, hogy nemcsak Isten evangéliumát, hanem életünket is nektek akartuk adni, annyira megszerettünk benneteket.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 88,2-3.4-5.21-22.25 és 27",
+                    "teaser": "Válasz: <b>Hadd énekeljem örökké * Urunknak irgalmas jóságát.</b> Vö. 2. vers. ",
+                    "text": "Válasz: <b>Hadd énekeljem örökké * Urunknak irgalmas jóságát.</b> Vö. 2. vers. <br>\nElőénekes: A Úr irgalmáról éneklek örökkön-örökké, * hűségedet nemzedékről nemzedékre hirdeti ajkam.<br>\nÍgy szóltál: † „Irgalmam szilárdan áll mindörökké.” * Valóban, a te hűséged erős, miként a mennybolt.<br>\nHívek: Hadd énekeljem örökké * Urunknak irgalmas jóságát. <br>\nE: Választottammal szövetséget kötöttem, * megesküdtem szolgámnak, Dávidnak.<br>\nMegerősítem ivadékodat örökre, * és megszilárdítom trónodat nemzedékről nemzedékre.<br>\nH: Hadd énekeljem örökké * Urunknak irgalmas jóságát.<br>\nE: Kiválasztottam szolgámat, Dávidot, * szent olajommal felkentem.<br> \nBiztos támasza kezem lesz, * karom teszi őt erőssé.<br>\nH: Hadd énekeljem örökké * Urunknak irgalmas jóságát. <br>\nE: Vele lesz hűségem és kegyelmem, * magasra emelkedik feje az én nevemben.<br>\nÍgy szólít majd engem: † „Atyám vagy nékem, * Istenem és üdvöm sziklája.”<br>\nH: Hadd énekeljem örökké * Urunknak irgalmas jóságát."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem. Jn 10,14 – 8 G. tónus.",
+                    "text": "Jézus mondja: † Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem. Jn 10,14 – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 21,15-17",
+                    "teaser": "Legeltesd bárányaimat! Legeltesd juhaimat! ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Amikor (feltámadása után egy alkalommal) Jézus megjelent tanítványainak és velük étkezett, megkérdezte Simon Pétertől: „Simon, János fia, jobban szeretsz-e engem, mint ezek?” Péter így szólt: „Igen, Uram, te tudod, hogy szeretlek!” Erre Jézus azt mondta neki: „Legeltesd bárányaimat!”<br>\nAztán újra megkérdezte tőle: „Simon, János fia, szeretsz te engem?” Ő azt felelte: „Igen, Uram, tudod, hogy szeretlek!” Erre azt mondta neki: „Legeltesd juhaimat!”<br>\nMajd harmadszor is megkérdezte tőle: „Simon, János fia, szeretsz engem?” Péter elszomorodott, hogy harmadszor is megkérdezte: „Szeretsz engem?”, és ezt válaszolta: „Uram, te mindent tudsz, azt is tudod, hogy szeretlek!” Jézus pedig ismét ezt mondta: „Legeltesd juhaimat!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "(Hitvallás a székesegyházban van, azon kívül nincs)"
+        }
+    ]
+}

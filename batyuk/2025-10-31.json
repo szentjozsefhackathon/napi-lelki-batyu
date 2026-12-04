@@ -1,0 +1,163 @@
+{
+    "date": {
+        "ISO": "2025-10-31",
+        "dayOfYear": "304",
+        "dayofWeek": "5",
+        "dayofWeekText": "péntek"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-10-31",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "30",
+            "dayofWeek": 5,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "13",
+            "required": "1",
+            "name": "évközi idő 30. hét, péntek",
+            "readingsBreviarId": "30C5",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "köznap",
+            "title": "évközi idő 30. hét, péntek (köznap)",
+            "colorId": "3",
+            "colorText": "zöld",
+            "comunia": null,
+            "celebrationKey": 0,
+            "readingsId": "EVK305Pentek",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 9,1-5",
+                    "teaser": "Izrael népe – Isten nagy ajándékai ellenére is – elutasította Krisztust.<br>Az apostol szívesen vállalna mindent népe üdvösségéért. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nIgazat mondok Krisztusban, nem hazudom. Lelkiismeretem tanúskodik mellettem a Szentlélekben, hogy nagy az én szomorúságom és állandó a szívem fájdalma!<br>\nInkább azt kívánnám, hogy magam legyek átok alatt, távol Krisztustól testvéreimért, a test szerint való rokonaimért, Izrael fiaiért! Hiszen övék az istenfiúság, a dicsőség, a szövetségek, a törvényadás, az istentisztelet és az ígéretek. Övék az atyák, és test szerint közülük származik Krisztus, aki mindenek fölött való mindörökké áldott Isten. Ámen.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 147,12-13.14-15.19-20",
+                    "teaser": "Válasz: <b>Jeruzsálem, szentek otthona, * dicsérd fölséges Istened!</b> Vö. 12a. vers.",
+                    "text": "Válasz: <b>Jeruzsálem, szentek otthona, * dicsérd fölséges Istened!</b> Vö. 12a. vers.<br>\nElőénekes: Dicsérd Uradat, Jeruzsálem, * magasztald, Sion, Istenedet,<br>\nmert erőssé tette kapuid zárát, * és megáldotta benned fiaidat. <br>\nHívek: Jeruzsálem, szentek otthona, * dicsérd fölséges Istened!<br>\nE: Határaidon ő ad békét, * és jóllakat kövér búzával.<br>\nElküldi szavát a földre, * az ő igéje gyorsan terjed.<br>\nH: Jeruzsálem, szentek otthona, * dicsérd fölséges Istened! <br>\nE: Igéjét Jákobnak hirdeti, * törvényeit és végzéseit Izraelnek. <br>\nEgyetlen néppel sem bánt így, * végzéseit nem fedte fel senki másnak.<br>\nH: Jeruzsálem, szentek otthona, * dicsérd fölséges Istened!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † „Juhaim hallgatnak szavamra; * ismerem őket, és ők a nyomomban járnak.” Jn 10,27 – 1 D<sup><small>2</small></sup>. tónus.",
+                    "text": "Jézus mondja: † „Juhaim hallgatnak szavamra; * ismerem őket, és ők a nyomomban járnak.” Jn 10,27 – 1 D<sup><small>2</small></sup>. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 14,1-6",
+                    "teaser": "Jézus ura a szombatnak. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből ",
+                    "text": "Az egyik szombaton Jézus betért egy vezető farizeus házába, hogy nála étkezzék. Az ott tartózkodók figyelték őt.<br>\nAkkor eléje állt egy vízkóros ember. Jézus megkérdezte a törvénytudókat és farizeusokat: „Szabad-e szombaton gyógyítani?” De azok nem válaszoltak. Erre ő megérintette a beteget, meggyógyította és elbocsátotta.<br>\nAzután a jelenlevőkhöz fordult: „Ha valamelyiktek szamara vagy ökre szombaton kútba esik, nem húzza-e ki azonnal?” Azok semmit sem tudtak felelni neki.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2025-10-31",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "30",
+            "dayofWeek": 5,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Romzsa Tódor püspök és vértanú",
+            "readingsBreviarId": "31.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Romzsa Tódor püspök és vértanú (tetszés szerinti emléknap)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "vértanú férfi",
+                    "@Id": "6"
+                },
+                {
+                    "#text": "lelkipásztorok – püspökök",
+                    "@Id": "2"
+                }
+            ],
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK305Pentek",
+            "readingsId": "10-31",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 9,1-5",
+                    "teaser": "Izrael népe – Isten nagy ajándékai ellenére is – elutasította Krisztust.<br>Az apostol szívesen vállalna mindent népe üdvösségéért. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nIgazat mondok Krisztusban, nem hazudom. Lelkiismeretem tanúskodik mellettem a Szentlélekben, hogy nagy az én szomorúságom és állandó a szívem fájdalma!<br>\nInkább azt kívánnám, hogy magam legyek átok alatt, távol Krisztustól testvéreimért, a test szerint való rokonaimért, Izrael fiaiért! Hiszen övék az istenfiúság, a dicsőség, a szövetségek, a törvényadás, az istentisztelet és az ígéretek. Övék az atyák, és test szerint közülük származik Krisztus, aki mindenek fölött való mindörökké áldott Isten. Ámen.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 147,12-13.14-15.19-20",
+                    "teaser": "Válasz: <b>Jeruzsálem, szentek otthona, * dicsérd fölséges Istened!</b> Vö. 12a. vers.",
+                    "text": "Válasz: <b>Jeruzsálem, szentek otthona, * dicsérd fölséges Istened!</b> Vö. 12a. vers.<br>\nElőénekes: Dicsérd Uradat, Jeruzsálem, * magasztald, Sion, Istenedet,<br>\nmert erőssé tette kapuid zárát, * és megáldotta benned fiaidat. <br>\nHívek: Jeruzsálem, szentek otthona, * dicsérd fölséges Istened!<br>\nE: Határaidon ő ad békét, * és jóllakat kövér búzával.<br>\nElküldi szavát a földre, * az ő igéje gyorsan terjed.<br>\nH: Jeruzsálem, szentek otthona, * dicsérd fölséges Istened! <br>\nE: Igéjét Jákobnak hirdeti, * törvényeit és végzéseit Izraelnek. <br>\nEgyetlen néppel sem bánt így, * végzéseit nem fedte fel senki másnak.<br>\nH: Jeruzsálem, szentek otthona, * dicsérd fölséges Istened!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † „Juhaim hallgatnak szavamra; * ismerem őket, és ők a nyomomban járnak.” Jn 10,27 – 1 D<sup><small>2</small></sup>. tónus.",
+                    "text": "Jézus mondja: † „Juhaim hallgatnak szavamra; * ismerem őket, és ők a nyomomban járnak.” Jn 10,27 – 1 D<sup><small>2</small></sup>. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 14,1-6",
+                    "teaser": "Jézus ura a szombatnak. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből ",
+                    "text": "Az egyik szombaton Jézus betért egy vezető farizeus házába, hogy nála étkezzék. Az ott tartózkodók figyelték őt.<br>\nAkkor eléje állt egy vízkóros ember. Jézus megkérdezte a törvénytudókat és farizeusokat: „Szabad-e szombaton gyógyítani?” De azok nem válaszoltak. Erre ő megérintette a beteget, meggyógyította és elbocsátotta.<br>\nAzután a jelenlevőkhöz fordult: „Ha valamelyiktek szamara vagy ökre szombaton kútba esik, nem húzza-e ki azonnal?” Azok semmit sem tudtak felelni neki.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "2Kor 4,7-15",
+                    "teaser": null,
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt második",
+                    "text": "<i>Testünkben Jézus szenvedését hordozzuk szüntelen. </i><br>\nTestvéreim! <br>\nA hit és a kegyelem kincsét törékeny cserépedényben őrizzük, hogy a rendkívüli erőt ne magunknak, hanem Istennek tulajdonítsuk. Mindenfelől szorongatnak minket, de agyon nem nyomnak; bizonytalanságban vagyunk, de nem esünk kétségbe; üldözést szenvedünk, de elhagyatottak nem vagyunk; földre terítenek, de el nem veszünk; állandóan hordozzuk testünkben Jézus halálát, hogy Jézus élete is nyilvánvaló legyen testünkben. Mert minket, akik élünk, szüntelenül halálra adnak Jézusért, hogy Jézus élete is nyilvánvaló legyen halandó testünkön. Bennünk tehát a halál munkálkodik, bennetek pedig az élet.<br>\nMivel azonban a hitnek ugyanaz a lelke van bennünk, mint amelyről írva van: „Hittem, azért szóltam”, mi is hiszünk, és ezért beszélünk. Hiszen tudjuk, hogy aki az Úr Jézust feltámasztotta, Jézussal együtt minket is feltámaszt majd, és veletek együtt elébe állít. Mert minden értetek van, hogy a kegyelem bőséges kiáradásáért egyre többen adjanak hálát Isten dicsőségére.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 30,3cd-4.6 és 8ab.16bc és 17",
+                    "teaser": "Válasz: <b>Én Uram, én Istenem, * kezedbe ajánlom lelkemet.</b> Vö. 6. vers.",
+                    "text": "Válasz: <b>Én Uram, én Istenem, * kezedbe ajánlom lelkemet.</b> Vö. 6. vers.<br>\nElőénekes: Légy oltalmazó sziklaváram és megerősített házam, * hogy megszabadíts engem!<br>\nErősségem és menedékem te vagy nékem, * nevedért vezess és irányíts engem!<br>\nHívek: Én Uram, én Istenem, * kezedbe ajánlom lelkemet.<br>\nE: Kezedbe ajánlom lelkemet, * megváltottál engem, Uram, igazság Istene.<br>\nUjjongok és örvendezem irgalmasságod miatt, * mert kicsiny voltomat tekintetre méltattad.<br>\nH: Én Uram, én Istenem, * kezedbe ajánlom lelkemet.<br>\nE: Ragadj ki az ellenség kezéből, * és azoktól, akik üldöznek engem.<br>\nRagyogjon föl arcod szolgád fölött, * irgalmasságodban szabadíts meg engem.<br>\nH: Én Uram, én Istenem, * kezedbe ajánlom lelkemet."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Értük szentelem magamat, * hogy ők is szentek legyenek az igazságban. Jn 17,19 - 3 a. tónus.",
+                    "text": "Jézus mondja: † Értük szentelem magamat, * hogy ők is szentek legyenek az igazságban. Jn 17,19 - 3 a. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 10,17-22",
+                    "teaser": "Helytartók és királyok elé hurcolnak miattam.",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Abban az időben Jézus így tanította apostolait:<br>\nLegyetek óvatosak az emberekkel szemben, mert bíróság elé állítanak, és zsinagógáikban megostoroznak titeket. Helytartók és királyok elé hurcolnak miattam, hogy tanúságot tegyetek előttük és a pogányok előtt. Amikor pedig bíróság elé állítanak, ne töprengjetek azon, hogyan és mit beszéljetek! Megadatik ugyanis nektek abban az órában, hogy mit mondjatok. Hiszen nem ti beszéltek, hanem Atyátok Lelke szól belőletek.<br>\nHalálra adja majd testvér a testvérét, és apa a fiát. A gyermekek szüleik ellen támadnak, és megöletik őket. Gyűlöletesek lesztek mindenki előtt az én nevemért. Aki azonban mindvégig állhatatos marad, az üdvözül.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

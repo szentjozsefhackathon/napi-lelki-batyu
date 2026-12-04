@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2027-07-15",
+        "dayOfYear": "196",
+        "dayofWeek": "4",
+        "dayofWeekText": "csütörtök"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-07-15",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "15",
+            "dayofWeek": 4,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Bonaventura püspök és egyháztanító",
+            "readingsBreviarId": "15.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Szent Bonaventura püspök és egyháztanító (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – püspökök",
+                    "@Id": "2"
+                },
+                {
+                    "#text": "egyháztanítók",
+                    "@Id": "4"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK154Csutortok",
+            "readingsId": "07-15",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Kiv 3,13-20",
+                    "teaser": "Isten a csipkebokornál kinyilatkoztatja nevét Mózesnek: „Én vagyok Jahve”, azaz: „Aki Van.” ",
+                    "title": "OLVASMÁNY Mózes második könyvéből",
+                    "text": "Mózes ezt mondta Istennek, aki megjelent neki az égő csipkebokorban: „Ha megérkezem Izrael fiaihoz, és elmondom nekik: »Atyáitok Istene küldött«, akkor majd megkérdezik: »Mi a neve?« – mit feleljek erre?”<br>\nIsten ezt válaszolta: „Én vagyok, aki vagyok.” Azután folytatta: „Így beszélj Izrael fiaihoz: »Aki Van«, az küldött engem hozzátok.”<br>\nVégül ezt mondta Isten Mózesnek: „Így beszélj Izrael fiaihoz: Az Úr, atyáitok Istene, Ábrahám Istene, Izsák Istene és Jákob Istene küldött hozzátok. Ez az én nevem minden időkre, s így kell neveznetek nemzedékről nemzedékre.<br>\nMenj, gyűjtsd egybe Izrael véneit, és mondd nekik: »Az Úr, atyáitok Istene, Ábrahám, Izsák és Jákob Istene megjelent nekem, és kijelentette: Letekintettem rátok, és láttam a bánásmódot, amelyben az egyiptomiak részesítenek titeket. Elhatároztam, hogy kivezetlek benneteket az egyiptomi rabságból a kananeusok, heteusok, amoreusok, ferezeusok, heveusok meg a jebuzeusok földjére, a tejjel és mézzel folyó országba. Ők hallgatni fognak szavadra.«<br>\nAzután Izrael véneivel együtt menj el Egyiptom királyához, és közöld vele: »Az Úr, a héberek Istene meglátogatott bennünket. Hadd menjünk háromnapi útra a pusztába, hogy áldozzunk az Úrnak, a mi Istenünknek.« De tudom, Egyiptom királya nem engedi meg, hogy elmenjetek, ha erős kéz rá nem kényszeríti. Kinyújtom hát kezemet, és megverem Egyiptomot mindenféle csodajellel, amelyeket köztük véghezvinni szándékozom. Azokra majd elbocsát titeket.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 104,1 és 5.8-9.24-25.26-27",
+                    "teaser": "Válasz: <b>Sohasem felejti az Isten * az ő szövetségét.</b> (8a. vers - 8. G tónus)",
+                    "text": "Válasz: <b>Sohasem felejti az Isten * az ő szövetségét.</b> (8a. vers - 8. G tónus)<br>\nVagy: <b>Alleluja.</b> 8. szám.<br>\nElőénekes: Adjatok hálát az Úrnak, és hívjátok segítségül nevét, * hirdessétek nagy tetteit a nemzetek között.<br>\nEmlékezzetek csodatetteire, melyeket végbevitt, * és ajkáról elhangzó csodás döntésekre.<br>\nHívek: Sohasem felejti az Isten * az ő szövetségét.<br>\nVagy: Alleluja.<br>\nE: Örökké emlékezik szövetségére, * ezernyi nemzedéknek adott igéjére,<br>\nmelyet Ábrahámnak adott, * és az esküre, melyet Izsáknak esküdött.<br>\nH: Sohasem felejti az Isten * az ő szövetségét. <br>\nVagy: Alleluja. <br>\nE: Az Úr megsokasította népét, * ellenségeinél erősebbé tette.<br>\nDe megfordította azok szívét, † így népét meggyűlölték, * és álnokul bántak szolgáival.<br>\nH: Sohasem felejti az Isten * az ő szövetségét. <br>\nVagy: Alleluja. <br>\nE: Akkor elküldte szolgáját, Mózest, * és Áront, akit kiválasztott. <br>\nSzavuk által csodás jeleket vitt végbe, * csodákat művelt Kám földjén.<br>\nH: Sohasem felejti az Isten * az ő szövetségét. <br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: * Én felüdítlek titeket – mondja a mi Urunk. Mt 11,28 – 8 G. tónus.",
+                    "text": "Jöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: * Én felüdítlek titeket – mondja a mi Urunk. Mt 11,28 – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 11,28-30",
+                    "teaser": "Bizalommal menjünk Jézushoz, a kegyelem forrásához! ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Jézus egy alkalommal így fejezte be tanítását:<br>\nJöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: én felüdítlek titeket! Vegyétek magatokra igámat, és tanuljatok tőlem, mert én szelíd vagyok és alázatos szívű – és nyugalmat talál lelketek. Mert az én igám édes, s az én terhem könnyű.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Ef 3,14-19",
+                    "teaser": "Adja meg az Atyaisten, hogy megismerhessétek Krisztusnak minden értelmet meghaladó szeretetét. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak az efezusiakhoz írt leveléből ",
+                    "text": "Testvéreim!<br>\nMeghajtom térdemet az Atya előtt: tőle származik minden közösség az égben és a földön. Adja meg nektek dicsőségének gazdagsága szerint, hogy Lelke által megerősödjetek benső emberré, hogy a hittel Krisztus lakjék szívetekben, s gyökeret verjetek és alapot vessetek a szeretetben. Akkor majd fel tudjátok fogni az összes szenttel együtt, mi a szélesség és a hosszúság, a magasság és a mélység; megismeritek Krisztusnak minden értelmet meghaladó szeretetét, és beteltek az Isten egész teljességével.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,9.10.11.12.13.14",
+                    "teaser": "Válasz: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b> 12b. vers.",
+                    "text": "Válasz: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b> 12b. vers.<br>\nElőénekes: Hogyan tisztíthatja meg útját az ifjú? * Úgy, hogy megtartja tanításodat.<br>\nEgész szívemből téged kereslek, * ne engedd, hogy parancsaidtól eltérjek.<br>\nHívek: Én Uram, Istenem, * taníts meg igazságaidra engem! <br>\nE: Szívem mélyére rejtem szavadat, * nehogy vétkezzem ellened.<br> \nÁldott vagy, Uram, Istenem, * taníts meg igazságaidra engem!<br> \nH: Én Uram, Istenem, * taníts meg igazságaidra engem!<br>\nE: Elsorolom ajkammal * szádnak minden rendelését.<br>\nVégzéseid útján nagyobb örömre találok, * mint bármilyen gazdagságban.<br>\nH: Én Uram, Istenem, * taníts meg igazságaidra engem!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Egy a ti Atyátok, a mennyei, * és egy a ti tanítótok, a Krisztus. Mt 23,9b.10b – 8 G. tónus.",
+                    "text": "Egy a ti Atyátok, a mennyei, * és egy a ti tanítótok, a Krisztus. Mt 23,9b.10b – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 23,8-12",
+                    "teaser": "Aki legnagyobb köztetek, legyen a szolgátok. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben Jézus így beszélt a tanítványokhoz:<br>\n„Ti ne hívassátok magatokat mesternek, mert egy a ti Mesteretek, ti pedig mindnyájan testvérek vagytok. De atyának se hívjatok senkit a földön, mert egy a ti Atyátok, a mennyei. És tanítónak se hívassátok magatokat, hisz egy a ti tanítótok: Krisztus. Aki a legnagyobb köztetek, az legyen a többi szolgája. Aki önmagát felmagasztalja, azt megalázzák, és aki önmagát megalázza, azt felmagasztalják.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

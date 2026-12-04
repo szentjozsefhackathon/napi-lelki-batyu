@@ -1,0 +1,103 @@
+{
+    "date": {
+        "ISO": "2026-11-04",
+        "dayOfYear": "308",
+        "dayofWeek": "3",
+        "dayofWeekText": "szerda"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-11-04",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "31",
+            "dayofWeek": 3,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Borromeo Szent Károly püspök",
+            "readingsBreviarId": "4.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Borromeo Szent Károly püspök (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – püspökök",
+                    "@Id": "2"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK313Szerda",
+            "readingsId": "11-04",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Fil 2,12-18",
+                    "teaser": "Isten meghív az üdvösségre, és erőt is ad, hogy elérhessük azt. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a filippiekhez írt leveléből",
+                    "text": "Testvéreim! <br>\nTi, akik mindig engedelmesek voltatok, félve-remegve munkáljátok üdvösségteket! Nemcsak amikor köztetek vagyok, hanem sokkal inkább most, hogy távol kell lennem. Hiszen Isten maga műveli bennetek jóakarata szerint a szándékot is, meg a végrehajtást is.<br>\nZúgolódás és okoskodás nélkül tegyetek meg mindent, hogy kifogástalanok és tiszták legyetek: Istennek kedves és ártatlan gyermekei a gonosz és romlott nemzedék között, akik között úgy ragyogtok, mint csillagok a világmindenségben. Ragaszkodjatok az életet tápláló tanításhoz, hogy Krisztus (eljövetele) napján dicsőségemre váljatok!<br>\nHa így lesz, akkor nem küszködtem hiába, és nem fáradtam fölöslegesen. Még ha a hitetekért hozott áldozaton és szolgálaton felül a véremet is ontják, örülni fogok, és együtt örvendezek mindnyájatokkal. Ti is örüljetek és örvendezzetek velem!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 26,1.4.13-14",
+                    "teaser": "Válasz: <b>Az Úr az én világosságom, * ő az én üdvösségem.</b> 1a. vers.",
+                    "text": "Válasz: <b>Az Úr az én világosságom, * ő az én üdvösségem.</b> 1a. vers.<br>\nElőénekes: Világosságom és üdvösségem az Úr, * kitől félnék? <br>\nÉletem oltalmazója az Úr, * kitől rettegnék?<br>\nHívek: Az Úr az én világosságom, * ő az én üdvösségem.<br>\nE: Egyet kérek az Úrtól, csak egy a vágyam, * hogy az Úr házában lakjam életem minden napján,<br>\nhogy élvezhessem az Úr örömét, * és szemlélhessem szent templomát.<br>\nH: Az Úr az én világosságom, * ő az én üdvösségem.<br>\nE: Hiszem, hogy meglátom az Úr javait * az élők földjén.<br>\nRemélj az Úrban, bátran cselekedj, * szíved legyen erős, és bízzál az Úrban.<br>\nH: Az Úr az én világosságom, * ő az én üdvösségem."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Boldogok vagytok, ha gyalázatot szenvedtek Krisztusért, * mert Isten Lelke nyugszik rajtatok. 1Pét 4,14 – 10. tónus. ",
+                    "text": "Boldogok vagytok, ha gyalázatot szenvedtek Krisztusért, * mert Isten Lelke nyugszik rajtatok. 1Pét 4,14 – 10. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 14,25-33",
+                    "teaser": "Csak az lehet Jézus tanítványa, aki vele együtt vállalja a keresztet is.",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben amikor Jézust nagy népsokaság követte, ő hozzájuk fordult, és így szólt: „Aki hozzám jön, de nem gyűlöli apját, anyját, feleségét, gyermekeit, fivérét és nővéreit, sőt még saját magát is, nem lehet az én tanítványom.<br>\nAki tehát nem hordozza keresztjét, és nem így követ engem, nem lehet az én tanítványom. Ha valaki közületek tornyot akar építeni, vajon nem ül le előbb, hogy kiszámítsa a költségeket, hogy van-e miből befejeznie? Mert ha az alapokat lerakta, de (az építkezést) befejezni nem tudta, mindenki, aki csak látja, gúnyolni kezdi: »Ez az ember építkezésbe fogott, de nem tudta befejezni.«<br>\nVagy, ha egy király hadba vonul egy másik király ellen, előbb leül és számot vet, vajon a maga tízezer katonájával szembe tud-e szállni azzal, aki húszezerrel jön ellene? Mert ha nem, követséget küld hozzá, amikor még messze van, és békét kér tőle.<br>\nTehát mindaz, aki közületek nem mond le mindarról, amije van, nem lehet az én tanítványom.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 12,3-13",
+                    "teaser": "A nektek juttatott kegyelem szerint segítsetek a szenteken. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nA nekem juttatott kegyelemmel azt mondom mindnyájatoknak: Senki ne becsülje magát a kelleténél többre, hanem józanul gondolkodjatok, mindenki az Istentől neki juttatott hit mértéke szerint.<br>\nMi egy testet alkotunk Krisztusban, egyenként viszont egymásnak tagjai vagyunk. Az Istentől kapott kegyelemnek megfelelően azonban különböző kegyelmi ajándékaink vannak. Aki a prófétálást kapta feladatul, prófétáljon a hit szabálya szerint! Aki tisztséget kapott, gyakorolja tisztségét! Aki tanításra nyert megbízatást, tanítson! Aki a buzdítás ajándékát kapta, buzdítson! Aki jótékonykodik, tegye egyszerűségben! Aki elöljáró, legyen gondos! Aki irgalmasságot gyakorol, tegye derűsen!<br>\nSzeressetek tettetés nélkül. Irtózzatok a rossztól, ragaszkodjatok a jóhoz. A testvéri szeretetben legyetek gyöngédek egymáshoz, a tiszteletadásban előzzétek meg egymást. A buzgóságban ne lankadjatok! Legyetek tüzes lelkületűek: az Úrnak szolgáltok. A reményben legyetek derűsek, a nyomorúságban béketűrők, az imádságban állhatatosak.<br>\nSegítsetek a szenteken, ha szükségben vannak, gyakoroljátok a vendégszeretetet.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 88,2-3.4-5.21-22.25 és 27",
+                    "teaser": "Válasz: <b>Hadd énekeljem örökké * Urunknak irgalmas jóságát.</b> Vö. 2. vers.",
+                    "text": "Válasz: <b>Hadd énekeljem örökké * Urunknak irgalmas jóságát.</b> Vö. 2. vers.<br>\nElőénekes: A Úr irgalmáról éneklek örökkön örökké, * hűségedet nemzedékről nemzedékre hirdeti ajkam.<br>\nÍgy szóltál: † „Irgalmam szilárdan áll mindörökké.” * Valóban, a te hűséged erős, miként a mennybolt.<br>\nHívek: Hadd énekeljem örökké * Urunknak irgalmas jóságát.<br>\nE: Választottammal szövetséget kötöttem, * megesküdtem szolgámnak, Dávidnak.<br>\nMegerősítem ivadékodat örökre, * és megszilárdítom trónodat nemzedékről nemzedékre.<br>\nH: Hadd énekeljem örökké * Urunknak irgalmas jóságát.<br>\nE: Kiválasztottam szolgámat, Dávidot, * szent olajommal felkentem.<br>\nBiztos támasza kezem lesz, * karom teszi őt erőssé.<br>\nH: Hadd énekeljem örökké * Urunknak irgalmas jóságát.<br>\nE: Vele lesz hűségem és kegyelmem, * magasra emelkedik feje az én nevemben.<br>\nÍgy szólít majd engem: † „Atyám vagy nékem, * Istenem és üdvöm sziklája.”<br>\nH: Hadd énekeljem örökké * Urunknak irgalmas jóságát."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem. Jn 10,14 – 8 G. tónus.",
+                    "text": "Jézus mondja: † Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem. Jn 10,14 – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 10,11-16",
+                    "teaser": "A jó Pásztor életét adja juhaiért. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Abban az időben Jézus így szólt: Én vagyok a jó pásztor. A jó pásztor életét adja a juhokért. A béres azonban, aki nem pásztor, akinek a juhok nem a sajátjai, otthagyja a juhokat, és elfut, amikor látja, hogy jön a farkas. A farkas aztán elragadja és szétkergeti őket. A béres azért fut el, mert béres, és nem törődik a juhokkal.<br>\nÉn vagyok a jó pásztor. Ismerem enyéimet, és enyéim is ismernek engem, – mint ahogy az Atya ismer engem, és én ismerem az Atyát. Életemet adom a juhokért. De más juhaim is vannak, amelyek nem ebből az akolból valók. Ezeket is vezetnem kell. Hallgatni fognak szavamra, és egy nyáj lesz és egy pásztor.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

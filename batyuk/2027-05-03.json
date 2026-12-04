@@ -1,0 +1,71 @@
+{
+    "date": {
+        "ISO": "2027-05-03",
+        "dayOfYear": "123",
+        "dayofWeek": "1",
+        "dayofWeekText": "hétfő"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-05-03",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "6",
+            "dayofWeek": 1,
+            "weekOfPsalter": "2",
+            "season": "10",
+            "seasonText": "húsvéti idő",
+            "typeLocal": null,
+            "level": "7",
+            "required": "1",
+            "name": "Szent Fülöp és Szent Jakab apostolok",
+            "readingsBreviarId": "3.5.",
+            "volumeOfBreviary": "II",
+            "celebrationType": "ünnep",
+            "title": "Szent Fülöp és Szent Jakab apostolok (ünnep)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "apostolok",
+                    "@Id": "5"
+                }
+            ],
+            "celebrationKey": 0,
+            "readingsId": "05-03",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Kor 15,1-8",
+                    "teaser": null,
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből\t",
+                    "text": "Testvéreim! <br>\nFigyelmetekbe ajánlom az evangéliumot, amelyet hirdettem nektek. Elfogadtátok, és szilárdan kitartotok benne. Általa elnyeritek az üdvösséget, ha megtartjátok úgy, ahogy hirdettem nektek. Különben hiába lettetek hívőkké.<br>\nElsősorban azt hagytam rátok, amit magam is kaptam: Krisztus meghalt bűneinkért, az írás szerint; eltemették és harmadnap feltámadt, ismét az írás szerint. Megjelent Péternek, majd a tizenkettőnek. Később egyszerre több mint ötszáz testvérnek is megjelent. Ezek közül a legtöbben még élnek, néhányan azonban már meghaltak. Azután megjelent Jakabnak, majd az összes apostolnak. Utánuk pedig, mint egy elvetéltnek, megjelent nekem is.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 18,2-3.4-5",
+                    "teaser": "Válasz: <b>Minden földre * elhat szózatuk.</b> (2a. vers. - 2. tónus)",
+                    "text": "Válasz: <b>Minden földre * elhat szózatuk.</b> (2a. vers. - 2. tónus)<br>\nElőénekes: Isten dicsőségét az egek hirdetik, * a mennybolt vallja kezének művét.<br>\nEzt harsogja át egyik nap a másiknak, * erre oktatja éj az éjszakát.<br>\nHívek: Minden földre * elhat szózatuk.<br>\nE: Nem olyan hang ez, nem olyan beszéd, * hogy meg ne értenéd szavát.<br>\nMinden földre elhat szózatuk, * a földkerekség végéig eljut igéjük.<br>\nH: Minden földre * elhat szózatuk."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Én vagyok az út, az igazság és az élet. * Fülöp, aki engem lát, látja az Atyát is. Jn 14,6b.9c – 6. tónus.",
+                    "text": "Jézus mondja: † Én vagyok az út, az igazság és az élet. * Fülöp, aki engem lát, látja az Atyát is. Jn 14,6b.9c – 6. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 14,6-14",
+                    "teaser": "Oly régóta veletek vagyok, és nem ismersz engem? ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből",
+                    "text": "Búcsúbeszédében Jézus így szólt tanítványaihoz:<br>\n„Én vagyok az út, az igazság és az élet. Senki sem juthat el az Atyához, csak általam.<br>\nHa ismernétek engem, Atyámat is ismernétek. De mostantól fogva ismeritek őt, és látjátok.”<br>\nFülöp megjegyezte: „Uram, mutasd meg nekünk az Atyát, és ez elég nekünk.”<br>\nJézus így válaszolt: „Már olyan régóta veletek vagyok, és nem ismersz engem, Fülöp? Aki engem lát, az látja az Atyát is. Hogyan mondhatod hát: »Mutasd meg nekünk az Atyát?« Nem hiszed talán, hogy én az Atyában vagyok, és az Atya énbennem? A szavakat, amelyeket hozzátok intézek, nem magamtól mondom, és a tetteket is Atyám cselekszi, aki bennem van. Higgyétek el, hogy én az Atyában vagyok, és az Atya énbennem! Ha másért nem, legalább a tetteimért higgyétek!<br>\nBizony, bizony, mondom nektek: Aki hisz bennem, ugyanazokat a tetteket fogja végbevinni, amelyeket én cselekszem, sőt még nagyobbakat is tehet azoknál, mert én az Atyához megyek.\nBármit kértek majd nevemben az Atyától, megteszem nektek, hogy az Atya megdicsőüljön a Fiúban. Ha pedig tőlem kértek valamit a nevemben, azt is teljesítem.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": ""
+        }
+    ]
+}

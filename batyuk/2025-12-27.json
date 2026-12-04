@@ -1,0 +1,71 @@
+{
+    "date": {
+        "ISO": "2025-12-27",
+        "dayOfYear": "361",
+        "dayofWeek": "6",
+        "dayofWeekText": "szombat"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-12-27",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "4",
+            "dayofWeek": 6,
+            "weekOfPsalter": "4",
+            "season": "2",
+            "seasonText": "karácsony nyolcada",
+            "typeLocal": "Az Egri Főegyházmegyében: a főegyházmegye védőszentje; főünnep",
+            "level": "7",
+            "required": "1",
+            "name": "Szent János apostol és evangélista",
+            "readingsBreviarId": "27.12.",
+            "volumeOfBreviary": "I",
+            "celebrationType": "ünnep",
+            "title": "Szent János apostol és evangélista (ünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "apostolok",
+                    "@Id": "5"
+                }
+            ],
+            "celebrationKey": 0,
+            "readingsId": "12-27",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Jn 1,1-4",
+                    "teaser": "Amit láttunk és hallottunk, azt hirdetjük nektek. ",
+                    "title": "SZENTLECKE Szent János apostol első leveléből\t",
+                    "text": "Szeretteim! <br>\nAmi kezdettől fogva volt, amit hallottunk, amit saját szemünkkel láttunk, amit szemléltünk és kezünk tapintott: az élet Igéjét hirdetjük nektek. Az Élet megjelent. Mi láttuk, tanúságot teszünk róla és hirdetjük nektek az örök életet, amely az Atyánál volt, és megjelent nekünk. Amit láttunk és hallottunk, azt hirdetjük nektek, hogy ti is közösségben legyetek velünk. Mi ugyanis az Atyával és az ő Fiával, Jézus Krisztussal vagyunk közösségben.<br>\nEzeket azért írjuk nektek, hogy örüljetek és örömötök teljes legyen.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 96,1-2.5-6.11-12",
+                    "teaser": "Válasz: <b>Örvendjetek, igazak, az <u>Úr</u>ban, * áldjá<u>tok</u> nevét!</b> (12a. vers. - 2. tónus)",
+                    "text": "Válasz: <b>Örvendjetek, igazak, az <u>Úr</u>ban, * áldjá<u>tok</u> nevét!</b> (12a. vers. - 2. tónus)<br>\n\nElőénekes: Király az Úr, a föld <u>uj</u>jongjon, * és örvendjen min<u>den</u> sziget.<br>\nSötét felhő lebegi őt <u>kö</u>rül, * trónjának támasza jog <u>és</u> igazság.<br> \nHívek: <b>Örvendjetek, igazak, az <u>Úr</u>ban, * áldjá<u>tok</u> nevét!</b> <br>\n\nE: Viaszként szétfolynak a hegyek az Úr <u>e</u>lőtt, * az egész föld Urának szí<u>ne</u> előtt.<br>\nIgazságosságát hirdetik az <u>e</u>gek, * és nagy fölségét meglátják <u>a</u> népek.<br>\nH: <b>Örvendjetek, igazak, az <u>Úr</u>ban, * áldjá<u>tok</u> nevét!</b><br>\n\nE: Fényesség ragyog az <u>i</u>gazra, * és öröm a tiszta szí<u>vű</u>ekre.<br> \nÖrvendjetek, igazak, az <u>Úr</u>ban, * és szent nevére ál<u>dást</u> mondjatok.<br>\nH: <b>Örvendjetek, igazak, az <u>Úr</u>ban, * áldjá<u>tok</u> nevét!</b>"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Téged, Is<u>ten</u>, dicsérünk, * té<u>ged</u> Úrnak ismerünk! <br>Téged dicsér, e<u>gek</u> Ura, * aposto<u>lok</u> boldog kara. (6. tónus.)",
+                    "text": "Téged, Is<u>ten</u>, dicsérünk, * té<u>ged</u> Úrnak ismerünk! <br>Téged dicsér, e<u>gek</u> Ura, * aposto<u>lok</u> boldog kara. (6. tónus.)"
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 20,2-8",
+                    "teaser": "János gyorsabban futott, mint Péter, így előbb ért a sírhoz. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "A hét első napján (húsvétvasárnap), kora reggel, Mária Magdolna elfutott Simon Péterhez és a másik tanítványhoz, akit Jézus szeretett, és hírül adta nekik: „Elvitték az Urat a sírból, és nem tudom, hova tették!”<br>\nPéter és a másik tanítvány elindult, és a sírhoz sietett. Futottak mind a ketten, de a másik tanítvány gyorsabban futott, mint Péter, és hamarabb ért a sírhoz. Benézett, és látta az otthagyott gyolcsleplet, de nem ment be. Közben odaért Simon Péter is. Ő is látta az otthagyott lepleket és a kendőt, amely Jézus fejét takarta. Ez nem volt együtt a leplekkel, hanem külön feküdt összehajtva egy helyen. Akkor bement a másik tanítvány is, aki először ért a sírhoz. Látta mindezt és hitt.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "(nincs Hitvallás)"
+        }
+    ]
+}

@@ -1,0 +1,71 @@
+{
+    "date": {
+        "ISO": "2026-11-30",
+        "dayOfYear": "334",
+        "dayofWeek": "1",
+        "dayofWeekText": "hétfő"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-11-30",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "1",
+            "dayofWeek": 1,
+            "weekOfPsalter": "1",
+            "season": "0",
+            "seasonText": "adventi idő",
+            "typeLocal": "Kassa: a főegyházmegye védőszentje; főünnep",
+            "level": "7",
+            "required": "1",
+            "name": "Szent András apostol",
+            "readingsBreviarId": "30.11.",
+            "volumeOfBreviary": "I",
+            "celebrationType": "ünnep",
+            "title": "Szent András apostol (ünnep)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "apostolok",
+                    "@Id": "5"
+                }
+            ],
+            "celebrationKey": 0,
+            "readingsId": "11-30",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 10,9-18",
+                    "teaser": "A hit hallásból fakad, a hallás pedig Krisztus tanításából. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nAzt mondom: Ha száddal vallod, hogy Jézus az Úr, és szívedben hiszed, hogy Isten feltámasztotta őt a halálból, üdvözülsz. A szívbeli hit ugyanis megigazulásra, a szájjal való megvallás pedig üdvösségre szolgál. Az írás ugyanis azt mondja: Senki nem vall szégyent, aki őbenne hisz.\nNincs különbség zsidó meg pogány között, mert mindnyájunknak egy az Ura. Ő bőkezű mindazokhoz, akik segítségül hívják. Mindenki, aki segítségül hívja az Úr nevét, üdvözül.<br>\nDe hogyan hívhatják segítségül azt, akiben nem hisznek? S hogyan higgyenek abban, akiről nem hallottak? S hogyan halljanak róla, ha nincs, aki hirdesse? S hogyan hirdesse az, akit nem küldtek? Amint meg van írva: „Milyen szép annak a lába, aki jó hírt hoz, aki békét hirdet!”<br>\nDe nem mindnyájan engedelmeskednek az evangéliumnak. Ezért mondja Izajás: „Uram, ki hitt abban, amit hallottunk?” A hit tehát hallásból fakad, a hallás pedig Krisztus tanításából.<br>\nDe kérdezem: „Vajon nem hallották?” Hiszen: „Minden földre elhat szózatuk, a földkerekség végéig eljut igéjük.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 18,2-3.4-5",
+                    "teaser": "Válasz: <b>Minden <u>föld</u>re * el<u>hat</u> szózatuk.</b> (2a. vers. - 2. tónus)",
+                    "text": "Válasz: <b>Minden <u>föld</u>re * el<u>hat</u> szózatuk.</b> (2a. vers. - 2. tónus)<br>\nElőénekes: Isten dicsőségét az egek hirdetik, * a mennybolt vallja kezének művét.<br>\nEzt harsogja át egyik nap a másiknak, * erre oktatja éj az éjszakát.<br>\nHívek: Minden földre * elhat szózatuk.<br>\nE: Nem olyan hang ez, nem olyan beszéd, * hogy meg ne értenéd szavát.<br>\nMinden földre elhat szózatuk, * a földkerekség végéig eljut igéjük.<br>\nH: Minden földre * elhat szózatuk."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jöjjetek utánam, mondja a <u>mi</u> Urunk: * Én emberhalászokká <u>tesz</u>lek titeket. Mt 4,19 – 6. tónus.",
+                    "text": "Jöjjetek utánam, mondja a <u>mi</u> Urunk: * Én emberhalászokká <u>tesz</u>lek titeket. Mt 4,19 – 6. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 4,18-22",
+                    "teaser": "Ők azonnal otthagyták hálóikat és követték Jézust. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "A Galileai-tenger mentén járva meglátott két testvért: Simont, akit Péternek is neveznek, és Andrást, a testvérét. Éppen hálót vetettek a tengerbe, mert halászok voltak. Így szólt hozzájuk: „Kövessetek engem, és én emberek halászává teszlek titeket!” Erre azok otthagyták hálóikat, és követték őt.<br>\nAmint onnan továbbment, meglátott másik két testvért is: Zebedeus fiát, Jakabot és testvérét, Jánost. Apjukkal, Zebedeussal a hálóikat javították a csónakban. Őket is elhívta. Ők is otthagyták a csónakot és az apjukat, és követték őt.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "(Hitvallás az egyházmegyében van, azon kívül nincs)"
+        }
+    ]
+}

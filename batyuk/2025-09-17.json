@@ -1,0 +1,246 @@
+{
+    "date": {
+        "ISO": "2025-09-17",
+        "dayOfYear": "260",
+        "dayofWeek": "3",
+        "dayofWeekText": "szerda"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-09-17",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "24",
+            "dayofWeek": 3,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "13",
+            "required": "1",
+            "name": "évközi idő 24. hét, szerda",
+            "readingsBreviarId": "24C3",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "köznap",
+            "title": "évközi idő 24. hét, szerda (köznap)",
+            "colorId": "3",
+            "colorText": "zöld",
+            "comunia": null,
+            "celebrationKey": 0,
+            "readingsId": "EVK243Szerda",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Tim 3,14-16",
+                    "teaser": "A keresztény hit nagy titka maga Jézus Krisztus. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak Timóteushoz írt első leveléből",
+                    "text": "Szeretett Fiam! <br>\nÍrok neked, bár remélem, hogy hamarosan eljutok hozzád. Ha mégis később érkeznék, tudd, hogyan kell viselkedned Isten népe között, amely az élő Isten egyháza, az igazság oszlopa és szilárd alapja.<br>\nKétségkívül fenséges a mi hitünk nagy titka, az Úr Jézus Krisztus, aki\nnyilvánvaló lett a testben, és igazolást nyert a Szentlélek által; megjelent az angyaloknak, és hirdették a nemzetek között; világszerte hittek benne; és fölment a dicsőségbe.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 110,1-6",
+                    "teaser": "Válasz: <b>Urunk és Istenünk, * mily nagyszerűek a te műveid!</b> 2a. vers.<br> ",
+                    "text": "Válasz: <b>Urunk és Istenünk, * mily nagyszerűek a te műveid!</b> 2a. vers.<br> \nVagy: <b>Alleluja.</b> 12. szám.<br>\nElőénekes: Teljes szívemből áldom az Urat * a szentek tanácsában és közösségében.<br>\nNagyszerűek az Úr művei, * mindazok szemében, akik szeretik azokat.<br>\nHívek: Urunk és Istenünk, * mily nagyszerűek a te műveid! <br>\nVagy: Alleluja.<br>\nE: Dicsőséges és fönséges minden cselekedete, * és igazságossága örökre megmarad.<br>\nCsodatetteinek emléket szerzett * a jóságos és irgalmas Isten.<br>\nH: Urunk és Istenünk, * mily nagyszerűek a te műveid!<br>\nVagy: Alleluja.<br>\nE: Eledelt adott az őt félőknek, * megemlékezik szövetségéről örökkön örökké.<br>\nNépének megmutatta hatalmas műveit, * nekik adta a pogányok örökségét.<br>\nH: Urunk és Istenünk, * mily nagyszerűek a te műveid!<br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Uram, a te tanításod lélek és élet: * örök életet adó igéid vannak. Vö. Jn 6,63c és 68c – 5. tónus.",
+                    "text": "Uram, a te tanításod lélek és élet: * örök életet adó igéid vannak. Vö. Jn 6,63c és 68c – 5. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 7,31-35",
+                    "teaser": "Akik mindenben kifogásolni valót találnak, azoknak sem Keresztelő János szigorú élete, sem Jézus emberi közvetlensége nem tetszik. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Egy alkalommal Jézus így szólt a néphez:<br>\nKihez hasonlítsam e nemzedék fiait? Kihez is hasonlítanak? Olyanok, mint az utcán tanyázó gyermekek, akik így kiáltoznak egymáshoz:<br>\nFurulyáztunk, de nem táncoltatok.<br>\nSiránkoztunk, de nem zokogtatok.<br>\nEljött Keresztelő János: kenyeret nem eszik, bort nem iszik. Erre azt mondjátok: „Ördöge van.” Eljött az Emberfia, eszik és iszik. Erre meg azt mondjátok: „Nézd a falánk és borissza embert, a vámosok és a bűnösök barátját!”<br>\nAz Isten bölcsességét azonban fiai igazolták.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2025-09-17",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "24",
+            "dayofWeek": 3,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Bellarmin Szent Róbert püspök és egyháztanító",
+            "readingsBreviarId": "17.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Bellarmin Szent Róbert püspök és egyháztanító (tetszés szerinti emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – püspökök",
+                    "@Id": "2"
+                },
+                {
+                    "#text": "egyháztanítók",
+                    "@Id": "4"
+                }
+            ],
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK243Szerda",
+            "readingsId": "09-17",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Tim 3,14-16",
+                    "teaser": "A keresztény hit nagy titka maga Jézus Krisztus. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak Timóteushoz írt első leveléből",
+                    "text": "Szeretett Fiam! <br>\nÍrok neked, bár remélem, hogy hamarosan eljutok hozzád. Ha mégis később érkeznék, tudd, hogyan kell viselkedned Isten népe között, amely az élő Isten egyháza, az igazság oszlopa és szilárd alapja.<br>\nKétségkívül fenséges a mi hitünk nagy titka, az Úr Jézus Krisztus, aki\nnyilvánvaló lett a testben, és igazolást nyert a Szentlélek által; megjelent az angyaloknak, és hirdették a nemzetek között; világszerte hittek benne; és fölment a dicsőségbe.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 110,1-6",
+                    "teaser": "Válasz: <b>Urunk és Istenünk, * mily nagyszerűek a te műveid!</b> 2a. vers.<br> ",
+                    "text": "Válasz: <b>Urunk és Istenünk, * mily nagyszerűek a te műveid!</b> 2a. vers.<br> \nVagy: <b>Alleluja.</b> 12. szám.<br>\nElőénekes: Teljes szívemből áldom az Urat * a szentek tanácsában és közösségében.<br>\nNagyszerűek az Úr művei, * mindazok szemében, akik szeretik azokat.<br>\nHívek: Urunk és Istenünk, * mily nagyszerűek a te műveid! <br>\nVagy: Alleluja.<br>\nE: Dicsőséges és fönséges minden cselekedete, * és igazságossága örökre megmarad.<br>\nCsodatetteinek emléket szerzett * a jóságos és irgalmas Isten.<br>\nH: Urunk és Istenünk, * mily nagyszerűek a te műveid!<br>\nVagy: Alleluja.<br>\nE: Eledelt adott az őt félőknek, * megemlékezik szövetségéről örökkön örökké.<br>\nNépének megmutatta hatalmas műveit, * nekik adta a pogányok örökségét.<br>\nH: Urunk és Istenünk, * mily nagyszerűek a te műveid!<br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Uram, a te tanításod lélek és élet: * örök életet adó igéid vannak. Vö. Jn 6,63c és 68c – 5. tónus.",
+                    "text": "Uram, a te tanításod lélek és élet: * örök életet adó igéid vannak. Vö. Jn 6,63c és 68c – 5. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 7,31-35",
+                    "teaser": "Akik mindenben kifogásolni valót találnak, azoknak sem Keresztelő János szigorú élete, sem Jézus emberi közvetlensége nem tetszik. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Egy alkalommal Jézus így szólt a néphez:<br>\nKihez hasonlítsam e nemzedék fiait? Kihez is hasonlítanak? Olyanok, mint az utcán tanyázó gyermekek, akik így kiáltoznak egymáshoz:<br>\nFurulyáztunk, de nem táncoltatok.<br>\nSiránkoztunk, de nem zokogtatok.<br>\nEljött Keresztelő János: kenyeret nem eszik, bort nem iszik. Erre azt mondjátok: „Ördöge van.” Eljött az Emberfia, eszik és iszik. Erre meg azt mondjátok: „Nézd a falánk és borissza embert, a vámosok és a bűnösök barátját!”<br>\nAz Isten bölcsességét azonban fiai igazolták.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bölcs 7,7-10.15-16",
+                    "teaser": "Egészségnél és szépségnél jobban szerettem a bölcsességet. ",
+                    "title": "OLVASMÁNY a Bölcsesség könyvéből\t",
+                    "text": "Könyörögtem, és megkaptam az okosságot; esdekeltem, és leszállt rám a bölcsesség lelke.\nTöbbre becsültem a jogarnál és a trónnál, és hozzá mérten semminek tartottam a gazdagságot.\nA fölbecsülhetetlen drágakövet sem állítottam vele egy sorba, mert mellette minden arany csak egy marék homok, és vele összemérve az ezüst csak sárnak számít.<br>\nJobban szerettem az egészségnél és a szépségnél, és birtoklását a világosságnál is többre tartottam; mert a fény, amely belőle árad, nem alszik ki soha.<br>\nNekem pedig adja meg Isten, hogy bölcsen beszéljek, és ahhoz méltóan gondolkodjam, aminek részese lettem. Mert ő a bölcsesség vezére és a bölcsek irányítója. Hiszen a kezében vagyunk mi magunk, a szavaink is, egész bölcsességünk és minden ügyességünk.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 18,8.9.10.11",
+                    "teaser": "Válasz: <b>Az Úr ítéletei igazak, * és mind egyaránt jogosak.</b>  10b. vers.",
+                    "text": "Válasz: <b>Az Úr ítéletei igazak, * és mind egyaránt jogosak.</b>  10b. vers.<br>\nVagy: <b>A te tanításod, Uram, * lélek és élet.</b> Jn 6,64b. vers.<br>\nElőénekes: Tökéletes az Úr törvénye, * megújítja a lelket.<br>\nAz Úr tanúságában bízhatunk, * bölcsességet ad a kicsinyeknek. <br>\nHívek: Az Úr ítéletei igazak, * és mind egyaránt jogosak. <br>\nVagy: A te tanításod, Uram, * lélek és élet.<br>\nE: Az Úr végzése igaz, * megvidámítja a szívet.<br>\nAz Úr parancsa világos, * fényt gyújt a szemnek.<br>\nH: Az Úr ítéletei igazak, * és mind egyaránt jogosak.<br>\nVagy: A te tanításod, Uram, * lélek és élet.<br>\nE: Az Úr félelme tiszta, * örökké megmarad.<br>\nAz Úr ítéletei igazak, * és mind egyaránt jogosak.<br>\nH: Az Úr ítéletei igazak, * és mind egyaránt jogosak.<br>\nVagy: A te tanításod, Uram, * lélek és élet.<br>\nE: Értékesebb az aranynál, * a legdrágább drágakőnél.<br>\nÉdesebb a méznél, * a csorduló lépes méznél.<br>\nH: Az Úr ítéletei igazak, * és mind egyaránt jogosak.<br>\nVagy: A te tanításod, Uram, * lélek és élet."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Uram, a te tanításod lélek és élet: * örök életet adó Igéid vannak. Vö. Jn 6,63c és 68c – 5. tónus.",
+                    "text": "Uram, a te tanításod lélek és élet: * örök életet adó Igéid vannak. Vö. Jn 6,63c és 68c – 5. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 7,21-29",
+                    "teaser": "Jézus úgy tanított, mint akinek hatalma van. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben Jézus így szólt tanítványaihoz:<br>\nA mennyek országába nem jut be mindenki, aki azt mondja nekem: „Uram! Uram!” Csak az, aki mennyei Atyám akaratát cselekszi. Azon a napon sokan mondják majd nekem: „Uram, Uram! Hát nem a te nevedben prófétáltunk? Nem a te nevedben űztük ki az ördögöket? Nem a te nevedben tettünk annyi csodát?” Én akkor kijelentem majd nekik, hogy nem ismertelek soha benneteket. Távozzatok színem elől, ti, gonosztevők!<br>\nMert mindaz, aki meghallgatja szavaimat és szerintük cselekszik, ahhoz az okos emberhez hasonlít, aki a házát sziklára építette. Szakadt a zápor, ömlött az ár, süvített a szél, és nekizúdult a háznak, de az nem dőlt össze, mert sziklára épült Aki viszont hallgatja szavaimat, de nem követi azokat, ahhoz az ostoba emberhez hasonlít, aki a házát homokra építette. Szakadt a zápor, ömlött az ár, süvített a szél, nekizúdult a háznak; az összedőlt, és nagy romhalmaz lett belőle.<br>\nEzzel Jézus befejezte a hegyi beszédet. A népsokaság elragadtatással hallgatta tanítását, mert úgy tanította őket, mint akinek hatalma van, nem pedig úgy, mint az ő írástudóik.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2025-09-17",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "24",
+            "dayofWeek": 3,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Bingeni Szent Hildegárd szűz és egyháztanító",
+            "readingsBreviarId": "17.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Bingeni Szent Hildegárd szűz és egyháztanító (tetszés szerinti emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "szüzek",
+                    "@Id": "11"
+                },
+                {
+                    "#text": "egyháztanítók nő",
+                    "@Id": "27"
+                }
+            ],
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK243Szerda",
+            "readingsId": "09-17",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Tim 3,14-16",
+                    "teaser": "A keresztény hit nagy titka maga Jézus Krisztus. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak Timóteushoz írt első leveléből",
+                    "text": "Szeretett Fiam! <br>\nÍrok neked, bár remélem, hogy hamarosan eljutok hozzád. Ha mégis később érkeznék, tudd, hogyan kell viselkedned Isten népe között, amely az élő Isten egyháza, az igazság oszlopa és szilárd alapja.<br>\nKétségkívül fenséges a mi hitünk nagy titka, az Úr Jézus Krisztus, aki\nnyilvánvaló lett a testben, és igazolást nyert a Szentlélek által; megjelent az angyaloknak, és hirdették a nemzetek között; világszerte hittek benne; és fölment a dicsőségbe.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 110,1-6",
+                    "teaser": "Válasz: <b>Urunk és Istenünk, * mily nagyszerűek a te műveid!</b> 2a. vers.<br> ",
+                    "text": "Válasz: <b>Urunk és Istenünk, * mily nagyszerűek a te műveid!</b> 2a. vers.<br> \nVagy: <b>Alleluja.</b> 12. szám.<br>\nElőénekes: Teljes szívemből áldom az Urat * a szentek tanácsában és közösségében.<br>\nNagyszerűek az Úr művei, * mindazok szemében, akik szeretik azokat.<br>\nHívek: Urunk és Istenünk, * mily nagyszerűek a te műveid! <br>\nVagy: Alleluja.<br>\nE: Dicsőséges és fönséges minden cselekedete, * és igazságossága örökre megmarad.<br>\nCsodatetteinek emléket szerzett * a jóságos és irgalmas Isten.<br>\nH: Urunk és Istenünk, * mily nagyszerűek a te műveid!<br>\nVagy: Alleluja.<br>\nE: Eledelt adott az őt félőknek, * megemlékezik szövetségéről örökkön örökké.<br>\nNépének megmutatta hatalmas műveit, * nekik adta a pogányok örökségét.<br>\nH: Urunk és Istenünk, * mily nagyszerűek a te műveid!<br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Uram, a te tanításod lélek és élet: * örök életet adó igéid vannak. Vö. Jn 6,63c és 68c – 5. tónus.",
+                    "text": "Uram, a te tanításod lélek és élet: * örök életet adó igéid vannak. Vö. Jn 6,63c és 68c – 5. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 7,31-35",
+                    "teaser": "Akik mindenben kifogásolni valót találnak, azoknak sem Keresztelő János szigorú élete, sem Jézus emberi közvetlensége nem tetszik. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Egy alkalommal Jézus így szólt a néphez:<br>\nKihez hasonlítsam e nemzedék fiait? Kihez is hasonlítanak? Olyanok, mint az utcán tanyázó gyermekek, akik így kiáltoznak egymáshoz:<br>\nFurulyáztunk, de nem táncoltatok.<br>\nSiránkoztunk, de nem zokogtatok.<br>\nEljött Keresztelő János: kenyeret nem eszik, bort nem iszik. Erre azt mondjátok: „Ördöge van.” Eljött az Emberfia, eszik és iszik. Erre meg azt mondjátok: „Nézd a falánk és borissza embert, a vámosok és a bűnösök barátját!”<br>\nAz Isten bölcsességét azonban fiai igazolták.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 104,25-34",
+                    "teaser": "43 1Dísze az égbolt a magasban; az ég szépségének látványa milyen dicső!<br>  2A felkelő nap, amikor megjelenik, hirdeti, hogy csodálatos a Magasságbeli alkotása!  <br>6A hold is mindenkor a maga idejében mutatja az időt, és jel örök időkre.  <br>7A hold jelzi az ünnepnapot, világító az, amely telte után megfogyatkozik,  <br>9Magasságbeli harci fegyver az, amely dicsőn ragyog az égbolton.  <br>10Az ég dísze a csillagok pompája, beragyogja velük az Úr a világot a magasból.  <br>11A Szent szavára rendben állnak, és nem lankadnak őrhelyükön.  <br>12Nézd a szivárványt és áldd az alkotóját, mert igen gyönyörű az a pompájában,  <br>27Nagyszerű csodadolgok vannak benne: állatok és mindenféle szörnyetegek különböző fajai, iszonyatos teremtmények!  <br>28Általa ér az út sikeres véghez, és szava rendez el mindent.",
+                    "text": "43 1Dísze az égbolt a magasban; az ég szépségének látványa milyen dicső!<br>  2A felkelő nap, amikor megjelenik, hirdeti, hogy csodálatos a Magasságbeli alkotása!  <br>6A hold is mindenkor a maga idejében mutatja az időt, és jel örök időkre.  <br>7A hold jelzi az ünnepnapot, világító az, amely telte után megfogyatkozik,  <br>9Magasságbeli harci fegyver az, amely dicsőn ragyog az égbolton.  <br>10Az ég dísze a csillagok pompája, beragyogja velük az Úr a világot a magasból.  <br>11A Szent szavára rendben állnak, és nem lankadnak őrhelyükön.  <br>12Nézd a szivárványt és áldd az alkotóját, mert igen gyönyörű az a pompájában,  <br>27Nagyszerű csodadolgok vannak benne: állatok és mindenféle szörnyetegek különböző fajai, iszonyatos teremtmények!  <br>28Általa ér az út sikeres véghez, és szava rendez el mindent."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 3,16-21",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

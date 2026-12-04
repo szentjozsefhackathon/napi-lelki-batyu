@@ -1,0 +1,66 @@
+{
+    "date": {
+        "ISO": "2025-04-25",
+        "dayOfYear": "115",
+        "dayofWeek": "5",
+        "dayofWeekText": "péntek"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-04-25",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "1",
+            "dayofWeek": 5,
+            "weekOfPsalter": "1",
+            "season": "9",
+            "seasonText": "húsvét nyolcada",
+            "typeLocal": null,
+            "level": "2",
+            "required": "1",
+            "name": "péntek Húsvét nyolcadában",
+            "readingsBreviarId": "1V5",
+            "volumeOfBreviary": "II",
+            "celebrationType": "köznap",
+            "title": "péntek Húsvét nyolcadában (köznap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": null,
+            "celebrationKey": 0,
+            "readingsId": "HUS015Pentek",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "ApCsel 4,1-12",
+                    "teaser": "Senki másban nincs üdvösség, csak Jézusban. ",
+                    "title": "SZENTLECKE az Apostolok Cselekedeteiből",
+                    "text": "Péter és János apostol a béna meggyógyítása után még beszéltek a néphez, amikor a papok, a templomőrség parancsnoka és a szadduceusok odamentek hozzájuk. Rossz néven vették, hogy tanítják a népet, és hirdetik Jézus példájával a halálból való feltámadást.<br>\nLetartóztatták tehát Pétert és Jánost. Mivel azonban már esteledett, másnapig őrizetben tartották őket. Azok közül, akik a beszédet hallgatták, sokan hívők lettek; úgyhogy a férfi hívők száma elérte az ötezret.<br>\nMásnap összegyűltek Jeruzsálem elöljárói, a vének és az írástudók, Annás főpap, Kaifás, János és Sándor meg mind, akik a főpapi nemzetségből valók voltak. Előállították a két apostolt, és vallatóra fogták őket: „Miféle hatalommal, vagy kinek a nevében tettétek ezt?”<br>\nAkkor Péter a Szentlélekkel eltelve így válaszolt: „Népünk elöljárói és ti, vének, halljátok! Ti most magatok elé idéztek minket, mert egy nyomorék emberrel jót tettünk. Kérdőre vontok, kinek a nevében gyógyítottuk meg. Hát tudjátok meg mindnyájan, ti és az egész választott nép, hogy annak a názáreti Jézus Krisztusnak nevében, akit ti keresztre feszítettetek, és akit az Isten feltámasztott a halálból. Az ő segítségével áll itt ez az ember egészségesen. Ő az a kő, amelyet ti, az építők, elvetettetek, de mégis szegletkővé lett. Nincsen üdvösség senki másban. Mert nem adatott más név az ég alatt, amelyben az emberek üdvözülhetnének.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 117,1-2 és 4.22-24.25-27a",
+                    "teaser": "Válasz: <b>Adjatok hálát az Úrnak, mert jó, * mivel irgalma örökké megmarad.</b> (1. vers. - 6. tónus)",
+                    "text": "Válasz: <b>Adjatok hálát az Úrnak, mert jó, * mivel irgalma örökké megmarad.</b> (1. vers. - 6. tónus)<br>\nVagy: <b>Alleluja.</b> 6. szám.<br>\nElőénekes: Adjatok hálát az Úrnak, mert jó, * mivel irgalma örökké megmarad.<br>\nMondja Izrael háza, hogy jó az Isten, * mivel irgalma örökké megmarad.<br>\nMondja Áron papi háza is, * mivel irgalma örökké megmarad.<br>\nHívek: Adjatok hálát az Úrnak, mert jó, * mivel irgalma örökké megmarad. <br>\nVagy: Alleluja.<br>\nE: A kő, amelyet az építők félredobtak, * íme, az vált szegletkővé.<br>\nMindezt az Úr vitte végbe, * csodálatra méltó a mi szemünkben.<br>\nEzt a napot az Úristen adta, * örvendjünk és vigadjunk rajta.<br>\nH: Adjatok hálát az Úrnak, mert jó, * mivel irgalma örökké megmarad. <br>\nVagy: Alleluja.<br>\nE: Uram, szabadíts meg engem, * ó, Uram, adj nekünk bőséget.<br>\nÁldott, aki jön az Úr nevében, † az Úr házából megáldunk titeket, * Isten az Úr, ő ragyog felettünk.<br>\nH: Adjatok hálát az Úrnak, mert jó, * mivel irgalma örökké megmarad. <br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Ezt a napot az Úristen adta. * Ujjongjunk és vigadjunk rajta! Zsolt 117,24 – 5. tónus.",
+                    "text": "Ezt a napot az Úristen adta. * Ujjongjunk és vigadjunk rajta! Zsolt 117,24 – 5. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 21,1-14",
+                    "teaser": "Jézus harmadszor jelenik meg tanítványainak: kenyérrel és hallal vendégeli meg őket. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből",
+                    "text": "Feltámadása után Jézus egy alkalommal így jelent meg tanítványainak a Tibériás-tó partján:<br>\nEgyütt voltak Simon Péter és Tamás, melléknevén Didimusz (vagyis Iker), továbbá a galileai Kánából való Nátánáel, Zebedeus fiai és még két másik tanítvány. Simon Péter így szólt hozzájuk: „Elmegyek halászni.” „Mi is veled megyünk” – felelték. Kimentek és bárkába szálltak. De azon az éjszakán nem fogtak semmit.<br>\nAmikor megvirradt, Jézus ott állt a parton. A tanítványok azonban nem ismerték fel, hogy Jézus az.<br>\nJézus megszólította őket: „Fiaim, nincs valami ennivalótok?” „Nincs” – felelték. Erre azt mondta nekik: „Vessétek ki a hálót a bárka jobb oldalán, ott majd találtok.” Kivetették a hálót, s alig bírták kihúzni a tömérdek haltól.<br>\nErre az a tanítvány, akit Jézus szeretett, így szólt Péterhez: „Az Úr az!” Amint Simon Péter meghallotta, hogy az Úr az, magára öltötte köntösét – mert neki volt vetkőzve –, és beugrott a vízbe.<br>\nA többi tanítvány követte a bárkával. A hallal teli hálót is maguk után húzták. Nem voltak messze a parttól, csak mintegy kétszáz könyöknyire.\nAmikor partot értek, izzó parazsat láttak, s rajta halat, mellette meg kenyeret. Jézus szólt nekik: „Hozzatok a halakból, amelyeket most fogtatok.” Péter visszament, és partra vonta a hálót, amely tele volt nagy halakkal, szám szerint százötvenhárommal, s bár ennyi volt benne, nem szakadt el a háló.<br>\nJézus hívta őket: „Gyertek, egyetek!” A tanítványok közül senki sem merte megkérdezni: „Ki vagy?” – hiszen tudták, hogy az Úr az. Jézus fogta a kenyeret, és adott nekik. Ugyanígy a halból is.<br>\nEz volt a harmadik eset, hogy a halálból való feltámadása után Jézus megjelent tanítványainak.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség van",
+            "credo": "(nincs Hitvallás)"
+        }
+    ]
+}

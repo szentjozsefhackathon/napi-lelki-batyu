@@ -1,0 +1,139 @@
+{
+    "date": {
+        "ISO": "2026-09-22",
+        "dayOfYear": "265",
+        "dayofWeek": "2",
+        "dayofWeekText": "kedd"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-09-22",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "25",
+            "dayofWeek": 2,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "13",
+            "required": "1",
+            "name": "évközi idő 25. hét, kedd",
+            "readingsBreviarId": "25C2",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "köznap",
+            "title": "évközi idő 25. hét, kedd (köznap)",
+            "colorId": "3",
+            "colorText": "zöld",
+            "comunia": null,
+            "celebrationKey": 0,
+            "readingsId": "EVK252Kedd",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Péld 21,1-6.10-13",
+                    "teaser": "Irgalmat és igazságosságot vár tőlünk az Úr. ",
+                    "title": "OLVASMÁNY a Példabeszédek könyvéből",
+                    "text": "Így tanít az örök Bölcsesség:<br>\nOlyan a király szíve az Úr kezében, mint a patak vize, ahová akarja, oda irányítja.<br>\nAz ember minden útja helyes a saját szemében a szívek igaz megmérője azonban az Úr.<br>\nHa irgalmas vagy, és megtartod igaz utadat, az Úr előtt ez kedvesebb lesz az áldozatnál.<br>\nA szemek kevélysége és a szív felfuvalkodottsága a gonoszok lámpása. Mindez csupa bűn. A bátor és szorgalmas gyarapodni fog, és mindaz, aki mohó, szegénységben marad.<br>\nAki hazug nyelvvel gyűjti kincseit, az esztelen, mert beleakad a halál tőreibe.<br>\nA gonosz ember lelke ártani szeret, és társán nem gyakorol könyörületet.<br>\nA gőgös kudarcán az együgyű tanul, a bölcseket követve még inkább növekszik tudása.\nA szent a bűnös házát szemmel tartja, hogy a rossztól visszatartsa a gonoszt.<br>\nAki bedugja fülét, ha a szegény kiált, vigyázzon: kiált majd egyszer ő is, de szavát nem hallja meg senki sem!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,1.27.30.34-35.44",
+                    "teaser": "Válasz: <b>Parancsaid ösvényén * vezess engem, Uram.</b> 35a. vers",
+                    "text": "Válasz: <b>Parancsaid ösvényén * vezess engem, Uram.</b> 35a. vers<br>\nElőénekes: Azok a boldogok, akiknek tökéletes az útjuk, * akik az Úr törvénye szerint élnek.<br>\nDöntéseid útját add megértenem, * csodás tetteiden szemlélődöm.<br>\nHívek: Parancsaid ösvényén * vezess engem, Uram.<br>\nE: Döntöttem, a hűség útját választottam, * végzéseidhez tartom magam.<br>\nElmémet segítsd, és megtartom törvényedet, * ragaszkodom hozzá teljes szívvel.<br>\nH: Parancsaid ösvényén * vezess engem, Uram.<br>\nE: Ezért parancsaid ösvényén vezess, * mert kedvem telik bennük. <br>\nFáradhatatlanul megtartom törvényedet, * mindenkor és mindörökre.<br>\nH: Parancsaid ösvényén * vezess engem, Uram."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Boldogok, akik Isten szav<u>át</u> hallgatják, * és hűségesek <u>ma</u>radnak hozzá. Lk 11,28 – 6. tónus.",
+                    "text": "Boldogok, akik Isten szav<u>át</u> hallgatják, * és hűségesek <u>ma</u>radnak hozzá. Lk 11,28 – 6. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 8,19-21",
+                    "teaser": "Az tartozik igazán Jézushoz, aki Isten igéjét tettekre váltja. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus egyszer egy házban tanított, amikor odajöttek anyja és rokonai, de a tömeg miatt nem tudtak bejutni hozzá.<br>\nEkkor jelentették neki: „Anyád és rokonaid kint állnak, és látni akarnak.”<br>\nŐ azonban így válaszolt: „Az én anyám és rokonaim azok, akik Isten igéjét hallgatják, és tettekre is váltják!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2026-09-22",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "25",
+            "dayofWeek": 2,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": "A Nyitrai Egyházmegyében",
+            "level": "11",
+            "required": "1",
+            "name": "Szent Emmerám püspök és vértanú",
+            "readingsBreviarId": "22.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Szent Emmerám püspök és vértanú",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "vértanú férfi",
+                    "@Id": "6"
+                },
+                {
+                    "#text": "lelkipásztorok – püspökök",
+                    "@Id": "2"
+                }
+            ],
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK252Kedd",
+            "readingsId": "09-22",
+            "parts2": [
+                {
+                    "teaser": "Saját olvasmányokat nem találtunk. Elnézést.",
+                    "text": "Saját olvasmányokat nem találtunk. Elnézést."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Péld 21,1-6.10-13",
+                    "teaser": "Irgalmat és igazságosságot vár tőlünk az Úr. ",
+                    "title": "OLVASMÁNY a Példabeszédek könyvéből",
+                    "text": "Így tanít az örök Bölcsesség:<br>\nOlyan a király szíve az Úr kezében, mint a patak vize, ahová akarja, oda irányítja.<br>\nAz ember minden útja helyes a saját szemében a szívek igaz megmérője azonban az Úr.<br>\nHa irgalmas vagy, és megtartod igaz utadat, az Úr előtt ez kedvesebb lesz az áldozatnál.<br>\nA szemek kevélysége és a szív felfuvalkodottsága a gonoszok lámpása. Mindez csupa bűn. A bátor és szorgalmas gyarapodni fog, és mindaz, aki mohó, szegénységben marad.<br>\nAki hazug nyelvvel gyűjti kincseit, az esztelen, mert beleakad a halál tőreibe.<br>\nA gonosz ember lelke ártani szeret, és társán nem gyakorol könyörületet.<br>\nA gőgös kudarcán az együgyű tanul, a bölcseket követve még inkább növekszik tudása.\nA szent a bűnös házát szemmel tartja, hogy a rossztól visszatartsa a gonoszt.<br>\nAki bedugja fülét, ha a szegény kiált, vigyázzon: kiált majd egyszer ő is, de szavát nem hallja meg senki sem!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,1.27.30.34-35.44",
+                    "teaser": "Válasz: <b>Parancsaid ösvényén * vezess engem, Uram.</b> 35a. vers",
+                    "text": "Válasz: <b>Parancsaid ösvényén * vezess engem, Uram.</b> 35a. vers<br>\nElőénekes: Azok a boldogok, akiknek tökéletes az útjuk, * akik az Úr törvénye szerint élnek.<br>\nDöntéseid útját add megértenem, * csodás tetteiden szemlélődöm.<br>\nHívek: Parancsaid ösvényén * vezess engem, Uram.<br>\nE: Döntöttem, a hűség útját választottam, * végzéseidhez tartom magam.<br>\nElmémet segítsd, és megtartom törvényedet, * ragaszkodom hozzá teljes szívvel.<br>\nH: Parancsaid ösvényén * vezess engem, Uram.<br>\nE: Ezért parancsaid ösvényén vezess, * mert kedvem telik bennük. <br>\nFáradhatatlanul megtartom törvényedet, * mindenkor és mindörökre.<br>\nH: Parancsaid ösvényén * vezess engem, Uram."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Boldogok, akik Isten szav<u>át</u> hallgatják, * és hűségesek <u>ma</u>radnak hozzá. Lk 11,28 – 6. tónus.",
+                    "text": "Boldogok, akik Isten szav<u>át</u> hallgatják, * és hűségesek <u>ma</u>radnak hozzá. Lk 11,28 – 6. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 8,19-21",
+                    "teaser": "Az tartozik igazán Jézushoz, aki Isten igéjét tettekre váltja. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus egyszer egy házban tanított, amikor odajöttek anyja és rokonai, de a tömeg miatt nem tudtak bejutni hozzá.<br>\nEkkor jelentették neki: „Anyád és rokonaid kint állnak, és látni akarnak.”<br>\nŐ azonban így válaszolt: „Az én anyám és rokonaim azok, akik Isten igéjét hallgatják, és tettekre is váltják!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

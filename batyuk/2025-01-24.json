@@ -1,0 +1,108 @@
+{
+    "date": {
+        "ISO": "2025-01-24",
+        "dayOfYear": "24",
+        "dayofWeek": "5",
+        "dayofWeekText": "péntek"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-01-24",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "2",
+            "dayofWeek": 5,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szalézi Szent Ferenc püspök és egyháztanító",
+            "readingsBreviarId": "24.1.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Szalézi Szent Ferenc püspök és egyháztanító (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – püspökök",
+                    "@Id": "2"
+                },
+                {
+                    "#text": "egyháztanítók",
+                    "@Id": "4"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK025Pentek",
+            "readingsId": "01-24",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Zsid 8,6-13",
+                    "teaser": null,
+                    "title": "SZENTLECKE a Zsidókhoz írt levélből ",
+                    "text": "Testvéreim!<br>\nA mi Főpapunk, Jézus Krisztus, annyival kiválóbb papi szolgálatot kapott, amennyivel magasabb rendű és tökéletesebb ígéreten alapul az a szövetség, amelynek ő a közvetítője.<br>\nHa ugyanis az első szövetség kifogástalan lett volna, nem lett volna szükség a másodikra. Ám Isten megfeddte az első szövetség népét, amikor (Jeremiás próféta által) így szólt:<br>\n„Íme, eljön az idő és új szövetségre lépek a választott néppel. Nem olyan szövetségre, mint amilyent atyáitokkal kötöttem, azon a napon, amikor kézen fogtam, hogy kivezessem őket Egyiptom földjéről. Mivel pedig ők nem tartottak ki szövetségemben, én is magukra hagytam őket. A szövetség, amelyet ama napok után népemmel kötök, ilyen lesz: Elméjükbe vésem, és szívükbe írom törvényemet. Istenük leszek, és ők népemmé lesznek. Akkor majd senkinek sem kell társát vagy testvérét így tanítania: »Ismerd meg az Urat!« Hiszen a kicsinytől a legnagyobbig mindenki ismer majd engem. Irgalmas leszek bűneik iránt, és vétkükre többé nem emlékezem.”<br>\nHa tehát Isten itt új szövetségről beszél, a régit elévültnek tekinti. Ami pedig elévült és idejét múlta, az közel van a megszűnéshez.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 84,8 és 10.11-12.13-14",
+                    "teaser": "Válasz: <b>A hűség és az irgalmasság * egymásra lelnek.</b> (11a. vers. – 1 D<sup><small>2</small></sup> tónus)",
+                    "text": "Válasz: <b>A hűség és az irgalmasság * egymásra lelnek.</b> (11a. vers. – 1 D<sup><small>2</small></sup> tónus)\n<br>\nElőénekes: Irgalmasságodat mutasd meg, Uram, * és üdvösségedet add meg nékünk.<br>\nAz istenfélőkhöz valóban közel az üdvösség, * hogy országukba dicsőség költözzék.<br>\nHívek: A hűség és az irgalmasság * egymásra lelnek.<br>\nE: Irgalom és hűség majd egymásra lelnek, * csókot vált az igazság és a béke.<br>\nA földből a hűség kisarjad, * és az igazságosság tekint le az égből.<br>\nH: A hűség és az irgalmasság * egymásra lelnek.<br>\nE: Az Úr megmutatja jóságát, * földünk is meghozza termését.<br>\nIgazság jár az Úr előtt, * és béke a lába nyomában.<br>\nH: A hűség és az irgalmasság * egymásra lelnek."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "2Kor 5,19",
+                    "teaser": "Isten kiengesztelődött Krisztusban a bűnös világgal, * és ránk bízta a kiengesztelődés hirdetését.",
+                    "text": "Isten kiengesztelődött Krisztusban a bűnös világgal, * és ránk bízta a kiengesztelődés hirdetését.",
+                    "tonus": "9."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 3,13-19",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Abban az időben Jézus fölment egy hegyre, és magához hívta, akiket kiválasztott. És ők csatlakoztak hozzá.<br>\nTizenkettőt választott ki, hogy vele tartsanak, és hirdessék az igét. Hatalmat is adott nekik a betegek gyógyítására és az ördögűzésre.<br>\nA következő tizenkettőt választotta ki: Simont, akinek a Péter nevet adta; Jakabot, Zebedeus fiát és Jánost, Jakab testvérét – akiket Boanergesznek, vagyis „mennydörgés fiainak” hívott. Továbbá kiválasztotta Andrást, Fülöpöt, Bertalant, Mátét, Tamást, Jakabot Alfeus fiát, Tádét, a kánaáni Simont és a karióti Júdást, aki később elárulta őt.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Ef 3,8-12",
+                    "teaser": "Csodálatraméltó hivatás, hirdetni a pogányok között Krisztus felfoghatatlan gazdagságát. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak az efezusiakhoz írt leveléből ",
+                    "text": "Testvéreim! <br>\nNekem, az összes szent közül a legkisebbnek jutott osztályrészül a kegyelem, hogy Krisztus felfoghatatlan gazdagságát hirdessem a pogányoknak, és megvilágosítsak minden embert, hogyan valósult meg ez a titok, amely kezdettől fogva el volt rejtve a mindent teremtő Istenben, hogy most az Egyház által az Isten szerfölött sokrétű bölcsessége nyilvánvalóvá legyen a mennyei fejedelemségek és hatalmasságok előtt. Ez volt az ő örök szándéka, amelyet Krisztus Jézusban, a mi Urunkban megvalósított. A benne való hit által van reményünk és biztonságos utunk Istenhez.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 36,3-4.5-6.30-31",
+                    "teaser": "Válasz: <b>Az igaz ember ajka * hirdeti a bölcsességet!</b> Vö. 30. vers.",
+                    "text": "Válasz: <b>Az igaz ember ajka * hirdeti a bölcsességet!</b> Vö. 30. vers.<br>\nElőénekes: Bízzál az Úrban és a jót cselekedd, * így lakhatsz a földeden és biztonságban élhetsz.<br>\nAz Úrban legyen örömed, * és ő teljesíti szíved vágyait.<br>\nHívek: Az igaz ember ajka * hirdeti a bölcsességet!<br>\nE: Bízd sorsodat az Úrra, benne remélj, * és ő gondoskodik rólad. <br>\nIgazságodat napfényre hozza, * mint a déli nap, úgy ragyog igazad.<br>\nH: Az igaz ember ajka * hirdeti a bölcsességet!<br>\nE: Bölcsességet szól az igaz ajka, * és nyelve az igazságot hirdeti. <br>\nIsten törvénye él a szívében, * nem is ingadoznak soha léptei.<br>\nH: Az igaz ember ajka * hirdeti a bölcsességet!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † „Új parancsot adok nektek: * Szeressétek egymást, ahogy én szeretlek titeket!” (Jn 13,34 – 8 G. tónus.)",
+                    "text": "Jézus mondja: † „Új parancsot adok nektek: * Szeressétek egymást, ahogy én szeretlek titeket!” (Jn 13,34 – 8 G. tónus.)"
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 15,9-17",
+                    "teaser": "Ti barátaim vagytok, ha megteszitek, amit parancsolok nektek. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Jézus így tanított az utolsó vacsorán: Amint engem szeret az Atya, úgy szeretlek én is titeket. Maradjatok meg az én szeretetemben! Ha megtartjátok parancsaimat, megmaradtok szeretetemben, ahogy én is megtartottam Atyám parancsait, és megmaradok az ő szeretetében. Ezeket azért mondtam nektek, hogy az én örömöm legyen bennetek, és örömötök ezzel teljes legyen. Az az én parancsom, hogy szeressétek egymást, amint én szerettelek titeket! Nagyobb szeretete senkinek sincs annál, mint annak, aki életét adja barátaiért. Ti barátaim vagytok, ha megteszitek, amit parancsolok nektek. Nem mondalak titeket többé szolgának, mert a szolga nem tudja, mit tesz az ura. Barátaimnak mondalak benneteket, mert mindazt, amit hallottam Atyámtól, tudtul adtam nektek. Nem ti választottatok engem, hanem én választottalak titeket; és arra rendeltelek, hogy elmenjetek és gyümölcsöt hozzatok: maradandó gyümölcsöt. Bármit kértek az Atyától az én nevemben, megadja nektek. Azt parancsolom nektek, hogy szeressétek egymást!",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

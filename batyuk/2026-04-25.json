@@ -1,0 +1,71 @@
+{
+    "date": {
+        "ISO": "2026-04-25",
+        "dayOfYear": "115",
+        "dayofWeek": "6",
+        "dayofWeekText": "szombat"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-04-25",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "3",
+            "dayofWeek": 6,
+            "weekOfPsalter": "3",
+            "season": "10",
+            "seasonText": "húsvéti idő",
+            "typeLocal": null,
+            "level": "7",
+            "required": "1",
+            "name": "Szent Márk evangélista",
+            "readingsBreviarId": "25.4.",
+            "volumeOfBreviary": "II",
+            "celebrationType": "ünnep",
+            "title": "Szent Márk evangélista (ünnep)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "apostolok",
+                    "@Id": "5"
+                }
+            ],
+            "celebrationKey": 0,
+            "readingsId": "04-25",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Pét 5,5b-14",
+                    "teaser": "Köszönt titeket Márk. ",
+                    "title": "SZENTLECKE Szent Péter apostol első leveléből\t",
+                    "text": "Szeretteim! <br>\nEgymás iránt valamennyien legyetek alázatosak, mert Isten a kevélyeknek ellenáll, az alázatosaknak azonban kegyelmet ad. Alázkodjatok meg az Isten hatalmas keze alatt, hogy annak idején felmagasztaljon titeket. Minden gondotokat hagyjátok Őreá, mert neki gondja van rátok. Józanok legyetek és virrasszatok! Ellenségetek, a sátán, ordító oroszlán módjára ott kószál mindenütt, és keresi, kit nyeljen el. Erősen álljatok ellen neki a hitben! A minden kegyelem Istene pedig, aki Krisztus Jézusban az ő örök dicsőségére hívott meg minket, rövid szenvedés után ő maga fog majd bennünket tökéletesíteni, megerősíteni és megszilárdítani. Őneki legyen dicsőség és uralom mindörökkön örökké. Ámen.<br>\nSzilvánus által, akit hűséges testvérnek tartok, röviden írtam nektek, hogy buzdítsalak titeket és bizonyítsam, hogy ez az Isten kegyelme, amelyben éltek.<br>\nKöszönt titeket a veletek együtt kiválasztott egyház itt Babilonban, fiammal, Márkkal együtt. Köszöntsétek egymást szent csókkal. Békesség nektek, akik Krisztusban éltek.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 88,2-3.6-7.16-17",
+                    "teaser": "Válasz: <b>Hadd énekeljem örökké * Urunknak irgalmas jóságát.</b> Vö. 2a. vers. ",
+                    "text": "Válasz: <b>Hadd énekeljem örökké * Urunknak irgalmas jóságát.</b> Vö. 2a. vers. <br>\nVagy: <b>Alleluja.</b> 6. szám.<br>\nElőénekes: A Úr irgalmáról éneklek örökkön örökké, * hűségedet nemzedékről nemzedékre hirdeti ajkam.<br>\nÍgy szóltál: † „Irgalmam szilárdan áll mindörökké.” * Valóban, a te hűséged erős, miként a mennybolt.<br>\nHívek: Hadd énekeljem örökké * Urunknak irgalmas jóságát. <br>\nVagy: Alleluja.<br>\nE: Magasztalják csodás tetteidet az egek, Uram, * a szentek közösségében pedig hűségedet.<br>\nA fellegekben van-e az Úrhoz hasonló, * az Isten fiai között ki mérhető az Úrhoz?<br>\nH: Hadd énekeljem örökké * Urunknak irgalmas jóságát. <br>\nVagy: Alleluja.<br>\nE: Boldog a nép, amely tud ünnepelni, * az ilyen arcod fényében járhat, Uram.<br>\nEgész nap örvendeznek nevednek, * és felmagasztalja őket igazságod.<br>\nH: Hadd énekeljem örökké * Urunknak irgalmas jóságát. <br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Mi a megfeszített Krisztust hirdetjük, * Isten erejét és Isten bölcsességét! 1Kor 1,23-24 – 6. tónus. ",
+                    "text": "Mi a megfeszített Krisztust hirdetjük, * Isten erejét és Isten bölcsességét! 1Kor 1,23-24 – 6. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 16,15-20",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből\t",
+                    "text": "Abban az időben Jézus megjelent a Tizenegynek, és így szólt hozzájuk:<br>\n„Menjetek el az egész világra, és hirdessétek az evangéliumot minden teremtménynek! Aki hisz és megkeresztelkedik, az üdvözül, aki nem hisz, az elkárhozik. A híveket ezek a jelek fogják kísérni: A nevemben ördögöket űznek ki, új nyelveken beszélnek, kígyókat vehetnek a kezükbe, és ha valami mérget isznak, nem árt nekik. Ráteszik a kezüket a betegekre, és azok meggyógyulnak.”<br>\nAz Úr Jézus, miután ezeket elmondta nekik, felvétetett a mennybe, és helyet foglalt az Isten jobbján. Ők pedig elmentek, és mindenütt hirdették az evangéliumot. Az Úr együtt munkálkodott velük, és az igehirdetést megerősítette a jelek által, amelyek kísérték őket.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": ""
+        }
+    ]
+}

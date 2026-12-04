@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2026-08-08",
+        "dayOfYear": "220",
+        "dayofWeek": "6",
+        "dayofWeekText": "szombat"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-08-08",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "18",
+            "dayofWeek": 6,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Domonkos áldozópap",
+            "readingsBreviarId": "8.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Szent Domonkos áldozópap (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – papok",
+                    "@Id": "1"
+                },
+                {
+                    "#text": "szerzetes",
+                    "@Id": "9"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK186Szombat",
+            "readingsId": "08-08",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Hab 1,12-2,4",
+                    "teaser": "Mindnyájan Isten kezében vagyunk; az igaz a hite által életet nyer. ",
+                    "title": "OLVASMÁNY Habakuk próféta könyvéből",
+                    "text": "Saját magáért és népéért a próféta így imádkozik:<br>\n„Uram, kezdettől fogva te vagy Istenünk, népünk Szentje, aki nem hal meg.\nUram, te rendelted ide Babilont, hogy ítéletet tartson, te tetted erős sziklává, hogy megfenyítsél általa.<br>\nSzemed tisztább annál, hogysem a gonoszságra tekints!<br>\nHogyan törheti szemed e gonosztevőket, és miért hallgatsz, amikor a gonosz elnyeli a nála igazabbat? Csak nem tekinted úgy az embert, mint a tenger halait, és mint a csúszómászót, amelynek még gazdája sincs?<br>\nA halász valamennyit kifogja horoggal, varsájába fogja, hálójába gyűjti, aztán ezen örül és ujjong.<br>\nEzért aztán varsájának mutat be áldozatot, hálójának gyújt jó illatot, mert azok juttatták jó fogáshoz és bőséges eledelhez.<br>\nVajon örökké tart, hogy kiveti hálóját és kíméletlenül gyilkolja a nemzeteket?”<br>\nMajd a próféta így folytatta: „Kiállok őrhelyemre, s megvetem lábamat a sáncon, éberen figyelek, hogy lássam: Mit szól hozzám majd az Úr, és mit felel panaszomra.”<br>\nAkkor az Úr meg is szólalt, és ezt mondta: „Írd le a látomást, vésd fel táblára, hogy könnyen olvasható legyen.<br>\nMert ez a látomás a maga idejében beteljesedik és nem hiúsul meg; ha késik, csak várj; biztosan bekövetkezik, tévedhetetlenül.<br>\nAkinek nem igaz a lelke, az elbukik, de az igaz élni fog hűségéért.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 9,8-9.10-11.12-13",
+                    "teaser": "Válasz: <b>Nem hagyod cserben azokat, Uram, * akik keresnek téged.</b> (11b. vers. - 5. tónus)",
+                    "text": "Válasz: <b>Nem hagyod cserben azokat, Uram, * akik keresnek téged.</b> (11b. vers. - 5. tónus)<br>\nElőénekes: Az Úr uralkodik örökké, * ítéletre készen áll trónusa. <br>\nIgazságban ítéli meg az egész földet, * és igazságot oszt méltányosan minden népnek.<br>\nHívek: Nem hagyod cserben azokat, Uram, * akik keresnek téged. <br>\nE: Az elnyomottnak az Úr a menedéke, * a nyomorúság és a szükség napjaiban egyetlen mentsége.<br>\nAki nevedet ismeri, benned bízik, * Uram, soha nem hagyod el a téged keresőket.<br>\nH: Nem hagyod cserben azokat, Uram, * akik keresnek téged.<br>\nE: Énekeljetek az Úrnak, aki Sionon lakik, * hirdessétek nagy tetteit a népek között.<br>\nJól emlékezik, a vért számon kéri, * a szegények jajszavát nem felejti.<br>\nH: Nem hagyod cserben azokat, Uram, * akik keresnek téged."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Üdvözítőnk, Jézus Krisztus győzött a halálon, * s az evangéliumban felragyogtatta az örök életet. 2Tim 1,10b – 12. tónus.",
+                    "text": "Üdvözítőnk, Jézus Krisztus győzött a halálon, * s az evangéliumban felragyogtatta az örök életet. 2Tim 1,10b – 12. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 17,14-20",
+                    "teaser": "Ha erős a hitetek, semmi sem lesz nektek lehetetlen. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Egy alkalommal egy ember járult Jézushoz, és térdre borulva így kérlelte őt: „Uram, könyörülj fiamon! Holdkóros szegény, és sokat szenved. Hol tűzbe esik, hol meg vízbe. Elvittem tanítványaidhoz, de nem tudták meggyógyítani.”<br>\nJézus így válaszolt: „Hitetlen és romlott nemzedék! Meddig leszek még veletek? Meddig tűrjelek titeket? Hozzátok ide a gyermeket!” Jézus ráparancsolt az ördögre, az kiment belőle, és a gyermek azonnal meggyógyult.<br>\nAmikor Jézus egyedül volt, a tanítványok hozzá mentek, és megkérdezték: „Miért nem tudtuk mi kiűzni?” Ő így válaszolt: „Mert gyönge a hitetek. Bizony, mondom nektek, ha csak akkora hitetek lesz is, mint a mustármag, és azt mondjátok e hegynek itt: »Menj innét amoda!« – átmegy, és semmi sem lesz számotokra lehetetlen.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Kor 2,1-10a",
+                    "teaser": "Isten titokzatos; elrejtett bölcsességét hirdetjük. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből ",
+                    "text": "Testvéreim! <br>\nAmikor nálatok jártam, nem választékos beszéddel vagy emberi bölcsességgel akartam hirdetni nektek Isten titkát. Elhatároztam ugyanis, hogy nem akarok másról tudni köztetek, csak Jézus Krisztusról, a megfeszítettről.<br>\nGyöngeségem tudatában félve és nagyon elfogódva mentem hozzátok. Tanításom és igehirdetésem ezért nem a bölcsesség elragadó szavaiból állt, hanem a lélek és az erő bizonyságából, hogy hiteteknek ne emberi bölcsesség, hanem Isten ereje legyen az alapja.\nMi bölcsességet hirdetünk, de csak a tökéleteseknek. Nem e világnak és pusztulásra ítélt fejedelmeinek bölcsességét, hanem Isten titokzatos, elrejtett bölcsességét, amelyet Isten öröktől fogva a mi megdicsőülésünkre rendelt.<br>\nA világ fejedelmei közül ezt senki sem értette meg, mert ha megértették volna, nem feszítették volna keresztre a dicsőség Urát. Így érvényre jut az írás szava:\nSzem nem látta, fül nem hallotta, emberi szív fel nem fogta, amit Isten azoknak készített, akik szeretik őt.<br>\nNekünk azonban Szentlelke által kinyilatkoztatta ezt Isten, mert a Lélek mindent ismer, még Isten mélységeit is.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 95,1-2a.2b-3.7-8a.10",
+                    "teaser": "Válasz: <b>Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.</b> Vö. 3. vers.",
+                    "text": "Válasz: <b>Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.</b> Vö. 3. vers.<br>\nElőénekes: Énekeljetek az Úrnak új éneket, * minden föld az Úrnak énekeljen.<br>\nÉnekeljetek az Úrnak, áldjátok nevét, * napról napra hirdessétek üdvösségét.<br>\nHívek: Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.<br>\nE: Hirdessétek dicsőségét a nemzetek között, * és csodatetteit minden népnek.<br>\nH: Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.<br>\nE: Népek családjai, adjatok az Úrnak, † adjatok dicsőséget és tiszteletet az Úrnak, * ismerjétek el az Úr nevének dicsőségét.<br>\nH: Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.<br>\nE: Mondjátok a nemzeteknek: * „Az Úr uralkodik!”<br>\nŐ tette a földet szilárddá, és az meg nem inog, * ő ítélkezik a népek fölött igazságban.<br>\nH: Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "„Én a világ világossága vagyok”, mondja a mi Urunk. * „Aki engem követ, övé lesz az élet világossága.” Jn 8,12 – 4g. tónus. ",
+                    "text": "„Én a világ világossága vagyok”, mondja a mi Urunk. * „Aki engem követ, övé lesz az élet világossága.” Jn 8,12 – 4g. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 9,57-62",
+                    "teaser": "Követlek téged, bárhová mégy. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Amikor már közel voltak Jézus szenvedésének és megdicsőülésének napjai, útközben valaki így szólt hozzá: „Követlek, bárhová mégy.” Jézus így válaszolt: „A rókának van odúja, az ég madarainak fészke, de az Emberfiának nincs hová fejét lehajtania.”<br>\nEgy másikat Jézus szólított fel: „Kövess engem!” Az így válaszolt: „Uram, engedd meg, hogy előbb elmenjek és eltemessem apámat.” „Hagyd a holtakra, hadd temessék el halottaikat – mondta neki –, te pedig menj, és hirdesd az Isten országát.”<br>\nEgy harmadik ezt mondta neki: „Uram, követlek téged, de engedd meg, hogy előbb elbúcsúzzam a családomtól.” Jézus így válaszolt: „Aki kezét az eke szarvára tette, és mégis hátratekint, nem alkalmas az Isten országára.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

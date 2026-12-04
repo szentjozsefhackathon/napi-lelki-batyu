@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2026-08-22",
+        "dayOfYear": "234",
+        "dayofWeek": "6",
+        "dayofWeekText": "szombat"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-08-22",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "20",
+            "dayofWeek": 6,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Boldogságos Szűz Mária Királynő",
+            "readingsBreviarId": "22.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Boldogságos Szűz Mária Királynő (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "Szűz Mária",
+                    "@Id": "8"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK206Szombat",
+            "readingsId": "08-22",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Ez 43,1-7a",
+                    "teaser": "Az Úr dicsősége fényes felhő alakjában bevonul a jeruzsálemi templomba:<br>Isten együtt lakik népével. ",
+                    "title": "OLVASMÁNY Ezekiel próféta könyvéből",
+                    "text": "Isten együtt lakik népével.<br>\nPrófétai látomását így írja le Ezekiel: A Lélek a templom keletre néző kapujához vezetett.\nLáttam, hogy Izrael Istenének dicsősége bevonul kelet felől.<br>\nHangja nagy vizek zúgásához volt hasonló, és fölségétől az egész föld ragyogott.\nA látomás úgy tűnt elém, mint amikor az Úr városunkat jött elpusztítani.<br>\nAhhoz is hasonló volt ez a jelenés, amelyet a Kobár folyó mellett láttam, és arcra borultam.\nAz Úr fölsége tehát a templomba vonult a kelet felé néző kapun át.<br>\nEkkor a Lélek fölemelt, s a templom belső udvarába vitt.<br>\nA templom pedig betelt az Úr dicsőségével.<br>\nHallottam, hogy valaki a templomból beszél hozzám, és a férfiú, aki mellettem állt, így figyelmeztetett: „Emberfia, királyi trónom ez, és lábam zsámolya; én itt lakom népem fiai között mindörökké.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 84,9ab-10.11-12.13-14",
+                    "teaser": "Válasz: <b>Isten dicsősége * lakik majd földünkön.</b> Vö. 10b. vers.",
+                    "text": "Válasz: <b>Isten dicsősége * lakik majd földünkön.</b> Vö. 10b. vers.<br>\nElőénekes: Hadd halljam, mit mond az én Uram, Istenem, * mert népének és szentjeinek békét ígér.<br>\nAz istenfélőkhöz valóban közel az üdvösség, * hogy országunkba dicsőség költözzék.<br>\nHívek: Isten dicsősége * lakik majd földünkön.<br>\nE: Irgalom és hűség majd egymásra lelnek, * csókot vált az igazság és a béke.<br>\nA földből a hűség kisarjad, * és az igazságosság tekint le az égből. <br>\nH: Isten dicsősége * lakik majd földünkön.<br>\nE: Az Úr jóságát megmutatja, * földünk is meghozza termését. <br>\nIgazság jár az Úr előtt, * és béke a lába nyomában.<br>\nH: Isten dicsősége * lakik majd földünkön."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Egy a ti Atyátok, a mennyei, * egy a ti tanítótok, Krisztus. Mt 23,9b.10b – 6. tónus.",
+                    "text": "Egy a ti Atyátok, a mennyei, * egy a ti tanítótok, Krisztus. Mt 23,9b.10b – 6. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 23,1-12",
+                    "teaser": "Krisztus követőitől távol álljon a képmutatás! ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Egy alkalommal Jézus e szavakkal fordult a néphez és tanítványaihoz:<br>\nMózes tanítószékében az írástudók és a farizeusok ülnek. Tegyetek meg és tartsatok meg ezért mindent, amit mondanak nektek, de tetteikben ne kövessétek őket, mert tanítják ugyan, de maguk nem teszik azt. Súlyos, sőt elviselhetetlen terheket kötöznek össze és helyeznek az emberek vállára, de maguk egy ujjal sem hajlandók mozdítani rajta. Amit tesznek, azért teszik, hogy lássák őket az emberek. Szélesre szabják imaszíjukat, és köntösükön megnagyobbítják a bojtokat. Vendégségben szeretnek a főhelyekre ülni, a zsinagógában pedig az első székekbe. Elvárják, hogy az emberek köszönjenek nekik a főtereken, és hogy rabbinak, azaz mesternek szólítsák őket.<br>\nTi ne hívassátok magatokat Mesternek, mert egy a ti Mesteretek, ti pedig mindnyájan testvérek vagytok. De Atyának se hívjatok senkit a földön, mert egy a ti Atyátok, a mennyei. És Tanítónak se hívassátok magatokat, hisz egy a ti Tanítótok: Krisztus. Aki a legnagyobb köztetek, az legyen a többi szolgája. Aki önmagát magasztalja, azt megalázzák, és aki önmagát megalázza, azt felmagasztalják.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "Infó",
+                    "text": "Ennek az emléknapnak saját olvasmányai vannak."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Iz 9,1-6",
+                    "teaser": "Gyermek születik és Fiú adatik nekünk.",
+                    "title": "OLVASMÁNY Izajás próféta könyvéből",
+                    "text": "A nép, amely sötétségben jár, nagy fényességet lát. Akik a halál árnyékának országában laknak, azoknak nagy világosság támad. Nagy ujjongással töltöd el őket, kitörő örömet adsz nekik. Úgy örülnek majd színed előtt, ahogy aratáskor szoktak örülni, s ahogy akkor örülnek, amikor a zsákmányt osztják. Mert terhes igáját, a vállára nehezedő rudat, sanyargatója botját összetörted, mint Midián idejében.<br>\nMert gyermek születik nékünk, fiú adatik nékünk, s az ő vállára kerül az uralom. Így fogják hívni: Csodálatos Tanácsadó, Erős Isten, Örök Atya, Béke Fejedelme. Messzire kiterjed majd uralma, és a békének nem lesz vége Dávid trónján és királyságában, amelyet a jog és az igazság által megerősít és megszilárdít mostantól fogva mindörökké. Ezt teszi a Seregek Urának féltő szeretete.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 112,1-2.3-4.5-6.7-8",
+                    "teaser": "Válasz: <b>Legyen áldott az Úr neve * most és mindörökké!</b> (2. vers. - 2. tónus)",
+                    "text": "Válasz: <b>Legyen áldott az Úr neve * most és mindörökké!</b> (2. vers. - 2. tónus)<br>\nElőénekes: Dicsérjétek az Urat, ti, szolgái, * dicsérjétek az Úr nevét!<br>\nLegyen áldott az Úr neve * most és mindörökké!<br>\nHívek: Legyen áldott az Úr neve * most és mindörökké!<br>\nE: Dicsértessék az Úr neve, * napkelettől napnyugatig.<br>\nFölséges az Úr minden nép fölött, * dicsősége magasabb az egeknél.<br>\nH: Legyen áldott az Úr neve * most és mindörökké!<br>\nE: Ki olyan, mint a mi Istenünk, † aki a magasságban trónol, * lehajol, hogy letekintsen az égre és a földre.<br>\nH: Legyen áldott az Úr neve * most és mindörökké!<br>\nE: Az elhagyottat a porból magához vonja, * fölemeli a szegényt a sárból,<br>\nhogy odaültesse a gazdagok közé, * népének gazdagjai közé.<br>\nH: Legyen áldott az Úr neve * most és mindörökké!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Üdvöz légy, Mária, kegyelemmel teljes, az Úr van véled, * áldottabb vagy te minden asszonynál. Lk 1,28 – 8 G. tónus.",
+                    "text": "Üdvöz légy, Mária, kegyelemmel teljes, az Úr van véled, * áldottabb vagy te minden asszonynál. Lk 1,28 – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 1,26-38",
+                    "teaser": "Isten feltárta örök tervét Mária előtt, hogy őt választotta a Megváltó anyjának. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Abban az időben Isten elküldte Gábor angyalt Galilea Názáret nevű városába egy szűzhöz, aki jegyese volt egy férfinak, a Dávid házából való Józsefnek. A szűz neve Mária volt. Az angyal belépett hozzá és így szólt: „Üdvöz légy, kegyelemmel teljes! Az Úr veled van! Áldottabb vagy te minden asszonynál!” Ennek hallatára Mária zavarba jött, és gondolkodóba esett, hogy miféle köszöntés ez.<br>\nAz angyal azonban folytatta: Ne félj, Mária! Hisz kegyelmet találtál Istennél!<br>\nMert íme, gyermeket fogansz méhedben és fiút szülsz, s Jézusnak fogod őt nevezni! <br>Nagy lesz ő: a Magasságbeli Fiának fogják hívni.<br>Az Úristen neki adja atyjának, Dávidnak trónját. Uralkodni fog Jákob házán mindörökké, és uralmának soha nem lesz vége!<br>\nMária ekkor megkérdezte az angyalt: „Hogyan történhet meg ez, amikor én férfit nem ismerek?” Az angyal ezt válaszolta neki: „A Szentlélek száll le rád, és a Magasságbeli ereje borít be árnyékával. Ezért szent lesz az, ki tőled születik: Isten Fiának fogják őt hívni. Lásd, rokonod, Erzsébet is gyermeket fogant öregségében, sőt, már a hatodik hónapban van, bár magtalannak tartják az emberek. Istennél semmi sem lehetetlen.”<br>\nErre Mária így szólt: „Íme, az Úr szolgálóleánya: történjék velem szavaid szerint!” Ezután az angyal eltávozott.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

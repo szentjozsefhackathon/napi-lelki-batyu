@@ -1,0 +1,74 @@
+{
+    "date": {
+        "ISO": "2027-07-04",
+        "dayOfYear": "185",
+        "dayofWeek": "0",
+        "dayofWeekText": "vasárnap"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-07-04",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "14",
+            "dayofWeek": 0,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "6",
+            "required": "1",
+            "name": "évközi 14. vasárnap",
+            "readingsBreviarId": "14C",
+            "volumeOfBreviary": "III",
+            "celebrationType": "köznap",
+            "title": "évközi 14. vasárnap",
+            "colorId": "3",
+            "colorText": "zöld",
+            "comunia": null,
+            "celebrationKey": 0,
+            "readingsId": "BEVK14",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Ez 2,2-5",
+                    "teaser": null,
+                    "title": "OLVASMÁNY Ezekiel próféta könyvéből",
+                    "text": "Ezekiel így ír prófétai meghívásáról:<br>\nAz Úr megszólított engem, a Lélek eltöltött, lábaimra állított, és\nhallottam, amint az Úr beszélt hozzám.<br>\nEzt mondta nekem: „Emberfia, elküldelek Izrael fiaihoz, a\nlázadókhoz, akik fellázadtak ellenem. Ők és atyáik lázadoztak ellenem\nmind a mai napig. Fiaiknak kemény a fejük és megátalkodott a szívük.\nHozzájuk küldelek, hogy mondd meg nekik: Ezt mondja az Úr, az Isten.\nAkár meghallgatják, akár nem hallgatják – mert hiszen lázadó nemzedék\nez –, megtudják, hogy próféta van közöttük.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 122,1-2a.2bcd.3-4",
+                    "teaser": "Válasz: <b>Szemünk az Úrra <u>te</u>kint, * amíg csak meg nem könyö<u>rül</u> rajtunk.</b> (2. tónus.) ",
+                    "text": "Válasz: <b>Szemünk az Úrra <u>te</u>kint, * amíg csak meg nem könyö<u>rül</u> rajtunk.</b> (2. tónus.) <br>\n\nElőénekes: Szememet hozzád <u>e</u>melem, * hozzád, aki a menny<u>ben</u> lakozol.<br>\nÍme, miként a szolgák <u>sze</u>me * uruk kezé<u>re</u> figyel.<br>\nHívek: <b>Szemünk az Úrra <u>te</u>kint, * amíg csak meg nem könyö<u>rül</u> rajtunk.</b><br>\n\nE: Miként a szolgálók szeme úrnőjük ke<u>zé</u>re, * úgy tekintünk Urunkra, Iste<u>nünk</u>re, * amíg csak meg nem könyö<u>rül</u> rajtunk.<br>\nH: <b>Szemünk az Úrra <u>te</u>kint, * amíg csak meg nem könyö<u>rül</u> rajtunk.</b><br>\n\nE: Könyörülj rajtunk, Uram, könyörülj <u>raj</u>tunk, * mert igen elteltünk gya<u>lá</u>zattal.<br>\nTúlságosan megtelt a <u>lel</u>künk * a dúslakodók gúnyolódásával és a kevélyek megve<u>té</u>sével.<br>\nH: <b>Szemünk az Úrra <u>te</u>kint, * amíg csak meg nem könyö<u>rül</u> rajtunk.</b>"
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "2Kor 12,7-10",
+                    "teaser": null,
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt második leveléből",
+                    "text": "Testvéreim! Hogy a nagyszerű kinyilatkoztatás elbizakodottá ne tegyen, tövist kaptam testembe, a sátán angyalát, hogy arcul verjen, és el ne bízzam magam. Háromszor kértem ezért az Urat, hogy szabadítson meg tőle, de azt felelte: „Elég neked az én kegyelmem. Mert az erő a gyöngeségben nyilvánul meg a maga teljességében.”<br>\nEzért legszívesebben a gyöngeségeimmel dicsekszem, hogy Krisztus ereje lakjék bennem. Kedvem telik a Krisztusért való gyöngeségben, gyalázatban, nélkülözésben üldöztetésben és szorongattatásban, mert amikor gyönge vagyok, akkor vagyok erős.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Az Úr Lelke van rajtam, * elküldött, hogy a szegényeknek örömhírt vigyek. (Lk 4,18 – 7b. tónus.)",
+                    "text": "Az Úr Lelke van rajtam, * elküldött, hogy a szegényeknek örömhírt vigyek. (Lk 4,18 – 7b. tónus.)"
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 6,1-6",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Abban az időben Jézus hazament Názáretbe. Tanítványai elkísérték. Amikor elérkezett a szombat napja, tanítani kezdett a zsinagógában. Sokan hallgatták, és csodálkozva mondogatták: „Honnét vette ezt? Miféle bölcsesség ez, amely neki adatott? És csodák, amelyeket kezével véghezvisz! Nem az ács ez, Mária fia, Jakab, József, Júdás és Simon rokona? S ugye nővérei is itt élnek közöttünk?” És megbotránkoztak benne.<br>\nJézus erre megjegyezte: „Nem vetik meg a prófétát, csak a hazájában, rokonai körében, a saját házában.” Nem is tehetett ott csodát, csupán néhány beteget gyógyított meg, kézrátétellel. Maga is csodálkozott hitetlenségükön.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van"
+        }
+    ]
+}

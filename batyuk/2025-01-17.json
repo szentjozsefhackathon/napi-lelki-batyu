@@ -1,0 +1,103 @@
+{
+    "date": {
+        "ISO": "2025-01-17",
+        "dayOfYear": "17",
+        "dayofWeek": "5",
+        "dayofWeekText": "péntek"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-01-17",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "1",
+            "dayofWeek": 5,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Antal apát",
+            "readingsBreviarId": "17.1.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Szent Antal apát (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "szerzetes",
+                    "@Id": "9"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK015Pentek",
+            "readingsId": "01-17",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Zsid 4,1-5.11",
+                    "teaser": null,
+                    "title": "SZENTLECKE a Zsidókhoz írt levélből",
+                    "text": "Testvéreim!<br>\nFéltő gonddal óvakodjunk attól, hogy valaki közületek későn jöttnek számítson, amíg érvényben van az ígéret, hogy bemehetünk a nyugalom helyére. Hozzánk ugyanúgy jutott el az üdvösség örömhíre, mint a hitetlenekhez; ám nekik nem vált hasznukra a tanítás, mert nem csatlakoztak azokhoz, akik hittel hallgatták.<br>\nA nyugalom helyére ugyanis csak akkor jutunk el, ha hívők vagyunk. A Szentlélek ezt mondotta:\nHaragomban kimondtam eskümet,\nNyugalmam helyére nem juthatnak el.<br>\nA világ teremtése óta Isten művei befejeződtek ugyan, mint ahogy egy helyen, a hetedik nappal kapcsolatban az (írás) megállapítja: „A hetedik napon Isten abbahagyta minden munkáját.” Itt mégis úgy nyilatkozik: „Nyugalmam helyére nem juthatnak el.”\nTörekedjünk tehát bejutni a nyugalom helyére, nehogy valaki éppúgy elessék, mint előbb a hitetlenség példáján láttuk!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 77,3 és 4bc.6c-7.8",
+                    "teaser": "Válasz: <b>Isten tetteit * el ne feledjétek!</b> (Vö. 7c. vers. - 2. tónus)",
+                    "text": "Válasz: <b>Isten tetteit * el ne feledjétek!</b> (Vö. 7c. vers. - 2. tónus)<br>\nElőénekes: Hallottuk Isten nagyszerű tetteit, * amint atyáink elmondták nékünk.<br>\nHirdetjük a jövő nemzedékeknek az Úr dicsőségét és erejét, * a csodákat, amelyeket véghezvitt.<br>\nHívek: Isten tetteit * el ne feledjétek!<br>\nE: Mondják el ők is fiaiknak, akik felnőnek, * hogy Istenben bízzanak!<br>\nNe feledjék el Isten tetteit, * és tartsák meg parancsait.<br>\nH: Isten tetteit * el ne feledjétek!<br>\nE: Ne legyenek olyanok, mint atyáik voltak: * lázadó és makacs nemzedék,<br>\nállhatatlan szívű nemzedék, * amelynek lelke nem maradt hűséges Istenhez.<br>\nH: Isten tetteit * el ne feledjétek!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Nagy próféta támadt köztünk: * Isten meglátogatta az ő népét.\nLk 7,16\t– 2. tónus.",
+                    "text": "Nagy próféta támadt köztünk: * Isten meglátogatta az ő népét.\nLk 7,16\t– 2. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 2,1-12",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Néhány nap múlva Jézus visszatért Kafarnaumba. Mihelyt elterjedt a híre, hogy otthon van, annyian jöttek össze, hogy még az ajtó előtti téren sem fértek el; ő pedig hirdette nekik az igét.<br>\nKözben odahoztak hozzá egy bénát. Négyen vitték. Mivel a tömegtől nem fértek a közelébe, kibontották fölötte a tetőt, ahol volt, és a nyíláson át leengedték a hordágyat, amelyen a béna feküdt. Jézus pedig, látva hitüket, így szólt a bénához: „Fiam, bocsánatot nyertek bűneid.”<br>\nÜlt ott néhány írástudó is. Ezek így gondolkodtak szívükben: „Hogy beszélhet ez így? Káromkodik! Ki más bocsáthatja meg a bűnt, mint egyedül az Isten?”<br>\nJézus azonnal észrevette, hogy magukban ilyeneket gondolnak, így szólt tehát hozzájuk: „Miért gondoljátok ezt szívetekben? Mi könnyebb: Azt mondani a bénának: Bűneid bocsánatot nyertek, vagy azt mondani: Kelj föl, fogd ágyadat és járj? Tudjátok meg tehát, hogy az Emberfiának van hatalma a földön a bűnök megbocsátására!”\n<br>\nEzzel odafordult a bénához: „Mondom neked: Kelj föl, fogd az ágyadat, és menj haza!”<br>\nAz felkelt, fölvette ágyát, és mindannyiuk szeme láttára eltávozott. Mindenki elcsodálkozott. Dicsőítették Istent, és azt mondták: „Nem láttunk még ilyet sohasem!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Ef 6,10-13.18",
+                    "teaser": "A gonosz szellem támadásait lelki fegyverekkel kell visszaverni. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak az efezusiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nErősödjetek meg az Úrban az ő hatalmas ereje által! Öltsétek magatokra Isten fegyverzetét, hogy megállhassatok a sátán támadásaival szemben! Nem emberi gyengeségeink ellen kell ugyanis küzdenünk, hanem a gonosz szellem túlvilági hatalmasságai és erői ellen, amelyek a sötétség hatalmába akarják hajtani a világot.<br>\nÖltsétek tehát magatokra Isten teljes fegyverzetét, hogy a Gonosz támadása idején ellenállhassatok, és minden tekintetben helytálljatok!<br>\nSzüntelenül esedezzetek bensőséges könyörgéssel és imával a Szentlélekben! Legyetek éberek és állhatatosak az összes testvérekért mondott imádságban!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 15,1-2a.5.7-8.11",
+                    "teaser": "Válasz: <b>Istenem, te vagy nékem * az én örökségem!</b> Vö. 5a. vers.",
+                    "text": "Válasz: <b>Istenem, te vagy nékem * az én örökségem!</b> Vö. 5a. vers.<br>\nElőénekes: Istenem, oltalmazz engem, mert benned bízom! * Azt mondom Uramnak: „Istenem te vagy nékem.”<br>\nIsten az én osztályrészem és sorsom kelyhe: * örökségemet tőle várom.<br>\nHívek: Istenem, te vagy nékem * az én örökségem!<br>\nE: Áldom az Urat, mert tanácsot adott nekem, * éjjel-nappal erre tanít szívem mélye.<br>\nMindenkor Istent tartom szemem előtt; * jobbomon ő áll, semmitől sem félek.<br>\nH: Istenem, te vagy nékem * az én örökségem!<br>\nE: Megmutatod nekem az élet útját, * és a végtelen boldogságot, midőn szent orcád látom.<br>\nGyönyörűségre hívtál engem, * jobbod mellett szünet nélkül. <br>\nH: Istenem, te vagy nékem * az én örökségem!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Ha megmaradtok tanításomban, valóban tanítványaim lesztek, * és megismeritek az Igazságot – mondja a mi Urunk. (Jn 8, 31b-32 – 10. tónus.)",
+                    "text": "Ha megmaradtok tanításomban, valóban tanítványaim lesztek, * és megismeritek az Igazságot – mondja a mi Urunk. (Jn 8, 31b-32 – 10. tónus.)"
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 19,16-21",
+                    "teaser": "Ha tökéletes akarsz lenni menj, add el, amid van; aztán jöjj, kövess engem. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Egy alkalommal Jézushoz járult egy gazdag ifjú, és megkérdezte: „Mester, mi jót kell tennem, hogy eljussak az örök életre?”<br>\nJézus így válaszolt neki: „Miért kérdezel engem a jóról? Csak egyedül Isten a jó. Ha pedig el akarsz jutni az életre, tartsd meg a parancsokat!” Az ifjú tovább kérdezte: „Melyeket?” Jézus felsorolta: „Ne ölj, ne paráználkodjál, ne lopj, hamisan ne tanúskodjál,atyádat és anyádat tiszteld, és szeresd felebarátodat úgy, mint önmagadat!”<br>\nAz ifjú erre kijelentette: „Ezt mind megtartottam. Mit kell még tennem?” Jézus így felelt: „Ha tökéletes akarsz lenni, menj, add el mindenedet, és árát oszd szét a szegények között, így kincsed lesz a mennyben. Azután jöjj, és kövess engem!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

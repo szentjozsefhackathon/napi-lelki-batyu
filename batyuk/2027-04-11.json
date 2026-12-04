@@ -1,0 +1,74 @@
+{
+    "date": {
+        "ISO": "2027-04-11",
+        "dayOfYear": "101",
+        "dayofWeek": "0",
+        "dayofWeekText": "vasárnap"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-04-11",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "3",
+            "dayofWeek": 0,
+            "weekOfPsalter": "3",
+            "season": "10",
+            "seasonText": "húsvéti idő",
+            "typeLocal": null,
+            "level": "2",
+            "required": "1",
+            "name": "húsvét 3. vasárnapja",
+            "readingsBreviarId": "3V",
+            "volumeOfBreviary": "II",
+            "celebrationType": "köznap",
+            "title": "húsvét 3. vasárnapja",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": null,
+            "celebrationKey": 0,
+            "readingsId": "BHUS03",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "ApCsel 3,13-15.17-19",
+                    "teaser": null,
+                    "title": "OLVASMÁNY az Apostolok Cselekedeteiből",
+                    "text": "Azokban a napokban Péter így beszélt a néphez: Ábrahám, Izsák és Jákob Istene, atyáink Istene megdicsőítette Szolgáját, Jézust, akit ti kiszolgáltattatok és megtagadtatok Pilátus színe előtt, noha ő úgy határozott, hogy szabadon bocsátja. Ti azonban megtagadtátok a Szentet és az Igazat, és (Pilátust) arra kértétek, hogy a gyilkosnak kegyelmezzen, az élet Fejedelmét pedig megöltétek. Isten azonban feltámasztotta őt a halálból, és ennek mi tanúi vagyunk. Tudom, testvérek, hogy csak tudatlanságból cselekedtétek, amit tettetek, ahogy vezetőitek is. Isten azonban így teljesítette be, amit minden prófétájának szájával hirdetett: hogy az ő  Fölkentjének szenvednie kell. Tartsatok hát bűnbánatot, és térjetek meg, hogy bűneitek bocsánatot nyerjenek.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 4,2.4.7.9",
+                    "teaser": "Válasz: <b>Ragyog<u>tasd</u> ránk, Uram, * arcod fényessé<u>gét</u>!</b> (4g. tónus.)",
+                    "text": "Válasz: <b>Ragyog<u>tasd</u> ránk, Uram, * arcod fényessé<u>gét</u>!</b> (4g. tónus.)<br>\nVagy: <b>Alleluja.</b> 4. szám.<br>\n\nElőénekes: Midőn segít<u>sé</u>gül hívtalak, * meghallgattál engem, igazságom Is<u>te</u>ne.<br>\nSzorult helyzetemben megsegí<u>tet</u>tél engem; * könyörülj rajtam, és hallgasd meg i<u>má</u>mat.<br>\nHívek: <b>Ragyog<u>tasd</u> ránk, Uram, * arcod fényessé<u>gét</u>!</b><br>\nVagy: <b>Alleluja.</b><br>\n\nE: Tudjátok <u>meg</u>: † Az Úr csodásan meg<u>men</u>ti hívét; * meghallgat az Úr, ha hozzá ki<u>ál</u>tok.<br>\nH: <b>Ragyog<u>tasd</u> ránk, Uram, * arcod fényessé<u>gét</u>!</b><br>\nVagy: <b>Alleluja.</b><br>\n\nE: Mondják so<u>kan</u>: † „Ki részesít <u>jó</u>ban minket?” * Ragyogtasd ránk, Uram, arcod fényessé<u>gét</u>!<br>\nH: <b>Ragyog<u>tasd</u> ránk, Uram, * arcod fényessé<u>gét</u>!</b><br>\nVagy: <b>Alleluja.</b><br>\n\nE: Alig térek nyugovóra, bé<u>ké</u>ben elalszom, * mert egyedül te adsz nékem biztonságot, U<u>ram</u>.<br>\nH: <b>Ragyog<u>tasd</u> ránk, Uram, * arcod fényessé<u>gét</u>!</b><br>\nVagy: <b>Alleluja.</b>"
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Jn 2,1-5a",
+                    "teaser": null,
+                    "title": "SZENTLECKE Szent János apostol első leveléből",
+                    "text": "Gyermekeim! Ezeket azért írom, hogy ne kövessetek el bűnt. De ha valaki bűnbe esik, van szószólónk az Atyánál: Jézus Krisztus, az Igaz. Ő az engesztelő áldozat bűneinkért, nemcsak a mieinkért, hanem az egész világ bűneiért is.<br>\nAbból tudjuk meg, hogy megismertük, ha megtartjuk parancsait. Aki azt mondja: „ismerem”, de parancsait nem tartja meg, az hazudik, és nincs meg benne az igazság. De aki megtartja tanítását, abban az Isten szeretete valóban tökéletes.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": " Urunk, Jézus, tárd fel nekünk az Írások értelmét! * Hadd lángoljon a szívünk, midőn tanítasz minket! (Lk 24,32 – 6. tónus.)",
+                    "text": " Urunk, Jézus, tárd fel nekünk az Írások értelmét! * Hadd lángoljon a szívünk, midőn tanítasz minket! (Lk 24,32 – 6. tónus.)"
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 24,35-48",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben: Az (Emmauszból visszatért) tanítványok beszámoltak az úton történtekről, meg arról, hogyan ismerték fel Jézust a kenyértöréskor. Míg ezekről beszélgettek, egyszer csak megjelent köztük (Jézus), és köszöntötte őket: „Békesség nektek!” Ijedtükben és félelmükben azt vélték, hogy szellemet látnak. De ő így szólt hozzájuk: „Miért ijedtetek meg, és miért támad kétely a szívetekben? Nézzétek meg kezemet és lábamat! Én vagyok. Tapintsatok meg és lássátok! A szellemnek nincs húsa és csontja, de amint látjátok, nekem van.” Ezután megmutatta nekik a kezét és a lábát. De örömükben még mindig nem mertek hinni, és csodálkoztak. Ezért így szólt hozzájuk: „Van itt valami ennivalótok?” Adtak neki egy darab sült halat. Fogta és a szemük láttára evett belőle.<br>\nAztán így szólt hozzájuk: „Ezeket mondtam nektek, amikor még veletek voltam. Be kell teljesednie mindannak, amit rólam Mózes törvényében, a prófétákban és a zsoltárokban írtak.” Ekkor megnyitotta értelmüket, hogy megértsék az Írásokat. Majd így folytatta: „Meg van írva, hogy a Messiásnak szenvednie kell, és harmadnap fel kell támadnia a halálból. Nevében megtérést és bűnbocsánatot kell hirdetni Jeruzsálemtől kezdve minden népnek. Ti tanúi vagytok ezeknek. Én meg kiárasztom rátok Atyám ígéretét.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van"
+        }
+    ]
+}

@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2026-10-07",
+        "dayOfYear": "280",
+        "dayofWeek": "3",
+        "dayofWeekText": "szerda"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-10-07",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "27",
+            "dayofWeek": 3,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Boldogságos Szűz Mária, a szentolvasó Királynője (Rózsafüzér Királynője)",
+            "readingsBreviarId": "7.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Boldogságos Szűz Mária, a szentolvasó Királynője (Rózsafüzér Királynője) (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "Szűz Mária",
+                    "@Id": "8"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK273Szerda",
+            "readingsId": "10-07",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Gal 2,1-2.7-14",
+                    "teaser": "Pál apostol – hivatása tudatában – bátran kiáll pogányságból megtért hívei lelkiismereti szabadsága mellett. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a galatákhoz írt leveléből",
+                    "text": "Testvéreim! <br>\n(Meghívásom után) tizennégy évre Barnabással együtt ismét visszatértem Jeruzsálembe, és Tituszt is magammal vittem. Kinyilatkoztatástól indíttatva mentem, és megbeszéltem az apostolokkal a pogányok között végzett evangélium-hirdetés ügyét. Külön tárgyaltam a tekintélyesebbekkel is, hogy ne legyen hiábavaló az eddigi fáradozásom és a most folyó munkám.<br>\nEllenkezés nélkül elismerték, hogy én éppen úgy megbízást kaptam az evangélium hirdetésére a pogányok között, mint ahogy Péter a zsidók körében. Aki ugyanis hatékonnyá tette Péter apostoli munkáját a zsidóknál, az enyémet is hatékonnyá tette a pogányoknál. Amikor Jakab, Péter és János, akiket oszlopoknak tekintenek, felismerték a nekem adott kegyelmet, az egyetértés jeléül jobbjukat nyújtották nekem és Barnabásnak: Mi apostolkodjunk a pogányok között, ők pedig a zsidók között! Csak gondunk legyen a szegényekre! Törekedtem is arra, hogy ezt megtegyem.<br>\nAmikor azonban Péter Antiochiába jött, nyíltan szembeszálltam vele, mert okot adott rá. Mielőtt ugyanis a Jakab környezetéből való testvérek Antiochiába jöttek volna, együtt étkezett a pogányokkal. Amikor viszont azok megérkeztek, visszahúzódott, és tartózkodott a pogányságból megtért testvérektől, mert tartott a zsidóságból megtért keresztények véleményétől. Ehhez a viselkedéséhez aztán többen is csatlakoztak; még Barnabást is belesodorták a kétszínűségbe. Amikor tehát láttam, hogy nem az evangélium igazságához híven viselkednek, mindnyájuk előtt kijelentettem Péternek: „Ha te zsidó származásod ellenére sem ragaszkodsz a mózesi törvény előírásaihoz, milyen alapon kényszerítheted pogány származású testvéreinket, hogy aszerint éljenek?”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 116,1-2",
+                    "teaser": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> Mk l6,15.",
+                    "text": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> Mk l6,15.<br>\nVagy: <b>Alleluja.</b> 8. szám.<br>\nElőénekes: Dicsérjétek az Urat minden népek, * magasztaljátok őt minden nemzetek.<br>\nHívek: Menjetek el az egész világra, * és hirdessétek az evangéliumot! <br>\nVagy: Alleluja.<br>\nE: Mert erős rajtunk az ő irgalma, * és az Úr hűsége örökké megmarad.<br>\nH: Menjetek el az egész világra, * és hirdessétek az evangéliumot! <br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Megkaptátok a fogadott fiúság Lelkét, * általa így szólítjuk Istent: „Abba, Atyánk!” \nRóm 8,15 – 10. tónus.",
+                    "text": "Megkaptátok a fogadott fiúság Lelkét, * általa így szólítjuk Istent: „Abba, Atyánk!” \nRóm 8,15 – 10. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 11,1-4",
+                    "teaser": "Ma Lukács evangéliumából halljuk az Úr imádságának egy rövidebb változatát; a hosszabbat a Máté-evangélium közli. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Történt egyszer, hogy Jézus éppen befejezte imádságát: Ekkor egyik tanítványa arra kérte: „Uram, taníts meg minket imádkozni, mint ahogy János is tanította imádkozni tanítványait.” Jézus erre így szólt hozzájuk: „Amikor imádkoztok, ezt mondjátok:<br>\nAtyánk! Szenteltessék meg a te neved.<br>\nJöjjön el a te országod.<br>\nMindennapi kenyerünket add meg nekünk ma.<br>\nBocsásd meg vétkeinket, miképpen mi is megbocsátunk minden ellenünk vétőnek.<br>\nÉs ne vígy minket kísértésbe.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "Infó",
+                    "text": "Ennek az emléknapnak saját olvasmányai vannak."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "ApCsel 1,12-14",
+                    "teaser": "SZENTLECKE az Apostolok Cselekedeiből",
+                    "title": "Krisztus tanítványai Máriával Jézus anyjával imádkoztak.",
+                    "text": "Miután Jézus fölvétetett a mennybe, az apostolok az Olajfák-hegyéről, amely Jeruzsálemtől egy szombatnapi járásra van, visszatértek Jeruzsálembe. Amint megérkeztek, fölmentek az emeleti terembe, ahol együtt szoktak lenni: Péter és János, Jakab és András, Fülöp és Tamás, Bertalan és Máté, Alfeusnak fia Jakab, a buzgó Simon és Jakab testvére, Júdás. Mindannyian egy szívvel, egy lélekkel, állhatatosan imádkoztak az asszonyokkal, Máriával, Jézus anyjával és testvéreivel együtt.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Lk 1,46-47.48-49.50-51.52-53.54-55",
+                    "teaser": "Válasz: <b>Nagyot művelt velem a hatalmas Isten: * szent az ő neve.</b> (49. vers. - 5. tónus)",
+                    "text": "Válasz: <b>Nagyot művelt velem a hatalmas Isten: * szent az ő neve.</b> (49. vers. - 5. tónus)<br>\nVagy: <b>Boldog vagy, Szűz Mária, * mert az örök Atya szent Fiát te hordoztad!</b><br>\nElőénekes: Magasztalja lelkem az Urat, * és szívem ujjong üdvözítő Istenemben.<br>\nHívek: Nagyot művelt velem a hatalmas Isten: * szent az ő neve.<br>\nVagy: Boldog vagy, Szűz Mária, * mert az örök Atya szent Fiát te hordoztad!<br>\nE: Tekintetre méltatta alázatos szolgálóleányát: * Íme, ezentúl boldognak hirdetnek az összes nemzedékek,<br>\nmert nagyot művelt velem ő, aki Hatalmas: * ő, akit Szentnek hívunk.<br>\nH: Nagyot művelt velem a hatalmas Isten: * szent az ő neve. <br>\nVagy: Boldog vagy, Szűz Mária, * mert az örök Atya szent Fiát te hordoztad!<br>\nE: Nemzedékről nemzedékre megmarad irgalma azokon, * akik istenfélők.<br>\nCsodát művelt erős karjával: * a kevélykedőket széjjelszórta.<br>\nH: Nagyot művelt velem a hatalmas Isten: * szent az ő neve. <br>\nVagy: Boldog vagy, Szűz Mária, * mert az örök Atya szent Fiát te hordoztad!<br>\nE: Hatalmasokat elűzött trónjukról, * kicsinyeket pedig felmagasztalt;<br>\naz éhezőket minden jóval betölti, * a gazdagokat elbocsátja üres kézzel.<br>\nH: Nagyot művelt velem a hatalmas Isten: * szent az ő neve. <br>\nVagy: Boldog vagy, Szűz Mária, * mert az örök Atya szent Fiát te hordoztad!<br>\nE: Gondjába vette gyermekét, Izraelt: * megemlékezett irgalmáról, <br>\nmelyet atyáinknak hajdan megígért, * Ábrahámnak és utódainak mindörökké.<br>\nH: Nagyot művelt velem a hatalmas Isten: * szent az ő neve. <br>\nVagy: Boldog vagy, Szűz Mária, * mert az örök Atya szent Fiát te hordoztad!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Üdvöz légy, Mária, kegyelemmel teljes, az Úr van véled, * áldottabb vagy te minden asszonynál. Lk 1,28 – 8 G. tónus.",
+                    "text": "Üdvöz légy, Mária, kegyelemmel teljes, az Úr van véled, * áldottabb vagy te minden asszonynál. Lk 1,28 – 8 G. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 1,26-38",
+                    "teaser": "Isten feltárta örök tervét Mária előtt, hogy őt választotta a Megváltó anyjának. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Abban az időben Isten elküldte Gábor angyalt Galilea Názáret nevű városába egy szűzhöz, aki jegyese volt egy férfinak, a Dávid házából való Józsefnek. A szűz neve Mária volt. Az angyal belépett hozzá és így szólt: „Üdvöz légy, kegyelemmel teljes! Az Úr veled van! Áldottabb vagy te minden asszonynál!” Ennek hallatára Mária zavarba jött, és gondolkodóba esett, hogy miféle köszöntés ez.<br>\nAz angyal azonban folytatta:<br>\nNe félj, Mária! Hisz kegyelmet találtál Istennél!<br>\nMert íme, gyermeket fogansz méhedben és fiút szülsz, s Jézusnak fogod őt nevezni!<br>\nNagy lesz ő: a Magasságbeli Fiának fogják hívni.<br>\nAz Úristen neki adja atyjának, Dávidnak trónját.<br>\nUralkodni fog Jákob házán mindörökké, és uralmának soha nem lesz vége!<br>\nMária ekkor megkérdezte az angyalt: „Hogyan történhet meg ez, amikor én férfit nem ismerek?” <br>\nAz angyal ezt válaszolta neki: „A Szentlélek száll le rád, és a Magasságbeli ereje borít be árnyékával. Ezért szent lesz az, ki tőled születik: Isten Fiának fogják őt hívni. Lásd, rokonod, Erzsébet is gyermeket fogant öregségében, sőt, már a hatodik hónapban van, bár magtalannak tartják az emberek. Istennél semmi sem lehetetlen.”<br>\nErre Mária így szólt: „Íme, az Úr szolgálóleánya: történjék velem szavaid szerint!” Ezután az angyal eltávozott.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

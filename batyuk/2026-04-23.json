@@ -1,0 +1,115 @@
+{
+    "date": {
+        "ISO": "2026-04-23",
+        "dayOfYear": "113",
+        "dayofWeek": "4",
+        "dayofWeekText": "csütörtök"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-04-23",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "3",
+            "dayofWeek": 4,
+            "weekOfPsalter": "3",
+            "season": "10",
+            "seasonText": "húsvéti idő",
+            "typeLocal": "Az Esztergom-Budapesti Főegyházmegyében: a főegyházmegye védőszentje; főünnep",
+            "level": "10",
+            "required": "1",
+            "name": "Szent Adalbert (Béla) püspök és vértanú",
+            "readingsBreviarId": "23.4.",
+            "volumeOfBreviary": "II",
+            "celebrationType": "emléknap",
+            "title": "Szent Adalbert (Béla) püspök és vértanú (emléknap)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "vértanú férfi",
+                    "@Id": "6"
+                },
+                {
+                    "#text": "lelkipásztorok – püspökök",
+                    "@Id": "2"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "HUS034Csutortok",
+            "readingsId": "04-23",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "ApCsel 8,26-40",
+                    "teaser": "Aki teljes szívből hisz, méltó a keresztségre. ",
+                    "title": "SZENTLECKE az Apostolok Cselekedeteiből",
+                    "text": "A jeruzsálemi üldözés idején az Úr angyala így szólt Fülöp diakónushoz:\n„Kelj föl! Menj délnek, arra az elhagyatott útra, amely Jeruzsálemből Gázába vezeti”<br>\nFülöp felkerekedett és elindult. Egyszer csak megpillantotta az etióp királynőnek, Kandákénak egyik udvari főemberét, aki a királynő kincstárát kezelte. Az etióp kincstárnok Jeruzsálemben volt imádkozni. Visszatérőben kocsiján ülve Izajás próféta könyvét olvasta.<br>\nA Szentlélek akkor így szólt Fülöphöz: „Menj, és szegődjél oda a kocsihoz!”\nFülöp odasietett, és hallotta, hogy Izajás próféta könyvéből olvas. Megkérdezte: „Érted-e, amit olvasol?” Az így válaszolt: „Hogyan érthetném, hacsak valaki meg nem magyarázza?”<br>\nMeg is kérte Fülöpöt, hogy szálljon fel és üljön melléje. Éppen ezt a szentírási részletet olvasta:<br>\nMint a juhot, úgy vitték leölésre, s miként a bárány elnémul nyírója előtt, ő sem nyitotta szólásra ajkát.<br>\nMegaláztatásában vétetett el róla az ítélet.<br>\nKi sorolhatja fel nemzedékét?<br>\nHiszen élete elvétetik a földről.<br>\nAz udvari tiszt odafordult Fülöphöz: „Kérlek, kiről mondja ezt a próféta, önmagáról vagy valaki másról?”<br>\nFülöp akkor beszélni kezdett, és az írásnak ebből a részletéből kiindulva hirdette neki Jézust. Amint továbbhaladtak az úton, valamilyen vízhez érkeztek. Az udvari tiszt akkor megszólalt: „Nézd, itt a víz; mi akadályozza hát, hogy megkeresztelkedjem?”<br>\nEzzel megállíttatta a kocsit, majd Fülöppel együtt lement a vízbe, és Fülöp megkeresztelte. Amikor kijöttek a vízből, az Úr Lelke elragadta Fülöpöt, és az udvari tiszt nem látta őt többé. Örvendezve folytatta útját, és öröm volt a szívében.<br>\nFülöp pedig Azótusban találta magát, és amíg csak Cezáreába nem ért, útközben minden helységben hirdette az evangéliumot.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 65,8-9.16-17.20",
+                    "teaser": "Válasz: <b>Dicsérd az Istent, nagy világ!</b> (Vö. 1. vers. 13. számú responzum. - 10. tónus)",
+                    "text": "Válasz: <b>Dicsérd az Istent, nagy világ!</b> (Vö. 1. vers. 13. számú responzum. - 10. tónus)<br>\nVagy: <b>Alleluja.</b> 10. szám.<br>\nElőénekes: Áldjátok Istenünket, nemzetek, * dicsőségéről éneket zengjetek.<br>\nHívek: Dicsérd az Istent, nagy világ! <br>\nVagy: Alleluja.<br>\nE: Életet ő ad lelkünkbe, * s lábunkat meginogni nem hagyja.<br>\nH: Dicsérd az Istent, nagy világ! <br>\nVagy: Alleluja.<br>\nE: Mindnyájan, kik félitek az Istent, † jertek, halljátok: * elbeszélem, mily nagy csodákat tett vélem.<br>\nH: Dicsérd az Istent, nagy világ! <br>\nVagy: Alleluja.<br>\nE: Ajkam hozzá kiáltott, * nyelvem dicséretet mondott néki.<br>\nH: Dicsérd az Istent, nagy világ! <br>\nVagy: Alleluja.<br>\nE: Áldott legyen az Isten, aki nem vetette el imámat, * és nem vonta meg tőlem irgalmát.<br>\nH: Dicsérd az Istent, nagy világ! <br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † „Én vagyok az égből alászállott élő kenyér. * Aki eszik ebből a kenyérből, örökké élni fog.” Jn 6,51 – 5. tónus.",
+                    "text": "Jézus mondja: † „Én vagyok az égből alászállott élő kenyér. * Aki eszik ebből a kenyérből, örökké élni fog.” Jn 6,51 – 5. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 6,44-51",
+                    "teaser": "Jézus a szentáldozásban az élet kenyere. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből",
+                    "text": "A kenyérszaporítás utáni napon Jézus így szólt a sokasághoz: „Senki sem jöhet hozzám, ha nem vonzza az Atya, aki küldött engem. Én feltámasztom őt az utolsó napon. A prófétáknál ezt olvassuk: »Mindnyájan Isten tanítványai lesznek.« Mindaz, aki hallgat az Atyára, és tanul tőle, hozzám jön. Nem mintha az Atyát látta volna valaki. Csak aki Istentől való, az látta az Atyát. Bizony, bizony, mondom nektek: Aki hisz bennem, annak örök élete van.<br>\nÉn vagyok az élet kenyere. Atyáitok mannát ettek a pusztában, és mégis meghaltak. Itt a mennyből alászállott kenyér, hogy aki eszik belőle, meg ne haljon. Én vagyok a mennyből alászállott élő kenyér. Aki e kenyérből eszik, örökké él. A kenyér, amelyet adni fogok, az én testem a világ életéért.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Sir 51,1-12",
+                    "teaser": "Isten a legnagyobb megpróbáltatásban sem hagyja el a benne bízókat. ",
+                    "title": "OLVASMÁNY Sirák fia könyvéből",
+                    "text": "Hadd magasztaljalak Uram, Királyom, és hadd dicsérjelek, üdvözítő Istenem. Magasztalom nevedet, mivel segítőm és oltalmazom lettél, s megóvtad testemet az enyészettől, megoltalmaztál a gonosz nyelv tőrétől, a hazugok ajkától, és megsegítettél a támadókkal szemben; megmentettél nagy irgalmasságod szerint és neved dicsősége szerint az ordítozóktól, akik elnyelni készültek engem; azok kezétől, akik életemre törtek; a sok szorongatástól, amely körülvett; a fojtogató lángoktól, amelyek körülvettek engem, úgyhogy meg nem perzselődtem a tűzben; az alvilág ölének mélyétől; az elvetemült nyelvtől és a hazug beszédtől; a gonosz királytól és az álnok nyelvtől.<br>\nMindhalálig áldom az Urat, mert életem közel járt az alvilághoz, odalent.\nKörülvettek engem mindenfelől, és nem volt, aki segítsen. Olyan embert kerestem, aki segít, de hiába. Megemlékeztem, Uram, irgalmadról, és öröktől fogva végbevitt tetteidről. Mert megmented azokat, akik benned bíznak, és megszabadítod őket az ellenség kezéből.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 33,2-3.4-5.6-7.8-9",
+                    "teaser": "Válasz: <b>Az Úr kiragadott engem * minden rettegésből!</b> 9a. vers.",
+                    "text": "Válasz: <b>Az Úr kiragadott engem * minden rettegésből!</b> 9a. vers.<br>\nElőénekes: Minden időben áldom az Urat, * dicséretét szüntelenül zengi ajkam.<br>\nLelkem az Úrban dicsekszik, * hallják meg ezt a szelídek és örvendezzenek.<br>\nHívek: Az Úr kiragadott engem * minden rettegésből!<br>\nE: Magasztaljátok az Urat énvelem, * dicsőítsük az ő nevét mindnyájan.<br>\nKerestem az Urat, és ő meghallgatott engem, * és kiragadott minden rettegésből.<br>\nH: Az Úr kiragadott engem * minden rettegésből!<br>\nE: Megvilágosultok, ha az Úrra néztek, * és arcotokat nem éri szégyen.<br>\nAz Úr meghallgatta a szegényt, aki hozzá kiáltott, * és minden szorongatásából kiszabadította.<br>\nH: Az Úr kiragadott engem * minden rettegésből!<br>\nE: Az Úr angyala minden istenfélőt körülsáncol, * és megszabadítja őt.<br>\nÍzleljétek és lássátok, milyen édes az Úr, * boldog az az ember, aki őbenne bízik.<br>\nH: Az Úr kiragadott engem * minden rettegésből!"
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Jak 1,2-4.12",
+                    "teaser": "Boldog az az ember, aki a kísértést kiállja. ",
+                    "title": "SZENTLECKE Szent Jakab apostol leveléből",
+                    "text": "Testvéreim!<br>\nTartsátok nagy örömnek, ha különféle megpróbál tatás ér benneteket! jól tudjátok, hogy hitetek próbatétele állhatatosságot eredményez. Állhatatosságtok pedig tegye tökéletessé tetteiteket, hogy tökéletesek és feddhetetlenek legyetek, és így semmilyen tekintetben ne essetek kifogás alá!<br>\nBoldog, aki a kísértést kiállja, mert miután kiállta a próbát, elnyeri az örök élet koronáját, amelyet Isten az őt szeretőknek megígért.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Téged, Isten, dicsérünk, * téged Úrnak ismerünk! Jeles mártírseregek * magasztalnak tégedet. – 6. tónus.",
+                    "text": "Téged, Isten, dicsérünk, * téged Úrnak ismerünk! Jeles mártírseregek * magasztalnak tégedet. – 6. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 15,18-21",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Búcsúbeszédében Jézus így szólt övéihez:<br>\n„Ha a világ gyűlöl titeket, tudjátok meg: engem előbb gyűlölt. Ha a világból volnátok, szeretne titeket a világ, mint övéit. De ti nem vagytok a világból, mert kiválasztottalak titeket a világból: ezért gyűlöl benneteket a világ. Emlékezzetek vissza tanításomra: nem nagyobb a szolga uránál! Ha engem üldöztek, titeket is üldözni fognak. Ha az én tanításomat megtartották, a tiéteket is megtartják.<br>\nMindezt miattam teszik veletek, mert nem ismerik azt, aki küldött engem.\"",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": "(Hitvallás az egyházmegyében van, azon kívül nincs)"
+        }
+    ]
+}

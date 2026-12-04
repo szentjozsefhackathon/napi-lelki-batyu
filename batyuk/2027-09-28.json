@@ -1,0 +1,294 @@
+{
+    "date": {
+        "ISO": "2027-09-28",
+        "dayOfYear": "271",
+        "dayofWeek": "2",
+        "dayofWeekText": "kedd"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-09-28",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "26",
+            "dayofWeek": 2,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "13",
+            "required": "1",
+            "name": "évközi idő 26. hét, kedd",
+            "readingsBreviarId": "26C2",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "köznap",
+            "title": "évközi idő 26. hét, kedd (köznap)",
+            "colorId": "3",
+            "colorText": "zöld",
+            "comunia": null,
+            "celebrationKey": 0,
+            "readingsId": "EVK262Kedd",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Zak 8,20-23",
+                    "teaser": "Mindenfelől árad a nép az Isten szent városa felé, mert csak onnan támad üdvösség: az Úr ott lakik. ",
+                    "title": "OLVASMÁNY Zakariás próféta könyvéből",
+                    "text": "Prófétája által szól az ég Ura: Eljönnek még ide a népek, és a nagy városok lakói.<br>\nAz egyik város lakói elmennek a másikhoz, és azt mondják: „Induljunk, hogy könyörögjünk az Úr színe előtt, és keressük a Seregek Urát!”<br>\n„Hadd menjek én is” – így szól az egyik, majd a másik is.<br>\nSzámos nép és hatalmas nemzet jön, hogy keresse a Seregek Urát szent városában, Jeruzsálemben, és imádkozzék az Úr színe előtt.<br>\nEzt mondja a Seregek Ura: „Azokban a napokban egyetlen júdeai ember ruhájának szegélyét tíz különböző nyelvű ember fogja majd meg, és kéri: »Hadd menjünk veletek, mert hallottuk, hogy veletek az Isten!«”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 86,1-7",
+                    "teaser": "Válasz: <b>Velünk van az Isten, * közöttünk lakik.</b> Zak 8,23.",
+                    "text": "Válasz: <b>Velünk van az Isten, * közöttünk lakik.</b> Zak 8,23.<br>\nElőénekes: Isten a szent hegyekre alapította városát, † mert az Úr szereti Sion kapuit, * jobban, mint Jákob hajlékait.<br>\nDicső dolgokat mondanak rólad, * Isten városa.<br>\nHívek: Velünk van az Isten, * közöttünk lakik.<br>\nE: Tisztelőim között említem majd Egyiptomot és Babilont, * itt születtek mindnyájan, a filiszteusok, tirusziak és a néger népek.<br>\nAzt mondják majd Sionról: † benne született ez is, meg az is, * és a Fölséges maga tette őt erőssé.<br>\nH: Velünk van az Isten, * közöttünk lakik.<br>\nE: Az Úr számba veszi a népeket, * ezek mind itt születtek.<br>\nA körtáncot lejtők mind azt dalolják: * „Minden forrásom belőled fakad!”<br>\nH: Velünk van az Isten, * közöttünk lakik."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Az Emberfia azért jött, hogy szolgáljon, * és életét sokakért váltságul adja. Mk 10,45 – 5. tónus.",
+                    "text": "Az Emberfia azért jött, hogy szolgáljon, * és életét sokakért váltságul adja. Mk 10,45 – 5. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 9,51-56",
+                    "teaser": "Jézus elítéli a bosszúálló lelkületet. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Amikor már közel voltak Jézus szenvedésének és megdicsőülésének napjai, elhatározta, hogy Jeruzsálembe megy. Követeket küldött maga előtt. Ezek elindultak, betértek a szamaritánusok egyik falujába, hogy szállást készítsenek neki. De azok nem fogadták be Jézust, mert Jeruzsálembe tartott.<br>\nEnnek láttán a tanítványok, Jakab és János felháborodtak: „Uram, akarod-e, hogy lehívjuk az égből a villámot, hadd pusztítsa el őket?” De ő hozzájuk fordult és megfeddte őket: „Nem tudjátok, hogy milyen lelkület van bennetek. Az Emberfia nem azért jött, hogy az embereket elpusztítsa, hanem hogy megmentse.” Ezután másik faluba mentek.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2027-09-28",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "26",
+            "dayofWeek": 2,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Szent Vencel vértanú",
+            "readingsBreviarId": "28.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Szent Vencel vértanú (tetszés szerinti emléknap)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "vértanú férfi",
+                    "@Id": "6"
+                }
+            ],
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK262Kedd",
+            "readingsId": "09-28",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Zak 8,20-23",
+                    "teaser": "Mindenfelől árad a nép az Isten szent városa felé, mert csak onnan támad üdvösség: az Úr ott lakik. ",
+                    "title": "OLVASMÁNY Zakariás próféta könyvéből",
+                    "text": "Prófétája által szól az ég Ura: Eljönnek még ide a népek, és a nagy városok lakói.<br>\nAz egyik város lakói elmennek a másikhoz, és azt mondják: „Induljunk, hogy könyörögjünk az Úr színe előtt, és keressük a Seregek Urát!”<br>\n„Hadd menjek én is” – így szól az egyik, majd a másik is.<br>\nSzámos nép és hatalmas nemzet jön, hogy keresse a Seregek Urát szent városában, Jeruzsálemben, és imádkozzék az Úr színe előtt.<br>\nEzt mondja a Seregek Ura: „Azokban a napokban egyetlen júdeai ember ruhájának szegélyét tíz különböző nyelvű ember fogja majd meg, és kéri: »Hadd menjünk veletek, mert hallottuk, hogy veletek az Isten!«”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 86,1-7",
+                    "teaser": "Válasz: <b>Velünk van az Isten, * közöttünk lakik.</b> Zak 8,23.",
+                    "text": "Válasz: <b>Velünk van az Isten, * közöttünk lakik.</b> Zak 8,23.<br>\nElőénekes: Isten a szent hegyekre alapította városát, † mert az Úr szereti Sion kapuit, * jobban, mint Jákob hajlékait.<br>\nDicső dolgokat mondanak rólad, * Isten városa.<br>\nHívek: Velünk van az Isten, * közöttünk lakik.<br>\nE: Tisztelőim között említem majd Egyiptomot és Babilont, * itt születtek mindnyájan, a filiszteusok, tirusziak és a néger népek.<br>\nAzt mondják majd Sionról: † benne született ez is, meg az is, * és a Fölséges maga tette őt erőssé.<br>\nH: Velünk van az Isten, * közöttünk lakik.<br>\nE: Az Úr számba veszi a népeket, * ezek mind itt születtek.<br>\nA körtáncot lejtők mind azt dalolják: * „Minden forrásom belőled fakad!”<br>\nH: Velünk van az Isten, * közöttünk lakik."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Az Emberfia azért jött, hogy szolgáljon, * és életét sokakért váltságul adja. Mk 10,45 – 5. tónus.",
+                    "text": "Az Emberfia azért jött, hogy szolgáljon, * és életét sokakért váltságul adja. Mk 10,45 – 5. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 9,51-56",
+                    "teaser": "Jézus elítéli a bosszúálló lelkületet. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Amikor már közel voltak Jézus szenvedésének és megdicsőülésének napjai, elhatározta, hogy Jeruzsálembe megy. Követeket küldött maga előtt. Ezek elindultak, betértek a szamaritánusok egyik falujába, hogy szállást készítsenek neki. De azok nem fogadták be Jézust, mert Jeruzsálembe tartott.<br>\nEnnek láttán a tanítványok, Jakab és János felháborodtak: „Uram, akarod-e, hogy lehívjuk az égből a villámot, hadd pusztítsa el őket?” De ő hozzájuk fordult és megfeddte őket: „Nem tudjátok, hogy milyen lelkület van bennetek. Az Emberfia nem azért jött, hogy az embereket elpusztítsa, hanem hogy megmentse.” Ezután másik faluba mentek.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "Infó",
+                    "text": "A Notitiae „liturgikus közlöny” 2015-ös száma szerint az olvasmány: 2Mak 7,1-2.9-14. A kék Szentek Olvasmányai könyvben viszont még a régi van benne."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Pét 3,14-17",
+                    "teaser": "Fenyegetéseiktől ne féljetek és ne remegjetek! ",
+                    "title": "SZENTLECKE Szent Péter apostol első leveléből\t",
+                    "text": "Szeretteim! <br>\nMég ha szenvedtek is az igazságért, boldogok vagytok. Fenyegetéseiktől ne féljetek és ne remegjetek!<br>\nUrunkat, Krisztust szentül tiszteljétek szívetekben! Legyetek mindig készen arra, hogy mindenkinek válaszolni tudjatok, aki csak kérdezi, mi az alapja reményeteknek. De ezt szelíden, tiszteletteljesen és jó lelkiismerettel tegyétek, hogy akik Krisztusban való szép életetek miatt gyaláznak titeket, szégyenben maradjanak rágalmaikkal.<br>\nJobb ugyanis – ha Isten úgy akarja – jót cselekedve szenvedni, mint rosszat cselekedve.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 125,1-2ab.2cd-3.4-5.6",
+                    "teaser": "Válasz: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b> 5. vers.",
+                    "text": "Válasz: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b> 5. vers.<br>\nElőénekes: Midőn az Úr hazahívta Sionnak foglyait, * olyanok voltunk, mint akik álmodnak.<br>\nMegtelt akkor örömmel az ajkunk, * és a nyelvünk ujjongással. <br>\nHívek: Akik könnyek között vetnek, * majd ujjongva aratnak. <br>\nE: Akkor így beszéltek a nemzetek: * „Az Úr nagy dolgot művelt vélük.”<br>\nHatalmas dolgot művelt az Úr vélünk, * azért szívből ujjongunk. <br>\nH: Akik könnyek között vetnek, * majd ujjongva aratnak. <br>\nE: Fordítsd, Uram, jóra sorsunkat, * amint megárasztod délen a folyókat.<br>\nAkik könnyek között vetnek, * majd ujjongva aratnak.<br>\nH: Akik könnyek között vetnek, * majd ujjongva aratnak.<br>\nE: Sírva viszik a magot, mikor vetni indulnak, * de ujjongva jönnek, jönnek és hozzák kévéiket.<br>\nH: Akik könnyek között vetnek, * majd ujjongva aratnak."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Boldogok, akik üldözést szenvednek az igazságért, * mert övék a mennyek országa. Mt 5,10 – 7 b. tónus.",
+                    "text": "Boldogok, akik üldözést szenvednek az igazságért, * mert övék a mennyek országa. Mt 5,10 – 7 b. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 10,34-39",
+                    "teaser": "Jézus követése súlyos áldozatokat is követelhet tőlünk. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben Jézus így szólt apostolaihoz:<br>\nNe gondoljátok, hogy azért jöttem a földre, hogy békét hozzak! Nem azért jöttem, hogy békét hozzak, hanem hogy kardot. Azért jöttem, hogy szembeállítsam a fiút apjával, a leányt anyjával és a menyet anyósával. Saját háza népe lesz az ember ellensége.<br>\nAki atyját vagy anyját jobban szereti, mint engem, az nem méltó hozzám. Aki fiát vagy leányát jobban szereti, mint engem, az nem méltó hozzám. Aki nem veszi föl keresztjét, és nem követ engem, az nem méltó hozzám. Aki meg akarja találni életét, elveszíti azt; de aki érettem elveszíti életét, megtalálja azt.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2027-09-28",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "26",
+            "dayofWeek": 2,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Ruiz Szent Lőrinc és társai, Fülöp-szigeteki vértanúk",
+            "readingsBreviarId": "28.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Ruiz Szent Lőrinc és társai, Fülöp-szigeteki vértanúk (tetszés szerinti emléknap)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "több vértanú",
+                    "@Id": "7"
+                }
+            ],
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK262Kedd",
+            "readingsId": "09-28",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Zak 8,20-23",
+                    "teaser": "Mindenfelől árad a nép az Isten szent városa felé, mert csak onnan támad üdvösség: az Úr ott lakik. ",
+                    "title": "OLVASMÁNY Zakariás próféta könyvéből",
+                    "text": "Prófétája által szól az ég Ura: Eljönnek még ide a népek, és a nagy városok lakói.<br>\nAz egyik város lakói elmennek a másikhoz, és azt mondják: „Induljunk, hogy könyörögjünk az Úr színe előtt, és keressük a Seregek Urát!”<br>\n„Hadd menjek én is” – így szól az egyik, majd a másik is.<br>\nSzámos nép és hatalmas nemzet jön, hogy keresse a Seregek Urát szent városában, Jeruzsálemben, és imádkozzék az Úr színe előtt.<br>\nEzt mondja a Seregek Ura: „Azokban a napokban egyetlen júdeai ember ruhájának szegélyét tíz különböző nyelvű ember fogja majd meg, és kéri: »Hadd menjünk veletek, mert hallottuk, hogy veletek az Isten!«”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 86,1-7",
+                    "teaser": "Válasz: <b>Velünk van az Isten, * közöttünk lakik.</b> Zak 8,23.",
+                    "text": "Válasz: <b>Velünk van az Isten, * közöttünk lakik.</b> Zak 8,23.<br>\nElőénekes: Isten a szent hegyekre alapította városát, † mert az Úr szereti Sion kapuit, * jobban, mint Jákob hajlékait.<br>\nDicső dolgokat mondanak rólad, * Isten városa.<br>\nHívek: Velünk van az Isten, * közöttünk lakik.<br>\nE: Tisztelőim között említem majd Egyiptomot és Babilont, * itt születtek mindnyájan, a filiszteusok, tirusziak és a néger népek.<br>\nAzt mondják majd Sionról: † benne született ez is, meg az is, * és a Fölséges maga tette őt erőssé.<br>\nH: Velünk van az Isten, * közöttünk lakik.<br>\nE: Az Úr számba veszi a népeket, * ezek mind itt születtek.<br>\nA körtáncot lejtők mind azt dalolják: * „Minden forrásom belőled fakad!”<br>\nH: Velünk van az Isten, * közöttünk lakik."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Az Emberfia azért jött, hogy szolgáljon, * és életét sokakért váltságul adja. Mk 10,45 – 5. tónus.",
+                    "text": "Az Emberfia azért jött, hogy szolgáljon, * és életét sokakért váltságul adja. Mk 10,45 – 5. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 9,51-56",
+                    "teaser": "Jézus elítéli a bosszúálló lelkületet. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Amikor már közel voltak Jézus szenvedésének és megdicsőülésének napjai, elhatározta, hogy Jeruzsálembe megy. Követeket küldött maga előtt. Ezek elindultak, betértek a szamaritánusok egyik falujába, hogy szállást készítsenek neki. De azok nem fogadták be Jézust, mert Jeruzsálembe tartott.<br>\nEnnek láttán a tanítványok, Jakab és János felháborodtak: „Uram, akarod-e, hogy lehívjuk az égből a villámot, hadd pusztítsa el őket?” De ő hozzájuk fordult és megfeddte őket: „Nem tudjátok, hogy milyen lelkület van bennetek. Az Emberfia nem azért jött, hogy az embereket elpusztítsa, hanem hogy megmentse.” Ezután másik faluba mentek.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "2Kor 4,7-15",
+                    "teaser": "Testünkben Jézus szenvedését hordozzuk szüntelen. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt második leveléből",
+                    "text": "Testvéreim! <br>\nA hit és a kegyelem kincsét törékeny cserépedényben őrizzük, hogy a rendkívüli erőt ne magunknak, hanem Istennek tulajdonítsuk. Mindenfelől szorongatnak minket, de agyon nem nyomnak; bizonytalanságban vagyunk, de nem esünk kétségbe; üldözést szenvedünk, de elhagyatottak nem vagyunk; földre terítenek, de el nem veszünk; állandóan hordozzuk testünkben Jézus halálát, hogy Jézus élete is nyilvánvaló legyen testünkben. Mert minket, akik élünk, szüntelenül halálra adnak Jézusért, hogy Jézus élete is nyilvánvaló legyen halandó testünkön. Bennünk tehát a halál munkálkodik, bennetek pedig az élet.<br>\nMivel azonban a hitnek ugyanaz a lelke van bennünk, mint amelyről írva van: „Hittem, azért szóltam”, mi is hiszünk, és ezért beszélünk. Hiszen tudjuk, hogy aki az Úr Jézust feltámasztotta, Jézussal együtt minket is feltámaszt majd, és veletek együtt elébe állít. Mert minden értetek van, hogy a kegyelem bőséges kiáradásáért egyre többen adjanak hálát Isten dicsőségére.<br>\nEz az Isten igéje.\n<br><br>\nA Notitiae „liturgikus közlöny” 2015-ös száma szerint az olvasmány: 2Mak 7,1-2.9-14. A kék Szentek Olvasmányai könyvben viszont még a régi van benne. ",
+                    "ending": "A Notitiae „liturgikus közlöny” 2015-ös száma szerint az olvasmány: 2Mak 7,1-2.9-14. A kék Szentek Olvasmányai könyvben viszont még a régi van benne."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 125,1-2ab.2cd-3.4-5.6",
+                    "teaser": "Válasz: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b> 5. vers.",
+                    "text": "Válasz: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b> 5. vers.<br>\nElőénekes: Midőn az Úr hazahívta Sionnak foglyait, * olyanok voltunk, mint akik álmodnak.<br>\nMegtelt akkor örömmel az ajkunk, * és a nyelvünk ujjongással. <br>\nHívek: Akik könnyek között vetnek, * majd ujjongva aratnak.<br>\nE: Akkor így beszéltek a nemzetek: * „Az Úr nagy dolgot művelt vélük.”<br>\nHatalmas dolgot művelt az Úr vélünk, * azért szívből ujjongunk. <br>\nH: Akik könnyek között vetnek, * majd ujjongva aratnak. <br>\nE: Fordítsd, Uram, jóra sorsunkat, * amint megárasztod délen a folyókat.<br>\nAkik könnyek között vetnek, * majd ujjongva aratnak.<br>\nH: Akik könnyek között vetnek, * majd ujjongva aratnak. <br>\nE: Sírva viszik a magot, mikor vetni indulnak, * de ujjongva jönnek, jönnek és hozzák kévéiket.<br>\nH: Akik könnyek között vetnek, * majd ujjongva aratnak."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Boldogok vagytok, ha gyalázatot szenvedtek Krisztusért, * mert Isten Lelke nyugszik rajtatok. 1Pét 4,14 – 10. tónus.",
+                    "text": "Boldogok vagytok, ha gyalázatot szenvedtek Krisztusért, * mert Isten Lelke nyugszik rajtatok. 1Pét 4,14 – 10. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 15,18-21",
+                    "teaser": "Ha engem üldöztek, titeket is üldözni fognak. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Búcsúbeszédében Jézus így szólt övéihez:<br>\n„Ha a világ gyűlöl titeket, tudjátok meg: engem előbb gyűlölt. Ha a világból volnátok, szeretne titeket a világ, mint övéit. De ti nem vagytok a világból, mert kiválasztottalak titeket a világból; ezért gyűlöl benneteket a világ.<br>\nEmlékezzetek vissza tanításomra: nem nagyobb a szolga uránál! Ha engem üldöztek, titeket is üldözni fognak. Ha az én tanításomat megtartották, a tiéteket is megtartják.<br>\nMindezt miattam teszik veletek, mert nem ismerik azt, aki küldött engem.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2027-09-28",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "26",
+            "dayofWeek": 2,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": "A székesegyházban; főünnep",
+            "level": "8",
+            "required": "1",
+            "name": "Munkács: A székesegyház felszentelése",
+            "readingsBreviarId": "28.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "ünnep",
+            "title": "Munkács: A székesegyház felszentelése (ünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "templomszentelés",
+                    "@Id": "23"
+                }
+            ],
+            "celebrationKey": 3,
+            "readingsId": "09-28",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "teaser": "Olvasmányok a templomszentelés évfordulójáról.",
+                    "text": "Választható olvasmányok megtalálhatóak: Szentek miseolvasmányai (2001), 555-568. o."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "(Hitvallás a székesegyházban van, azon kívül nincs)"
+        }
+    ]
+}

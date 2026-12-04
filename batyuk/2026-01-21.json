@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2026-01-21",
+        "dayOfYear": "21",
+        "dayofWeek": "3",
+        "dayofWeekText": "szerda"
+    },
+    "celebration": [
+        {
+            "dateISO": "2026-01-21",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "2",
+            "dayofWeek": 3,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Ágnes szűz és vértanú",
+            "readingsBreviarId": "21.1.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Szent Ágnes szűz és vértanú (emléknap)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "vértanú nő",
+                    "@Id": "15"
+                },
+                {
+                    "#text": "szüzek",
+                    "@Id": "11"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK023Szerda",
+            "readingsId": "01-21",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "1Sám 17,32-33.37.40-51",
+                    "teaser": null,
+                    "title": "OLVASMÁNY Sámuel első könyvéből",
+                    "text": "(A filiszteusok elleni hadakozás idején történt. Az óriás termetű Góliát azt ajánlotta, hogy csata helyett párviadal döntse el, hogy ki legyen a győztes. De senki se mert kiállni ellene.)<br>\nVégül is Dávid jelentkezett Saul királynál, és azt mondta: „Ne veszítsük el bátorságunkat! Én, a te szolgád, elmegyek, és megvívok ezzel a filiszteussal.”<br>\nSaul megpróbálta lebeszélni: „Nem bírsz te szembeszállni és megvívni ezzel a filiszteussal, mert te még csak gyermek vagy, ez meg harcban edzett férfiú ifjúságától fogva.” Dávid erre azt felelte: „Az Úr már nemegyszer megszabadított az oroszlán meg a medve karmai közül. Most is megszabadít majd ennek a filiszteusnak kezéből.” Erre Saul ráhagyta: „Menj, és az Úr legyen veled!”<br>\nDávid ekkor fogta a botját, kiválasztott magának a patakból öt sima követ, és beletette tarisznyájába. Majd parittyájával a kezében elindult a filiszteus ellen.<br>\nGóliát a fegyverhordozójával együtt lassú léptekkel közeledett Dávid felé. Amikor feltekintett, és szemügyre vette Dávidot, nem sokra becsülte a vörös arcú, csinos külsejű legénykét. Mindjárt rá is förmedt: „Hát kutya vagyok én, hogy bottal jössz ellenem?” Majd átkozni kezdte Dávidot az Istenével együtt, és megfenyegette: „Gyere csak ide! Hadd adjam húsodat az ég madarainak és a mező vadjainak!” Dávid azt felelte a filiszteusnak: „Te karddal, dárdával és lándzsával jössz ellenem; én pedig az ég Urának nevében megyek ellened, aki Izrael hadainak Istene, és akit te gyalázni merészeltél. Az Úr mindjárt kezembe ad téged. Megöllek, és fejedet veszem. Azután hamarosan az ég madarainak és a mező vadjainak adom testedet és a filiszteusok katonáinak holttestét. Hadd tudja meg az egész föld: van Izraelnek Istene. Tudja meg ez az egész sereg azt is, hogy az Úrnak nincs szüksége kardra és dárdára a győzelemhez! Mivel ez a harc az ő ügye, ezért ad a kezünkbe benneteket.”<br>\nAmikor a filiszteus elindult, és egyre jobban megközelítette Dávidot, az harcra készen, sietve eléje futott. Majd benyúlt a táskájába, kivett onnan egy követ, parittyájával elhajította, és homlokon sújtotta vele a filiszteust. A kő belefúródott a homlokába, úgyhogy arcával a földre bukott.<br>\nÍgy győzte le Dávid a filiszteust parittyával és kővel, és miután leterítette, meg is ölte. Mivel azonban kard nem volt nála, odarohant a filiszteushoz. Megállva fölötte megragadta annak kardját, kirántotta hüvelyéből, és fejét levágva megölte.<br>\nAmikor a filiszteusok látták, hogy legnagyobb hősük meghalt, vad futásnak eredtek.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 143,1.2.9-10",
+                    "teaser": "Válasz: <b>Áldott legyen az Úr, * ő az én segítségem.</b> (1a. vers. - 7. b tónus)",
+                    "text": "Válasz: <b>Áldott legyen az Úr, * ő az én segítségem.</b> (1a. vers. - 7. b tónus)\n<br>\nElőénekes: Áldott legyen az Úr, ő az én segítségem, † ő tanította harcra kezemet, * és ujjaimat viadalra.<br>\nHívek: Áldott legyen az Úr, * ő az én segítségem.<br>\nE: Ő az én irgalmasságom és erősségem, * menedékem és szabadítom;<br>\nő a védőpajzsom, benne remélek, * aki uralmam alá veti népemet.<br>\nH: Áldott legyen az Úr, * ő az én segítségem.<br>\nE: Új éneket énekelek neked, Istenem, * tízhúrú hárfán zsoltárt zengek.<br>\nDiadalra segíted a királyokat, * és szolgádat, Dávidot, megóvod a gonosz kardtól.<br>\nH: Áldott legyen az Úr, * ő az én segítségem."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus hirdette országának örömhírét, * és minden betegséget meggyógyított a nép körében. Mt 4,23 – 2. tónus.",
+                    "text": "Jézus hirdette országának örömhírét, * és minden betegséget meggyógyított a nép körében. Mt 4,23 – 2. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 3,1-6",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Egy szombati napon Jézus betért a kafarnaumi zsinagógába. Volt ott egy fél kezére béna ember. A farizeusok figyelték Jézust, vajon meggyógyítja-e szombaton. Vádaskodni akartak ugyanis ellene.<br>\nJézus felszólította a béna kezű embert: „Állj ide középre!” Aztán megkérdezte a körülállókat: „Szabad-e szombaton jót vagy rosszat tenni, életet menteni vagy veszni hagyni?” Ők azonban hallgattak.<br>\nErre Jézus szívük keménységén elszomorodva haragosan végignézett rajtuk, aztán így szólt az emberhez: „Nyújtsd ki a kezedet!” A beteg kinyújtotta kezét, és meggyógyult.<br>\nErre a farizeusok kimentek, és tanakodni kezdtek a Heródes-pártiakkal, hogy miként okozhatnák Jézus vesztét.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Kor 1,26-31",
+                    "teaser": "Isten azt választotta ki, ami a világ szemében gyönge. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből\t",
+                    "text": "Testvéreim! <br>\nGondoljatok csak meghívástokra! Nem sokan vannak köztetek, akik a világ szerint bölcsek, és nem sok a hatalmas, nem sok az előkelő. Isten azonban azt választotta ki, ami a világ szemében balga, hogy megszégyenítse a bölcseket; s ami a világ szemében gyönge, azt választotta ki, hogy megszégyenítse az erőseket.<br>\nAmi a világ előtt alacsonyrendű és megvetendő, azt választotta ki az Isten, a semminek látszókat, hogy megsemmisítse azokat, akik látszanak valaminek. Így senki sem dicsekedhet Isten előtt.\nÁltala van nektek is életetek Krisztus Jézusban, aki Istentől bölcsességünkké, megigazulásunkká, megszentelődésünkké és megváltásunkká lett. Így teljesül az írás szava: „Aki dicsekszik, az Úrban dicsekedjék!”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 22,1-3a.3b-4.5.6",
+                    "teaser": "Válasz: <b>Az Úr nékem pásztorom, * ínséget nem kell látnom.</b> 1. vers.",
+                    "text": "Válasz: <b>Az Úr nékem pásztorom, * ínséget nem kell látnom.</b> 1. vers.<br>\nElőénekes: Az Úr nékem pásztorom, * ínséget nem kell látnom. <br>\nZöldellő mezőkön terelget engem, * csendes vizekhez vezet, és lelkemet felüdíti.<br>\nHívek: Az Úr nékem pásztorom, * ínséget nem kell látnom. <br>\nE: Az igazság ösvényén vezet engem, * ahogyan ő megígérte.<br>\nA halál sötét völgyében sem félek, mert ott vagy velem, * biztonságot ad vessződ és pásztorbotod.<br>\nH: Az Úr nékem pásztorom, * ínséget nem kell látnom.<br>\nE: Számomra asztalt terítettél, * hogy üldözőimet szégyen érje. <br>\nFejemet megkented olajoddal, * serlegemet csordultig megtöltötted.<br>\nH: Az Úr nékem pásztorom, * ínséget nem kell látnom.<br>\nE: Jóságod és irgalmad nyomon követ * életemnek minden napján.<br>\nOtthonom lesz az Isten háza * mindörökké, szünet nélkül.<br>\nH: Az Úr nékem pásztorom, * ínséget nem kell látnom."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Jézus mondja: † Maradjatok meg szeretetemben! * Aki bennem marad, és én őbenne, az bőséges termést hoz. (Jn 15,9b. – 1. tónus.)",
+                    "text": "Jézus mondja: † Maradjatok meg szeretetemben! * Aki bennem marad, és én őbenne, az bőséges termést hoz. (Jn 15,9b. – 1. tónus.)"
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 13,44-46",
+                    "teaser": "Isten országa többet ér minden földi kincsnél. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Jézus egyszer ezt a két példabeszédet mondta tanítványainak: Hasonló a mennyek országa a földbe rejtett kincshez. Ha valaki megtalálja, újra elrejti azt, majd örömében elmegy, eladja mindenét, amije van, és megvásárolja azt a földet.<br>\nHasonló a mennyek országa a kereskedő emberhez, aki igazgyöngyöt keres. Amikor aztán egy nagyon értékes igazgyöngyre talál, elmegy, eladja mindenét, amije van, és megvásárolja azt.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

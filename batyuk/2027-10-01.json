@@ -1,0 +1,107 @@
+{
+    "date": {
+        "ISO": "2027-10-01",
+        "dayOfYear": "274",
+        "dayofWeek": "5",
+        "dayofWeekText": "péntek"
+    },
+    "celebration": [
+        {
+            "dateISO": "2027-10-01",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "26",
+            "dayofWeek": 5,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "A Gyermek Jézusról nevezett (Lisieux-i) Szent Teréz szűz és egyháztanító",
+            "readingsBreviarId": "1.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "A Gyermek Jézusról nevezett (Lisieux-i) Szent Teréz szűz és egyháztanító (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "szüzek",
+                    "@Id": "11"
+                },
+                {
+                    "#text": "egyháztanítók nő",
+                    "@Id": "27"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK265Pentek",
+            "readingsId": "10-01",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bár 1,15-22",
+                    "teaser": "Báruk megvallja: Népét méltán éri a megszégyenülés, mivel nem bízott az Úrban. ",
+                    "title": "OLVASMÁNY Báruk próféta könyvéből ",
+                    "text": "Jeremiás próféta tanítványa, Báruk így kezdte bűnbánati imáját: Igazságos vagy, Urunk, Istenünk, a mi arcunkat pedig méltán önti el a szégyenpír.<br>\nBizonyság erre Júda fiainak, Jeruzsálem lakóinak, királyainknak, főembereinknek, papjainknak, prófétáinknak és atyáinknak ez a mai sorsa is.<br>\nUrunk és Istenünk ellen bűneink nagyok: nem hittünk, nem bíztunk benne és nem követtük őt.\nUrunk, Istenünk szavára nem figyelt fülünk; nem tartottuk meg a nekünk írt parancsokat.\nMind a mai napig megvetettük Urunk, Istenünk szavát, attól a naptól fogva, hogy kihozta atyáinkat Egyiptomból.<br>\nElhagytuk őt, más útra tértünk, hogy ne kelljen hallanunk parancsait.<br>\nUtol is ért az átok minket, rajtunk van a csapás, amelyet Mózesnek, szolgájának szavával megjósolt az Úr még akkor, mikor atyáinkat Egyiptomból kihozta, hogy ezt a tejjel-mézzel folyó országot adja nekünk.<br>\nNem szívleltük meg Urunk, Istenünk szavát.<br>\nHiába küldött oktatókul prófétákat is nékünk, mi inkább gonosz szívünk vágyai szerint bálványok után mentünk.<br>\nAzt cselekedtük, ami gonosz az Úr, a mi Istenünk szemében.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 78,1-5.8-9",
+                    "teaser": "Válasz: <b>Ments meg minket, Urunk, * neved dicsőségéért!</b> 9b. vers.",
+                    "text": "Válasz: <b>Ments meg minket, Urunk, * neved dicsőségéért!</b> 9b. vers.<br>\nElőénekes: Pogányok törtek örökségedre, Istenünk, † szent templomodat gyalázat érte, * Jeruzsálemet romba döntötték.<br>\nSzolgáid holttestét az ég madarainak eledelül adták, * s a föld vadjainak híveid testét.<br>\nHívek: Ments meg minket, Urunk, * neved dicsőségéért!<br>\nE: Vérüket úgy ontották Jeruzsálem körül, mint a vizet, * és nem volt, aki eltemesse őket.<br>\nGyalázattá lettünk szomszédaink előtt, * kinevetnek és csúfolnak a körülöttünk lakók.<br>\nH: Ments meg minket, Urunk, * neved dicsőségéért!<br>\nE: Meddig még, Urunk? † Vég nélkül haragszol? * Haragod úgy lángol, mint a tűz?<br>\nNe emlékezzél atyáink vétkeire, † irgalmaddal siess elénk, * mert igen nyomorultak lettünk.<br>\nH: Ments meg minket, Urunk, * neved dicsőségéért!<br>\nE: Segíts rajtunk, szabadító Istenünk, † neved dicsőségéért ments meg minket, * és nevedért bocsásd meg bűneinket.<br>\nH: Ments meg minket, Urunk, * neved dicsőségéért!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Bár hallgatnátok ma Isten szavára! * Ne legyetek többé keményszívűek! Zsolt 94,8ab – 12. tónus.",
+                    "text": "Bár hallgatnátok ma Isten szavára! * Ne legyetek többé keményszívűek! Zsolt 94,8ab – 12. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 10,13-16",
+                    "teaser": "Jézus jajt kiált azokra, akiket elvakított a gőg, és elutasították az evangélium üzenetét. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus egy alkalommal így szólt tanítványai előtt: „Jaj, neked, Korozain! Jaj, neked, Betszaida! Ha a pogány Tiruszban és Szidonban történtek volna azok a csodák, amelyek nálatok történtek, már rég szőrzsákban és hamuban tartottak volna bűnbánatot. Ezért Tirusznak és Szidonnak tűrhetőbb sorsa lesz az ítéleten, mint nektek.<br>\nÉs te Kafarnaum? Vajon az égig emelkedel? Egészen az alvilágig fogsz süllyedni.”<br>\nMajd így folytatta: „Aki titeket hallgat, engem hallgat; és aki titeket megvet, engem vet meg. Aki pedig engem megvet, azt veti meg, aki küldött engem.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Iz 66,10-14c",
+                    "teaser": "Íme, kiárasztom rá a békét, mint folyamot. ",
+                    "title": "OLVASMÁNY Izajás próféta könyvéből\t",
+                    "text": "Örülj, Jeruzsálem, s ujjongjatok, ti is mind, akik szeretitek!<br>\nÖrüljetek és vigadjatok, akik gyászoltatok miatta! <br>\nTáplálkozzatok tejével, lakjatok jól vigaszt nyújtó keblén, és teljetek el gyönyörűséggel csodálatos gazdagságából.<br>\nMert ezt mondja az Úr: Íme, kiárasztom rá a békét, mint folyamot, és mint kiáradt patakot, a nemzetek dicsőségét.<br>\nTejjel táplálnak, karjukon hordoznak és térdükön becéznek titeket.<br>\nAmint az anya vigasztalja gyermekét, úgy vigasztallak én is titeket; Jeruzsálemben leltek vigasztalást.<br>\nEnnek láttán örülni fog szívetek; csontjaitok, mint a fű, sarjadoznak:\nszolgáinak az Úr megmutatja segítő kezét.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 130,1.2.3",
+                    "teaser": "Válasz: <b>Őrizd meg lelkemet * a te békédben, Uram!</b>",
+                    "text": "Válasz: <b>Őrizd meg lelkemet * a te békédben, Uram!</b><br>\nElőénekes: Szívemben nincs nagyravágyás, Uram, * szememben sincsen kérkedés.<br>\nNagy dolgok után nem töröm magam, * sem erőmet meghaladó feltűnő csodák után.<br>\nHívek: Őrizd meg lelkemet * a te békédben, Uram!<br>\nE: Valóban lecsendesítettem lelkemet és megnyugtattam, † miként a kisded anyja ölében, * úgy pihent meg a lelkem.<br>\nH: Őrizd meg lelkemet * a te békédben, Uram!<br>\nE: Bízzál, Izrael, az Úrban, * mostantól fogva mindörökké!<br>\nH: Őrizd meg lelkemet * a te békédben, Uram!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Áldalak téged, Atyám, mennynek és földnek Istene, * mert feltártad a kicsinyeknek országod titkait. Vö. Mt 11,25 – 8 G. tónus. ",
+                    "text": "Áldalak téged, Atyám, mennynek és földnek Istene, * mert feltártad a kicsinyeknek országod titkait. Vö. Mt 11,25 – 8 G. tónus. "
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 18,1-5",
+                    "teaser": "Hacsak nem lesztek olyanok, mint a gyermekek, nem mentek be a mennyek országába. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "A tanítványok egyszer ezzel a kérdéssel fordultak Jézushoz: „Mit gondolsz, ki a legnagyobb a mennyek országában?”<br>\nErre Jézus odahívott egy gyermeket, közéjük állította, és így szólt: „Bizony, mondom nektek: ha meg nem változtok, és nem lesztek olyanok, mint a gyermekek, nem mentek be a mennyek országába. Aki tehát olyan kicsinnyé lesz, mint ez a gyermek, az a legnagyobb a mennyek országában.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}

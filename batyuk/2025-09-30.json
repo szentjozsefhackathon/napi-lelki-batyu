@@ -1,0 +1,103 @@
+{
+    "date": {
+        "ISO": "2025-09-30",
+        "dayOfYear": "273",
+        "dayofWeek": "2",
+        "dayofWeekText": "kedd"
+    },
+    "celebration": [
+        {
+            "dateISO": "2025-09-30",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "26",
+            "dayofWeek": 2,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "10",
+            "required": "1",
+            "name": "Szent Jeromos áldozópap és egyháztanító",
+            "readingsBreviarId": "30.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Szent Jeromos áldozópap és egyháztanító (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "egyháztanítók",
+                    "@Id": "4"
+                }
+            ],
+            "celebrationKey": 0,
+            "ferialReadingsId": "EVK262Kedd",
+            "readingsId": "09-30",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Zak 8,20-23",
+                    "teaser": "Mindenfelől árad a nép az Isten szent városa felé, mert csak onnan támad üdvösség: az Úr ott lakik. ",
+                    "title": "OLVASMÁNY Zakariás próféta könyvéből",
+                    "text": "Prófétája által szól az ég Ura: Eljönnek még ide a népek, és a nagy városok lakói.<br>\nAz egyik város lakói elmennek a másikhoz, és azt mondják: „Induljunk, hogy könyörögjünk az Úr színe előtt, és keressük a Seregek Urát!”<br>\n„Hadd menjek én is” – így szól az egyik, majd a másik is.<br>\nSzámos nép és hatalmas nemzet jön, hogy keresse a Seregek Urát szent városában, Jeruzsálemben, és imádkozzék az Úr színe előtt.<br>\nEzt mondja a Seregek Ura: „Azokban a napokban egyetlen júdeai ember ruhájának szegélyét tíz különböző nyelvű ember fogja majd meg, és kéri: »Hadd menjünk veletek, mert hallottuk, hogy veletek az Isten!«”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 86,1-7",
+                    "teaser": "Válasz: <b>Velünk van az Isten, * közöttünk lakik.</b> Zak 8,23.",
+                    "text": "Válasz: <b>Velünk van az Isten, * közöttünk lakik.</b> Zak 8,23.<br>\nElőénekes: Isten a szent hegyekre alapította városát, † mert az Úr szereti Sion kapuit, * jobban, mint Jákob hajlékait.<br>\nDicső dolgokat mondanak rólad, * Isten városa.<br>\nHívek: Velünk van az Isten, * közöttünk lakik.<br>\nE: Tisztelőim között említem majd Egyiptomot és Babilont, * itt születtek mindnyájan, a filiszteusok, tirusziak és a néger népek.<br>\nAzt mondják majd Sionról: † benne született ez is, meg az is, * és a Fölséges maga tette őt erőssé.<br>\nH: Velünk van az Isten, * közöttünk lakik.<br>\nE: Az Úr számba veszi a népeket, * ezek mind itt születtek.<br>\nA körtáncot lejtők mind azt dalolják: * „Minden forrásom belőled fakad!”<br>\nH: Velünk van az Isten, * közöttünk lakik."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Az Emberfia azért jött, hogy szolgáljon, * és életét sokakért váltságul adja. Mk 10,45 – 5. tónus.",
+                    "text": "Az Emberfia azért jött, hogy szolgáljon, * és életét sokakért váltságul adja. Mk 10,45 – 5. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 9,51-56",
+                    "teaser": "Jézus elítéli a bosszúálló lelkületet. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Amikor már közel voltak Jézus szenvedésének és megdicsőülésének napjai, elhatározta, hogy Jeruzsálembe megy. Követeket küldött maga előtt. Ezek elindultak, betértek a szamaritánusok egyik falujába, hogy szállást készítsenek neki. De azok nem fogadták be Jézust, mert Jeruzsálembe tartott.<br>\nEnnek láttán a tanítványok, Jakab és János felháborodtak: „Uram, akarod-e, hogy lehívjuk az égből a villámot, hadd pusztítsa el őket?” De ő hozzájuk fordult és megfeddte őket: „Nem tudjátok, hogy milyen lelkület van bennetek. Az Emberfia nem azért jött, hogy az embereket elpusztítsa, hanem hogy megmentse.” Ezután másik faluba mentek.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "2Tim 3,14-17",
+                    "teaser": "Minden írás, amelyet Isten sugalmazott, jól használható a tanításra. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak Timóteushoz írt második leveléből",
+                    "text": "Szeretett Fiam!<br>\nTarts ki amellett, amit tanultál, s amiről meggyőződtél, hiszen tudod, kitől tanultad. Gyermekkorod óta ismered a Szentírást: ez megadja neked az útmutatást ahhoz, hogy a Krisztus Jézusba vetett hit által eljuss az üdvösségre.<br>\nMinden írás, amelyet az Isten sugalmazott, jól használható a tanításra, az érvelésre, a feddésre s az igaz életre való nevelésre, hogy az Isten embere tökéletes és minden jóra kész legyen.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,9.10.11.12.13.14",
+                    "teaser": "Válasz: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b> 12b. vers.",
+                    "text": "Válasz: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b> 12b. vers.<br>\nElőénekes: Hogyan tisztíthatja meg útját az ifjú? * Úgy, hogy megtartja tanításodat.<br>\nEgész szívemből téged kereslek, * ne engedd, hogy parancsaidtól eltérjek.<br>\nHívek: Én Uram, Istenem, * taníts meg igazságaidra engem!<br>\nE: Szívem mélyére rejtem szavadat, * nehogy vétkezzem ellened.<br>\nÁldott vagy, Uram, Istenem, * taníts meg igazságaidra engem! <br>\nH: Én Uram, Istenem, * taníts meg igazságaidra engem!<br>\nE: Elsorolom ajkammal * szádnak minden rendelését.<br>\nVégzéseid útján nagyobb örömre találok, * mint bármilyen gazdagságban.<br>\nH: Én Uram, Istenem, * taníts meg igazságaidra engem!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "Uram, nyisd meg szívünket, * hogy meghallgassuk Fiad igéit! Vö. ApCsel 16,14b – 2. tónus.",
+                    "text": "Uram, nyisd meg szívünket, * hogy meghallgassuk Fiad igéit! Vö. ApCsel 16,14b – 2. tónus."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 13,47-52",
+                    "teaser": "Minden írástudó újat és régit hoz elő kincseiből. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben ezt mondta Jézus a tömegnek:<br>\nA mennyek országa olyan, mint amikor a hálót a tengerbe vetik és az mindenféle halat összefog. Mihelyt megtelik, a partra vonják, és nekiülve kiválogatják: a javát edényekbe rakják, a hitványát pedig kidobják. Így lesz a világ végén is. Kivonulnak az angyalok, a gonoszokat elválasztják az igazaktól és tüzes kemencébe vetik, ott sírás lesz és fogcsikorgatás.<br>\nÉrtitek-e mindezt?<br>\n„Igen!” – felelték. Erre így folytatta: Minden írástudó, aki jártas a mennyek országáról szóló tanításban, olyan, mint egy családapa, aki kincseiből régit és újat vesz elő.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        }
+    ]
+}
