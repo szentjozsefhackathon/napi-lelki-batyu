@@ -24,7 +24,7 @@ Javasolt felhasználás: KAPP, egyéb liturgikus applikációk, egyházi oldalak
 |------|----------|------------------------|
 | `igenaptar.json` | Szűrt verzió: csak a releváns napok (30 nap múlt + 365 nap jövő, a legutóbbi generálás napjától) | Ez a belépési pont a legtöbb felhasználáshoz (ma + köré) |
 | `[ÉÉÉÉ]-HH-NN.json` | Egy adott nap minden ünnepe, teljes adattal | Egy konkrét nap lekérése |
-| `[ÉÉÉÉ].json` | Teljes naptári év, a `parts`/`parts2` mezők típusjelzésekkel (ld. lent) | Ha egy teljes évet akarsz letölteni és magad feldolgozni |
+| `[ÉÉÉÉ].json` | Teljes naptári év, a `parts`/`parts2` mezők típusjelzésekkel (ld. lent) | Ha egy teljes évet akarsz letölteni és magad feldolgozni - **a KAPP ezt használja** (a mindenkori aktuális évet, pl. `2026.json`), **nem** az `igenaptar.json`-t |
 | `[ÉÉÉÉ]_simple.json` | Teljes naptári év, egyszerűbb szerkezetben (nincs típusjelzés a parts-on) | Archívum, egyszerűbb feldolgozáshoz |
 | `[ÉÉÉÉ]_index.json` | Indexek: nap/hét/szezon szerint, olvasmánykód szerint, ünnepnév szerint | Gyors kereséshez egy év adatai között |
 
