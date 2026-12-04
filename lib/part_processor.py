@@ -336,6 +336,121 @@ def process_psalm_texts(parts: List[Any]) -> List[Any]:
     return parts
 
 
+def remove_biography(parts: List[Any]) -> List[Any]:
+    """
+    "Életrajz" part-ok kiszűrése a kimenetből.
+
+    A readings/*.json-ban a szentek életrajza "Életrajz" short_title-lel
+    szerepel a parts között, de a frontend ezt még nem tudja megjeleníteni -
+    ezért a generálás kimenetéből (még) kimarad. Rekurzívan kezeli a
+    beágyazott parts/lista struktúrákat is.
+
+    Args:
+        parts (List[Any]): Parts tömb feldolgozásra
+
+    Returns:
+        List[Any]: Az "Életrajz" part-ok nélküli parts tömb
+    """
+    result = []
+    for part in parts:
+        if isinstance(part, list):
+            result.append(remove_biography(part))
+        elif isinstance(part, dict):
+            if part.get('short_title') == 'Életrajz':
+                continue
+            if 'parts' in part and isinstance(part['parts'], list):
+                part['parts'] = remove_biography(part['parts'])
+            result.append(part)
+        else:
+            result.append(part)
+    return result
+
+
+_TRAILING_AMEN_PATTERN = re.compile(r'\s*Hívek:\s*Ámen\.?\s*$')
+
+
+def _format_prayer_of_the_faithful_block(block: Dict[str, Any]) -> str:
+    """Egy "Hívek könyörgése" blokk (title/intro/prayers/outro) visszaalakítása
+    a korábbi nyers szöveges formára ("Pap:", "Lektor:", számozott kérések).
+
+    A blokk saját title-jét nem írja a text elejére - azt a hívó külön
+    "title" mezőbe teszi, nem kell duplikálni.
+    """
+    # (sor, utána hány sortörés) - a refrén és az intro után dupla sortörés
+    # kell a jobb olvashatóságért.
+    lines = []
+
+    lines.append((f"Pap: {block.get('intro') or ''}", 2))
+
+    for i, request in enumerate(block.get('prayers') or [], start=1):
+        label = f"Lektor: {i}. {request}" if i == 1 else f"{i}. {request}"
+        lines.append((label, 1))
+        lines.append(("Hívek: <i>Kérünk téged, hallgass meg minket!</i>", 2))
+
+    # A "Hívek: Ámen." záradék mindig ugyanaz - nem a forrásból jön (lásd
+    # strip_outro_amen.py), hanem itt tesszük hozzá mindig; a leszedés csak
+    # védőháló, ha mégis bekerülne a forrásba.
+    outro = _TRAILING_AMEN_PATTERN.sub('', block.get('outro') or '').strip()
+    lines.append((f"Pap: {outro}", 1))
+    lines.append(("Hívek: Ámen.", 0))
+
+    result = []
+    for i, (text, breaks) in enumerate(lines):
+        result.append(text)
+        if i < len(lines) - 1:
+            result.append('<br>\n' * breaks)
+    return ''.join(result)
+
+
+def flatten_prayer_of_the_faithful(parts: List[Any]) -> List[Any]:
+    """
+    "Hívek könyörgése" part-ok visszaalakítása egyszerű
+    short_title/title/text szerkezetre.
+
+    A readings/*.json-ban a "Hívek könyörgése" title/intro/prayers/outro
+    mezőkre bontva (több alternatíva esetén listaként) szerepel - a
+    frontend viszont még a korábbi, nyers szöveges megjelenítést várja,
+    ezért a generálás kimenetében visszaalakítjuk egyetlen "text" mezővé
+    (benne "Pap:"/"Lektor:" jelzőkkel, úgy, ahogy korábban volt).
+    Rekurzívan kezeli a beágyazott parts/lista struktúrákat is.
+
+    Args:
+        parts (List[Any]): Parts tömb feldolgozásra
+
+    Returns:
+        List[Any]: A parts tömb, "Hívek könyörgése" part-okkal flattelve
+    """
+    result = []
+    for part in parts:
+        if isinstance(part, list) and part and isinstance(part[0], dict) and 'prayers' in part[0]:
+            # Több alternatíva - lista marad, de minden elem önálló,
+            # szépen formázott short_title/title/text part.
+            result.append([
+                {
+                    "short_title": "Hívek könyörgése",
+                    "title": block.get('title'),
+                    "text": _format_prayer_of_the_faithful_block(block),
+                }
+                for block in part
+            ])
+        elif isinstance(part, list):
+            result.append(flatten_prayer_of_the_faithful(part))
+        elif isinstance(part, dict):
+            if part.get('short_title') == 'Hívek könyörgése' and 'prayers' in part:
+                result.append({
+                    "short_title": "Hívek könyörgése",
+                    "title": part.get('title'),
+                    "text": _format_prayer_of_the_faithful_block(part),
+                })
+            else:
+                if 'parts' in part and isinstance(part['parts'], list):
+                    part['parts'] = flatten_prayer_of_the_faithful(part['parts'])
+                result.append(part)
+        else:
+            result.append(part)
+    return result
+
+
 def process_missing_endings(parts: List[Any]) -> List[Any]:
     """
     Hiányzó "ending" mezők kitöltése.
