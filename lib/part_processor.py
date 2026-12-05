@@ -601,5 +601,36 @@ def process_missing_endings(parts: List[Any]) -> List[Any]:
             # Ha short_title olvasmány vagy szentlecke ÉS nincs ending
             elif part.get('short_title') in ['olvasmány', 'szentlecke'] and not part.get('ending'):
                 part['ending'] = 'Ez az Isten igéje'
-    
+
+    return parts
+
+
+def ensure_title_field(parts: List[Any]) -> List[Any]:
+    """
+    Biztosítja, hogy minden part-nak legyen "title" kulcsa (akár null
+    értékkel is).
+
+    A KAPP alkalmazás (és esetleg más fogyasztók) nem kezelik jól a
+    hiányzó "title" kulcsot, ezért a short_title mellett ezt is mindig
+    ki kell tenni - ha egy part-nak eddig nem volt saját title-je (pl.
+    alleluja, zsoltár, egyetemes könyörgések), akkor null lesz az
+    értéke. Rekurzívan kezeli a beágyazott parts/lista struktúrákat is.
+    Ez a lánc utolsó lépése legyen, hogy minden korábbi feldolgozás
+    (flatten, restore, stb.) után, a végleges part-okon fusson.
+
+    Args:
+        parts (List[Any]): Parts tömb feldolgozásra
+
+    Returns:
+        List[Any]: A parts tömb, minden part-on garantált "title" kulccsal
+    """
+    for part in parts:
+        if isinstance(part, list):
+            ensure_title_field(part)
+        elif isinstance(part, dict):
+            if 'parts' in part and isinstance(part['parts'], list):
+                ensure_title_field(part['parts'])
+            if 'short_title' in part:
+                part.setdefault('title', None)
+
     return parts
