@@ -5,7 +5,7 @@
  * naptar.html színkódjai (`szinek` tömb).
  */
 
-const SZIN_HEX: Record<string, string> = {
+const EGYSZINU: Record<string, string> = {
   "1": "#d80707", // piros
   "2": "#ffffff", // fehér
   "3": "#186420", // zöld
@@ -14,14 +14,45 @@ const SZIN_HEX: Record<string, string> = {
   "6": "#000000", // fekete
 };
 
-export function szinHex(colorId: string | undefined): string | null {
+/**
+ * Osztott színek (két liturgikus szín közül választható, vagy a nap
+ * folyamán kettő is érvényes) - fele-fele, balról jobbra (lásd a
+ * felhasználó eredeti CSS-ötletét: "varázsoltam egy olyan gömböt CSS-sel
+ * aminek a fele ilyen, fele olyan színű"). Forrás: a tényleges generált
+ * adat (2025-2028) - ezek azok a colorId-k, amik az API.md "Liturgikus
+ * szín" táblázatában `colorText`-ben "|"-vel vannak jelölve.
+ */
+const OSZTOTT_SZIN: Record<string, [string, string]> = {
+  "7": [EGYSZINU["4"], EGYSZINU["6"]], // lila|fekete - Halottak napja
+  "8": [EGYSZINU["4"], EGYSZINU["2"]], // lila|fehér - Nagycsütörtök
+  "9": [EGYSZINU["5"], EGYSZINU["4"]], // rózsaszín|lila - Gaudete/Laetare vasárnap
+};
+
+/**
+ * A liturgikus szín CSS `background` értéke - egyszínű colorId-nál sima
+ * szín, osztott colorId-nál (7/8/9) fele-fele lineáris gradiens. Mindkét
+ * forma közvetlenül használható `background:`-ként, akár kör (pötty),
+ * akár csík alakú elemen.
+ */
+export function szinHatter(colorId: string | undefined): string | null {
   if (!colorId) return null;
-  return SZIN_HEX[colorId] ?? null;
+  if (colorId in OSZTOTT_SZIN) {
+    const [a, b] = OSZTOTT_SZIN[colorId];
+    return `linear-gradient(to right, ${a} 50%, ${b} 50%)`;
+  }
+  return EGYSZINU[colorId] ?? null;
 }
 
-/** Igaz, ha a szín "rózsaszín vagy lila" (választható, colorId 9). */
-export function szinValaszthato(colorId: string | undefined): boolean {
-  return colorId === "9";
+/**
+ * Igaz, ha a szín (egyszínűként vagy az osztott szín egyik feleként)
+ * fehéret tartalmaz - ilyenkor kell egy halvány szegély, különben a
+ * fehér rész beleolvadna a papír-háttérbe.
+ */
+export function szinSzegelyKell(colorId: string | undefined): boolean {
+  if (!colorId) return false;
+  if (colorId === "2") return true;
+  const osztott = OSZTOTT_SZIN[colorId];
+  return osztott ? osztott.includes(EGYSZINU["2"]) : false;
 }
 
 /** A bűnbánati nap jele (†, ††, vagy †††), vagy üres string. */
@@ -55,13 +86,12 @@ export function bunbanatCim(dayOfPenance: number | undefined): string {
 }
 
 /**
- * A vasárnapi (és kötelező ünnepi) kereszt magyarázó szövege - ez NEM a
+ * A vasárnapi (és parancsolt ünnepi) kereszt magyarázó szövege - ez NEM a
  * bűnbánati jellel azonos jelentés, hanem a "pro populo" / "ad
  * intentionem Ordinarii" mise-kötelezettséget jelzi a plébánosok (és a
  * jog szerint érintettek) számára - lásd CIC 534. Mindig piros (lásd a
  * felhasználó visszajelzését), nem a tinta-színt örökli.
- */
-/**
+ *
  * Hogy VALÓJÁBAN melyik nap "pro populo" nap (vasárnap vagy parancsolt
  * ünnep), azt a generátor dönti el (lib.data_transformer.isProPopuloDay,
  * lásd a `date.proPopulo` mezőt) - a frontend ezt csak megjeleníti, nem

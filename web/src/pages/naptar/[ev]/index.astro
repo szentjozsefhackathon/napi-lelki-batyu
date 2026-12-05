@@ -11,7 +11,7 @@ import BunbanatJel from "../../../components/BunbanatJel.astro";
 import ProPopuloJel from "../../../components/ProPopuloJel.astro";
 import { datumIso } from "../../../lib/datum";
 import { magyarDatumEvNelkul } from "../../../lib/format";
-import { szinHex } from "../../../lib/liturgikus";
+import { szinHatter, szinSzegelyKell } from "../../../lib/liturgikus";
 import { olvasmanyHelyekTomoren, vanErdemiKulonbseg, olvasmanyokReszek } from "../../../lib/parts";
 import { maBuildkor, mindenNap } from "../../../data/batyu";
 import type { NapAdat } from "../../../data/tipusok";
@@ -95,12 +95,12 @@ function unnepSorKent(nap: NapAdat) {
     <tbody>
       {napok.map((nap, i) => {
         const cel0 = nap.celebration[0];
-        const szin = szinHex(cel0.colorId);
+        const szin = szinHatter(cel0.colorId);
         return (
           <tr id={`nap-${nap.date.ISO}`}>
             <td
               class="szin-csik"
-              style={szin ? `background:${szin};${cel0.colorId === "2" ? "border:1px solid #999;" : ""}` : ""}
+              style={szin ? `background:${szin};${szinSzegelyKell(cel0.colorId) ? "border:1px solid #999;" : ""}` : ""}
               title={cel0.colorText ?? undefined}
             />
             {szezonFutamHossz[i] !== null && (
@@ -126,7 +126,7 @@ function unnepSorKent(nap: NapAdat) {
             </td>
             <td>
               {unnepSorKent(nap).map(({ cel, koznapiOlv, sajatOlv, vanValasztas, vagy }) => {
-                const szin = szinHex(cel.colorId);
+                const szin = szinHatter(cel.colorId);
                 const nagyBetus = Number(cel.level) < 7;
                 return (
                   <p class="naptar-unnep">
@@ -134,7 +134,7 @@ function unnepSorKent(nap: NapAdat) {
                     {szin && (
                       <span
                         class="szin-pont"
-                        style={`background:${szin}; ${cel.colorId === "2" ? "border:1px solid #999;" : ""}`}
+                        style={`background:${szin}; ${szinSzegelyKell(cel.colorId) ? "border:1px solid #999;" : ""}`}
                       />
                     )}
                     <span class={cel.level === "12" ? "dolt" : "felkover"}>

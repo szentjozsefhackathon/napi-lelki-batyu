@@ -218,9 +218,15 @@ Az ünnephez tartozó olvasmányrészek (evangélium, szentlecke, zsoltár, stb.
 | 2 | Fehér (ünnepek, karácsony) |
 | 3 | Zöld (évközi idő) |
 | 4 | Lila (nagyböjt, advent) |
-| 5 | Rózsaszín (Advent 3. vasárnap, nagyböjt 4. vasárnap) |
-| 6 | Fekete (halottak napja) |
-| 9 | Rózsaszín\|Lila (választható) |
+| 5 | Rózsaszín |
+| 6 | Fekete (gyászmise) |
+| 7 | Lila\|Fekete (Halottak napja) |
+| 8 | Lila\|Fehér (Nagycsütörtök) |
+| 9 | Rózsaszín\|Lila (Advent 3. vasárnap, nagyböjt 4. vasárnap) |
+
+A `colorText` a `|`-vel elválasztott osztott színeknél is ugyanígy adja
+vissza mindkét felet (pl. `"lila|fekete"`) - a frontend ezeket egy
+fele-fele gradienssel jeleníti meg, nem csak az elsőt.
 
 ## Még hiányzó / kiszámolandó adat
 

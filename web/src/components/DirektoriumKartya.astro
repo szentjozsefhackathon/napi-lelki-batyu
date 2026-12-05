@@ -16,7 +16,7 @@ import NapLink from "./NapLink.astro";
 import BunbanatJel from "./BunbanatJel.astro";
 import ProPopuloJel from "./ProPopuloJel.astro";
 import { magyarDatum } from "../lib/format";
-import { szinHex } from "../lib/liturgikus";
+import { szinHatter, szinSzegelyKell } from "../lib/liturgikus";
 import { olvasmanyHelyekTomoren, olvasmanyokReszek, vanErdemiKulonbseg } from "../lib/parts";
 import { unneplesSlugok } from "../lib/unnep";
 import type { NapAdat } from "../data/tipusok";
@@ -59,14 +59,14 @@ const dayOfPenance = nap.celebration[0].dayOfPenance;
       vanErdemiKulonbseg(olvasmanyokReszek(cel.parts), olvasmanyokReszek(cel.parts2));
     const nagyBetus = Number(cel.level) < 7;
     const dolt = cel.level === "12";
-    const szin = szinHex(cel.colorId);
+    const szin = szinHatter(cel.colorId);
     return (
       <p class="direktorium-unnep">
         {i > 0 && <span class="vagy">vagy </span>}
         {szin && (
           <span
             class="szin-pont"
-            style={`background:${szin}; ${cel.colorId === "2" ? "border:1px solid #999;" : ""}`}
+            style={`background:${szin}; ${szinSzegelyKell(cel.colorId) ? "border:1px solid #999;" : ""}`}
             title={cel.colorText}
           />
         )}
