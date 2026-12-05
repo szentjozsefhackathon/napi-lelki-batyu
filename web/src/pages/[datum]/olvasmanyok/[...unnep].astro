@@ -74,7 +74,6 @@ const miseUrl = `${base}${datum}/mise/${unnepSlug ? `${unnepSlug}/` : ""}${mod =
 
       {hivekReszek.length > 0 && (
         <div class="uj-oldal">
-          <h2 class="nap-cime" style="font-size: 1.2rem;">Hívek könyörgése</h2>
           {hivekReszek.map((p) => <Tetel part={p} />)}
         </div>
       )}

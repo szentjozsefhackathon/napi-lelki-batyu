@@ -197,9 +197,32 @@ a {
   margin: 0 0 0.75em;
 }
 
+/* Olvasmány/szentlecke/evangélium bekezdései: a klasszikus olvasmányos
+   könyv tipográfiája - térköz NÉLKÜL, csak az első sor behúzásával
+   elkülönítve (lásd Tetel.astro olvasmanyHtml()). A nagyobb specificitás
+   (.tetel-torzs p.tetel-bekezdes) kell, hogy felülírja a fenti, általános
+   ".tetel-torzs p" margót. */
+.tetel-torzs p.tetel-bekezdes {
+  margin: 0;
+}
+
+.tetel-bekezdes-behuzott {
+  text-indent: 1.5em;
+}
+
 .tetel-zaradek {
-  font-weight: 600;
+  /* NEM félkövér - lásd a felhasználó visszajelzését */
+  font-weight: normal;
   margin-top: 0.75em;
+}
+
+/* Az olvasmány/szentlecke/evangélium forrás-sora ("OLVASMÁNY Izajás
+   próféta könyvéből") - csak a teljes (nyomtatható) lapon jelenik meg,
+   lásd Tetel.astro olvasmanyHtml()/elonezetMod. */
+.tetel-forras {
+  margin: 0 0 0.5em;
+  font-style: normal;
+  color: var(--tinta-halvany);
 }
 
 .tetel-tonus {
@@ -219,12 +242,32 @@ a {
   margin: 0 0 0.75em;
 }
 
-.egyetemes-kerelmek {
-  padding-left: 1.4em;
+.zsoltar-vagy-alleluja {
+  margin: 0 0 0.25em;
+  color: var(--tinta-halvany);
 }
 
-.egyetemes-kerelmek li {
-  margin-bottom: 0.5em;
+/* A teljes nézeten a "Válasz/Vagy" nyitó blokk, és versenként egy-egy
+   "Előénekes/Hívek[/Vagy]" csoport - mindegyik saját <div>-be csomagolva
+   (lásd Tetel.astro zsoltarHtml()), hogy a csoportok közti nagyobb térköz
+   (a felhasználó képén látható üres sor) megbízhatóan a div margójából
+   jöjjön, a csoporton belüli sorok pedig szorosan kövessék egymást. */
+.zsoltar-versszak {
+  margin: 0 0 1em;
+}
+
+.zsoltar-versszak > :last-child {
+  margin-bottom: 0;
+}
+
+/* A "Lektor: 1. ..." kérés-sorok, lásd Tetel.astro egyetemesHtml() - sima
+   <p>-k (nem <ol>-lista), mert a sorszám a szövegnek maga a része
+   ("Lektor: 1.", nem a lista natív számozása), picit behúzva a
+   Pap:/Lektor:/Hívek: szerepek vizuális elkülönítéséhez. */
+.egyetemes-kerelem {
+  margin: 0 0 0.5em;
+  padding-left: 1.4em;
+  text-indent: -1.4em;
 }
 
 .egyetemes-cimke {

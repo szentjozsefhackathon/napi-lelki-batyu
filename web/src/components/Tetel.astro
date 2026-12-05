@@ -4,10 +4,15 @@
  * a misekönyv-tipográfiával (lásd a terv "A tipográfia forrása" táblázatát).
  *
  * A short_title dönti el a belső elrendezést:
- * - olvasmány / szentlecke / evangélium / passió / szekvencia / evangélium
- *   előtti vers: cím + ref jobbra, teaser dőlten, törzs, záróformula
+ * - olvasmány / szentlecke / evangélium: cím + ref jobbra, teaser dőlten,
+ *   a törzs BEKEZDÉSEKRE bontva (térköz helyett első sor-behúzással
+ *   elkülönítve, az olvasmányos könyv tipográfiája szerint - lásd
+ *   szovegBekezdesei() és olvasmanyHtml()), záróformula
+ * - passió / szekvencia / evangélium előtti vers: mint fent, de a törzs
+ *   egyben marad (altalanosHtml) - ezekre nem kértek bekezdés-behúzást
  * - zsoltár: válasz + előénekes-sorok, a válasz minden vers után megismételve
- * - alleluja: törzs + tónus
+ * - alleluja / evangélium előtti vers: CSAK a teaser, normál stílusban
+ *   (a text a teaser+ref+tónus összefűzve, lásd allelujaHtml())
  * - kezdőének / könyörgés / felajánló könyörgés / áldozási ének / áldozás
  *   utáni könyörgés: cím + ref (ha van) jobbra, törzs
  * - prefáció: kinyitható (<details>) - a cím kibontása a text elejéről a
@@ -23,7 +28,7 @@
  * pontosabb okot ad a "szabadon választható" helyett.
  */
 import { alternativa, egyetemesKonyorgesTartalma, valtozatOka } from "../lib/parts";
-import { torzsHtml } from "../lib/szoveg";
+import { szovegBekezdesei, torzsHtml } from "../lib/szoveg";
 import type { Part, PartAdat } from "../data/tipusok";
 
 interface Props {
@@ -32,36 +37,112 @@ interface Props {
    *  ezt máshol (pl. egy <summary> fejlécben) már megjelenítette, lásd
    *  TetelElonezet.astro. */
   fejlecNelkul?: boolean;
+  /** Igaz, ha ez a napi címlap/címlap ELŐNÉZETI (kattintásra kinyíló)
+   *  kontextusában jelenik meg, NEM a teljes, nyomtatható Mise/
+   *  Olvasmányok lapon - ilyenkor olvasmány/szentlecke/evangélium
+   *  esetén a forrás-sor ("OLVASMÁNY Izajás próféta könyvéből") és a
+   *  záróformula kimarad (lásd a felhasználó visszajelzését: ott
+   *  felesleges, csak helyet foglal - a teljes lapon viszont kell). */
+  elonezetMod?: boolean;
 }
 
-const { part, fejlecNelkul = false } = Astro.props;
+const { part, fejlecNelkul = false, elonezetMod = false } = Astro.props;
 const valtozatok: PartAdat[] = alternativa(part) ? part : [part];
 const cim = valtozatok[0]?.short_title ?? "";
 const kozosRef =
   valtozatok.length === 1 ? valtozatok[0].ref ?? null : null;
 
-function zsoltarHtml(v: PartAdat): string {
-  const valasz = v.response ? `<p class="zsoltar-valasz"><strong>Válasz:</strong> ${v.response}</p>` : "";
+/**
+ * Zsoltár - lásd a felhasználó két külön visszajelzését:
+ *
+ * ELŐNÉZETBEN (napi lap/címlap, elonezetMod): egyszerű - a válasz
+ * bevezető ("Válasz:") NÉLKÜL, csak félkövéren, ahogy a vers utáni
+ * ismétlések is mindig kinéztek.
+ *
+ * TELJES lapon: a felhasználó által mutatott kép mintája - "Válasz:
+ * **válasz**" (a cím sima, a válasz félkövér), utána "Vagy: **Alleluja,
+ * alleluja.**" sor, ha van alleluja-alternatíva (alleluiaValasz), majd
+ * versenként "Előénekes:"/"Hívek:" (az első versnél, teljes szóval),
+ * utána "E:"/"H:" (rövidítve) - a cím mindig sima, a válasz/alleluja
+ * mindig félkövér, a vers szövege sima.
+ *
+ * EGYSZERŰSÍTÉS a képhez képest: a kép a válasz után "Dallam: 13. szám."
+ * külön feliratot mutat, az "Alleluja" sor után pedig "10. szám."-ot -
+ * ezek ennél a konkrét (Szent István-napi) tételnél a `responseRef`
+ * mezőben vannak összefűzve ("10. tónus, 13. szám"), DE a zsoltárok
+ * ~80%-ánál a `responseRef` valójában bibliai hivatkozás (pl. "Vö.
+ * 26a. vers"), nem dallamszám - ezt a mezőt tehát nem lehet általánosan
+ * "Dallam: X. szám"-ra szétszedni anélkül, hogy a gyakori esetben
+ * félrevezető ne legyen. Ehelyett a `responseRef`-et zárójelben, szó
+ * szerint jelenítjük meg a válasz mellett - ugyanazt az információt
+ * hordozza, csak nem két külön, mesterségesen címkézett sorban.
+ */
+function zsoltarHtml(v: PartAdat, elonezetMod: boolean): string {
+  const tonusSor = v.tone ? `<p class="tetel-tonus"><small>${v.tone}. tónus</small></p>` : "";
+
+  if (elonezetMod) {
+    const valasz = v.response ? `<p class="zsoltar-valasz"><strong>${v.response}</strong></p>` : "";
+    const versszakok = (v.verses ?? [])
+      .map(
+        (vers) =>
+          `<p class="zsoltar-vers">${torzsHtml(vers)}</p>` +
+          (v.response ? `<p class="zsoltar-valasz-ismetles"><strong>${v.response}</strong></p>` : ""),
+      )
+      .join("");
+    return valasz + versszakok + tonusSor;
+  }
+
+  const alleluja = Boolean(v.alleluiaValasz);
+  const alleluiaSzam = v.tone?.match(/\d+/)?.[0] ?? null;
+
+  const valaszSor = v.response
+    ? `<p class="zsoltar-valasz">Válasz: <strong>${v.response}</strong>${
+        v.responseRef ? ` <small>(${v.responseRef})</small>` : ""
+      }</p>`
+    : "";
+  const vagySor = alleluja
+    ? `<p class="zsoltar-vagy-alleluja">Vagy: <strong>Alleluja, alleluja.</strong>${
+        alleluiaSzam ? ` ${alleluiaSzam}. szám.` : ""
+      }</p>`
+    : "";
+  // Versszakonként egy <div>-be csomagolva (nem csak egymás utáni <p>-k),
+  // hogy a csoportok közti térköz megbízhatóan a div margójából jöjjön,
+  // ne a belső sorok egymással összeolvadó (CSS-ben összevonódó) margóiból.
   const versszakok = (v.verses ?? [])
-    .map(
-      (vers) =>
-        `<p class="zsoltar-vers">${torzsHtml(vers)}</p>` +
-        (v.response ? `<p class="zsoltar-valasz-ismetles"><strong>${v.response}</strong></p>` : ""),
-    )
+    .map((vers, i) => {
+      const elolCimke = i === 0 ? "Előénekes" : "E";
+      const hivekCimke = i === 0 ? "Hívek" : "H";
+      const versSor = `<p class="zsoltar-vers">${elolCimke}: ${torzsHtml(vers)}</p>`;
+      const valaszIsmetles = v.response
+        ? `<p class="zsoltar-valasz-ismetles">${hivekCimke}: <strong>${v.response}</strong></p>`
+        : "";
+      const vagyIsmetles = alleluja
+        ? `<p class="zsoltar-vagy-alleluja">Vagy: <strong>Alleluja, alleluja.</strong></p>`
+        : "";
+      return `<div class="zsoltar-versszak">${versSor}${valaszIsmetles}${vagyIsmetles}</div>`;
+    })
     .join("");
-  const tonus = v.tone ? `<p class="tetel-tonus"><small>${v.tone}. tónus</small></p>` : "";
-  return valasz + versszakok + tonus;
+  // A tónus-sort csak akkor mutatjuk külön, ha nincs alleluja-alternatíva
+  // (különben a száma már ott van a "Vagy: Alleluja... N. szám." sorban,
+  // kétszer kiírva felesleges volna).
+  const valaszBlokk = `<div class="zsoltar-versszak">${valaszSor}${vagySor}</div>`;
+  return valaszBlokk + versszakok + (alleluja ? "" : tonusSor);
 }
 
 function egyetemesHtml(v: PartAdat): string {
   const cimke = v.title ? `<p class="egyetemes-cimke"><strong>${torzsHtml(v.title)}</strong></p>` : "";
   const t = egyetemesKonyorgesTartalma(v);
   if (t.szerkezetes) {
-    const intro = t.intro ? `<p>${torzsHtml(t.intro)}</p>` : "";
+    // "Pap:" az intro/outro elején, "Lektor: 1." a kérések elején, majd
+    // csak a sorszám ("2.", "3.", ...) - lásd a felhasználó visszajelzését
+    // (ugyanez a minta, mint a régi, lapított text-generálásnál volt).
+    const intro = t.intro ? `<p>Pap: ${torzsHtml(t.intro)}</p>` : "";
     const kerelmek = t.prayers?.length
-      ? `<ol class="egyetemes-kerelmek">${t.prayers.map((p) => `<li>${torzsHtml(p)}</li>`).join("")}</ol>`
+      ? t.prayers
+          .map((p, i) => `<p class="egyetemes-kerelem">${i === 0 ? "Lektor: " : ""}${i + 1}. ${torzsHtml(p)}</p>`)
+          .join("")
       : "";
-    const outro = t.outro ? `<p>${torzsHtml(t.outro)}</p>` : "";
+    const outro = t.outro ? `<p>Pap: ${torzsHtml(t.outro)}</p>` : "";
     return cimke + intro + kerelmek + outro;
   }
   return cimke + (t.text ? `<div class="tetel-szoveg">${torzsHtml(t.text)}</div>` : "");
@@ -75,9 +156,56 @@ function altalanosHtml(v: PartAdat): string {
   return teaser + szoveg + zarad + tonus;
 }
 
-function valtozatHtml(reszCim: string, v: PartAdat): string {
-  if (reszCim === "zsoltár") return zsoltarHtml(v);
+/**
+ * Alleluja / evangélium előtti vers - mindkét nézeten (előnézet és
+ * teljes) CSAK a teaser jelenik meg, normál (nem dőlt) szövegstílusban.
+ * A `text` mező ennél a két típusnál a teaser + ref + tónus összefűzve
+ * (lásd lib.part_processor.restore_alleluja_tone_ref a Python oldalon) -
+ * a ref már a fejlécben (.tetel-hely), így a text/tone külön megjelenítése
+ * csak megismételné ugyanazt.
+ */
+const ALLELUJA_JELLEGU = new Set(["alleluja", "evangélium előtti vers"]);
+
+function allelujaHtml(v: PartAdat): string {
+  return v.teaser ? `<div class="tetel-szoveg">${torzsHtml(v.teaser)}</div>` : "";
+}
+
+/** Az olvasmány/szentlecke/evangélium jellegű, hosszabb szövegek - lásd
+ *  szovegBekezdesei(): térköz helyett első sor-behúzással elkülönített
+ *  bekezdések, az olvasmányos könyv tipográfiájának megfelelően. */
+const OLVASMANY_JELLEGU = new Set(["olvasmány", "szentlecke", "evangélium"]);
+
+function olvasmanyHtml(v: PartAdat, elonezetMod: boolean): string {
+  // A forrás-sor ("OLVASMÁNY Izajás próféta könyvéből") és a záróformula
+  // csak a teljes (nyomtatható) lapon kell - az előnézetben a short_title
+  // (tetel-cim) + ref már elég kontextust ad, a záradék meg csak helyet
+  // foglalna. A forrás-sor NEM dőlt (sima szöveg), a teaser viszont a
+  // teljes lapon zárójelbe kerül - gyakran felolvassák tévedésből, a
+  // zárójel jelzi, hogy ez nem a felolvasandó szöveg része.
+  const forras = !elonezetMod && v.title ? `<p class="tetel-forras">${torzsHtml(v.title)}</p>` : "";
+  const teaser = v.teaser
+    ? elonezetMod
+      ? `<p class="tetel-teaser"><em>${torzsHtml(v.teaser)}</em></p>`
+      : `<p class="tetel-teaser">(<em>${torzsHtml(v.teaser)}</em>)</p>`
+    : "";
+  const bekezdesek = szovegBekezdesei(v.text);
+  const szoveg = bekezdesek.length
+    ? `<div class="tetel-szoveg">${bekezdesek
+        .map(
+          (bekezdes, i) =>
+            `<p class="tetel-bekezdes${i > 0 ? " tetel-bekezdes-behuzott" : ""}">${bekezdes}</p>`,
+        )
+        .join("")}</div>`
+    : "";
+  const zarad = !elonezetMod && v.ending ? `<p class="tetel-zaradek">${v.ending}</p>` : "";
+  return forras + teaser + szoveg + zarad;
+}
+
+function valtozatHtml(reszCim: string, v: PartAdat, elonezetMod: boolean): string {
+  if (reszCim === "zsoltár") return zsoltarHtml(v, elonezetMod);
   if (reszCim === "egyetemes könyörgések") return egyetemesHtml(v);
+  if (ALLELUJA_JELLEGU.has(reszCim)) return allelujaHtml(v);
+  if (OLVASMANY_JELLEGU.has(reszCim)) return olvasmanyHtml(v, elonezetMod);
   return altalanosHtml(v);
 }
 ---
@@ -105,7 +233,7 @@ function valtozatHtml(reszCim: string, v: PartAdat): string {
             {valtozat.ref && <>: {valtozat.ref}</>}
           </p>
         )}
-        <div class="tetel-torzs" set:html={valtozatHtml(cim, valtozat)} />
+        <div class="tetel-torzs" set:html={valtozatHtml(cim, valtozat, elonezetMod)} />
         {valtozat.propria && (
           <p class="propria-cimke"><small>({valtozat.propria})</small></p>
         )}
