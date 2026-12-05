@@ -74,18 +74,19 @@ arról, miért ezt kézzel, lokálisan kell futtatni.
 
 ### 4. Frontend tesztelése lokálisan (opcionális)
 
-A `generate.py` az évi összesítőket és az `igenaptar.json`-t a
-`static/` mappába írja, a napi fájlokat (`YYYY-MM-DD.json`) viszont a
-`napi_batyuk/` mappába - a `nap.html` konkrét napi nézete
-(`?date=...`) ezeket tölti be. Mivel élesben a deploy a kettőt egy
-mappába másolja (lásd [DEVELOPMENT.md](DEVELOPMENT.md)), lokálisan is
-erre van szükség - erre való a `dev_server.py`, ami a `static/`-ot
-szolgálja ki, és ha egy fájl ott nincs, megnézi a `napi_batyuk/`-ot is:
+A frontend a `web/` alatti Astro-projekt (folyamatban lévő átállás, lásd a
+`plans/` könyvtárat). A `generate.py` az évi összesítőket és az
+`igenaptar.json`-t a `static/` mappába írja, a napi fájlokat
+(`YYYY-MM-DD.json`) viszont a `napi_batyuk/` mappába - az Astro `npm run
+dev` előtt lefutó script ezeket másolja a `web/public/` alá, úgy, ahogy
+élesben is egy mappába kerülnek:
 
 ```bash
-python dev_server.py
+cd web
+npm install   # csak első alkalommal
+npm run dev
 ```
-majd: http://localhost:8000/naptar.html
+majd: http://localhost:4321/napi-lelki-batyu/
 
 ### Részletesebben
 

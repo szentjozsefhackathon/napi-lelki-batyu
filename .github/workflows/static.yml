@@ -1,10 +1,18 @@
-# Simple workflow for deploying static content to GitHub Pages
+# Workflow for building (Astro) and deploying the frontend to GitHub Pages
 name: Deploy static content to Pages
 
 on:
   # Runs on pushes targeting the default branch
   push:
     branches: ["main"]
+
+  # Csúszó generálási ablak (lásd plans/2026-12-05-statikus-oldalak-ujratervezese.md):
+  # az Astro-oldal csak -30 nap..+9 hónapra generál lapokat, tehát újra kell
+  # építeni, ha hosszabb ideig nincs push. Heti egyszer, hétfő kora reggel.
+  # (A GitHub 60 nap inaktivitás után felfüggeszti az ütemezett workflow-kat -
+  # ha a repóban sokáig nincs push, ezt kézzel kell majd újraindítani.)
+  schedule:
+    - cron: "17 3 * * 1"
 
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
@@ -35,20 +43,33 @@ jobs:
         uses: actions/setup-python@v6
         with:
              python-version: '3.10'
-      - name: Install dependencies
+      - name: Install Python dependencies
         run: pip install jsonschema
       - name: Validate igenaptar.json and generated files
         run: python validate_igenaptar.py
         continue-on-error: false
-      - name: Merge napi_batyuk/ into static/ for deploy
-        run: cp napi_batyuk/*.json static/
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: web/package-lock.json
+      - name: Install frontend dependencies
+        working-directory: web
+        run: npm ci
+      - name: Build frontend (Astro)
+        working-directory: web
+        run: npm run build
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v4
         with:
-          # Upload entire directory
-          path: 'static/'
+          # Az Astro build kimenete - a prebuild lépés (web/scripts/copy-data.mjs)
+          # ide másolja a static/*.json és napi_batyuk/*.json API-fájlokat is,
+          # tehát a meglévő címek (2026.json, igenaptar.json, stb.) változatlanul
+          # elérhetők maradnak.
+          path: 'web/dist/'
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5

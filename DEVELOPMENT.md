@@ -90,9 +90,10 @@ napi-lelki-batyu/
 5. FRONTEND ÁLTAL HASZNÁLT FÁJLOK
    ├─ static/igenaptar.json (30 nap múlt + 365 nap jövő)
    └─ napi_batyuk/YYYY-MM-DD.json (konkrét nap - élesben a deploy
-      bemásolja a static/ mellé; lokálisan a dev_server.py szolgálja ki
-      fallbackként, lásd a README.md "Frontend tesztelése lokálisan"
-      szakaszát)
+      bemásolja a static/ mellé; a web/ Astro-projekt prebuild lépése
+      (web/scripts/copy-data.mjs) lokálisan ugyanígy a web/public/ alá
+      másolja mindkettőt, lásd a README.md "Frontend tesztelése
+      lokálisan" szakaszát)
 ```
 
 A `static/` és a `napi_batyuk/` kimenet a repóba commitolt

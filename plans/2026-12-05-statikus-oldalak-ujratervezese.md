@@ -152,25 +152,28 @@ advent II december 17-én), és az kettévágna egy hetet.
 
 ### 1. fázis — váz és futószalag
 
-- [ ] Új ág létrehozása a munkának
-      → kész, ha: a `git branch --show-current` nem `main`-t ad
-- [ ] `web/` Astro-projekt felállítása (`npm create astro`), `astro.config.mjs`
+- [x] Új ág létrehozása a munkának (`statikus-oldalak-ujratervezese`)
+      → kész, ellenőrizve: `git branch --show-current` nem `main`-t ad
+- [x] `web/` Astro-projekt felállítása (`npm create astro`), `astro.config.mjs`
       `site` + `base: '/napi-lelki-batyu'` beállítással
-      → kész, ha: `npm run build` hibátlanul lefut és ad egy `dist/index.html`-t
-- [ ] Prebuild lépés, ami a `static/*.json`-t és a `napi_batyuk/*.json`-t a
-      `web/public/` alá másolja; a `web/public/` gitignore-olt
-      → kész, ha: `dist/2026.json`, `dist/2026-12-06.json` és
-      `dist/igenaptar.json` létezik a build után
-- [ ] `static.yml` átírása: Python-validálás marad, utána `npm ci` + `npm run
-      build`, és a feltöltött könyvtár a `web/dist/`
-      → kész, ha: a workflow lefut egy próba-pusholással, és a Pages a régi
-      `*.json` címeken is kiszolgál
-- [ ] Heti `schedule` hozzáadása a deploy-workflowhoz (csúszó ablak)
-      → kész, ha: a workflow `on:` blokkjában ott a `schedule`, és egy kézi
-      `workflow_dispatch` futás is zöld
-- [ ] A `dev_server.py` törlése, miután az `npm run dev` kiváltotta
-      → kész, ha: `npm run dev` alatt a `/2026-12-06/` lap és a
-      `/2026-12-06.json` is elérhető
+      → kész, ellenőrizve: `npm run build` hibátlanul lefut, `dist/index.html`
+      létrejön
+- [x] Prebuild lépés (`web/scripts/copy-data.mjs`, `predev`/`prebuild` npm-hook),
+      ami a `static/*.json`-t és a `napi_batyuk/*.json`-t a `web/public/` alá
+      másolja; a másolt JSON-ok gitignore-olva (`web/.gitignore`: `public/*.json`),
+      a template által adott `favicon.*` viszont marad commitolva
+      → kész, ellenőrizve: build után `dist/2026.json`, `dist/2026-12-06.json`
+      és `dist/igenaptar.json` mind léteznek (1105 JSON-fájl összesen)
+- [~] `static.yml` átírása: Python-validálás marad, utána Node-build
+      (`npm ci` + `npm run build` a `web/`-ben), a feltöltött könyvtár
+      `web/dist/`, és heti `schedule` (hétfő 03:17 UTC) a csúszó ablak miatt
+      → a YAML szintaxisa ellenőrizve (`js-yaml` paraszolássál OK), de a
+      **tényleges GitHub Actions-futás nincs ellenőrizve** - ehhez push kell,
+      amit egyelőre nem kaptam jóváhagyásra. Ellenőrizendő a `main`-be
+      olvasztás előtt (7. fázis), vagy ha korábban push-engedélyt kapok.
+- [x] A `dev_server.py` törlése, miután az `npm run dev` kiváltotta
+      → kész, ellenőrizve: `npm run dev` (háttérben) alatt a `/napi-lelki-batyu/`
+      és a `/napi-lelki-batyu/2026-12-06.json` is 200-at ad
 
 ### 2. fázis — könyv-tipográfia alapréteg
 
