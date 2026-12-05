@@ -13,7 +13,7 @@ bejegyzések. A 605-ös sor "nev"-je hibásan "Január 11."-et ír (duplikálva
 a 604-et) - ez valójában január 12., a sorrend (Hetfo..Szombat =
 jan.7..jan.12) alapján.
 
-A "Hívek könyörgése" blokk (title/intro/prayers/outro struktúra) a CSV
+A "egyetemes könyörgések" blokk (title/intro/prayers/outro struktúra) a CSV
 "egyetemeskonyorgesek" mezőjéből van kiparzolva (fordítva, mint a
 lib/part_processor.flatten_prayer_of_the_faithful - az visszafelé rakja
 össze a nyers szöveget).
@@ -161,7 +161,7 @@ def parse_prayer_of_the_faithful(raw: str) -> Dict[str, Any]:
     outro = ' '.join(outro_lines) if outro_lines else None
 
     return {
-        "short_title": "Hívek könyörgése",
+        "short_title": "egyetemes könyörgések",
         "title": None,
         "intro": intro,
         "prayers": prayers,

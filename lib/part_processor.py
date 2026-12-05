@@ -370,7 +370,7 @@ _TRAILING_AMEN_PATTERN = re.compile(r'\s*Hívek:\s*Ámen\.?\s*$')
 
 
 def _format_prayer_of_the_faithful_block(block: Dict[str, Any]) -> str:
-    """Egy "Hívek könyörgése" blokk (title/intro/prayers/outro) visszaalakítása
+    """Egy "egyetemes könyörgések" blokk (title/intro/prayers/outro) visszaalakítása
     a korábbi nyers szöveges formára ("Pap:", "Lektor:", számozott kérések).
 
     A blokk saját title-jét nem írja a text elejére - azt a hívó külön
@@ -404,10 +404,10 @@ def _format_prayer_of_the_faithful_block(block: Dict[str, Any]) -> str:
 
 def flatten_prayer_of_the_faithful(parts: List[Any]) -> List[Any]:
     """
-    "Hívek könyörgése" part-ok visszaalakítása egyszerű
+    "egyetemes könyörgések" part-ok visszaalakítása egyszerű
     short_title/title/text szerkezetre.
 
-    A readings/*.json-ban a "Hívek könyörgése" title/intro/prayers/outro
+    A readings/*.json-ban az "egyetemes könyörgések" title/intro/prayers/outro
     mezőkre bontva (több alternatíva esetén listaként) szerepel - a
     frontend viszont még a korábbi, nyers szöveges megjelenítést várja,
     ezért a generálás kimenetében visszaalakítjuk egyetlen "text" mezővé
@@ -418,7 +418,7 @@ def flatten_prayer_of_the_faithful(parts: List[Any]) -> List[Any]:
         parts (List[Any]): Parts tömb feldolgozásra
 
     Returns:
-        List[Any]: A parts tömb, "Hívek könyörgése" part-okkal flattelve
+        List[Any]: A parts tömb, "egyetemes könyörgések" part-okkal flattelve
     """
     result = []
     for part in parts:
@@ -427,7 +427,7 @@ def flatten_prayer_of_the_faithful(parts: List[Any]) -> List[Any]:
             # szépen formázott short_title/title/text part.
             result.append([
                 {
-                    "short_title": "Hívek könyörgése",
+                    "short_title": "egyetemes könyörgések",
                     "title": block.get('title'),
                     "text": _format_prayer_of_the_faithful_block(block),
                 }
@@ -436,9 +436,9 @@ def flatten_prayer_of_the_faithful(parts: List[Any]) -> List[Any]:
         elif isinstance(part, list):
             result.append(flatten_prayer_of_the_faithful(part))
         elif isinstance(part, dict):
-            if part.get('short_title') == 'Hívek könyörgése' and 'prayers' in part:
+            if part.get('short_title') == 'egyetemes könyörgések' and 'prayers' in part:
                 result.append({
-                    "short_title": "Hívek könyörgése",
+                    "short_title": "egyetemes könyörgések",
                     "title": part.get('title'),
                     "text": _format_prayer_of_the_faithful_block(part),
                 })
