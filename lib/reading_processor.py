@@ -105,7 +105,10 @@ def createReadingIds(celebration: Dict[str, Any], day: Dict[str, Any]) -> bool:
     
     if readings_breviar_id == 'SvR':
         readings_code = "KAR01"  # Szentcsalád vasárnapja
-    
+
+    if readings_breviar_id == '2NP':
+        readings_code = "KAR02"  # Karácsony utáni 2. vasárnap
+
     # Speciális nevek kezelése
     special_names = {
         "Szűz Mária az Egyház Anyja": "PUNK01",
@@ -275,7 +278,7 @@ def findReadings(
                 ["Kármelhegyi Boldogasszony", "Kármelhegyi Boldogasszony"],
                 ["Krisztus Király", "Évközi 34. vasárnap – Krisztus, a Mindenség Királya"],
                 ["karácsony nyolcada 1. hét", "Karácsonyi idő - december"],
-                ["karácsonyi idő 1. hét", "Karácsonyi idő - január"],
+                [r"karácsonyi idő \d\. hét", "Karácsonyi idő - január"],
                 [r"^(évközi idő ([0-9]{1,2})\. hét, vasárnap)", r"^(Évközi ([0-9]{1,2})\. vasárnap)"],
                 ["Vasárnap Húsvét nyolcadában", "Húsvét 2. vasárnapja"],
                 ["Virágvasárnap", "Virágvasárnap"],
