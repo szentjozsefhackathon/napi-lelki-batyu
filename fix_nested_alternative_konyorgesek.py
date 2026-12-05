@@ -34,8 +34,8 @@ Használat:
 import json
 from typing import Any, Dict, List
 
-PRE_TITLES = ['Kezdőének', 'Könyörgés']
-POST_TITLES = ['Felajánló könyörgés', 'Prefáció', 'Áldozási ének', 'Áldozás utáni könyörgés']
+PRE_TITLES = ['kezdőének', 'könyörgés']
+POST_TITLES = ['felajánló könyörgés', 'prefáció', 'áldozási ének', 'áldozás utáni könyörgés']
 MOVABLE_TITLES = set(PRE_TITLES + POST_TITLES)
 
 AFFECTED = {

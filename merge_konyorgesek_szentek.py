@@ -34,14 +34,14 @@ CSV_PATH = "sources/konyorgesekszentek.csv"
 JSON_PATH = "readings/szentek.json"
 
 PRE_FIELDS = [
-    ('kezdoenek', 'Kezdőének'),
-    ('konyorges', 'Könyörgés'),
+    ('kezdoenek', 'kezdőének'),
+    ('konyorges', 'könyörgés'),
 ]
 POST_FIELDS = [
-    ('felajanlo', 'Felajánló könyörgés'),
-    ('prefacio', 'Prefáció'),
-    ('aldozasi', 'Áldozási ének'),
-    ('aldozasutani', 'Áldozás utáni könyörgés'),
+    ('felajanlo', 'felajánló könyörgés'),
+    ('prefacio', 'prefáció'),
+    ('aldozasi', 'áldozási ének'),
+    ('aldozasutani', 'áldozás utáni könyörgés'),
 ]
 
 # Ugyanaz a mintázat, mint a merge_szentek.py-ban: MM-DD, opcionális
@@ -129,10 +129,10 @@ def _short_title_of(part: Any) -> Optional[str]:
 def compute_post_insert_index(parts: List[Any]) -> int:
     """Hova kerüljenek a Felajánló könyörgés/Prefáció/Áldozási ének/Áldozás
     utáni könyörgés részek: a "Hívek könyörgése" (vagy ha az nincs, az
-    "evangélium") UTÁN, de az "Életrajz" ELŐTT."""
+    "evangélium") UTÁN, de az "életrajz" ELŐTT."""
     idx_biography = len(parts)
     for i, part in enumerate(parts):
-        if _short_title_of(part) == 'Életrajz':
+        if _short_title_of(part) == 'életrajz':
             idx_biography = i
             break
 

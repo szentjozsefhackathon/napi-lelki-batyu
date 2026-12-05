@@ -373,9 +373,9 @@ def process_psalm_texts(parts: List[Any]) -> List[Any]:
 
 def remove_biography(parts: List[Any]) -> List[Any]:
     """
-    "Életrajz" part-ok kiszűrése a kimenetből.
+    "életrajz" part-ok kiszűrése a kimenetből.
 
-    A readings/*.json-ban a szentek életrajza "Életrajz" short_title-lel
+    A readings/*.json-ban a szentek életrajza "életrajz" short_title-lel
     szerepel a parts között, de a frontend ezt még nem tudja megjeleníteni -
     ezért a generálás kimenetéből (még) kimarad. Rekurzívan kezeli a
     beágyazott parts/lista struktúrákat is.
@@ -384,14 +384,14 @@ def remove_biography(parts: List[Any]) -> List[Any]:
         parts (List[Any]): Parts tömb feldolgozásra
 
     Returns:
-        List[Any]: Az "Életrajz" part-ok nélküli parts tömb
+        List[Any]: Az "életrajz" part-ok nélküli parts tömb
     """
     result = []
     for part in parts:
         if isinstance(part, list):
             result.append(remove_biography(part))
         elif isinstance(part, dict):
-            if part.get('short_title') == 'Életrajz':
+            if part.get('short_title') == 'életrajz':
                 continue
             if 'parts' in part and isinstance(part['parts'], list):
                 part['parts'] = remove_biography(part['parts'])

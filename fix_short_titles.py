@@ -5,7 +5,7 @@ prayer_of_the_faithful/biography part-okon (lásd parse_prayers.py,
 apply_prayers.py):
 
 1. "prayer_of_the_faithful" short_title -> "Hívek könyörgése"
-   "biography" short_title -> "Életrajz"
+   "biography" short_title -> "életrajz"
 2. a több-alternatívás esetben (ahol a part helyén egy nyers lista áll,
    short_title nélkül) minden listaelem is kapjon short_title: "Hívek
    könyörgése" mezőt.
@@ -27,7 +27,7 @@ FILES = [
 
 RENAME = {
     "prayer_of_the_faithful": "Hívek könyörgése",
-    "biography": "Életrajz",
+    "biography": "életrajz",
 }
 
 

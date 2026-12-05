@@ -106,7 +106,7 @@ def compute_insert_index(parts: List[Any]) -> int:
         return None
 
     for i, part in enumerate(parts):
-        if short_title_of(part) == 'Felajánló könyörgés':
+        if short_title_of(part) == 'felajánló könyörgés':
             return i
 
     insert_at = None
