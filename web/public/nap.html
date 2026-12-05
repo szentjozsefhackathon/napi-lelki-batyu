@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Átirányítás</title>
+  <!--
+    Régi cím (nap.html?date=...) megőrzése - lásd a terv 5. fázisát.
+    Relatív útvonallal továbbít az új /nap belépőlapra, a query-t
+    megtartva, mert ez a fájl ugyanabból a könyvtárból szolgál ki, mint az
+    új útvonalak.
+  -->
+  <script>
+    location.replace("nap" + location.search);
+  </script>
+</head>
+<body>
+  <p>Átirányítás folyamatban...</p>
+</body>
+</html>

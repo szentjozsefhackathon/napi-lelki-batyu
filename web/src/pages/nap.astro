@@ -1,0 +1,27 @@
+---
+/**
+ * /nap?date=... - könyvjelzős belépőlap a napi címlapra (lásd a terv
+ * URL-sémáját). Kliensoldali átirányítás, mert a static build-időben nem
+ * ismeri a lekérés query-paraméterét.
+ */
+import Konyv from "../layouts/Konyv.astro";
+---
+
+<Konyv cim="Átirányítás">
+  <p class="hianyjelzes" style="text-align:center; margin-top: var(--ter-xl);">
+    Átirányítás a napi oldalra...
+  </p>
+  <noscript>
+    <p style="text-align:center;">
+      JavaScript nélkül nem tudjuk feloldani a dátumot - <a href={import.meta.env.BASE_URL}>vissza a címlapra</a>.
+    </p>
+  </noscript>
+</Konyv>
+
+<script>
+  import { datumFeloldasa } from "../lib-client/datumParam";
+  const parancs = new URLSearchParams(location.search).get("date");
+  const datum = datumFeloldasa(parancs);
+  const base = import.meta.env.BASE_URL;
+  location.replace(`${base}${datum}/`);
+</script>

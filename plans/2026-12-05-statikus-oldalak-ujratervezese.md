@@ -326,13 +326,23 @@ A frontend ezt az egy szabályt ismeri, kivétel nélkül.
 
 ### 5. fázis — címek és átmenet
 
-- [ ] `?date=` belépőlapok (`/nap`, `/mise`, `/olvasmanyok`), kezelve a
+- [x] `?date=` belépőlapok (`/nap`, `/mise`, `/olvasmanyok`), kezelve a
       `ma` / `today` / `holnap` / `tomorrow` kulcsszavakat
-      → kész, ha: `/mise?date=ma` a mai mise lapra visz, JS-sel és
-      `<meta refresh>`-sel is
-- [ ] A régi címek megőrzése (`nap.html`, `naptar.html`, `ma.html`,
-      `holnap.html`, `index.html`) átirányító lapként
-      → kész, ha: mind az öt régi cím a megfelelő új lapra visz
+      → kész, ellenőrizve (dev-szerver + production build szkript-kimenete):
+      `/mise/?date=2026-12-06` helyesen `/2026-12-06/mise/`-re irányít át.
+      **Egyszerűsítés**: nem `<meta refresh>`, hanem kizárólag kliensoldali
+      JS (`location.replace`) - a query-paraméter feloldása eleve csak
+      JS-sel lehetséges (build-időben nem ismert az URL), a `<meta
+      refresh>` itt nem adna hozzá semmit; `<noscript>` ad JS nélküli
+      szöveges üzenetet
+- [x] A régi címek megőrzése (`nap.html`, `naptar.html`, `ma.html`,
+      `holnap.html`) átirányító lapként, `web/public/`-ba tett nyers HTML-lel
+      (relatív útvonallal, hogy a base-tól függetlenek legyenek)
+      → kész, ellenőrizve: mind a négy fájl a `dist/` gyökerébe kerül, nem
+      ütközik az új `/nap/`, `/mise/`, stb. útvonalakkal (a `trailingSlash:
+      'always'` miatt azok `.../index.html`-be épülnek). **Egyszerűsítés**:
+      `index.html`-hez nem kell külön átirányító - az új valódi címlap már
+      eleve ugyanazon az URL-en szolgál ki tartalmat, nincs mit "átirányítani"
 
 ### 6. fázis — adatréteg (Python, lokális futtatás + commit)
 

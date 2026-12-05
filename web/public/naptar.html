@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Átirányítás</title>
+  <!--
+    Régi cím (naptar.html, mindig a folyó évet mutatta, #ISO-DATUM
+    horgonnyal a sorra ugráshoz) megőrzése - lásd a terv 5. fázisát. Az új
+    naptár évenkénti (naptar/{ev}/), a sor azonosítója "nap-{ISO}".
+  -->
+  <script>
+    var ev = new Date().getFullYear();
+    var hash = location.hash.replace("#", "");
+    var isoMinta = /^\d{4}-\d{2}-\d{2}$/;
+    var cel = "naptar/" + ev + "/";
+    if (isoMinta.test(hash)) {
+      cel += "#nap-" + hash;
+    } else if (hash) {
+      cel += "#" + hash;
+    }
+    location.replace(cel);
+  </script>
+</head>
+<body>
+  <p>Átirányítás folyamatban...</p>
+</body>
+</html>
