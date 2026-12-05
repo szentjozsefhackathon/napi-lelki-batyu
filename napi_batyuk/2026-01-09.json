@@ -22,12 +22,49 @@
             "readingsBreviarId": "9.1.",
             "volumeOfBreviary": "I",
             "celebrationType": "köznap",
-            "title": "karácsonyi idő 2. hét, péntek",
+            "title": "karácsonyi idő 2. hét, péntek (köznap)",
             "colorId": "2",
             "colorText": "fehér",
             "comunia": null,
             "celebrationKey": 0,
+            "ferialReadingsId": "01-09",
             "readingsId": "01-09",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Jn 4,11-18",
+                    "teaser": "Ha szeretjük egymást, Isten bennünk él.",
+                    "title": "SZENTLECKE Szent János apostol első leveléből",
+                    "text": "Szeretteim!<br>\nHa az Isten úgy szeretett minket, (hogy egyszülött Fiát adta értünk), nekünk is szeretnünk kell egymást. Istent soha senki nem látta. Ha szeretjük egymást, bennünk marad az Isten és a szeretete tökéletes lesz bennünk.<br>\nAbból tudjuk, hogy benne élünk, ő pedig bennünk, hogy a Lelkéből adott nekünk. Mi láttuk és tanúságot teszünk róla, hogy az Atya elküldte a Fiút, a világ Üdvözítőjét. Aki vallja, hogy Jézus az Isten Fia, abban az Isten benne marad, és ő is az Istenben.<br>\nMegismertük a szeretetet, amelyet Isten helyezett belénk, és hittünk benne: Az Isten szeretet, és aki megmarad a szeretetben, az az Istenben marad, s az Isten őbenne.<br>\nIsten szeretete akkor lesz tökéletes bennünk, amikor már bizalommal gondolunk az ítélet napjára, mert amilyen ő, olyanok vagyunk mi is e világon. A szeretetben nincs félelem. A tökéletes szeretet kizárja a félelmet, mert a félelem gyötrelemmel jár. Aki fél, az még nem tökéletes a szeretetben.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 71,2.10-11.12-13",
+                    "teaser": "Válasz: <b>Hódoljon előtted, Istenünk, * a föld minden nemzete!</b> (Vö. 11. vers. - 5. tónus)<br>",
+                    "text": "Válasz: <b>Hódoljon előtted, Istenünk, * a föld minden nemzete!</b> (Vö. 11. vers. - 5. tónus)<br>\nElőénekes: Istenem, ítéletedet add át a királynak: * és igazságodat a király fiának, <br>\nhogy igazságosan ítélkezzék népeden, * és méltányosan minden szegényen.<br>\nHívek: Hódoljon előtted, Istenünk, * a föld minden nemzete!<br>\nE: Tarzis és a szigetek királyai ajándékokat hoznak, * Arábia és Sába királyai adományokkal közelednek.<br>\nMinden király leborul előtte, * és minden nép neki szolgál.<br>\nH: Hódoljon előtted, Istenünk, * a föld minden nemzete!<br>\nE: Megszabadítja a szegényt, amikor kiált hozzá, * a nyomorultat, akin nem segít senki.<br>\nKíméli a kicsinyt és gyengét, * a szegényeket megsegíti.<br>\nH: Hódoljon előtted, Istenünk, * a föld minden nemzete!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Vö. 1Tim 3,16",
+                    "text": "Dicsőség neked, Krisztus, akit hirdettek a pogány népeknek! * Dicsőség neked, Krisztus, akiben hittek világszerte! Vö. 1Tim 3,16 – 7 b. tónus.",
+                    "tone": "7 b",
+                    "teaser": "Dicsőség neked, Krisztus, akit hirdettek a pogány népeknek! * Dicsőség neked, Krisztus, akiben hittek világszerte!"
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 6,45-52",
+                    "teaser": "Jézus a vízen jár.",
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Miután Jézus jóllakatott ötezer embert, nyomban felszólította tanítványait, hogy szálljanak a bárkába, és keljenek át a túlsó partra, Betszaidába, amíg ő hazaküldi a tömeget.<br>\nMiután elbúcsúzott tőlük, fölment egy hegyre, hogy imádkozzék. Közben beesteledett, A bárka mélyen benn járt a tavon, ő pedig egyedül maradt a parton. Amikor látta, mennyire küszködnek az evezéssel – ellenszelük volt ugyanis –, az éjszaka negyedik őrváltása idején, a vízen járva feléjük indult. El akarta kerülni őket. Amikor meglátták, hogy a vízen jár, azt hitték, kísértet; elkezdtek kiabálni, mert mindnyájan látták őt, és megrémültek.<br>\nŐ azonban mindjárt odafordult hozzájuk, és így szólt: „Bátorság! Én vagyok, ne féljetek.”\nAztán beszállt hozzájuk a bárkába, mire a szél elállt. Azok egészen magukon kívül voltak a csodálkozástól, mert nem okultak a kenyérszaporításból, és szívük még érzéketlen volt.",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "Hívek könyörgése",
+                    "title": null,
+                    "text": "Pap: Testvéreim! Kérjük a mennyei Atyát, hogy nagyra értékeljük és gondosan őrizzük lelkünkben az isteni élet ajándékát!<br>\n<br>\nLektor: 1. Hogy a mindennapi életünk állandóan tanúsítsa keresztény voltunkat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Hogy a rendszeres imaélet, szentmisére járás és a szentségek buzgó vétele által erősítsük hitünket.<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Hogy gyermeki bizalommal fogadjuk el mindig és mindenben a mennyei Atya akaratát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Hogy egyházközségünk tagjai igaz testvéri szeretettel viseltessenek egymás iránt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Hogy nagy testvéreinkben, a szentekben vonzó példaképekre és hathatós közbenjárókra leljünk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Jézus Krisztus! Te emberré lettél, hogy mi Isten gyermekei és a mennyország örökösei lehessünk. Add, hogy kegyelmedet felhasználva, buzgó keresztény életet éljünk, életünk végén pedig eljussunk az Isten gyermekei számára készített boldog örök életre. Aki élsz és uralkodol mindörökkön-örökké.<br>\nHívek: Ámen."
+                }
+            ],
             "dayOfPenance": 1,
             "gloria": "",
             "credo": ""

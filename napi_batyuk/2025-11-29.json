@@ -22,12 +22,44 @@
             "readingsBreviarId": "34C6",
             "volumeOfBreviary": "IV",
             "celebrationType": "köznap",
-            "title": "évközi idő 34. hét, szombat",
+            "title": "évközi idő 34. hét, szombat (köznap)",
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
             "celebrationKey": 0,
+            "ferialReadingsId": "EVK346Szombat",
             "readingsId": "EVK346Szombat",
+            "parts": [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Dán 7,15-27",
+                    "teaser": "Dániel megkapja a magyarázatot a négy vadállatra és az Emberfia megjelenésére vonatkozólag: négy nagy világbirodalom következik egymás után. Isten ítéletet tart felettük: mind elpusztulnak. Csak Isten népének uralma lesz örök. ",
+                    "title": "OLVASMÁNY Dániel próféta könyvéből",
+                    "text": "Prófétai látomásának leírását így folytatja Dániel: A lelkem megrendült a látványok miatt, és zavarodottság lett úrrá lelkemen. Megszólítottam ezért valakit az ott állók közül, ő szóba állt velem, és feltárta a dolgok lényegét. „A négy vadállat: négy nagy ország, mely a földön uralkodni fog. Nagy Istenünk azonban az uralmat szentjeinek adja át, és az ország mindörökkön és örökké az övék marad.” A többitől oly lényegesen különböző, rettenetes vadállatról akartam tudni a valót.<br>\nArról, amelynek a foga és a körme tiszta vas, arról, amely úgy falt és rágott, s a maradékot széttaposta vaspatáival; a tíz szarvról, amely a fején volt, és arról, ami a többi között kinőtt, és előtte három szarv a földre hullt; arról a szarvról, amelynek szeme és káromkodó szája volt, és nagyobb lett a többinél.<br>\nMert láttam, hogy a szarv a szentek ellen harcolt, és győzelmet aratott, amíg csak el nem jött az Örökkévaló, és a Fölséges Isten igazságot nem szolgáltatott szentjeinek; s míg el nem jött az ideje, hogy a szentek birtokba vegyék országukat.<br>\nA válasz ez volt: „A negyedik vadállat a negyedik nagy hatalom.<br>\nEz nagyobb lesz a világ összes országainál.<br>\nÉs ez az ország felfalja és letarolja, összezúzza földünk minden nemzetét.<br>\nA tíz szarv pedig tíz királyt jelent.<br>\nÉs utánuk jön egy másik, elődeinél hatalmasabb.<br>\nEz megaláz három más királyt.<br>\nA Fölségest is káromolja, és tiporja a Magasságbeli szentjeit.<br>\nAzt hiszi, megmásítja az időket és törvényeket.<br>\nHárom és fél évre kapja hatalmát majd felettük.<br>\nAztán az Örökkön Élő hirdet nagy ítéletet: hogy megfosszák hatalmától, széttiporják és örökre semmivé tegyék; az országot, a dicsőséget és a hatalmat pedig az egész földön az Isten szent népe nyerje el.<br>\nEz az ország mindörökre fennmarad, ennek szolgál és ennek engedelmeskedik minden király.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Dán 3,82-87",
+                    "teaser": "Válasz: * <b>Dicsérjétek és magasztaljátok mindörökké!</b> 59b. vers.",
+                    "text": "Válasz: * <b>Dicsérjétek és magasztaljátok mindörökké!</b> 59b. vers.<br>\nElőénekes: Áldjátok az Urat, ti, emberek fiai, *<br>\nHívek: * dicsérjétek és magasztaljátok mindörökké!<br>\nE: Áldja az Urat Izrael, *<br>\nH: * dicsérjétek és magasztaljátok mindörökké!<br>\nE: Áldjátok az Urat, ti, az Úr papjai, *<br>\nH: * dicsérjétek és magasztaljátok mindörökké!<br>\nE: Áldjátok az Urat, ti, az Úr szolgái, *<br>\nH: * dicsérjétek és magasztaljátok mindörökké!<br>\nE: Áldjátok az Urat igaz szellemek és lelkek, *<br>\nH: * dicsérjétek és magasztaljátok mindörökké!<br>\nE: Áldjátok az Urat szentek és alázatos szívűek, *<br>\nH: * dicsérjétek és magasztaljátok mindörökké!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Lk 21,36",
+                    "text": "Imádkozva virrasszatok szüntelen, * hogy az Emberfia elé méltón álljatok. Lk 21,36 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Imádkozva virrasszatok szüntelen, * hogy az Emberfia elé méltón álljatok."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 21,34-36",
+                    "teaser": "Vigyázzunk, hogy az Úr eljövetele készen találjon bennünket. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus ezeket mondta tanítványainak a világ végéről:<br>\n„Vigyázzatok, hogy el ne nehezedjék szívetek tobzódásban, részegeskedésben és az evilági gondokban. Így majd nem ér készületlenül benneteket az a nap. Mint a csapda, úgy csap le mindazokra, akik a földön laknak. Virrasszatok hát és imádkozzatok szüntelenül, hogy megmeneküljetek attól, ami majd bekövetkezik, és megállhassatok az Emberfia színe előtt.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
@@ -58,11 +90,43 @@
             "parts": [
                 {
                     "short_title": "olvasmány",
+                    "ref": "Dán 7,15-27",
+                    "teaser": "Dániel megkapja a magyarázatot a négy vadállatra és az Emberfia megjelenésére vonatkozólag: négy nagy világbirodalom következik egymás után. Isten ítéletet tart felettük: mind elpusztulnak. Csak Isten népének uralma lesz örök. ",
+                    "title": "OLVASMÁNY Dániel próféta könyvéből",
+                    "text": "Prófétai látomásának leírását így folytatja Dániel: A lelkem megrendült a látványok miatt, és zavarodottság lett úrrá lelkemen. Megszólítottam ezért valakit az ott állók közül, ő szóba állt velem, és feltárta a dolgok lényegét. „A négy vadállat: négy nagy ország, mely a földön uralkodni fog. Nagy Istenünk azonban az uralmat szentjeinek adja át, és az ország mindörökkön és örökké az övék marad.” A többitől oly lényegesen különböző, rettenetes vadállatról akartam tudni a valót.<br>\nArról, amelynek a foga és a körme tiszta vas, arról, amely úgy falt és rágott, s a maradékot széttaposta vaspatáival; a tíz szarvról, amely a fején volt, és arról, ami a többi között kinőtt, és előtte három szarv a földre hullt; arról a szarvról, amelynek szeme és káromkodó szája volt, és nagyobb lett a többinél.<br>\nMert láttam, hogy a szarv a szentek ellen harcolt, és győzelmet aratott, amíg csak el nem jött az Örökkévaló, és a Fölséges Isten igazságot nem szolgáltatott szentjeinek; s míg el nem jött az ideje, hogy a szentek birtokba vegyék országukat.<br>\nA válasz ez volt: „A negyedik vadállat a negyedik nagy hatalom.<br>\nEz nagyobb lesz a világ összes országainál.<br>\nÉs ez az ország felfalja és letarolja, összezúzza földünk minden nemzetét.<br>\nA tíz szarv pedig tíz királyt jelent.<br>\nÉs utánuk jön egy másik, elődeinél hatalmasabb.<br>\nEz megaláz három más királyt.<br>\nA Fölségest is káromolja, és tiporja a Magasságbeli szentjeit.<br>\nAzt hiszi, megmásítja az időket és törvényeket.<br>\nHárom és fél évre kapja hatalmát majd felettük.<br>\nAztán az Örökkön Élő hirdet nagy ítéletet: hogy megfosszák hatalmától, széttiporják és örökre semmivé tegyék; az országot, a dicsőséget és a hatalmat pedig az egész földön az Isten szent népe nyerje el.<br>\nEz az ország mindörökre fennmarad, ennek szolgál és ennek engedelmeskedik minden király.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Dán 3,82-87",
+                    "teaser": "Válasz: * <b>Dicsérjétek és magasztaljátok mindörökké!</b> 59b. vers.",
+                    "text": "Válasz: * <b>Dicsérjétek és magasztaljátok mindörökké!</b> 59b. vers.<br>\nElőénekes: Áldjátok az Urat, ti, emberek fiai, *<br>\nHívek: * dicsérjétek és magasztaljátok mindörökké!<br>\nE: Áldja az Urat Izrael, *<br>\nH: * dicsérjétek és magasztaljátok mindörökké!<br>\nE: Áldjátok az Urat, ti, az Úr papjai, *<br>\nH: * dicsérjétek és magasztaljátok mindörökké!<br>\nE: Áldjátok az Urat, ti, az Úr szolgái, *<br>\nH: * dicsérjétek és magasztaljátok mindörökké!<br>\nE: Áldjátok az Urat igaz szellemek és lelkek, *<br>\nH: * dicsérjétek és magasztaljátok mindörökké!<br>\nE: Áldjátok az Urat szentek és alázatos szívűek, *<br>\nH: * dicsérjétek és magasztaljátok mindörökké!"
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Lk 21,36",
+                    "text": "Imádkozva virrasszatok szüntelen, * hogy az Emberfia elé méltón álljatok. Lk 21,36 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Imádkozva virrasszatok szüntelen, * hogy az Emberfia elé méltón álljatok."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 21,34-36",
+                    "teaser": "Vigyázzunk, hogy az Úr eljövetele készen találjon bennünket. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus ezeket mondta tanítványainak a világ végéről:<br>\n„Vigyázzatok, hogy el ne nehezedjék szívetek tobzódásban, részegeskedésben és az evilági gondokban. Így majd nem ér készületlenül benneteket az a nap. Mint a csapda, úgy csap le mindazokra, akik a földön laknak. Virrasszatok hát és imádkozzatok szüntelenül, hogy megmeneküljetek attól, ami majd bekövetkezik, és megállhassatok az Emberfia színe előtt.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "olvasmány",
                     "teaser": "Olvasmányok a Boldogságos Szűz Mária közös olvasmányaiból",
                     "text": "A Boldogságos Szűz Mária közös olvasmányai megtalálhatóak a <i>Szentek miseolvasmányai</i> kötetből 569-592",
                     "ending": "Ez az Isten igéje"
                 }
             ],
+            "parts2cause": "(Vagy) saját olvasmányok",
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""

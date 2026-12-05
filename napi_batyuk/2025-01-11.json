@@ -22,12 +22,49 @@
             "readingsBreviarId": "11.1.",
             "volumeOfBreviary": "I",
             "celebrationType": "köznap",
-            "title": "karácsonyi idő 2. hét, szombat",
+            "title": "karácsonyi idő 2. hét, szombat (köznap)",
             "colorId": "2",
             "colorText": "fehér",
             "comunia": null,
             "celebrationKey": 0,
+            "ferialReadingsId": "01-11",
             "readingsId": "01-11",
+            "parts": [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Jn 5,5-13",
+                    "teaser": "Isten tanúságot tett Fiáról: Jézus megkeresztelkedésekor a víz és a Szentlétek által, a keresztfán a víz és a vér által.",
+                    "title": "SZENTLECKE Szent János apostol első leveléből",
+                    "text": "Szeretteim!<br>\nKi győzi le a világot, ha nem az, aki hiszi, hogy Jézus az Isten Fia?<br>\nŐ az, aki víz és vér által jött: Jézus Krisztus. Nem csupán víz által, hanem víz és vér által. És a Lélek tesz tanúságot róla, mert a Lélek igazság. Tehát hárman tanúskodnak: a Lélek, a víz és a vér, és ez a három egy.<br>\nAz emberek tanúságát is elfogadjuk, de az Isten tanúsága többet jelent. Az Isten tanúsága az, hogy tanúságot tett a Fia mellett. Aki hisz az Isten Fiában, Isten tanúbizonyságát fogadja el. Aki viszont nem hisz Istennek, hazugságot tulajdonít neki, mert nem hisz Isten tanúságában, amelyet Fiáról tett.<br>\nEz a tanúságtétel pedig abban áll, hogy az Isten örök életet adott nekünk, és ez az élet az ő Fiában van. Aki tehát magáénak mondhatja a Fiút, annak van élete. Akiben nincs az Isten Fia, annak nincsen élete.<br>\nEzt azért írtam nektek, akik hisztek az Isten Fiában, hogy tudjátok: örök életetek van.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 147,12-13.14-15.19-20",
+                    "teaser": "Válasz: <b>Dicsérd Uradat, Jeruzsálem, * magasztald, Sion, Istenedet.</b> (12a. vers. - 7 b. tónus)<br>",
+                    "text": "Válasz: <b>Dicsérd Uradat, Jeruzsálem, * magasztald, Sion, Istenedet.</b> (12a. vers. - 7 b. tónus)<br>\nVagy: Alleluja. 7. szám.<br>\nElőénekes: Dicsérd Uradat, Jeruzsálem, * magasztald, Sion Istenedet, <br>\nmert erőssé tette kapuid zárát, * és megáldotta benned fiaidat.<br>\nHívek: Dicsérd Uradat, Jeruzsálem, * magasztald, Sion, Istenedet. <br>\nVagy: Alleluja.<br>\nE: Határaidon ő ad békét, * és jóllakat kövér búzával. <br>\nElküldi szavát a földre, * az ő igéje gyorsan terjed.<br>\nH: Dicsérd Uradat, Jeruzsálem, * magasztald, Sion, Istenedet. <br>\nVagy: Alleluja.<br>\nE: Igéjét Jákobnak hirdeti, * törvényeit és végzéseit Izraelnek.<br>\nEgyetlen néppel sem bánt így, * végzéseit nem fedte fel senki másnak.<br>\nH: Dicsérd Uradat, Jeruzsálem, * magasztald, Sion, Istenedet. <br>\nVagy: Alleluja."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 4,23",
+                    "text": "Jézus hirdette országának örömhírét, * és minden betegséget meggyógyított a nép körében. Mt 4,23 – 2. tónus.",
+                    "tone": "2",
+                    "teaser": "Jézus hirdette országának örömhírét, * és minden betegséget meggyógyított a nép körében."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 5,12-16",
+                    "teaser": "Jézus meggyógyít egy leprást.",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben, amikor Jézus az egyik városban tartózkodott, talált ott egy leprával borított férfit. Mihelyt a leprás meglátta Jézust, arcra borult előtte, és kérlelte: „Uram, ha akarod, meggyógyíthatsz engem.”<br>\nJézus kinyújtotta kezét, megérintette, és így szólt hozzá: „Akarom, tisztulj meg!”\nErre azonnal elhagyta őt a lepra. Jézus meghagyta neki, hogy senkinek se szóljon. „Menj inkább – mondta –, mutasd meg magadat a papnak, és gyógyulásodnak bizonyságául ajánld fel tisztulásodért az áldozatot, amint Mózes rendelte!”<br>\nA gyógyítás híre mégis egyre jobban elterjedt. A nép nagy tömegben tódult Jézushoz, hogy hallgassa, és betegségeiből gyógyulást nyerjen. Ő azonban inkább egy magányos helyre vonult vissza, hogy imádkozzék.",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "Hívek könyörgése",
+                    "title": null,
+                    "text": "Pap: Testvéreim! Kérjük a mennyei Atyát, hogy nagyra értékeljük és gondosan őrizzük lelkünkben az isteni élet ajándékát!<br>\n<br>\nLektor: 1. Hogy a mindennapi életünk állandóan tanúsítsa keresztény voltunkat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Hogy a rendszeres imaélet, szentmisére járás és a szentségek buzgó vétele által erősítsük hitünket.<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Hogy gyermeki bizalommal fogadjuk el mindig és mindenben a mennyei Atya akaratát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Hogy egyházközségünk tagjai igaz testvéri szeretettel viseltessenek egymás iránt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Hogy nagy testvéreinkben, a szentekben vonzó példaképekre és hathatós közbenjárókra leljünk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Jézus Krisztus! Te emberré lettél, hogy mi Isten gyermekei és a mennyország örökösei lehessünk. Add, hogy kegyelmedet felhasználva, buzgó keresztény életet éljünk, életünk végén pedig eljussunk az Isten gyermekei számára készített boldog örök életre. Aki élsz és uralkodol mindörökkön-örökké.<br>\nHívek: Ámen."
+                }
+            ],
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
