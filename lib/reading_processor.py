@@ -280,6 +280,7 @@ def findReadings(
                 ["karácsony nyolcada 1. hét", "Karácsonyi idő - december"],
                 [r"karácsonyi idő \d\. hét", "Karácsonyi idő - január"],
                 [r"^(évközi idő ([0-9]{1,2})\. hét, vasárnap)", r"^(Évközi ([0-9]{1,2})\. vasárnap)"],
+                [r"^évközi idő \d{1,2}\. hét, \w+$", r"^\d{1,2}\. évközi hét \w+"],
                 ["Vasárnap Húsvét nyolcadában", "Húsvét 2. vasárnapja"],
                 ["Virágvasárnap", "Virágvasárnap"],
                 ["\nKrisztus feltámadása$", "Húsvétvasárnap"],
@@ -450,7 +451,7 @@ def addreadingstolevel10(
         # Többféle köznapok között keresünk
         for item in ferial_data:
             if re.search(
-                r"^(Karácsonyi idő - január|Adventi köznapok - december)",
+                r"^(Karácsonyi idő - január|Adventi köznapok - december|\d{1,2}\. évközi hét)",
                 item.get('name', '')
             ):
                 ferial_readings = item
