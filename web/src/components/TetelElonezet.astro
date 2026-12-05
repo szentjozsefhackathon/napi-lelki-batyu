@@ -1,0 +1,41 @@
+---
+/**
+ * TetelElonezet.astro - egy olvasmányrész ELŐNÉZETI sora a napi címlapon
+ * (lásd a felhasználó kérését): a cím + hely + egy rövid előnézeti szöveg
+ * (teaser, zsoltárnál a válasz) mindig látszik, a teljes szöveg csak
+ * kattintásra nyílik ki - szemben a Mise/Olvasmányok nyomtatható
+ * nézetével (Tetel.astro), ahol a teljes szöveg mindig látszik.
+ *
+ * A <summary> HTML-tartalommodellje csak egyetlen heading-elemet enged
+ * gyermekként (vagy sima phrasing contentet, de nem a kettőt vegyítve) -
+ * ezért az előnézeti szöveg a h3-on BELÜL van, inline span-ként, és CSS
+ * teszi külön sorba (display:block), nem <p>-ként a summary-n belül.
+ */
+import Tetel from "./Tetel.astro";
+import { alternativa } from "../lib/parts";
+import { torzsHtml } from "../lib/szoveg";
+import type { Part } from "../data/tipusok";
+
+interface Props {
+  part: Part;
+}
+
+const { part } = Astro.props;
+const vezeto = alternativa(part) ? part[0] : part;
+const cim = vezeto.short_title ?? "";
+const ref = alternativa(part) ? null : vezeto.ref ?? null;
+const elonezetSzoveg = cim === "zsoltár" ? vezeto.response : vezeto.teaser;
+---
+
+<details class="kinyithato tetel-elonezet ne-torjon">
+  <summary>
+    <h3>
+      <span class="tetel-cim">{cim}</span>
+      {ref && <span class="tetel-hely">{ref}</span>}
+      {elonezetSzoveg && (
+        <span class="elonezet-szoveg" set:html={torzsHtml(elonezetSzoveg)} />
+      )}
+    </h3>
+  </summary>
+  <Tetel part={part} fejlecNelkul />
+</details>

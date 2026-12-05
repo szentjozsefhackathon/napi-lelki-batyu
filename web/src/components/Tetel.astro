@@ -28,9 +28,13 @@ import type { Part, PartAdat } from "../data/tipusok";
 
 interface Props {
   part: Part;
+  /** Ha igaz, a cím+hely fejléc (.tetel-fejlec) nem jelenik meg - a hívó
+   *  ezt máshol (pl. egy <summary> fejlécben) már megjelenítette, lásd
+   *  TetelElonezet.astro. */
+  fejlecNelkul?: boolean;
 }
 
-const { part } = Astro.props;
+const { part, fejlecNelkul = false } = Astro.props;
 const valtozatok: PartAdat[] = alternativa(part) ? part : [part];
 const cim = valtozatok[0]?.short_title ?? "";
 const kozosRef =
@@ -85,10 +89,12 @@ function valtozatHtml(reszCim: string, v: PartAdat): string {
   </details>
 ) : (
   <div class="tetel ne-torjon">
-    <div class="tetel-fejlec">
-      <span class="tetel-cim">{cim}</span>
-      {kozosRef && <span class="tetel-hely">{kozosRef}</span>}
-    </div>
+    {!fejlecNelkul && (
+      <div class="tetel-fejlec">
+        <span class="tetel-cim">{cim}</span>
+        {kozosRef && <span class="tetel-hely">{kozosRef}</span>}
+      </div>
+    )}
 
     {valtozatok.map((valtozat, i) => (
       <div class="tetel-valtozat">

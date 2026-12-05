@@ -82,8 +82,25 @@ a {
 .nap-cime {
   text-align: center;
   font-weight: 600;
-  font-size: 1.6rem;
+  font-size: 1.9rem;
   margin: var(--ter-l) auto var(--ter-s);
+  max-width: var(--mertek);
+}
+
+/* A köznapi/saját olvasmányok szakaszcíme (lásd [datum]/index.astro és
+   index.astro) - szándékosan kisebb és könnyebb súlyú, mint a .nap-cime,
+   nehogy egy sima <h2> böngésző-alapértelmezése (ami nagyobb és
+   félkövérebb lenne, mint a .nap-cime) elnyomja a nap saját címét. */
+.olvasmanyok-cimsor {
+  text-align: center;
+  font-weight: 600;
+  /* A törzsszöveggel azonos fokozatban (mint a tetel-cim), nem kisebb
+     nála - csak a nap-cime-nél kisebb, lásd a felhasználó visszajelzését. */
+  font-size: 1em;
+  color: var(--rubrika);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin: var(--ter-m) auto var(--ter-s);
   max-width: var(--mertek);
 }
 
@@ -121,6 +138,54 @@ a {
 .tetel-hely {
   font-style: normal;
   white-space: nowrap;
+}
+
+/* --- Olvasmány-előnézet (napi címlap, lásd TetelElonezet.astro): a cím +
+   hely + rövid előnézet mindig látszik (a <summary>-ben lévő h3 RÉSZE,
+   nem külön elem - a <summary> tartalommodellje csak egy heading-elemet
+   enged gyermekként), a teljes szöveg csak kattintásra nyílik ki. */
+
+.tetel-elonezet h3 {
+  margin: 0;
+  font-size: 1em;
+  font-weight: inherit;
+  /* A <summary> (lásd fent) már flex-konténer, ebben a h3 a második
+     flex-elem - flex:1-gyel tölti ki a nyíl utáni maradék helyet, és
+     maga is flex-konténer (cím balra, hely jobbra, előnézet alul). */
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: var(--ter-m);
+}
+
+/* A cím balra, a hely jobbra - a .tetel-hely flexben marad jobbra
+   igazítva, mert a cím mellett "auto" margóval a sor végére tolódik. */
+.tetel-elonezet h3 .tetel-hely {
+  margin-left: auto;
+}
+
+.elonezet-szoveg {
+  display: block;
+  flex-basis: 100%; /* a wrap miatt mindig saját, teljes szélességű sor */
+  font-weight: normal;
+  font-style: italic;
+  color: var(--tinta-halvany);
+  text-transform: none;
+  letter-spacing: normal;
+  margin-top: 0.2em;
+}
+
+/* Nyitott állapotban az előnézeti teaser felesleges - a kinyílt törzsben
+   (Tetel.astro) ugyanez a szöveg már megjelenik, lásd a felhasználó
+   visszajelzését. */
+.tetel-elonezet[open] summary .elonezet-szoveg {
+  display: none;
+}
+
+.tetel-elonezet + .tetel-elonezet {
+  margin-top: var(--ter-m);
 }
 
 .tetel-torzs {
@@ -197,6 +262,13 @@ a {
   font-weight: 600;
   cursor: pointer;
   list-style: none;
+  /* flex: a "▸ " nyíl-jelölő (::before) és a tartalom (sima szöveg, vagy
+     a TetelElonezet h3-ja) egy sorban, két flex-elemként - így a h3
+     belső elrendezése (cím balra, hely jobbra) nem tör külön sorba a
+     nyíl után. */
+  display: flex;
+  align-items: baseline;
+  gap: 0.3em;
 }
 
 .kinyithato > summary::-webkit-details-marker {
