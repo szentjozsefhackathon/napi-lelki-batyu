@@ -451,6 +451,66 @@ def flatten_prayer_of_the_faithful(parts: List[Any]) -> List[Any]:
     return result
 
 
+_ALLELUJA_TITLES = {"alleluja", "evangélium előtti vers"}
+
+
+def restore_alleluja_tone_ref(parts: List[Any]) -> List[Any]:
+    """
+    "alleluja"/"evangélium előtti vers" part-ok "ref" és "tone" mezőjének
+    visszaillesztése a "text" végére.
+
+    A readings/*.json-ban ezek a part-ok szét vannak szedve (lásd
+    split_alleluja_tonus.py): "text" csak a tiszta idézet, a bibliai hely
+    "ref"-ben, a gregorián tónus "tone"-ban van. A generálás kimenetében
+    viszont a korábbi, egybeírt formát várja a frontend ("<ref> – <tone>.
+    tónus."), ezért itt tesszük vissza - a hozzáfűzés előtti tiszta
+    szöveget pedig "teaser"-ként állítjuk be. Rekurzívan kezeli a
+    beágyazott parts/lista struktúrákat is.
+
+    Args:
+        parts (List[Any]): Parts tömb feldolgozásra
+
+    Returns:
+        List[Any]: A parts tömb, a "text" mezőkbe visszaillesztett
+            ref/tone résszel, és a tiszta szöveggel feltöltött "teaser"
+            mezővel
+    """
+    for i, part in enumerate(parts):
+        if isinstance(part, list):
+            parts[i] = restore_alleluja_tone_ref(part)
+        elif isinstance(part, dict):
+            if 'parts' in part and isinstance(part['parts'], list):
+                part['parts'] = restore_alleluja_tone_ref(part['parts'])
+
+            # A "tone" kulcs MEGLÉTE (akár null értékkel) jelzi, hogy a
+            # split_alleluja_tonus.py valódi "– <tónus>. tónus."
+            # lezárást szedett szét ezen a part-on - csak ilyenkor van mit
+            # visszaillesztni. Van olyan kivétel (pl. OrokFopap), ahol a
+            # "ref" korábbról kézzel ki van töltve, de a szövegben
+            # SOHA nem is volt tónus-jelölés - azoknak nincs "tone"
+            # kulcsuk, ezeket nem szabad hozzáfűzéssel elrontani.
+            if part.get('short_title') in _ALLELUJA_TITLES and 'tone' in part:
+                ref = part.get('ref')
+                tone = part.get('tone')
+                tonus_clause = f"{tone}. tónus." if tone else "tónus."
+                tail = f"{ref} – {tonus_clause}" if ref else f"– {tonus_clause}"
+                # Idempotencia: a celebration['parts']/['parts2'] néhol
+                # ugyanazt a listát referenciázza (lásd reading_processor.py
+                # "celebration['parts2'] = celebration['parts']"), ezért ez
+                # a függvény többször is lefuthat ugyanazon a part-on -
+                # kétszeri hozzáfűzés ellen védünk.
+                if not part['text'].rstrip().endswith(tail):
+                    # A "teaser" a tiszta idézet (ref/tone nélkül) - a
+                    # hozzáfűzés ELŐTTI "text" értéke. A feltétel ágán
+                    # belül állítjuk be, hogy egy esetleges második
+                    # (idempotens) lefutás ne írja felül a már helyesen
+                    # beállított teaser-t a már kiegészített text-tel.
+                    part['teaser'] = part['text']
+                    part['text'] = f"{part['text']} {tail}".strip()
+
+    return parts
+
+
 def process_missing_endings(parts: List[Any]) -> List[Any]:
     """
     Hiányzó "ending" mezők kitöltése.

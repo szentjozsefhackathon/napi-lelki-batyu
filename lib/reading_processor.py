@@ -335,11 +335,13 @@ def findReadings(
             celebration['parts'] = part_processor.process_missing_endings(celebration['parts'])
             celebration['parts'] = part_processor.remove_biography(celebration['parts'])
             celebration['parts'] = part_processor.flatten_prayer_of_the_faithful(celebration['parts'])
+            celebration['parts'] = part_processor.restore_alleluja_tone_ref(celebration['parts'])
         if 'parts2' in celebration:
             celebration['parts2'] = part_processor.process_psalm_texts(celebration['parts2'])
             celebration['parts2'] = part_processor.process_missing_endings(celebration['parts2'])
             celebration['parts2'] = part_processor.remove_biography(celebration['parts2'])
             celebration['parts2'] = part_processor.flatten_prayer_of_the_faithful(celebration['parts2'])
+            celebration['parts2'] = part_processor.restore_alleluja_tone_ref(celebration['parts2'])
 
     # Egyéb mezők másolása
     if 'excerpt' in possibility:
@@ -476,10 +478,12 @@ def addreadingstolevel10(
         celebration['parts'] = part_processor.process_missing_endings(celebration['parts'])
         celebration['parts'] = part_processor.remove_biography(celebration['parts'])
         celebration['parts'] = part_processor.flatten_prayer_of_the_faithful(celebration['parts'])
+        celebration['parts'] = part_processor.restore_alleluja_tone_ref(celebration['parts'])
     if 'parts2' in celebration:
         celebration['parts2'] = part_processor.process_psalm_texts(celebration['parts2'])
         celebration['parts2'] = part_processor.process_missing_endings(celebration['parts2'])
         celebration['parts2'] = part_processor.remove_biography(celebration['parts2'])
         celebration['parts2'] = part_processor.flatten_prayer_of_the_faithful(celebration['parts2'])
+        celebration['parts2'] = part_processor.restore_alleluja_tone_ref(celebration['parts2'])
 
     return None
