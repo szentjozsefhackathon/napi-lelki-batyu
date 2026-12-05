@@ -168,6 +168,22 @@ Az ünnephez tartozó olvasmányrészek (evangélium, szentlecke, zsoltár, stb.
 **Megjegyzések:**
 - **Olvasmány, szentlecke, evangélium**: az `ending` mező automatikusan hozzáadódik.
 - **Zsoltár**: a `verses` array helyett használható a `text` mező, valamint van `answer` (antifóna) és opcionális `tone` mező.
+- **`propria`** (opcionális, string vagy `null`): emberi, olvasható címke arra, hogy a rész szövege
+  honnan való, ha nem az adott ünnepre írt, egyedi szöveg:
+  - **Átvett miseproprium**: az évközi idő köznapjain (ahol a misekönyv szerint "szabadon
+    választható" a mise) a hét vasárnapjának miseproprium-tételeit (`kezdőének`, `könyörgés`,
+    `felajánló könyörgés`, `prefáció`, `áldozási ének`, `áldozás utáni könyörgés`) örökli a nap -
+    a `propria` ilyenkor a vasárnap neve (pl. `"évközi 5. vasárnap"`). Más liturgikus
+    időszakokban (advent, karácsonyi idő, nagyböjt, húsvéti idő) NEM örökölünk, mert ott a
+    köznapoknak saját miséjük van, ami még nincs meg nálunk - ezeken a napokon egyszerűen
+    hiányoznak ezek a tételek.
+  - **Közös hívek könyörgése**: ha az `egyetemes könyörgések` rész egy újrafelhasznált,
+    számozott katalógusból való (pl. "31. A VÉRTANÚKRÓL"), nem az adott ünnepre írt egyedi
+    szöveg, a `propria` értéke `"szentek könyörgéseiből"`.
+- **`egyetemes könyörgések`**: a lapos `text` mező mellett (visszafelé kompatibilitásért) a
+  szerkezetes forrás is megvan: `title` (a könyörgés-csoport neve), `intro` (a pap bevezetője),
+  `prayers` (a számozott kérések tömbje, "Hívek: ..." válasz nélkül - az mindig ugyanaz a fixen
+  beépített formula), `outro` (a záró könyörgés, "Ámen" nélkül).
 
 ## Liturgikus szezonok (`season`)
 

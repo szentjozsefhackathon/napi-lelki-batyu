@@ -16,11 +16,11 @@
  * - egyetemes könyörgések: a szerkezetes intro/prayers/outro mezőt
  *   használja, ha megvan (6. fázis), különben a text-re esik vissza
  *
- * Több egyetemes könyörgés esetén (ma még nem beágyazott listaként,
- * hanem egymás utáni tételként jön, lásd a terv "Ismert korlát" és
- * "javítandó hiba" megjegyzését) ez a komponens egyszerűen egymás után,
- * önálló tételként jeleníti meg mindkettőt - semmi nem vész el, a
- * 6. fázis utáni szebb "vagy"-választó ráépül erre, nem vált ki semmit.
+ * Több egyetemes könyörgés a forrásban már most helyesen beágyazott
+ * listaként érkezik (az `alternativa()` ág kezeli), tehát a lenti kód a
+ * "vagy <ok>" jelzéssel egymás alá rendezi őket - lásd a terv "Ismert
+ * korlát: a közös választása" szakaszát a `comunia` címkéről, ami majd
+ * pontosabb okot ad a "szabadon választható" helyett.
  */
 import { alternativa, egyetemesKonyorgesTartalma, valtozatOka } from "../lib/parts";
 import { torzsHtml } from "../lib/szoveg";
@@ -100,6 +100,9 @@ function valtozatHtml(reszCim: string, v: PartAdat): string {
           </p>
         )}
         <div class="tetel-torzs" set:html={valtozatHtml(cim, valtozat)} />
+        {valtozat.propria && (
+          <p class="propria-cimke"><small>({valtozat.propria})</small></p>
+        )}
       </div>
     ))}
   </div>

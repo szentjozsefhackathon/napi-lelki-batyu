@@ -165,6 +165,12 @@ a {
   color: var(--rubrika);
 }
 
+.propria-cimke {
+  color: var(--tinta-halvany);
+  font-style: italic;
+  margin-top: 0.3em;
+}
+
 .tetel-valtozat + .tetel-valtozat {
   margin-top: var(--ter-m);
   padding-top: var(--ter-s);

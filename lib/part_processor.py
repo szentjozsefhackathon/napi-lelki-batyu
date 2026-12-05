@@ -403,6 +403,23 @@ def remove_biography(parts: List[Any]) -> List[Any]:
 
 _TRAILING_AMEN_PATTERN = re.compile(r'\s*Hívek:\s*Ámen\.?\s*$')
 
+# A "közös könyörgéskatalógus" számozott tételei (pl. "31. A VÉRTANÚKRÓL",
+# "32. A PÁPÁKRÓL VAGY LELKIPÁSZTOROKRÓL") - ezek nem egy adott ünnepre
+# írt, egyedi könyörgések, hanem egy újrafelhasznált, közös gyűjteményből
+# valók. A readings/*.json-ban ellenőrizve (2025-2028-as generálás forrása):
+# az egyetemes könyörgések címeinek 94%-a ("261/262"... pontosabban 246/262
+# minta) illeszkedik erre a mintára, a maradék egyedi, ünnepre írt cím.
+_KOZOS_KONYORGES_CIM_MINTA = re.compile(r'^\d+\.\s')
+
+
+def _egyetemes_konyorges_propria(title: Optional[str]) -> Optional[str]:
+    """A "propria" emberi címke egy egyetemes könyörgéshez, ha a közös
+    könyörgéskatalógusból való (lásd _KOZOS_KONYORGES_CIM_MINTA) - különben
+    None (ünnepre írt, egyedi könyörgés)."""
+    if title and _KOZOS_KONYORGES_CIM_MINTA.match(title):
+        return "szentek könyörgéseiből"
+    return None
+
 
 def _format_prayer_of_the_faithful_block(block: Dict[str, Any]) -> str:
     """Egy "egyetemes könyörgések" blokk (title/intro/prayers/outro) visszaalakítása
@@ -444,10 +461,15 @@ def flatten_prayer_of_the_faithful(parts: List[Any]) -> List[Any]:
 
     A readings/*.json-ban az "egyetemes könyörgések" title/intro/prayers/outro
     mezőkre bontva (több alternatíva esetén listaként) szerepel - a
-    frontend viszont még a korábbi, nyers szöveges megjelenítést várja,
-    ezért a generálás kimenetében visszaalakítjuk egyetlen "text" mezővé
-    (benne "Pap:"/"Lektor:" jelzőkkel, úgy, ahogy korábban volt).
-    Rekurzívan kezeli a beágyazott parts/lista struktúrákat is.
+    régebbi fogyasztók (KAPP, lásd API.md) a korábbi, nyers szöveges
+    megjelenítést várják, ezért a generálás kimenetében ezt is előállítjuk
+    egyetlen "text" mezőként (benne "Pap:"/"Lektor:" jelzőkkel, úgy, ahogy
+    korábban volt) - az eredeti title/intro/prayers/outro mezőket viszont
+    MEGTARTJUK a text mellett, hogy az új (Astro) frontend a szerkezetes
+    formát használhassa a laposan összefűzött text helyett. "propria"
+    címkét is kap a part, ha a cím a közös könyörgéskatalógusból való
+    (lásd _egyetemes_konyorges_propria). Rekurzívan kezeli a beágyazott
+    parts/lista struktúrákat is.
 
     Args:
         parts (List[Any]): Parts tömb feldolgozásra
@@ -465,6 +487,10 @@ def flatten_prayer_of_the_faithful(parts: List[Any]) -> List[Any]:
                     "short_title": "egyetemes könyörgések",
                     "title": block.get('title'),
                     "text": _format_prayer_of_the_faithful_block(block),
+                    "intro": block.get('intro'),
+                    "prayers": block.get('prayers'),
+                    "outro": block.get('outro'),
+                    "propria": _egyetemes_konyorges_propria(block.get('title')),
                 }
                 for block in part
             ])
@@ -476,6 +502,10 @@ def flatten_prayer_of_the_faithful(parts: List[Any]) -> List[Any]:
                     "short_title": "egyetemes könyörgések",
                     "title": part.get('title'),
                     "text": _format_prayer_of_the_faithful_block(part),
+                    "intro": part.get('intro'),
+                    "prayers": part.get('prayers'),
+                    "outro": part.get('outro'),
+                    "propria": _egyetemes_konyorges_propria(part.get('title')),
                 })
             else:
                 if 'parts' in part and isinstance(part['parts'], list):

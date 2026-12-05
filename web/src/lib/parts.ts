@@ -7,8 +7,8 @@
  * saját zsoltárával) - nem alternatívák. Alternatívát az jelöl, hogy egy
  * elem maga is TÖMB; a benne lévő tételek `cause` mezője mondja meg a
  * különbséget ("rövidebb forma", "A évben"), vagy ha nincs `cause`, szabadon
- * választható (ez a mai, javítandó állapota a több hívek könyörgésének is,
- * lásd a terv "Ismert korlát" szakaszát).
+ * választható (ez a mai állapota a több hívek könyörgésének is, lásd a terv
+ * "Ismert korlát" szakaszát).
  *
  * Ismeretlen mezőt SOHA nem dobunk el (a `PartAdat` típus `[key: string]:
  * unknown`-t enged) - a jövőbeli `comunia` címke emiatt nem fog renderelő-
@@ -76,8 +76,8 @@ export function olvasmanyokReszek(parts: Part[] | undefined): Part[] {
   return szures(parts, OLVASMANYOK_TETELEK);
 }
 
-/** A hívek könyörgése tétel(ek) - lehet több is, lásd a terv javítandó
- *  pontját (ezeknek egy beágyazott listát kellene alkotniuk). */
+/** A hívek könyörgése tétel(ek) - több is lehet, ilyenkor már a forrásban
+ *  is helyesen egyetlen beágyazott listaként szerepelnek. */
 export function hivekKonyorgeseReszek(parts: Part[] | undefined): Part[] {
   return szures(parts, [HIVEK_KONYORGESE_CIM]);
 }

@@ -121,6 +121,12 @@ def generateLelkiBatyuk(year: int) -> dict:
     index_readings_id = {}  # Olvasmánykód szerinti index
     index_name = {}  # Ünnep név szerinti index
 
+    # Az évközi idő köznapi miseproprium-örökléséhez: a hét vasárnapjának
+    # miseproprium-tételei és neve - mindig a legutóbb látott, season==5
+    # vasárnap adataira frissül (lásd reading_processor.inheritSundayMisePropers)
+    evkozi_vasarnap_mise_parts = None
+    evkozi_vasarnap_neve = None
+
     # 4. Minden nap feldolgozása
     calendar_days = breviar_data['LHData']['CalendarDay']
 
@@ -189,6 +195,25 @@ def generateLelkiBatyuk(year: int) -> dict:
 
             # 8. Credo
             celebration['credo'] = credo_processor.main(celebration)
+
+            # 9. Évközi idő köznapi miseproprium öröklése a hét
+            # vasárnapjáról (lásd a terv "Döntések" szakaszát - csak
+            # évközi időben, mert ott "szabadon választható" a mise;
+            # adventben/karácsonyban/nagyböjtben/húsvétban a köznapoknak
+            # saját miséjük van, amit hamis adatként nem helyettesítünk)
+            reading_processor.inheritSundayMisePropers(
+                celebration, evkozi_vasarnap_mise_parts, evkozi_vasarnap_neve
+            )
+
+            # 10. Ha ez egy évközi vasárnap saját miséje, frissítjük a
+            # "legutóbbi évközi vasárnap" állapotot a következő hétre
+            if (calendar_day['DayOfWeek']['@Id'] == '0' and
+                    celebration.get('season') == '5' and
+                    reading_processor.hasOwnMiseTetelek(celebration.get('parts'))):
+                evkozi_vasarnap_mise_parts = reading_processor.extractMiseTetelek(
+                    celebration['parts']
+                )
+                evkozi_vasarnap_neve = celebration.get('name')
 
         # E. Napi fájl mentése (a napi_batyuk/ mappába, elkülönítve a
         # static/ "nagy" évi összesítőitől). overwrite=True: sikeres

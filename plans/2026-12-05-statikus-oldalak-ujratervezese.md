@@ -346,31 +346,55 @@ A frontend ezt az egy szabályt ismeri, kivétel nélkül.
 
 ### 6. fázis — adatréteg (Python, lokális futtatás + commit)
 
-- [ ] `part_processor`: a prefáció címének kibontása a `text` elejéről önálló
-      `title` mezőbe
-      → kész, ha: 2026 minden prefáció-partjának van `title`-je, és a `text`-ből
-      eltűnt a megismételt cím
-- [ ] `propria` mező bevezetése a part-okon (emberi címke), kezdve az
+- [~] `part_processor`: a prefáció címének kibontása a `text` elejéről önálló
+      `title` mezőbe - **kihagyva, emberi átnézést igényel.** A forrás
+      (`readings/*.json`) prefáció-szövegei ellenőrizve (15 minta,
+      `szentek`/`olvasmanyok`/`vasA-C`.json): **legalább hat különböző
+      mintázat** keveredik - van, ahol a cím sima szöveg az első sorban; van,
+      ahol a szöveg "Misekönyv NNN. oldal"-lal kezdődik, cím nélkül; van,
+      ahol a TELJES "szöveg" csak egy hivatkozás ("I. vagy II. prefáció az
+      apostolokról, Misekönyv 461-462. oldal"), nincs is kifejtve; van, ahol
+      `<i>alcím</i>`-mel kezdődik, plain cím nélkül; van, ahol egyből "Az Úr
+      legyen veletek."-tel indul, se cím, se alcím. Egy vakon írt regex ezek
+      egy részén biztosan rosszul vágna (pl. a "Misekönyv 433. oldal" sort
+      címnek nézné) - ez rosszabb, mint a jelenlegi, őszinte állapot (a
+      `Tetel.astro` üres `title` esetén csak "prefáció"-t ír összecsukva, a
+      teljes szöveg a kinyitott testben marad). **Emberi átnézés kell** a
+      mintázatok teljes feltérképezéséhez, ideális esetben a misekönyvvel
+      összevetve - ez önálló feladat, nem ennek az ágnak a része.
+- [x] `propria` mező bevezetése a part-okon (emberi címke), kezdve az
       egyetemes könyörgések közös forrásának megjelölésével
-      → kész, ha: 2026-01-20 két egyetemes könyörgése `propria: "szentek
-      könyörgéseiből"` címkét kap, és az `API.md` leírja a mezőt
-- [ ] Miseproprium öröklése **kizárólag** az évközi idő (`season: 5`)
+      → kész, ellenőrizve: `python3 generate.py --previous-years 1
+      --do-next-year` lefuttatva, 2026-01-20 mindkét egyetemes könyörgése
+      `propria: "szentek könyörgéseiből"` címkét kap (a cím
+      `^\d+\.\s` mintájából, 246/262 forrásbeli cím illeszkedik rá), az
+      `API.md` leírja a mezőt, és a frontend (`Tetel.astro`) ki is írja
+- [x] Miseproprium öröklése **kizárólag** az évközi idő (`season: 5`)
       köznapjain, az előző vasárnapról, `propria` címkével
-      → kész, ha: egy évközi köznap (pl. 2026-02-09) mise lapján ott a vasárnapi
-      kezdőének a vasárnap nevével címkézve, egy adventi köznapon (2026-12-07)
-      viszont nincs öröklés, és a `validate_igenaptar.py` zölden fut
-- [ ] `part_processor`: a forrás eredeti, szerkezetes mezői menjenek át a
-      kimenetbe a lapos `text` mellé — konkrétan az egyetemes könyörgés
-      `intro`, `prayers[]`, `outro` mezője, amit ma eldob (a zsoltár
-      `response`/`verses`/`tone` mezőinél ez már így működik, az a minta)
-      → kész, ha: 2026-12-06 egyetemes könyörgésén ott van mind a három mező,
-      és a `hivek_konyorgese.jpg` elrendezése előáll belőlük a frontenden
-- [ ] A több hívek könyörgése a szabályos alternatíva-szerkezetbe kerüljön:
-      egyetlen `parts`-elem, ami maga lista — ne egymás melletti tételek.
-      `cause` egyelőre nem kerül rájuk (= szabadon választható)
-      → kész, ha: 2026-01-13 `parts2`-ében a két könyörgés egyetlen beágyazott
-      listát alkot, és a frontend külön eset nélkül, az általános
-      alternatíva-kezeléssel jeleníti meg
+      → kész, ellenőrizve: 2026-02-09 (évközi köznap) mind a hat
+      mise-tétele `propria: "évközi 5. vasárnap"` címkét kap, 2026-12-07
+      (adventi emléknap) nem örököl semmit; `validate_igenaptar.py`
+      zölden fut ("EREDMÉNY: SIKERES", a figyelmeztetések száma és
+      tartalma változatlan a generálás előtti állapothoz képest -
+      `readings/errors.txt` diffje csak az időbélyegekben tér el). Az
+      Astro build is ellenőrizve: a propria-címke ténylegesen megjelenik
+      a renderelt Mise lapon
+- [x] `flatten_prayer_of_the_faithful` (`part_processor.py`): a visszaalakított
+      `text` MELLÉ megtartja az eredeti `intro`/`prayers[]`/`outro` mezőt is
+      (korábban eldobta). **Fontos**: a függvény más fogyasztók (KAPP,
+      API.md) miatt marad, a `text`-et továbbra is előállítja - csak a
+      forrás-mezőket nem dobja el emellett
+      → kész, ellenőrizve: 2026-12-06 egyetemes könyörgésén ott van mind a
+      `text`, mind az `intro`/`prayers`/`outro`; `validate_igenaptar.py`
+      zölden fut
+- [~] A több hívek könyörgése alternatíva-szerkezete - **kihagyva, mert már
+      eddig is helyes volt.** A 3. fázis ellenőrzésekor kiderült, hogy ez
+      eredetileg téves megállapítás volt (lásd a terv "Ismert korlát: a közös
+      választása" szakaszának javított bekezdését) - a saját feltáró
+      scriptünk lapította ki a beágyazott listát, nem a tényleges adat volt
+      hibás. 2026-01-13 (és mind a 3284 ellenőrzött `parts`/`parts2` lista,
+      2025-2028) már most helyesen, beágyazott listaként adja vissza a több
+      hívek könyörgést.
 
 ### 7. fázis — zárás
 
@@ -431,13 +455,18 @@ forrásadatban kell kézzel felvinni, és a generátornak csak továbbadnia.
 dobja el a part ismeretlen mezőit — így a `comunia` címke megjelenésekor elég
 lesz a szűrést és a kapcsolót hozzátenni, a renderelőt nem kell bántani.
 
-Ehhez kapcsolódik egy **most javítandó** hiba is: a több hívek könyörgése ma a
-`parts` legfelső szintjén, egymás mellett áll, tehát formailag sorozatnak
-látszik, holott liturgikusan választás. A helyes alak a szabályos
-alternatíva-szerkezet: egyetlen `parts`-elem, ami maga egy lista a két
-könyörgéssel. `cause` egyelőre nincs bennük — ez azt jelenti, hogy szabadon
-választható. Ha majd lesz `comunia` címke, az kerül rájuk, és ugyanaz a
-kapcsoló válik pontosabbá. Ettől a frontendben nem kell kivétel.
+**Javítva egy korábbi téves megállapítás** (a 3. fázis ellenőrzésekor derült
+ki): eredetileg azt hittük, a több hívek könyörgése hibásan, a `parts`
+legfelső szintjén, egymás mellett szerepel (nem beágyazott listaként) - ez
+**téves volt**: a saját feltáró Python-scriptünk lapította ki a beágyazott
+listát kiíratáskor, nem a tényleges adat volt hibás. A valódi generált
+JSON-ban (ellenőrizve mind a 3284 `parts`/`parts2` listán, 2025-2028)
+**mindig** helyesen, beágyazott listaként szerepel, ha egy ünneplésnek több
+hívek könyörgése van (pl. 2026-01-13, Szent Hiláriusz: `parts2[4]` egy 2 elemű
+lista, `cause` nélkül - ez azt jelenti, szabadon választható). A
+`Tetel.astro` meglévő alternatíva-kezelése ezt a mai adaton is helyesen
+jeleníti meg, Python-oldali javítás nélkül. Ha majd lesz `comunia` címke, az
+ugyanerre a meglévő szerkezetre kerül rá.
 
 ## Még hiányzó / kiszámolandó adat
 
@@ -448,6 +477,10 @@ Ez a lista az `API.md`-be is bekerül, hogy ne csak a tervben éljen:
   áldozási ének). Amíg nincs meg, ezeken a napokon hiányjelzés áll.
 - **Prefáció-hivatkozás** a saját prefáció nélküli napokon (melyik időszaki
   prefáció jár).
+- **Prefáció-cím kibontása önálló mezőbe.** A forrásban a cím a `text` elején
+  él, de legalább hat eltérő mintázatban (van, ahol nincs is cím, csak egy
+  "Misekönyv NNN. oldal" hivatkozás) - emberi átnézést igényel, lásd a 6.
+  fázis checklistjének idevágó, szándékosan kihagyott pontját.
 - **Zsoltár strukturált alakja**: az akcentusjelek, a `*` és a `†` adatként, nem
   `<u>`/`<sup>` HTML-ként — ez kell a hiteles zsoltár-tördeléshez.
 - **`comunia` címke a part-okon**: melyik közösből való az adott könyörgés,

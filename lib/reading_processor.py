@@ -18,6 +18,7 @@ Tipikus használat:
     reading_processor.addreadingstolevel10(celebration, readings)
 """
 
+import copy
 import re
 from typing import Dict, Any, Optional, List
 
@@ -25,6 +26,86 @@ import Levenshtein
 
 from .error_handler import error
 from . import part_processor
+
+
+# A Mise nézeten megjelenő tételek short_title-jei - lásd a web/src/lib/
+# parts.ts MISE_TETELEK listáját, ez a Python-oldali megfelelője (a két
+# oldal szándékosan nem oszt meg kódot, de a listának egyeznie kell).
+MISE_TETELEK = [
+    'kezdőének', 'könyörgés', 'felajánló könyörgés',
+    'prefáció', 'áldozási ének', 'áldozás utáni könyörgés',
+]
+
+
+def hasOwnMiseTetelek(parts: Optional[List[Any]]) -> bool:
+    """Igaz, ha a parts listában van legalább egy miseproprium-tétel."""
+    return any(
+        isinstance(part, dict) and part.get('short_title') in MISE_TETELEK
+        for part in (parts or [])
+    )
+
+
+def extractMiseTetelek(parts: Optional[List[Any]]) -> List[Any]:
+    """
+    A parts listából csak a miseproprium-tételek (lásd MISE_TETELEK), az
+    eredeti sorrendben megtartva, mélymásolatként - hogy egy később
+    hozzáadott "propria" címke (vagy bármilyen más utólagos módosítás) ne
+    hasson vissza a forrás (vasárnapi) celebration-re, se a korábban már
+    kiszolgált napok másolataira.
+    """
+    return [
+        copy.deepcopy(part) for part in (parts or [])
+        if isinstance(part, dict) and part.get('short_title') in MISE_TETELEK
+    ]
+
+
+def inheritSundayMisePropers(
+    celebration: Dict[str, Any],
+    sunday_mise_parts: Optional[List[Any]],
+    sunday_name: Optional[str]
+) -> bool:
+    """
+    Miseproprium öröklése az évközi idő köznapjain, a hét vasárnapjáról.
+
+    A misekönyv szerint az évközi idő köznapjain "szabadon választható" a
+    mise - ott a vasárnapi (vagy egy tetszőleges időszaki) mise szövegei
+    használhatók. Csak EBBEN a szezonban örökölünk (nem adventben,
+    karácsonyi időben, nagyböjtben, húsvéti időben - ott a köznapoknak
+    saját miséjük van, ami nekünk nincs meg, lásd a terv "Még hiányzó
+    adat" szakaszát) - hamis adatot nem írunk ki, inkább hiányjelzés marad
+    azokon a napokon.
+
+    In-place egészíti ki celebration['parts']-ot a vasárnap miseproprium-
+    tételeivel, mindegyiken "propria" címkével (a vasárnap neve), HA:
+    - season == '5' (évközi idő)
+    - level == '13' (köznap)
+    - a celebrationnek még nincs saját miseproprium-tétele
+    - van követhető vasárnapi forrás
+
+    Args:
+        celebration: Az ünnep adatai (már a parts feldolgozva)
+        sunday_mise_parts: A hét vasárnapjának miseproprium-tételei
+            (extractMiseTetelek eredménye - FONTOS: minden hívásnál saját,
+            friss mélymásolatot kell adni, nem ugyanazt a listát több napra)
+        sunday_name: A vasárnap neve (a "propria" címke szövege)
+
+    Returns:
+        bool: True, ha történt öröklés
+    """
+    if celebration.get('season') != '5':
+        return False
+    if celebration.get('level') != '13':
+        return False
+    if hasOwnMiseTetelek(celebration.get('parts')):
+        return False
+    if not sunday_mise_parts:
+        return False
+
+    for part in sunday_mise_parts:
+        part['propria'] = sunday_name
+
+    celebration['parts'] = (celebration.get('parts') or []) + sunday_mise_parts
+    return True
 
 
 def createReadingIds(celebration: Dict[str, Any], day: Dict[str, Any]) -> bool:
