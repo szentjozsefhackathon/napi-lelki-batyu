@@ -1,0 +1,403 @@
+# A statikus oldalak újratervezése
+
+> Állapot: folyamatban · 2026-12-05
+
+## Cél
+
+A `static/` alatti öt kézzel írt, jQuery+Bootstrap-alapú HTML helyett egy
+egységes, könyv-tipográfiájú, nyomtatható statikus oldal, amit az Astro épít a
+CI-ban a már commitolt JSON-okból. A végén igaz lesz:
+
+- Hat nézet él: **címlap**, **naptár**, **heti direktórium**, **napi címlap**,
+  **Mise**, **Olvasmányok**.
+- A generált ablak (−30 nap … +9 hónap) minden napjának minden nézete előre
+  generált HTML, saját, könyvjelzőzhető címen — és **az ablakon kívülre soha nem
+  mutat link**.
+- A Mise és az Olvasmányok lap A4-re nyomtatva használható papírként.
+- A `*.json` API-címek (`2026.json`, `2026-12-06.json`, `igenaptar.json`)
+  változatlanul működnek — a KAPP nem törik el.
+- A generált HTML **nem kerül a repóba**, csak a forrás.
+- **Hamis adatot nem írunk ki**: amink nincs, arról azt írjuk, hogy nincs meg.
+
+## Döntések
+
+- **Astro SSG, a build a CI-ban fut** — nem Eleventy (komponens-szintű CSS és
+  `getStaticPaths` kell), és nem kliensoldali renderelés. Mivel a build csak a
+  már commitolt JSON-okat olvassa (a `breviar.sk`-t nem), futhat GitHub
+  Actionsben — így az előre generált lapok sehol nem hízlalják a repót.
+- **A munka külön ágon indul**, és csak néhány iteráció után kerül a `main`-be.
+- **Generálási ablak: −30 nap … +9 hónap** (kb. 300 nap, ~2200 lap). A JSON
+  API-ban továbbra is a teljes évek vannak — az ablak csak a HTML-lapokra
+  vonatkozik. Ebből következik az ütemezett újraépítés és az ablakszél-szabály
+  (lásd lent). Visszafelé a heti direktóriumban négy lapozás után elérjük az
+  ablak szélét — ez tudatosan vállalt, a múlt nem a fő használati eset. Egyetlen
+  konstans a `src/data/batyu.ts`-ben, ha mégis tágítani kell rajta.
+- **Előre generált lapok + `?date=` átirányítók** — a tartalom szerveroldalon
+  rendelődik (JS nélkül is olvasható, azonnal fest, keresőbe kerül), de a
+  könyvjelzős `?date=ma` alakú címek is élnek, vékony átirányító lapokkal.
+- **Saját CSS, nincs framework** — a Bootstrap nem ad misekönyv-tipográfiát, a
+  nyomtatási stílusait pedig felül kellene írni. A jQuery és a Bootstrap kikerül.
+- **Egységes könyv-tipográfia minden nézeten**, csak világos témában. A
+  direktórium-nézetünk emiatt látványosan más lesz, mint a nyomtatott
+  direktórium (`direktorium.jpg`) — ez tudatos: kevesebb adatunk van, és a
+  nyomtatott lap túlzsúfolt.
+- **Ünneplés az URL-ben névből képzett sluggal, egynél elhagyva.**
+  Sorszámos tartalék cím nem kell: a linkek pár év alatt úgyis elavulnak.
+- **Köznapi olvasmányok az alapértelmezés**, a saját olvasmányok külön címen.
+- **A nyomtatás azt viszi papírra, ami a képernyőn nyitva van** — nincs külön
+  nyomtatási kapcsoló.
+- **Miseproprium öröklése csak az évközi idő köznapjain** (`season: 5`), mert a
+  misekönyv szerint ott „szabadon választható" a mise, tipikusan az előző
+  vasárnapról. Advent, karácsonyi idő, nagyböjt és húsvéti idő köznapjainak
+  **saját könyörgése van, ami nekünk nincs meg** — ott nem örökölünk, hanem
+  kiírjuk, hogy saját szöveg jár, és hiányzik.
+- **Az átvett szöveget `propria` mező jelöli** (nem `inheritedFrom`), emberi
+  szöveggel: „évközi 3. vasárnap", „szentek könyörgéseiből". A forrásadatban
+  csak hivatkozás áll, a generátor oldja fel és másolja be.
+- **Nem új mező és nem új fájl: a forrás eredeti mezőit adjuk tovább.** A `text`
+  HTML-tartalma teszi a frontendet HTML-foltozóvá — de a szerkezet a
+  `readings/*.json`-ban **már megvan**, csak a `part_processor` lapítja össze és
+  dobja el. Az egyetemes könyörgésnek a forrásban `intro`, `prayers[]`, `outro`
+  mezője van; a zsoltárnál a `response`, `verses`, `tone` már most átmegy a
+  kimenetbe. A teendő tehát: a lapos `text` mellett **minden part adja tovább
+  azt, amiből készült**. A frontend ezeket használja, és csak ha nincsenek,
+  esik vissza a `text`-re. Új `YYYY_full.json` nem készül: már most öt alakja
+  van ugyanannak az adatnak. Méretkapu sem kell — az `intro`+`prayers`+`outro`
+  a teljes forráskészletben 299 KB, a `2026.json` pedig 5,92 MB.
+- **A nézetek neve „Mise" és „Olvasmányok"** — az „Oltárnál / Ambónál" pontosabb
+  volna, de azt félre lehet érteni úgy, mintha innen akarnánk felolvastatni.
+- **A `dev_server.py` megszűnik** — az Astro dev-szervere a `public/`-ból a
+  JSON-okat is kiszolgálja, tehát egy `npm run dev` mindent mutat.
+
+## A tipográfia forrása
+
+A `misekonyv.jpg` és `misekonyv_2.jpg` a mérvadó; az `olvasmanyok_ff.jpg`,
+`olvasmanyok_feketefeher.jpg` és `hivek_konyorgese.jpg` a tartalmi tagolásra ad
+mintát; a `direktorium.jpg` / `direktorium2.jpg` csak impulzus.
+
+| Elem | A könyvben | Nálunk |
+|---|---|---|
+| élőfej | piros kiskapitális + oldalszám | időszak + hónap, illetve az ünnep neve |
+| nap címe | középre, fekete félkövér antikva | `title` |
+| alcím | piros, középre („Reggeli misén") | `propria` címke, ha van |
+| tételcím | **PIROS KAPITÁLIS**, a törzzsel azonos fokozatban | `short_title` |
+| szentírási hely | piros, jobbra zárva, a címmel egy sorban | `ref` |
+| Dicsőség / Hitvallás | **FEKETE** kapitális, önálló sor | `gloria` / `credo` |
+| prefáció | egy piros sor + oldalszám | cím + kinyitható szöveg |
+| törzsszöveg | fekete antikva, értelmi sorokra tördelve, nem sorkizárt | `text`, a sortörések mentén |
+| olvasmányválasztó | *„Köznapi olv.:" / „Saját olv.:"* piros dőlt | ugyanígy, az el nem fogadott áthúzva |
+| „vagy" | piros `v.` | ugyanígy |
+
+Betű: **EB Garamond** (OFL, a képen látható régi stílusú számjegyekkel),
+`@fontsource` npm-csomagból, önállóan kiszolgálva — nincs külső CDN-hívás.
+
+## URL-séma
+
+```
+/                                    címlap (mai kártya)
+/naptar/2026/                        a mostani tömör táblázat
+/het/2026-advent-2/                  heti direktórium (vasárnap–szombat)
+/2026-12-06/                         napi címlap
+/2026-12-06/mise/                    Mise  (egy ünneplés: maga a lap)
+/2026-01-03/mise/                    Mise  (több ünneplés: választó)
+/2026-01-03/mise/jezus-szent-neve/
+/2026-12-06/olvasmanyok/             Olvasmányok, köznapi
+/2026-01-03/olvasmanyok/jezus-szent-neve/
+/2026-01-03/olvasmanyok/jezus-szent-neve/sajat/
+
+könyvjelzős belépők (átirányítanak):
+/nap?date=ma          /mise?date=2026-12-06      /olvasmanyok?date=holnap
+megőrzött régi címek:
+/nap.html?date=…      /naptar.html   /ma.html   /holnap.html
+```
+
+A GitHub Pages aldomain alatt szolgál ki (`/napi-lelki-batyu/`), ezért az Astro
+`base` beállítása kötelező, és minden belső hivatkozásnak ezt kell használnia.
+
+## A hét meghatározása
+
+A heti nézet **vasárnaptól szombatig** tart, és a nevét a vasárnap
+celebrationjéből kapja (`seasonText` + `week`). Nem `(season, week)` páronként
+csoportosítunk, mert a szezonazonosító hét közben is változhat (pl. advent I →
+advent II december 17-én), és az kettévágna egy hetet.
+
+## A generálási ablak következményei
+
+1. **Ütemezett újraépítés kell.** Az ablak a build napjához képest csúszik, tehát
+   ha hónapokig nincs push, elfogynak a jövőbeli lapok. Heti `schedule` a
+   workflowba bőven elég (az ablak 9 hónap). Vigyázni kell rá, hogy a GitHub 60
+   nap inaktivitás után felfüggeszti az ütemezett workflow-kat.
+2. **Ablakszél-szabály: ablakon kívüli napra soha nem mutat link.** Ez nem egy
+   nézet szabálya, hanem az egész oldalé, mert napra négy helyen hivatkozunk:
+
+   | Hol | Mi történik az ablak szélén |
+   |---|---|
+   | naptár | a sor megmarad a direktórium-információval, de nem kattintható |
+   | heti direktórium | a kilógó napok kártyája megjelenik, nézet-gombok nélkül |
+   | heti lapozó | ha a szomszéd héten egy nap sincs az ablakban, a gomb eltűnik |
+   | napi lap navigációja | az előző/következő nap és vasárnap gombja eltűnik, ha kifutna |
+
+   Egyetlen közös segédfüggvény dönt (`ablakban(datum)`), és minden
+   nap-hivatkozás rajta megy keresztül — így nem fordulhat elő, hogy egy új
+   nézetben megint kicsúszik egy link.
+
+   Heti lap akkor készül, ha a hétnek **legalább egy** napja az ablakban van;
+   a részben kilógó határhét tehát létezik, csak a kilógó napjai nem
+   kattinthatók.
+3. **404-es lap.** Ablakon kívüli napra kézzel beírt cím esetén a 404 elmagyarázza
+   a helyzetet, és felkínálja a naptárat meg a nap nyers JSON-ját. Kliensoldali
+   pótrenderelés nem lesz — az megduplázná a renderelő logikát.
+
+## Checklist
+
+### 1. fázis — váz és futószalag
+
+- [ ] Új ág létrehozása a munkának
+      → kész, ha: a `git branch --show-current` nem `main`-t ad
+- [ ] `web/` Astro-projekt felállítása (`npm create astro`), `astro.config.mjs`
+      `site` + `base: '/napi-lelki-batyu'` beállítással
+      → kész, ha: `npm run build` hibátlanul lefut és ad egy `dist/index.html`-t
+- [ ] Prebuild lépés, ami a `static/*.json`-t és a `napi_batyuk/*.json`-t a
+      `web/public/` alá másolja; a `web/public/` gitignore-olt
+      → kész, ha: `dist/2026.json`, `dist/2026-12-06.json` és
+      `dist/igenaptar.json` létezik a build után
+- [ ] `static.yml` átírása: Python-validálás marad, utána `npm ci` + `npm run
+      build`, és a feltöltött könyvtár a `web/dist/`
+      → kész, ha: a workflow lefut egy próba-pusholással, és a Pages a régi
+      `*.json` címeken is kiszolgál
+- [ ] Heti `schedule` hozzáadása a deploy-workflowhoz (csúszó ablak)
+      → kész, ha: a workflow `on:` blokkjában ott a `schedule`, és egy kézi
+      `workflow_dispatch` futás is zöld
+- [ ] A `dev_server.py` törlése, miután az `npm run dev` kiváltotta
+      → kész, ha: `npm run dev` alatt a `/2026-12-06/` lap és a
+      `/2026-12-06.json` is elérhető
+
+### 2. fázis — könyv-tipográfia alapréteg
+
+- [ ] `src/styles/konyv.css`: színtokenek (`--tinta`, `--rubrika`, papír),
+      EB Garamond beállítása `@fontsource`-ból, alap sortáv és mértékvonal
+      → kész, ha: egy próbalapon a piros kapitális tételcím és a fekete törzs a
+      `misekonyv.jpg`-vel összevetve egy fokozatban áll
+- [ ] `src/styles/print.css`: A4 álló, egy hasáb, bő margó, navigáció elrejtve,
+      élőfej/élőláb a nyomtatott lapon
+      → kész, ha: a böngésző nyomtatási előnézetében egy mise lap margói és
+      betűmérete A4-en olvashatók, és nincs rajta navigáció
+- [ ] `src/layouts/Konyv.astro`: közös váz (fejléc, élőfej, lábléc, navigáció)
+      → kész, ha: mind a hat nézet ebből származik
+
+### 3. fázis — adatréteg az Astro oldalán
+
+- [ ] `src/data/batyu.ts`: a napi JSON-ok beolvasása build-időben, és az ablak
+      (−30 nap … +9 hónap) kiszámítása egyetlen hangolható konstansból
+      → kész, ha: egy próba-oldal kiírja az ablak első és utolsó napját, és a
+      napok számát (várhatóan ~300)
+- [ ] `ablakban(datum)` segédfüggvény, és egy `NapLink.astro` komponens, ami
+      ezen keresztül dönti el, hogy hivatkozást vagy sima szöveget ad
+      → kész, ha: egységteszt zöld az ablak két szélére, és a kódban **egyetlen
+      helyen sem** készül nap-hivatkozás a `NapLink` megkerülésével
+- [ ] `src/lib/slug.ts`: magyar ékezetek kezelése, ütközésfeloldás
+      → kész, ha: egységteszt zöld a „Jézus Szent Neve" → `jezus-szent-neve` és
+      az azonos nevű ünneplések megkülönböztetésére
+- [ ] `src/lib/hetek.ts`: vasárnap–szombat hetek és a heti címke képzése
+      → kész, ha: az ablak minden napja pontosan egy héthez tartozik, és egy
+      szezonhatáron átnyúló hét (pl. 2026. december 13–19.) nem törik ketté
+- [ ] `src/lib/parts.ts`: a `parts`/`parts2` csoportosítása, a tömb típusú
+      részek kezelése (lásd a szabályt lent), a `propria` címke kiolvasása, a
+      forrásból származó szerkezetes mezők (`intro`/`prayers`/`outro`,
+      `verses`/`response`/`tone`) használata ha vannak, különben visszaesés a
+      `text`-re, és a part ismeretlen mezőinek továbbadása
+      → kész, ha: a 2026-os összes napra lefut hibátlanul egy ellenőrző script,
+      és a húsvéti vigília (2026-04-05) mind a hét olvasmányát sorrendben, a
+      saját zsoltárával adja vissza, a két rövidebb formát pedig alternatívaként
+
+**A `parts` olvasásának szabálya** (a 2026-04-05-i vigíliából visszafejtve):
+a lista **sorrendje tartalmi** — az azonos `short_title`-ű elemek egymás utáni
+tételek, nem alternatívák (a vigílián hét olvasmány van, mindegyik a saját
+zsoltárával). **Alternatívát az jelöl, hogy egy elem maga is lista**, és a
+benne lévő tételek `cause` mezője mondja meg a különbséget („rövidebb forma",
+„A évben"). Ha nincs `cause`, az azt jelenti, hogy szabadon választható.
+A frontend ezt az egy szabályt ismeri, kivétel nélkül.
+
+### 4. fázis — nézetek
+
+- [ ] `DirektoriumKartya.astro`: ünnep neve + rangja + liturgikus szín,
+      olvasmányhelyek (köznapi/saját bontásban), Dicsőség/Hitvallás jelzés,
+      zsolozsmás kötet + zsoltáros hét, bűnbánati jel
+      → kész, ha: 2026-01-03 (két ünneplés, saját olvasmányokkal) és 2026-12-25
+      (három mise) helyesen jelenik meg
+- [ ] Címlap: mai kártya + a mai nap nézet-gombjai, alatta egyenrangú
+      **Holnap** és **Heti liturgikus rend** gomb, majd naptár és leírás
+      → kész, ha: a gyökér betölt, és mindhárom gomb jó helyre visz
+- [ ] Heti direktórium (`/het/…`): hét nap kártyája, lapozás előre-hátra
+      → kész, ha: az ablak hetei elérhetők lapozással, a lapozás az év- és
+      szezonhatárt is átlépi
+- [ ] Ablakszél a heti nézetben: a határhéten a kilógó napok kártyája
+      nézet-gombok nélkül jelenik meg, és a legrégebbi héten nincs
+      „előző hét" gomb
+      → kész, ha: visszalapozva a legrégebbi hétig egyetlen kattintás sem vezet
+      404-re, és a build után egy linkellenőrző a `dist/`-en nem talál az
+      ablakon kívülre mutató belső hivatkozást
+- [ ] Naptár (`/naptar/2026/`): a mostani tömör táblázat átemelve a könyv-
+      stílusba, horgonnyal a mai napra, az ablakon kívüli napok link nélkül
+      → kész, ha: a `naptar.html` mostani információtartalma hiánytalanul
+      megvan, `#2026-12-06` a megfelelő sorra ugrik, és egy ablakon kívüli nap
+      (pl. 2025-03-01) szövegként jelenik meg, nem hivatkozásként
+- [ ] Napi címlap (`/2026-12-06/`): fenn a direktórium-kártya, utána a
+      nézet-linkek, majd ünneplésenként lenyíló olvasmányok
+      → kész, ha: többünneplésű napon mindegyik ünneplés megjelenik, és a
+      Mise/Olvasmányok link ünneplésenként a jó lapra visz
+- [ ] A napi lap navigációja (előző/következő nap és vasárnap, heti nézet, ma)
+      → kész, ha: az ablak első napján nincs „előző nap", az utolsón nincs
+      „következő nap", és a „ma" gomb mindig él
+- [ ] Olvasmányok nézet: olvasmány, zsoltár (válasz-ismétléssel), szentlecke,
+      alleluja, evangélium; a cím alatt az áthúzott/vastag köznapi–saját
+      választó; az egyetemes könyörgések nyomtatásban új oldalon
+      → kész, ha: 2026-01-20 (két egyetemes könyörgés a közösből) mindkettőt
+      címmel mutatja, és nyomtatásban külön oldalra kerülnek
+- [ ] Több hívek könyörgése esetén a „Hívek könyörgése" cím alatti választó a
+      `title` alapján (ha nincs `title`, a `text` első pár szava)
+      → kész, ha: 2026-01-07 (egy cím nélküli és egy címmel bíró) is olvasható
+      választót ad
+- [ ] Mise nézet: kezdőének, könyörgés, Dicsőség, Hitvallás, felajánló
+      könyörgés, prefáció (kinyitható), áldozási ének, áldozás utáni könyörgés
+      → kész, ha: 2026-12-06 lapja a `misekonyv_2.jpg` tételsorrendjét és
+      tipográfiáját követi, és egy A4-re fér
+- [ ] Miseproprium nélküli napon a lap megjelenik a meglévő tételekkel, a
+      hiányzók helyén **nevesített hiányjelzéssel** („saját könyörgés — nincs
+      meg nálunk"), öröklés nélkül
+      → kész, ha: 2026-12-07 (adventi köznap) lapja nem mutat vasárnapi
+      könyörgést, hanem kiírja a hiányt
+- [ ] 404-es lap
+      → kész, ha: ablakon kívüli napra beírt cím értelmes lapot ad a naptár
+      linkjével és a nap JSON-jával
+
+### 5. fázis — címek és átmenet
+
+- [ ] `?date=` belépőlapok (`/nap`, `/mise`, `/olvasmanyok`), kezelve a
+      `ma` / `today` / `holnap` / `tomorrow` kulcsszavakat
+      → kész, ha: `/mise?date=ma` a mai mise lapra visz, JS-sel és
+      `<meta refresh>`-sel is
+- [ ] A régi címek megőrzése (`nap.html`, `naptar.html`, `ma.html`,
+      `holnap.html`, `index.html`) átirányító lapként
+      → kész, ha: mind az öt régi cím a megfelelő új lapra visz
+
+### 6. fázis — adatréteg (Python, lokális futtatás + commit)
+
+- [ ] `part_processor`: a prefáció címének kibontása a `text` elejéről önálló
+      `title` mezőbe
+      → kész, ha: 2026 minden prefáció-partjának van `title`-je, és a `text`-ből
+      eltűnt a megismételt cím
+- [ ] `propria` mező bevezetése a part-okon (emberi címke), kezdve az
+      egyetemes könyörgések közös forrásának megjelölésével
+      → kész, ha: 2026-01-20 két egyetemes könyörgése `propria: "szentek
+      könyörgéseiből"` címkét kap, és az `API.md` leírja a mezőt
+- [ ] Miseproprium öröklése **kizárólag** az évközi idő (`season: 5`)
+      köznapjain, az előző vasárnapról, `propria` címkével
+      → kész, ha: egy évközi köznap (pl. 2026-02-09) mise lapján ott a vasárnapi
+      kezdőének a vasárnap nevével címkézve, egy adventi köznapon (2026-12-07)
+      viszont nincs öröklés, és a `validate_igenaptar.py` zölden fut
+- [ ] `part_processor`: a forrás eredeti, szerkezetes mezői menjenek át a
+      kimenetbe a lapos `text` mellé — konkrétan az egyetemes könyörgés
+      `intro`, `prayers[]`, `outro` mezője, amit ma eldob (a zsoltár
+      `response`/`verses`/`tone` mezőinél ez már így működik, az a minta)
+      → kész, ha: 2026-12-06 egyetemes könyörgésén ott van mind a három mező,
+      és a `hivek_konyorgese.jpg` elrendezése előáll belőlük a frontenden
+- [ ] A több hívek könyörgése a szabályos alternatíva-szerkezetbe kerüljön:
+      egyetlen `parts`-elem, ami maga lista — ne egymás melletti tételek.
+      `cause` egyelőre nem kerül rájuk (= szabadon választható)
+      → kész, ha: 2026-01-13 `parts2`-ében a két könyörgés egyetlen beágyazott
+      listát alkot, és a frontend külön eset nélkül, az általános
+      alternatíva-kezeléssel jeleníti meg
+
+### 7. fázis — zárás
+
+- [ ] `README.md`, `DEVELOPMENT.md`, `API.md` frissítése: új mappastruktúra, a
+      CI-ban futó Astro-build, a generálási ablak, a `propria` mező, az
+      egyetemes könyörgés átadott `intro`/`prayers`/`outro` mezői, az
+      alternatívák szerkezete, **és egy szakasz arról, milyen adat hiányzik
+      még** (lásd lent)
+      → kész, ha: a `DEVELOPMENT.md` mappafája egyezik a valósággal, és az
+      `API.md`-ben szerepel a hiányzó adatok listája
+- [ ] A régi `static/*.html`, `igenaptar.css` eltávolítása
+      → kész, ha: a `static/` alatt már csak generált `*.json` és az
+      `images.zip` marad
+- [ ] Build-idő mérése a CI-ban
+      → kész, ha: a teljes deploy ideje ismert, és 10 percen belül van
+- [ ] Összefésülés a `main`-be, néhány iteráció és átnézés után
+      → kész, ha: a `main`-re pusholt változat a Pages-en él, és a `2026.json`
+      továbbra is kiszolgálódik
+
+## Ismert korlát: a közös választása (nem most oldjuk meg)
+
+Egy szent emléknapján gyakran **választható, melyik közösből merítünk** — Szent
+Balázs „püspök és vértanú", tehát a könyörgés, a felajánló könyörgés, az
+áldozás utáni könyörgés és a hívek könyörgése jöhet a vértanúk vagy a
+lelkipásztorok közöséből. A lényeg, hogy ezeknek **együtt** kell váltaniuk.
+
+Ma ezt semmi nem köti össze: a generátor mindent egyetlen `parts` listába tesz,
+nincs külön „propria" és „readings" fogalom, és a `parts`/`parts2` bináris csak
+a köznapi–saját olvasmány tengelyt fedi le, a közös választását nem.
+
+**A nyersanyag viszont megvan.** A celebration `comunia` mezője (2026-ban 61
+ünneplésnél kitöltött) felsorolja a szóba jöhető közösöket, azonosítóval:
+
+```json
+"comunia": [
+  {"#text": "vértanú férfi", "@Id": "6"},
+  {"#text": "lelkipásztorok – püspökök", "@Id": "2"}
+]
+```
+
+**A megoldás iránya:** ahogy az ünnep megkapja a közösei listáját, úgy kapjon
+**minden érintett part is egy `comunia` címkét** arról, melyikből való. Ha két
+hívek könyörgése van, az egyiken „vértanú férfi", a másikon „lelkipásztorok –
+püspökök" áll — és a frontend ez alapján szűr. A címkézetlen tételek
+(olvasmány, zsoltár, evangélium) mindig látszanak. Egy kapcsoló a lap tetején
+így az összes azonos közöshöz tartozó tételt együtt váltja.
+
+**Amiért ez nem megy most, magától:** a part-okon ma nincs ilyen címke, és
+automatikusan nem lehet megbízhatóan kitalálni. A hívek könyörgései *gyakran*
+párhuzamosak a `comunia` listával, sorrendben is (Szent Balázs → „31. A
+VÉRTANÚKRÓL" + „32. A PÁPÁKRÓL VAGY LELKIPÁSZTOROKRÓL") — **de nem mindig:**
+Boldog Özsébnél a `comunia` *lelkipásztorok – papok*, a könyörgés viszont „36.
+A SZENT FÉRFIAKRÓL"; Szent Anszgárnál egy közös szerepel, de két könyörgés
+tartozik hozzá. Jó heurisztika tehát, nem azonosság. A címkét a `readings/`
+forrásadatban kell kézzel felvinni, és a generátornak csak továbbadnia.
+
+**Amit most kell megtennünk, hogy később ne fájjon:** a `src/lib/parts.ts` ne
+dobja el a part ismeretlen mezőit — így a `comunia` címke megjelenésekor elég
+lesz a szűrést és a kapcsolót hozzátenni, a renderelőt nem kell bántani.
+
+Ehhez kapcsolódik egy **most javítandó** hiba is: a több hívek könyörgése ma a
+`parts` legfelső szintjén, egymás mellett áll, tehát formailag sorozatnak
+látszik, holott liturgikusan választás. A helyes alak a szabályos
+alternatíva-szerkezet: egyetlen `parts`-elem, ami maga egy lista a két
+könyörgéssel. `cause` egyelőre nincs bennük — ez azt jelenti, hogy szabadon
+választható. Ha majd lesz `comunia` címke, az kerül rájuk, és ugyanaz a
+kapcsoló válik pontosabbá. Ettől a frontendben nem kell kivétel.
+
+## Még hiányzó / kiszámolandó adat
+
+Ez a lista az `API.md`-be is bekerül, hogy ne csak a tervben éljen:
+
+- **Advent, karácsonyi idő, nagyböjt és húsvéti idő köznapjainak saját
+  miséje** (kezdőének, könyörgés, felajánló és áldozás utáni könyörgés,
+  áldozási ének). Amíg nincs meg, ezeken a napokon hiányjelzés áll.
+- **Prefáció-hivatkozás** a saját prefáció nélküli napokon (melyik időszaki
+  prefáció jár).
+- **Zsoltár strukturált alakja**: az akcentusjelek, a `*` és a `†` adatként, nem
+  `<u>`/`<sup>` HTML-ként — ez kell a hiteles zsoltár-tördeléshez.
+- **`comunia` címke a part-okon**: melyik közösből való az adott könyörgés,
+  felajánló könyörgés, áldozás utáni könyörgés és hívek könyörgése. Kézi
+  adatmunka a `readings/` alatt (lásd a „Ismert korlát" szakaszt).
+- A nyomtatott direktórium további mezői, ha egyszer közelíteni akarjuk:
+  zsolozsma-részletek (Oi., Ed., Bi.), az eucharisztikus ima megkötései, búcsúk,
+  „idén elmarad" megjegyzések, parancsolt ünnep jelzése, gyertya- és
+  virágszámok (GY/V).
+
+## Teendők a felhasználónál
+
+- A 6. fázis minden lépése után **lokálisan kell futtatni a `generate.py`-t**, és
+  a frissült `static/` + `napi_batyuk/` kimenetet commitolni — a CI ezt nem
+  tudja megtenni (a `breviar.sk` Cloudflare mögött van).
+- Az ág átnézése és a `main`-be olvasztás jóváhagyása.
