@@ -10,8 +10,22 @@ információkat és imádságokat.
 
 https://szentjozsefhackathon.github.io/napi-lelki-batyu/
 
-- **Naptár nézet** (egy év összefoglalva): https://szentjozsefhackathon.github.io/napi-lelki-batyu/naptar.html
-- **Napi nézet** (egy konkrét nap): https://szentjozsefhackathon.github.io/napi-lelki-batyu/?date=2024-06-30
+A frontend egy Astro-oldal (`web/`, lásd a `plans/` könyvtárban a
+"statikus oldalak újratervezése" tervet), könyv-tipográfiával, nyomtatható
+Mise- és Olvasmányok-lappal:
+
+- **Naptár nézet** (egy év összefoglalva, tömören):
+  https://szentjozsefhackathon.github.io/napi-lelki-batyu/naptar/2026/
+- **Heti direktórium** (egy liturgikus hét, vasárnaptól szombatig):
+  https://szentjozsefhackathon.github.io/napi-lelki-batyu/het/2026-12-06/
+- **Napi nézet** (egy konkrét nap címlapja):
+  https://szentjozsefhackathon.github.io/napi-lelki-batyu/2026-12-06/
+- **Mise** / **Olvasmányok** (nyomtatható lapok):
+  .../2026-12-06/mise/ és .../2026-12-06/olvasmanyok/
+- Könyvjelzős belépő is van: .../nap?date=ma, .../mise?date=2026-12-06, stb.
+
+A HTML-lapok egy gördülő ablakra (-30 nap / +9 hónap) készülnek - a nyers
+JSON-adat (lásd lent) ettől függetlenül a teljes generált évekre elérhető.
 
 ---
 
@@ -96,4 +110,4 @@ van leírva.
 
 ---
 
-**Utolsó frissítés:** 2026-12-04
+**Utolsó frissítés:** 2026-12-05

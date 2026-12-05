@@ -398,18 +398,27 @@ A frontend ezt az egy szabályt ismeri, kivétel nélkül.
 
 ### 7. fázis — zárás
 
-- [ ] `README.md`, `DEVELOPMENT.md`, `API.md` frissítése: új mappastruktúra, a
+- [x] `README.md`, `DEVELOPMENT.md`, `API.md` frissítése: új mappastruktúra, a
       CI-ban futó Astro-build, a generálási ablak, a `propria` mező, az
       egyetemes könyörgés átadott `intro`/`prayers`/`outro` mezői, az
       alternatívák szerkezete, **és egy szakasz arról, milyen adat hiányzik
       még** (lásd lent)
-      → kész, ha: a `DEVELOPMENT.md` mappafája egyezik a valósággal, és az
-      `API.md`-ben szerepel a hiányzó adatok listája
-- [ ] A régi `static/*.html`, `igenaptar.css` eltávolítása
-      → kész, ha: a `static/` alatt már csak generált `*.json` és az
-      `images.zip` marad
-- [ ] Build-idő mérése a CI-ban
-      → kész, ha: a teljes deploy ideje ismert, és 10 percen belül van
+      → kész, ellenőrizve: a `DEVELOPMENT.md` mappafája a `web/` projektet is
+      leírja, a `static.yml`-ről szóló szakasz az Astro-buildet és a heti
+      `schedule`-t dokumentálja; az `API.md`-ben megvan a `propria`, az
+      `intro`/`prayers`/`outro`, és a "Még hiányzó / kiszámolandó adat"
+      szakasz; a `README.md` "Az eredmény" linkjei az új URL-sémára mutatnak
+- [~] A régi `static/*.html`, `igenaptar.css` eltávolítása - **egyelőre
+      szándékosan megtartva.** A felhasználó jelezte, hogy a régi
+      fájlokból még szeretne mutatni/tanulni, mielőtt törlünk - ez marad
+      nyitott pont a `main`-be olvasztás előtt
+      → kész lesz, ha: a felhasználó jóváhagyja a törlést, és utána a
+      `static/` alatt már csak generált `*.json` és az `images.zip` marad
+- [~] Build-idő mérése a CI-ban - **nincs ellenőrizve: push-jóváhagyásra vár**
+      (lásd a static.yml 1. fázisbeli megjegyzését). Lokálisan a teljes
+      `npm run build` 1656 oldalra ~2-6 másodperc (a `npm ci`
+      függőségtelepítés ehhez képest lesz a CI-ban a domináns idő) - ez
+      biztató jel, de a tényleges CI-futás nincs mérve
 - [ ] Összefésülés a `main`-be, néhány iteráció és átnézés után
       → kész, ha: a `main`-re pusholt változat a Pages-en él, és a `2026.json`
       továbbra is kiszolgálódik

@@ -26,25 +26,51 @@ napi-lelki-batyu/
 │   ├── commentaries.json                   # Kommentárok
 │   └── errors.txt                          # Feldolgozási hibák napló
 │
-├── static/                       # Frontend + a "nagy" generált JSON (commitolt build-eredmény)
-│   │                                        # A frontend-fájlokat kézzel karbantartjuk, a
-│   │                                        # *.json-okat a generate.py írja - együtt vannak,
-│   │                                        # mert a deploy és a lokális teszt is ugyanebből a
-│   │                                        # mappából szolgál ki mindent:
-│   ├── index.html, ma.html, holnap.html,   # Frontend HTML oldalak
-│   │   nap.html, naptar.html
-│   ├── igenaptar.css                       # Frontend stílus
-│   ├── images.zip                          # Frontend képek
-│   ├── readme.md                           # Frontend-specifikus megjegyzések
+├── static/                       # A "nagy" generált JSON (commitolt build-eredmény) +
+│   │                                        # a régi, jQuery-alapú frontend maradványai
+│   ├── index.html, ma.html, holnap.html,   # RÉGI frontend HTML oldalak - a web/ Astro-
+│   │   nap.html, naptar.html               # projekt váltja ki őket, egyelőre szándékosan
+│   ├── igenaptar.css                       # megtartva referenciaként (lásd a plans/ alatti
+│   │                                        # tervet), törlésük a main-be olvasztás előtti
+│   │                                        # nyitott pont
+│   ├── images.zip                          # Frontend képek (megmarad)
 │   │
 │   ├── 2024.json                           # Teljes év (komplex, types-elhöz)
 │   ├── 2024_simple.json                    # Teljes év (egyszerű)
 │   ├── 2024_index.json                     # Indexek (gyors kereséshez)
-│   └── igenaptar.json                      # Szűrt verzió (frontend számára)
+│   └── igenaptar.json                      # Szűrt verzió (-30 nap / +365 nap, lásd API.md)
 │
 ├── napi_batyuk/                   # Napi fájlok egyesével (a bulk, ~1000+ fájl,
 │   ├── 2024-01-15.json           # commitolt build-eredmény, de a static/-tól
 │   └── ...                       # elkülönítve, hogy ne vegyüljön a kisebb résszel)
+│
+├── web/                           # Az ÚJ frontend: Astro-projekt (lásd a plans/ alatti
+│   │                                        # "statikus oldalak újratervezése" tervet)
+│   ├── astro.config.mjs                    # base: /napi-lelki-batyu (GitHub Pages aldomain)
+│   ├── scripts/copy-data.mjs               # static/*.json + napi_batyuk/*.json -> web/public/
+│   │                                        # (predev/prebuild npm-hook, lásd package.json)
+│   ├── src/
+│   │   ├── data/batyu.ts                   # Napi JSON-ok beolvasása build-időben; a
+│   │   │                                   # generálási ablak (-30 nap / +9 hónap - CSAK a
+│   │   │                                   # HTML-lapokra vonatkozik, a JSON API-t nem
+│   │   │                                   # szűkíti) egyetlen hangolható konstansból
+│   │   ├── lib/                            # datum, slug, hetek, parts, liturgikus, format,
+│   │   │                                   # szoveg, unnep, nezetUtvonalak - build-idejű
+│   │   │                                   # segédmodulok (Node fs-t feltételeznek)
+│   │   ├── lib-client/datumParam.ts        # KLIENSOLDALI segéd (?date= feloldás a
+│   │   │                                   # böngészőben, nem build-időben - lásd a
+│   │   │                                   # külön könyvtárat, hogy ne keveredjen a lib/-vel)
+│   │   ├── components/                     # DirektoriumKartya, Tetel, NapLink (az egyetlen
+│   │   │                                   # kapu nap-hivatkozásokhoz, lásd az
+│   │   │                                   # "ablakszél-szabályt" a tervben)
+│   │   ├── layouts/Konyv.astro             # Közös váz minden nézethez
+│   │   ├── styles/konyv.css, print.css     # Könyv-tipográfia + nyomtatási szabályok
+│   │   └── pages/                          # címlap, naptar/[ev]/, het/[vasarnap]/,
+│   │       │                               # [datum]/{index,mise,olvasmanyok}, 404,
+│   │       │                               # nap/mise/olvasmanyok (?date= belépőlapok)
+│   │   └── public/nap.html, ma.html,       # A régi *.html címek megőrzése, nyers
+│   │       holnap.html, naptar.html        # statikus átirányítóként (lásd a plans/ tervet)
+│   └── package.json                        # npm run dev / build / check
 │
 ├── generate.py                   # Főprogram: napi lelki batyu generálása
 ├── validate_igenaptar.py         # Igenaptar + generált fájlok validáló script
@@ -247,14 +273,28 @@ automatikusan. Ezért a munkafolyamat:
   continue-on-error: false        # Ha validáció fails, workflow leállítódik
 ```
 
-A `static.yml` deploy ezután egy extra lépéssel egyesíti a két mappát
-feltöltés előtt (a napi fájlok a `static/` mellé kerülnek, mert a
-GitHub Pages egy flat URL-térből szolgál ki mindent):
+A `static.yml` deploy a validálás után **az Astro-oldalt építi** (`web/`
+alatt, `npm ci` + `npm run build`), ami a saját prebuild lépésével
+(`web/scripts/copy-data.mjs`) maga másolja be a `static/*.json` és
+`napi_batyuk/*.json` fájlokat a kimenetébe - így a meglévő `*.json`
+API-címek (lásd API.md) változatlanul elérhetők maradnak, a HTML-oldalak
+pedig a `web/dist/` alól épülnek fel:
 
 ```yaml
-- name: Merge napi_batyuk/ into static/ for deploy
-  run: cp napi_batyuk/*.json static/
+- name: Install frontend dependencies
+  working-directory: web
+  run: npm ci
+- name: Build frontend (Astro)
+  working-directory: web
+  run: npm run build
+# ... Upload artifact: path: 'web/dist/'
 ```
+
+A workflow heti `schedule`-t is tartalmaz (lásd a `plans/` alatti tervet):
+az Astro-oldal csak egy gördülő ablakra (-30 nap / +9 hónap) generál
+lapokat, ezért újra kell építeni, ha hosszabb ideig nincs push - **a
+GitHub 60 nap inaktivitás után felfüggeszti az ütemezett workflow-kat**,
+ezt tartsd szem előtt, ha a repóban sokáig nem történik commit.
 
 **Ez azt jelenti:**
 - Ha az `igenaptar.json` nem valid, vagy hiányzik/üres/sérült egy

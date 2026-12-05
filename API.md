@@ -217,3 +217,33 @@ Az ünnephez tartozó olvasmányrészek (evangélium, szentlecke, zsoltár, stb.
 | 5 | Rózsaszín (Advent 3. vasárnap, nagyböjt 4. vasárnap) |
 | 6 | Fekete (halottak napja) |
 | 9 | Rózsaszín\|Lila (választható) |
+
+## Még hiányzó / kiszámolandó adat
+
+Ami a jelenlegi forrásból (lásd DEVELOPMENT.md "Adatforrások") még nem
+állítható elő, vagy csak részben:
+
+- **Advent, karácsonyi idő, nagyböjt és húsvéti idő köznapjainak saját
+  miséje** (kezdőének, könyörgés, felajánló és áldozás utáni könyörgés,
+  áldozási ének). Az évközi idő köznapjain ezt a hét vasárnapjáról örököljük
+  (lásd a `propria` mezőt fent), de a többi liturgikus időszakban a
+  köznapoknak saját miséjük lenne a misekönyv szerint, ami nekünk nincs
+  meg - ezeken a napokon egyszerűen hiányoznak ezek a tételek.
+- **Prefáció-cím kibontása önálló mezőbe.** A `prefáció` rész `text`-jében
+  a cím (ha egyáltalán van) a szöveg elején, HTML-lel keveredve él - de
+  legalább hat eltérő mintázatban (van, ahol nincs is kiírt cím, csak egy
+  "Misekönyv NNN. oldal" hivatkozás). Emberi átnézést igényel, ideális
+  esetben a misekönyvvel összevetve.
+- **Prefáció-hivatkozás** a saját prefáció nélküli napokon (melyik
+  időszaki prefáció jár).
+- **Zsoltár strukturált alakja**: az akcentusjelek, a `*` és a `†` adatként,
+  nem `<u>`/`<sup>` HTML-ként.
+- **`comunia` címke a part-okon**: a celebration `comunia` mezője (mely
+  "közösökből" meríthet az ünnep, pl. "vértanú férfi", "lelkipásztorok –
+  püspökök") felsorolja a lehetőségeket, de a könyörgés/felajánló
+  könyörgés/áldozás utáni könyörgés/hívek könyörgése part-jain nincs
+  jelölve, melyikhez tartoznak - ez kézi adatmunka a `readings/` alatt.
+- A nyomtatott egyházi direktórium további mezői, ha egyszer közelíteni
+  akarjuk: zsolozsma-részletek (Oi., Ed., Bi.), az eucharisztikus ima
+  megkötései, búcsúk, "idén elmarad" megjegyzések, parancsolt ünnep
+  jelzése, gyertya- és virágszámok (GY/V).
