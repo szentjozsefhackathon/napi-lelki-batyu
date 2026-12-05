@@ -26,6 +26,28 @@ const base = import.meta.env.BASE_URL;
 const elozoNap = datumIso(addNap(new Date(nap.date.ISO), -1));
 const kovetkezoNap = datumIso(addNap(new Date(nap.date.ISO), 1));
 const unneplesek = unneplesSlugok(nap);
+
+// Előkészítés: minden ünneplés köznapi olvasmányai (ezt több ünneplés is
+// megoszthatja, lásd lent), és annak eldöntése, hogy egy korábbi
+// ünneplésnél MÁR megjelent-e ugyanez a köznapi olvasmány-készlet - ha
+// igen, nem ismételjük meg a teljes szöveget, csak visszamutatunk rá
+// (lásd a felhasználó visszajelzését: "Olvasmányok" nézetet nem érinti,
+// csak ezt a napi címlapot).
+const unnepAdatok = unneplesek.map(({ celebration: cel, slug }) => {
+  const koznapiReszek = olvasmanyokReszek(cel.parts);
+  const sajatReszek = cel.parts2 ? olvasmanyokReszek(cel.parts2) : null;
+  const vanSajat = sajatReszek !== null && vanErdemiKulonbseg(koznapiReszek, sajatReszek);
+  return { cel, slug, koznapiReszek, sajatReszek, vanSajat };
+});
+
+const duplikaltForras: (number | null)[] = unnepAdatok.map((u, i) => {
+  for (let j = 0; j < i; j++) {
+    if (!vanErdemiKulonbseg(u.koznapiReszek, unnepAdatok[j].koznapiReszek)) {
+      return j;
+    }
+  }
+  return null;
+});
 ---
 
 <Konyv cim={nap.celebration[0].title} elofej={`${nap.date.ISO}`}>
@@ -37,12 +59,17 @@ const unneplesek = unneplesSlugok(nap);
 
   <DirektoriumKartya nap={nap} linkelveANapra={false} />
 
-  {unneplesek.map(({ celebration: cel, slug }) => {
+  {unnepAdatok.map(({ cel, slug, koznapiReszek, sajatReszek, vanSajat }, i) => {
     const miseCel = slug ? `${base}${datum}/mise/${slug}/` : `${base}${datum}/mise/`;
     const olvCel = slug ? `${base}${datum}/olvasmanyok/${slug}/` : `${base}${datum}/olvasmanyok/`;
-    const koznapiReszek = olvasmanyokReszek(cel.parts);
-    const sajatReszek = cel.parts2 ? olvasmanyokReszek(cel.parts2) : null;
-    const vanSajat = sajatReszek !== null && vanErdemiKulonbseg(koznapiReszek, sajatReszek);
+    const forrasIdx = duplikaltForras[i];
+    const koznapiTartalom = forrasIdx === null ? (
+      koznapiReszek.map((p) => <TetelElonezet part={p} />)
+    ) : (
+      <p class="hianyjelzes" style="text-align: center;">
+        Lásd feljebb: „<a href={`#koznapi-${forrasIdx}`}>{unnepAdatok[forrasIdx].cel.name}</a>" olvasmányainál
+      </p>
+    );
     return (
       <section class="ne-torjon" style="max-width: var(--mertek); margin: 0 auto var(--ter-l);">
         <h2 class="nap-cime" style="margin-bottom: 0;">{cel.title}</h2>
@@ -52,13 +79,13 @@ const unneplesek = unneplesSlugok(nap);
         </p>
         {vanSajat ? (
           <>
-            <h2 class="olvasmanyok-cimsor">Köznapi olvasmányok</h2>
-            {koznapiReszek.map((p) => <TetelElonezet part={p} />)}
+            <h2 class="olvasmanyok-cimsor" id={`koznapi-${i}`}>Köznapi olvasmányok</h2>
+            {koznapiTartalom}
             <h2 class="olvasmanyok-cimsor">Saját olvasmányok</h2>
             {sajatReszek!.map((p) => <TetelElonezet part={p} />)}
           </>
         ) : (
-          koznapiReszek.map((p) => <TetelElonezet part={p} />)
+          <div id={`koznapi-${i}`}>{koznapiTartalom}</div>
         )}
       </section>
     );
