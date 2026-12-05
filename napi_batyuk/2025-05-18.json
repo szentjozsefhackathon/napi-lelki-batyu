@@ -30,11 +30,11 @@
             "readingsId": "CHUS05",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Énekeljetek az Úrnak új éneket,\nmert csodálatos dolgokat cselekedett;\nkinyilatkoztatta az ő igazságát a nemzetek színe előtt, alleluja! \n(Vö. Zsolt 97,1-2)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Mindenható, örök Isten,\ntedd tökéletessé bennünk a húsvéti szentséget,\nhogy akiket a szent keresztségben megújítottál,\noltalmad alatt bő termést hozzanak,\nés eljussanak az örök boldogságra.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "144,8-9.10-11.12-13ab",
-                    "teaser": "Válasz: <b>Istenem és királyom, magasztallak téged, * szent nevedet áldom örökkön-örökké.</b> Vö. 1. vers. (5. tónus)",
-                    "text": "Válasz: <b>Istenem és királyom, magasztallak téged, * szent nevedet áldom örökkön-örökké.</b> Vö. 1. vers. (5. tónus)<br>\nVagy: <b>Alleluja, alleluja, alleluja.</b> 5. szám.<br>\n\nElőénekes: Irgalmas az Úr és kegyelmes, * nagy irgalmú és hosszan tűrő.<br>\nAz Úr mindenkihez jóságos, * és irgalmas minden művéhez.<br>\nHívek: Istenem és királyom, magasztallak téged, * szent nevedet áldom örökkön-örökké.<br>\nVagy: Alleluja, alleluja, alleluja.<br>\n\nE: Magasztaljon, téged, Uram, minden műved, * szentjeid áldást mondjanak.<br>\nOrszágod dicsőségéről szóljanak, * és hatalmadat mindenek hirdessék.<br>\nH: Istenem és királyom, magasztallak téged, * szent nevedet áldom örökkön-örökké.<br>\nVagy: Alleluja, alleluja, alleluja.<br>\n\nE: Hirdessék az embereknek hatalmas tetteid, * királyságod fölséges dicsőségét.<br>\nA te országod örökkévaló ország, * uralmad megmarad nemzedékről nemzedékre.<br>\nH: Istenem és királyom, magasztallak téged, * szent nevedet áldom örökkön-örökké.<br>\nVagy: Alleluja, alleluja, alleluja."
+                    "response": "Istenem és királyom, magasztallak téged, * szent nevedet áldom örökkön-örökké.",
+                    "responseRef": "Vö. 1. vers",
+                    "tone": "5",
+                    "verses": [
+                        "Irgalmas az Úr és kegyelmes, * nagy irgalmú és hosszan tűrő.<br>\nAz Úr mindenkihez jóságos, * és irgalmas minden művéhez.",
+                        "Magasztaljon, téged, Uram, minden műved, * szentjeid áldást mondjanak.<br>\nOrszágod dicsőségéről szóljanak, * és hatalmadat mindenek hirdessék.",
+                        "Hirdessék az embereknek hatalmas tetteid, * királyságod fölséges dicsőségét.<br>\nA te országod örökkévaló ország, * uralmad megmarad nemzedékről nemzedékre."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Istenem és királyom, magasztallak téged, * szent nevedet áldom örökkön-örökké.</b> (Vö. 1. vers. - 5. tónus.)<br>\nVagy: <b>Alleluja.</b> 5. szám.<br>\nElőénekes: Irgalmas az Úr és kegyelmes, * nagy irgalmú és hosszan tűrő.<br>\nAz Úr mindenkihez jóságos, * és irgalmas minden művéhez.<br>\nHívek: <b>Istenem és királyom, magasztallak téged, * szent nevedet áldom örökkön-örökké.</b><br>\nVagy: Alleluja.<br>\nE: Magasztaljon, téged, Uram, minden műved, * szentjeid áldást mondjanak.<br>\nOrszágod dicsőségéről szóljanak, * és hatalmadat mindenek hirdessék.<br>\nH: <b>Istenem és királyom, magasztallak téged, * szent nevedet áldom örökkön-örökké.</b><br>\nVagy: Alleluja.<br>\nE: Hirdessék az embereknek hatalmas tetteid, * királyságod fölséges dicsőségét.<br>\nA te országod örökkévaló ország, * uralmad megmarad nemzedékről nemzedékre.<br>\nH: <b>Istenem és királyom, magasztallak téged, * szent nevedet áldom örökkön-örökké.</b><br>\nVagy: Alleluja."
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,19 +83,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Könyörögjünk, testvéreim, a mi Urunkhoz, Jézus Krisztushoz, aki általunk akarja megmutatni szeretetét a világnak!<br>\n<br>\nLektor: 1. Alakítsd szívünket szent Szíved szerint, és töltsd el szeretettel embertársaink iránt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Segítsd Egyházadat, hogy hangos szóval hirdesse a szeretet evangéliumát, és hősies áldozatvállalással tanúságot is tegyen róla!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, hogy a keresztény népek példájából ismerje meg a világ a szeretet átalakító erejét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Nyisd meg szemünket, hogy a segítségre szoruló emberekben téged lássunk, és nekik rójuk le a tevékeny szeretet adóját, amellyel teneked tartozunk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Tégy minket jóságod alkalmas eszközévé, amikor embertársainkról gondoskodni akarsz!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Jézus Krisztus, te megdicsőítetted mennyei Atyádat szeretetből vállalt áldozatoddal. Add, hogy közös áldozatbemutatásunkból erőt merítve folytassuk tovább szereteted művét a világon! Aki élsz és uralkodol mindörökkön-örökké.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Istenünk, te a csodálatos csere által,\namely ebben az áldozatban megvalósul,\nisteni életed részeseivé tettél minket.\nAdd, kérünk, hogy az így megismert igazságot\nméltó élettel meg is valósítsuk.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "<i>I. Húsvéti prefáció</i>\n<br>\nAz Úr legyen veletek.<br>\nH.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\nH.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\nH.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy minden időben magasztaljunk, Urunk, téged,\nde különösen ezen a szent ünnepen,\n–    midőn áldozattá lett értünk KRISZtus,\n  a Húsvéti Bárány.\n<br>\nMert ő az igazi Bárány, aki elvette a világ bűneit,\n–    halálunkat halálával MEGtörte,\n  és feltámadásával új életet szerzett nékünk.\n<br>\nA húsvéti öröm ezért kiárad az egész földre,\na nagyvilág örvendezve ujjong,\na mennyei erők és a hatalmas angyalok,\n–  (a te) dicsőséged himnuszát ZENgik,\n  és vég nélkül mondják (éneklik):"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Én vagyok az igazi szőlőtö,\nti pedig a szőlővesszők - mondja az Úr.\nAki bennem marad, és én őbenne,\naz bő termést hoz, alleluja! \n(Jn 15,1.5)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Kérünk, Urunk, Istenünk, légy irgalmas a te népedhez,\nés minket, akiket a mennyei misztériumokba beavattál,\nvezess át a régiből az új életbe.\nKrisztus, a mi Urunk által."
                 }
             ],

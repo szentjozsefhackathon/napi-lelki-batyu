@@ -30,11 +30,11 @@
             "readingsId": "ANAB06",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Hat nappal Húsvét előtt,\namikor az Úr Jeruzsálembe érkezett,\ngyermekek jöttek elébe:\nkezükben pálmaágakat hoztak,\nés hangosan kiáltozták:\nHozsanna a magasságban! Áldott vagy,\naki irgalmadnak bőségévé! érkezel!\n(Vö.Jn 12,1.12-13)\n<br><i>vagy</i><br>\nEmeljétek föl fejeteket, kapuk,\ntáruljatok fel, örök kapuk,\nhadd vonuljon be a dicsőség királya!<br>\nKi az a dicsőség királya?\nA Seregek Ura, ő a dicsőség Királya!\nHozsanna a magasságban! Áldott vagy,\naki irgalmadnak bőségévé! érkezel!\n(Zsolt 23,9-10)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Mindenható, örök Isten,\nÜdvözítőnk példát adott nekünk\naz alázatosságra, amikor szent akaratodból\nemberi testet öltött és vállalta a kereszthalált. \nSegíts jóságosan, hogy kínszenvedésének tanítását\nmegértsük, és társai lehessünk feltámadásában. \nAki veled él és uralkodik a Szentlélekkel egységben, Isten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,17 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 21,8-9.17-18a.19-20.23-24",
-                    "teaser": "Válasz: <b>Istenem, <u>Is</u>tenem, * miért hagytál <u>el</u> engem?</b> (2. tónus.)",
-                    "text": "Válasz: <b>Istenem, <u>Is</u>tenem, * miért hagytál <u>el</u> engem?</b> (2. tónus.)\n<br>\nElőénekes: Aki csak rám néz, mind <u>ki</u>nevet, * elhúzza száját, fejét <u>csó</u>válja.<br>\nAz Úrban remélt, hát <u>ment</u>se meg, * ha szereti őt, szaba<u>dít</u>sa meg.<br>\nHívek: <b>Istenem, <u>Is</u>tenem, * miért hagytál <u>el</u> engem?</b>\n<br>\nE: Kutyák falkája vett <u>kö</u>rül, * gonosztevők serege szoron<u>gat</u> engem.<br>\nÁtlyuggatták kezemet és <u>lá</u>bamat, * megszámlálhatom min<u>den</u> csontomat.<br>\nH: <b>Istenem, <u>Is</u>tenem, * miért hagytál <u>el</u> engem?</b>\n<br>\nE: Elosztják maguk közt <u>ru</u>hámat, * és köntösömre sor<u>sot</u> vetnek.<br>\nTe azonban, Uram, ne maradj <u>tá</u>vol, * erősségem siess <u>és</u> segíts.<br>\nH: <b>Istenem, <u>Is</u>tenem, * miért hagytál <u>el</u> engem?</b>\n<br>\nE: Hirdetni fogom nevedet testvéreim <u>e</u>lőtt, * a gyülekezetben dicsőíte<u>lek</u> téged.<br>\nTi, akik félitek az Urat, áldjá<u>tok</u>, † magasztaljátok őt, Jákob <u>fi</u>ai, * Izrael minden gyerme<u>ke</u> félje őt.<br>\nH: <b>Istenem, <u>Is</u>tenem, * miért hagytál <u>el</u> engem?</b>"
+                    "response": "Istenem, <u>Is</u>tenem, * miért hagytál <u>el</u> engem?",
+                    "responseRef": null,
+                    "tone": "2",
+                    "verses": [
+                        "Aki csak rám néz, mind <u>ki</u>nevet, * elhúzza száját, fejét <u>csó</u>válja.<br>\nAz Úrban remélt, hát <u>ment</u>se meg, * ha szereti őt, szaba<u>dít</u>sa meg.",
+                        "Kutyák falkája vett <u>kö</u>rül, * gonosztevők serege szoron<u>gat</u> engem.<br>\nÁtlyuggatták kezemet és <u>lá</u>bamat, * megszámlálhatom min<u>den</u> csontomat.",
+                        "Elosztják maguk közt <u>ru</u>hámat, * és köntösömre sor<u>sot</u> vetnek.<br>\nTe azonban, Uram, ne maradj <u>tá</u>vol, * erősségem siess <u>és</u> segíts.",
+                        "Hirdetni fogom nevedet testvéreim <u>e</u>lőtt, * a gyülekezetben dicsőíte<u>lek</u> téged.<br>\nTi, akik félitek az Urat, áldjá<u>tok</u>, † magasztaljátok őt, Jákob <u>fi</u>ai, * Izrael minden gyerme<u>ke</u> félje őt."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Istenem, <u>Is</u>tenem, * miért hagytál <u>el</u> engem?</b> (2. tónus.)<br>\nElőénekes: Aki csak rám néz, mind <u>ki</u>nevet, * elhúzza száját, fejét <u>csó</u>válja.<br>\nAz Úrban remélt, hát <u>ment</u>se meg, * ha szereti őt, szaba<u>dít</u>sa meg.<br>\nHívek: <b>Istenem, <u>Is</u>tenem, * miért hagytál <u>el</u> engem?</b><br>\nE: Kutyák falkája vett <u>kö</u>rül, * gonosztevők serege szoron<u>gat</u> engem.<br>\nÁtlyuggatták kezemet és <u>lá</u>bamat, * megszámlálhatom min<u>den</u> csontomat.<br>\nH: <b>Istenem, <u>Is</u>tenem, * miért hagytál <u>el</u> engem?</b><br>\nE: Elosztják maguk közt <u>ru</u>hámat, * és köntösömre sor<u>sot</u> vetnek.<br>\nTe azonban, Uram, ne maradj <u>tá</u>vol, * erősségem siess <u>és</u> segíts.<br>\nH: <b>Istenem, <u>Is</u>tenem, * miért hagytál <u>el</u> engem?</b><br>\nE: Hirdetni fogom nevedet testvéreim <u>e</u>lőtt, * a gyülekezetben dicsőíte<u>lek</u> téged.<br>\nTi, akik félitek az Urat, áldjá<u>tok</u>, † magasztaljátok őt, Jákob <u>fi</u>ai, * Izrael minden gyerme<u>ke</u> félje őt.<br>\nH: <b>Istenem, <u>Is</u>tenem, * miért hagytál <u>el</u> engem?</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,19 +84,24 @@
                     "ending": null
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Imádkozzunk, testvéreim, hogy Megváltó királyunkhoz mindenkor hűségesek maradjunk!<br>\n<br>\nLektor: 1. Urunk, ismerje fel minden ember, hogy önfeláldozó szenvedésed árán váltottál meg bennünket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Tedd készségessé Egyházad tagjait a kereszt hordozására és a kegyelem közvetítésére!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Keresztedből fakadjon béke és egyetértés minden nép számára!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Egyesítsd szenvedéseinket megváltó szenvedéseddel, hogy egy lehessünk veled a mennyei boldogságban is!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Megváltó kereszthalálod által adj örök életet az elhunyt híveknek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk Jézus, te vonakodás nélkül vállaltad a kereszthalál gyötrelmét néped üdvösségéért. Taníts meg minket az áldozatos szeretetre, hogy részünk legyen az örök dicsőségben! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk, egyszülött Fiad szenvedése \nengeszteljen ki téged irántunk,\nés amit cselekedeteinkkel nem tudunk kiérdemelni,\nennek a végtelen értékű áldozatnak érdeméből\nadja meg nekünk a te irgalmad.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "<i>Saját</i> - Misekönyv 222. oldal, Ünnepélyes dallammal, 1062. oldal<br>\nAz Úr legyen veletek.<br>\n   H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n   H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n   H.: Méltó és igazságos.<br>\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható örök Isten:\n– Krisztus, a mi Urunk által.\n<br>\nBár őmaga semmit sem vétett,\naz ítélet ártatlanul érte,\n–  a bűnösökért mégis\nszenvedést vállalt.\n<br>\nAz ő halála bűneinket elvette,\nfeltámadása megigazulást adott nekünk.\n<br>\nAz ő dicsőségét vallja ég és föld, vallják az angyalok és főangyalok,\n–  hangos szóval hirdetik,\nés vég nélkül mondják (zengik):"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Atyám, ha nem lehet,\nhogy elmúljon ez a kehely anélkül, hogy kiigyam, legyen meg a te akaratod. \n(Mt 26,42)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Mennyei eledellel tápláltál minket,\nUrunk, Istenünk.\nKönyörögve kérünk, hogy akik szent Fiad halálából\nmár biztosan remélhetjük azt, amiben hiszünk,\nfeltámadásának erejéből eljuthassunk oda,\nahová törekszünk.\nKrisztus, a mi Urunk által.\n<br><br>\nKönyörgés a népért:<br>\nKérünk, Urunk, Istenünk, \ntekints a te családodra, \nmelyért a mi Urunk, Jézus Krisztus \ntétovázás nélkül a bűnösök kezére adta magát \nés vállalta a kereszthalál gyötrelmét.\nAki veled él és uralkodik mindörökkön örökké."
                 }
             ],

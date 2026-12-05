@@ -30,11 +30,11 @@
             "readingsId": "CHUS06",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Örvendező szóval hirdessétek,\nhogy mindenki hallja,\nhirdessétek mindenütt a föld végső határáig:\nmegszabadította az Úr az ő népét, alleluja! \n(Vö. Iz 48,20)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Mindenható Istenünk,\nadd, hogy odaadó buzgósággal ünnepeljük \nUrunk feltámadásának örömnapjait.\nEngedd, hogy cselekedeteinkkel mindenkor életre váltsuk,\namit az emlékezéssel felidézünk.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 66,2-3.5.6 és8.",
-                    "teaser": "Válasz: <b>Magasztaljanak, Isten, a népek, * minden nemzet áldjon téged.</b> 4. vers. (5. tónus)",
-                    "text": "Válasz: <b>Magasztaljanak, Isten, a népek, * minden nemzet áldjon téged.</b> 4. vers. (5. tónus)<br>\nVagy: <b>Alleluja, alleluja, alleluja.</b> 5. szám.<br>\n\nElőénekes: Könyörüljön rajtunk az Isten, és áldjon meg minket, * ragyogtassa fel arcát fölöttünk,<br>\nhogy megismerjék a földön utadat, * és üdvösségedet az összes nemzetek.<br>\nHívek: Magasztaljanak, Isten, a népek, * minden nemzet áldjon téged.<br>\nVagy: Alleluja, alleluja, alleluja.<br>\n\nE: Örvendjenek és ujjongjanak a nemzetek, † mert igazságosan ítéled a népeket, * és te vezérled őket a földön.<br>\nH: Magasztaljanak, Isten, a népek, * minden nemzet áldjon téged.<br>\nVagy: Alleluja, alleluja, alleluja.<br>\n\nE: Magasztaljanak téged a népek, Istenünk, * dicsőítsenek az összes nemzetek.<br>\nÁldjon meg minket az Isten, * félve tisztelje őt a föld minden határa.<br>\nH: Magasztaljanak, Isten, a népek, * minden nemzet áldjon téged.<br>\nVagy: Alleluja, alleluja, alleluja."
+                    "response": "Magasztaljanak, Isten, a népek, * minden nemzet áldjon téged.",
+                    "responseRef": "4. vers",
+                    "tone": "5",
+                    "verses": [
+                        "Könyörüljön rajtunk az Isten, és áldjon meg minket, * ragyogtassa fel arcát fölöttünk,<br>\nhogy megismerjék a földön utadat, * és üdvösségedet az összes nemzetek.",
+                        "Örvendjenek és ujjongjanak a nemzetek, † mert igazságosan ítéled a népeket, * és te vezérled őket a földön.",
+                        "Magasztaljanak téged a népek, Istenünk, * dicsőítsenek az összes nemzetek.<br>\nÁldjon meg minket az Isten, * félve tisztelje őt a föld minden határa."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Magasztaljanak, Isten, a népek, * minden nemzet áldjon téged.</b> (4. vers. - 5. tónus.)<br>\nVagy: <b>Alleluja.</b> 5. szám.<br>\nElőénekes: Könyörüljön rajtunk az Isten, és áldjon meg minket, * ragyogtassa fel arcát fölöttünk,<br>\nhogy megismerjék a földön utadat, * és üdvösségedet az összes nemzetek.<br>\nHívek: <b>Magasztaljanak, Isten, a népek, * minden nemzet áldjon téged.</b><br>\nVagy: Alleluja.<br>\nE: Örvendjenek és ujjongjanak a nemzetek, † mert igazságosan ítéled a népeket, * és te vezérled őket a földön.<br>\nH: <b>Magasztaljanak, Isten, a népek, * minden nemzet áldjon téged.</b><br>\nVagy: Alleluja.<br>\nE: Magasztaljanak téged a népek, Istenünk, * dicsőítsenek az összes nemzetek.<br>\nÁldjon meg minket az Isten, * félve tisztelje őt a föld minden határa.<br>\nH: <b>Magasztaljanak, Isten, a népek, * minden nemzet áldjon téged.</b><br>\nVagy: Alleluja."
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,19 +83,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Testvéreim! Krisztus Urunk a béke fejedelme. Kérjük az ő békéjét magunk és az egész világ számára!<br>\n<br>\nLektor: 1. Küldd el, Urunk, a vigasztaló Szentlelket, hogy megtanítsa a világot a te békéd evangéliumára!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Ajándékozd meg Egyházadat békével és egyetértéssel, és add meg teljes egységét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Ébreszd rá a világot, hogy ne a fegyverek erejében, hanem a testvéri egybetartozás munkálásában lássa a béke biztosítékát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Őrizd meg a családtagokban az egymás szolgálatára kész szeretetet, a béke kötelékét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Vedd el rólunk bűneink nyomasztó terhét, hogy megkönnyebbült lélekkel élvezhessük a tiszta lelkiismeret békéjét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Dicsőséges királyunk, Jézus Krisztus! Tiéd minden hatalom a mennyben és a földön. Hallgasd meg esedező néped imádságát! Adj igazi és tartós békét földi életünkben, utána pedig végy fel minket az örök béke honába! Aki élsz és uralkodol mindörökkön-örökké.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk,\nfogadd el könyörgéseinket áldozati adományainkkal együtt.\nAdd, hogy kegyelmed erejéből megtisztulva\natyai jóságod szentségeihez méltók legyünk.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "<i>I. Húsvéti prefáció</i>\n<br>\nAz Úr legyen veletek.<br>\nH.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\nH.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\nH.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy minden időben magasztaljunk, Urunk, téged,\nde különösen ezen a szent ünnepen,\n–    midőn áldozattá lett értünk KRISZtus,\n  a Húsvéti Bárány.\n<br>\nMert ő az igazi Bárány, aki elvette a világ bűneit,\n–    halálunkat halálával MEGtörte,\n  és feltámadásával új életet szerzett nékünk.\n<br>\nA húsvéti öröm ezért kiárad az egész földre,\na nagyvilág örvendezve ujjong,\na mennyei erők és a hatalmas angyalok,\n–  (a te) dicsőséged himnuszát ZENgik,\n  és vég nélkül mondják (éneklik):"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Ha szerettek engem, tartsátok meg parancsaimat – mondja az Úr.\nÉn pedig kérni fogom az Atyát, és más Vigasztalót ad nektek,\nhogy veletek maradjon mindörökké, alleluja! \n(Jn 14,15-16)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Mindenható, örök Isten,\nte Krisztus feltámadásában\nújjáteremtesz minket az örök életre.\nNöveld bennünk a húsvéti szentségek kegyelmét,\nés az üdvösséges eledel erejével\ntöltsd be lelkünket. \nKrisztus, a mi Urunk által."
                 }
             ],

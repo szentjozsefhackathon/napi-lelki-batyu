@@ -30,11 +30,11 @@
             "readingsId": "CEVK14",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Befogadtuk, Istenünk, irgalmasságodat templomod belsejében.\nMiként neved, Istenünk, ügy dicséreted is betölti a föld határait, jobbod telve igazsággal. (Vö. Zsolt 47,10-11)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk, te szent Fiad megaláztatása által\nfölemelted az elesett emberiséget.\nAdj szent örömet nekünk,\nakiket kiragadtál a bűn szolgaságából,\nés fogadj be egykor az örök boldogságba.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,21 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 65,1-3a.4-5.6-7a.16 és 20  ",
-                    "teaser": "Válasz: <b>Minden föld Istent dicsérje.</b> Vö. 1. vers. (10. tónus)",
-                    "text": "Válasz: <b>Minden föld Istent dicsérje.</b> Vö. 1. vers. (10. tónus)\n<br>\nElőénekes: Minden föld dicsérje az Istent, * dicső nevének zsoltárt zengjetek!<br>\nHívek: Minden föld Istent dicsérje.\n<br>\nE: Magasztaló énekkel mondjátok Istennek: * „Mily csodásak a te műveid!”<br>\nH: Minden föld Istent dicsérje.\n<br>\nE: Az egész föld imádjon és magasztaljon téged, * nevedet zsoltárral dicsérje!<br>\nH: Minden föld Istent dicsérje.\n<br>\nE: Jöjjetek, és lássátok Isten műveit, * csodálatos, amit az emberekért végbe vitt.<br>\nH: Minden föld Istent dicsérje.\n<br>\nE: Szárazfölddé tette a tengert, * gyalogszerrel keltek át a vízen.<br>\nH: Minden föld Istent dicsérje.<br>\n\nE: Örvendezzünk tehát őbenne, * mert hatalmával uralkodik mindörökké.<br>\nH: Minden föld Istent dicsérje.<br>\n\nE: Jertek ide mind, és halljátok, † kik félitek az Istent, * elmondom, mily nagy dolgot tett vélem.<br>\nH: Minden föld Istent dicsérje.<br>\n\nE: Áldott legyen az Isten, aki nem vetette el imámat, * és nem vonta meg tőlem irgalmát.<br>\nH: Minden föld Istent dicsérje."
+                    "response": "Minden föld Istent dicsérje.",
+                    "responseRef": "Vö. 1. vers",
+                    "tone": "10",
+                    "verses": [
+                        "Minden föld dicsérje az Istent, * dicső nevének zsoltárt zengjetek!",
+                        "Magasztaló énekkel mondjátok Istennek: * „Mily csodásak a te műveid!”",
+                        "Az egész föld imádjon és magasztaljon téged, * nevedet zsoltárral dicsérje!",
+                        "Jöjjetek, és lássátok Isten műveit, * csodálatos, amit az emberekért végbe vitt.",
+                        "Szárazfölddé tette a tengert, * gyalogszerrel keltek át a vízen.",
+                        "Örvendezzünk tehát őbenne, * mert hatalmával uralkodik mindörökké.",
+                        "Jertek ide mind, és halljátok, † kik félitek az Istent, * elmondom, mily nagy dolgot tett vélem.",
+                        "Áldott legyen az Isten, aki nem vetette el imámat, * és nem vonta meg tőlem irgalmát."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Minden föld Istent dicsérje.</b> (Vö. 1. vers. - 10. tónus.)<br>\nElőénekes: Minden föld dicsérje az Istent, * dicső nevének zsoltárt zengjetek!<br>\nHívek: <b>Minden föld Istent dicsérje.</b><br>\nE: Magasztaló énekkel mondjátok Istennek: * „Mily csodásak a te műveid!”<br>\nH: <b>Minden föld Istent dicsérje.</b><br>\nE: Az egész föld imádjon és magasztaljon téged, * nevedet zsoltárral dicsérje!<br>\nH: <b>Minden föld Istent dicsérje.</b><br>\nE: Jöjjetek, és lássátok Isten műveit, * csodálatos, amit az emberekért végbe vitt.<br>\nH: <b>Minden föld Istent dicsérje.</b><br>\nE: Szárazfölddé tette a tengert, * gyalogszerrel keltek át a vízen.<br>\nH: <b>Minden föld Istent dicsérje.</b><br>\nE: Örvendezzünk tehát őbenne, * mert hatalmával uralkodik mindörökké.<br>\nH: <b>Minden föld Istent dicsérje.</b><br>\nE: Jertek ide mind, és halljátok, † kik félitek az Istent, * elmondom, mily nagy dolgot tett vélem.<br>\nH: <b>Minden föld Istent dicsérje.</b><br>\nE: Áldott legyen az Isten, aki nem vetette el imámat, * és nem vonta meg tőlem irgalmát.<br>\nH: <b>Minden föld Istent dicsérje.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -86,15 +99,20 @@
                     }
                 ],
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Kiáltsunk, testvéreim, Urunkhoz, üdvözítő Istenünkhöz, hogy hallgassa meg könyörgő szavunkat!<br>\n<br>\nLektor: 1. Irányítsd, Urunk, Szentatyánkat, N. pápát, a püspökök testületét és a papságot, hogy szolgálatukat szelídségben és önzetlen szeretetben gyakorolják!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, Urunk, hogy a népek vezetői mindig és mindenütt a megbékélésre törekedjenek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Segítsd, Urunk, azokat, akik apostoli munkájukkal szolgálják embertestvéreik javát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add meg, Urunk, a szülőknek a bölcs nevelés tudományát, a gyermekeknek pedig az engedelmes szeretetet szüleik iránt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add meg, Urunk, hogy a betegek és az elhagyottak el ne veszítsék gondviselésedbe vetett bizalmukat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Istenünk! Te az igénytelen egyszerűséget és a bárányok szelídségét kívánod meg tanítványaidtól. Önzésre hajló szívünkbe öntsd az áldozatkész szeretet kegyelmét, hogy ez készítse fel a világot szent Fiad befogadására! Aki veled él és uralkodik mindörökkön-örökké.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk,\ntisztítson meg minket ez a nevednek szentelt áldozat,\nhogy napról napra szentebb életet éljünk.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Ízleljétek és lássátok, milyen édes az Úr,\nboldog az az ember, aki őbenne bízik.(Zsolt 33,9)\n<br><i>vagy</i><br>\nJöjjetek hozzám mind,\nakik fáradtak vagytok és terhet hordoztok,\nés én felüdítelek titeket – mondja az Úr. (Mt 11,28)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Urunk, Istenünk, határtalan szereteted ajándékaival eltelve\narra kérünk,\nhogy élni tudjunk üdvösségszerző javaiddal,\nés mindig buzgók legyünk dicséretedben.\nKrisztus, a mi Urunk által."
                 }
             ],

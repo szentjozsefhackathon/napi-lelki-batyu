@@ -30,11 +30,11 @@
             "readingsId": "BEVK25",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Népem üdvössége én vagyok - mondja az Úr.\nBármilyen nyomorúságból kiáltsanak is hozzám,\nmeghallgatom őket, és Uruk leszek mindörökre."
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk, te szent törvényedet az isten- és\nemberszeretet parancsában foglaltad össze.\nAdd, hogy parancsaidat megtartva\neljussunk az örök életre.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 53,3-4.5.6.8",
-                    "teaser": "Válasz: <b>Isten megsegít <u>en</u>gem, * az Úr oltalmazója <u>é</u>letemnek.</b> (5. tónus.)",
-                    "text": "Válasz: <b>Isten megsegít <u>en</u>gem, * az Úr oltalmazója <u>é</u>letemnek.</b> (5. tónus.)<br>\n\nElőénekes: Istenem, szent nevedért védj meg <u>en</u>gem, * szolgáltass nekem igazságot <u>ha</u>talmaddal.<br>\nHalld meg könyörgésemet, <u>Is</u>tenem, * hajlítsd füledet <u>aj</u>kam szavára.<br>\nHívek: <b>Isten megsegít <u>en</u>gem, * az Úr oltalmazója <u>é</u>letemnek.</b>\n<br>\nE: Mert idegenek keltek föl el<u>le</u>nem, † a hatalmasok életemre <u>tör</u>tek, és nem tartották Istent <u>sze</u>mük előtt.<br>\nH: <b>Isten megsegít <u>en</u>gem, * az Úr oltalmazója <u>é</u>letemnek.</b><br>\n\nE: De íme, Isten megsegít <u>en</u>gem, * az Úr oltalmazója <u>é</u>letemnek.<br>\nÁldozatomat szívesen <u>meg</u>hozom, * magasztalom nevedet, <u>U</u>ram, mert jó vagy.<br>\nH: <b>Isten megsegít <u>en</u>gem, * az Úr oltalmazója <u>é</u>letemnek.</b>"
+                    "response": "Isten megsegít <u>en</u>gem, * az Úr oltalmazója <u>é</u>letemnek.",
+                    "responseRef": null,
+                    "tone": "5",
+                    "verses": [
+                        "Istenem, szent nevedért védj meg <u>en</u>gem, * szolgáltass nekem igazságot <u>ha</u>talmaddal.<br>\nHalld meg könyörgésemet, <u>Is</u>tenem, * hajlítsd füledet <u>aj</u>kam szavára.",
+                        "Mert idegenek keltek föl el<u>le</u>nem, † a hatalmasok életemre <u>tör</u>tek, és nem tartották Istent <u>sze</u>mük előtt.",
+                        "De íme, Isten megsegít <u>en</u>gem, * az Úr oltalmazója <u>é</u>letemnek.<br>\nÁldozatomat szívesen <u>meg</u>hozom, * magasztalom nevedet, <u>U</u>ram, mert jó vagy."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Isten megsegít <u>en</u>gem, * az Úr oltalmazója <u>é</u>letemnek.</b> (5. tónus.)<br>\nElőénekes: Istenem, szent nevedért védj meg <u>en</u>gem, * szolgáltass nekem igazságot <u>ha</u>talmaddal.<br>\nHalld meg könyörgésemet, <u>Is</u>tenem, * hajlítsd füledet <u>aj</u>kam szavára.<br>\nHívek: <b>Isten megsegít <u>en</u>gem, * az Úr oltalmazója <u>é</u>letemnek.</b><br>\nE: Mert idegenek keltek föl el<u>le</u>nem, † a hatalmasok életemre <u>tör</u>tek, és nem tartották Istent <u>sze</u>mük előtt.<br>\nH: <b>Isten megsegít <u>en</u>gem, * az Úr oltalmazója <u>é</u>letemnek.</b><br>\nE: De íme, Isten megsegít <u>en</u>gem, * az Úr oltalmazója <u>é</u>letemnek.<br>\nÁldozatomat szívesen <u>meg</u>hozom, * magasztalom nevedet, <u>U</u>ram, mert jó vagy.<br>\nH: <b>Isten megsegít <u>en</u>gem, * az Úr oltalmazója <u>é</u>letemnek.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,15 +83,20 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Imádkozzunk, testvéreim, hogy szelídség és alázatosság lakjék szívünkben!<br>\n<br>\nLektor: 1. Add, Urunk, hogy Egyházad pásztorai a szelíd és alázatos szívű Jézus példáját kövessék!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Távoztass el a nemzetek köréből minden ellenségeskedést és kíméletlen versengést!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Szüntesd meg híveid körében az irigységet és az önzést!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, hogy családjaink szeretettel fogadják el a gyermekeket, és keresztény bölcsességgel neveljék őket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add meg, kérünk, sokat szenvedett híveidnek béketűrésük jutalmául az örök boldogságot!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mennyei Atyánk! Te a mindennapi élet megpróbáltatásaival is nevelsz bennünket. Add, hogy ezeket szelíd türelemmel vállaljuk, és így kövessük Fiad példáját! Aki él és uralkodik mindörökkön-örökké.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Istenünk, fogadd kegyesen néped adományait,\nhogy az üdvösséget, amelyet buzgó hittel vallunk,\na szent áldozat erejéből elnyerjük.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Te azt rendelted,\nhogy gondosan megtartsuk parancsaidat.\nBár arra irányulnának útjaim,\nhogy megtartsam rendelkezéseidet. (Zsolt 118,4-5)\n<br><i>Vagy</i><br>\nÉn vagyok a jó Pásztor - mondja az Úr -,\nismerem enyéimet,\nés enyéim is ismernek engem. (Jn 10,14)\n"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Szentségeiddel erősítesz minket, \nUrunk, Istenünk.\nTámogass jóságosan állandó segítségeddel,\nhogy megváltásunk kegyelmét ezekben\na misztériumokban,\nés keresztény életünkben is elnyerjük.\nKrisztus, a mi Urunk által."
                 }
             ],

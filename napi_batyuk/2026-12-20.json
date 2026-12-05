@@ -30,11 +30,11 @@
             "readingsId": "BADV04",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Harmatozzatok, egek a magasságból,\nés a felhők hullassák közénk az Igazat!\nNyíljék meg a föld, és teremje az Üdvözítőt.\n(Iz 45,8)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Kérünk téged, Úristen,\nöntsd lelkünkbe szent kegyelmedet,\nhogy akik az angyali üzenet által szent Fiadnak,\nJézus Krisztusnak megtestesülését megismertük,\naz ő kínszenvedése és keresztje által\na feltámadás dicsőségébe vitessünk.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 88,2-3.4-5.27.29",
-                    "teaser": "Válasz: <b>Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát!</b> (6. tónus.)",
-                    "text": "Válasz: <b>Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát!</b> (6. tónus.)<br>\n<br>\nElőénekes: Az Úr irgalmáról énekelek örök<u>kön</u>-örökké, * hűségedet nemzedékről nemzedékre <u>hir</u>deti ajkam.<br>\nÍgy szól<u>tál</u>: † „Irgalmam szilárdan áll mind<u>ö</u>rökké.” * Valóban, a te hűséged erős, <u>mi</u>ként a mennybolt.<br>\nHívek: <b>Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát!</b><br>\n<br>\nE: „Választottammal szövetsé<u>get</u> kötöttem, * megesküdtem <u>szol</u>gámnak, Dávidnak.<br>\nMegerősítem ivadéko<u>dat</u> örökre, * és megszilárdítom trónodat nemzedék<u>ről</u> nemzedékre.”<br>\nH: <b>Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát!</b><br>\n<br>\nE: „Így szólít engem: »Atyám <u>vagy</u> nékem, * Istenem <u>és</u> üdvöm sziklája.«<br>\nIrgalmam iránta örök<u>ké</u> megmarad, * szövetségem hűsé<u>ge</u> nem szűnik meg.”<br>\nH: <b>Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát!</b>"
+                    "response": "Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát!",
+                    "responseRef": null,
+                    "tone": "6",
+                    "verses": [
+                        "Az Úr irgalmáról énekelek örök<u>kön</u>-örökké, * hűségedet nemzedékről nemzedékre <u>hir</u>deti ajkam.<br>\nÍgy szól<u>tál</u>: † „Irgalmam szilárdan áll mind<u>ö</u>rökké.” * Valóban, a te hűséged erős, <u>mi</u>ként a mennybolt.",
+                        "„Választottammal szövetsé<u>get</u> kötöttem, * megesküdtem <u>szol</u>gámnak, Dávidnak.<br>\nMegerősítem ivadéko<u>dat</u> örökre, * és megszilárdítom trónodat nemzedék<u>ről</u> nemzedékre.”",
+                        "„Így szólít engem: »Atyám <u>vagy</u> nékem, * Istenem <u>és</u> üdvöm sziklája.«<br>\nIrgalmam iránta örök<u>ké</u> megmarad, * szövetségem hűsé<u>ge</u> nem szűnik meg.”"
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát!</b> (6. tónus.)<br>\nElőénekes: Az Úr irgalmáról énekelek örök<u>kön</u>-örökké, * hűségedet nemzedékről nemzedékre <u>hir</u>deti ajkam.<br>\nÍgy szól<u>tál</u>: † „Irgalmam szilárdan áll mind<u>ö</u>rökké.” * Valóban, a te hűséged erős, <u>mi</u>ként a mennybolt.<br>\nHívek: <b>Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát!</b><br>\nE: „Választottammal szövetsé<u>get</u> kötöttem, * megesküdtem <u>szol</u>gámnak, Dávidnak.<br>\nMegerősítem ivadéko<u>dat</u> örökre, * és megszilárdítom trónodat nemzedék<u>ről</u> nemzedékre.”<br>\nH: <b>Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát!</b><br>\nE: „Így szólít engem: »Atyám <u>vagy</u> nékem, * Istenem <u>és</u> üdvöm sziklája.«<br>\nIrgalmam iránta örök<u>ké</u> megmarad, * szövetségem hűsé<u>ge</u> nem szűnik meg.”<br>\nH: <b>Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát!</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,19 +83,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Kérjük, testvéreim, a mennyei Atyát, hogy a megváltás titkának felismerése erősítse hitünket, és irányítsa cselekedeteinket!<br>\n<br>\nLektor: 1. Adj erőt, Urunk, Egyházadnak a hit megvallására, hogy a világ felismerje általunk a megváltás örömhírét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Adj, Urunk, papjaidnak apostoli buzgóságot, és erősítsd meg őket, hogy fáradhatatlanul hirdessék tanításodat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Fékezd meg a háború pusztító erőit, hogy békesség szálljon az egész világra!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Erősítsd meg a Szűzanya közbenjárására minden nő lelkében az anyai hivatás megbecsülését és szeretetét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add meg a szenvedőknek, hogy az üdvösség reményéből erőt merítve viseljék keresztjüket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mindenható Istenünk! Erősíts meg minket Szentlelked által, hogy a szent Szűz példájára mi is készségesen teljesítsük akaratodat. Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Kérünk, Urunk, hogy ugyanaz a Szentlélek,\naki a Boldogságos Szűz Mária méhét\neltöltötte égi erejével,\nszentelje meg oltárodra helyezett áldozati\nadományainkat.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "<i>\nII. ADVENTI PREFÁCIÓ<br>\nKettős várakozás Krisztusra<br>\n\nA következő prefációt <b>december  17-e és 24-e közötti</b> időszaki misékben mondjuk, valamint az ugyanebben az időben végzett egyéb misékben, amelyeknek nincs saját prefációjuk.</i><br><br>\n\nAz Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható, örök Isten:\n  Krisztus, a mi Urunk által.\n<br>\nŐt előre hirdette a próféták szózata,\nés kimondhatatlan szeretettel hordozta a Szűzanya,\naz ő közeledtét jelezte Keresztelő János, majd bizonyságot tett arról,\nhogy már hozzánk érkezett.<br>\nÖ megadja nekünk, hogy születésének ünnepét örvendezve várjuk, és így imádságban virrasztva,\ndicséretében ujjongva találjon minket.<br>\nÉs ezért mi is, miként az angyalok és főangyalok,\na trónod körül álló hatalmas égi szellemek,\nés minden seregek a mennyben,\n(a te) dicsőséged himnuszát zengjük, és velük együtt vég nélkül mondjuk (énekeljük):"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Íme, a Szűz méhében fogan és fiút szül,\ns Emmánuelnek fogja hívni. \n(Iz 7,14)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Magunkhoz véve megváltásunk zálogát,\nkérünk, mindenható Istenünk, add,\nhogy minél inkább közeledik az ünnep\nüdvöt hozó napja,\nannál nagyobb odaadással készüljünk\nFiad születése misztériumának méltó ünneplésére.\nAki él és uralkodik mindörökkön örökké."
                 }
             ],

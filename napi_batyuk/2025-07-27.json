@@ -30,11 +30,11 @@
             "readingsId": "CEVK17",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Szent hajlékában lakik az Isten:\nIsten, aki lakást ad házában az egyetértőknek.\nŐ ad hatalmat és erőt népének. (Vö. Zsolt 67,6-7.36)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk, benned bízók oltalmazója,\naki nélkül semmi sem szent, semmi sem állandó:\náraszd ránk bőséges irgalmadat,\nhogy irányításoddal és kormányzásoddal\núgy használjuk a mulandó javakat,\nhogy már most a maradandókhoz ragaszkodjunk.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,17 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 137,1-2a.2bc-3.6-7ab.7c-8",
-                    "teaser": "Válasz: <b>Amely napon hozzád kiáltok, * hallgass meg engem, Istenem.</b> Vö. 3a. vers. (12. tónus)",
-                    "text": "Válasz: <b>Amely napon hozzád kiáltok, * hallgass meg engem, Istenem.</b> Vö. 3a. vers. (12. tónus)\n<br>\nElőénekes: Ünnepellek, Uram, szívem mélyéből, * mert meghallgattad ajkam igéit.<br>\nAngyalaid előtt zsoltárt éneklek, * szent templomodban arcra borulok.<br>\nHívek: Amely napon hozzád kiáltok, * hallgass meg engem, Istenem.<br>\n\nE: Szent nevedet mindig megvallom, * irgalmadért és igaz voltodért.<br>\nAmely napon hozzád kiáltok, hallgass meg engem, * gyarapítsd az erőt lelkemben.<br>\nH: Amely napon hozzád kiáltok, * hallgass meg engem, Istenem.<br>\n\nE: Valóban fölséges az Úr: † az alázatosnak gondját viseli, * messziről felismeri, kik a gőgösök.<br>\nÖrökké tart, Uram, a te irgalmad: * ne vesd meg kezed alkotásait.<br>\nH: Amely napon hozzád kiáltok, * hallgass meg engem, Istenem.<br>\n\nE: Megszabadít engem a te jobb kezed, * az Úr javamra dönti el ügyem.<br>\nÖrökké tart, Uram, a te irgalmad, * ne vesd meg kezed alkotásait.<br>\nH: Amely napon hozzád kiáltok, * hallgass meg engem, Istenem."
+                    "response": "Amely napon hozzád kiáltok, * hallgass meg engem, Istenem.",
+                    "responseRef": "Vö. 3a. vers",
+                    "tone": "12",
+                    "verses": [
+                        "Ünnepellek, Uram, szívem mélyéből, * mert meghallgattad ajkam igéit.<br>\nAngyalaid előtt zsoltárt éneklek, * szent templomodban arcra borulok.",
+                        "Szent nevedet mindig megvallom, * irgalmadért és igaz voltodért.<br>\nAmely napon hozzád kiáltok, hallgass meg engem, * gyarapítsd az erőt lelkemben.",
+                        "Valóban fölséges az Úr: † az alázatosnak gondját viseli, * messziről felismeri, kik a gőgösök.<br>\nÖrökké tart, Uram, a te irgalmad: * ne vesd meg kezed alkotásait.",
+                        "Megszabadít engem a te jobb kezed, * az Úr javamra dönti el ügyem.<br>\nÖrökké tart, Uram, a te irgalmad, * ne vesd meg kezed alkotásait."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Amely napon hozzád kiáltok, * hallgass meg engem, Istenem.</b> (Vö. 3a. vers. - 12. tónus.)<br>\nElőénekes: Ünnepellek, Uram, szívem mélyéből, * mert meghallgattad ajkam igéit.<br>\nAngyalaid előtt zsoltárt éneklek, * szent templomodban arcra borulok.<br>\nHívek: <b>Amely napon hozzád kiáltok, * hallgass meg engem, Istenem.</b><br>\nE: Szent nevedet mindig megvallom, * irgalmadért és igaz voltodért.<br>\nAmely napon hozzád kiáltok, hallgass meg engem, * gyarapítsd az erőt lelkemben.<br>\nH: <b>Amely napon hozzád kiáltok, * hallgass meg engem, Istenem.</b><br>\nE: Valóban fölséges az Úr: † az alázatosnak gondját viseli, * messziről felismeri, kik a gőgösök.<br>\nÖrökké tart, Uram, a te irgalmad: * ne vesd meg kezed alkotásait.<br>\nH: <b>Amely napon hozzád kiáltok, * hallgass meg engem, Istenem.</b><br>\nE: Megszabadít engem a te jobb kezed, * az Úr javamra dönti el ügyem.<br>\nÖrökké tart, Uram, a te irgalmad, * ne vesd meg kezed alkotásait.<br>\nH: <b>Amely napon hozzád kiáltok, * hallgass meg engem, Istenem.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,15 +84,20 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Testvéreim! Krisztus Urunk mondotta: „Bármit kértek az Atyától az én nevemben, megadja nektek.” Most az ő nevében, titokzatos testének tagjaiként terjesszük kéréseinket mennyei Atyánk elé!<br>\n<br>\nLektor: 1. Add, Urunk, hogy a te néped mindig buzgó legyen az imádságban!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, hogy az imádság ereje segítse elő és őrizze meg a keresztények egységét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, hogy imádságunk támogassa a népek vezetőit küldetésük teljesítésében!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, hogy az imádságból erőt merítsünk állapotbeli kötelességeink hűséges végzéséhez!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, hogy az imádság a betegeknek türelmet, a szenvedőknek vigasztalást nyújtson!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Hallgasd meg, Urunk, alázatos könyörgésünket, és hogy kérésünk teljesíthető legyen, engedd csak azt kérnünk, ami kedves előtted! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk, fogadd el áldozati adományainkat,\namelyeket bőkezűen adott ajándékaidból hozunk eléd.\nAdd, hogy ezek a szent misztériumok\nkegyelmed erejével szenteljék meg földi életünket,\nés vezessenek el az örök boldogságra.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Áldjad, lelkem, az Urat,\nés ne feledd el, hogy mennyi jót tett veled. (Zsolt 102,2)\n\n<br><i>Vagy </i><br>\nBoldogok az irgalmasok, mert majd nekik is irgalmaznak.\nBoldogok a tiszta szívűek, mert meglátják az Istent. (Mt 5,7-8)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Urunk, Istenünk, magunkhoz vettük ezt a mennyei szentséget,\nszent Fiad szenvedésének örök emlékét.\nAdd, kérünk, hogy üdvösségünkre váljék az az ajándék,\namelyet kimondhatatlan nagy szeretetében\nő maga adott nekünk.\nAki él és uralkodik mindörökkön örökké."
                 }
             ],

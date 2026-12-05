@@ -30,11 +30,11 @@
             "readingsId": "CEVK28",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Ha vétkeinket számon tartod, Uram,\nUram, ki az, aki előtted megállhat?\nÁm nálad mindig kész a megbocsájtás,\nIzrael Istene. (Zsolt 129,3-4)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Urunk, Istenünk, kegyelmed mindenkor \nindítson és kísérjen minket,\nhogy figyelmünk szüntelenül a jótettekre irányuljon.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 97,1.2-3ab.3cd-4 ",
-                    "teaser": "Válasz: <b>Az Úr megmutatta üdvösségét, * a nemzetek színe előtt.</b> Vö. 2b. vers. (6. tónus)",
-                    "text": "Válasz: <b>Az Úr megmutatta üdvösségét, * a nemzetek színe előtt.</b> Vö. 2b. vers. (6. tónus)<br>\n\nElőénekes: Zengjetek az Úrnak új éneket, * csodálatra méltó, amit művelt.<br>\nDiadalt aratott jobbjával, * győzelmet szentséges karjával.<br>\nHívek: Az Úr megmutatta üdvösségét, * a nemzetek színe előtt.<br>\n\nE: Az Úr megmutatta szabadító erejét, * igazságosságát feltárta a népek előtt.<br>\nEmlékezetébe idézte jóságát és hűségét * Izrael népe iránt.<br>\nH: Az Úr megmutatta üdvösségét, * a nemzetek színe előtt.<br>\n\nE: Meglátta a föld minden határa: * Istenünk szabadulást hozott nékünk.<br>\nMinden földek, zengjetek az Úrnak öröméneket, * ujjongjatok és zsoltárt mondjatok.<br>\nH: Az Úr megmutatta üdvösségét, * a nemzetek színe előtt."
+                    "response": "Az Úr megmutatta üdvösségét, * a nemzetek színe előtt.",
+                    "responseRef": "Vö. 2b. vers",
+                    "tone": "6",
+                    "verses": [
+                        "Zengjetek az Úrnak új éneket, * csodálatra méltó, amit művelt.<br>\nDiadalt aratott jobbjával, * győzelmet szentséges karjával.",
+                        "Az Úr megmutatta szabadító erejét, * igazságosságát feltárta a népek előtt.<br>\nEmlékezetébe idézte jóságát és hűségét * Izrael népe iránt.",
+                        "Meglátta a föld minden határa: * Istenünk szabadulást hozott nékünk.<br>\nMinden földek, zengjetek az Úrnak öröméneket, * ujjongjatok és zsoltárt mondjatok."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Az Úr megmutatta üdvösségét, * a nemzetek színe előtt.</b> (Vö. 2b. vers. - 6. tónus.)<br>\nElőénekes: Zengjetek az Úrnak új éneket, * csodálatra méltó, amit művelt.<br>\nDiadalt aratott jobbjával, * győzelmet szentséges karjával.<br>\nHívek: <b>Az Úr megmutatta üdvösségét, * a nemzetek színe előtt.</b><br>\nE: Az Úr megmutatta szabadító erejét, * igazságosságát feltárta a népek előtt.<br>\nEmlékezetébe idézte jóságát és hűségét * Izrael népe iránt.<br>\nH: <b>Az Úr megmutatta üdvösségét, * a nemzetek színe előtt.</b><br>\nE: Meglátta a föld minden határa: * Istenünk szabadulást hozott nékünk.<br>\nMinden földek, zengjetek az Úrnak öröméneket, * ujjongjatok és zsoltárt mondjatok.<br>\nH: <b>Az Úr megmutatta üdvösségét, * a nemzetek színe előtt.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,15 +83,20 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Könyörögjünk, testvéreim, Urunkhoz, Jézus Krisztushoz, hogy jöjjön segítségünkre, ha bajainkban hozzá kiáltunk!<br>\n<br>\nLektor: 1. Adj, Urunk, áldozatkész buzgóságot egyházad papjainak, hogy szeretettel orvosolják lelkünk sebeit, és a szentgyónásban megtisztítsanak minket a feloldozás kegyelmével!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, hogy az emberiség testvéri szeretettel karolja fel a leprásokat, hogy gyógyultan térhessenek vissza övéik körébe!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Adj híveidnek hálás lelkületet, hogy megbecsüljék kegyelmedet, és megköszönjék segítségedet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Gyógyítsd meg beteg és szenvedő testvéreinket, hogy ne hiába kiáltsák feléd: „Jézus, Mester, könyörülj rajtunk!”<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Könyörülj a tisztuló lelkeken, és vezesd őket szent színed boldogító látására!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk! Ha könnyelműen elkövetett bűneink beszennyezték lelkünket, tisztíts meg minket irgalmas szereteted által! Add, hogy szentjeid körében hálásan magasztalhassunk téged! Aki élsz és uralkodol mindörökkön-örökké.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk, fogadd el híveid könyörgéseit\nés ezeket a felajánlott áldozati adományokat,\nhogy odaadó szolgálatunk révén\na mennyei dicsőségbe jussunk.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "A gazdagok nyomorba juthatnak és éhezhetnek; de az Urat keresők nem szenvednek hiányt\nsemmi jóban. (Vö. Zsolt 33,11)\n<br><i>Vagy</i><br>\nAmikor ismét megjelenik az Úr,\nhasonlók leszünk hozzá,\nmert úgy látjuk majd őt, amint van. (1Jn 3,2)\n"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Kérve kérjük Fölségedet, Urunk, Istenünk,\nhogy amint Fiad szent Testével és Vérével táplálsz,\ntégy minket az isteni élet részesévé.\nKrisztus, a mi Urunk által."
                 }
             ],

@@ -30,11 +30,11 @@
             "readingsId": "06-27",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Misekönyv 639. oldal<br>\nMagasztaljon téged, Uram, minden műved,\nés szentjeid áldjanak!\nHirdessék országod dicsőségét,\nés hatalmadról beszéljenek. \n(Zsolt 144,10-11)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk,\nte sokféle csodával dicsőítetted meg Szent László királyt.\nÉrdemeiért és közbenjárására\nőrizz meg minket minden rossztól,\nés vezess el a boldog örök életre.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,18 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 111,1-2.3-4.5-7a.7b-8.9",
-                    "teaser": "Válasz: <b>Boldog az az ember, * aki az Urat féli.</b> (1a. vers. - 6. tónus)",
-                    "text": "Válasz: <b>Boldog az az ember, * aki az Urat féli.</b> (1a. vers. - 6. tónus)<br>\nVagy: <b>Alleluja.</b> 6. szám.<br>\nElőénekes: Boldog ember, aki féli az Urat, * aki az Úr törvényében örömét leli.<br>\nHatalmas lesz ivadéka a földön, * áldott lesz az igazak nemzetsége.<br>\nHívek: Boldog az az ember, * aki az Urat féli.<br>\nVagy: Alleluja.<br>\nE: Dicsőség és gazdagság tölti be házát, * igazsága örökre megmarad.<br>\nAz igaz világít, mint fény a sötétségben, * igazságos, jóságos és irgalmas.<br>\nH: Boldog az az ember, * aki az Urat féli.<br>\nVagy: Alleluja.<br>\nE: Boldog ember, aki irgalmas, † és szívesen ad kölcsön, * aki a törvény szerint intézi minden dolgát.<br>\nNem tántorodik meg soha, * az igaz emléke örökké megmarad. <br>\nH: Boldog az az ember, * aki az Urat féli.<br>\nVagy: Alleluja.<br>\nE: Rossz hírtől nem kell félnie, * szíve nyugodt, mert az Úrban bízik.<br>\nSzíve erős, nem ismer félelmet, * ellenségei szégyenben maradnak.<br>\nH: Boldog az az ember, * aki az Urat féli.<br>\nVagy: Alleluja.<br>\nE: Bőséges adományt oszt a szegényeknek, † igazsága megmarad örökre, * feje dicsőségesen felemelkedik.<br>\nH: Boldog az az ember, * aki az Urat féli.<br>\nVagy: Alleluja."
+                    "response": "Boldog az az ember, * aki az Urat féli.",
+                    "responseRef": "1a. vers",
+                    "tone": "6",
+                    "verses": [
+                        "Boldog ember, aki féli az Urat, * aki az Úr törvényében örömét leli.<br>\nHatalmas lesz ivadéka a földön, * áldott lesz az igazak nemzetsége.",
+                        "Dicsőség és gazdagság tölti be házát, * igazsága örökre megmarad.<br>\nAz igaz világít, mint fény a sötétségben, * igazságos, jóságos és irgalmas.",
+                        "Boldog ember, aki irgalmas, † és szívesen ad kölcsön, * aki a törvény szerint intézi minden dolgát.<br>\nNem tántorodik meg soha, * az igaz emléke örökké megmarad.",
+                        "Rossz hírtől nem kell félnie, * szíve nyugodt, mert az Úrban bízik.<br>\nSzíve erős, nem ismer félelmet, * ellenségei szégyenben maradnak.",
+                        "Bőséges adományt oszt a szegényeknek, † igazsága megmarad örökre, * feje dicsőségesen felemelkedik."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Boldog az az ember, * aki az Urat féli.</b> (1a. vers. - 6. tónus.)<br>\nVagy: <b>Alleluja.</b> 6. szám.<br>\nElőénekes: Boldog ember, aki féli az Urat, * aki az Úr törvényében örömét leli.<br>\nHatalmas lesz ivadéka a földön, * áldott lesz az igazak nemzetsége.<br>\nHívek: <b>Boldog az az ember, * aki az Urat féli.</b><br>\nVagy: Alleluja.<br>\nE: Dicsőség és gazdagság tölti be házát, * igazsága örökre megmarad.<br>\nAz igaz világít, mint fény a sötétségben, * igazságos, jóságos és irgalmas.<br>\nH: <b>Boldog az az ember, * aki az Urat féli.</b><br>\nVagy: Alleluja.<br>\nE: Boldog ember, aki irgalmas, † és szívesen ad kölcsön, * aki a törvény szerint intézi minden dolgát.<br>\nNem tántorodik meg soha, * az igaz emléke örökké megmarad.<br>\nH: <b>Boldog az az ember, * aki az Urat féli.</b><br>\nVagy: Alleluja.<br>\nE: Rossz hírtől nem kell félnie, * szíve nyugodt, mert az Úrban bízik.<br>\nSzíve erős, nem ismer félelmet, * ellenségei szégyenben maradnak.<br>\nH: <b>Boldog az az ember, * aki az Urat féli.</b><br>\nVagy: Alleluja.<br>\nE: Bőséges adományt oszt a szegényeknek, † igazsága megmarad örökre, * feje dicsőségesen felemelkedik.<br>\nH: <b>Boldog az az ember, * aki az Urat féli.</b><br>\nVagy: Alleluja."
                 },
                 {
                     "short_title": "alleluja",
@@ -67,24 +77,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Hívek könyörgése",
+                    "short_title": "egyetemes könyörgések",
                     "title": "7. SZENT LÁSZLÓ KIRÁLY ÜNNEPÉRE (Június 27.)",
                     "text": "Pap: Kérjük, testvéreim, a mindenható Istent, hogy Szent László közbenjárására hallgassa meg kéréseinket!<br>\n<br>\nLektor: 1. Add, Urunk, hogy hazánk főpásztorai és papjai, Szent László király bölcsességével vezessék hívő népedet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Áldd meg, Urunk, népünk áldozatos munkáját, amint segítetted Szent László királyt hősi küzdelmeiben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Oltalmazd, Urunk, egyházközségünket minden veszedelemtől Szent László királyunk égi pártfogása alatt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add meg, Urunk, hogy férfi híveink Szent László királyban lássák meg az erős hitű, Istenben bízó ember eszményképét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, Urunk, hogy betegeink csodatevő szentednek közbenjárására gyógyulást nyerjenek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Istenünk, aki Szent László királyban a hit bajnokát és a csodát érdemlő bizalom példáját adtad nekünk, engedd, hogy a hitben és a reményben mi is az ő nyomdokain járjunk. Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "felajánló könyörgés",
                     "text": "Mindenható Istenünk, felajánljuk jóságodnak\nengesztelő adományainkat.\nKérünk, fogadd el azokat Szent László király\nérdemeiért és közbenjárására,\nés áraszd ránk áldásodat.\nKrisztus, a mi Urunk által.\n"
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "I. vagy II. prefáció a szentekről, Misekönyv 463–464. oldal"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Örvendenek és ujjonganak az igazak Isten színe előtt,\nvigadoznak örömükben. \n(Zsolt 67,4)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Urunk, Istenünk, magunkhoz vettük\nüdvösségünk szentségét.\nAlázatosan kérjük jóságodat,\nne vond meg tőlünk jelen életünkben segítségedet,\nés Szent László király közbenjárására add,\nhogy elnyerjük az örök boldogságot.\nKrisztus, a mi Urunk által."
                 }
             ],

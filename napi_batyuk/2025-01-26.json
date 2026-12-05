@@ -30,11 +30,11 @@
             "readingsId": "CEVK03",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Misekönyv 369. oldal<br>\nÉnekeljetek az Úrnak új éneket,\nénekelj az Úrnak, egész föld.\nMéltóság és fönség van színe előtt,\nszentélyében hatalom és ékesség. \n(Vö. Zsolt 95,1.6)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Mindenható, örök Isten,\nirányítsd tetteinket tetszésed szerint,\nhogy szeretett Fiad nevében minél több jót tegyünk.\nA mi Urunk, Jézus Krisztus, a te Fiad által, aki veled él és uralkodik a Szentlélekkel egységben, Isten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,17 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 18,8.9.10.15",
-                    "teaser": "Válasz: <b>Uram, Istenem, * örök életet adó igéid vannak.</b> Vö. Jn 6,69 (2. tónus)",
-                    "text": "Válasz: <b>Uram, Istenem, * örök életet adó igéid vannak.</b> Vö. Jn 6,69 (2. tónus)<br>\nElőénekes: Tökéletes az Úr törvénye, * megújítja a lelket.<br>\nAz Úr tanúságában bízhatunk, * bölcsességet ad a kicsinyeknek.<br>\nHívek: Uram, Istenem, * örök életet adó igéid vannak.<br>\n\nE: Az Úr végzése igaz, * megvidámítja a szívet.<br>\nAz Úr parancsa világos, * fényt gyújt a szemnek.<br>\nH: Uram, Istenem, * örök életet adó igéid vannak.<br>\n\nE: Az Úr félelme tiszta, * örökké megmarad.<br>\nAz Úr ítéletei igazak, * és mind egyaránt jogosak.<br>\nH: Uram, Istenem, * örök életet adó igéid vannak.<br>\n\nE: Legyen kedves előtted szívem gondolata és ajkam beszéde, * Uram, te vagy menedékem és megváltóm.<br>\nH: Uram, Istenem, * örök életet adó igéid vannak."
+                    "response": "Uram, Istenem, * örök életet adó igéid vannak.",
+                    "responseRef": "Vö. Jn 6,69",
+                    "tone": "2",
+                    "verses": [
+                        "Tökéletes az Úr törvénye, * megújítja a lelket.<br>\nAz Úr tanúságában bízhatunk, * bölcsességet ad a kicsinyeknek.",
+                        "Az Úr végzése igaz, * megvidámítja a szívet.<br>\nAz Úr parancsa világos, * fényt gyújt a szemnek.",
+                        "Az Úr félelme tiszta, * örökké megmarad.<br>\nAz Úr ítéletei igazak, * és mind egyaránt jogosak.",
+                        "Legyen kedves előtted szívem gondolata és ajkam beszéde, * Uram, te vagy menedékem és megváltóm."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Uram, Istenem, * örök életet adó igéid vannak.</b> (Vö. Jn 6,69. - 2. tónus.)<br>\nElőénekes: Tökéletes az Úr törvénye, * megújítja a lelket.<br>\nAz Úr tanúságában bízhatunk, * bölcsességet ad a kicsinyeknek.<br>\nHívek: <b>Uram, Istenem, * örök életet adó igéid vannak.</b><br>\nE: Az Úr végzése igaz, * megvidámítja a szívet.<br>\nAz Úr parancsa világos, * fényt gyújt a szemnek.<br>\nH: <b>Uram, Istenem, * örök életet adó igéid vannak.</b><br>\nE: Az Úr félelme tiszta, * örökké megmarad.<br>\nAz Úr ítéletei igazak, * és mind egyaránt jogosak.<br>\nH: <b>Uram, Istenem, * örök életet adó igéid vannak.</b><br>\nE: Legyen kedves előtted szívem gondolata és ajkam beszéde, * Uram, te vagy menedékem és megváltóm.<br>\nH: <b>Uram, Istenem, * örök életet adó igéid vannak.</b>"
                 },
                 [
                     {
@@ -86,19 +95,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Testvéreim! Jézus a mi Tanítómesterünk. Kérjük segítségét, hogy szent tanítása ne legyen számunkra hiábavaló!<br>\n<br>\nLektor: 1. Add, Urunk, hogy tanításod terjedjen az egész világon és találjon készséges hallgatókra!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add meg Egyházadnak, hogy egyre inkább gyarapodjék a hitben és a Szentírás ismeretében!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, hogy a Krisztusba vetett hit vigasztalást adjon a szomorúaknak, világosságot a tudatlanoknak, a bűnösöknek pedig a lelki megtisztulás kegyelmét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, hogy a próféták jövendölései a boldog messiási időkről mindnyájunk életében valóra váljanak!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, hogy halottaink színed látására eljutva örvendezzenek neked, Megváltójuknak!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Istennek egyszülött Fia és Igéje! Te halhatatlan vagy, de a mi üdvösségünkért a Boldogságos Szűzanyától testet öltöttél, emberré lettél, és kereszthalált szenvedtél. Üdvözíts minket! Aki élsz és uralkodol mindörökkön-örökké.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk, fogadd atyai szeretettel\nés szenteld meg áldozati adományainkat,\nhogy ogy az üdvösséget megszerezzék számunkra.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "Évközi I-VIII. prefáció, Misekönyv 447-454. oldal"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Járuljatok az Úrhoz, és megvilágosodtok,\nés arcotokat nem érheti szégyen. \n(Vö. Zsolt 33,6)\n<br><i>vagy</i><br>\nÉn vagyok a világ világossága - mondja az Úr.\nAki követ engem, nem jár sötétségben,\nhanem övé lesz az élet világossága. \n(Jn 8,12)\n"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Kérünk, mindenható Urunk, Istenünk:\nadd, hogy éltető kegyelmed erejéből\nmindig boldogan szolgáljunk neked.\nKrisztus, a mi Urunk által."
                 }
             ],

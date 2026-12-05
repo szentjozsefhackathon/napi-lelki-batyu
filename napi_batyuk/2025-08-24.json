@@ -30,11 +30,11 @@
             "readingsId": "CEVK21",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Hajtsd hozzám Uram, füledet\nés hallgass meg engem.\nMentsd meg, Istenem, szolgádat,\naki benned bízik.\nKönyörülj rajtam, Uram;\nmert egész nap hozzád kiáltok. (Vö. Zsolt 85,1-3)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk, a te kegyelmed ajándéka,\nhogy híveid egy akarattal követnek téged.\nAdd népednek, hogy szeressük, amit parancsolsz,\nvágyakozzunk arra, amit ígérsz,\nés e világ változandóságai közepette\nszívből ragaszkodjunk hozzád,\nakiben megtaláljuk igazi örömünket.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,15 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 116,1.2.",
-                    "teaser": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> Mk 16,15 (4. g tónus)",
-                    "text": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> Mk 16,15 (4. g tónus)<br>\nVagy: <b>Alleluja, alleluja, alleluja.</b> 4. szám.<br>\n\nElőénekes: Dicsérjétek az Urat, minden népek, * magasztaljátok őt minden nemzetek.<br>\nHívek: Menjetek el az egész világra, * és hirdessétek az evangéliumot!<br>\nVagy: Alleluja, alleluja, alleluja.<br>\n\nE: Mert erős rajtunk az ő irgalma, * és az ő hűsége örökké megmarad.<br>\nH: Menjetek el az egész világra, * és hirdessétek az evangéliumot!<br>\nVagy: Alleluja, alleluja, alleluja."
+                    "response": "Menjetek el az egész világra, * és hirdessétek az evangéliumot!",
+                    "responseRef": "Mk 16,15",
+                    "tone": "4 g",
+                    "verses": [
+                        "Dicsérjétek az Urat, minden népek, * magasztaljátok őt minden nemzetek.",
+                        "Mert erős rajtunk az ő irgalma, * és az ő hűsége örökké megmarad."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> (Mk 16,15. - 4 g. tónus.)<br>\nVagy: <b>Alleluja.</b> 4. szám.<br>\nElőénekes: Dicsérjétek az Urat, minden népek, * magasztaljátok őt minden nemzetek.<br>\nHívek: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b><br>\nVagy: Alleluja.<br>\nE: Mert erős rajtunk az ő irgalma, * és az ő hűsége örökké megmarad.<br>\nH: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b><br>\nVagy: Alleluja."
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,15 +82,20 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Testvéreim! Gyengeségünk tudatában forduljunk segítségért mennyei Atyánkhoz, és terjesszük eléje bizalommal kéréseinket!<br>\n<br>\nLektor: 1. Főpásztoraink N. pápa vezetésével világosan és határozottan mutassák nekünk az üdvösség útját!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. A világ jómódú népei értsék meg, hogy csak lemondás árán biztosíthatják az egész emberiség boldogulását és békéjét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. A keresztények soha meg ne feledkezzenek arról, hogy csak az önfegyelem szűk kapuján át vezet az út a lelkiismeret nyugalmához!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. A családtagok ne vonakodjanak a kölcsönös áldozatvállalástól a közös boldogság érdekében!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Egyházközségünk egyetlen tagja se legyen kizárva a mennyei örök otthonból!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mennyei Atyánk! Te ismered gyarlóságunkat és jóra való restségünket. Állj mellettünk segítő kegyelmeddel, hogy a jó ügy érdekében mindig készek legyünk a lemondásra és a fáradalmak vállalására! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk, te Fiad egyetlen áldozatával\núj választott népet szereztél magadnak.\nAdd meg irgalmasan Egyházadnak\naz egység és a békesség ajándékát.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Alkotásod gyümölcsével táplálod a földet, Uram, kenyeret adsz a földből,\nés bort, hogy vidámítsa az ember szívét. (Vö. Zsolt 103,13-15)\n<br><i>vagy </i><br>\nAki eszi az én testemet és issza az én véremet,\nannak örök élete van - mondja az Úr;\nés feltámasztom őt az utolsó napon. (Jn 6,55)\n"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Urunk, Istenünk, szerető jóságod hozzon nekünk teljes gyógyulást.\nSegíts kegyesen és támogass,\nhogy mindenben tetszésedre éljünk.\nKrisztus, a mi Urunk által."
                 }
             ],

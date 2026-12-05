@@ -30,11 +30,11 @@
             "readingsId": "CNAB02",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Neked mondta a szívem: „a te arcodat keresem, vágyakozom a te arcod után, Uram.”\nNe fordítsd el arcodat tőlem!\n(Vö. Zsolt 26,8-9)\n<br><i>Vagy</i><br>\nEmlékezzél meg, Urunk, könyörületedről\nés irgalmasságodról, mely öröktől való!\nNe uralkodjanak ellenségeink fölöttünk;\nszabadíts meg, Izrael Istene,\nminden szorongattatásunkból! \n(Vö. Zsolt 24.6.3.22)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk, te megparancsoltad nekünk, \nhogy szeretett Fiadra hallgassunk.\nKérünk, tápláld lelkünket szent igéddel,\nhogy lelki örömmel szemlélhessük dicsőségedet!\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,17 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 26,1.7-8.9abc.13-14",
-                    "teaser": "Válasz: <b>Az Úr az én világosságom, * és ő az én üdvösségem.</b> 1a. vers. (4. g tónus)",
-                    "text": "Válasz: <b>Az Úr az én világosságom, * és ő az én üdvösségem.</b> 1a. vers. (4. g tónus)\n<br>\nElőénekes: Világosságom és üdvösségem az Úr, * kitől félnék.<br>\nAz Úr életem oltalmazója, * kitől rettegnék.<br>\nHívek: Az Úr az én világosságom, * és ő az én üdvösségem.<br>\n\nE: Uram, halld meg kiáltó szavamat, * könyörülj rajtam és hallgass meg engem.<br>\nSzívem rólad mondta: * „Keressétek az ő arcát!”<br>\nH: Az Úr az én világosságom, * és ő az én üdvösségem.<br>\n\nE: A te arcodat keresem, Uram, * ne rejtsd el előlem arcodat.<br>\nNe fordulj el haragodban szolgádtól, * segítségem te vagy, el ne taszíts.<br>\nH: Az Úr az én világosságom, * és ő az én üdvösségem.<br>\n\nE: Hiszem, hogy meglátom az Úr javait, * az élők földjén.<br>\nRemélj az Úrban, bátran cselekedj, * szíved legyen erős, és bízzál az Úrban.<br>\nH: Az Úr az én világosságom, * és ő az én üdvösségem."
+                    "response": "Az Úr az én világosságom, * és ő az én üdvösségem.",
+                    "responseRef": "1a. vers",
+                    "tone": "4 g",
+                    "verses": [
+                        "Világosságom és üdvösségem az Úr, * kitől félnék.<br>\nAz Úr életem oltalmazója, * kitől rettegnék.",
+                        "Uram, halld meg kiáltó szavamat, * könyörülj rajtam és hallgass meg engem.<br>\nSzívem rólad mondta: * „Keressétek az ő arcát!”",
+                        "A te arcodat keresem, Uram, * ne rejtsd el előlem arcodat.<br>\nNe fordulj el haragodban szolgádtól, * segítségem te vagy, el ne taszíts.",
+                        "Hiszem, hogy meglátom az Úr javait, * az élők földjén.<br>\nRemélj az Úrban, bátran cselekedj, * szíved legyen erős, és bízzál az Úrban."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Az Úr az én világosságom, * és ő az én üdvösségem.</b> (1a. vers. - 4 g. tónus.)<br>\nElőénekes: Világosságom és üdvösségem az Úr, * kitől félnék.<br>\nAz Úr életem oltalmazója, * kitől rettegnék.<br>\nHívek: <b>Az Úr az én világosságom, * és ő az én üdvösségem.</b><br>\nE: Uram, halld meg kiáltó szavamat, * könyörülj rajtam és hallgass meg engem.<br>\nSzívem rólad mondta: * „Keressétek az ő arcát!”<br>\nH: <b>Az Úr az én világosságom, * és ő az én üdvösségem.</b><br>\nE: A te arcodat keresem, Uram, * ne rejtsd el előlem arcodat.<br>\nNe fordulj el haragodban szolgádtól, * segítségem te vagy, el ne taszíts.<br>\nH: <b>Az Úr az én világosságom, * és ő az én üdvösségem.</b><br>\nE: Hiszem, hogy meglátom az Úr javait, * az élők földjén.<br>\nRemélj az Úrban, bátran cselekedj, * szíved legyen erős, és bízzál az Úrban.<br>\nH: <b>Az Úr az én világosságom, * és ő az én üdvösségem.</b>"
                 },
                 [
                     {
@@ -86,19 +95,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Kérjük, testvéreim, mennyei Atyánkat, hogy templomainkban gyakran átéljük a Táborhegyen megdicsőült Krisztus vigasztaló közelségét!<br>\n<br>\nLektor: 1. Add, Urunk, hogy templomaidból sugározzék áldás és kegyelem az egész világra!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, hogy Szentatyánkkal, főpásztorainkkal és papjainkkal együtt mindig odaadó lélekkel mutassuk be Fölségednek az újszövetség áldozatát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Vezesd el az egyházakat a teljes egységre és a nemzeteket békés egyetértésre!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. A szentáldozás kegyelmei erősítsék és vigasztalják gondokkal küzdő, rettegésben élő vagy bántalmakat szenvedő embertársainkat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Egyházközségeink hívő népe vasárnapról vasárnapra a közösen bemutatott szent áldozatból merítsen erőt az élet küzdelmeihez!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mindenható, örök Isten! Örvendeztesd meg lelkünket közelséged vigasztaló tudatával! Add, hogy hozzád mindhalálig hűségesek maradjunk, és az istenlátás örök boldogságában is részünk legyen! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Kérünk, Istenünk,\nez az áldozat tisztítson meg vétkeinktől,\nszentelje meg szolgáid testét és lelkét,\nhogy méltó módon üljük meg húsvét ünnepét.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "<i>az Úr színeváltozásáról </i> - Misekönyv 176. oldal<br>\nAz Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható örök Isten:\n– Krisztus, a mi Urunk által.\n<br>\nŐ tanítványainak saját halálát előre megmondta,\n– a szent hegyen megmutatta nékik\ndicsőségének fényét.<br>\nÍgy világossá tette számunkra, amit a törvény és a próféták tanúsága hirdet,\nhogy szenvedésére a feltámadás örök fénye virrad.\n<br>\n(És) Ezért a mennyei hatalmas angyalokkal együtt\na földön mi is szüntelenül magasztalunk téged,\n– fölségedet dicsérjük,\nés hangos szóval vég nélkül mondjuk (zengjük):"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Ez az én szeretett Fiam, akiben kedvem telik, őt hallgassátok! \n(Mt 17,5)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Dicsőséges szent titkokat magunkhoz véve,\nhálát adunk neked, Urunk, mert már itt a földön\nmennyei ajándékaidban részesítesz minket.\nKrisztus, a mi Urunk által.\n<br><br>\nKönyörgés a népért:<br>\nIstenünk, örök áldással áldd meg híveidet,\nés segítsd úgy ragaszkodni\nEgyszülötted evangéliumához,\nhogy arra a dicsőségre vágyakozzanak,\namelyet apostolainak megmutatott,\nés oda el is jussanak.\nKrisztus, a mi Urunk által."
                 }
             ],

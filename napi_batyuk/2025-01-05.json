@@ -30,11 +30,11 @@
             "readingsId": "CKAR02",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Mialatt mély csend borult mindenre,\nés az éjjel sietős ütja közepén tartott,\nmindenható Igéd, Urunk, a mennyből,\nkirályi székéből eljött közénk! \n(Bölcs 18,14-15)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Mindenható, örök Isten, te vagy híveid világossága.\nÁraszd jóságosan mennyei dicsőségedet az egész világra,\nhogy minden nép fölött felragyogjon tiszta fényed.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 147,12-13.14-15.19-20",
-                    "teaser": "Válasz: <b>Az Ige emberré lett, * és itt élt közöttünk.</b> Jn 1,14 (7. tónus) ",
-                    "text": "Válasz: <b>Az Ige emberré lett, * és itt élt közöttünk.</b> Jn 1,14 (7. tónus) <br>\nVagy: <b>Alleluja.</b> 7. szám <br>\nElőénekes: Dicsérd Uradat, Jeruzsálem, * magasztald, Sion, Istenedet. <br>\nMert erőssé tette kapuid zárát, * és megáldotta benned fiaidat. <br>\nHívek: Az Ige emberré lett, * és itt élt közöttünk. <br>\nVagy: Alleluja. <br>\nE: Határaidon ő ad békét, * és jóllakat kövér búzával. <br>\nElküldi szavát a földre, * az ő igéje gyorsan terjed. <br>\nH: Az Ige emberré lett, * és itt élt közöttünk. <br>\nVagy: Alleluja. <br>\nE: Igéjét Jákobnak hirdeti, * törvényeit és végzéseit Izraelnek. <br>\nEgyetlen néppel sem bánt így, * végzéseit nem fedte fel senki másnak. <br>\nH: Az Ige emberré lett, * és itt élt közöttünk. <br>\nVagy: Alleluja. "
+                    "response": "Az Ige emberré lett, * és itt élt közöttünk.",
+                    "responseRef": "Jn 1,14",
+                    "tone": "7",
+                    "verses": [
+                        "Dicsérd Uradat, Jeruzsálem, * magasztald, Sion, Istenedet.<br>\nMert erőssé tette kapuid zárát, * és megáldotta benned fiaidat.",
+                        "Határaidon ő ad békét, * és jóllakat kövér búzával.<br>\nElküldi szavát a földre, * az ő igéje gyorsan terjed.",
+                        "Igéjét Jákobnak hirdeti, * törvényeit és végzéseit Izraelnek.<br>\nEgyetlen néppel sem bánt így, * végzéseit nem fedte fel senki másnak."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Az Ige emberré lett, * és itt élt közöttünk.</b> (Jn 1,14. - 7. tónus.)<br>\nVagy: <b>Alleluja.</b> 7. szám.<br>\nElőénekes: Dicsérd Uradat, Jeruzsálem, * magasztald, Sion, Istenedet.<br>\nMert erőssé tette kapuid zárát, * és megáldotta benned fiaidat.<br>\nHívek: <b>Az Ige emberré lett, * és itt élt közöttünk.</b><br>\nVagy: Alleluja.<br>\nE: Határaidon ő ad békét, * és jóllakat kövér búzával.<br>\nElküldi szavát a földre, * az ő igéje gyorsan terjed.<br>\nH: <b>Az Ige emberré lett, * és itt élt közöttünk.</b><br>\nVagy: Alleluja.<br>\nE: Igéjét Jákobnak hirdeti, * törvényeit és végzéseit Izraelnek.<br>\nEgyetlen néppel sem bánt így, * végzéseit nem fedte fel senki másnak.<br>\nH: <b>Az Ige emberré lett, * és itt élt közöttünk.</b><br>\nVagy: Alleluja."
                 },
                 {
                     "short_title": "szentlecke",
@@ -86,19 +94,24 @@
                     }
                 ],
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Imádkozzunk, testvéreim, a mennyei Atyához, aki bölcsességgel irányítja a világot!<br>\n<br>\nLektor: 1. Adj, Urunk, bölcsességet Egyházunk vezetőinek, hogy a rájuk bízottakat biztos kézzel vezessék az üdvösség útján!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Adj, Urunk, bölcs belátást a világ vezetőinek, hogy a népeket békében és igazságban kormányozzák!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, Urunk, hogy ne a test ösztöne, hanem a te kegyelmed vezesse életünket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, Urunk, hogy szent és feddhetetlen élettel tanúságot tegyünk hitünkről!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, Urunk, hogy a gyermekek bölcsességben és kedvességben is növekedjenek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mennyei Atyánk! Segíts bennünket, hogy törvényeid bölcs irányítását követve, eljussunk hozzád. Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Felajánlott áldozati adományainkat \nszenteld meg, Urunk, \negyszülött Fiad születésével: \nez mutatja meg nekünk az igazság útját, \nés ez adja meg az örök élet reményét. Krisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "Karácsonyi prefációk, 430–432. o.<br>\n<i>III. PREFÁCIÓ URUNK SZÜLETÉSÉRŐL<br>\nTitokzatos csere az Ige megtestesülésében<br>\n\nA következő prefációt Urunk születése (Karácsony) főünnepének és nyolcadának miséin mondjuk; Urunk születésének nyolcadában azokban a misékben is, amelyek különben saját prefációjuk lenne azon misék kivételével, amelyek az isteni titkokról vagy személyekről szólnak; továbbá a karácsonyi idő köznapjain.</i><br>\n<br>\nAz Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\nH.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható, örök Isten:\n  Krisztus, a mi Urunk által.<br>\n\nA mai napon felragyogott benne megváltásunk fénye:\naz örök Ige gyarló emberségünket magára vette,\nés ezzel a halandó emberre fogyhatatlan dicsőség származott,\n–    sőt csodálatos CSErével\nmiénk lett isteni, örök és boldog élete.\n<br>\n(És) Ezért mi is az angyalok kórusához társulunk\n–    dicsőítünk TÉged,\n  és ujjongva mondjuk: (zengjük:)\n\n"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Mindazoknak, akik befogadták, hatalmat adott, hogy Isten fiai legyenek. \n(Vö. Jn 1,12)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Kérve kérünk, Urunk, Istenünk, \nhogy ennek a misztériumnak az ereje \nmossa le bűneinket, és töltse be tiszta vágyainkat. \nKrisztus, a mi Urunk által."
                 }
             ],

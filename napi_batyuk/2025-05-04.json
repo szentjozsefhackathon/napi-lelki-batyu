@@ -30,11 +30,11 @@
             "readingsId": "CHUS03",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Ujjongjatok Istennek, minden földek,\nmondjatok nevének éneket,\ndicsőségét dicsérve zengjétek, alleluja!\n(Vö. Zsolt 65,1-2)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk, te úgy akartad, \nhogy néped szüntelenül vigadozzék,\nmert visszaadtad lelke fiatalságát.\nEngedd, hogy akik most a fogadott fiúság \ndicsőségének örvendeznek,\na biztos remény örömével várják \na feltámadás napját.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,17 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 29,2 és 4.5-6.11 és 12a és 13b",
-                    "teaser": "Válasz: <b>Magasztallak, Uram, * mivel megmentettél engem.</b> Vö. 2a. vers. (6. tónus)",
-                    "text": "Válasz: <b>Magasztallak, Uram, * mivel megmentettél engem.</b> Vö. 2a. vers. (6. tónus)<br>\nVagy: <b>Alleluja, alleluja, alleluja.</b> 6. szám.<br>\n\nElőénekes: Magasztallak, Uram, mivel megmentettél engem, * nem engedted, hogy ellenségeim ujjongjanak rajtam.<br>\nUram, lelkemet kihoztad a halál országából, * életben tartottál, nehogy sírba szálljak.<br>\nHívek: Magasztallak, Uram, * mivel megmentettél engem.<br>\nVagy: Alleluja, alleluja, alleluja.<br>\n\nE: Zsoltárt zengjetek az Úrnak, ti az ő szentjei, * és dicsérjétek az ő szent nevét.<br>\nMert haragja csak egy pillanat, * de jósága végigkísér egész életünkön.<br>\nH: Magasztallak, Uram, * mivel megmentettél engem.<br>\nVagy: Alleluja, alleluja, alleluja.<br>\n\nE: Ha este meg is látogat a sírás, * reggelre az öröm visszatér.<br>\nMeghallgatott az Úr és megkönyörült rajtam, * az Úr lett az én segítségem.<br>\nH: Magasztallak, Uram, * mivel megmentettél engem.<br>\nVagy: Alleluja, alleluja, alleluja.<br>\n\nE: Sírásomat örömre fordítottad, * Uram, Istenem, magasztallak mindörökké.<br>\nH: Magasztallak, Uram, * mivel megmentettél engem.<br>\nVagy: Alleluja, alleluja, alleluja."
+                    "response": "Magasztallak, Uram, * mivel megmentettél engem.",
+                    "responseRef": "Vö. 2a. vers",
+                    "tone": "6",
+                    "verses": [
+                        "Magasztallak, Uram, mivel megmentettél engem, * nem engedted, hogy ellenségeim ujjongjanak rajtam.<br>\nUram, lelkemet kihoztad a halál országából, * életben tartottál, nehogy sírba szálljak.",
+                        "Zsoltárt zengjetek az Úrnak, ti az ő szentjei, * és dicsérjétek az ő szent nevét.<br>\nMert haragja csak egy pillanat, * de jósága végigkísér egész életünkön.",
+                        "Ha este meg is látogat a sírás, * reggelre az öröm visszatér.<br>\nMeghallgatott az Úr és megkönyörült rajtam, * az Úr lett az én segítségem.",
+                        "Sírásomat örömre fordítottad, * Uram, Istenem, magasztallak mindörökké."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Magasztallak, Uram, * mivel megmentettél engem.</b> (Vö. 2a. vers. - 6. tónus.)<br>\nVagy: <b>Alleluja.</b> 6. szám.<br>\nElőénekes: Magasztallak, Uram, mivel megmentettél engem, * nem engedted, hogy ellenségeim ujjongjanak rajtam.<br>\nUram, lelkemet kihoztad a halál országából, * életben tartottál, nehogy sírba szálljak.<br>\nHívek: <b>Magasztallak, Uram, * mivel megmentettél engem.</b><br>\nVagy: Alleluja.<br>\nE: Zsoltárt zengjetek az Úrnak, ti az ő szentjei, * és dicsérjétek az ő szent nevét.<br>\nMert haragja csak egy pillanat, * de jósága végigkísér egész életünkön.<br>\nH: <b>Magasztallak, Uram, * mivel megmentettél engem.</b><br>\nVagy: Alleluja.<br>\nE: Ha este meg is látogat a sírás, * reggelre az öröm visszatér.<br>\nMeghallgatott az Úr és megkönyörült rajtam, * az Úr lett az én segítségem.<br>\nH: <b>Magasztallak, Uram, * mivel megmentettél engem.</b><br>\nVagy: Alleluja.<br>\nE: Sírásomat örömre fordítottad, * Uram, Istenem, magasztallak mindörökké.<br>\nH: <b>Magasztallak, Uram, * mivel megmentettél engem.</b><br>\nVagy: Alleluja."
                 },
                 {
                     "short_title": "szentlecke",
@@ -86,19 +95,24 @@
                     }
                 ],
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Forduljunk, testvéreim, Urunkhoz, Istenünkhöz, és kérjük, hallgassa meg könyörgésünket!<br>\n<br>\nLektor: 1. Hogy Szentatyánk, N. pápa és a püspökeink Krisztus tanításával tápláljanak és az örök dicsőségbe vezessenek minket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Hogy földi hazánk vezetői törekedjenek biztosítani mindenki részére az emberhez méltó életet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Hogy a Krisztusban hívők mindnyájan elismerjék Szent Péter utódjának legfőbb pásztori küldetését!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Hogy mindennapi munkánkat és kötelességeinket keresztény hivatástudattal végezzük!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Hogy az Oltáriszentségben a kenyér és bor színének fátyla alatt is felismerjük Megváltó Urunkat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Gondviselő Atyánk, Istenünk! A földi eledelért vállalt fáradalmainkat tedd eredményessé, lelkünket pedig tápláld igazságoddal és kegyelmeddel! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Kérünk, Istenünk, fogadd el \nezeket az adományokat ujjongó Egyházadtól,\namelynek most ilyen nagy örömet okoztál.\nAdd, hogy egykor az örök boldogságot is élvezze.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "<i>I. Húsvéti prefáció</i> - Misekönyv 440-444. oldal<br>\n<br>\nAz Úr legyen veletek.<br>\nH.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\nH.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\nH.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy minden időben magasztaljunk, Urunk, téged,\nde különösen ezen a szent ünnepen,\n–    midőn áldozattá lett értünk KRISZtus,\n  a Húsvéti Bárány.\n<br>\nMert ő az igazi Bárány, aki elvette a világ bűneit,\n–    halálunkat halálával MEGtörte,\n  és feltámadásával új életet szerzett nékünk.\n<br>\nA húsvéti öröm ezért kiárad az egész földre,\na nagyvilág örvendezve ujjong,\na mennyei erők és a hatalmas angyalok,\n–  (a te) dicsőséged himnuszát ZENgik,\n  és vég nélkül mondják (éneklik):"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "<i>A évben</i><br>\nA tanítványok felismerték az Úr Jézust a kenyértöréskor, alleluja. \n(Lk 24,35)\n<br>\n<i>B évben</i><br>\nSzenvednie kellett Krisztusnak,\nés harmadnap feltámadnia a halálból,\nnevében megtérést kell hirdetni,\nés bünbocsánatot minden népnek, alleluja! \n(Lk 24,46-47)\n<br><i>C évben</i><br>\nJézus így szólt tanítványaihoz: Jöjjetek és egyetek!\nMajd fogta a kenyeret és odaadta nekik, alleluja.\n(Vö. Jn 21,12-13)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Urunk, Istenünk,\ntekints jóságosan népedre,\nés akiket örök életre szóló szentségeiddel megújítottál,\nazokat juttasd el a megdicsőülő test romolhatatlan feltámadására.\nKrisztus, a mi Urunk által."
                 }
             ],

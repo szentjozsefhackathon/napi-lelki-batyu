@@ -30,11 +30,11 @@
             "readingsId": "AEVK26",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Mindazt, amit velünk tettél, Urunk,\nigazságosan tetted,\nmert vétkeztünk ellened és parancsaidnak\nnem engedelmeskedtünk;\nmégis dicsőítsd meg nevedet,\nés tégy velünk nagy irgalmasságod szerint.\n(Dán 3,31.29.30.43.42)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk, te leginkább azzal mutatod meg mindenhatóságodat,\nhogy könyörületes és irgalmas vagy hozzánk.\nÁraszd reánk szüntelenül kegyelmedet,\nhogy teljes odaadással törekedjünk az örök boldogságra,\namelyet megígértél.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 24,4bc-5.6-7.8-9",
-                    "teaser": "Válasz: <b>Emlékez<u>zél</u> meg, Uram, * irgalmasságod<u>ról</u>.</b> (4G. tónus.)",
-                    "text": "Válasz: <b>Emlékez<u>zél</u> meg, Uram, * irgalmasságod<u>ról</u>.</b> (4G. tónus.)<br>\n\nElőénekes: Utaidat, Uram, mu<u>tasd</u> meg nekem, * ösvényeidre taníts meg en<u>gem</u>.<br>\nTaníts és vezess igazságod sze<u>rint</u>, † mert te vagy üdvö<u>zí</u>tő Istenem, szüntelenül benned bí<u>zom</u>.<br>\nHívek: <b>Emlékez<u>zél</u> meg, Uram, * irgalmasságod<u>ról</u>.</b>\n<br>\nE: Irgalmasságodról emlékez<u>zél</u> meg, Uram, * és könyörületességedről, mely öröktől va<u>ló</u>.<br>\nNe emlékezzél ifjúságom bűné<u>re</u> és vétkére, * jóságodban, Uram, gondolj rám irgalom<u>mal</u>.<br>\nH: <b>Emlékez<u>zél</u> meg, Uram, * irgalmasságod<u>ról</u>.</b>\n<br>\nE: Az Úr igazsá<u>gos</u> és jóságos, * ezért a bűnösöknek is utat mu<u>tat</u>.<br>\nAz alázatost a <u>jó</u>ban vezérli, * a szelídet útjára ta<u>nít</u>ja.<br>\nH: <b>Emlékez<u>zél</u> meg, Uram, * irgalmasságod<u>ról</u>.</b>"
+                    "response": "Emlékez<u>zél</u> meg, Uram, * irgalmasságod<u>ról</u>.",
+                    "responseRef": null,
+                    "tone": "4 G",
+                    "verses": [
+                        "Utaidat, Uram, mu<u>tasd</u> meg nekem, * ösvényeidre taníts meg en<u>gem</u>.<br>\nTaníts és vezess igazságod sze<u>rint</u>, † mert te vagy üdvö<u>zí</u>tő Istenem, szüntelenül benned bí<u>zom</u>.",
+                        "Irgalmasságodról emlékez<u>zél</u> meg, Uram, * és könyörületességedről, mely öröktől va<u>ló</u>.<br>\nNe emlékezzél ifjúságom bűné<u>re</u> és vétkére, * jóságodban, Uram, gondolj rám irgalom<u>mal</u>.",
+                        "Az Úr igazsá<u>gos</u> és jóságos, * ezért a bűnösöknek is utat mu<u>tat</u>.<br>\nAz alázatost a <u>jó</u>ban vezérli, * a szelídet útjára ta<u>nít</u>ja."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Emlékez<u>zél</u> meg, Uram, * irgalmasságod<u>ról</u>.</b> (4 G. tónus.)<br>\nElőénekes: Utaidat, Uram, mu<u>tasd</u> meg nekem, * ösvényeidre taníts meg en<u>gem</u>.<br>\nTaníts és vezess igazságod sze<u>rint</u>, † mert te vagy üdvö<u>zí</u>tő Istenem, szüntelenül benned bí<u>zom</u>.<br>\nHívek: <b>Emlékez<u>zél</u> meg, Uram, * irgalmasságod<u>ról</u>.</b><br>\nE: Irgalmasságodról emlékez<u>zél</u> meg, Uram, * és könyörületességedről, mely öröktől va<u>ló</u>.<br>\nNe emlékezzél ifjúságom bűné<u>re</u> és vétkére, * jóságodban, Uram, gondolj rám irgalom<u>mal</u>.<br>\nH: <b>Emlékez<u>zél</u> meg, Uram, * irgalmasságod<u>ról</u>.</b><br>\nE: Az Úr igazsá<u>gos</u> és jóságos, * ezért a bűnösöknek is utat mu<u>tat</u>.<br>\nAz alázatost a <u>jó</u>ban vezérli, * a szelídet útjára ta<u>nít</u>ja.<br>\nH: <b>Emlékez<u>zél</u> meg, Uram, * irgalmasságod<u>ról</u>.</b>"
                 },
                 [
                     {
@@ -86,15 +94,20 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Imádkozzunk, testvéreim, a mennyei Atyához, aki úgy szeretett minket, hogy egyszülött Fiát adta értünk!<br>\n<br>\nLektor: 1. Add, Urunk, hogy Szentatyánkban, püspökeinkben és papjainkban ugyanaz a lelkület legyen, amely Krisztusban volt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, Urunk, hogy az egész világ felismerje Krisztusban az emberiség Megváltóját!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, Urunk, hogy a népek oktalan versengés helyett egyetértésre törekedjenek Krisztus tanítása szerint!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, Urunk, hogy híveid ne csak a maguk javát keressék, hanem mindig tekintettel legyenek másokra is!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, Urunk, hogy a családtagok egymást önzetlenül szeressék, és ezáltal boldog legyen a családok élete!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mennyei Atyánk! Szent Fiad megalázta magát, és mindenben hasonló lett hozzánk, a bűnt kivéve. Add meg nekünk, hogy alázatban élve kövessük Krisztust. Aki él és uralkodik mindörökkön örökké.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Add meg nekünk, irgalmas Istenünk, \nhogy ez az áldozat kedves legyen előtted,\nés fakadjon belőle számunkra minden áldás forrása.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Emlékezzél meg szavadról, Uram\namit szolgádnak mondtál,\namellyel nekem reménységet adtál\nmegalázottságomban ez a vigaszom. (Vö. Zsolt 118,49-50)\n<br><i>Vagy</i><br>\nIsten szeretetét arról ismertük fel,\nhogy Ő életét adta értünk.\nNekünk is életünket kell adnunk testvéreinkért. (1Jn 3,16)\n"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Urunk, Istenünk, szolgáljon ez a mennyei misztérium\ntestünk és lelkünk megújulására,\nhogy az örök dicsőségben társörökösei legyünk Fiadnak,\nakinek halálát hirdetjük és vele együtt szenvedünk.\nAki él és uralkodik mindörökkön örökké."
                 }
             ],

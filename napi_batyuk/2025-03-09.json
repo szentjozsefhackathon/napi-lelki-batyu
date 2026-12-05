@@ -30,11 +30,11 @@
             "readingsId": "CNAB01",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Misekönyv 168. oldal<br>\nHa hozzám kiált, én meghallgatom;\nmegmentem és megdicsőítem,\nbetöltőm őt napok hosszú sorával. \n(Vö. Zsolt 90,15-16)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Add meg nekünk, mindenható Istenünk,\nhogy a nagyböjti szent időszak\névente visszatérő gyakorlatai által\neljuthassunk Krisztus titkainak megértésére,\nés méltó keresztény élettel igazodjunk hozzá.\nA mi Urunk, Jézus Krisztus, a te Fiad által, \naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,17 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 90,1-2.10-11.12-13.14-15",
-                    "teaser": "Válasz: <b>Légy velem, Uram, * minden szükségemben.</b> 15b. vers. (2. tónus)",
-                    "text": "Válasz: <b>Légy velem, Uram, * minden szükségemben.</b> 15b. vers. (2. tónus)\n<br>\nElőénekes: Aki a Fölséges oltalmában lakik, * a Mindenható árnyékában tartózkodik.<br>\nÍgy szól az Úrhoz: † „Menedékem és váram te vagy nékem, * Istenem, benned bízom.”<br>\nHívek: Légy velem, Uram, * minden szükségemben.<br>\n\nE: Nem eshet semmi bajod, * otthonodhoz nem közelíthet semmi csapás.<br>\nMert angyalainak parancsol felőled, * hogy őrizzenek minden utadon.<br>\nH: Légy velem, Uram, * minden szükségemben.<br>\n\nE: Kezükben hordoznak téged, * hogy kőbe ne üssed lábadat.<br>\nÁspiskígyón és viperán lépdelsz, * oroszlánt és sárkányt eltiporsz.<br>\nH: Légy velem, Uram, * minden szükségemben.<br>\n\nE: „Megszabadítom őt, mivel ragaszkodik hozzám, * oltalmazom, mert nevemet ismeri.<br>\nHozzám kiált, és én meghallgatom őt, † minden szükségben vele vagyok, * megszabadítom és dicsőséget szerzek néki.”<br>\nH: Légy velem, Uram, * minden szükségemben."
+                    "response": "Légy velem, Uram, * minden szükségemben.",
+                    "responseRef": "15b. vers",
+                    "tone": "2",
+                    "verses": [
+                        "Aki a Fölséges oltalmában lakik, * a Mindenható árnyékában tartózkodik.<br>\nÍgy szól az Úrhoz: † „Menedékem és váram te vagy nékem, * Istenem, benned bízom.”",
+                        "Nem eshet semmi bajod, * otthonodhoz nem közelíthet semmi csapás.<br>\nMert angyalainak parancsol felőled, * hogy őrizzenek minden utadon.",
+                        "Kezükben hordoznak téged, * hogy kőbe ne üssed lábadat.<br>\nÁspiskígyón és viperán lépdelsz, * oroszlánt és sárkányt eltiporsz.",
+                        "„Megszabadítom őt, mivel ragaszkodik hozzám, * oltalmazom, mert nevemet ismeri.<br>\nHozzám kiált, és én meghallgatom őt, † minden szükségben vele vagyok, * megszabadítom és dicsőséget szerzek néki.”"
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Légy velem, Uram, * minden szükségemben.</b> (15b. vers. - 2. tónus.)<br>\nElőénekes: Aki a Fölséges oltalmában lakik, * a Mindenható árnyékában tartózkodik.<br>\nÍgy szól az Úrhoz: † „Menedékem és váram te vagy nékem, * Istenem, benned bízom.”<br>\nHívek: <b>Légy velem, Uram, * minden szükségemben.</b><br>\nE: Nem eshet semmi bajod, * otthonodhoz nem közelíthet semmi csapás.<br>\nMert angyalainak parancsol felőled, * hogy őrizzenek minden utadon.<br>\nH: <b>Légy velem, Uram, * minden szükségemben.</b><br>\nE: Kezükben hordoznak téged, * hogy kőbe ne üssed lábadat.<br>\nÁspiskígyón és viperán lépdelsz, * oroszlánt és sárkányt eltiporsz.<br>\nH: <b>Légy velem, Uram, * minden szükségemben.</b><br>\nE: „Megszabadítom őt, mivel ragaszkodik hozzám, * oltalmazom, mert nevemet ismeri.<br>\nHozzám kiált, és én meghallgatom őt, † minden szükségben vele vagyok, * megszabadítom és dicsőséget szerzek néki.”<br>\nH: <b>Légy velem, Uram, * minden szükségemben.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,19 +84,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Kérjük, testvéreim, mindenható Atyánkat, hogy a húsvéti előkészület szent negyven napja idején önfegyelemben éljünk, őszinte bűnbánatot tartsunk, és sok jót cselekedjünk!<br>\n<br>\nLektor: 1. Add meg, Urunk, híveidnek, hogy szent igéidet felidézve utasítsák vissza a sátán minden kísértését!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add meg Egyházad pásztorainak, hogy szívesen hozzanak meg minden áldozatot a maguk és a rájuk bízott nyáj megszentelésére!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add meg a világ népeinek, hogy testvériesen segítsék egymást az éhség és a tudatlanság megszüntetésében!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add meg a betegeknek és a szenvedőknek, hogy Krisztus Urunk béketűréséből erőt merítsenek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add meg mindnyájunknak, hogy buzgó imádságos életünk, önmegtagadásaink és jótékonyságunk által elősegítsük egyházközségeink megújulását!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mindenható Istenünk! Szent Fiad érdemeiért segíts minket, hogy a Szentlélek ösztönzésére elforduljunk a rossztól, és kegyelmedben gyarapodva készüljünk a húsvéti örömre! Krisztus, a mi urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk,\ntégy méltóvá minket az áldozati adományok felajánlására,\namelyekkel az áldott nagyböjti időszak kezdetét ünnepeljük.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "<i>Krisztus megkísértéséről</i> Misekönyv 168. oldal<br>\nAz Úr legyen veletek.<br>   \nH.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>   \nH.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>   \nH.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható örök Isten:\n– Krisztus, a mi Urunk által.\n<br>\n(Ő) Amikor negyven napon át a földi tápláléktól megtartóztatta magát,\n –  megszentelte böjtjével\naz önfegyelmezésnek ezt a módját.<br>\nA sátán minden cselvetését legyőzve megtanított arra,\nhogy ellenálljunk a romlás kovászának, \n–  így méltó lélekkel ünnepeljük \na húsvét szent titkát,\nés az örök húsvétra is eljussunk.<br>\nMi ezért az angyalok és szentek kórusával együtt,\n–  dicséreted himnuszát zengjük,\nés vég nélkül mondjuk (énekeljük):"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Nem csak kenyérrel él az ember,\nhanem minden igével,\namely Isten ajkáról származik!\n(Mt 4,4)\n<br>\n<i>Vagy</i><br>\nSzárnyaival beárnyékoz téged az Úr,\nés tollai alatt menedékre találsz. \n(Vö. Zsolt 90,4)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Istenünk, te mennyei kenyérrel tápláltál minket,\namely élteti a hitet, megszilárdítja a reményt\nés erősíti a szeretetet.\nKérünk, taníts meg bennünket éhezni\naz igazi és élő Kenyérre, és add,\nhogy élni tudjunk minden igéből,\namely ajkadról származik.\nKrisztus, a mi Urunk által.\n\n<br><br>\nKönyörgés a népért:\n<br>\nKérünk, Istenünk,\nszálljon a te népedre bőséges áldásod,\nhogy reménye a szorongatás idején növekedjék,\nerénye a kísértés idején erősödjék,\nés így részese legyen örök megváltásodnak.\nKrisztus, a mi Urunk által."
                 }
             ],

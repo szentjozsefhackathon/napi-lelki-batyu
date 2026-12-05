@@ -30,11 +30,11 @@
             "readingsId": "AEVK16",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "íme, az Isten segít engem,\nés az Úr az én lelkem oltalmazója.\nKészséges szívvel áldozom majd neked,\nés hálát adok, Uram, jóságos nevednek. (Vö. Zsolt 53,6.8)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Urunk, Istenünk, könyörülj népeden,\nés add nekünk bőségesen kegyelmed ajándékait,\nhogy mindenkor élő hittel, reménységgel, szeretettel\nés állandó éberséggel teljesítsük parancsaidat.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 85,5-6.9-10.15-16a",
-                    "teaser": "Válasz: <b>Urunk, <u>é</u>des Istenünk, * mennyire <u>jó</u> vagy hozzánk!</b> (1 D<sup><small>2</small></sup>. tónus.)",
-                    "text": "Válasz: <b>Urunk, <u>é</u>des Istenünk, * mennyire <u>jó</u> vagy hozzánk!</b> (1 D<sup><small>2</small></sup>. tónus.)\n<br>\nElőénekes: Uram, te szelíd és <u>jó</u>ságos vagy, * nagy irgalmú mindazokhoz, akik <u>hív</u>nak téged.<br>\nHallgasd meg, Uram, <u>i</u>mádságom, * figyelj könyör<u>gé</u>sem szavára.<br>\nHívek: <b>Urunk, <u>é</u>des Istenünk, * mennyire <u>jó</u> vagy hozzánk!</b><br>\n\nE: Eljön minden nemzet, <u>me</u>lyet csak alkottál, * imádva borulnak le előtted, Uram, és <u>ne</u>vedet áldják.<br>\nMert nagy vagy és <u>cso</u>dákat művelsz, * egyedül te <u>vagy</u> az Isten.<br>\nH: <b>Urunk, <u>é</u>des Istenünk, * mennyire <u>jó</u> vagy hozzánk!</b>\n<br>\nE: Uram, Istenem, te irgalmas és <u>jó</u>ságos vagy, * hosszan tűrő, könyörü<u>lő</u> és hűséges.<br>\nTekints rám, és <u>szánj</u> meg engem, * adj <u>e</u>rőt szolgádnak.<br>\nH: <b>Urunk, <u>é</u>des Istenünk, * mennyire <u>jó</u> vagy hozzánk!</b>"
+                    "response": "Urunk, <u>é</u>des Istenünk, * mennyire <u>jó</u> vagy hozzánk!",
+                    "responseRef": null,
+                    "tone": "1 D<sup><small>2</small></sup>",
+                    "verses": [
+                        "Uram, te szelíd és <u>jó</u>ságos vagy, * nagy irgalmú mindazokhoz, akik <u>hív</u>nak téged.<br>\nHallgasd meg, Uram, <u>i</u>mádságom, * figyelj könyör<u>gé</u>sem szavára.",
+                        "Eljön minden nemzet, <u>me</u>lyet csak alkottál, * imádva borulnak le előtted, Uram, és <u>ne</u>vedet áldják.<br>\nMert nagy vagy és <u>cso</u>dákat művelsz, * egyedül te <u>vagy</u> az Isten.",
+                        "Uram, Istenem, te irgalmas és <u>jó</u>ságos vagy, * hosszan tűrő, könyörü<u>lő</u> és hűséges.<br>\nTekints rám, és <u>szánj</u> meg engem, * adj <u>e</u>rőt szolgádnak."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Urunk, <u>é</u>des Istenünk, * mennyire <u>jó</u> vagy hozzánk!</b> (1 D<sup><small>2</small></sup>. tónus.)<br>\nElőénekes: Uram, te szelíd és <u>jó</u>ságos vagy, * nagy irgalmú mindazokhoz, akik <u>hív</u>nak téged.<br>\nHallgasd meg, Uram, <u>i</u>mádságom, * figyelj könyör<u>gé</u>sem szavára.<br>\nHívek: <b>Urunk, <u>é</u>des Istenünk, * mennyire <u>jó</u> vagy hozzánk!</b><br>\nE: Eljön minden nemzet, <u>me</u>lyet csak alkottál, * imádva borulnak le előtted, Uram, és <u>ne</u>vedet áldják.<br>\nMert nagy vagy és <u>cso</u>dákat művelsz, * egyedül te <u>vagy</u> az Isten.<br>\nH: <b>Urunk, <u>é</u>des Istenünk, * mennyire <u>jó</u> vagy hozzánk!</b><br>\nE: Uram, Istenem, te irgalmas és <u>jó</u>ságos vagy, * hosszan tűrő, könyörü<u>lő</u> és hűséges.<br>\nTekints rám, és <u>szánj</u> meg engem, * adj <u>e</u>rőt szolgádnak.<br>\nH: <b>Urunk, <u>é</u>des Istenünk, * mennyire <u>jó</u> vagy hozzánk!</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -86,15 +94,20 @@
                     }
                 ],
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Testvéreim! Imádkozzunk jóságos Istenünkhöz, aki megadja kegyelmét, hogy országa növekedjék bennük és a világban!<br>\n<br>\nLektor: 1. Add, Urunk, hogy Egyházad napról napra gyarapodjék hitben, reményben és szeretetben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, Urunk, hogy tanításod tiszta búzáját el ne fojtsa bennünk a tévedés konkolya!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, Urunk, hogy az ifjúság kellő bölcsességgel és felelősséggel megkülönböztesse a jót a rossztól!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, Urunk, hogy lelkipásztoraink munkáját bőséges termés kövesse!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, Urunk, hogy az utolsó ítéleten választottaid között lehessünk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mindenható, örök Isten! Szentlelked segítsen mindnyájunkat, hogy a jót a rossztól megkülönböztetve, mindig a jót kövessük! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Istenünk, te a sokféle ószövetségi áldozat helyébe\negyetlen tökéletes áldozatul Fiad keresztáldozatát rendelted.\nKérünk, fogadd el híveid áldozati adományát,\namint egykor elfogadtad Ábel áldozatát,\nhogy amit most Fölséged dicsőítésére felajánlunk,\naz egész világ üdvösségére váljék.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Emlékezetet szerzett csodatetteinek\naz irgalmas és könyörületes Úr:\neledelt adott az őt félőknek. (Zsolt 110,4-5)\n<br><i>vagy </i><br>\nÍme, az ajtóban állok és kopogok – mondja az Úr:\nha valaki meghallja hangom,\nés ajtót nyit nekem,\nbemegyek hozzá, vele eszem, ő meg énvelem. (Jel 3,20)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Kérünk, Urunk, Istenünk, légy irgalmas a te népedhez,\nés minket, akiket a mennyei misztériumokba beavattál,\nvezess át a régiből az új életbe.\nKrisztus, a mi Urunk által."
                 }
             ],

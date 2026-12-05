@@ -30,11 +30,11 @@
             "readingsId": "AEVK25",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Népem üdvössége én vagyok - mondja az Úr.\nBármilyen nyomorúságból kiáltsanak is hozzám,\nmeghallgatom őket, és Uruk leszek mindörökre."
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk, te szent törvényedet az isten- és\nemberszeretet parancsában foglaltad össze.\nAdd, hogy parancsaidat megtartva\neljussunk az örök életre.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 144,2-3.8-9.17-18",
-                    "teaser": "Válasz: <b>Közel az Úr <u>a</u>zokhoz, * akik <u>ol</u>talmát kérik.</b> (5. tónus.)",
-                    "text": "Válasz: <b>Közel az Úr <u>a</u>zokhoz, * akik <u>ol</u>talmát kérik.</b> (5. tónus.)<br>\n\nElőénekes: Mindennap áldalak <u>té</u>ged, * és dicsőítem nevedet <u>ö</u>rökkön örökké.<br>\nNagy az Úr és minden dicséretre <u>mél</u>tó, * nagyságát <u>fel</u>fogni nem lehet.<br>\nHívek: <b>Közel az Úr <u>a</u>zokhoz, * akik <u>ol</u>talmát kérik.</b>\n<br>\nE: Irgalmas az Úr és <u>ke</u>gyelmes, * nagy irgalmú és <u>hos</u>szan tűrő.<br>\nAz Úr mindenkihez <u>jó</u>ságos, * és irgalmas <u>min</u>den művéhez.<br>\nH: <b>Közel az Úr <u>a</u>zokhoz, * akik <u>ol</u>talmát kérik.</b>\n<br>\nE: Igazságos az Úr minden <u>út</u>ján, * és szent <u>min</u>den művében.<br>\nKözel az Úr azokhoz, akik őt <u>hív</u>ják, * akik hozzá kiáltanak <u>i</u>gaz szívvel.<br>\nH: <b>Közel az Úr <u>a</u>zokhoz, * akik <u>ol</u>talmát kérik.</b>"
+                    "response": "Közel az Úr <u>a</u>zokhoz, * akik <u>ol</u>talmát kérik.",
+                    "responseRef": null,
+                    "tone": "5",
+                    "verses": [
+                        "Mindennap áldalak <u>té</u>ged, * és dicsőítem nevedet <u>ö</u>rökkön örökké.<br>\nNagy az Úr és minden dicséretre <u>mél</u>tó, * nagyságát <u>fel</u>fogni nem lehet.",
+                        "Irgalmas az Úr és <u>ke</u>gyelmes, * nagy irgalmú és <u>hos</u>szan tűrő.<br>\nAz Úr mindenkihez <u>jó</u>ságos, * és irgalmas <u>min</u>den művéhez.",
+                        "Igazságos az Úr minden <u>út</u>ján, * és szent <u>min</u>den művében.<br>\nKözel az Úr azokhoz, akik őt <u>hív</u>ják, * akik hozzá kiáltanak <u>i</u>gaz szívvel."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Közel az Úr <u>a</u>zokhoz, * akik <u>ol</u>talmát kérik.</b> (5. tónus.)<br>\nElőénekes: Mindennap áldalak <u>té</u>ged, * és dicsőítem nevedet <u>ö</u>rökkön örökké.<br>\nNagy az Úr és minden dicséretre <u>mél</u>tó, * nagyságát <u>fel</u>fogni nem lehet.<br>\nHívek: <b>Közel az Úr <u>a</u>zokhoz, * akik <u>ol</u>talmát kérik.</b><br>\nE: Irgalmas az Úr és <u>ke</u>gyelmes, * nagy irgalmú és <u>hos</u>szan tűrő.<br>\nAz Úr mindenkihez <u>jó</u>ságos, * és irgalmas <u>min</u>den művéhez.<br>\nH: <b>Közel az Úr <u>a</u>zokhoz, * akik <u>ol</u>talmát kérik.</b><br>\nE: Igazságos az Úr minden <u>út</u>ján, * és szent <u>min</u>den művében.<br>\nKözel az Úr azokhoz, akik őt <u>hív</u>ják, * akik hozzá kiáltanak <u>i</u>gaz szívvel.<br>\nH: <b>Közel az Úr <u>a</u>zokhoz, * akik <u>ol</u>talmát kérik.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,15 +83,20 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Testvéreim! Isten mindnyájunkat meghívott szőlőjébe. Kérjük tőle: segítsen, hogy hűséges munkásai legyünk.<br>\n<br>\nLektor: 1. Urunk, őrizd és gondozd szőlődet, az Egyházat, amelyet szent Fiad drága vére árán szerzett!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Segítsd, Urunk, főpásztorainkat, hogy tervszerűen és gondosan irányítsák az apostoli munkát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, hogy a szülők keresztény felelősséggel vállalják gyermekeik vallásos nevelését!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Hívd szőlődbe a fiatalokat, hogy az evangélium szolgálatában megtalálják életük értelmét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Adj, Urunk, békés öregséget azoknak, akik munkájuk javát már elvégezték!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Istenünk! Te a keresztség és a bérmálás által mindnyájunkat meghívtál munkatársaid közé. Add kegyelmedet, hogy hívó szavadat követve szolgáljuk dicsőségedet! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Istenünk, fogadd kegyesen néped adományait,\nhogy az üdvösséget, amelyet buzgó hittel vallunk,\na szent áldozat erejéből elnyerjük.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Te azt rendelted,\nhogy gondosan megtartsuk parancsaidat.\nBár arra irányulnának útjaim,\nhogy megtartsam rendelkezéseidet. (Zsolt 118,4-5)\n<br><i>Vagy</i><br>\nÉn vagyok a jó Pásztor - mondja az Úr -,\nismerem enyéimet,\nés enyéim is ismernek engem. (Jn 10,14)\n"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Szentségeiddel erősítesz minket, \nUrunk, Istenünk.\nTámogass jóságosan állandó segítségeddel,\nhogy megváltásunk kegyelmét ezekben\na misztériumokban,\nés keresztény életünkben is elnyerjük.\nKrisztus, a mi Urunk által."
                 }
             ],

@@ -30,11 +30,11 @@
             "readingsId": "CEVK31",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Ne hagyj el engem, én Uram, Istenem,\nne távozz el tőlem; siess segítségemre,\nUram, üdvösségem ereje!\n(Vö. Zsolt 37,22-23)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Mindenható, irgalmas Isten,\na te kegyelmed műve,\nhogy híveid méltóképpen és tetszésed szerint szolgálnak neked.\nAdd, kérünk, hogy minden akadályt legyőzve\nelnyerjük a megígért boldogságot.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,17 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 144,1-2.8-9.10-11.13cd-14 ",
-                    "teaser": "Válasz: <b>Istenem és királyom, magasztallak téged, * szent nevedet áldom örökkön-örökké.</b> Vö. 1. vers. (5. tónus)",
-                    "text": "Válasz: <b>Istenem és királyom, magasztallak téged, * szent nevedet áldom örökkön-örökké.</b> Vö. 1. vers. (5. tónus)<br>\n\nElőénekes: Magasztallak téged, Istenem, Királyom, * és áldom nevedet örökkön-örökké.<br>\nMindennap áldalak téged, * és dicsőítem nevedet örökkön-örökké.<br>\nHívek: Istenem és királyom, magasztallak téged, * szent nevedet áldom örökkön-örökké.<br>\n\nE: Irgalmas az Úr és kegyelmes, * nagy irgalmú és hosszan tűrő.<br>\nAz Úr mindenkihez jóságos, * és irgalmas minden művéhez.<br>\nH: Istenem és királyom, magasztallak téged, * szent nevedet áldom örökkön-örökké.<br>\n\nE: Magasztaljon téged, Uram, minden műved, * szentjeid áldást mondjanak.<br>\nOrszágod dicsőségéről szóljanak, * és hatalmadat mindenek hirdessék.<br>\nH: Istenem és királyom, magasztallak téged, * szent nevedet áldom örökkön-örökké.<br>\n\nE: Hűséges az Úr minden szavában, * és tettei szentnek hirdetik.<br>\nAz Úr a botladozót fenntartja, * és fölemeli, akit megaláztak.<br>\nH: Istenem és királyom, magasztallak téged, * szent nevedet áldom örökkön-örökké."
+                    "response": "Istenem és királyom, magasztallak téged, * szent nevedet áldom örökkön-örökké.",
+                    "responseRef": "Vö. 1. vers",
+                    "tone": "5",
+                    "verses": [
+                        "Magasztallak téged, Istenem, Királyom, * és áldom nevedet örökkön-örökké.<br>\nMindennap áldalak téged, * és dicsőítem nevedet örökkön-örökké.",
+                        "Irgalmas az Úr és kegyelmes, * nagy irgalmú és hosszan tűrő.<br>\nAz Úr mindenkihez jóságos, * és irgalmas minden művéhez.",
+                        "Magasztaljon téged, Uram, minden műved, * szentjeid áldást mondjanak.<br>\nOrszágod dicsőségéről szóljanak, * és hatalmadat mindenek hirdessék.",
+                        "Hűséges az Úr minden szavában, * és tettei szentnek hirdetik.<br>\nAz Úr a botladozót fenntartja, * és fölemeli, akit megaláztak."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Istenem és királyom, magasztallak téged, * szent nevedet áldom örökkön-örökké.</b> (Vö. 1. vers. - 5. tónus.)<br>\nElőénekes: Magasztallak téged, Istenem, Királyom, * és áldom nevedet örökkön-örökké.<br>\nMindennap áldalak téged, * és dicsőítem nevedet örökkön-örökké.<br>\nHívek: <b>Istenem és királyom, magasztallak téged, * szent nevedet áldom örökkön-örökké.</b><br>\nE: Irgalmas az Úr és kegyelmes, * nagy irgalmú és hosszan tűrő.<br>\nAz Úr mindenkihez jóságos, * és irgalmas minden művéhez.<br>\nH: <b>Istenem és királyom, magasztallak téged, * szent nevedet áldom örökkön-örökké.</b><br>\nE: Magasztaljon téged, Uram, minden műved, * szentjeid áldást mondjanak.<br>\nOrszágod dicsőségéről szóljanak, * és hatalmadat mindenek hirdessék.<br>\nH: <b>Istenem és királyom, magasztallak téged, * szent nevedet áldom örökkön-örökké.</b><br>\nE: Hűséges az Úr minden szavában, * és tettei szentnek hirdetik.<br>\nAz Úr a botladozót fenntartja, * és fölemeli, akit megaláztak.<br>\nH: <b>Istenem és királyom, magasztallak téged, * szent nevedet áldom örökkön-örökké.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,15 +84,20 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Testvéreim! Jézus most itt van közöttünk, hiszen az ő nevében gyűltünk egybe. Terjesszük tehát eléje alázatos kéréseinket!<br>\n<br>\nLektor: 1. Éreztesd meg, Urunk, minden emberrel boldogító közelségedet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Erősítsd bennünk a hitet, hogy te szólsz hozzánk Szentatyánknak, N. pápának, püspökeinknek és lelkipásztorainknak tanító szavában!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Teremtsd meg a békét és a testvéri egyetértést a világ népei között!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Tégy készségessé minket nagylelkű jóvátételre, amikor bűneinket megbocsátod!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Gyújtsd lángra szívünket, hogy boldogan járuljunk a szentáldozáshoz, amikor lelkünk hajlékába kívánsz térni!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Halálunk óráján szólíts magadhoz, hogy mindörökké nálad lehessünk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Örök Ige, megváltó Fiúisten! Te a Szentlélek erejéből Szűz Máriától megtestesültél, és kedvedet leled abban, hogy az emberek között lakozzál. Add, hogy hálás szívvel fogadjunk, és szereteted melegét tovább sugározzuk embertársainkra! Aki élsz és uralkodol mindörökkön-örökké.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk,\nlegyen kedves előtted ez a tiszta áldozat,\nés árassza ránk bőven szent irgalmadat.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Az élet útját mutatod nekem,\naz öröm teljességét színed előtt, Uram.(Vö. Zsolt 15,11)\n\n<br><i>Vagy</i><br>\nAmint engem az élő Atya küldött,\nés az Atya által élek,\núgy aki engem eszik, az általam él - mondja az Úr.\n(Jn 6,58)\n"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Kérünk, Urunk, Istenünk,\nnövekedjen bennünk\negyre hatékonyabban kegyelmed,\nés a mennyei szentség ereje\njóságodból tegyen alkalmassá arra,\nhogy elnyerjük ígéreteidet.\nKrisztus, a mi Urunk által."
                 }
             ],

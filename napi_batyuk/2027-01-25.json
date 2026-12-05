@@ -35,11 +35,11 @@
             "readingsId": "01-25",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Misekönyv 572. oldal<br>\nTudom, kinek hittem, és biztos vagyok benne,\nhogy az igazságos Bíró meg tudja őrizni\nrábízott kincsemet a végső napig. \n(2Tim 1,12; 4,8)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk, te Szent Pál apostol igehirdetésével\naz egész világot tanítottad.\nMegtérésének mai szent ünnepén kérünk,\nsegíts, hogy példáját követve\ntanúságot tegyünk igazságodról a világban.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -53,8 +53,15 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 116,1.2",
-                    "teaser": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> (Mk 16,15 - 4. a tónus)",
-                    "text": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> (Mk 16,15 - 4. a tónus)<br>\nVagy: <b>Alleluja.</b> 4. szám.<br>\nElőénekes: Dicsérjétek az Urat, minden népek, * magasztaljátok őt, minden nemzetek.<br>\nHívek: Menjetek el az egész világra, * és hirdessétek az evangéliumot!<br>\nVagy: Alleluja.<br>\nE: Mert erős rajtunk az ő irgalma, * és az Úr hűsége örökké megmarad.<br>\nH: Menjetek el az egész világra, * és hirdessétek az evangéliumot!<br>\nVagy : Alleluja."
+                    "response": "Menjetek el az egész világra, * és hirdessétek az evangéliumot!",
+                    "responseRef": "Mk 16,15",
+                    "tone": "4 a",
+                    "verses": [
+                        "Dicsérjétek az Urat, minden népek, * magasztaljátok őt, minden nemzetek.",
+                        "Mert erős rajtunk az ő irgalma, * és az Úr hűsége örökké megmarad."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> (Mk 16,15. - 4 a. tónus.)<br>\nVagy: <b>Alleluja.</b> 4. szám.<br>\nElőénekes: Dicsérjétek az Urat, minden népek, * magasztaljátok őt, minden nemzetek.<br>\nHívek: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b><br>\nVagy: Alleluja.<br>\nE: Mert erős rajtunk az ő irgalma, * és az Úr hűsége örökké megmarad.<br>\nH: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b><br>\nVagy: Alleluja."
                 },
                 {
                     "short_title": "szentlecke",
@@ -81,24 +88,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Hívek könyörgése",
+                    "short_title": "egyetemes könyörgések",
                     "title": "30. AZ APOSTOLOKRÓL",
                     "text": "Pap: Kérjük, testvéreim, Urunkat, mennyei főpásztorunkat, hogy Szent Pál és a többi apostol közbenjárására hallgassa meg kéréseinket!<br>\n<br>\nLektor: 1. Áldd meg, Urunk, Egyházadat, N. pápánkat, N. főpásztorunkat, püspökeinket és papjainkat, hogy mindig az apostolok hite és buzgósága lobogjon szívükben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Küldj, Urunk, munkásokat aratásodba, hogy az evangé­lium világosságát az apostolok lelkesedésével terjesszék az egész világon!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Áraszd, Urunk, áldásodat a népek vezetőire, hogy békes­ség és szeretet uralkodjék az egész világon!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Áldd meg, Urunk, népünk szorgalmas munkáját, tartsd távol az elemi csapásokat, hogy bőséges kenyér legyen minden család asztalán!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Végül engedd. Urunk, hogy (N. testvérünk és összes) el­hunyt szeretteink már most, és majdan mi is az aposto­lok boldog társaságának örvendezhessünk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Hallgasd meg, Urunk, hitből fakadó kéréseinket, és telje­sítsd reményünket! Hisszük és reméljük, hogy ami javunkra válik, megadod nekünk. Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk,\nte isteni titkokat nyilatkoztattál ki nekünk.\nKérünk, hogy Szentlelked adja meg nekünk is\na hitnek azt a fényességét,\namellyel Szent Pál apostolt megvilágosította,\nhogy dicsőségedet hirdesse a nemzetek között.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "I. prefáció az apostolokról, Misekönyv 461. oldal"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Az Isten Fiába vetett hitben élek,\naki szeretett engem, és önmagát adta értem. (Vö. Gal 2,20)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Urunk, Istenünk,\nadd, hogy a szentségek, amelyekben részesültünk,\nszítsák föl bennünk a szeretet tüzét,\namely Szent Pál apostolnak is erőt adott,\nhogy az összes egyház gondját magára vegye.\nKrisztus, a mi Urunk által."
                 }
             ],

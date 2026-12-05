@@ -30,11 +30,11 @@
             "readingsId": "BEVK32",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Imádságom jusson színed elé, Uram,\nhajtsd füledet kérésemre! \n(Vö. Zsolt 87,3)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Mindenható, irgalmas Isten,\nkegyelmeddel tarts távol tőlünk minden rosszat.\nAdd, hogy minden testi-lelki erőnkkel szolgálatodra álljunk,\nés készségesen teljesítsük szent akaratodat.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 145,7.8-9a.9bc-10",
-                    "teaser": "Válasz: <b>Áldjad, lel<u>kem</u>, az Urat, * dicsőítsed az Is<u>tent!</u></b> (4g. tónus.)",
-                    "text": "Válasz: <b>Áldjad, lel<u>kem</u>, az Urat, * dicsőítsed az Is<u>tent!</u></b> (4g. tónus.)\n<br>\nElőénekes: Isten igaz <u>ma</u>rad örökké, * az elnyomottnak igazságot szol<u>gál</u>tat.<br>\nAz éhezőnek <u>ő</u> ad kenyeret, * kiszabadítja az Úr a fog<u>lyo</u>kat.<br>\nHívek: <b>Áldjad, lel<u>kem</u>, az Urat, * dicsőítsed az Is<u>tent!</u></b><br>\n\nE: Az Úr megnyitja a <u>va</u>kok szemét, * és fölemeli azt, aki el<u>e</u>sett.<br>\nAz Úr szereti az <u>i</u>gaz embert, * a jövevényt meg<u>vé</u>di.<br>\nH: <b>Áldjad, lel<u>kem</u>, az Urat, * dicsőítsed az Is<u>tent!</u></b><br>\n\nE: Az Úr támogatja az ár<u>vát</u> és özvegyet, * és elpusztítja a gonoszok út<u>ját</u>.<br>\nAz Úr ural<u>ko</u>dik örökké, * a te Istened, ó Sion, nemzedékről nemzedék<u>re</u>.<br>\nH: <b>Áldjad, lel<u>kem</u>, az Urat, * dicsőítsed az Is<u>tent!</u></b>"
+                    "response": "Áldjad, lel<u>kem</u>, az Urat, * dicsőítsed az Is<u>tent!</u>",
+                    "responseRef": null,
+                    "tone": "4 g",
+                    "verses": [
+                        "Isten igaz <u>ma</u>rad örökké, * az elnyomottnak igazságot szol<u>gál</u>tat.<br>\nAz éhezőnek <u>ő</u> ad kenyeret, * kiszabadítja az Úr a fog<u>lyo</u>kat.",
+                        "Az Úr megnyitja a <u>va</u>kok szemét, * és fölemeli azt, aki el<u>e</u>sett.<br>\nAz Úr szereti az <u>i</u>gaz embert, * a jövevényt meg<u>vé</u>di.",
+                        "Az Úr támogatja az ár<u>vát</u> és özvegyet, * és elpusztítja a gonoszok út<u>ját</u>.<br>\nAz Úr ural<u>ko</u>dik örökké, * a te Istened, ó Sion, nemzedékről nemzedék<u>re</u>."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Áldjad, lel<u>kem</u>, az Urat, * dicsőítsed az Is<u>tent!</u></b> (4 g. tónus.)<br>\nElőénekes: Isten igaz <u>ma</u>rad örökké, * az elnyomottnak igazságot szol<u>gál</u>tat.<br>\nAz éhezőnek <u>ő</u> ad kenyeret, * kiszabadítja az Úr a fog<u>lyo</u>kat.<br>\nHívek: <b>Áldjad, lel<u>kem</u>, az Urat, * dicsőítsed az Is<u>tent!</u></b><br>\nE: Az Úr megnyitja a <u>va</u>kok szemét, * és fölemeli azt, aki el<u>e</u>sett.<br>\nAz Úr szereti az <u>i</u>gaz embert, * a jövevényt meg<u>vé</u>di.<br>\nH: <b>Áldjad, lel<u>kem</u>, az Urat, * dicsőítsed az Is<u>tent!</u></b><br>\nE: Az Úr támogatja az ár<u>vát</u> és özvegyet, * és elpusztítja a gonoszok út<u>ját</u>.<br>\nAz Úr ural<u>ko</u>dik örökké, * a te Istened, ó Sion, nemzedékről nemzedék<u>re</u>.<br>\nH: <b>Áldjad, lel<u>kem</u>, az Urat, * dicsőítsed az Is<u>tent!</u></b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -85,15 +93,20 @@
                     }
                 ],
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Testvéreim! Kérjük Istentől a nagylelkűség kegyelmét, hogy ne sajnáljuk az áldozatot az ő dicsőségéért!<br>\n<br>\nLektor: 1. Add, Urunk, hogy mindnyájan szeressük templomainkat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, hogy főpásztoraink fáradságot nem kímélve építsék Egyházadat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, hogy a gazdag országok készségesen segítsék a fejlődésben levő népeket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, Urunk, hogy plébániánk hívei anyagi hozzájárulásukkal is szívesen támogassák az Egyházat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, Urunk, hogy áldozatos gonddal óvjuk gyermekeinket, mint a Szentlélek templomát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Irgalmas Istenünk! Szent Fiad emberré lett, és közöttünk lakik templomainkban. Add, hogy megbecsüljük kőből épült házadat, de még jobban tiszteljük önmagunkban és egymásban a Szentlélek templomát! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Kérünk, Urunk, Istenünk,\ntekints megengesztelődve erre az áldozatra,\nhogy amit Fiad szenvedésére emlékezve ünneplünk,\nazt szívünk odaadásával elérjük.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Az Úr az én pásztorom, nincs is semmiben hiányom:\nzöldellő mezőkön terelget engem,\ncsöndes folyóvizek mellett nevelt föl engem!\n(Vö. Zsolt 22,1-2)\n\n<br><i>Vagy</i><br>\nA tanítványok felismerték az Úr Jézust a kenyértöréskor. \n(Vö. Lk 24,35)\n"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Hálát adunk, Urunk, Istenünk,\nhogy szent ajándékoddal tápláltál minket.\nKérjük, hogy Szentlelked kiáradása által\nmaradjon meg az igazlelkűség kegyelme mindazokban,\nakikben mennyei erőd működni kezdett.\nKrisztus, a mi Urunk által."
                 }
             ],

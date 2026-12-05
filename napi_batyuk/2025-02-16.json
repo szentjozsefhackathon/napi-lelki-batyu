@@ -30,11 +30,11 @@
             "readingsId": "CEVK06",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Misekönyv 372. oldal<br>\nLégy nekem oltalmazó Istenem és menedékházam,\nhogy megszabadíts engem:\nmert erősségem és menedékem vagy te,\nnevedért vezérelsz engem, és gondomat viseled. \n(Vö. Zsolt 30,3-4)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk, tanításodból tudjuk,\nhogy az őszinte és tiszta szívekben akarsz élni.\nKérünk, alakíts át minket kegyelmeddel,\nhogy méltó hajlékod legyünk.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 1,1-2.3.4 és 6",
-                    "teaser": "Válasz: <b>Boldog az az ember, * aki az Úrban bízik.</b> Zsolt 39,5a (5. tónus)",
-                    "text": "Válasz: <b>Boldog az az ember, * aki az Úrban bízik.</b> Zsolt 39,5a (5. tónus)\n<br>\nElőénekes: Boldog ember, aki nem követi a gonoszok tanácsát, † nem lép a bűnösök útjára, * a gúnyolódók körében nem foglal helyet.<br>\nHanem az Úr törvényében leli örömét, * az ő parancsairól elmélkedik éjjel és nappal.<br>\nHívek: Boldog az az ember, * aki az Úrban bízik.<br>\n\nE: Olyan, mint a fa, melyet folyóvíz mellé ültettek, * mely idejében gyümölcsöt érlel.<br>\nNem fonnyad el a lombja, * siker koronázza minden tettét.<br>\nH: Boldog az az ember, * aki az Úrban bízik.<br>\n\nE: Nem így járnak a gonoszok, nem így, * hanem mint a polyva, melyet szétszór a szél.<br>\nMert az Úr őrzi az igazak útját, * a gonoszok útja pusztulás.<br>\nH: Boldog az az ember, * aki az Úrban bízik."
+                    "response": "Boldog az az ember, * aki az Úrban bízik.",
+                    "responseRef": "Zsolt 39,5a",
+                    "tone": "5",
+                    "verses": [
+                        "Boldog ember, aki nem követi a gonoszok tanácsát, † nem lép a bűnösök útjára, * a gúnyolódók körében nem foglal helyet.<br>\nHanem az Úr törvényében leli örömét, * az ő parancsairól elmélkedik éjjel és nappal.",
+                        "Olyan, mint a fa, melyet folyóvíz mellé ültettek, * mely idejében gyümölcsöt érlel.<br>\nNem fonnyad el a lombja, * siker koronázza minden tettét.",
+                        "Nem így járnak a gonoszok, nem így, * hanem mint a polyva, melyet szétszór a szél.<br>\nMert az Úr őrzi az igazak útját, * a gonoszok útja pusztulás."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Boldog az az ember, * aki az Úrban bízik.</b> (Zsolt 39,5a. - 5. tónus.)<br>\nElőénekes: Boldog ember, aki nem követi a gonoszok tanácsát, † nem lép a bűnösök útjára, * a gúnyolódók körében nem foglal helyet.<br>\nHanem az Úr törvényében leli örömét, * az ő parancsairól elmélkedik éjjel és nappal.<br>\nHívek: <b>Boldog az az ember, * aki az Úrban bízik.</b><br>\nE: Olyan, mint a fa, melyet folyóvíz mellé ültettek, * mely idejében gyümölcsöt érlel.<br>\nNem fonnyad el a lombja, * siker koronázza minden tettét.<br>\nH: <b>Boldog az az ember, * aki az Úrban bízik.</b><br>\nE: Nem így járnak a gonoszok, nem így, * hanem mint a polyva, melyet szétszór a szél.<br>\nMert az Úr őrzi az igazak útját, * a gonoszok útja pusztulás.<br>\nH: <b>Boldog az az ember, * aki az Úrban bízik.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,19 +83,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Testvéreim! Jézus új, természetfeletti életfelfogásra oktatott minket. Kérjük segítségét, hogy megértsük és megvalósítsuk a tőle kapott tanítást!<br>\n<br>\nLektor: 1. Hogy Isten országát és igazságát többre becsüljük minden földi kincsnél!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Hogy Egyházad tanítsa és mutassa meg a világnak az evangéliumi élet boldogságát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Hogy a mulandó élet javai miatt meg ne feledkezzünk az örök értékéről!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Hogy bűneinket igaz bűnbánattal megsirassuk, és részünk legyen a Szentlélek vigasztalásában.<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Hogy Jézus nevéért béketűrő lélekkel viseljük el az élet különféle megpróbáltatásait!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Isteni Mesterünk! Add, hogy szívünkbe fogadjuk tanításodat, és ne engedd, hogy elkeseredjünk életünk próbatételei miatt, hiszen te boldognak hirdetted azokat, akik állhatatosan kitartanak az irántad való hűségben! Aki élsz és uralkodol, mindörökkön-örökké.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Kérünk, Istenünk, hogy ez az áldozati adomány\ntisztítson meg és újítson meg minket.\nLegyen örök jutalom forrása azoknak,\nakik teljesítik szent akaratodat.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "Évközi I-VIII. prefáció, Misekönyv 447-454. oldal"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Ettek, és elteltek bőségesen,\nés kívánságukat betöltötte az Úr;\nés nem csalatkoztak kívánságukban.\n(Vö. Zsolt 77,29-30)\n<br>\n<i>Vagy</i><br>\nÚgy szerette Isten a világot,\nhogy egyszülött Fiát adta,\nhogy mindaz, aki hisz őbenne, el ne vesszen,\nhanem örök élete legyen.\n(Jn 3,16)\n"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Mennyei kenyérrel örvendeztettél meg minket, Urunk, Istenünk.\nAdd, hogy mindig olyan eledelre vágyakozzunk,\namely az igaz életet táplálja bennünk.\nKrisztus, a mi Urunk által."
                 }
             ],

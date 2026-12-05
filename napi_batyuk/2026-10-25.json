@@ -30,11 +30,11 @@
             "readingsId": "AEVK30",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Az Urat kereső szívek örvendezzenek!\nKeressétek az Urat és erőre kaptok,\nkeressétek arcát szüntelen!\n(Vö. Zsolt 104,3-4)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Mindenható, örök Isten,\nnöveld bennünk a hitet, a reményt és a szeretetet.\nAdd, hogy szeressük, amit parancsolsz,\nés segíts, hogy elnyerjük, amit ígérsz.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké.\n"
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 17,2-3a.3bc-4.47 és 51ab",
-                    "teaser": "Válasz: <b>Szeretlek, Uram, <u>Is</u>tenem, * én e<u>rős</u>ségem.</b> (2. tónus.)",
-                    "text": "Válasz: <b>Szeretlek, Uram, <u>Is</u>tenem, * én e<u>rős</u>ségem.</b> (2. tónus.)\n<br>\nElőénekes: Szeretlek, Uram, <u>Is</u>tenem, * én e<u>rős</u>ségem.<br>\nMenedékem és szikla<u>vá</u>ram, * szabadítóm te <u>vagy</u>, Uram.<br>\nHívek: <b>Szeretlek, Uram, <u>Is</u>tenem, * én e<u>rős</u>ségem.</b>\n<br>\nE: Istenem, segítőm, akiben <u>re</u>mélek, * oltalmazóm, pártfogóm és üd<u>vöm</u> ereje.<br>\nAz Úrhoz kiáltok, aki dicséretre <u>mél</u>tó, * és megszabadulok ellensé<u>ge</u>imtől.<br>\nH: <b>Szeretlek, Uram, <u>Is</u>tenem, * én e<u>rős</u>ségem.</b>\n<br>\nE: Él az Úr, az én áldott <u>se</u>gítőm, * legyen dicsőség üdvöm Is<u>te</u>nének.<br>\nFelmagasztalta királyát, győzelmet adott <u>né</u>ki, * irgalmas volt föl<u>kent</u>jéhez.<br>\nH: <b>Szeretlek, Uram, <u>Is</u>tenem, * én e<u>rős</u>ségem.</b>"
+                    "response": "Szeretlek, Uram, <u>Is</u>tenem, * én e<u>rős</u>ségem.",
+                    "responseRef": null,
+                    "tone": "2",
+                    "verses": [
+                        "Szeretlek, Uram, <u>Is</u>tenem, * én e<u>rős</u>ségem.<br>\nMenedékem és szikla<u>vá</u>ram, * szabadítóm te <u>vagy</u>, Uram.",
+                        "Istenem, segítőm, akiben <u>re</u>mélek, * oltalmazóm, pártfogóm és üd<u>vöm</u> ereje.<br>\nAz Úrhoz kiáltok, aki dicséretre <u>mél</u>tó, * és megszabadulok ellensé<u>ge</u>imtől.",
+                        "Él az Úr, az én áldott <u>se</u>gítőm, * legyen dicsőség üdvöm Is<u>te</u>nének.<br>\nFelmagasztalta királyát, győzelmet adott <u>né</u>ki, * irgalmas volt föl<u>kent</u>jéhez."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Szeretlek, Uram, <u>Is</u>tenem, * én e<u>rős</u>ségem.</b> (2. tónus.)<br>\nElőénekes: Szeretlek, Uram, <u>Is</u>tenem, * én e<u>rős</u>ségem.<br>\nMenedékem és szikla<u>vá</u>ram, * szabadítóm te <u>vagy</u>, Uram.<br>\nHívek: <b>Szeretlek, Uram, <u>Is</u>tenem, * én e<u>rős</u>ségem.</b><br>\nE: Istenem, segítőm, akiben <u>re</u>mélek, * oltalmazóm, pártfogóm és üd<u>vöm</u> ereje.<br>\nAz Úrhoz kiáltok, aki dicséretre <u>mél</u>tó, * és megszabadulok ellensé<u>ge</u>imtől.<br>\nH: <b>Szeretlek, Uram, <u>Is</u>tenem, * én e<u>rős</u>ségem.</b><br>\nE: Él az Úr, az én áldott <u>se</u>gítőm, * legyen dicsőség üdvöm Is<u>te</u>nének.<br>\nFelmagasztalta királyát, győzelmet adott <u>né</u>ki, * irgalmas volt föl<u>kent</u>jéhez.<br>\nH: <b>Szeretlek, Uram, <u>Is</u>tenem, * én e<u>rős</u>ségem.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,15 +83,20 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Testvéreim! Krisztus tanítja, hogy a legfőbb parancs a szeretet. Kérjük mennyei Atyánkat, hogy e nagy parancsot mindig szem előtt tartsuk!<br>\n<br>\nLektor: 1. Szentatyánk, N. pápa, főpásztoraink és a lelkipásztorok életükkel tegyenek tanúságot a szeretet nagy parancsáról!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. A szeretet köteléke tartsa össze a világ népeit, hogy békében és egymást segítve éljenek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. A szeretet vezesse hívő népedet, hogy kitárja szívét a nemhívő testvérek felé is!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. A szeretet irányítson bennünket embertársaink testi-lelki javának szolgálatában!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. A szeretet elszakíthatatlan köteléke fűzze egymáshoz a családok tagjait, a szülőket és a gyermekeket, az időseket és a fiatalokat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mennyei Atyánk! Segíts kegyelmeddel, hogy a benned hívők között megvalósuljon a lelki egység, és mindnyájunkat kapcsoljon egybe a testvéri szeretet! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Kérünk, Urunk, Istenünk,\nfogadd szívesen áldozati adományainkat,\namelyeket Fölségednek felajánlunk,\nhogy szolgálatunk egyre nagyobb dicsőségedre váljék.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Vigadjunk szabadításodban,\nés Istenünk nevében a mi dicsőségünk. \n(Vö. Zsolt 19,6)\n\n<br><i>vagy</i><br>\nKrisztus szeretett minket,\nés odaadta magát értünk \njó illatú áldozati adományként az Istennek. \n(Ef 5,2)\n"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Kérünk, Urunk, Istenünk,\nműködjék hatékonyan bennünk a szentáldozás kegyelme,\nhogy amit most a szent színek alatt magunkhoz vettünk,\nazt a maga teljes valóságában is elnyerjük.\nKrisztus, a mi Urunk által."
                 }
             ],
@@ -134,8 +147,17 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 95,1-2a.2b-3.7-8a.10",
-                    "teaser": "Válasz: <b>Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.</b> Vö. 3. vers.",
-                    "text": "Válasz: <b>Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.</b> Vö. 3. vers.<br>\nElőénekes: Énekeljetek az Úrnak új éneket, * minden föld az Úrnak énekeljen.<br>\nÉnekeljetek az Úrnak, áldjátok nevét, * napról napra hirdessétek üdvösségét.<br>\nHívek: Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.<br>\nE: Hirdessétek dicsőségét a nemzetek között, * és csodatetteit minden népnek.<br>\nH: Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.<br>\nE: Népek családjai, adjatok az Úrnak, † adjatok dicsőséget és tiszteletet az Úrnak, * ismerjétek el az Úr nevének dicsőségét.<br>\nH: Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.<br>\nE: Mondjátok a nemzeteknek: * „Az Úr uralkodik!”<br>\nŐ tette a földet szilárddá, és az meg nem inog, * ő ítélkezik a népek fölött igazságban.<br>\nH: Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit."
+                    "response": "Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.",
+                    "responseRef": "Vö. 3. vers",
+                    "tone": null,
+                    "verses": [
+                        "Énekeljetek az Úrnak új éneket, * minden föld az Úrnak énekeljen.<br>\nÉnekeljetek az Úrnak, áldjátok nevét, * napról napra hirdessétek üdvösségét.",
+                        "Hirdessétek dicsőségét a nemzetek között, * és csodatetteit minden népnek.",
+                        "Népek családjai, adjatok az Úrnak, † adjatok dicsőséget és tiszteletet az Úrnak, * ismerjétek el az Úr nevének dicsőségét.",
+                        "Mondjátok a nemzeteknek: * „Az Úr uralkodik!”<br>\nŐ tette a földet szilárddá, és az meg nem inog, * ő ítélkezik a népek fölött igazságban."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.</b> (Vö. 3. vers.)<br>\nElőénekes: Énekeljetek az Úrnak új éneket, * minden föld az Úrnak énekeljen.<br>\nÉnekeljetek az Úrnak, áldjátok nevét, * napról napra hirdessétek üdvösségét.<br>\nHívek: <b>Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.</b><br>\nE: Hirdessétek dicsőségét a nemzetek között, * és csodatetteit minden népnek.<br>\nH: <b>Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.</b><br>\nE: Népek családjai, adjatok az Úrnak, † adjatok dicsőséget és tiszteletet az Úrnak, * ismerjétek el az Úr nevének dicsőségét.<br>\nH: <b>Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.</b><br>\nE: Mondjátok a nemzeteknek: * „Az Úr uralkodik!”<br>\nŐ tette a földet szilárddá, és az meg nem inog, * ő ítélkezik a népek fölött igazságban.<br>\nH: <b>Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.</b>"
                 },
                 {
                     "short_title": "alleluja",
@@ -154,12 +176,12 @@
                 },
                 [
                     {
-                        "short_title": "Hívek könyörgése",
+                        "short_title": "egyetemes könyörgések",
                         "title": "32. A PÁPÁKRÓL VAGY LELKIPÁSZTOROKRÓL",
                         "text": "Pap: Kérjük, testvéreim, Krisztus Urunkat, a jó Pásztort, hogy mutassa meg szeretetét irántunk, és hallgassa meg kéréseinket!<br>\n<br>\nLektor: 1. Urunk, te vagy a pásztorok fejedelme: ne hagyd Egyházadat szent és kiváló lelkipásztorok nélkül!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Aki nyájadat Péterre és utódaira bíztad, add, hogy N. pápánk az apostoli lelkű szent főpapok nyomdokait kövesse!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Aki jóságosan tanítod és neveled a népeket, ne engedd, hogy a világ elveszítse érzékét a lelki táplálék iránt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Aki ismered tieidet, ne engedd, hogy egy is elvesszen azok közül, akikért véredet ontottad!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen."
                     },
                     {
-                        "short_title": "Hívek könyörgése",
+                        "short_title": "egyetemes könyörgések",
                         "title": "34. A HITHIRDETŐKRŐL",
                         "text": "Pap: Kérjük, testvéreim, a mindenható Atyaistent, hogy hallgassa meg könyörgésünket a hit terjedéséért!<br>\n<br>\nLektor: 1. Tedd láthatóvá Egyházadat minden ember előtt, mint a hegyen épült várost!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Szüntesd meg a népek között a káros megkülönböztetést és széthúzást az evangélium örömhíre által!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Úgy tölts el minket a hit örömével, hogy megoszthassuk azt embertársainkkal is!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Küldj munkásokat aratásodba: támassz hivatásokat az evangélium hirdetésére!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. (Szent N. érdemeiért és közbenjárására) adj erőt a hithirdetőknek, hogy lelkesedésük és jó példájuk állandó maradjon!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Add, hogy imádsággal és jótékonysággal valamennyien szívünkön viseljük a missziók ügyét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mindenható, örök Isten! Engedd, hogy minden ember megtapasztalja irgalmadat, és eljusson igazságod fényére! A tőled tanult szeretetben teremtsük meg a békét, és jussunk el mindnyájan az örök életre! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
                     }

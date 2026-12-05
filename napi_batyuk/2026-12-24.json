@@ -30,11 +30,11 @@
             "readingsId": "12-24",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "<i>Reggeli misén</i><br>\nÍme, elérkezett már az idők teljessége,\namikor Isten elküldte Fiát a földre. (Vö. Gal 4,4)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Kérünk, Urunk, Jézus,\nsiess és ne késlekedjél!\nEljöveteled vigasztaló öröme töltsön el minket,\nakik szerető jóságodban bízva bízunk.\nAki élsz és uralkodol az Atyaistennel és a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -49,8 +49,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 88,2-3,4-5,27 és 29",
-                    "teaser": "Válasz: <b>Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát!</b> (Vö. 2a. vers. – 6. tónus)",
-                    "text": "Válasz: <b>Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát!</b> (Vö. 2a. vers. – 6. tónus)<br>\n\nElőénekes: Az Úr irgalmáról énekelek örök<u>kön</u> örökké, * hűségedet nemzedékről nemzedékre <u>hir</u>deti ajkam.<br>\nÍgy szól<u>tál</u>: † „Irgalmam szilárdan áll mind<u>ö</u>rökké.” * Valóban, a te hűséged erős, <u>mi</u>ként a mennybolt.<br>\nHívek: <b>Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát!</b><br>\n\nE: Választottammal szövetsé<u>get</u> kötöttem, * megesküdtem szolgám<u>nak</u>, Dávidnak:<br>\n„Megerősítem ivadéko<u>dat</u> örökre * és megszilárdítom trónodat nemzedék<u>ről</u> nemzedékre.”<br>\nH: <b>Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát!</b><br>\n\nE: „Így szólít engem: Atyám <u>vagy</u> nékem, * Istenem és <u>üd</u>vöm sziklája.<br>\nIrgalmam iránta örök<u>ké</u> megmarad, * szövetségem hűsé<u>ge</u> nem szűnik meg.”<br>\nH: <b>Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát!</b>"
+                    "response": "Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát!",
+                    "responseRef": "Vö. 2a. vers",
+                    "tone": "6",
+                    "verses": [
+                        "Az Úr irgalmáról énekelek örök<u>kön</u> örökké, * hűségedet nemzedékről nemzedékre <u>hir</u>deti ajkam.<br>\nÍgy szól<u>tál</u>: † „Irgalmam szilárdan áll mind<u>ö</u>rökké.” * Valóban, a te hűséged erős, <u>mi</u>ként a mennybolt.",
+                        "Választottammal szövetsé<u>get</u> kötöttem, * megesküdtem szolgám<u>nak</u>, Dávidnak:<br>\n„Megerősítem ivadéko<u>dat</u> örökre * és megszilárdítom trónodat nemzedék<u>ről</u> nemzedékre.”",
+                        "„Így szólít engem: Atyám <u>vagy</u> nékem, * Istenem és <u>üd</u>vöm sziklája.<br>\nIrgalmam iránta örök<u>ké</u> megmarad, * szövetségem hűsé<u>ge</u> nem szűnik meg.”"
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát!</b> (Vö. 2a. vers. - 6. tónus.)<br>\nElőénekes: Az Úr irgalmáról énekelek örök<u>kön</u> örökké, * hűségedet nemzedékről nemzedékre <u>hir</u>deti ajkam.<br>\nÍgy szól<u>tál</u>: † „Irgalmam szilárdan áll mind<u>ö</u>rökké.” * Valóban, a te hűséged erős, <u>mi</u>ként a mennybolt.<br>\nHívek: <b>Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát!</b><br>\nE: Választottammal szövetsé<u>get</u> kötöttem, * megesküdtem szolgám<u>nak</u>, Dávidnak:<br>\n„Megerősítem ivadéko<u>dat</u> örökre * és megszilárdítom trónodat nemzedék<u>ről</u> nemzedékre.”<br>\nH: <b>Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát!</b><br>\nE: „Így szólít engem: Atyám <u>vagy</u> nékem, * Istenem és <u>üd</u>vöm sziklája.<br>\nIrgalmam iránta örök<u>ké</u> megmarad, * szövetségem hűsé<u>ge</u> nem szűnik meg.”<br>\nH: <b>Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát!</b>"
                 },
                 {
                     "short_title": "alleluja",
@@ -68,24 +76,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Hívek könyörgése",
+                    "short_title": "egyetemes könyörgések",
                     "title": null,
                     "text": "Pap: Krisztus Urunkat, aki Dávid és Ábrahám fiaként, valamint az új Ádámként jött közénk, kérjük bizalommal.<br>\n<br>\nLektor: 1. Igazság napja, szent virradat, az örök világosság visszfénye, Krisztus! Eljöveteleddel hozz fényt mindazoknak, akik a halál sötét árnyékában ülnek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Légy jelen, Urunk, békességeddel minden ünneplő család otthonában!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Önts, Urunk, vigasztalást és derűt a szétszakadt családok tagjai és a magányosan ünneplők szívébe!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, hogy a gyermekek tanuljanak szüleiktől ajándékozó szeretetet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Fogadd örök világosságod honába egyházközségünk elhunyt tagjait!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Az Atya örök világosságának szelíd visszfénye, Krisztus, aki életet adsz tieidnek, fogadd örvendező dicséretünket! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk,\nfogadd jóságosan neked felajánlott adományainkat,\nhogy általuk elnyerjük bűneink bocsánatát,\nés Fiad dicsőséges eljövetelét\ntiszta lélekkel várjuk.\nAki él és uralkodik mindörökkön örökké."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "<i>Krisztus kettős várása\n<br>\n30. A következő prefációt december  17-e és 24-e közötti időszaki misékben mondjuk, valamint az ugyanebben az időben végzett egyéb misékben, amelyeknek nincs saját prefációjuk.</i><br><br>\n\nAz Úr legyen veletek. H.: És a te lelkeddel.<br>\nEmeljük föl szívünket. H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek. H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazsákos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható, örök Isten:\n  Krisztus, a mi Urunk által.<br>\n\nŐt előre hirdette a próféták szózata,\nés kimondhatatlan szeretettel hordozta a Szűzanya,\naz ő közeledtét jelezte Keresztelő János,\n–    majd bizonyságot tett ARról,\n  hogy már hozzánk érkezett.\nŐ megadja nekünk, hogy születésének ünnepét örvendezve várjuk,\n–    és így imádságban VIRrasztva,\n  dicséretében ujjongva találjon minket.\n<br>\n(És) Ezért mi is, miként az angyalok és főangyalok,\na trónod körül álló hatalmas égi szellemek,\nés minden seregek a mennyben,\n(a te) dicsőséged himnuszát zengjük,\n–    és velük EGyütt\n  vég nélkül mondjuk: (énekeljük:)"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Áldott az Úr, atyáink Istene,\nmert meglátogatta népét és megváltotta. (Lk 1,68)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Urunk, Istenünk,\na szentáldozásban felüdültünk a te csodálatos ajándékod által.\nAdd, hogy mi,\nakik szent Fiad születésének tiszteletre méltó ünnepét várjuk,\naz ő örök ajándékaiban is örvendező szívvel részesedjünk.\nAki él és uralkodik mindörökkön örökké."
                 }
             ],

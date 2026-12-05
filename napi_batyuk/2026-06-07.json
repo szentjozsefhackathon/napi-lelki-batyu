@@ -30,11 +30,11 @@
             "readingsId": "AHUS10",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Táplálta őket a gabona javával,\nés jóllakatta őket mézzel a kősziklából.\n(Vö. Zsolt 80,17)\n"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Urunk, Jézus Krisztus,\nte ebben a csodálatos szentségben\nkínszenvedésed emlékét hagytad ránk.\nAdd, kérünk,\nTested és Véred szent titkát úgy tisztelnünk,\nhogy megváltásod gyümölcsét szüntelenül élvezzük.\nAki élsz és uralkodol\naz Atyával és a Szentlélekkel egységben\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 147,12-13.14-15.19-20",
-                    "teaser": "Válasz: <b>Jeruzsálem, <u>szen</u>tek otthona, * dicsérd <u>föl</u>séges Istened!</b> (7b. tónus.)",
-                    "text": "Válasz: <b>Jeruzsálem, <u>szen</u>tek otthona, * dicsérd <u>föl</u>séges Istened!</b> (7b. tónus.)\n<br>\n\nElőénekes: Dicsérd Uradat, <u>Je</u>ruzsálem, * magasztald, Sion, <u>Is</u>tenedet.<br>\nMert erőssé tette <u>ka</u>puid zárát, * és megáldotta benned <u>fi</u>aidat.<br>\nHívek: <b>Jeruzsálem, <u>szen</u>tek otthona, * dicsérd <u>föl</u>séges Istened!</b><br>\n\nE: Határaidon <u>ő</u> ad békét, * és jóllakat <u>kö</u>vér búzával.<br>\nElküldi <u>sza</u>vát a földre, * az ő igéje <u>gyor</u>san terjed.<br>\nH: <b>Jeruzsálem, <u>szen</u>tek otthona, * dicsérd <u>föl</u>séges Istened!</b><br>\n\nE: Igéjét <u>Já</u>kobnak hirdeti, * törvényeit és végzéseit <u>Iz</u>raelnek.<br>\nEgyetlen <u>nép</u>pel sem bánt így, * végzéseit nem fedte fel <u>sen</u>ki másnak.<br>\nH: <b>Jeruzsálem, <u>szen</u>tek otthona, * dicsérd <u>föl</u>séges Istened!</b>"
+                    "response": "Jeruzsálem, <u>szen</u>tek otthona, * dicsérd <u>föl</u>séges Istened!",
+                    "responseRef": null,
+                    "tone": "7 b",
+                    "verses": [
+                        "Dicsérd Uradat, <u>Je</u>ruzsálem, * magasztald, Sion, <u>Is</u>tenedet.<br>\nMert erőssé tette <u>ka</u>puid zárát, * és megáldotta benned <u>fi</u>aidat.",
+                        "Határaidon <u>ő</u> ad békét, * és jóllakat <u>kö</u>vér búzával.<br>\nElküldi <u>sza</u>vát a földre, * az ő igéje <u>gyor</u>san terjed.",
+                        "Igéjét <u>Já</u>kobnak hirdeti, * törvényeit és végzéseit <u>Iz</u>raelnek.<br>\nEgyetlen <u>nép</u>pel sem bánt így, * végzéseit nem fedte fel <u>sen</u>ki másnak."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Jeruzsálem, <u>szen</u>tek otthona, * dicsérd <u>föl</u>séges Istened!</b> (7 b. tónus.)<br>\nElőénekes: Dicsérd Uradat, <u>Je</u>ruzsálem, * magasztald, Sion, <u>Is</u>tenedet.<br>\nMert erőssé tette <u>ka</u>puid zárát, * és megáldotta benned <u>fi</u>aidat.<br>\nHívek: <b>Jeruzsálem, <u>szen</u>tek otthona, * dicsérd <u>föl</u>séges Istened!</b><br>\nE: Határaidon <u>ő</u> ad békét, * és jóllakat <u>kö</u>vér búzával.<br>\nElküldi <u>sza</u>vát a földre, * az ő igéje <u>gyor</u>san terjed.<br>\nH: <b>Jeruzsálem, <u>szen</u>tek otthona, * dicsérd <u>föl</u>séges Istened!</b><br>\nE: Igéjét <u>Já</u>kobnak hirdeti, * törvényeit és végzéseit <u>Iz</u>raelnek.<br>\nEgyetlen <u>nép</u>pel sem bánt így, * végzéseit nem fedte fel <u>sen</u>ki másnak.<br>\nH: <b>Jeruzsálem, <u>szen</u>tek otthona, * dicsérd <u>föl</u>séges Istened!</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,19 +83,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Testvéreim! Ünnepi örömmel imádjuk az Oltáriszentséget! Kérjük Megváltónkat és jó Pásztorunkat, hogy hallgassa meg alázatos könyörgésünket!<br>\n<br>\nLektor: 1. Add, Urunk, hogy Egyházad mindig egy legyen a kenyértörés közösségében!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Szenteld meg papjainkat, hogy szentek legyenek és szentül szolgáltassák ki szentségeidet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Úgy nevelj minket az Oltáriszentség gyakori vétele által, hogy mindennél többre becsüljük lelkünk kegyelmi állapotát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, Urunk, hogy szeretetlakomádra, a szentmisére szóló hívásnak mindig örömmel és áldozatkész lélekkel engedelmeskedjünk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Végül ne engedd, Urunk, hogy a Szent Útravaló nélkül távozzunk a földi életből!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Jézus Krisztus! Add, kérünk, hogy a szentmise kegyelmeiben mindig bőven részesüljünk, és az Oltáriszentségben őszinte odaadással, tiszta lélekkel vegyünk magunkhoz. Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Kérünk, Istenünk,\nadd meg Egyházadnak az egység és a béke ajándékát,\namelyet a felajánlott áldozati adományok titokzatosan jelképeznek.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "<i>II. (vagy I.) prefáció a Legméltóságosabb Oltáriszentségről.</i> - Misekönyv 455-456. oldal, ünnepélyes dallammal, 1076. oldal.\n<br>\nAz Úr legyen veletek.\t<br>\n   H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.\t<br>\n   H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n   H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható, örök Isten:\n  Krisztus, a mi Urunk által.\n<br>\n(Mert) Ő az igazi örök Főpap,\nki üdvösségünkért feláldozta önmagát,\n– és minden időkre szóló áldozatot RENdelt, meghagyva, hogy emlékezetére mi is felajánljuk néked.<>\nHa értünk adott Testét magunkhoz vesszük,\nerőt áraszt lelkünkbe,\n– ha értünk ontott Vérét isszuk,\n  tisztára mos minket.\n<br>\n(És) Ezért mi is, miként az angyalok és főangyalok,\na trónod körül álló hatalmas égi szellemek,\nés minden seregek a mennyben,\n(a te) dicsőséged himnuszát zengjük,\n– és velük együtt\n  vég nélkül mondjuk (énekeljük):"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Aki eszi az én testemet és issza az én véremet,\naz bennem marad, és én őbenne - mondja az Úr. \n(Jn 6,57)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Kérünk, Urunk, töltsd be lelkünket istenséged örökkévaló élvezetével, amelyet drága Testednek és Vérednek mostani vétele már előre jelez.\nAki élsz és uralkodol mindörökkön örökké."
                 }
             ],

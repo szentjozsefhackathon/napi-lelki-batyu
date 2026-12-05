@@ -30,11 +30,11 @@
             "readingsId": "CEVK05",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Misekönyv 371. oldal<br>\nJöjjetek, boruljunk le,\nhódoljunk Urunk, alkotónk előtt,\nhulljunk térdre, mert ő az Úr, a mi Istenünk. \n(Zsolt 94,6-7)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Urunk, Istenünk,\nőrizd szüntelen jóságoddal házad népét\nés erősítsd oltalmaddal mindenkor,\nmert csak a te kegyelmedre hagyatkozhat.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,17 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 137,1-2a.2bc-3.4-5.7c-8",
-                    "teaser": "Válasz: <b>Angyalaid előtt zsoltárt éneklek, * magasztallak téged, Istenem.</b> 1c. (12. tónus)",
-                    "text": "Válasz: <b>Angyalaid előtt zsoltárt éneklek, * magasztallak téged, Istenem.</b> 1c. (12. tónus)\n<br>\nElőénekes: Ünnepellek, Uram, szívem mélyéből, * mert meghallgattad ajkam igéit.<br>\nAngyalaid előtt zsoltárt éneklek, * szent templomodban arcra borulok.<br>\nHívek: Angyalaid előtt zsoltárt éneklek, * magasztallak téged, Istenem.<br>\n\nE: Szent neved mindig megvallom, * irgalmadért és igaz voltodért.<br>\nAmely napon hozzád kiáltok, hallgass meg engem, * gyarapítsd az erőt lelkemben.<br>\nH: Angyalaid előtt zsoltárt éneklek, * magasztallak téged, Istenem.<br>\n\nE: Dicsőítsen téged a föld minden királya, * amikor meghallja ajkad szózatát.<br>\nAz Úr útjairól énekeljenek, * mert nagy az Úr dicsősége.<br>\nH: Angyalaid előtt zsoltárt éneklek, * magasztallak téged, Istenem.<br>\n\nE: Megszabadít engem a te jobb kezed, * az Úr javamra dönti el ügyem.<br>\nÖrökké tart, Uram, a te irgalmad, * ne vesd meg kezed alkotásait.<br>\nH: Angyalaid előtt zsoltárt éneklek, * magasztallak téged, Istenem."
+                    "response": "Angyalaid előtt zsoltárt éneklek, * magasztallak téged, Istenem.",
+                    "responseRef": "1c",
+                    "tone": "12",
+                    "verses": [
+                        "Ünnepellek, Uram, szívem mélyéből, * mert meghallgattad ajkam igéit.<br>\nAngyalaid előtt zsoltárt éneklek, * szent templomodban arcra borulok.",
+                        "Szent neved mindig megvallom, * irgalmadért és igaz voltodért.<br>\nAmely napon hozzád kiáltok, hallgass meg engem, * gyarapítsd az erőt lelkemben.",
+                        "Dicsőítsen téged a föld minden királya, * amikor meghallja ajkad szózatát.<br>\nAz Úr útjairól énekeljenek, * mert nagy az Úr dicsősége.",
+                        "Megszabadít engem a te jobb kezed, * az Úr javamra dönti el ügyem.<br>\nÖrökké tart, Uram, a te irgalmad, * ne vesd meg kezed alkotásait."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Angyalaid előtt zsoltárt éneklek, * magasztallak téged, Istenem.</b> (1c. - 12. tónus.)<br>\nElőénekes: Ünnepellek, Uram, szívem mélyéből, * mert meghallgattad ajkam igéit.<br>\nAngyalaid előtt zsoltárt éneklek, * szent templomodban arcra borulok.<br>\nHívek: <b>Angyalaid előtt zsoltárt éneklek, * magasztallak téged, Istenem.</b><br>\nE: Szent neved mindig megvallom, * irgalmadért és igaz voltodért.<br>\nAmely napon hozzád kiáltok, hallgass meg engem, * gyarapítsd az erőt lelkemben.<br>\nH: <b>Angyalaid előtt zsoltárt éneklek, * magasztallak téged, Istenem.</b><br>\nE: Dicsőítsen téged a föld minden királya, * amikor meghallja ajkad szózatát.<br>\nAz Úr útjairól énekeljenek, * mert nagy az Úr dicsősége.<br>\nH: <b>Angyalaid előtt zsoltárt éneklek, * magasztallak téged, Istenem.</b><br>\nE: Megszabadít engem a te jobb kezed, * az Úr javamra dönti el ügyem.<br>\nÖrökké tart, Uram, a te irgalmad, * ne vesd meg kezed alkotásait.<br>\nH: <b>Angyalaid előtt zsoltárt éneklek, * magasztallak téged, Istenem.</b>"
                 },
                 [
                     {
@@ -86,19 +95,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Testvéreim! A mindenható Isten szeret minket, és törődik velünk. Terjesszük eléje bizalommal kéréseinket!<br>\n<br>\nLektor: 1. Add, Urunk, hogy az apostolok utódai az emberek halászaiként lankadatlanul és eredményesen munkálkodjanak!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, Urunk, hogy minden nép élvezhesse a béke nyugalmát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Oltalmazd, Urunk, a házasélet tisztaságát, és légy menedéke a válságba került családoknak!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, Urunk, hogy a szorgalmas munka és az alkalmas időjárás minden ember számára meghozza a mindennapi kenyeret!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Te légy, Urunk, a szenvedők enyhülése, a szomorkodók vigasztalása és halottaink örök jutalma!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mennyei Atyánk, add kegyelmedet, hogy minden más oltalomnál és segítségnél inkább bízzunk gondviselő jóságodban! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk, te a kenyeret és a bort\nelsősorban mulandó földi életünk táplálékául rendelted.\nAdd, hogy örök életünk szentségi táplálékává is legyenek.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "Évközi I-VIII. prefáció, Misekönyv 447-454. oldal"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Adjunk hálát az Úrnak irgalmasságáért,\naz emberek fiaival tett csodáiért,\nmert bő vizet adott a szomjazónak,\nés az éhezőt eltöltötte minden jóval.\n(Vö. Zsolt 106,8-9)\n<br>\n<i>Vagy</i><br>\nBoldogok, akik sírnak,\nmert ők vigasztalást nyernek.\nBoldogok, akik éhezik és\nszomjazzák az igazságot,\nmert ők majd eltelnek vele.\n(Mt 5,5-6)\n"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Istenünk, te egy kenyérből adtál ennünk,\nés egy kehelyből adtál innunk.\nSegíts, hogy egy legyünk Krisztusban,\nés örömmel munkálkodjunk az egész világ üdvösségén.\nKrisztus, a mi Urunk által."
                 }
             ],

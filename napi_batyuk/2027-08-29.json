@@ -30,11 +30,11 @@
             "readingsId": "BEVK22",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Könyörülj rajtam, Uram, \nmert egész nap hozzád kiáltok:\nmert te, Uram, jóságos vagy és szelíd,\nés nagy irgalmú azokhoz, \nakik segítségül hívnak téged. \n(Vö. Zsolt 85,3-5)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Erősség Istene, te vagy a legfőbb jó\nés minden jónak forrása.\nÖnts szívünkbe irántad való szeretetet,\nés a vallásos lelkületet növeld bennünk.\nKérünk, gyarapítsd és atyai gondviseléseddel\nőrizd meg lelkünkben kegyelmi ajándékaidat.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 14,2-3a.3cd-4ab.5",
-                    "teaser": "Válasz: <b>Uram, <u>ki</u> lakhat * a te <u>haj</u>lékodban?</b> (5. tónus.)",
-                    "text": "Válasz: <b>Uram, <u>ki</u> lakhat * a te <u>haj</u>lékodban?</b> (5. tónus.)\n<br>\nElőénekes: Aki bűn nélkül éli <u>é</u>letét, * és <u>he</u>lyesen cselekszik.<br>\nAki igazat gondol <u>szí</u>vében, * kinek rágalmat <u>nem</u> beszél szája.<br>\nHívek: <b>Uram, <u>ki</u> lakhat * a te <u>haj</u>lékodban?</b><br>\n\nE: Aki felebarátjának nem tesz <u>ros</u>szat, * aki nem gyalázza <u>em</u>bertársát.<br>\nAki a gonoszt semmibe <u>ve</u>szi, * de tiszteli az <u>is</u>tenfélőt.<br>\nH: <b>Uram, <u>ki</u> lakhat * a te <u>haj</u>lékodban?</b><br>\n\nE: Aki pénzét uzsorára <u>nem</u> adja, * és vesztegetést nem fogad el az <u>ár</u>tatlan ellen.<br>\nAki így éli <u>é</u>letét, * soha <u>meg</u> nem rendül.<br>\nH: <b>Uram, <u>ki</u> lakhat * a te <u>haj</u>lékodban?</b>"
+                    "response": "Uram, <u>ki</u> lakhat * a te <u>haj</u>lékodban?",
+                    "responseRef": null,
+                    "tone": "5",
+                    "verses": [
+                        "Aki bűn nélkül éli <u>é</u>letét, * és <u>he</u>lyesen cselekszik.<br>\nAki igazat gondol <u>szí</u>vében, * kinek rágalmat <u>nem</u> beszél szája.",
+                        "Aki felebarátjának nem tesz <u>ros</u>szat, * aki nem gyalázza <u>em</u>bertársát.<br>\nAki a gonoszt semmibe <u>ve</u>szi, * de tiszteli az <u>is</u>tenfélőt.",
+                        "Aki pénzét uzsorára <u>nem</u> adja, * és vesztegetést nem fogad el az <u>ár</u>tatlan ellen.<br>\nAki így éli <u>é</u>letét, * soha <u>meg</u> nem rendül."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Uram, <u>ki</u> lakhat * a te <u>haj</u>lékodban?</b> (5. tónus.)<br>\nElőénekes: Aki bűn nélkül éli <u>é</u>letét, * és <u>he</u>lyesen cselekszik.<br>\nAki igazat gondol <u>szí</u>vében, * kinek rágalmat <u>nem</u> beszél szája.<br>\nHívek: <b>Uram, <u>ki</u> lakhat * a te <u>haj</u>lékodban?</b><br>\nE: Aki felebarátjának nem tesz <u>ros</u>szat, * aki nem gyalázza <u>em</u>bertársát.<br>\nAki a gonoszt semmibe <u>ve</u>szi, * de tiszteli az <u>is</u>tenfélőt.<br>\nH: <b>Uram, <u>ki</u> lakhat * a te <u>haj</u>lékodban?</b><br>\nE: Aki pénzét uzsorára <u>nem</u> adja, * és vesztegetést nem fogad el az <u>ár</u>tatlan ellen.<br>\nAki így éli <u>é</u>letét, * soha <u>meg</u> nem rendül.<br>\nH: <b>Uram, <u>ki</u> lakhat * a te <u>haj</u>lékodban?</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,15 +83,20 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Kérjük, testvéreim, a mennyei Atyától, hogy kötelességeinket élő hittel teljesítsük!<br>\n<br>\nLektor: 1. Add, Urunk, hogy lelkipásztoraink igehirdetése és élete őszinte meggyőződésről tanúskodjék!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Tartsd távol a népektől a nemzeti önzés és a faji gyűlölködés szellemét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Segíts, hogy egymás iránti magatartásunkat a kölcsönös megbecsülés és testvéri szeretet hassa át!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, hogy családjaink életéből eltűnjék minden civakodás, irigység és bosszúállás!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Engedd, hogy halálunk órája a te kegyelmedben találjon minket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mindenható, örök Isten! Segítsd híveidet, hogy ne csak külső cselekedeteikkel, hanem mély belső meggyőződéssel is szolgáljanak neked! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk, szerezzen nekünk mindig \nüdvösséges áldást ez az áldozati adomány,\nhogy ami ebben a misztériumban történik,\nannak ereje életté váljék bennünk.\nKrisztus, a mi Urunk által.\n"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Milyen nagy a te jóságod, Uram,\nmelyet a téged félőknek tartogatsz. (Zsolt 30,20)\n<br><i>Vagy </i><br>\n\nBoldogok a békességszerzök,\nmert Isten fiainak hívják majd őket.\nBoldogok, akiket az igazság miatt üldöznek,\nmert övék a mennyek országa. (Mt 5,9-10)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Mennyei asztalod kenyerével tápláltál minket Urunk, Istenünk.\nKérünk, a szeretetnek ez a tápláléka erősítse szívünket,\nhogy testvéreinkben neked szolgáljunk.\nKrisztus, a mi Urunk által."
                 }
             ],

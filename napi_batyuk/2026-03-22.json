@@ -30,11 +30,11 @@
             "readingsId": "ANAB05",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Szolgáltass nekem igazságot, Istenem,\naz istentelen néppel szemben védelmezd ügyemet,\nments meg a gonosz és álnok embertől,\nmert te vagy Istenem és erősségem.\n(Vö. Zsolt 42,1-2)\n"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Urunk, Istenünk, segíts minket, hogy életutunkat\nazzal az odaadó szeretettel járjuk,\namellyel Fiad szerette a világot,\nés halálra adta értünk önmagát.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,17 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 129,1-2.3-4ab.4c-6.7-8",
-                    "teaser": "Válasz: <b>Az <u>Úr</u>nál az irgalom, * és bőséges a meg<u>vál</u>tás nála.</b> (1 D<sup><small>2</small></sup>. tónus.)",
-                    "text": "Válasz: <b>Az <u>Úr</u>nál az irgalom, * és bőséges a meg<u>vál</u>tás nála.</b> (1 D<sup><small>2</small></sup>. tónus.)\n<br>\nElőénekes: A mélységből kiáltok, <u>U</u>ram, hozzád, * Istenem, hall<u>gass</u> a szómra.<br>\nFüled <u>fi</u>gyeljen fel * kö<u>nyör</u>gő szavamra.<br>\nHívek: <b>Az <u>Úr</u>nál az irgalom, * és bőséges a meg<u>vál</u>tás nála.</b>\n<br>\nE: Ha számon tartod a <u>vét</u>keket, Uram, * Uram, ki az, aki előt<u>ted</u> megállhat?<br>\nDe nálad bocsánatot <u>nyer</u> a vétek, * ezért félve tisz<u>te</u>lünk téged.<br>\nH: <b>Az <u>Úr</u>nál az irgalom, * és bőséges a meg<u>vál</u>tás nála.</b>\n<br>\nE: Tebenned <u>re</u>mélek, Uram, * és igédben remény<u>ke</u>dik lelkem.<br>\nLelkem <u>vár</u>ja az Urat, * jobban, mint éji <u>őr</u> a hajnalt.<br>\nH: <b>Az <u>Úr</u>nál az irgalom, * és bőséges a meg<u>vál</u>tás nála.</b>\n<br>\nE: Jobban, mint éji <u>őr</u> a hajnalt, * várja az U<u>rat</u> Izrael.<br>\nMert az Úrnál az ir<u>ga</u>lom, † és bőséges a <u>meg</u>váltás nála, * ő váltja meg Izraelt min<u>den</u> bűnétől.<br>\nH: <b>Az <u>Úr</u>nál az irgalom, * és bőséges a meg<u>vál</u>tás nála.</b>"
+                    "response": "Az <u>Úr</u>nál az irgalom, * és bőséges a meg<u>vál</u>tás nála.",
+                    "responseRef": null,
+                    "tone": "1 D<sup><small>2</small></sup>",
+                    "verses": [
+                        "A mélységből kiáltok, <u>U</u>ram, hozzád, * Istenem, hall<u>gass</u> a szómra.<br>\nFüled <u>fi</u>gyeljen fel * kö<u>nyör</u>gő szavamra.",
+                        "Ha számon tartod a <u>vét</u>keket, Uram, * Uram, ki az, aki előt<u>ted</u> megállhat?<br>\nDe nálad bocsánatot <u>nyer</u> a vétek, * ezért félve tisz<u>te</u>lünk téged.",
+                        "Tebenned <u>re</u>mélek, Uram, * és igédben remény<u>ke</u>dik lelkem.<br>\nLelkem <u>vár</u>ja az Urat, * jobban, mint éji <u>őr</u> a hajnalt.",
+                        "Jobban, mint éji <u>őr</u> a hajnalt, * várja az U<u>rat</u> Izrael.<br>\nMert az Úrnál az ir<u>ga</u>lom, † és bőséges a <u>meg</u>váltás nála, * ő váltja meg Izraelt min<u>den</u> bűnétől."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Az <u>Úr</u>nál az irgalom, * és bőséges a meg<u>vál</u>tás nála.</b> (1 D<sup><small>2</small></sup>. tónus.)<br>\nElőénekes: A mélységből kiáltok, <u>U</u>ram, hozzád, * Istenem, hall<u>gass</u> a szómra.<br>\nFüled <u>fi</u>gyeljen fel * kö<u>nyör</u>gő szavamra.<br>\nHívek: <b>Az <u>Úr</u>nál az irgalom, * és bőséges a meg<u>vál</u>tás nála.</b><br>\nE: Ha számon tartod a <u>vét</u>keket, Uram, * Uram, ki az, aki előt<u>ted</u> megállhat?<br>\nDe nálad bocsánatot <u>nyer</u> a vétek, * ezért félve tisz<u>te</u>lünk téged.<br>\nH: <b>Az <u>Úr</u>nál az irgalom, * és bőséges a meg<u>vál</u>tás nála.</b><br>\nE: Tebenned <u>re</u>mélek, Uram, * és igédben remény<u>ke</u>dik lelkem.<br>\nLelkem <u>vár</u>ja az Urat, * jobban, mint éji <u>őr</u> a hajnalt.<br>\nH: <b>Az <u>Úr</u>nál az irgalom, * és bőséges a meg<u>vál</u>tás nála.</b><br>\nE: Jobban, mint éji <u>őr</u> a hajnalt, * várja az U<u>rat</u> Izrael.<br>\nMert az Úrnál az ir<u>ga</u>lom, † és bőséges a <u>meg</u>váltás nála, * ő váltja meg Izraelt min<u>den</u> bűnétől.<br>\nH: <b>Az <u>Úr</u>nál az irgalom, * és bőséges a meg<u>vál</u>tás nála.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -86,19 +95,24 @@
                     }
                 ],
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Imádkozzunk, testvéreim, a mi Urunk Jézus Krisztushoz, aki Lázár feltámasztásával megmutatta, hogy ő a Feltámadás és az Élet!<br>\n<br>\nLektor: 1. Hogy Egyházad szentségei által minél többen életre támadjanak a lelki halálból!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Hogy az élet szolgálatában a népek összefogjanak a háborúk, a járványok és az éhínség leküzdésére!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Hogy mindnyájan erőt és bátorítást nyerjünk a feltámadás hitéből!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Hogy betegeink időben részesüljenek Jézus vigasztalásában és szentségeinek kegyelmében!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Hogy Jézus szavai erősítsenek meg bennünket, amikor szeretteinket gyászoljuk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mennyei Atyánk! Te szent Fiadat az élet és a halál Urává tetted. Segíts kegyelmeddel, hogy a lelki halálból mindig fel tudjunk támadni, és földi életünk után részünk legyen az örök életben. Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Hallgass meg minket, mindenható Istenünk,\nés add, hogy híveidet tisztítsa meg\nennek az áldozatnak az ereje,\nmiután a keresztény hit tanításában részesültek.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "<i>Lázár feltámasztásáról</i> - Misekönyv 202. oldal<br>\nAz Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek,<br>\n  H.: Méltó és igazságos.<br>\n \n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható örök Isten:\nKrisztus, a mi Urunk által.\n<br>\n(Ő) Mint valóságos ember, megsiratta barátját, Lázárt,\n–  mint örök Isten\nfeltámasztotta őt a sírból.\n<br>\nAz egész emberiséget is megszánta\n–  és húsvéti szentségei által,\núj életre támasztott minket.\n<br>\nA te Fölségedet általa imádják az angyalok,\nkik szünet nélkül örvendeznek színed előtt.\n<br>\nAdd, kérünk, hogy az ő szavukkal a miénk is eljusson hozzád,\n– és velük együtt\nujjongva mondjuk (zengjük):\n<br><br>\n<i>Ha nem a Lázárról szóló evangéliumot olvastuk, a nagyböjti\nprefációk egyikét kell venni, 434-437. o.</i>"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "<i>Lázár feltámasztásának evangéliuma után</i><br>\nMindaz, aki úgy él, hogy hisz bennem,\nnem hal meg örökre - mondja az Úr.\n(Vö. Jn 11,26)\n<br>\n<br><i>Ha az evangélium a házasságtörö asszonyról szólt</i><br>\n– Asszony, senki sem ítélt el téged? – \nSenki sem, Uram.\n– Én sem ítéllek el: menj, többé már ne vétkezzél!\n(Jn 8,10-11)\n<br><br><i>Más evangélium után</i><br>\nBizony, bizony, mondom nektek:\nha a földbe hullott búzaszem el nem hal,\negymaga marad, de ha elhal, sok termést hoz! \n(Jn 12,24-25)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Kérünk, mindenható Istenünk, add, \nhogy mindig élő tagjai maradjunk szent Fiadnak,\nakinek testét és vérét magunkhoz vettük.\nAki él és uralkodik mindörökkön örökké.\n<br><br>\nKönyörgés a népért:<br>\nÁldd meg, Urunk, Istenünk\nirgalmasságod ajándékát váró népedet.\nAdd meg, hogy amit ösztönzésedre kíván,\nbőkezűségedből meg is kapja.\nKrisztus, a mi Urunk által."
                 }
             ],

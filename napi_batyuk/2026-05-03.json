@@ -30,11 +30,11 @@
             "readingsId": "AHUS05",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Énekeljetek az Úrnak új éneket,\nmert csodálatos dolgokat cselekedett;\nkinyilatkoztatta az ő igazságát a nemzetek színe előtt, alleluja! \n(Vö. Zsolt 97,1-2)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Mindenható, örök Isten,\ntedd tökéletessé bennünk a húsvéti szentséget,\nhogy akiket a szent keresztségben megújítottál,\noltalmad alatt bő termést hozzanak,\nés eljussanak az örök boldogságra.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 32,1-2.4-5.18-19",
-                    "teaser": "Válasz: <b>Kegyes szemed legyen <u>raj</u>tunk, * tebenned van <u>bi</u>zodalmunk.</b> (5. tónus.)",
-                    "text": "Válasz: <b>Kegyes szemed legyen <u>raj</u>tunk, * tebenned van <u>bi</u>zodalmunk.</b> (5. tónus.)<br>\nVagy: <b>Alleluja.</b> 5. szám.<br>\n\nElőénekes: Örvendezzetek, igazak, az <u>Úr</u>ban, * a szentekhez <u>di</u>cséret illik.<br>\nDicsérjétek az Urat cite<u>rá</u>val, * tízhúrú hárfán <u>zeng</u>jetek néki.<br>\nHívek: <b>Kegyes szemed legyen <u>raj</u>tunk, * tebenned van <u>bi</u>zodalmunk.</b><br>\nVagy: <b>Alleluja.</b><br>\n\nE: Sziklaszilárd az Úr <u>i</u>géje, * minden tettét <u>hű</u>ség vezeti.<br>\nAz igazlelkűséget és a törvényt <u>sze</u>reti, * telve van a föld az Úr <u>ir</u>galmával.<br>\nH: <b>Kegyes szemed legyen <u>raj</u>tunk, * tebenned van <u>bi</u>zodalmunk.</b><br>\nVagy: <b>Alleluja.</b><br>\n\nE: Az istenfélőkre ügyel az Úr <u>sze</u>me, * akik bíznak az ő <u>ir</u>galmában.<br>\nMegmenti lelküket a <u>ha</u>láltól, * és táplálja őket <u>é</u>hínség idején.<br>\nH: <b>Kegyes szemed legyen <u>raj</u>tunk, * tebenned van <u>bi</u>zodalmunk.</b><br>\nVagy: <b>Alleluja.</b>"
+                    "response": "Kegyes szemed legyen <u>raj</u>tunk, * tebenned van <u>bi</u>zodalmunk.",
+                    "responseRef": null,
+                    "tone": "5",
+                    "verses": [
+                        "Örvendezzetek, igazak, az <u>Úr</u>ban, * a szentekhez <u>di</u>cséret illik.<br>\nDicsérjétek az Urat cite<u>rá</u>val, * tízhúrú hárfán <u>zeng</u>jetek néki.",
+                        "Sziklaszilárd az Úr <u>i</u>géje, * minden tettét <u>hű</u>ség vezeti.<br>\nAz igazlelkűséget és a törvényt <u>sze</u>reti, * telve van a föld az Úr <u>ir</u>galmával.",
+                        "Az istenfélőkre ügyel az Úr <u>sze</u>me, * akik bíznak az ő <u>ir</u>galmában.<br>\nMegmenti lelküket a <u>ha</u>láltól, * és táplálja őket <u>é</u>hínség idején."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Kegyes szemed legyen <u>raj</u>tunk, * tebenned van <u>bi</u>zodalmunk.</b> (5. tónus.)<br>\nVagy: <b>Alleluja.</b> 5. szám.<br>\nElőénekes: Örvendezzetek, igazak, az <u>Úr</u>ban, * a szentekhez <u>di</u>cséret illik.<br>\nDicsérjétek az Urat cite<u>rá</u>val, * tízhúrú hárfán <u>zeng</u>jetek néki.<br>\nHívek: <b>Kegyes szemed legyen <u>raj</u>tunk, * tebenned van <u>bi</u>zodalmunk.</b><br>\nVagy: Alleluja.<br>\nE: Sziklaszilárd az Úr <u>i</u>géje, * minden tettét <u>hű</u>ség vezeti.<br>\nAz igazlelkűséget és a törvényt <u>sze</u>reti, * telve van a föld az Úr <u>ir</u>galmával.<br>\nH: <b>Kegyes szemed legyen <u>raj</u>tunk, * tebenned van <u>bi</u>zodalmunk.</b><br>\nVagy: Alleluja.<br>\nE: Az istenfélőkre ügyel az Úr <u>sze</u>me, * akik bíznak az ő <u>ir</u>galmában.<br>\nMegmenti lelküket a <u>ha</u>láltól, * és táplálja őket <u>é</u>hínség idején.<br>\nH: <b>Kegyes szemed legyen <u>raj</u>tunk, * tebenned van <u>bi</u>zodalmunk.</b><br>\nVagy: Alleluja."
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,19 +83,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Imádkozzunk, testvéreim, mennyei Atyánkhoz, akinek házában Jézus Krisztus számunkra is lakást készített!<br>\n<br>\nLektor: 1. Hogy keresztény néped állhatatos hittel és tevékeny szeretettel kiérdemelje az örök hajlékot!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Hogy minden nemzetnek megadd a szeretetben és az igazságosságban gyökerező békét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Hogy a Szentlélek ereje töltse el azokat, akiket néped szolgálatára választottál!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Hogy ifjúságunk megbecsülje a tisztaság erényét, és a családok szeretetben éljenek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Hogy a betegeknek és az elhagyatottaknak vigaszt adjon szenvedésükben az égi haza reménye!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk és Istenünk! Tekints megengesztelődve népedre, amely szent Fiad áldozatával járul színed elé. Jóságoddal segítsd a földi életben, hogy elnyerje az égi hazát. Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Istenünk, te a csodálatos csere által,\namely ebben az áldozatban megvalósul,\nisteni életed részeseivé tettél minket.\nAdd, kérünk, hogy az így megismert igazságot\nméltó élettel meg is valósítsuk.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "<i>I. Húsvéti prefáció</i>\n<br>\nAz Úr legyen veletek.<br>\nH.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\nH.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\nH.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy minden időben magasztaljunk, Urunk, téged,\nde különösen ezen a szent ünnepen,\n–    midőn áldozattá lett értünk KRISZtus,\n  a Húsvéti Bárány.\n<br>\nMert ő az igazi Bárány, aki elvette a világ bűneit,\n–    halálunkat halálával MEGtörte,\n  és feltámadásával új életet szerzett nékünk.\n<br>\nA húsvéti öröm ezért kiárad az egész földre,\na nagyvilág örvendezve ujjong,\na mennyei erők és a hatalmas angyalok,\n–  (a te) dicsőséged himnuszát ZENgik,\n  és vég nélkül mondják (éneklik):"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Én vagyok az igazi szőlőtö,\nti pedig a szőlővesszők - mondja az Úr.\nAki bennem marad, és én őbenne,\naz bő termést hoz, alleluja! \n(Jn 15,1.5)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Kérünk, Urunk, Istenünk, légy irgalmas a te népedhez,\nés minket, akiket a mennyei misztériumokba beavattál,\nvezess át a régiből az új életbe.\nKrisztus, a mi Urunk által."
                 }
             ],

@@ -30,11 +30,11 @@
             "readingsId": "CEVK25",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Népem üdvössége én vagyok - mondja az Úr.\nBármilyen nyomorúságból kiáltsanak is hozzám,\nmeghallgatom őket, és Uruk leszek mindörökre."
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk, te szent törvényedet az isten- és\nemberszeretet parancsában foglaltad össze.\nAdd, hogy parancsaidat megtartva\neljussunk az örök életre.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 112,1-2.4-6.7-8",
-                    "teaser": "Válasz: <b>Dicsérjétek az Urat, * aki a szegényt fölemeli.</b> Vö. 1a és 7b (2. tónus)",
-                    "text": "Válasz: <b>Dicsérjétek az Urat, * aki a szegényt fölemeli.</b> Vö. 1a és 7b (2. tónus)<br>\nVagy: <b>Alleluja, alleluja, alleluja.</b> 2. szám.<br>\n\nElőénekes: Dicsérjétek az Urat, ti, szolgái, * dicsérjétek az Úr nevét.<br>\nLegyen áldott az Úr neve, * most és mindörökké.<br>\nHívek: Dicsérjétek az Urat, * aki a szegényt fölemeli.<br>\n\nE: Fölséges az Úr minden nép fölött, * dicsősége magasabb az egeknél.<br>\nKi olyan, mint a mi Istenünk, † aki a magasságban trónol, * lehajol, hogy letekintsen az égre és a földre.<br>\nH: Dicsérjétek az Urat, * aki a szegényt fölemeli.<br>\n\nE: A gyengét magához vonja a porból, * a sárból a szegényt fölemeli.<br>\nHogy fejedelmek között adjon helyet néki, * népének nagyjai mellett.<br>\nH: Dicsérjétek az Urat, * aki a szegényt fölemeli."
+                    "response": "Dicsérjétek az Urat, * aki a szegényt fölemeli.",
+                    "responseRef": "Vö. 1a és 7b",
+                    "tone": "2",
+                    "verses": [
+                        "Dicsérjétek az Urat, ti, szolgái, * dicsérjétek az Úr nevét.<br>\nLegyen áldott az Úr neve, * most és mindörökké.",
+                        "Fölséges az Úr minden nép fölött, * dicsősége magasabb az egeknél.<br>\nKi olyan, mint a mi Istenünk, † aki a magasságban trónol, * lehajol, hogy letekintsen az égre és a földre.",
+                        "A gyengét magához vonja a porból, * a sárból a szegényt fölemeli.<br>\nHogy fejedelmek között adjon helyet néki, * népének nagyjai mellett."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Dicsérjétek az Urat, * aki a szegényt fölemeli.</b> (Vö. 1a és 7b. - 2. tónus.)<br>\nVagy: <b>Alleluja.</b> 2. szám.<br>\nElőénekes: Dicsérjétek az Urat, ti, szolgái, * dicsérjétek az Úr nevét.<br>\nLegyen áldott az Úr neve, * most és mindörökké.<br>\nHívek: <b>Dicsérjétek az Urat, * aki a szegényt fölemeli.</b><br>\nVagy: Alleluja.<br>\nE: Fölséges az Úr minden nép fölött, * dicsősége magasabb az egeknél.<br>\nKi olyan, mint a mi Istenünk, † aki a magasságban trónol, * lehajol, hogy letekintsen az égre és a földre.<br>\nH: <b>Dicsérjétek az Urat, * aki a szegényt fölemeli.</b><br>\nVagy: Alleluja.<br>\nE: A gyengét magához vonja a porból, * a sárból a szegényt fölemeli.<br>\nHogy fejedelmek között adjon helyet néki, * népének nagyjai mellett.<br>\nH: <b>Dicsérjétek az Urat, * aki a szegényt fölemeli.</b><br>\nVagy: Alleluja."
                 },
                 {
                     "short_title": "szentlecke",
@@ -86,15 +94,20 @@
                     }
                 ],
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Kérjük, testvéreim, Urunkat, a mindenható Istent, hogy okos és hűséges szolgáinak bizonyuljunk!<br>\n<br>\nLektor: 1. Segítsd Egyházadat, hogy a rábízott szent titkoknak hűséges kezelője legyen!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Világosítsd meg a népek vezetőit, hogy a közhatalmat igazságosan és szeretettel gyakorolják!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Segíts mindnyájunkat, hogy földi javainkból sok jót tehessünk embertársainkkal!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, hogy a fiatalok a jó ügy szolgálatába állítsák testük erejét és lelkük tehetségét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Egyházközségünk elhunyt híveit fogadd be örök hajlékodba!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Istenünk! Te szolgálatodba fogadtál minket, és nagy értéket bíztál ránk. Add, hogy egész szívvel szolgáljunk neked, és a ránk bízott javakat a te szent terveid szerint használjuk! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Istenünk, fogadd kegyesen néped adományait,\nhogy az üdvösséget, amelyet buzgó hittel vallunk,\na szent áldozat erejéből elnyerjük.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Te azt rendelted,\nhogy gondosan megtartsuk parancsaidat.\nBár arra irányulnának útjaim,\nhogy megtartsam rendelkezéseidet. (Zsolt 118,4-5)\n<br><i>Vagy</i><br>\nÉn vagyok a jó Pásztor - mondja az Úr -,\nismerem enyéimet,\nés enyéim is ismernek engem. (Jn 10,14)\n"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Szentségeiddel erősítesz minket, \nUrunk, Istenünk.\nTámogass jóságosan állandó segítségeddel,\nhogy megváltásunk kegyelmét ezekben\na misztériumokban,\nés keresztény életünkben is elnyerjük.\nKrisztus, a mi Urunk által."
                 }
             ],

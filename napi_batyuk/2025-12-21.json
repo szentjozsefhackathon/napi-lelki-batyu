@@ -30,11 +30,11 @@
             "readingsId": "AADV04",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Harmatozzatok, egek a magasságból,\nés a felhők hullassák közénk az Igazat!\nNyíljék meg a föld, és teremje az Üdvözítőt.\n(Iz 45,8)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Kérünk téged, Úristen,\nöntsd lelkünkbe szent kegyelmedet,\nhogy akik az angyali üzenet által szent Fiadnak,\nJézus Krisztusnak megtestesülését megismertük,\naz ő kínszenvedése és keresztje által\na feltámadás dicsőségébe vitessünk.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 23,1-2.3-4ab.5-6",
-                    "teaser": "Válasz: <b>Urunk, Istenünk <u>ér</u>kezik: * ő a <u>di</u>csőség királya.</b> (5. tónus.)",
-                    "text": "Válasz: <b>Urunk, Istenünk <u>ér</u>kezik: * ő a <u>di</u>csőség királya.</b> (5. tónus.)\n<br>\nElőénekes: Az Úré a föld és ami <u>be</u>tölti, * a földkerekség és <u>min</u>den lakója.<br>\nAlapjait ő ágyazta tengerek <u>mé</u>lyébe, * s a vizek árján <u>ő</u> tartja szilárdan.<br>\nHívek: <b>Urunk, Istenünk <u>ér</u>kezik: * ő a <u>di</u>csőség királya.</b>\n<br>\nE: Ki mehet föl az Úr <u>he</u>gyére, * ki állhat meg az <u>ő</u> szent helyén?<br>\nAki ártatlan kezű, tiszta <u>szí</u>vű, * akinek az esze <u>nem</u> jár csaláson.<br>\nH: <b>Urunk, Istenünk <u>ér</u>kezik: * ő a <u>di</u>csőség királya.</b>\n<br>\nE: Az nyer áldást az <u>Úr</u>tól, * és megigazulást üdvözítő <u>Is</u>tenétől.<br>\nEz az istenkeresők <u>né</u>pe, * amely arcát kutatja Jákob <u>Is</u>tenének.<br>\nH: <b>Urunk, Istenünk <u>ér</u>kezik: * ő a <u>di</u>csőség királya.</b>"
+                    "response": "Urunk, Istenünk <u>ér</u>kezik: * ő a <u>di</u>csőség királya.",
+                    "responseRef": null,
+                    "tone": "5",
+                    "verses": [
+                        "Az Úré a föld és ami <u>be</u>tölti, * a földkerekség és <u>min</u>den lakója.<br>\nAlapjait ő ágyazta tengerek <u>mé</u>lyébe, * s a vizek árján <u>ő</u> tartja szilárdan.",
+                        "Ki mehet föl az Úr <u>he</u>gyére, * ki állhat meg az <u>ő</u> szent helyén?<br>\nAki ártatlan kezű, tiszta <u>szí</u>vű, * akinek az esze <u>nem</u> jár csaláson.",
+                        "Az nyer áldást az <u>Úr</u>tól, * és megigazulást üdvözítő <u>Is</u>tenétől.<br>\nEz az istenkeresők <u>né</u>pe, * amely arcát kutatja Jákob <u>Is</u>tenének."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Urunk, Istenünk <u>ér</u>kezik: * ő a <u>di</u>csőség királya.</b> (5. tónus.)<br>\nElőénekes: Az Úré a föld és ami <u>be</u>tölti, * a földkerekség és <u>min</u>den lakója.<br>\nAlapjait ő ágyazta tengerek <u>mé</u>lyébe, * s a vizek árján <u>ő</u> tartja szilárdan.<br>\nHívek: <b>Urunk, Istenünk <u>ér</u>kezik: * ő a <u>di</u>csőség királya.</b><br>\nE: Ki mehet föl az Úr <u>he</u>gyére, * ki állhat meg az <u>ő</u> szent helyén?<br>\nAki ártatlan kezű, tiszta <u>szí</u>vű, * akinek az esze <u>nem</u> jár csaláson.<br>\nH: <b>Urunk, Istenünk <u>ér</u>kezik: * ő a <u>di</u>csőség királya.</b><br>\nE: Az nyer áldást az <u>Úr</u>tól, * és megigazulást üdvözítő <u>Is</u>tenétől.<br>\nEz az istenkeresők <u>né</u>pe, * amely arcát kutatja Jákob <u>Is</u>tenének.<br>\nH: <b>Urunk, Istenünk <u>ér</u>kezik: * ő a <u>di</u>csőség királya.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,19 +83,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Testvéreim! Az Úr közel van! Azért jön közénk, hogy üdvözítse a világot. Kérjük tehát bizalommal!<br>\n<br>\nLektor: 1. Urunk, Jézus Krisztus! Tisztítsd meg népedet a bűntől, hogy örvendező lélekkel várja eljöveteled szent ünnepét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Urunk, Jézus Krisztus! Eljöveteled várása töltse be mindnyájunk szívét szent békességgel és reménységgel!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Urunk, Jézus Krisztus! Vezesd egységre a népeket, hogy megszűnjék a háború és a gyűlölködés az egész világon!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Urunk, Jézus Krisztus! Enyhítsd a szegények ínségét, karold fel az elhagyottakat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Urunk, Jézus Krisztus! Vezesd a megtérés és a bűnbocsánat útjára a bűnösöket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Megváltó Jézusunk! Egyszer már eljöttél a világba. Jöjj el mindnyájunk szívébe is, és szent jelenléted által tölts el bennünket békével és reménységgel! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Kérünk, Urunk, hogy ugyanaz a Szentlélek,\naki a Boldogságos Szűz Mária méhét\neltöltötte égi erejével,\nszentelje meg oltárodra helyezett áldozati\nadományainkat.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "<i>\nII. ADVENTI PREFÁCIÓ<br>\nKettős várakozás Krisztusra<br>\n\nA következő prefációt <b>december  17-e és 24-e közötti</b> időszaki misékben mondjuk, valamint az ugyanebben az időben végzett egyéb misékben, amelyeknek nincs saját prefációjuk.</i><br><br>\n\nAz Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható, örök Isten:\n  Krisztus, a mi Urunk által.\n<br>\nŐt előre hirdette a próféták szózata,\nés kimondhatatlan szeretettel hordozta a Szűzanya,\naz ő közeledtét jelezte Keresztelő János, majd bizonyságot tett arról,\nhogy már hozzánk érkezett.<br>\nÖ megadja nekünk, hogy születésének ünnepét örvendezve várjuk, és így imádságban virrasztva,\ndicséretében ujjongva találjon minket.<br>\nÉs ezért mi is, miként az angyalok és főangyalok,\na trónod körül álló hatalmas égi szellemek,\nés minden seregek a mennyben,\n(a te) dicsőséged himnuszát zengjük, és velük együtt vég nélkül mondjuk (énekeljük):"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Íme, a Szűz méhében fogan és fiút szül,\ns Emmánuelnek fogja hívni. \n(Iz 7,14)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Magunkhoz véve megváltásunk zálogát,\nkérünk, mindenható Istenünk, add,\nhogy minél inkább közeledik az ünnep\nüdvöt hozó napja,\nannál nagyobb odaadással készüljünk\nFiad születése misztériumának méltó ünneplésére.\nAki él és uralkodik mindörökkön örökké."
                 }
             ],

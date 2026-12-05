@@ -30,11 +30,11 @@
             "readingsId": "AKAR01",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "2022-es Misekönyv 140. oldal<br>\nA pásztorok sietve útra keltek,\ns megtalálták Máriát, Józsefet,\nés a jászolban fekvő Kisdedet! \n(Lk 2,16)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk, te ragyogó példaképnek állítod elénk a Szent Családot.\nSegíts, hogy nyomukban járjunk:\ngyakoroljuk a családi élet erényeit,\nmindig egyek maradjunk a szeretetben,\nés így atyai házadban örvendezzünk örök jutalmadnak.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 127,1-2.3.4-5",
-                    "teaser": "Válasz: <b>Boldog ember, ki féli <u>az</u> Urat, * aki az Úrnak <u>ös</u>vényén halad.</b> (6. tónus)",
-                    "text": "Válasz: <b>Boldog ember, ki féli <u>az</u> Urat, * aki az Úrnak <u>ös</u>vényén halad.</b> (6. tónus)\nVö. 1. vers.\n<br>\nElőénekes: Boldog mindaz, ki féli <u>az</u> Urat, * aki az <u>ő</u> útjain jár.<br>\nKezed munkájá<u>ból</u> élhetsz, * boldog leszel, <u>és</u> jól megy sorod.<br>\nHívek: <b>Boldog ember, ki féli <u>az</u> Urat, * aki az Úrnak <u>ös</u>vényén halad.</b>\n<br>\nE: Feleséged olyan, mint a ter<u>mő</u> szőlőtő, * a te há<u>zad</u> bensejében.<br>\nFiaid olyanok, mint az olaj<u>fa</u>csemeték, * úgy veszik kö<u>rül</u> asztalodat.<br>\nH: <b>Boldog ember, ki féli <u>az</u> Urat, * aki az Úrnak <u>ös</u>vényén halad.</b>\n<br>\nE: Íme, ilyen áldásban részesül az <u>az</u> ember, * aki <u>fé</u>li az Urat.<br>\nÁldjon meg az <u>Úr</u> Sionból, * hogy lásd Jeruzsálem jólétét éle<u>ted</u> minden\nnapján.<br>\nH: <b>Boldog ember, ki féli <u>az</u> Urat, * aki az Úrnak <u>ös</u>vényén halad.</b>"
+                    "response": "Boldog ember, ki féli <u>az</u> Urat, * aki az Úrnak <u>ös</u>vényén halad.",
+                    "responseRef": "(6. tónus) Vö. 1. vers",
+                    "tone": null,
+                    "verses": [
+                        "Boldog mindaz, ki féli <u>az</u> Urat, * aki az <u>ő</u> útjain jár.<br>\nKezed munkájá<u>ból</u> élhetsz, * boldog leszel, <u>és</u> jól megy sorod.",
+                        "Feleséged olyan, mint a ter<u>mő</u> szőlőtő, * a te há<u>zad</u> bensejében.<br>\nFiaid olyanok, mint az olaj<u>fa</u>csemeték, * úgy veszik kö<u>rül</u> asztalodat.",
+                        "Íme, ilyen áldásban részesül az <u>az</u> ember, * aki <u>fé</u>li az Urat.<br>\nÁldjon meg az <u>Úr</u> Sionból, * hogy lásd Jeruzsálem jólétét éle<u>ted</u> minden napján."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Boldog ember, ki féli <u>az</u> Urat, * aki az Úrnak <u>ös</u>vényén halad.</b> ((6. tónus) Vö. 1. vers.)<br>\nElőénekes: Boldog mindaz, ki féli <u>az</u> Urat, * aki az <u>ő</u> útjain jár.<br>\nKezed munkájá<u>ból</u> élhetsz, * boldog leszel, <u>és</u> jól megy sorod.<br>\nHívek: <b>Boldog ember, ki féli <u>az</u> Urat, * aki az Úrnak <u>ös</u>vényén halad.</b><br>\nE: Feleséged olyan, mint a ter<u>mő</u> szőlőtő, * a te há<u>zad</u> bensejében.<br>\nFiaid olyanok, mint az olaj<u>fa</u>csemeték, * úgy veszik kö<u>rül</u> asztalodat.<br>\nH: <b>Boldog ember, ki féli <u>az</u> Urat, * aki az Úrnak <u>ös</u>vényén halad.</b><br>\nE: Íme, ilyen áldásban részesül az <u>az</u> ember, * aki <u>fé</u>li az Urat.<br>\nÁldjon meg az <u>Úr</u> Sionból, * hogy lásd Jeruzsálem jólétét éle<u>ted</u> minden napján.<br>\nH: <b>Boldog ember, ki féli <u>az</u> Urat, * aki az Úrnak <u>ös</u>vényén halad.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,19 +83,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Kérjük, testvéreim, a mennyei Atyát, hogy a Szent Család legyen példája a keresztény családoknak.<br>\n<br>\nLektor: 1. Add, Urunk, hogy a keresztény családok által növekedjék Egyházunk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, Urunk, hogy a békés családi élet által erősödjék a nemzet és a társadalom!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, Urunk, hogy a házastársak – esküjükhöz híven – hűségesek legyenek egymáshoz a sírig!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, Urunk, hogy a gyermekek növekedjenek bölcsességben és kedvességben Isten és az emberek előtt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, Urunk, hogy elhunyt hozzátartozóink elnyerjék szeretetük jutalmát: az örök boldogságot!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mindenható, örök Isten, te példaképül adtad nekünk a Szent Családot, amelyben isteni Fiad földi életét töltötte. Add, hogy a családi élet szent legyen, és így elnyerhessük a földi és az örök boldogságot. Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk, felajánljuk neked engesztelő áldozatunkat.\nKönyörögve kérünk, hogy az Istenszülő Szűz\nés Szent József közbenjárására\nerősítsd meg családjainkat kegyelmedben és békédben.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "Karácsonyi prefációk, 430–432. o.<br><i>KARÁCSONYI II. PREFÁCIÓ<br>\nA világ helyreállítása a megtestesülésben<br>\n\nA következő prefációt Urunk születése (karácsony) főünnepének és nyolcadának miséin mondjuk; Urunk születésének nyolcadában azokban a misékben is, amelyek különben saját prefációjuk lenne azon misék kivételével, amelyek az isteni titkokról vagy személyekről szólnak; továbbá a karácsonyi idő köznapjain.</i>\n<br><br>\nAz Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható, örök Isten:\n  Krisztus, a mi Urunk által.<br>\n\n(Mert) Világrajöttének most ünnepelt szent titka révén\n–    láthatóan megjelent KÖZtünk\n  a láthatatlan, élő Isten.\nAz idő kezdete előtt született, mégis időbeli létezést vállalt:\nhogy önmagában felemeljen mindent, ami veszni indult,\nígy helyreállítsa a világ rendjét,\n–    és az elbukott EMbert\n  ismét a mennyek országába hívja.\n<br>\n(És) Ezért mi is dicsőítünk az összes angyalokkal együtt,\n–    vidám lélekkel ÉNeklünk,\n  és hálás szívvel mondjuk: (zengjük:)"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "A mi Istenünk megjelent a földön,\nés beszélgetett az emberekkel. \n(Bár 3,38)\n"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Jóságos Atyánk, \nmennyei szentségeiddel tápláltál minket.\nAdd, hogy a Szent Család példáját \nmindenkor kövessük, \nés a földi élet szenvedései után annak örök társaságába jussunk. \nKrisztus, a mi Urunk által."
                 }
             ],

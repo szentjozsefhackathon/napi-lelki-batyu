@@ -30,11 +30,11 @@
             "readingsId": "AEVK21",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Hajtsd hozzám Uram, füledet\nés hallgass meg engem.\nMentsd meg, Istenem, szolgádat,\naki benned bízik.\nKönyörülj rajtam, Uram;\nmert egész nap hozzád kiáltok. (Vö. Zsolt 85,1-3)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk, a te kegyelmed ajándéka,\nhogy híveid egy akarattal követnek téged.\nAdd népednek, hogy szeressük, amit parancsolsz,\nvágyakozzunk arra, amit ígérsz,\nés e világ változandóságai közepette\nszívből ragaszkodjunk hozzád,\nakiben megtaláljuk igazi örömünket.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 137,1-2a.2bc-3.6 és 8bc",
-                    "teaser": "Válasz: <b>Örökké tart, Uram, a <u>te</u> irgalmad: * ne vesd meg kezed al<u>ko</u>tásait!</b> (12. tónus.)",
-                    "text": "Válasz: <b>Örökké tart, Uram, a <u>te</u> irgalmad: * ne vesd meg kezed al<u>ko</u>tásait!</b> (12. tónus.)<br>\n\nElőénekes: Ünnepellek, Uram, szí<u>vem</u> mélyéből, * mert meghallgattad aj<u>kam</u> igéit.<br>\nAngyalaid előtt zsol<u>tárt</u> éneklek, * szent templomodban arc<u>ra</u> borulok.<br>\nHívek: <b>Örökké tart, Uram, a <u>te</u> irgalmad: * ne vesd meg kezed al<u>ko</u>tásait!</b>\n<br>\n\nE: Szent nevedet min<u>dig</u> megvallom, * irgalmadért és i<u>gaz</u> voltodért.<br>\nmely napon hozzád kiáltok, hall<u>gass</u> meg engem, * gyarapítsd az e<u>rőt</u> lelkemben.<br>\nH: <b>Örökké tart, Uram, a <u>te</u> irgalmad: * ne vesd meg kezed al<u>ko</u>tásait!</b>\n<br>\n\nE: Valóban fölséges az <u>Úr</u>: † az alázatosnak gond<u>ját</u> viseli, * messziről felismeri, kik <u>a</u> gőgösök.<br>\nÖrökké tart, Uram, a <u>te</u> irgalmad: * ne vesd meg kezed al<u>ko</u>tásait.<br>\nH: <b>Örökké tart, Uram, a <u>te</u> irgalmad: * ne vesd meg kezed al<u>ko</u>tásait!</b>"
+                    "response": "Örökké tart, Uram, a <u>te</u> irgalmad: * ne vesd meg kezed al<u>ko</u>tásait!",
+                    "responseRef": null,
+                    "tone": "12",
+                    "verses": [
+                        "Ünnepellek, Uram, szí<u>vem</u> mélyéből, * mert meghallgattad aj<u>kam</u> igéit.<br>\nAngyalaid előtt zsol<u>tárt</u> éneklek, * szent templomodban arc<u>ra</u> borulok.",
+                        "Szent nevedet min<u>dig</u> megvallom, * irgalmadért és i<u>gaz</u> voltodért.<br>\nmely napon hozzád kiáltok, hall<u>gass</u> meg engem, * gyarapítsd az e<u>rőt</u> lelkemben.",
+                        "Valóban fölséges az <u>Úr</u>: † az alázatosnak gond<u>ját</u> viseli, * messziről felismeri, kik <u>a</u> gőgösök.<br>\nÖrökké tart, Uram, a <u>te</u> irgalmad: * ne vesd meg kezed al<u>ko</u>tásait."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Örökké tart, Uram, a <u>te</u> irgalmad: * ne vesd meg kezed al<u>ko</u>tásait!</b> (12. tónus.)<br>\nElőénekes: Ünnepellek, Uram, szí<u>vem</u> mélyéből, * mert meghallgattad aj<u>kam</u> igéit.<br>\nAngyalaid előtt zsol<u>tárt</u> éneklek, * szent templomodban arc<u>ra</u> borulok.<br>\nHívek: <b>Örökké tart, Uram, a <u>te</u> irgalmad: * ne vesd meg kezed al<u>ko</u>tásait!</b><br>\nE: Szent nevedet min<u>dig</u> megvallom, * irgalmadért és i<u>gaz</u> voltodért.<br>\nmely napon hozzád kiáltok, hall<u>gass</u> meg engem, * gyarapítsd az e<u>rőt</u> lelkemben.<br>\nH: <b>Örökké tart, Uram, a <u>te</u> irgalmad: * ne vesd meg kezed al<u>ko</u>tásait!</b><br>\nE: Valóban fölséges az <u>Úr</u>: † az alázatosnak gond<u>ját</u> viseli, * messziről felismeri, kik <u>a</u> gőgösök.<br>\nÖrökké tart, Uram, a <u>te</u> irgalmad: * ne vesd meg kezed al<u>ko</u>tásait.<br>\nH: <b>Örökké tart, Uram, a <u>te</u> irgalmad: * ne vesd meg kezed al<u>ko</u>tásait!</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,15 +83,20 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Testvéreim! Minden Istentől, Isten által és Istenért van. Kérjük tehát őt rendíthetetlen bizalommal!<br>\n<br>\nLektor: 1. Áldd meg, Urunk, Szentatyánkat, püspökeinket és papjainkat, hogy sziklaszilárdan álljanak korunk szellemi viharaiban!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add meg, Urunk, hogy a békesség és a megértés szelleme uralkodjék az egész világon!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, hogy Krisztust mindenkor Urunknak és Istenünknek valljuk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, Urunk, hogy Péter sziklájához mindig hűségesen ragaszkodjunk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, Urunk, hogy az Egyháztól kapott feloldozás megnyissa számunkra a mennyország kapuját!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Istenünk! Te az igazság sziklájává tetted Egyházadat. Add, hogy megtaláljuk benne biztonságunkat és békénket! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk, te Fiad egyetlen áldozatával\núj választott népet szereztél magadnak.\nAdd meg irgalmasan Egyházadnak\naz egység és a békesség ajándékát.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Alkotásod gyümölcsével táplálod a földet, Uram, kenyeret adsz a földből,\nés bort, hogy vidámítsa az ember szívét. (Vö. Zsolt 103,13-15)\n<br><i>vagy </i><br>\nAki eszi az én testemet és issza az én véremet,\nannak örök élete van - mondja az Úr;\nés feltámasztom őt az utolsó napon. (Jn 6,55)\n"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Urunk, Istenünk, szerető jóságod hozzon nekünk teljes gyógyulást.\nSegíts kegyesen és támogass,\nhogy mindenben tetszésedre éljünk.\nKrisztus, a mi Urunk által."
                 }
             ],

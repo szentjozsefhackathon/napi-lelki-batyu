@@ -30,11 +30,11 @@
             "readingsId": "AEVK23",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Igazságos vagy, Uram, és igaz a te ítéleted. \nBánj szolgáddal irgalmad szerint!\n(Zsolt 118,137.124)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk, te megváltottál\nés gyermekeiddé fogadtál bennünket. \nTekints jóságosan szeretett fiaidra, \nés vezess el minket, Krisztusban hívőket \naz igazi szabadságra és a mennyei dicsőségbe. \nA mi Urunk, Jézus Krisztus, a te Fiad által, \naki veled él és uralkodik a Szentlélekkel egységben, \nIsten mindörökkön örökké."
                 },
                 {
@@ -48,7 +48,15 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 94,1-2.6-7.8-9",
-                    "teaser": "Válasz: <b>Bár hallgatnátok ma Isten <u>sza</u>vára: * „Népem, ne légy ke<u>mény</u> szívű.”</b>\n (2. tónus.)",
+                    "response": "Bár hallgatnátok ma Isten <u>sza</u>vára: * „Népem, ne légy ke<u>mény</u> szívű.”",
+                    "responseRef": null,
+                    "tone": "2",
+                    "verses": [
+                        "Jöjjetek, örvendezzünk az <u>Úr</u>nak, * és ujjongjunk üdvünk sziklá<u>ja</u> előtt.<br>\nDicsőítő énekkel lépjünk színe <u>e</u>lé, * magasztaljuk őt zsol<u>tárt</u> zengve.",
+                        "Jöjjetek, boruljunk le, hódoljunk <u>e</u>lőtte, * hulljunk térdre Urunk, Alko<u>tónk</u> előtt.<br>\nMert ő a mi <u>Is</u>tenünk, * mi pedig az ő népe, és kezére bízott <u>nyáj</u> vagyunk.",
+                        "Bárcsak hallgatnátok ma az ő <u>sza</u>vára: * „Ne keményítsétek meg szí<u>ve</u>teket,<br>\nmint egykor Meribánál, Massza napján a pusz<u>tá</u>ban, † ahol atyáitok megkísértettek <u>en</u>gem, * próbára tettek, bár látták számos <u>cso</u>dámat.”"
+                    ],
+                    "alleluiaValasz": false,
                     "text": "Válasz: <b>Bár hallgatnátok ma Isten <u>sza</u>vára: * „Népem, ne légy ke<u>mény</u> szívű.”</b> (2. tónus.)<br>\nElőénekes: Jöjjetek, örvendezzünk az <u>Úr</u>nak, * és ujjongjunk üdvünk sziklá<u>ja</u> előtt.<br>\nDicsőítő énekkel lépjünk színe <u>e</u>lé, * magasztaljuk őt zsol<u>tárt</u> zengve.<br>\nHívek: <b>Bár hallgatnátok ma Isten <u>sza</u>vára: * „Népem, ne légy ke<u>mény</u> szívű.”</b><br>\nE: Jöjjetek, boruljunk le, hódoljunk <u>e</u>lőtte, * hulljunk térdre Urunk, Alko<u>tónk</u> előtt.<br>\nMert ő a mi <u>Is</u>tenünk, * mi pedig az ő népe, és kezére bízott <u>nyáj</u> vagyunk.<br>\nH: <b>Bár hallgatnátok ma Isten <u>sza</u>vára: * „Népem, ne légy ke<u>mény</u> szívű.”</b><br>\nE: Bárcsak hallgatnátok ma az ő <u>sza</u>vára: * „Ne keményítsétek meg szí<u>ve</u>teket,<br>\nmint egykor Meribánál, Massza napján a pusz<u>tá</u>ban, † ahol atyáitok megkísértettek <u>en</u>gem, * próbára tettek, bár látták számos <u>cso</u>dámat.”<br>\nH: <b>Bár hallgatnátok ma Isten <u>sza</u>vára: * „Népem, ne légy ke<u>mény</u> szívű.”</b>"
                 },
                 {
@@ -75,15 +83,20 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Testvéreim! Isten a szeretet. Azt akarja, hogy mi is szeretetben éljünk. Kérjük tőle ezt az ajándékot.<br>\n<br>\nLektor: 1. Add, Urunk, hogy Egyházad pásztorai szeretetből szolgálják a rájuk bízottakat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Tartsd távol, Urunk, a népektől a gyűlölködés és az irigység szellemét, hogy békében és egymást segítve éljenek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Segítsd, Urunk, a szülőket, hogy türelemmel intsék gyermekeiket, a gyermekek pedig készséggel fogadják az intő szót!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Távolíts el, Urunk egyházi közösségeink életéből minden viszályt és pártoskodást!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, Urunk, hogy segítségre szoruló embertársaink a mi szeretetünk által tapasztalják meg a te jóságodat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Istenünk! Add kegyelmedet, hogy egymást testvéri szeretettel segítve eljussunk hozzád, közös Atyánkhoz! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Istenünk,\nőszinte odaadás és békesség szerzője, \nadd, hogy ezzel az áldozati adománnyal \nméltóképpen tiszteljük Fölségedet, \ns a szent áldozatban való részesedés \nforrassza eggyé szívünket.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Amint kívánkozik a szarvas a forrás vizére, \núgy kívánkozik a lelkem utánad, Istenem. \nIstent szomjazza a lelkem, az élő Istent. (Vö. Zsolt 41,2-3)\n<br><i>vagy</i><br>\n\t\t\t\nÉn vagyok a világ világossága - mondja az Úr. \nAki követ, nem jár többé sötétségben, \nhanem övé lesz az élet világossága. (Jn 8,12)\n"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Istenünk, te igéddel élteted és szentségednek mennyei kenyerével\n\ttáplálod híveidet.\nAdd, hogy szeretett Fiadnak ezek az ajándékai\nerősítsenek minket,\nés így életének mindig részeseivé legyünk.\nAki veled él és uralkodik mindörökkön örökké."
                 }
             ],

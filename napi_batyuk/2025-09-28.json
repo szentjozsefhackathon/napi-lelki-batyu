@@ -30,11 +30,11 @@
             "readingsId": "CEVK26",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Mindazt, amit velünk tettél, Urunk,\nigazságosan tetted,\nmert vétkeztünk ellened és parancsaidnak\nnem engedelmeskedtünk;\nmégis dicsőítsd meg nevedet,\nés tégy velünk nagy irgalmasságod szerint.\n(Dán 3,31.29.30.43.42)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk, te leginkább azzal mutatod meg mindenhatóságodat,\nhogy könyörületes és irgalmas vagy hozzánk.\nÁraszd reánk szüntelenül kegyelmedet,\nhogy teljes odaadással törekedjünk az örök boldogságra,\namelyet megígértél.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 145,7.8-9a.9bc-10 ",
-                    "teaser": "Válasz: <b>Áldjad lelkem az Urat, * dicsőítsed az Istent.</b> 1b. vers. (4. g tónus)",
-                    "text": "Válasz: <b>Áldjad lelkem az Urat, * dicsőítsed az Istent.</b> 1b. vers. (4. g tónus)<br>\nVagy: <b>Alleluja, alleluja, alleluja.</b> 4. szám.<br>\n\nElőénekes: Isten igaz marad örökké, * az elnyomottnak igazságot szolgáltat.<br>\nAz éhezőknek ő ad kenyeret, * kiszabadítja az Úr a foglyokat.<br>\nHívek: Áldjad lelkem az Urat, * dicsőítsed az Istent.<br>\nVagy: Alleluja, alleluja, alleluja.<br>\n\nE: Az Úr megnyitja a vakok szemét, * és fölemeli azt, aki elesett.<br>\nAz Úr szereti az igaz embert, * a jövevényt megvédi.<br>\nH: Áldjad lelkem az Urat, * dicsőítsed az Istent.<br>\nVagy: Alleluja, alleluja, alleluja.<br>\n\nE: Az Úr támogatja az árvát és özvegyet, * és elpusztítja a gonoszok útját.<br>\nAz Úr uralkodik örökkön-örökké, * a te Istened, ó Sion, nemzedékről nemzedékre.<br>\nH: Áldjad lelkem az Urat, * dicsőítsed az Istent.<br>\nVagy: Alleluja, alleluja, alleluja."
+                    "response": "Áldjad lelkem az Urat, * dicsőítsed az Istent.",
+                    "responseRef": "1b. vers",
+                    "tone": "4 g",
+                    "verses": [
+                        "Isten igaz marad örökké, * az elnyomottnak igazságot szolgáltat.<br>\nAz éhezőknek ő ad kenyeret, * kiszabadítja az Úr a foglyokat.",
+                        "Az Úr megnyitja a vakok szemét, * és fölemeli azt, aki elesett.<br>\nAz Úr szereti az igaz embert, * a jövevényt megvédi.",
+                        "Az Úr támogatja az árvát és özvegyet, * és elpusztítja a gonoszok útját.<br>\nAz Úr uralkodik örökkön-örökké, * a te Istened, ó Sion, nemzedékről nemzedékre."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Áldjad lelkem az Urat, * dicsőítsed az Istent.</b> (1b. vers. - 4 g. tónus.)<br>\nVagy: <b>Alleluja.</b> 4. szám.<br>\nElőénekes: Isten igaz marad örökké, * az elnyomottnak igazságot szolgáltat.<br>\nAz éhezőknek ő ad kenyeret, * kiszabadítja az Úr a foglyokat.<br>\nHívek: <b>Áldjad lelkem az Urat, * dicsőítsed az Istent.</b><br>\nVagy: Alleluja.<br>\nE: Az Úr megnyitja a vakok szemét, * és fölemeli azt, aki elesett.<br>\nAz Úr szereti az igaz embert, * a jövevényt megvédi.<br>\nH: <b>Áldjad lelkem az Urat, * dicsőítsed az Istent.</b><br>\nVagy: Alleluja.<br>\nE: Az Úr támogatja az árvát és özvegyet, * és elpusztítja a gonoszok útját.<br>\nAz Úr uralkodik örökkön-örökké, * a te Istened, ó Sion, nemzedékről nemzedékre.<br>\nH: <b>Áldjad lelkem az Urat, * dicsőítsed az Istent.</b><br>\nVagy: Alleluja."
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,15 +83,20 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Testvéreim! Jóságos és kegyes a mi Urunk, Istenünk. Hívjuk segítségül, és kérjük bizalommal!<br>\n<br>\nLektor: 1. Hogy a jólét és öröm napjaiban se feledkezzünk el ínséget szenvedő embertársainkról!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Hogy az Anyaszentegyház hirdesse és jó példával mutassa, hogyan kell törődnünk a szegényekkel és a betegekkel!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Hogy az emberiség közös összefogása mentse meg az éhínségek és a járványok, a háborúk és a természeti csapások szenvedő áldozatait!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Hogy isteni figyelmeztetésnek vegyük, ha valaki bűneink és mulasztásaink miatt korhol minket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Hogy üdvös félelmet érezzünk az örök kárhozattól, és visszarettenjünk a bűntől!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Hogy a megholt hívekért ne feledkezzünk el naponta imádkozni!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Istenünk! Add kegyelmedet, hogy szenvedő embertársainktól szívtelenül el ne zárkózzunk, és így örök boldogságukat ne kockáztassuk! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Add meg nekünk, irgalmas Istenünk, \nhogy ez az áldozat kedves legyen előtted,\nés fakadjon belőle számunkra minden áldás forrása.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Emlékezzél meg szavadról, Uram\namit szolgádnak mondtál,\namellyel nekem reménységet adtál\nmegalázottságomban ez a vigaszom. (Vö. Zsolt 118,49-50)\n<br><i>Vagy</i><br>\nIsten szeretetét arról ismertük fel,\nhogy Ő életét adta értünk.\nNekünk is életünket kell adnunk testvéreinkért. (1Jn 3,16)\n"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Urunk, Istenünk, szolgáljon ez a mennyei misztérium\ntestünk és lelkünk megújulására,\nhogy az örök dicsőségben társörökösei legyünk Fiadnak,\nakinek halálát hirdetjük és vele együtt szenvedünk.\nAki él és uralkodik mindörökkön örökké."
                 }
             ],

@@ -30,11 +30,11 @@
             "readingsId": "BEVK33",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "így szól az Úr:\nAz én gondolatom a békesség gondolata\nés nem a nyomorúságé;\nhívjatok engem, és meghallgatlak titeket,\nés hazavezetlek fogságotokból, bárhol is éltek.\n(Jer 29,11.12.14)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Urunk, Istenünk,\nadd, hogy örvendezve mindig neked éljünk,\nmert soha meg nem fogyatkozó és teljes öröm az,\nha szüntelenül szolgálhatunk neked,\nminden javak szerzőjének.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 15,5.8.9-10.11",
-                    "teaser": "Válasz: <b>Védelmezz <u>en</u>gem, Istenem, * hiszen te<u>ben</u>ned bízom.</b> (1 D<sup><small>2</small></sup> tónus.)",
-                    "text": "Válasz: <b>Védelmezz <u>en</u>gem, Istenem, * hiszen te<u>ben</u>ned bízom.</b> (1 D<sup><small>2</small></sup> tónus.)<br>\n\nElőénekes: Örökrészem és kelyhem <u>te</u> vagy, Uram, * te tartod ke<u>zed</u>ben sorsomat.<br>\nSzüntelenül magam előtt <u>lá</u>tom az Urat, * ő áll jobbomon, hogy <u>meg</u> ne inogjak.<br>\nHívek: <b>Védelmezz <u>en</u>gem, Istenem, * hiszen te<u>ben</u>ned bízom.</b><br>\n\nE: Ezért örül a szívem és <u>uj</u>jong a lelkem, * reménységben <u>nyug</u>szik testem is.<br>\nMert nem hagyod lelkemet a holtak <u>or</u>szágában, * és nem engeded, hogy szented <u>rom</u>lást lásson.<br>\nH: <b>Védelmezz <u>en</u>gem, Istenem, * hiszen te<u>ben</u>ned bízom.</b><br>\n\nE: Az élet útját mutatod ne<u>kem</u>, † színed előtt az öröm <u>tel</u>jessége, * és jobbodon a gyönyörűség <u>mind</u>örökké.<br>\nH: <b>Védelmezz <u>en</u>gem, Istenem, * hiszen te<u>ben</u>ned bízom.</b>"
+                    "response": "Védelmezz <u>en</u>gem, Istenem, * hiszen te<u>ben</u>ned bízom.",
+                    "responseRef": null,
+                    "tone": "1 D<sup><small>2</small></sup>",
+                    "verses": [
+                        "Örökrészem és kelyhem <u>te</u> vagy, Uram, * te tartod ke<u>zed</u>ben sorsomat.<br>\nSzüntelenül magam előtt <u>lá</u>tom az Urat, * ő áll jobbomon, hogy <u>meg</u> ne inogjak.",
+                        "Ezért örül a szívem és <u>uj</u>jong a lelkem, * reménységben <u>nyug</u>szik testem is.<br>\nMert nem hagyod lelkemet a holtak <u>or</u>szágában, * és nem engeded, hogy szented <u>rom</u>lást lásson.",
+                        "Az élet útját mutatod ne<u>kem</u>, † színed előtt az öröm <u>tel</u>jessége, * és jobbodon a gyönyörűség <u>mind</u>örökké."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Védelmezz <u>en</u>gem, Istenem, * hiszen te<u>ben</u>ned bízom.</b> (1 D<sup><small>2</small></sup>. tónus.)<br>\nElőénekes: Örökrészem és kelyhem <u>te</u> vagy, Uram, * te tartod ke<u>zed</u>ben sorsomat.<br>\nSzüntelenül magam előtt <u>lá</u>tom az Urat, * ő áll jobbomon, hogy <u>meg</u> ne inogjak.<br>\nHívek: <b>Védelmezz <u>en</u>gem, Istenem, * hiszen te<u>ben</u>ned bízom.</b><br>\nE: Ezért örül a szívem és <u>uj</u>jong a lelkem, * reménységben <u>nyug</u>szik testem is.<br>\nMert nem hagyod lelkemet a holtak <u>or</u>szágában, * és nem engeded, hogy szented <u>rom</u>lást lásson.<br>\nH: <b>Védelmezz <u>en</u>gem, Istenem, * hiszen te<u>ben</u>ned bízom.</b><br>\nE: Az élet útját mutatod ne<u>kem</u>, † színed előtt az öröm <u>tel</u>jessége, * és jobbodon a gyönyörűség <u>mind</u>örökké.<br>\nH: <b>Védelmezz <u>en</u>gem, Istenem, * hiszen te<u>ben</u>ned bízom.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,15 +83,20 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Kérjük, testvéreim, Isten kegyelmét, hogy életünk végső céljáért, az örök üdvösségért minden áldozatra készek legyünk!<br>\n<br>\nLektor: 1. Segítsd, Urunk, Egyházadat, hogy minden jóakaratú embert összegyűjtsön országodba!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Adj, Urunk, bölcsességet a világ vezetőinek, hogy az emberiség jólétéért együttműködjenek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Adj földi és örök jutalmat azoknak, akik másokat az igazságra oktatnak!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Írd be, Urunk, mindnyájunk nevét az élet könyvébe!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, hogy tetteink miatt ne kelljen szégyenkeznünk a számadás napján!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Igazságos Istenünk! Hisszük, hogy egyszer mindenkit számadásra szólítasz. Segíts bennünket, hogy az ítélet napján az áldottak között lehessünk! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Kérünk, Urunk, Istenünk,\nhogy a Fölségednek bemutatott áldozati adomány\nszerezze meg nekünk a szívbéli odaadás kegyelmét,\nés vezessen el az örök életre.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Jó nekem az Istenhez ragaszkodnom:\naz Úristenbe helyezni reményemet.\n(Zsolt 72,28)\n<br><i>Vagy</i><br>\nBizony mondom nektek,\nhogy mindazt, amit imádkozva kértek,\nhiggyétek, hogy megkapjátok,\nés akkor valóban teljesül kérésetek - mondja az Úr.\n(Mk 11,23.24)\n"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Urunk, Istenünk, magunkhoz vettük a szent áldozat ajándékait.\nAlázattal kérünk, hogy amit szent Fiad\naz ő emlékezetére cselekednünk rendelt,\nnövelje szeretetünket.\nKrisztus, a mi Urunk által."
                 }
             ],

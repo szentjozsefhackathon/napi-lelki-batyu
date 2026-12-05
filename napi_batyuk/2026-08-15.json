@@ -98,11 +98,11 @@
             "readingsId": "08-15",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Misekönyv 679. oldal<br>\nNagy jel tűnt fel az égen:\negy Napba öltözött asszony,\nkinek lába alatt a Hold,\nés fején tizenkét csillagból korona. \n(Vö. Jel 12,1)\n<br><br>\n<i>Vagy:</i><br>\nÖrvendezzünk mindnyájan az Úrban\nünnepi napot ülvén\nNagyboldogasszony tiszteletére,\nkinek Mennybevételén örülnek az angyalok,\nés magasztalják az Istennek Fiát.\n"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Mindenható, örök Isten,\nte a Szeplőtelen Szűz Máriát, Fiad édesanyját\ntestével-lelkével az örök dicsőségbe emelted.\nAdd, hogy mindenkor az odafönt valókra törekedjünk,\nés egykor vele együtt részesei lehessünk dicsőségednek.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -116,8 +116,17 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 44,10bc.11.12ab.16",
-                    "teaser": "Válasz: <b>Uram, jobbodon áll a <u>ki</u>rálynő * aran<u>nyal</u> átszőtt ruhában.</b> ",
-                    "text": "Válasz: <b>Uram, jobbodon áll a <u>ki</u>rálynő * aran<u>nyal</u> átszőtt ruhában.</b> \n(Vö. 10b. vers. - 11. tónus)\n<br>\nElőénekes: Jobbodon áll a <u>ki</u>rálynő, * Ofir aranyá<u>val</u> ékesítve.<br>\nHívek: <b>Uram, jobbodon áll a <u>ki</u>rálynő * aran<u>nyal</u> átszőtt ruhában.</b><br>\n\nE: Halljad, leányom, figyelj <u>sza</u>vamra, * felejtsd el népedet <u>és</u> atyád házát.<br>\nH: <b>Uram, jobbodon áll a <u>ki</u>rálynő * aran<u>nyal</u> átszőtt ruhában.</b><br>\n\nE: Szépségedet kívánja a <u>ki</u>rály, * mert ő a te u<u>rad</u>, hódolj előtte. <br>\nH: <b>Uram, jobbodon áll a <u>ki</u>rálynő * aran<u>nyal</u> átszőtt ruhában.</b><br>\n\nE: Ujjongó örömmel <u>vo</u>nulnak, * bevonulnak <u>a</u> király házába.<br>\nH: <b>Uram, jobbodon áll a <u>ki</u>rálynő * aran<u>nyal</u> átszőtt ruhában.</b>"
+                    "response": "Uram, jobbodon áll a <u>ki</u>rálynő * aran<u>nyal</u> átszőtt ruhában.",
+                    "responseRef": "Vö. 10b. vers",
+                    "tone": "11",
+                    "verses": [
+                        "Jobbodon áll a <u>ki</u>rálynő, * Ofir aranyá<u>val</u> ékesítve.",
+                        "Halljad, leányom, figyelj <u>sza</u>vamra, * felejtsd el népedet <u>és</u> atyád házát.",
+                        "Szépségedet kívánja a <u>ki</u>rály, * mert ő a te u<u>rad</u>, hódolj előtte.",
+                        "Ujjongó örömmel <u>vo</u>nulnak, * bevonulnak <u>a</u> király házába."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Uram, jobbodon áll a <u>ki</u>rálynő * aran<u>nyal</u> átszőtt ruhában.</b> (Vö. 10b. vers. - 11. tónus.)<br>\nElőénekes: Jobbodon áll a <u>ki</u>rálynő, * Ofir aranyá<u>val</u> ékesítve.<br>\nHívek: <b>Uram, jobbodon áll a <u>ki</u>rálynő * aran<u>nyal</u> átszőtt ruhában.</b><br>\nE: Halljad, leányom, figyelj <u>sza</u>vamra, * felejtsd el népedet <u>és</u> atyád házát.<br>\nH: <b>Uram, jobbodon áll a <u>ki</u>rálynő * aran<u>nyal</u> átszőtt ruhában.</b><br>\nE: Szépségedet kívánja a <u>ki</u>rály, * mert ő a te u<u>rad</u>, hódolj előtte.<br>\nH: <b>Uram, jobbodon áll a <u>ki</u>rálynő * aran<u>nyal</u> átszőtt ruhában.</b><br>\nE: Ujjongó örömmel <u>vo</u>nulnak, * bevonulnak <u>a</u> király házába.<br>\nH: <b>Uram, jobbodon áll a <u>ki</u>rálynő * aran<u>nyal</u> átszőtt ruhában.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -143,24 +152,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Hívek könyörgése",
+                    "short_title": "egyetemes könyörgések",
                     "title": "13. SZŰZ MÁRIA MENNYBEVÉTELÉNEK ÜNNEPÉRE (NAGYBOLDOGASSZONY) (Augusztus 15.)",
                     "text": "Pap: Köszöntsük, testvéreim, örvendező szívvel a testben és lélekben megdicsőült Szent Szüzet, és kérjük, hogy Jézus közvetlen közelségében támogassa kéréseinket!<br>\n<br>\nLektor: 1. Hogy a világ felismerje a nagy jelet, a mi dicsőséges Asszonyunkat és az ő szent Fiát, Jézus Krisztust!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Hogy az Egyház szüntelenül érezze a megdicsőült Szent Szűz anyai gondoskodását!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Hogy a mennyország Királynőjének közbenjárására minden nép elnyerje a béke ajándékát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Hogy a gyengék és a betegek erőt és reményt merítsenek a Boldogságos Szent Szűz test szerinti megdicsőüléséből!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Hogy elhunyt testvéreink társaságában egykor mi is boldogan köszönthessük a mennybe felvett Szűzanyát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Istenünk! Te páratlanul csodás dolgot műveltél, amikor a Boldogságos Szűz testét és lelkét a mennybe fölvetted. Add, hogy megdicsőült Szent Anyánk pártfogásával – gyarlóságunk ellenére is – eljussunk hozzád a boldog örökkévalóságba! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk, jussanak eléd hódoló adományaink,\nés a mennybe fölvett Boldogasszony közbenjárására\na szeretet tegye lángolóvá és emelje hozzád szívünket.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "Misekönyv 680. oldal<br>\n<i>A dicsôséges Mennybefelvett Szűz Mária</i><br>\nAz Úr legyen veletek.\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható, örök Isten:\n– Krisztus, a mi Urunk által.<br>\n\nMert ezen a napon az Istenszülő Szüzet fölvetted a mennybe,\nígy ő lett Egyházad megdicsőülésének kezdete és példája,\n–  zarándok néped vigasza, és biztos reménye.\n<br>\nA romlástól méltán óvtad meg az ő testét,\nmert csodálatosan világra hozta,\n– megtestesült Fiadat, minden élet szerzőjét.\n<br>\n(És) Ezért mi is az angyalok kórusához társulunk,\n– dicsőítünk Téged,\nés ujjongva mondjuk (zengjük):"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Boldognak hirdet engem minden nemzedék,\nmert nagyot tett velem a Hatalmas. \n(Lk 1,48-49)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Urunk, Istenünk, magunkhoz vettük üdvösségszerző szentségedet.\nAdd, kérünk, hogy a mennybe fölvett Boldogasszony közbenjárására\na feltámadás dicsőségébe jussunk.\nKrisztus, a mi Urunk által."
                 }
             ],

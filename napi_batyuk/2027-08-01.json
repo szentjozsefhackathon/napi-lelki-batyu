@@ -30,11 +30,11 @@
             "readingsId": "BEVK18",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Istenem, jöjj segítségemre,\nUram, siess, segíts meg engem!\nSegítőm és szabadítom te vagy,\nén Istenem, ne késlekedj! (Zsolt 69,2.6)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Urunk, boldogan vallunk téged\nteremtő és gondviselő Istenünknek.\nOltalmazd mindenkor híveidet:\nújítsd meg kegyelmi adományaidat bennünk,\nés megújult életünket őrizd meg jóságosán.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 77,3.4bc.23-24.25.54",
-                    "teaser": "Válasz: <b>Mennyei <u>ke</u>nyeret * adott né<u>kik</u> az Úr.</b> (2. tónus.)",
-                    "text": "Válasz: <b>Mennyei <u>ke</u>nyeret * adott né<u>kik</u> az Úr.</b> (2. tónus.)\n<br>\nElőénekes: Hallottuk Isten nagyszerű <u>tet</u>teit, * amint atyáink elmond<u>ták</u> nékünk.<br>\nHirdetjük a jövő nemzedéknek az Úr dicsőségét és <u>e</u>rejét, * a csodákat, amelye<u>ket</u> véghezvitt.<br>\nHívek: <b>Mennyei <u>ke</u>nyeret * adott né<u>kik</u> az Úr.</b><br>\n\nE: Parancsot adott a felhőknek <u>o</u>dafönn, * és az ég kapuit meg<u>nyi</u>totta.<br>\nEledelül mannát <u>hul</u>latott, * mennyei kenyeret a<u>dott</u> nékik.<br>\nH: <b>Mennyei <u>ke</u>nyeret * adott né<u>kik</u> az Úr.</b><br>\n\nE: Angyalok kenyerét ette az <u>em</u>ber, * eledelt küldött né<u>kik</u> bőséggel.<br>\nBevezette őket szent <u>he</u>gyére, * a hegyre, melyet jobbja szer<u>zett</u> nékik.<br>\nH: <b>Mennyei <u>ke</u>nyeret * adott né<u>kik</u> az Úr.</b>"
+                    "response": "Mennyei <u>ke</u>nyeret * adott né<u>kik</u> az Úr.",
+                    "responseRef": null,
+                    "tone": "2",
+                    "verses": [
+                        "Hallottuk Isten nagyszerű <u>tet</u>teit, * amint atyáink elmond<u>ták</u> nékünk.<br>\nHirdetjük a jövő nemzedéknek az Úr dicsőségét és <u>e</u>rejét, * a csodákat, amelye<u>ket</u> véghezvitt.",
+                        "Parancsot adott a felhőknek <u>o</u>dafönn, * és az ég kapuit meg<u>nyi</u>totta.<br>\nEledelül mannát <u>hul</u>latott, * mennyei kenyeret a<u>dott</u> nékik.",
+                        "Angyalok kenyerét ette az <u>em</u>ber, * eledelt küldött né<u>kik</u> bőséggel.<br>\nBevezette őket szent <u>he</u>gyére, * a hegyre, melyet jobbja szer<u>zett</u> nékik."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Mennyei <u>ke</u>nyeret * adott né<u>kik</u> az Úr.</b> (2. tónus.)<br>\nElőénekes: Hallottuk Isten nagyszerű <u>tet</u>teit, * amint atyáink elmond<u>ták</u> nékünk.<br>\nHirdetjük a jövő nemzedéknek az Úr dicsőségét és <u>e</u>rejét, * a csodákat, amelye<u>ket</u> véghezvitt.<br>\nHívek: <b>Mennyei <u>ke</u>nyeret * adott né<u>kik</u> az Úr.</b><br>\nE: Parancsot adott a felhőknek <u>o</u>dafönn, * és az ég kapuit meg<u>nyi</u>totta.<br>\nEledelül mannát <u>hul</u>latott, * mennyei kenyeret a<u>dott</u> nékik.<br>\nH: <b>Mennyei <u>ke</u>nyeret * adott né<u>kik</u> az Úr.</b><br>\nE: Angyalok kenyerét ette az <u>em</u>ber, * eledelt küldött né<u>kik</u> bőséggel.<br>\nBevezette őket szent <u>he</u>gyére, * a hegyre, melyet jobbja szer<u>zett</u> nékik.<br>\nH: <b>Mennyei <u>ke</u>nyeret * adott né<u>kik</u> az Úr.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,15 +83,20 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Könyörögjünk, testvéreim, az irgalmas Istenhez, aki Krisztus által táplálja éhező lelkünket!<br>\n<br>\nLektor: 1. Add, Urunk, hogy mindig éhezzük és szomjazzuk a te igazságodat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Az Oltáriszentség gyakori vétele táplálja és erősítse a keresztény népet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. A földi jólétért való küzdelem ne oltsa ki a népekben az örök üdvösség vágyát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. A szenvedők vigasztalást, a bajbajutottak segítséget nyerjenek a szentáldozásból!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. A szent Útravaló által megerősítve távozzunk a földi életből!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Istenünk, nélküled senki sem lehet igazán boldog, és senki sem üdvözülhet. Tekints irgalmas szemmel hozzád könyörgő népedre, és engedd úgy boldogulni a földön, hogy elnyerje az örök életet! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Irgalmas Urunk, Istenünk,\nszenteld meg ezeket az adományokat,\nés elfogadva lelki áldozatunkat,\nneked szentelt örök áldozattá tegyél minket.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Kenyeret adtál a mennyből, Urunk (Istenünk), amely minden gyönyörűséggel\nés édes ízzel teljes. (Bölcs 16,20)\n<br><i>vagy </i><br>\nÉn vagyok az élet kenyere – mondja az Úr.\nAki hozzám jön, többé nem éhezik,\nés aki bennem hisz, nem szomjazik soha. (Jn 6,35)\n"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Urunk, Istenünk, mennyei eledellel tápláltad lelkünket.\nOltalmazz minket állandó pártfogásoddal,\nhogy örök megváltásodra is méltók legyünk.\nKrisztus, a mi Urunk által."
                 }
             ],

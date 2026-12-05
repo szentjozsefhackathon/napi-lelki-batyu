@@ -30,11 +30,11 @@
             "readingsId": "CEVK34",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Misekönyv 408. oldal<br>\nMéltó a Bárány, akit megöltek,\nhogy övé legyen a hatalom, az isteni méltóság,\na bölcsesség, az erő és a tisztelet.\nÖvé a dicsőség és a hatalom örökkön örökké! (Jel 5,12;1,6)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Mindenható Istenünk, te öröktől fogva úgy határoztál,\nhogy szeretett Fiadban, a mindenség Királyában\nmegújítasz mindent.\nAdd, hogy az egész teremtett világ\nmegszabaduljon a bűn szolgaságától,\nFölségednek hódoljon,\nés szüntelenül dicsőítsen téged.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,15 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 121,1-2.4-5 ",
-                    "teaser": "Válasz: <b>Isten házába indulunk, * örömtől dobban a szívünk.</b> Vö. 1. vers. (7. b tónus)",
-                    "text": "Válasz: <b>Isten házába indulunk, * örömtől dobban a szívünk.</b> Vö. 1. vers. (7. b tónus)\n<br>\nElőénekes: Örvendtem, mikor azt mondták nékem, * az Úr házába megyünk.<br>\nÍme, itt állnak lábaink * kapuid előtt, Jeruzsálem!<br>\nHívek: Isten házába indulunk, * örömtől dobban a szívünk.<br>\n\nE: Oda járnak föl a törzsek, * az Úr népének törzsei.<br>\nAz Úr Izraelnek törvénybe adta, * hogy ott nevére áldást mondjanak.<br>\nMert ott állnak az ítélőszékek, * Dávid házának székei.<br>\nH: Isten házába indulunk, * örömtől dobban a szívünk."
+                    "response": "Isten házába indulunk, * örömtől dobban a szívünk.",
+                    "responseRef": "Vö. 1. vers",
+                    "tone": "7 b",
+                    "verses": [
+                        "Örvendtem, mikor azt mondták nékem, * az Úr házába megyünk.<br>\nÍme, itt állnak lábaink * kapuid előtt, Jeruzsálem!",
+                        "Oda járnak föl a törzsek, * az Úr népének törzsei.<br>\nAz Úr Izraelnek törvénybe adta, * hogy ott nevére áldást mondjanak.<br>\nMert ott állnak az ítélőszékek, * Dávid házának székei."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Isten házába indulunk, * örömtől dobban a szívünk.</b> (Vö. 1. vers. - 7 b. tónus.)<br>\nElőénekes: Örvendtem, mikor azt mondták nékem, * az Úr házába megyünk.<br>\nÍme, itt állnak lábaink * kapuid előtt, Jeruzsálem!<br>\nHívek: <b>Isten házába indulunk, * örömtől dobban a szívünk.</b><br>\nE: Oda járnak föl a törzsek, * az Úr népének törzsei.<br>\nAz Úr Izraelnek törvénybe adta, * hogy ott nevére áldást mondjanak.<br>\nMert ott állnak az ítélőszékek, * Dávid házának székei.<br>\nH: <b>Isten házába indulunk, * örömtől dobban a szívünk.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,19 +82,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Testvéreim! A mi Urunk a királyok Királya és az uralkodók Ura. Hódolatunkkal együtt terjesszük eléje kéréseinket!<br>\n<br>\nLektor: 1. Te vagy, Urunk, az örök és egyetemes Király: terjeszd ki szelíd uralmadat minden emberre!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Te vagy, Urunk, a szentség és a kegyelem Királya: szenteld meg Egyházadat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Te vagy, Urunk, az igazságosság és a béke Királya: adj békét a népeknek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Te vagy, Urunk, a szeretet és az élet Királya: erősítsd meg a keresztény családokat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Te vagy, Urunk, a jóság Királya: gondviseléseddel gyámolíts minden embert!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Jézus Krisztus! Hittel valljuk, hogy te vagy a mindenség Királya. Irgalmas jóságoddal hallgasd meg esdeklő népedet, és áldd meg örökségedet! Aki élsz és uralkodol mindörökkön-örökké.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk,\nfelajánljuk neked ezt az engesztelő áldozatot,\nés könyörögve kérünk,\nhogy az egység és a béke ajándékát \nadja meg minden népnek szent Fiad.\nAki él és uralkodik mindörökkön örökké."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "<i>Krisztus Királyról</i>, Misekönyv 409. oldal<br>\nAz Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n<br>\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\n–  mi Urunk, szentséges ATyánk,\nmindenható, örök Isten:\n<br>\nTe egyszülött Fiadat, a mi Urunkat, Jézus Krisztust\naz öröm olajával örök főpappá \nés a mindenség királyává kented,\n–  hogy a kereszt oltárán tökéletes engesztelő \náldozatul felajánlja Önmagát,\nés véghezvigye az emberek megváltásának szent művét.\n<br>\n(És) Miután hatalma alá vetett minden teremtményt,\n–  az örök és egyetemes Országot\nmérhetetlen fölségednek átadja:\naz ő országa igazság és élet,\nkegyelem és szentség,\nigazságosság, szeretet és béke.\n<br>\n(És) Ezért mi is, miként az angyalok és főangyalok,\na trónod körül álló hatalmas égi szellemek,\nés minden seregek a mennyben,\na te dicsőséged himnuszát zengjük,\n–  és velük EGyütt\nvég nélkül mondjuk (énekeljük:)<br>\nSzent vagy, szent vagy, szent vagy, ..."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Az Úr királyként trónol mindörökké;\naz Úr békével áldja meg népét. \n(Zsolt 28,10-11)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "A halhatatlanság eledelét magunkhoz véve,\nkérünk, Urunk Istenünk,\nhogy mi, akik dicsőségünknek tartjuk azt,\nhogy Krisztust, a mindenség Királyát szolgáljuk,\na mennyek országában örökre vele éljünk.\nAki él és uralkodik mindörökkön örökké."
                 }
             ],

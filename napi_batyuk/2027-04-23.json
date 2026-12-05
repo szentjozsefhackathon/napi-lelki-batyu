@@ -50,8 +50,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 2,6-7.8-9.10-11",
-                    "teaser": "Válasz: <b>Fiam vagy nékem, * ma adtam neked életet.</b> (Vö. 7. vers. - 2. tónus)",
-                    "text": "Válasz: <b>Fiam vagy nékem, * ma adtam neked életet.</b> (Vö. 7. vers. - 2. tónus)<br>\nVagy: <b>Alleluja.</b> 2. szám.<br>\nElőénekes: „Királyommá őt én magam tettem, * szent hegyemen, Sion hegyén.”<br>\nAz Úr szólt hozzám: † „Fiam vagy nékem, * ma adtam neked életet.”<br>\nHívek: Fiam vagy nékem, * ma adtam neked életet. <br>\nVagy: Alleluja.<br>\nE: „Kérd tőlem, és örökségül adom neked a népeket, * az egész földkerekség lesz a birtokod.<br>\nVasvesszővel kormányzod őket, * és mint cserépedényt törheted össze őket.”<br>\nH: Fiam vagy nékem, * ma adtam neked életet. <br>\nVagy: Alleluja.<br>\nE: Királyok, tehát bölcsek legyetek, * föld bírái, értsétek intésemet.<br> \nSzolgáljatok az Úrnak félelemmel, * hódoljatok előtte rettegéssel!<br>\nH: Fiam vagy nékem, * ma adtam neked életet. <br>\nVagy: Alleluja."
+                    "response": "Fiam vagy nékem, * ma adtam neked életet.",
+                    "responseRef": "Vö. 7. vers",
+                    "tone": "2",
+                    "verses": [
+                        "„Királyommá őt én magam tettem, * szent hegyemen, Sion hegyén.”<br>\nAz Úr szólt hozzám: † „Fiam vagy nékem, * ma adtam neked életet.”",
+                        "„Kérd tőlem, és örökségül adom neked a népeket, * az egész földkerekség lesz a birtokod.<br>\nVasvesszővel kormányzod őket, * és mint cserépedényt törheted össze őket.”",
+                        "Királyok, tehát bölcsek legyetek, * föld bírái, értsétek intésemet.<br>\nSzolgáljatok az Úrnak félelemmel, * hódoljatok előtte rettegéssel!"
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Fiam vagy nékem, * ma adtam neked életet.</b> (Vö. 7. vers. - 2. tónus.)<br>\nVagy: <b>Alleluja.</b> 2. szám.<br>\nElőénekes: „Királyommá őt én magam tettem, * szent hegyemen, Sion hegyén.”<br>\nAz Úr szólt hozzám: † „Fiam vagy nékem, * ma adtam neked életet.”<br>\nHívek: <b>Fiam vagy nékem, * ma adtam neked életet.</b><br>\nVagy: Alleluja.<br>\nE: „Kérd tőlem, és örökségül adom neked a népeket, * az egész földkerekség lesz a birtokod.<br>\nVasvesszővel kormányzod őket, * és mint cserépedényt törheted össze őket.”<br>\nH: <b>Fiam vagy nékem, * ma adtam neked életet.</b><br>\nVagy: Alleluja.<br>\nE: Királyok, tehát bölcsek legyetek, * föld bírái, értsétek intésemet.<br>\nSzolgáljatok az Úrnak félelemmel, * hódoljatok előtte rettegéssel!<br>\nH: <b>Fiam vagy nékem, * ma adtam neked életet.</b><br>\nVagy: Alleluja."
                 },
                 {
                     "short_title": "alleluja",
@@ -81,8 +89,17 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 33,2-3.4-5.6-7.8-9",
-                    "teaser": "Válasz: <b>Az Úr kiragadott engem * minden rettegésből!</b> 9a. vers.",
-                    "text": "Válasz: <b>Az Úr kiragadott engem * minden rettegésből!</b> 9a. vers.<br>\nElőénekes: Minden időben áldom az Urat, * dicséretét szüntelenül zengi ajkam.<br>\nLelkem az Úrban dicsekszik, * hallják meg ezt a szelídek és örvendezzenek.<br>\nHívek: Az Úr kiragadott engem * minden rettegésből!<br>\nE: Magasztaljátok az Urat énvelem, * dicsőítsük az ő nevét mindnyájan.<br>\nKerestem az Urat, és ő meghallgatott engem, * és kiragadott minden rettegésből.<br>\nH: Az Úr kiragadott engem * minden rettegésből!<br>\nE: Megvilágosultok, ha az Úrra néztek, * és arcotokat nem éri szégyen.<br>\nAz Úr meghallgatta a szegényt, aki hozzá kiáltott, * és minden szorongatásából kiszabadította.<br>\nH: Az Úr kiragadott engem * minden rettegésből!<br>\nE: Az Úr angyala minden istenfélőt körülsáncol, * és megszabadítja őt.<br>\nÍzleljétek és lássátok, milyen édes az Úr, * boldog az az ember, aki őbenne bízik.<br>\nH: Az Úr kiragadott engem * minden rettegésből!"
+                    "response": "Az Úr kiragadott engem * minden rettegésből!",
+                    "responseRef": "9a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Minden időben áldom az Urat, * dicséretét szüntelenül zengi ajkam.<br>\nLelkem az Úrban dicsekszik, * hallják meg ezt a szelídek és örvendezzenek.",
+                        "Magasztaljátok az Urat énvelem, * dicsőítsük az ő nevét mindnyájan.<br>\nKerestem az Urat, és ő meghallgatott engem, * és kiragadott minden rettegésből.",
+                        "Megvilágosultok, ha az Úrra néztek, * és arcotokat nem éri szégyen.<br>\nAz Úr meghallgatta a szegényt, aki hozzá kiáltott, * és minden szorongatásából kiszabadította.",
+                        "Az Úr angyala minden istenfélőt körülsáncol, * és megszabadítja őt.<br>\nÍzleljétek és lássátok, milyen édes az Úr, * boldog az az ember, aki őbenne bízik."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Az Úr kiragadott engem * minden rettegésből!</b> (9a. vers.)<br>\nElőénekes: Minden időben áldom az Urat, * dicséretét szüntelenül zengi ajkam.<br>\nLelkem az Úrban dicsekszik, * hallják meg ezt a szelídek és örvendezzenek.<br>\nHívek: <b>Az Úr kiragadott engem * minden rettegésből!</b><br>\nE: Magasztaljátok az Urat énvelem, * dicsőítsük az ő nevét mindnyájan.<br>\nKerestem az Urat, és ő meghallgatott engem, * és kiragadott minden rettegésből.<br>\nH: <b>Az Úr kiragadott engem * minden rettegésből!</b><br>\nE: Megvilágosultok, ha az Úrra néztek, * és arcotokat nem éri szégyen.<br>\nAz Úr meghallgatta a szegényt, aki hozzá kiáltott, * és minden szorongatásából kiszabadította.<br>\nH: <b>Az Úr kiragadott engem * minden rettegésből!</b><br>\nE: Az Úr angyala minden istenfélőt körülsáncol, * és megszabadítja őt.<br>\nÍzleljétek és lássátok, milyen édes az Úr, * boldog az az ember, aki őbenne bízik.<br>\nH: <b>Az Úr kiragadott engem * minden rettegésből!</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -109,12 +126,12 @@
                 },
                 [
                     {
-                        "short_title": "Hívek könyörgése",
+                        "short_title": "egyetemes könyörgések",
                         "title": "31. A VÉRTANÚKRÓL",
                         "text": "Pap: Imádkozzunk, testvéreim, a mi Urunkhoz, Jézus Krisztushoz, aki a vértanúk hősiessége által mutatja meg a világnak az igaz hit értékét és az áldozatvállalás magasztosságát!<br>\n<br>\nLektor: 1. Vértanúidért, akik mindhalálig hűségesek maradtak hozzád, őrizd meg népedet az igaz hitben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Vértanúidért, akik szabad lélekkel tettek tanúságot rólad, add meg az egész világnak a lelkiismereti szabadság ajándékát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Vértanúidért, akik téged követve keresztjüket vállalták, add, hogy az élet minden baját mi is erős lélekkel viseljük!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Vértanúidért, akik tisztára mosták lelkük köntösét szent véredben, add, hogy legyőzzük a test és a világ csábításait! 5. Vértanúidért, akik együtt uralkodnak veled, fogadd be (N. testvérünket és összes) halottainkat örök országodba!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Győzelmes királyunk, Jézus Krisztus! Látod, hogy nélküled mennyire gyengék vagyunk. Állj híveid mellett a megpróbáltatás idején, és add meg nekik erősítő kegyelmedet! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen."
                     },
                     {
-                        "short_title": "Hívek könyörgése",
+                        "short_title": "egyetemes könyörgések",
                         "title": "34. A HITHIRDETŐKRŐL",
                         "text": "Pap: Kérjük, testvéreim, a mindenható Atyaistent, hogy hallgassa meg könyörgésünket a hit terjedéséért!<br>\n<br>\nLektor: 1. Tedd láthatóvá Egyházadat minden ember előtt, mint a hegyen épült várost!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Szüntesd meg a népek között a káros megkülönböztetést és széthúzást az evangélium örömhíre által!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Úgy tölts el minket a hit örömével, hogy megoszthassuk azt embertársainkkal is!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Küldj munkásokat aratásodba: támassz hivatásokat az evangélium hirdetésére!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. (Szent N. érdemeiért és közbenjárására) adj erőt a hithirdetőknek, hogy lelkesedésük és jó példájuk állandó maradjon! 6. Add, hogy imádsággal és jótékonysággal valamennyien szívünkön viseljük a missziók ügyét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mindenható, örök Isten! Engedd, hogy minden ember megtapasztalja irgalmadat, és eljusson igazságod fényére! A tőled tanult szeretetben teremtsük meg a békét, és jussunk el mindnyájan az örök életre! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
                     }

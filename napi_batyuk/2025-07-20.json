@@ -30,11 +30,11 @@
             "readingsId": "CEVK16",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "íme, az Isten segít engem,\nés az Úr az én lelkem oltalmazója.\nKészséges szívvel áldozom majd neked,\nés hálát adok, Uram, jóságos nevednek. (Vö. Zsolt 53,6.8)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Urunk, Istenünk, könyörülj népeden,\nés add nekünk bőségesen kegyelmed ajándékait,\nhogy mindenkor élő hittel, reménységgel, szeretettel\nés állandó éberséggel teljesítsük parancsaidat.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 14,2-3a.3cd-4ab.5 ",
-                    "teaser": "Válasz: <b>Uram, ki lakhat * a te hajlékodban?</b> (5. tónus)",
-                    "text": "Válasz: <b>Uram, ki lakhat * a te hajlékodban?</b> (5. tónus)\n<br>\nElőénekes: Aki bűn nélkül éli életét, * és helyesen cselekszik.<br>\nAki igazat gondol szívében, * kinek rágalmat nem beszél szája.<br>\nHívek: Uram, ki lakhat * a te hajlékodban?<br>\n\nE: Aki felebarátjának nem tesz rosszat, * aki nem gyalázza embertársát.<br>\nAki a gonoszt semmibe veszi, * de tiszteli az istenfélőt.<br>\nH: Uram, ki lakhat * a te hajlékodban?<br>\n\nE: Aki pénzét uzsorára nem adja, * és vesztegetést nem fogad el az ártatlan ellen.<br>\nAki így éli életét, * soha meg nem rendül.<br>\nH: Uram, ki lakhat * a te hajlékodban?"
+                    "response": "Uram, ki lakhat * a te hajlékodban?",
+                    "responseRef": null,
+                    "tone": "5",
+                    "verses": [
+                        "Aki bűn nélkül éli életét, * és helyesen cselekszik.<br>\nAki igazat gondol szívében, * kinek rágalmat nem beszél szája.",
+                        "Aki felebarátjának nem tesz rosszat, * aki nem gyalázza embertársát.<br>\nAki a gonoszt semmibe veszi, * de tiszteli az istenfélőt.",
+                        "Aki pénzét uzsorára nem adja, * és vesztegetést nem fogad el az ártatlan ellen.<br>\nAki így éli életét, * soha meg nem rendül."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Uram, ki lakhat * a te hajlékodban?</b> (5. tónus.)<br>\nElőénekes: Aki bűn nélkül éli életét, * és helyesen cselekszik.<br>\nAki igazat gondol szívében, * kinek rágalmat nem beszél szája.<br>\nHívek: <b>Uram, ki lakhat * a te hajlékodban?</b><br>\nE: Aki felebarátjának nem tesz rosszat, * aki nem gyalázza embertársát.<br>\nAki a gonoszt semmibe veszi, * de tiszteli az istenfélőt.<br>\nH: <b>Uram, ki lakhat * a te hajlékodban?</b><br>\nE: Aki pénzét uzsorára nem adja, * és vesztegetést nem fogad el az ártatlan ellen.<br>\nAki így éli életét, * soha meg nem rendül.<br>\nH: <b>Uram, ki lakhat * a te hajlékodban?</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,15 +83,20 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Kérjük, testvéreim, a világosság Atyját, hogy nyissa meg szemünket az egy szükségesnek, lelkünk örök üdvösségének meglátására és megbecsülésére!<br>\n<br>\nLektor: 1. Add, Urunk, kegyelmedet, hogy sikereink el ne vakítsanak minket, és fel tudjuk ismerni az örökké tartó javak értékét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add kegyelmedet, hogy Egyházad megszerettesse a világgal a lelki szegénységet: az anyagiakhoz nem tapadó lelkületet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add kegyelmedet, hogy úgy keressük a földi jólétet, hogy el ne veszítsük az örök boldogságot!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add kegyelmedet, hogy a keresztények többre becsüljék lelkük tisztaságát minden másnál, amit a világ kínál!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add kegyelmedet, hogy egyházközségünk hívei átérezzék Jézus szavának igazságát: jobb adni, mint kapni!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Istenünk, te a keresztségben arra hívtál meg minket, hogy a megszentelő kegyelem által szüntelenül az istengyermekség állapotában maradjunk, és szent Fiad példájára Lélek szerint éljünk. Erősíts meg minket a jóban, hogy szent hivatásunkat semmiért el ne cseréljük, és így elérjük örök célunkat! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Istenünk, te a sokféle ószövetségi áldozat helyébe\negyetlen tökéletes áldozatul Fiad keresztáldozatát rendelted.\nKérünk, fogadd el híveid áldozati adományát,\namint egykor elfogadtad Ábel áldozatát,\nhogy amit most Fölséged dicsőítésére felajánlunk,\naz egész világ üdvösségére váljék.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Emlékezetet szerzett csodatetteinek\naz irgalmas és könyörületes Úr:\neledelt adott az őt félőknek. (Zsolt 110,4-5)\n<br><i>vagy </i><br>\nÍme, az ajtóban állok és kopogok – mondja az Úr:\nha valaki meghallja hangom,\nés ajtót nyit nekem,\nbemegyek hozzá, vele eszem, ő meg énvelem. (Jel 3,20)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Kérünk, Urunk, Istenünk, légy irgalmas a te népedhez,\nés minket, akiket a mennyei misztériumokba beavattál,\nvezess át a régiből az új életbe.\nKrisztus, a mi Urunk által."
                 }
             ],

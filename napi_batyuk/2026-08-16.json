@@ -30,11 +30,11 @@
             "readingsId": "AEVK20",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Oltalmazó Istenünk, tekints le ránk\nés nézz Fölkented arcára!\nMert jobb a te házadban egy nap,\nmint máshol ezer. (Zsolt 83,10-11)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk, te mennyei kincseket készítettél azoknak,\nakik szeretnek téged.\nAdj szívünkbe irántad buzgó szeretetet,\nhogy mindenben és mindennél jobban szeressünk,\nés elnyerjük ígéreteidet,\namelyek minden vágyunkat felülmúlják.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké."
                 },
                 {
@@ -48,8 +48,15 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 66,2-3.5.6 és 8",
-                    "teaser": "Válasz: <b>Magasztaljanak téged a népek, <u>Is</u>tenünk, * magasztaljanak az <u>ös</u>szes nemzetek.</b> (5. tónus.)",
-                    "text": "Válasz: <b>Magasztaljanak téged a népek, <u>Is</u>tenünk, * magasztaljanak az <u>ös</u>szes nemzetek.</b> (5. tónus.) <br>\nElőénekes: Könyörüljön rajtunk az Isten, és áldjon meg <u>min</u>ket, * ragyogtassa fel <u>ar</u>cát fölöttünk,<br>\nhogy megismerjék a földön <u>u</u>tadat, * és üdvösségedet az <u>ös</u>szes nemzetek.<br>\nHívek: <b>Magasztaljanak téged aépek, <u>Is</u>tenünk, * magasztaljanak az <u>ös</u>szes nemzetek.<br>\n\nE: Örvendjenek és ujjongjanak a nem<u>ze</u>tek, † mert igazságosan ítéled a <u>né</u>peket,* és te vezérled <u>ő</u>ket a földön.<br>\nH: <b>Magasztaljanak téged a népek, <u>Is</u>tenünk, * magasztaljanak az <u>ös</u>szes nemzetek.</b>\nE: Magasztaljanak téged a népek, <u>Is</u>tenünk, * dicsőítsenek az <u>ös</u>szes nemzetek.<br>\nÁldjon meg minket az <u>Is</u>ten, * félve tisztelje őt a föld <u>min</u>den határa.<br>\nH: <b>Magasztaljanak téged a népek, <u>Is</u>tenünk, * magasztaljanak az <u>ös</u>szes nemzetek.</b>"
+                    "response": "Magasztaljanak téged a népek, <u>Is</u>tenünk, * magasztaljanak az <u>ös</u>szes nemzetek.",
+                    "responseRef": null,
+                    "tone": "5",
+                    "verses": [
+                        "Könyörüljön rajtunk az Isten, és áldjon meg <u>min</u>ket, * ragyogtassa fel <u>ar</u>cát fölöttünk,<br>\nhogy megismerjék a földön <u>u</u>tadat, * és üdvösségedet az <u>ös</u>szes nemzetek.",
+                        "Örvendjenek és ujjongjanak a nem<u>ze</u>tek, † mert igazságosan ítéled a <u>né</u>peket,* és te vezérled <u>ő</u>ket a földön."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Magasztaljanak téged a népek, <u>Is</u>tenünk, * magasztaljanak az <u>ös</u>szes nemzetek.</b> (5. tónus.)<br>\nElőénekes: Könyörüljön rajtunk az Isten, és áldjon meg <u>min</u>ket, * ragyogtassa fel <u>ar</u>cát fölöttünk,<br>\nhogy megismerjék a földön <u>u</u>tadat, * és üdvösségedet az <u>ös</u>szes nemzetek.<br>\nHívek: <b>Magasztaljanak téged a népek, <u>Is</u>tenünk, * magasztaljanak az <u>ös</u>szes nemzetek.</b><br>\nE: Örvendjenek és ujjongjanak a nem<u>ze</u>tek, † mert igazságosan ítéled a <u>né</u>peket,* és te vezérled <u>ő</u>ket a földön.<br>\nH: <b>Magasztaljanak téged a népek, <u>Is</u>tenünk, * magasztaljanak az <u>ös</u>szes nemzetek.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,15 +82,20 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Imádkozzunk, testvéreim, bizalommal mennyei Atyánkhoz, aki minden embert üdvözíteni akar!<br>\n<br>\nLektor: 1. Add, Urunk, hogy Egyházad minden népnek szabadon hirdethesse az evangélium örömhírét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Segíts, Urunk, hogy az evangélium fénye hazánkban is megvilágítson minden embert!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Segíts, hogy mindnyájan erős hittel ragaszkodjunk szent tanításodhoz!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, hogy akkor is állhatatosak legyünk az imádságban, ha nem teljesíted azonnal kéréseinket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, hogy a hitből fakadó imádság betegeinknek testi-lelki enyhülést nyújtson!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mennyei Atyánk! Tőled kaptuk a hit ajándékát. Érleld meg mindnyájunkban a hit gyümölcseit! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk, fogadd el áldozati adományainkat,\namelyekben dicsőséges csere valósul meg számunkra:\n felajánljuk a tőled kapott földi ajándékokat,\nés megnyerünk téged magadat.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Az Úrnál van az irgalom,\nés bőséges a megváltás nála. (Zsolt 129,7)\n<br><i>Vagy</i><br>\nÍgy szól az Úr:\nÉn vagyok az élő kenyér,\namely a mennyből szállt alá – mondja az Úr:\nha valaki e kenyérből eszik, örökké él. (Jn 6,51-52)\n"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Irgalmas Urunk, Istenünk,\ne szentségi eledel által Krisztust vettük magunkhoz.\nAlázattal kérünk,\nhogy mi, akiket Fiad képére alakítottál a földön,\ndicsőségében is részesüljünk a mennyben.\nAki él és uralkodik mindörökkön örökké."
                 }
             ],

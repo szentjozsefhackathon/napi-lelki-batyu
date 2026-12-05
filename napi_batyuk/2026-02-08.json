@@ -30,11 +30,11 @@
             "readingsId": "AEVK05",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Misekönyv 371. oldal<br>\nJöjjetek, boruljunk le,\nhódoljunk Urunk, alkotónk előtt,\nhulljunk térdre, mert ő az Úr, a mi Istenünk. \n(Zsolt 94,6-7)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Urunk, Istenünk,\nőrizd szüntelen jóságoddal házad népét\nés erősítsd oltalmaddal mindenkor,\nmert csak a te kegyelmedre hagyatkozhat.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 111,4-5.6-7.8a és 9",
-                    "teaser": "Válasz: <b>Az igaz em<u>ber</u> világít, * mint fény <u>a</u> sötétségben.</b> ",
-                    "text": "Válasz: <b>Az igaz em<u>ber</u> világít, * mint fény <u>a</u> sötétségben.</b> \n(6. tónus.)<br>\n\nElőénekes: Az igaz világít, mint fény a sö<u>tét</u>ségben, * igazságos, jósá<u>gos</u> és irgalmas.<br>\nBoldog ember, aki ir<u>gal</u>mas, † és szívesen <u>ad</u> kölcsön, * aki a törvény szerint inté<u>zi</u> minden dolgát.<br>\nHívek: <b>Az igaz em<u>ber</u> világít, * mint fény <u>a</u> sötétségben.</b><br>\n\nE: Nem tántorodik <u>meg</u> soha, * az igaz emléke <u>ö</u>rökké megmarad.<br>\nRossz hírtől nem <u>kell</u> félnie, * szíve nyugodt, mert <u>az</u> Úrban bízik.<br>\nH: <b>Az igaz em<u>ber</u> világít, * mint fény <u>a</u> sötétségben.</b><br>\n\nE: Szíve erős, nem is<u>mer</u> félelmet, * bőséges ado<u>mányt</u> oszt a szegénynek. <br>\nIgazsága megma<u>rad</u> örökre, * feje dicsősége<u>sen</u> felemelkedik.<br>\nH: <b>Az igaz em<u>ber</u> világít, * mint fény <u>a</u> sötétségben.</b>"
+                    "response": "Az igaz em<u>ber</u> világít, * mint fény <u>a</u> sötétségben.",
+                    "responseRef": null,
+                    "tone": "6",
+                    "verses": [
+                        "Az igaz világít, mint fény a sö<u>tét</u>ségben, * igazságos, jósá<u>gos</u> és irgalmas.<br>\nBoldog ember, aki ir<u>gal</u>mas, † és szívesen <u>ad</u> kölcsön, * aki a törvény szerint inté<u>zi</u> minden dolgát.",
+                        "Nem tántorodik <u>meg</u> soha, * az igaz emléke <u>ö</u>rökké megmarad.<br>\nRossz hírtől nem <u>kell</u> félnie, * szíve nyugodt, mert <u>az</u> Úrban bízik.",
+                        "Szíve erős, nem is<u>mer</u> félelmet, * bőséges ado<u>mányt</u> oszt a szegénynek.<br>\nIgazsága megma<u>rad</u> örökre, * feje dicsősége<u>sen</u> felemelkedik."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Az igaz em<u>ber</u> világít, * mint fény <u>a</u> sötétségben.</b> (6. tónus.)<br>\nElőénekes: Az igaz világít, mint fény a sö<u>tét</u>ségben, * igazságos, jósá<u>gos</u> és irgalmas.<br>\nBoldog ember, aki ir<u>gal</u>mas, † és szívesen <u>ad</u> kölcsön, * aki a törvény szerint inté<u>zi</u> minden dolgát.<br>\nHívek: <b>Az igaz em<u>ber</u> világít, * mint fény <u>a</u> sötétségben.</b><br>\nE: Nem tántorodik <u>meg</u> soha, * az igaz emléke <u>ö</u>rökké megmarad.<br>\nRossz hírtől nem <u>kell</u> félnie, * szíve nyugodt, mert <u>az</u> Úrban bízik.<br>\nH: <b>Az igaz em<u>ber</u> világít, * mint fény <u>a</u> sötétségben.</b><br>\nE: Szíve erős, nem is<u>mer</u> félelmet, * bőséges ado<u>mányt</u> oszt a szegénynek.<br>\nIgazsága megma<u>rad</u> örökre, * feje dicsősége<u>sen</u> felemelkedik.<br>\nH: <b>Az igaz em<u>ber</u> világít, * mint fény <u>a</u> sötétségben.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,19 +83,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Testvéreim! Kérjük Istentől az irgalmas lelkület ajándékát, amely kedvessé tesz minket mennyei Atyánk előtt!<br>\n<br>\nLektor: 1. Engedd, Urunk, hogy mindig szívesen gyakoroljuk az irgalmasság testi és lelki cselekedeteit!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, hogy Egyházad a föld sója és a világ világossága legyen!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, hogy az országok vezetői mindenütt felelősségtudattal gondoskodjanak a rájuk bízottakról!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, hogy a mindenkivel jót tevő Krisztust követve segítsünk a rászorulókon!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, hogy a keresztáldozat kegyelmeiből erőt merítsünk életünkben és halálunkban!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mennyei Atyánk! Te azt akartad, hogy a föld sója és a világ világossága legyünk. Add kegyelmedet, hogy az irgalmas emberszeretet gyakorlásával betölthessük keresztény küldetésünket. Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk, te a kenyeret és a bort\nelsősorban mulandó földi életünk táplálékául rendelted.\nAdd, hogy örök életünk szentségi táplálékává is legyenek.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "Évközi I-VIII. prefáció, Misekönyv 447-454. oldal"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Adjunk hálát az Úrnak irgalmasságáért,\naz emberek fiaival tett csodáiért,\nmert bő vizet adott a szomjazónak,\nés az éhezőt eltöltötte minden jóval.\n(Vö. Zsolt 106,8-9)\n<br>\n<i>Vagy</i><br>\nBoldogok, akik sírnak,\nmert ők vigasztalást nyernek.\nBoldogok, akik éhezik és\nszomjazzák az igazságot,\nmert ők majd eltelnek vele.\n(Mt 5,5-6)\n"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Istenünk, te egy kenyérből adtál ennünk,\nés egy kehelyből adtál innunk.\nSegíts, hogy egy legyünk Krisztusban,\nés örömmel munkálkodjunk az egész világ üdvösségén.\nKrisztus, a mi Urunk által."
                 }
             ],

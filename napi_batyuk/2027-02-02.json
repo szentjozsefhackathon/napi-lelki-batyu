@@ -30,11 +30,11 @@
             "readingsId": "02-02",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Misekönyv 579. oldal <br>\nBefogadtuk, Istenünk, irgalmasságodat\ntemplomod belsejében.\nMiként neved, Istenünk,\núgy dicséreted is betölti a föld határait,\njobbod telve igazsággal. \n(Vö. Zsolt 47,10-11)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Mindenható, örök Isten,\negyszülött Fiadat ma emberi testünk valóságában\nmutatták be templomodban.\nTisztítsd meg szívünket,\nhogy méltók legyünk egykor mi is megjelenni előtted.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -53,8 +53,17 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 23,7.8.9.10",
-                    "teaser": "Válasz: <b>Az égi seregek Ura, * ő a dicsőség Királya.</b> (Vö. 10. vers. - 5. tónus)",
-                    "text": "Válasz: <b>Az égi seregek Ura, * ő a dicsőség Királya.</b> (Vö. 10. vers. - 5. tónus)<br>\nElőénekes: Emeljétek föl fejeteket, kapuk, † táruljatok föl, örök kapuk, * és bevonul a dicsőség Királya.<br>\nHívek: Az égi seregek Ura, * ő a dicsőség Királya.<br>\nE: Ki a dicsőség Királya? † Az Úr, a hatalmas és erős, * az Úr a harcban győzhetetlen.<br>\nH: Az égi seregek Ura, * ő a dicsőség Királya.<br>\nE: Emeljétek föl fejeteket, kapuk, † táruljatok föl, örök kapuk, * és bevonul a dicsőség Királya.<br>\nH: Az égi seregek Ura, * ő a dicsőség Királya.<br>\nE: Ki a dicsőség Királya? * A seregek Ura a dicsőség Királya.<br>\nH: Az égi seregek Ura, * ő a dicsőség Királya."
+                    "response": "Az égi seregek Ura, * ő a dicsőség Királya.",
+                    "responseRef": "Vö. 10. vers",
+                    "tone": "5",
+                    "verses": [
+                        "Emeljétek föl fejeteket, kapuk, † táruljatok föl, örök kapuk, * és bevonul a dicsőség Királya.",
+                        "Ki a dicsőség Királya? † Az Úr, a hatalmas és erős, * az Úr a harcban győzhetetlen.",
+                        "Emeljétek föl fejeteket, kapuk, † táruljatok föl, örök kapuk, * és bevonul a dicsőség Királya.",
+                        "Ki a dicsőség Királya? * A seregek Ura a dicsőség Királya."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Az égi seregek Ura, * ő a dicsőség Királya.</b> (Vö. 10. vers. - 5. tónus.)<br>\nElőénekes: Emeljétek föl fejeteket, kapuk, † táruljatok föl, örök kapuk, * és bevonul a dicsőség Királya.<br>\nHívek: <b>Az égi seregek Ura, * ő a dicsőség Királya.</b><br>\nE: Ki a dicsőség Királya? † Az Úr, a hatalmas és erős, * az Úr a harcban győzhetetlen.<br>\nH: <b>Az égi seregek Ura, * ő a dicsőség Királya.</b><br>\nE: Emeljétek föl fejeteket, kapuk, † táruljatok föl, örök kapuk, * és bevonul a dicsőség Királya.<br>\nH: <b>Az égi seregek Ura, * ő a dicsőség Királya.</b><br>\nE: Ki a dicsőség Királya? * A seregek Ura a dicsőség Királya.<br>\nH: <b>Az égi seregek Ura, * ő a dicsőség Királya.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -91,24 +100,24 @@
                     }
                 ],
                 {
-                    "short_title": "Hívek könyörgése",
+                    "short_title": "egyetemes könyörgések",
                     "title": "3. URUNK BEMUTATÁSA ÜNNEPÉRE (GYERTYASZENTELŐ BOLDOGASSZONY)",
                     "text": "Pap: Kérjük, testvéreim, hogy a mi Urunkban, Jézus Krisztusban minden ember felismerje a világ Világosságát!<br>\n<br>\nLektor: 1. Urunk, Jézus Krisztus: add, hogy a szentmiseáldozatban – Simeonhoz hasonlóan – találkozhassunk veled, és felismerjünk téged!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Urunk, Jézus Krisztus: add világosságodat Egyházadnak, és add, hogy híveid az isteni élet fényében járjanak!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Urunk, Jézus Krisztus: egyesítsd népedet Szentlelked erejével, és adj neki békességet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Urunk, Jézus Krisztus: add kegyelmedet, hogy minél több szülő nevelje gyermekét az evangélium világosságának terjesztésére!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Urunk, Jézus Krisztus: add meg nekünk, hogy életünk végén találkozhassunk veled, és a mennyben örökre láthassuk fényességedet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Gyújtsd fel, Urunk, szívünkben istenséged ismeretének tiszta világosságát, hogy mindig tetszésed szerint éljünk! Mert te vagy lelkünk és testünk megvilágosítója; Krisztus, a mi Istenünk. Téged dicsőítünk Atyáddal és éltető Lelkeddel együtt most és mindörökkön örökké. (A gör. kat. Liturgikonból.)<br>\nHívek: Ámen."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk, legyen kedves előtted az áldozati adomány,\namelyet ujjongó lélekkel bemutat Egyházad,\nhiszen te akartad,\nhogy felajánlja neked áldozatul a világ életéért \negyszülött Fiadat, a szeplőtelen Bárányt.\nAki él és uralkodik mindörökkön örökké."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "<i>Urunk bemutatásának titka</i><br>\nAz Úr legyen veletek. H.: És a te lelkeddel.<br>\nEmeljük föl szívünket. H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek. H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\n– mi Urunk, szentséges Atyánk,\nmindenható, örök Isten:\n<br>\nMert szent Fiadat, örökkévalóságod részesét,\nma templomodban bemutatták néked,\ns a Szentlélek kinyilvánította róla,\n– hogy világossága lesz minden nemzetnek\nés dicsősége választott népednek.\n<br>\nAz Üdvözítőhöz mi is örvendezve járulunk,\naz angyalokkal és a szentekkel együtt\n– áldunk Téged,\nés vég nélkül mondjuk (zengjük):"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Meglátták már szemeim a te üdvösséged,\nmelyet elkészítettél minden nép színe előtt. (Lk 2,30-31)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Magunkhoz vett szentséged\ntegye tökéletessé bennünk kegyelmed művét, Istenünk,\naki betöltötted Simeon szíve vágyát,\nés nem halt meg, amíg karjaiba nem fogadta a Messiást.\nEngedd, hogy életutunkon mi is találkozzunk szent Fiaddal\nés elnyerjük az örök életet.\nKrisztus, a mi Urunk által."
                 }
             ],

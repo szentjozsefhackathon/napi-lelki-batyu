@@ -30,11 +30,11 @@
             "readingsId": "AEVK03",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Misekönyv 369. oldal<br>\nÉnekeljetek az Úrnak új éneket,\nénekelj az Úrnak, egész föld.\nMéltóság és fönség van színe előtt,\nszentélyében hatalom és ékesség. \n(Vö. Zsolt 95,1.6)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Mindenható, örök Isten,\nirányítsd tetteinket tetszésed szerint,\nhogy szeretett Fiad nevében minél több jót tegyünk.\nA mi Urunk, Jézus Krisztus, a te Fiad által, aki veled él és uralkodik a Szentlélekkel egységben, Isten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 26,1.4.13-14",
-                    "teaser": "Válasz: <b>Világosságom az <u>Is</u>ten, * üdvö<u>zít</u> engem.</b> ",
-                    "text": "Válasz: <b>Világosságom az <u>Is</u>ten, * üdvö<u>zít</u> engem.</b> \n(2. tónus.)<br>\n\nElőénekes: Világosságom és üdvösségem <u>az</u> Úr, * ki<u>től</u> félnék?<br>\nÉletem oltalmazója <u>az</u> Úr, * kitől <u>ret</u>tegnék?<br>\nHívek: <b>Világosságom az <u>Is</u>ten, * üdvö<u>zít</u> engem.</b> \n<br>\nE: Egyet kérek az Úr<u>tól</u>, † csak egy a <u>vá</u>gyam, * hogy az Úr házában lakjam életem min<u>den</u> napján,<br>\nhogy élvezhessem az Úr <u>ö</u>römét, * és hogy szemlélhessem <u>szent</u> templomát.<br>\nH: <b>Világosságom az <u>Is</u>ten, * üdvö<u>zít</u> engem.</b> \n<br>\nE: Hiszem, hogy meglátom az Úr <u>ja</u>vait * az é<u>lők</u> földjén.<br>\nRemélj az Úrban, bátran <u>cse</u>lekedj, * szíved legyen erős, és bízzál <u>az</u> Úrban.<br>\nH: <b>Világosságom az <u>Is</u>ten, * üdvö<u>zít</u> engem.</b> "
+                    "response": "Világosságom az <u>Is</u>ten, * üdvö<u>zít</u> engem.",
+                    "responseRef": null,
+                    "tone": "2",
+                    "verses": [
+                        "Világosságom és üdvösségem <u>az</u> Úr, * ki<u>től</u> félnék?<br>\nÉletem oltalmazója <u>az</u> Úr, * kitől <u>ret</u>tegnék?",
+                        "Egyet kérek az Úr<u>tól</u>, † csak egy a <u>vá</u>gyam, * hogy az Úr házában lakjam életem min<u>den</u> napján,<br>\nhogy élvezhessem az Úr <u>ö</u>römét, * és hogy szemlélhessem <u>szent</u> templomát.",
+                        "Hiszem, hogy meglátom az Úr <u>ja</u>vait * az é<u>lők</u> földjén.<br>\nRemélj az Úrban, bátran <u>cse</u>lekedj, * szíved legyen erős, és bízzál <u>az</u> Úrban."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Világosságom az <u>Is</u>ten, * üdvö<u>zít</u> engem.</b> (2. tónus.)<br>\nElőénekes: Világosságom és üdvösségem <u>az</u> Úr, * ki<u>től</u> félnék?<br>\nÉletem oltalmazója <u>az</u> Úr, * kitől <u>ret</u>tegnék?<br>\nHívek: <b>Világosságom az <u>Is</u>ten, * üdvö<u>zít</u> engem.</b><br>\nE: Egyet kérek az Úr<u>tól</u>, † csak egy a <u>vá</u>gyam, * hogy az Úr házában lakjam életem min<u>den</u> napján,<br>\nhogy élvezhessem az Úr <u>ö</u>römét, * és hogy szemlélhessem <u>szent</u> templomát.<br>\nH: <b>Világosságom az <u>Is</u>ten, * üdvö<u>zít</u> engem.</b><br>\nE: Hiszem, hogy meglátom az Úr <u>ja</u>vait * az é<u>lők</u> földjén.<br>\nRemélj az Úrban, bátran <u>cse</u>lekedj, * szíved legyen erős, és bízzál <u>az</u> Úrban.<br>\nH: <b>Világosságom az <u>Is</u>ten, * üdvö<u>zít</u> engem.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -86,19 +94,24 @@
                     }
                 ],
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Imádkozzunk, testvéreim, hogy ne az emberi bölcsesség, hanem Isten gondolatai irányítsák életünket!<br>\n<br>\nLektor: 1. Adj, Urunk, Egyházadnak fáradhatatlan buzgóságot az evangélium hirdetésére!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Kísérje, Urunk, bőséges kegyelmed a hithirdetők áldozatos munkáját!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, Urunk, hogy az emberek készségesen hallgassák és áldozatos lélekkel kövessék tanításodat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, Urunk, hogy a hit és a tudomány egymást kiegészítve szolgálja az emberek földi boldogságát és örök üdvösségét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add meg, Urunk, a szülőknek, hogy gyermekeik vallásos nevelését szívügyüknek tekintsék!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mennyei Atyánk! Segíts kegyelmeddel, hogy szent igazságaid lelkünkben őszinte visszhangra találjanak, és boldog örömmel járjunk parancsaid útján! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk, fogadd atyai szeretettel\nés szenteld meg áldozati adományainkat,\nhogy ogy az üdvösséget megszerezzék számunkra.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "Évközi I-VIII. prefáció, Misekönyv 447-454. oldal"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Járuljatok az Úrhoz, és megvilágosodtok,\nés arcotokat nem érheti szégyen. \n(Vö. Zsolt 33,6)\n<br><i>vagy</i><br>\nÉn vagyok a világ világossága - mondja az Úr.\nAki követ engem, nem jár sötétségben,\nhanem övé lesz az élet világossága. \n(Jn 8,12)\n"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Kérünk, mindenható Urunk, Istenünk:\nadd, hogy éltető kegyelmed erejéből\nmindig boldogan szolgáljunk neked.\nKrisztus, a mi Urunk által."
                 }
             ],

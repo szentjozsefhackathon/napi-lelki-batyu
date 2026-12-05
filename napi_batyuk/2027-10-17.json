@@ -30,11 +30,11 @@
             "readingsId": "BEVK29",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Hozzád kiáltok, mert te meghallgatsz, Istenem,\nhajtsd hozzám füledet, hallgasd meg szavam!\nÓvj engem, Uram, mint szemed fényét,\nszárnyad árnyékában oltalmazz engem! (Vö. Zsolt 16,6.8)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Mindenható, örök Isten,\nadd, hogy mindenkor őszinte szívvel \nés készséges akarattal szolgáljunk Fölségednek.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 32,4-5.18-19.20.22",
-                    "teaser": "Válasz: <b>Kegyes szemed legyen <u>raj</u>tunk, * tebenned van <u>bi</u>zodalmunk.</b> (5. tónus.)",
-                    "text": "Válasz: <b>Kegyes szemed legyen <u>raj</u>tunk, * tebenned van <u>bi</u>zodalmunk.</b> (5. tónus.)<br>\n\nElőénekes: Sziklaszilárd az Úr <u>i</u>géje, * minden tettét <u>hű</u>ség vezeti.<br>\nAz igazlelkűséget és a törvényt <u>sze</u>reti, * telve van a föld az Úr <u>ir</u>galmával.<br>\nHívek: <b>Kegyes szemed legyen <u>raj</u>tunk, * tebenned van <u>bi</u>zodalmunk.</b><br>\n\nE: Az istenfélőkre ügyel az Úr <u>sze</u>me, * akik bíznak az ő <u>ir</u>galmában.<br>\nMegmenti lelküket a <u>ha</u>láltól, * és táplálja őket <u>é</u>hínség idején.<br>\nH: <b>Kegyes szemed legyen <u>raj</u>tunk, * tebenned van <u>bi</u>zodalmunk.</b><br>\n\nE: Az Úrra hagyatkozik <u>lel</u>künk, * ő a segítőnk, és <u>ő</u> a mi oltalmunk.<br>\nKegyes szemed legyen <u>raj</u>tunk, * tebenned van <u>bi</u>zodalmunk.<br>\nH: <b>Kegyes szemed legyen <u>raj</u>tunk, * tebenned van <u>bi</u>zodalmunk.</b>"
+                    "response": "Kegyes szemed legyen <u>raj</u>tunk, * tebenned van <u>bi</u>zodalmunk.",
+                    "responseRef": null,
+                    "tone": "5",
+                    "verses": [
+                        "Sziklaszilárd az Úr <u>i</u>géje, * minden tettét <u>hű</u>ség vezeti.<br>\nAz igazlelkűséget és a törvényt <u>sze</u>reti, * telve van a föld az Úr <u>ir</u>galmával.",
+                        "Az istenfélőkre ügyel az Úr <u>sze</u>me, * akik bíznak az ő <u>ir</u>galmában.<br>\nMegmenti lelküket a <u>ha</u>láltól, * és táplálja őket <u>é</u>hínség idején.",
+                        "Az Úrra hagyatkozik <u>lel</u>künk, * ő a segítőnk, és <u>ő</u> a mi oltalmunk.<br>\nKegyes szemed legyen <u>raj</u>tunk, * tebenned van <u>bi</u>zodalmunk."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Kegyes szemed legyen <u>raj</u>tunk, * tebenned van <u>bi</u>zodalmunk.</b> (5. tónus.)<br>\nElőénekes: Sziklaszilárd az Úr <u>i</u>géje, * minden tettét <u>hű</u>ség vezeti.<br>\nAz igazlelkűséget és a törvényt <u>sze</u>reti, * telve van a föld az Úr <u>ir</u>galmával.<br>\nHívek: <b>Kegyes szemed legyen <u>raj</u>tunk, * tebenned van <u>bi</u>zodalmunk.</b><br>\nE: Az istenfélőkre ügyel az Úr <u>sze</u>me, * akik bíznak az ő <u>ir</u>galmában.<br>\nMegmenti lelküket a <u>ha</u>láltól, * és táplálja őket <u>é</u>hínség idején.<br>\nH: <b>Kegyes szemed legyen <u>raj</u>tunk, * tebenned van <u>bi</u>zodalmunk.</b><br>\nE: Az Úrra hagyatkozik <u>lel</u>künk, * ő a segítőnk, és <u>ő</u> a mi oltalmunk.<br>\nKegyes szemed legyen <u>raj</u>tunk, * tebenned van <u>bi</u>zodalmunk.<br>\nH: <b>Kegyes szemed legyen <u>raj</u>tunk, * tebenned van <u>bi</u>zodalmunk.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -86,15 +94,20 @@
                     }
                 ],
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Kérjük, testvéreim, mennyei Atyánkat, hogy ugyanaz a lelkület éljen bennünk, amely szent Fiát, Jézus Krisztust eltöltötte!<br>\n<br>\nLektor: 1. Add, Urunk, hogy Egyházad pásztorai az alázatosság szellemében híveiknek szenteljék életüket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, Urunk, hogy a szerzetesek életéből felismerjük az evangéliumi tanácsok: a szegénység, a tisztaság és az engedelmesség értékét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, Urunk, hogy a világ vezetői tisztségüket ne uralomnak, hanem szolgálatnak tekintsék!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, hogy szenvedő testvéreink elfogadják kezedből a keserűség kelyhét a maguk és mások üdvösségéért!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, hogy a kísértés nehéz óráiban is hűségesek maradjunk szent akaratodhoz!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Add, hogy a halál küszöbét átlépve, Fiadhoz hasonlóan mi is eljussunk az örök dicsőségbe!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mennyei Atyánk, aki Fiadat azért küldted a világba, hogy Mesterünk és példaképünk legyen, engedd, hogy az ő nyomdokain járva eljuthassunk hozzád! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Kérünk, Urunk, Istenünk, add, hogy ajándékaidat\nkészséges szolgálattal hozzuk eléd.\nKegyelmed segítségével\ntisztítson meg minket ez az áldozat,\namelyet bemutatunk neked.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "íme, az Úr szeme azokon, akik őt félik, \nés azokon, akik az ő irgalmasságában bíznak; \nmegmenti lelküket a haláltól, \nés táplálja őket ínség idején. (Vö. Zsolt 32,18-19)\n<br><i>Vagy</i><br>\nAz Emberfia azért jött,\nhogy életét adja váltságul sokakért. (Mk 10,45)\n"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Kérünk, Urunk, Istenünk, gazdagíts bennünket\nmennyei ajándékod gyakori vételével,\nhogy a mulandó javak segítsenek,\naz örök javak pedig tökéletesítsenek minket.\nKrisztus, a mi Urunk által."
                 }
             ],

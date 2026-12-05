@@ -41,14 +41,15 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 88,21-22.25 és 27",
-                    "teaser": "Válasz: <b>Hadd énekelj<u>e</u>m örökké * Urunknak <u>i</u>rgalmas jóságát!</b> Vö. 2. vers.",
                     "tone": "6",
-                    "answer": "Hadd énekelj<u>e</u>m örökké * Urunknak <u>i</u>rgalmas jóságát!",
                     "verses": [
                         "Kiválasztottam szolgám<u>a</u>t, Dávidot, * szent <u>o</u>lajommal felkentem.<br>Biztos támasz<u>a</u> kezem lesz, * karom t<u>e</u>szi őt erőssé.",
                         "Vele lesz hűségem <u>é</u>s kegyelmem, * magasra emelkedik fej<u>e</u> az én nevemben.<br>Így szólít majd <u>e</u>ngem: + „Atyám v<u>a</u>gy, nékem, * Istenem <u>é</u>s üdvöm sziklája.”"
                     ],
-                    "text": "Válasz: <b>Hadd énekelj<u>e</u>m örökké * Urunknak <u>i</u>rgalmas jóságát!</b><br>Előénekes: Kiválasztottam szolgám<u>a</u>t, Dávidot, * szent <u>o</u>lajommal felkentem.<br>Biztos támasz<u>a</u> kezem lesz, * karom t<u>e</u>szi őt erőssé.<br>V: <b>Hadd énekelj<u>e</u>m örökké * Urunknak <u>i</u>rgalmas jóságát!</b><br>E: Vele lesz hűségem <u>é</u>s kegyelmem, * magasra emelkedik fej<u>e</u> az én nevemben.<br>Így szólít majd <u>e</u>ngem: + „Atyám v<u>a</u>gy, nékem, * Istenem <u>é</u>s üdvöm sziklája.”<br>V: <b>Hadd énekelj<u>e</u>m örökké * Urunknak <u>i</u>rgalmas jóságát!</b>"
+                    "response": "Hadd énekelj<u>e</u>m örökké * Urunknak <u>i</u>rgalmas jóságát!",
+                    "responseRef": null,
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Hadd énekelj<u>e</u>m örökké * Urunknak <u>i</u>rgalmas jóságát!</b> (6. tónus.)<br>\nElőénekes: Kiválasztottam szolgám<u>a</u>t, Dávidot, * szent <u>o</u>lajommal felkentem.<br>Biztos támasz<u>a</u> kezem lesz, * karom t<u>e</u>szi őt erőssé.<br>\nHívek: <b>Hadd énekelj<u>e</u>m örökké * Urunknak <u>i</u>rgalmas jóságát!</b><br>\nE: Vele lesz hűségem <u>é</u>s kegyelmem, * magasra emelkedik fej<u>e</u> az én nevemben.<br>Így szólít majd <u>e</u>ngem: + „Atyám v<u>a</u>gy, nékem, * Istenem <u>é</u>s üdvöm sziklája.”<br>\nH: <b>Hadd énekelj<u>e</u>m örökké * Urunknak <u>i</u>rgalmas jóságát!</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -114,8 +115,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 115,12-13.15-16bc.17-18",
-                    "teaser": "Válasz: <b>Az áldás kelyhe, amelyet nekünk adtál, * Krisztus vérében részesít minket.</b> 7b. tónus.",
-                    "text": "Válasz: <b>Az áldás kelyhe, amelyet nekünk adtál, * Krisztus vérében részesít minket.</b> 7b. tónus.\n<br>\nElőénekes: Az Úrnak mit adhatnék, * mindazért, amit nékem adott?<br>\nVeszem az üdvösség kelyhét, * és az Úr nevét hívom segítségül.<br>\nHívek: Az áldás kelyhe, amelyet nekünk adtál, * Krisztus vérében részesít minket.\n<br>\nE: Drága dolog a Úr színe előtt, * szentjei dicső halála.<br>\nSzolgád vagyok, Uram, és szolgálód gyermeke, * bilincseimet széjjel törted.<br>\nH: Az áldás kelyhe, amelyet nekünk adtál, * Krisztus vérében részesít minket.<br>\n\nE: Bemutatom néked a dicséret áldozatát, * és az Úr nevét hívom segítségül.<br>\nMegadom az Úrnak, amit fogadtam, * egész népének színe előtt.<br>\nH: Az áldás kelyhe, amelyet nekünk adtál, * Krisztus vérében részesít minket."
+                    "response": "Az áldás kelyhe, amelyet nekünk adtál, * Krisztus vérében részesít minket.",
+                    "responseRef": null,
+                    "tone": "7 b",
+                    "verses": [
+                        "Az Úrnak mit adhatnék, * mindazért, amit nékem adott?<br>\nVeszem az üdvösség kelyhét, * és az Úr nevét hívom segítségül.",
+                        "Drága dolog a Úr színe előtt, * szentjei dicső halála.<br>\nSzolgád vagyok, Uram, és szolgálód gyermeke, * bilincseimet széjjel törted.",
+                        "Bemutatom néked a dicséret áldozatát, * és az Úr nevét hívom segítségül.<br>\nMegadom az Úrnak, amit fogadtam, * egész népének színe előtt."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Az áldás kelyhe, amelyet nekünk adtál, * Krisztus vérében részesít minket.</b> (7 b. tónus.)<br>\nElőénekes: Az Úrnak mit adhatnék, * mindazért, amit nékem adott?<br>\nVeszem az üdvösség kelyhét, * és az Úr nevét hívom segítségül.<br>\nHívek: <b>Az áldás kelyhe, amelyet nekünk adtál, * Krisztus vérében részesít minket.</b><br>\nE: Drága dolog a Úr színe előtt, * szentjei dicső halála.<br>\nSzolgád vagyok, Uram, és szolgálód gyermeke, * bilincseimet széjjel törted.<br>\nH: <b>Az áldás kelyhe, amelyet nekünk adtál, * Krisztus vérében részesít minket.</b><br>\nE: Bemutatom néked a dicséret áldozatát, * és az Úr nevét hívom segítségül.<br>\nMegadom az Úrnak, amit fogadtam, * egész népének színe előtt.<br>\nH: <b>Az áldás kelyhe, amelyet nekünk adtál, * Krisztus vérében részesít minket.</b>"
                 },
                 {
                     "short title": "szentlecke",

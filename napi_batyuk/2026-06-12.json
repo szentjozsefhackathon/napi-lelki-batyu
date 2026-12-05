@@ -30,11 +30,11 @@
             "readingsId": "AHUS105Pentek",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Misekönyv 405. oldal<br>\nSzívének gondolata nemzedékrôl nemzedékre,\nmegmenti lelküket a halálból,\nés táplálja őket ínség idején. (Zsolt 32,11.19)\n<i>vagy</i><br>\nMisekönyv 1000. oldal<br>\nSzívének minden szándéka\nnemzedékről nemzedékre,\nhogy megmentse a haláltól lelküket\nés éhségükben táplálja őket.\n(Zsolt 32,11.19)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Misekönyv 406. oldal<br>\nMindenható Istenünk,\ndicsőítve magasztaljuk szeretett Fiad Szívét,\nés megemlékezünk arról,\nhogy mennyi jótéteménnyel mutatta meg\nszeretetét irántunk.\nAdd, hogy ajándékaid mennyei forrásából,\nelnyerjük bőven áradó kegyelmedet.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké.\n<i>Vagy</i><br>\nIstenünk, te szent Fiadnak\nbűneink miatt megsebzett Szívében\nnagy irgalmassággal megnyitottad\nszereteted végtelen kincstárát;\nadd, kérünk, hogy amikor\nhűséges szeretetünk hódolatát bemutatjuk neki,\na méltó elégtétel köteles adóját is lerójuk iránta.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké.\n<i>Vagy</i><br>\nMisekönyv 1000. oldal<br>\nUrunk, Istenünk,\nöltöztess minket egyszülött Fiad erényeibe,\nés gyújtsd lángra bennünk az ő Szívének szeretetét,\nhogy képmására alakuljunk, és részesüljünk\na megváltás örökké tartó örömében.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,17 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 102,1-2.3-4.6-7.8 és 10",
-                    "teaser": "Válasz: <b>Örökkévaló az Úr irgalma * mindazokhoz, akik istenfélők.</b> 11. tónus.",
-                    "text": "Válasz: <b>Örökkévaló az Úr irgalma * mindazokhoz, akik istenfélők.</b> 11. tónus.<br>Előénekes: Áldjad, lelkem, az Urat! * Egész bensőm az ő szent nevét áldja. <br>Áldjad, lelkem, az Urat, * és ne feledd, hogy hozzád milyen jó volt.<br>Hívek: Örökkévaló az Úr irgalma * mindazokhoz, akik istenfélők.<br>E: Megbocsátja minden vétked, * meggyógyítja minden gyengeséged.<br>A pusztulástól megmenti életed, * kegyelmében és irgalmában meg is koronázza.<br>H: Örökkévaló az Úr irgalma * mindazokhoz, akik istenfélők.<br>E: Az Úrigazságot szolgáltat, * és megvédi jogát minden elnyomottnak.<br>Megismertette útjait Mózessel, * és terveit Izrael fiaival.<br>H: Örökkévaló az Úr irgalma * mindazokhoz, akik istenfélők.<br>E: Irgalmas és kegyes a mi Istenünk: * nagy irgalmú és hosszan tűrő.<br>Nem bűneink szerint bánik velünk, * és nem gonoszságunk szerint fizet vissza nekünk.<br>H: Örökkévaló az Úr irgalma * mindazokhoz, akik istenfélők."
+                    "response": "Örökkévaló az Úr irgalma * mindazokhoz, akik istenfélők.",
+                    "responseRef": null,
+                    "tone": "11",
+                    "verses": [
+                        "Áldjad, lelkem, az Urat! * Egész bensőm az ő szent nevét áldja.<br>\nÁldjad, lelkem, az Urat, * és ne feledd, hogy hozzád milyen jó volt.",
+                        "Megbocsátja minden vétked, * meggyógyítja minden gyengeséged.<br>\nA pusztulástól megmenti életed, * kegyelmében és irgalmában meg is koronázza.",
+                        "Az Úrigazságot szolgáltat, * és megvédi jogát minden elnyomottnak.<br>\nMegismertette útjait Mózessel, * és terveit Izrael fiaival.",
+                        "Irgalmas és kegyes a mi Istenünk: * nagy irgalmú és hosszan tűrő.<br>\nNem bűneink szerint bánik velünk, * és nem gonoszságunk szerint fizet vissza nekünk."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Örökkévaló az Úr irgalma * mindazokhoz, akik istenfélők.</b> (11. tónus.)<br>\nElőénekes: Áldjad, lelkem, az Urat! * Egész bensőm az ő szent nevét áldja.<br>\nÁldjad, lelkem, az Urat, * és ne feledd, hogy hozzád milyen jó volt.<br>\nHívek: <b>Örökkévaló az Úr irgalma * mindazokhoz, akik istenfélők.</b><br>\nE: Megbocsátja minden vétked, * meggyógyítja minden gyengeséged.<br>\nA pusztulástól megmenti életed, * kegyelmében és irgalmában meg is koronázza.<br>\nH: <b>Örökkévaló az Úr irgalma * mindazokhoz, akik istenfélők.</b><br>\nE: Az Úrigazságot szolgáltat, * és megvédi jogát minden elnyomottnak.<br>\nMegismertette útjait Mózessel, * és terveit Izrael fiaival.<br>\nH: <b>Örökkévaló az Úr irgalma * mindazokhoz, akik istenfélők.</b><br>\nE: Irgalmas és kegyes a mi Istenünk: * nagy irgalmú és hosszan tűrő.<br>\nNem bűneink szerint bánik velünk, * és nem gonoszságunk szerint fizet vissza nekünk.<br>\nH: <b>Örökkévaló az Úr irgalma * mindazokhoz, akik istenfélők.</b>"
                 },
                 {
                     "short_title": "alleluja",
@@ -67,19 +76,19 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "felajánló könyörgés",
                     "text": "Misekönyv 406. oldal<br>\nKérünk, Istenünk,\ntekints szeretett Fiad kimondhatatlan szeretetére,\nhogy amit most neked felajánlunk,\nlegyen kedves előtted,\nés bűneinkért nyújtson engesztelést.\nKrisztus, a mi Urunk által.\n\n<i>vVagy</i><br>\nMisekönyv 1000. oldal<br>\nIstenünk, irgalmas Atyánk,\nte végtelenül szeretsz minket,\nezért kimondhatatlan jóságoddal\negyszülött Fiadat nekünk ajándékoztad.\nAdd meg, kérünk, hogy vele eggyé forrva\nméltóképpen ajánljuk fel adományunkat.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "Misekönyv 406-407. oldal<br>\n<i>Krisztus mérhetetlen szeretetéről</i><br>\nAz Úr legyen veletek.\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható örök Isten:\n– Krisztus, a mi Urunk által.\n<br>\nŐ csodálatos szeretetből életét áldozta,\n– s a keresztfán magasba emelve\nodaadta önmagát értünk;\nmajd vér és víz ömlött sebhelyéből, \nmely átszúrt oldalán nyílott,\nhogy onnét jöjjenek létre a szentségek, \nmelyekkel Egyházát élteti,\nés mindenki vonzódjék az Üdvözítő feltárt Szívéhez,\n– mindig örömmel merítve az élet Vizéből,\nmelyet az üdvösség forrása bőséggel áraszt.\n<br>\nMost ezért a szentekkel és minden angyallal együtt\n– dicsőítünk Téged\nés vég nélkül mondjuk (zengjük):\n"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Misekönyv 407. oldal<br>\nÍgy szól az Úr:\nAki szomjazik, jöjjön hozzám, és igyék.\nAki hisz bennem,\nbelsejébôl élő víz forrásai fakadnak.\n<br>\n<i>Vagy:</i><br>\nAz egyik katona\nlándzsájával megnyitotta (Jézus) oldalát,\nnyomban vér és víz folyt ki belôle.\n(Vö. Jn 7,37–38)<br>\n<i>vVagy</i><br>\nMisekönyv 1001. oldal<br>\nÍgy szól az Úr:\nAki szomjazik, jöjjön hozzám és igyék.\nAki hisz bennem,\nannak belsejéből élő víz folyói fakadnak.\n(Vö. Jn 7,37-38)<br>\n<i>Vagy:</i><br>\nAz egyik katona lándzsájával\nmegnyitotta (Jézus) oldalát.\nAzonnal vér és víz folyt ki belőle.\n(Jn 19,34) "
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "<i>vVagy</i><br>\nMisekönyv 1001. oldal<br>\nSzereteted szentségében részesültünk, Istenünk.\nKönyörögve kérünk, hogy Krisztushoz\nhasonlóvá legyünk a földön, és egykor\ndicsőségében is részesedjünk a mennyben.\nAki él és uralkodik mindörökkön örökké."
                 }
             ],

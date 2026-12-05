@@ -30,11 +30,11 @@
             "readingsId": "BEVK28",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Ha vétkeinket számon tartod, Uram,\nUram, ki az, aki előtted megállhat?\nÁm nálad mindig kész a megbocsájtás,\nIzrael Istene. (Zsolt 129,3-4)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Urunk, Istenünk, kegyelmed mindenkor \nindítson és kísérjen minket,\nhogy figyelmünk szüntelenül a jótettekre irányuljon.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 89,12-13.14-15.16-17",
-                    "teaser": "Válasz: <b>Áraszd ránk irgal<u>ma</u>dat, Urunk, * hogy mindenkor uj<u>jong</u>junk.</b> (4g. tónus.)",
-                    "text": "Válasz: <b>Áraszd ránk irgal<u>ma</u>dat, Urunk, * hogy mindenkor uj<u>jong</u>junk.</b> (4g. tónus.)<br>\n\nElőénekes: Taníts meg számot vetni nap<u>ja</u>ink sorával, * hogy bölcsességre neveljük szí<u>vün</u>ket.<br>\nTérj hozzánk, Urunk, <u>med</u>dig vársz még? * Légy könyörületes szolgáid<u>hoz</u>.<br>\nHívek: <b>Áraszd ránk irgal<u>ma</u>dat, Urunk, * hogy mindenkor uj<u>jong</u>junk.</b><br>\n\nE: Áraszd ránk <u>ir</u>galmadat, * hogy mindenkor örvendjünk és uj<u>jong</u>junk!<br>\nVidámíts fel a napokért, melyeken mega<u>láz</u>tál minket, * az évekért, amikor sok bajt lát<u>tunk</u>.<br>\nH: <b>Áraszd ránk irgal<u>ma</u>dat, Urunk, * hogy mindenkor uj<u>jong</u>junk.</b><br>\n\nE: Lássák meg, amit szolgá<u>i</u>dért műveltél, * dicsőséged tárd fel gyermekeik e<u>lőtt</u>.<br>\nRagyogjon fölöttünk Urunknak, Istenünknek jó<u>sá</u>ga, † áldott legyen kezünk <u>min</u>den műve, * kísérje áldásod kezünk minden mun<u>ká</u>ját!<br>\nH: <b>Áraszd ránk irgal<u>ma</u>dat, Urunk, * hogy mindenkor uj<u>jong</u>junk.</b>"
+                    "response": "Áraszd ránk irgal<u>ma</u>dat, Urunk, * hogy mindenkor uj<u>jong</u>junk.",
+                    "responseRef": null,
+                    "tone": "4 g",
+                    "verses": [
+                        "Taníts meg számot vetni nap<u>ja</u>ink sorával, * hogy bölcsességre neveljük szí<u>vün</u>ket.<br>\nTérj hozzánk, Urunk, <u>med</u>dig vársz még? * Légy könyörületes szolgáid<u>hoz</u>.",
+                        "Áraszd ránk <u>ir</u>galmadat, * hogy mindenkor örvendjünk és uj<u>jong</u>junk!<br>\nVidámíts fel a napokért, melyeken mega<u>láz</u>tál minket, * az évekért, amikor sok bajt lát<u>tunk</u>.",
+                        "Lássák meg, amit szolgá<u>i</u>dért műveltél, * dicsőséged tárd fel gyermekeik e<u>lőtt</u>.<br>\nRagyogjon fölöttünk Urunknak, Istenünknek jó<u>sá</u>ga, † áldott legyen kezünk <u>min</u>den műve, * kísérje áldásod kezünk minden mun<u>ká</u>ját!"
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Áraszd ránk irgal<u>ma</u>dat, Urunk, * hogy mindenkor uj<u>jong</u>junk.</b> (4 g. tónus.)<br>\nElőénekes: Taníts meg számot vetni nap<u>ja</u>ink sorával, * hogy bölcsességre neveljük szí<u>vün</u>ket.<br>\nTérj hozzánk, Urunk, <u>med</u>dig vársz még? * Légy könyörületes szolgáid<u>hoz</u>.<br>\nHívek: <b>Áraszd ránk irgal<u>ma</u>dat, Urunk, * hogy mindenkor uj<u>jong</u>junk.</b><br>\nE: Áraszd ránk <u>ir</u>galmadat, * hogy mindenkor örvendjünk és uj<u>jong</u>junk!<br>\nVidámíts fel a napokért, melyeken mega<u>láz</u>tál minket, * az évekért, amikor sok bajt lát<u>tunk</u>.<br>\nH: <b>Áraszd ránk irgal<u>ma</u>dat, Urunk, * hogy mindenkor uj<u>jong</u>junk.</b><br>\nE: Lássák meg, amit szolgá<u>i</u>dért műveltél, * dicsőséged tárd fel gyermekeik e<u>lőtt</u>.<br>\nRagyogjon fölöttünk Urunknak, Istenünknek jó<u>sá</u>ga, † áldott legyen kezünk <u>min</u>den műve, * kísérje áldásod kezünk minden mun<u>ká</u>ját!<br>\nH: <b>Áraszd ránk irgal<u>ma</u>dat, Urunk, * hogy mindenkor uj<u>jong</u>junk.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -86,15 +94,20 @@
                     }
                 ],
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Kérjük, testvéreim, mennyei Atyánktól a bölcsesség ajándékát, hogy az élet igazi értékeit felismerjük!<br>\n<br>\nLektor: 1. Adj, Urunk, bölcsességet az embereknek, hogy helyesen értékeljék a földi javakat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Adj, Urunk, Egyházadnak önzetlen igehirdetőket az evangélium terjesztésére!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, Urunk, hogy az államférfiak bölcsen vezessék népeiket a földi boldogulás útján!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Adj, Urunk, bölcsességet a fiataloknak, akiket papjaid és szerzeteseid sorába hívsz, hogy mindent elhagyva kövessék szent Fiadat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, Urunk, hogy az ítélet napján nyugodtan adhassunk számot a földi javak használatáról!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mennyei Atyánk! Adj nekünk bölcsességet, hogy tanításod szerint mindig az igaz értékeket válasszuk, a hamisakat pedig elvessük! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk, fogadd el híveid könyörgéseit\nés ezeket a felajánlott áldozati adományokat,\nhogy odaadó szolgálatunk révén\na mennyei dicsőségbe jussunk.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "A gazdagok nyomorba juthatnak és éhezhetnek; de az Urat keresők nem szenvednek hiányt\nsemmi jóban. (Vö. Zsolt 33,11)\n<br><i>Vagy</i><br>\nAmikor ismét megjelenik az Úr,\nhasonlók leszünk hozzá,\nmert úgy látjuk majd őt, amint van. (1Jn 3,2)\n"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Kérve kérjük Fölségedet, Urunk, Istenünk,\nhogy amint Fiad szent Testével és Vérével táplálsz,\ntégy minket az isteni élet részesévé.\nKrisztus, a mi Urunk által."
                 }
             ],

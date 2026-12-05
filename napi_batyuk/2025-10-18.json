@@ -35,11 +35,11 @@
             "readingsId": "10-18",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Misekönyv 726. oldal<br>\nMilyen szép a hegyeken annak lába,\naki békét hirdet, aki örömhírt hoz\nés szabadulást hirdet. (Iz 52,7)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Urunk, Istenünk, te Szent Lukácsot kiválasztottad,\nhogy igehirdetésével és írásaival\nhirdesse a szegények iránti szeretetedet.\nAdd, hogy minden keresztény egy szív, egy lélek legyen,\nés minden nép meglássa az üdvösséget.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -53,8 +53,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 144,10-11.12-13ab.17-18",
-                    "teaser": "Válasz: <b>Szentjeid hirdetik, Uram, * királyságod fölséges dicsőségét.</b> (Vö. 12a. vers. - 5. tónus)",
-                    "text": "Válasz: <b>Szentjeid hirdetik, Uram, * királyságod fölséges dicsőségét.</b> (Vö. 12a. vers. - 5. tónus)<br>\nElőénekes: Magasztaljon téged, Uram, minden műved, * szentjeid áldást mondjanak.<br>\nOrszágod dicsőségéről szóljanak, * és hatalmadat mindenek hirdessék.<br>\nHívek: Szentjeid hirdetik, Uram, * királyságod fölséges dicsőségét.<br>\nE: Hirdessék az emberek hatalmas tetteid, * királyságod fölséges dicsőségét.<br>\nA te országod örökkévaló ország, * uralmad megmarad nemzedékről nemzedékre.<br>\nH: Szentjeid hirdetik, Uram, * királyságod fölséges dicsőségét.<br>\nE: Igazságos az Úr minden útján, * és szent minden művében. <br>\nKözel az Úr mindazokhoz, akik őt hívják, * akik hozzá kiáltanak igaz szívvel.<br>\nH: Szentjeid hirdetik, Uram, * királyságod fölséges dicsőségét."
+                    "response": "Szentjeid hirdetik, Uram, * királyságod fölséges dicsőségét.",
+                    "responseRef": "Vö. 12a. vers",
+                    "tone": "5",
+                    "verses": [
+                        "Magasztaljon téged, Uram, minden műved, * szentjeid áldást mondjanak.<br>\nOrszágod dicsőségéről szóljanak, * és hatalmadat mindenek hirdessék.",
+                        "Hirdessék az emberek hatalmas tetteid, * királyságod fölséges dicsőségét.<br>\nA te országod örökkévaló ország, * uralmad megmarad nemzedékről nemzedékre.",
+                        "Igazságos az Úr minden útján, * és szent minden művében.<br>\nKözel az Úr mindazokhoz, akik őt hívják, * akik hozzá kiáltanak igaz szívvel."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Szentjeid hirdetik, Uram, * királyságod fölséges dicsőségét.</b> (Vö. 12a. vers. - 5. tónus.)<br>\nElőénekes: Magasztaljon téged, Uram, minden műved, * szentjeid áldást mondjanak.<br>\nOrszágod dicsőségéről szóljanak, * és hatalmadat mindenek hirdessék.<br>\nHívek: <b>Szentjeid hirdetik, Uram, * királyságod fölséges dicsőségét.</b><br>\nE: Hirdessék az emberek hatalmas tetteid, * királyságod fölséges dicsőségét.<br>\nA te országod örökkévaló ország, * uralmad megmarad nemzedékről nemzedékre.<br>\nH: <b>Szentjeid hirdetik, Uram, * királyságod fölséges dicsőségét.</b><br>\nE: Igazságos az Úr minden útján, * és szent minden művében.<br>\nKözel az Úr mindazokhoz, akik őt hívják, * akik hozzá kiáltanak igaz szívvel.<br>\nH: <b>Szentjeid hirdetik, Uram, * királyságod fölséges dicsőségét.</b>"
                 },
                 {
                     "short_title": "alleluja",
@@ -72,24 +80,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Hívek könyörgése",
+                    "short_title": "egyetemes könyörgések",
                     "title": "30. AZ APOSTOLOKRÓL",
                     "text": "Pap: Kérjük, testvéreim, Urunkat, mennyei főpásztorunkat, hogy Szent N. (és N.) és a többi apostol közbenjárására hallgassa meg kéréseinket!<br>\n<br>\nLektor: 1. Áldd meg, Urunk, Egyházadat, N. pápánkat, N. főpásztorunkat, püspökeinket és papjainkat, hogy mindig az apostolok hite és buzgósága lobogjon szívükben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Küldj, Urunk, munkásokat aratásodba, hogy az evangélium világosságát az apostolok lelkesedésével terjesszék az egész világon!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Áraszd, Urunk, áldásodat a népek vezetőire, hogy békesség és szeretet uralkodjék az egész világon!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Áldd meg, Urunk, népünk szorgalmas munkáját, tartsd távol az elemi csapásokat, hogy bőséges kenyér legyen minden család asztalán!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Végül engedd, Urunk, hogy (N. testvérünk és összes) elhunyt szeretteink már most, és majdan mi is az apostolok boldog társaságának örvendezhessünk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Hallgasd meg, Urunk, hitből fakadó kéréseinket, és teljesítsd reményünket! Hisszük és reméljük, hogy ami javunkra válik, megadod nekünk. Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "felajánló könyörgés",
                     "text": "Add meg, kérünk, Istenünk,\nhogy mennyei ajándékaid erejéből szabad szívvel szolgáljunk neked.\nLegyenek ezek az adományok,\nmelyeket Szent Lukács ünnepén eléd hozunk,\nhathatós oltalmunkra és dicsőségünkre.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "II. prefáció az apostolokról, Misekönyv 462. oldal."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Az Úr elküldte tanítványait minden városba,\nhogy hirdessék: elközelgett hozzátok\naz Isten országa.\n(Vö. Lk 10,1.9)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Add meg, kérünk, mindenható Istenünk,\nhogy szentté tegyen minket ez a kenyér,\nmelyet oltárodról kaptunk,\nés erősítsen meg az evangélium hitében,\namelyet Szent Lukács hirdetett.\nKrisztus, a mi Urunk által."
                 }
             ],

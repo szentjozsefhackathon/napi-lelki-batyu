@@ -35,11 +35,11 @@
             "readingsId": "08-10",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Misekönyv 674. oldal<br>\nÍme, Szent Lőrinc,\naki életét az Egyház szegényeinek szolgálatára szentelte,\nezért a vértanúság lett jutalma,\nhogy ragyogó arccal lépjen az Úr Jézus Krisztus elé."
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk, a te szereteted tüze Szent Lőrincet\nhűségessé tette a szolgálatban és dicsőségessé a vértanúságban.\nAdd, hogy szeressük, amit ő szeretett,\nés váltsuk tettekre, amit tanított.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -53,8 +53,17 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 111,1-2.5-6.7-8.9",
-                    "teaser": "Válasz: <b>Boldog az az ember, * aki irgalmas szívvel segíti társait.</b> (5a. vers. - 6. tónus)",
-                    "text": "Válasz: <b>Boldog az az ember, * aki irgalmas szívvel segíti társait.</b> (5a. vers. - 6. tónus)<br>\nElőénekes: Boldog ember, aki féli az Urat, * aki az Úr törvényében örömét leli.<br>\nHatalmas lesz ivadéka a földön, * áldott lesz az igazak nemzetsége.<br>\nHívek: Boldog az az ember, * aki irgalmas szívvel segíti társait.<br>\nE: Boldog ember, aki irgalmas, † és szívesen ad kölcsön, * aki a törvény szerint intézi minden dolgát.<br>\nNem tántorodik meg soha, * az igaz emléke örökké megmarad. <br>\nH: Boldog az az ember, * aki irgalmas szívvel segíti társait. <br>\nE: Rossz hírtől nem kell félnie, * szíve nyugodt, mert az Úrban bízik.<br>\nSzíve erős, nem ismer félelmet, * ellenségei szégyenben maradnak.<br>\nH: Boldog az az ember, * aki irgalmas szívvel segíti társait. <br>\nE: Bőséges adományt oszt a szegényeknek, † igazsága megmarad örökre, * feje dicsőségesen felemelkedik.<br>\nH: Boldog az az ember, * aki irgalmas szívvel segíti társait."
+                    "response": "Boldog az az ember, * aki irgalmas szívvel segíti társait.",
+                    "responseRef": "5a. vers",
+                    "tone": "6",
+                    "verses": [
+                        "Boldog ember, aki féli az Urat, * aki az Úr törvényében örömét leli.<br>\nHatalmas lesz ivadéka a földön, * áldott lesz az igazak nemzetsége.",
+                        "Boldog ember, aki irgalmas, † és szívesen ad kölcsön, * aki a törvény szerint intézi minden dolgát.<br>\nNem tántorodik meg soha, * az igaz emléke örökké megmarad.",
+                        "Rossz hírtől nem kell félnie, * szíve nyugodt, mert az Úrban bízik.<br>\nSzíve erős, nem ismer félelmet, * ellenségei szégyenben maradnak.",
+                        "Bőséges adományt oszt a szegényeknek, † igazsága megmarad örökre, * feje dicsőségesen felemelkedik."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Boldog az az ember, * aki irgalmas szívvel segíti társait.</b> (5a. vers. - 6. tónus.)<br>\nElőénekes: Boldog ember, aki féli az Urat, * aki az Úr törvényében örömét leli.<br>\nHatalmas lesz ivadéka a földön, * áldott lesz az igazak nemzetsége.<br>\nHívek: <b>Boldog az az ember, * aki irgalmas szívvel segíti társait.</b><br>\nE: Boldog ember, aki irgalmas, † és szívesen ad kölcsön, * aki a törvény szerint intézi minden dolgát.<br>\nNem tántorodik meg soha, * az igaz emléke örökké megmarad.<br>\nH: <b>Boldog az az ember, * aki irgalmas szívvel segíti társait.</b><br>\nE: Rossz hírtől nem kell félnie, * szíve nyugodt, mert az Úrban bízik.<br>\nSzíve erős, nem ismer félelmet, * ellenségei szégyenben maradnak.<br>\nH: <b>Boldog az az ember, * aki irgalmas szívvel segíti társait.</b><br>\nE: Bőséges adományt oszt a szegényeknek, † igazsága megmarad örökre, * feje dicsőségesen felemelkedik.<br>\nH: <b>Boldog az az ember, * aki irgalmas szívvel segíti társait.</b>"
                 },
                 {
                     "short_title": "alleluja",
@@ -72,20 +81,20 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Hívek könyörgése",
+                    "short_title": "egyetemes könyörgések",
                     "title": "31. A VÉRTANÚKRÓL",
                     "text": "Pap: Imádkozzunk, testvéreim, a mi Urunkhoz, Jézus Krisztushoz, aki a vértanúk hősiessége által mutatja meg a világnak az igaz hit értékét és az áldozatvállalás magasztosságát!<br>\n<br>\nLektor: 1. Vértanúidért, akik mindhalálig hűségesek maradtak hozzád, őrizd meg népedet az igaz hitben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Vértanúidért, akik szabad lélekkel tettek tanúságot rólad, add meg az egész világnak a lelkiismereti szabadság ajándékát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Vértanúidért, akik téged követve keresztjüket vállalták, add, hogy az élet minden baját mi is erős lélekkel viseljük!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Vértanúidért, akik tisztára mosták lelkük köntösét szent véredben, add, hogy legyőzzük a test és a világ csábításait!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Vértanúidért, akik együtt uralkodnak veled, fogadd be (N. testvérünket és összes) halottainkat örök országodba!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Győzelmes királyunk, Jézus Krisztus! Látod, hogy nélküled mennyire gyengék vagyunk. Állj híveid mellett a megpróbáltatás idején, és add meg nekik erősítő kegyelmedet! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "felajánló könyörgés",
                     "text": "Kérünk, Istenünk, fogadd jószívvel adományainkat,\namelyeket örömmel ajánlunk fel neked\nSzent Lőrinc diakónus ünnepén,\ns add, hogy üdvösségünkhöz közelebb segítsenek.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Aki nekem szolgál, az engem kövessen,\ns ahol én vagyok, ott lesz az én szolgám is - mondja az Úr. (Vö. Jn 12,26)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Szent ajándékaiddal eltelve, kérve kérünk, Istenünk,\nhogy amint Szent Lőrinc diakónus ünnepén\nköteles szolgálatunkat bemutatjuk előtted,\nérezzük magunkban megváltó kegyelmed növekedését.\nKrisztus, a mi Urunk által."
                 }
             ],

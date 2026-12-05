@@ -30,11 +30,11 @@
             "readingsId": "CEVK22",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Könyörülj rajtam, Uram, \nmert egész nap hozzád kiáltok:\nmert te, Uram, jóságos vagy és szelíd,\nés nagy irgalmú azokhoz, \nakik segítségül hívnak téged. \n(Vö. Zsolt 85,3-5)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Erősség Istene, te vagy a legfőbb jó\nés minden jónak forrása.\nÖnts szívünkbe irántad való szeretetet,\nés a vallásos lelkületet növeld bennünk.\nKérünk, gyarapítsd és atyai gondviseléseddel\nőrizd meg lelkünkben kegyelmi ajándékaidat.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 67,4-5ac.6-7ab.10-11.",
-                    "teaser": "Válasz: <b>Jóságodban Istenünk, * hajlékot készítesz a szegénynek.</b> Vö. 11b. vers. (2. tónus)",
-                    "text": "Válasz: <b>Jóságodban Istenünk, * hajlékot készítesz a szegénynek.</b> Vö. 11b. vers. (2. tónus)\n<br>\nElőénekes: Örvendjenek az igazak és ujjongjanak Isten színe előtt, * és örömükben ujjongjanak.<br>\nÉnekeljetek az Istennek, † nevének zsoltárt zengjetek, * valóban Úr az ő neve.<br>\nHívek: Jóságodban Istenünk, * hajlékot készítesz a szegénynek.<br>\n\nE: Árváknak atyja és özvegyek gyámola, * Isten az ő szentséges templomában.<br>\nIsten a hontalannak otthont készít, * a rabnak visszaadja szabadságát.<br>\nH: Jóságodban Istenünk, * hajlékot készítesz a szegénynek.<br>\n\nE: Bőséges esőt adtál, Istenünk, * örökségedbe, ellankadt népedbe új erőt öntöttél.<br>\nLakást adtál nyájadnak azon a földön, * amelyet jóságodban szereztél a szegényeknek, Istenünk.<br>\nH: Jóságodban Istenünk, * hajlékot készítesz a szegénynek."
+                    "response": "Jóságodban Istenünk, * hajlékot készítesz a szegénynek.",
+                    "responseRef": "Vö. 11b. vers",
+                    "tone": "2",
+                    "verses": [
+                        "Örvendjenek az igazak és ujjongjanak Isten színe előtt, * és örömükben ujjongjanak.<br>\nÉnekeljetek az Istennek, † nevének zsoltárt zengjetek, * valóban Úr az ő neve.",
+                        "Árváknak atyja és özvegyek gyámola, * Isten az ő szentséges templomában.<br>\nIsten a hontalannak otthont készít, * a rabnak visszaadja szabadságát.",
+                        "Bőséges esőt adtál, Istenünk, * örökségedbe, ellankadt népedbe új erőt öntöttél.<br>\nLakást adtál nyájadnak azon a földön, * amelyet jóságodban szereztél a szegényeknek, Istenünk."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Jóságodban Istenünk, * hajlékot készítesz a szegénynek.</b> (Vö. 11b. vers. - 2. tónus.)<br>\nElőénekes: Örvendjenek az igazak és ujjongjanak Isten színe előtt, * és örömükben ujjongjanak.<br>\nÉnekeljetek az Istennek, † nevének zsoltárt zengjetek, * valóban Úr az ő neve.<br>\nHívek: <b>Jóságodban Istenünk, * hajlékot készítesz a szegénynek.</b><br>\nE: Árváknak atyja és özvegyek gyámola, * Isten az ő szentséges templomában.<br>\nIsten a hontalannak otthont készít, * a rabnak visszaadja szabadságát.<br>\nH: <b>Jóságodban Istenünk, * hajlékot készítesz a szegénynek.</b><br>\nE: Bőséges esőt adtál, Istenünk, * örökségedbe, ellankadt népedbe új erőt öntöttél.<br>\nLakást adtál nyájadnak azon a földön, * amelyet jóságodban szereztél a szegényeknek, Istenünk.<br>\nH: <b>Jóságodban Istenünk, * hajlékot készítesz a szegénynek.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,15 +83,20 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Kérjük, testvéreim, a szelíd és alázatos szívű Jézustól az alázatosság kegyelmét!<br>\n<br>\nLektor: 1. Add meg Egyházad pásztorainak, hogy a tőled kapott szent hatalommal a rájuk bízott nyáj javát szolgálják!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, hogy a népek vezetői nemzetük közjavának érdekei mellett fontosnak tartsák az egész világ jólétét és békéjét is!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, hogy helyes önismerettel értékeljük magunkat, és ne kívánjunk több megbecsülést, mint amennyit megérdemlünk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, hogy bűneink tudatában kitüntetésnek tekintsük Isten országában az utolsó helyet is!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, hogy az ifjúság tanulékony lélekkel és szorgalmas munkával készüljön elfoglalni helyét a társadalomban!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Add, hogy egyházközségünk hívei megtisztult lélekkel és mélységes alázattal járuljanak szent asztalodhoz!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk és Mesterünk! Te földi életedben nem azt akartad, hogy neked szolgáljanak, hanem magadat megalázva vállaltad a mi üdvösségünk szolgálatát. Óvj meg minket, hogy soha el ne bizakodjunk, és segíts, hogy embertársaink javának előmozdításával keressük tetszésedet! Aki élsz és uralkodol mindörökkön-örökké.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk, szerezzen nekünk mindig \nüdvösséges áldást ez az áldozati adomány,\nhogy ami ebben a misztériumban történik,\nannak ereje életté váljék bennünk.\nKrisztus, a mi Urunk által.\n"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Milyen nagy a te jóságod, Uram,\nmelyet a téged félőknek tartogatsz. (Zsolt 30,20)\n<br><i>Vagy </i><br>\n\nBoldogok a békességszerzök,\nmert Isten fiainak hívják majd őket.\nBoldogok, akiket az igazság miatt üldöznek,\nmert övék a mennyek országa. (Mt 5,9-10)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Mennyei asztalod kenyerével tápláltál minket Urunk, Istenünk.\nKérünk, a szeretetnek ez a tápláléka erősítse szívünket,\nhogy testvéreinkben neked szolgáljunk.\nKrisztus, a mi Urunk által."
                 }
             ],

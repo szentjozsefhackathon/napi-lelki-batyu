@@ -30,11 +30,11 @@
             "readingsId": "BADV03",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Örüljetek az Úrban mindig,\nújra mondom: örüljetek!\nAz Úr közel van!\n(Vö. Fil 4,4.5)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk, te látod,\nhogy néped milyen hűséges lélekkel várja\nUrának születése napját.\nAdd, kérünk, hogy elérkezzünk\naz üdvösség nagy örömére,\ns örvendező lélekkel, áhítatosan ünnepeljünk.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Lk 1,46-48.49-50.53-54",
-                    "teaser": "Válasz: <b>Lelkem <u>uj</u>jongva hirdeti * Istenem<u>nek</u> dicsőségét.</b> (3a. tónus.)",
-                    "text": "Válasz: <b>Lelkem <u>uj</u>jongva hirdeti * Istenem<u>nek</u> dicsőségét.</b> (3a. tónus.)<br>\n<br>\nElőénekes: Magasztalja az én <u>lel</u>kem az Urat, * és szívem ujjong üdvözí<u>tő</u> Istenemben.<br>\nMivel tekintetre méltatta alázatos <u>szol</u>gálóleányát,* íme, mostantól fogva boldognak hirdet en<u>gem</u> minden nemzedék.<br>\nHívek: <b>Lelkem <u>uj</u>jongva hirdeti * Istenem<u>nek</u> dicsőségét.</b><br>\n<br>\nE: Mert nagy dolgot művelt velem <u>ő</u>, aki hatalmas, * ő, a<u>kit</u> Szentnek hívunk.<br>\nNemzedékről nemzedékre <u>meg</u>marad irgalma * azokon, a<u>kik</u> istenfélők.<br>\nHívek: <b>Lelkem <u>uj</u>jongva hirdeti * Istenem<u>nek</u> dicsőségét.</b><br>\n<br>\nE: Az éhezőket minden <u>jó</u>val betölti, * a gazdagokat elbocsát<u>ja</u> üres kézzel.<br>\nGondjába vette <u>gyer</u>mekét, Izraelt, * megemléke<u>zett</u> irgalmáról.<br>\nH: <b>Lelkem <u>uj</u>jongva hirdeti * Istenem<u>nek</u> dicsőségét.</b>"
+                    "response": "Lelkem <u>uj</u>jongva hirdeti * Istenem<u>nek</u> dicsőségét.",
+                    "responseRef": null,
+                    "tone": "3 a",
+                    "verses": [
+                        "Magasztalja az én <u>lel</u>kem az Urat, * és szívem ujjong üdvözí<u>tő</u> Istenemben.<br>\nMivel tekintetre méltatta alázatos <u>szol</u>gálóleányát,* íme, mostantól fogva boldognak hirdet en<u>gem</u> minden nemzedék.",
+                        "Mert nagy dolgot művelt velem <u>ő</u>, aki hatalmas, * ő, a<u>kit</u> Szentnek hívunk.<br>\nNemzedékről nemzedékre <u>meg</u>marad irgalma * azokon, a<u>kik</u> istenfélők.",
+                        "Az éhezőket minden <u>jó</u>val betölti, * a gazdagokat elbocsát<u>ja</u> üres kézzel.<br>\nGondjába vette <u>gyer</u>mekét, Izraelt, * megemléke<u>zett</u> irgalmáról."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Lelkem <u>uj</u>jongva hirdeti * Istenem<u>nek</u> dicsőségét.</b> (3 a. tónus.)<br>\nElőénekes: Magasztalja az én <u>lel</u>kem az Urat, * és szívem ujjong üdvözí<u>tő</u> Istenemben.<br>\nMivel tekintetre méltatta alázatos <u>szol</u>gálóleányát,* íme, mostantól fogva boldognak hirdet en<u>gem</u> minden nemzedék.<br>\nHívek: <b>Lelkem <u>uj</u>jongva hirdeti * Istenem<u>nek</u> dicsőségét.</b><br>\nE: Mert nagy dolgot művelt velem <u>ő</u>, aki hatalmas, * ő, a<u>kit</u> Szentnek hívunk.<br>\nNemzedékről nemzedékre <u>meg</u>marad irgalma * azokon, a<u>kik</u> istenfélők.<br>\nH: <b>Lelkem <u>uj</u>jongva hirdeti * Istenem<u>nek</u> dicsőségét.</b><br>\nE: Az éhezőket minden <u>jó</u>val betölti, * a gazdagokat elbocsát<u>ja</u> üres kézzel.<br>\nGondjába vette <u>gyer</u>mekét, Izraelt, * megemléke<u>zett</u> irgalmáról.<br>\nH: <b>Lelkem <u>uj</u>jongva hirdeti * Istenem<u>nek</u> dicsőségét.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,19 +83,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Imádkozzunk, testvéreim, hogy a tiszta lélek derűjével készülhessünk Megváltónk eljövetelének ünnepére!<br>\n<br>\nLektor: 1. Világosítsd meg, Urunk, Szentatyánkat, N. pápát és püspökeinket, hogy mindig a helyes úton vezessék népedet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Irányítsd az államférfiakat, hogy jóléthez és boldogsághoz segítsék a nemzeteket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Áraszd el tanításod fényével az oltár körül egybegyűlt híveket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Töltsd el a keresztény szeretet melegével otthonainkat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Tedd boldoggá elhunyt testvéreinket örök világosságod által!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk! Keresztelő János tanúságot tett szent Fiad eljöveteléről. Add, hogy örömmel fogadjuk őt a földön, és boldogító látását élvezhessük a mennyben! Aki él és uralkodik mindörökkön-örökké.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Kérünk, Urunk, álljon előtted szüntelenül\nodaadó lélekkel bemutatott áldozatunk,\nvalósítsa meg az általad rendelt szent misztériumot,\nés hatékonyan munkálja bennünk az üdvösséget.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "<i>\nII. ADVENTI PREFÁCIÓ<br>\nKettős várakozás Krisztusra<br>\n\nA következő prefációt <b>december  17-e és 24-e közötti</b> időszaki misékben mondjuk, valamint az ugyanebben az időben végzett egyéb misékben, amelyeknek nincs saját prefációjuk.</i><br><br>\n\nAz Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható, örök Isten:\n  Krisztus, a mi Urunk által.\n<br>\nŐt előre hirdette a próféták szózata,\nés kimondhatatlan szeretettel hordozta a Szűzanya,\naz ő közeledtét jelezte Keresztelő János, majd bizonyságot tett arról,\nhogy már hozzánk érkezett.<br>\nÖ megadja nekünk, hogy születésének ünnepét örvendezve várjuk, és így imádságban virrasztva,\ndicséretében ujjongva találjon minket.<br>\nÉs ezért mi is, miként az angyalok és főangyalok,\na trónod körül álló hatalmas égi szellemek,\nés minden seregek a mennyben,\n(a te) dicsőséged himnuszát zengjük, és velük együtt vég nélkül mondjuk (énekeljük):"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Mondjátok: Ti, csüggedt szívűek,\nlegyetek erősek és ne féljetek!\nÍme, a mi Istenünk eljön, és megszabadít minket. \n(Vö. Iz 35,4)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Kegyességedért esedezünk, Urunk,\nhogy ez az isteni erőforrás mossa le bűneinket,\nés készítsen elő a közelgő ünnepekre.\nKrisztus, a mi Urunk által."
                 }
             ],

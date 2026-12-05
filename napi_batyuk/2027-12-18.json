@@ -30,11 +30,11 @@
             "readingsId": "12-18",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Eljön Krisztus, a mi Királyunk,\naz eljövendő Bárány, akit Keresztelő János hirdetett."
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Mindenható Istenünk,\na bűn szolgaságra vetett minket,\nés így ősidők óta igája alatt görnyedünk.\nEngedd, hogy Fiad születésének várva várt ünnepe\nszabaddá tegyen minket.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 71,2.12-13.18-19",
-                    "teaser": "Válasz: <b>(A Messiáskirály) napjaiban az igazság virága <u>nyí</u>lik, * és teljes béke lesz a <u>vi</u>lág végéig!</b> (Vö. 7 vers. – 5. tónus)",
-                    "text": "Válasz: <b>(A Messiáskirály) napjaiban az igazság virága <u>nyí</u>lik, * és teljes béke lesz a <u>vi</u>lág végéig!</b> (Vö. 7 vers. – 5. tónus)<br>\nElőénekes: Istenem, ítéletedet add át a <u>ki</u>rálynak: * és igazságodat a <u>ki</u>rály Fiának,<br>\nhogy igazságosan ítélkezzék <u>né</u>peden, * és méltányosan <u>min</u>den szegényen.<br>\nHívek: <b>(A Messiáskirály) napjaiban az igazság virága <u>nyí</u>lik, * és teljes béke lesz a <u>vi</u>lág végéig!</b><br>\nE: Megszabadítja a szegényt, aki hozzá <u>ki</u>ált, * a nyomorultat, akin <u>nem</u> segít senki. <br>\nKíméli a kicsinyt és a <u>gyen</u>gét, * a szűkölködőt meg<u>se</u>gíti.<br>\nH: <b>(A Messiáskirály) napjaiban az igazság virága <u>nyí</u>lik, * és teljes béke lesz a <u>vi</u>lág végéig!</b><br>\nE: Áldott legyen a Úr, Izrael <u>Is</u>tene, * aki egyedül <u>mű</u>vel csodákat. <br>\nÁldott legyen fölséges neve <u>ö</u>rökké, * fölségével teljék be az egész föld. <u>Úgy</u> legyen! Ámen.<br>\nH: <b>(A Messiáskirály) napjaiban az igazság virága <u>nyí</u>lik, * és teljes béke lesz a <u>vi</u>lág végéig!</b>"
+                    "response": "(A Messiáskirály) napjaiban az igazság virága <u>nyí</u>lik, * és teljes béke lesz a <u>vi</u>lág végéig!",
+                    "responseRef": "Vö. 7 vers",
+                    "tone": "5",
+                    "verses": [
+                        "Istenem, ítéletedet add át a <u>ki</u>rálynak: * és igazságodat a <u>ki</u>rály Fiának,<br>\nhogy igazságosan ítélkezzék <u>né</u>peden, * és méltányosan <u>min</u>den szegényen.",
+                        "Megszabadítja a szegényt, aki hozzá <u>ki</u>ált, * a nyomorultat, akin <u>nem</u> segít senki.<br>\nKíméli a kicsinyt és a <u>gyen</u>gét, * a szűkölködőt meg<u>se</u>gíti.",
+                        "Áldott legyen a Úr, Izrael <u>Is</u>tene, * aki egyedül <u>mű</u>vel csodákat.<br>\nÁldott legyen fölséges neve <u>ö</u>rökké, * fölségével teljék be az egész föld. <u>Úgy</u> legyen! Ámen."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>(A Messiáskirály) napjaiban az igazság virága <u>nyí</u>lik, * és teljes béke lesz a <u>vi</u>lág végéig!</b> (Vö. 7 vers. - 5. tónus.)<br>\nElőénekes: Istenem, ítéletedet add át a <u>ki</u>rálynak: * és igazságodat a <u>ki</u>rály Fiának,<br>\nhogy igazságosan ítélkezzék <u>né</u>peden, * és méltányosan <u>min</u>den szegényen.<br>\nHívek: <b>(A Messiáskirály) napjaiban az igazság virága <u>nyí</u>lik, * és teljes béke lesz a <u>vi</u>lág végéig!</b><br>\nE: Megszabadítja a szegényt, aki hozzá <u>ki</u>ált, * a nyomorultat, akin <u>nem</u> segít senki.<br>\nKíméli a kicsinyt és a <u>gyen</u>gét, * a szűkölködőt meg<u>se</u>gíti.<br>\nH: <b>(A Messiáskirály) napjaiban az igazság virága <u>nyí</u>lik, * és teljes béke lesz a <u>vi</u>lág végéig!</b><br>\nE: Áldott legyen a Úr, Izrael <u>Is</u>tene, * aki egyedül <u>mű</u>vel csodákat.<br>\nÁldott legyen fölséges neve <u>ö</u>rökké, * fölségével teljék be az egész föld. <u>Úgy</u> legyen! Ámen.<br>\nH: <b>(A Messiáskirály) napjaiban az igazság virága <u>nyí</u>lik, * és teljes béke lesz a <u>vi</u>lág végéig!</b>"
                 },
                 {
                     "short_title": "alleluja",
@@ -67,24 +75,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Hívek könyörgése",
+                    "short_title": "egyetemes könyörgések",
                     "title": null,
                     "text": "Pap: Imádkozzunk Jézus Krisztushoz, aki a mi üdvösségünkért emberré lett.<br>\n<br>\nLektor: 1. Szent néped Pásztora, Krisztus, aki Mózesnek a Sínai-hegyen törvényt adtál: Jöjj, tárd ki karodat, hogy megválts minket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Hozz békét, Urunk, a szívekbe, hogy megszűnjenek a viszálykodások és a háborúk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Tégy minket is békességed követeivé embertársaink között!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, hogy olyankor is elfogadjuk indításaidat, amikor azok nem egyeznek elképzeléseinkkel!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Ne engedd, hogy együttérzés nélkül elmenjünk mások szenvedései mellett!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mert Tebenned jött el hozzánk az isteni világosság, téged dicsérünk és áldunk most és mindörökké.<br>\nHívek: Ámen."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk,\na szent áldozat, amelyet most neked bemutatunk,\ntegyen kedvessé minket színed előtt,\nhogy részesüljünk Fiad örök életében,\naki halandó természetünket magára véve, meggyógyította azt.\nAki él és uralkodik mindörökkön örökké."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "<i>Krisztus kettős várása\n<br>\n30. A következő prefációt december  17-e és 24-e közötti időszaki misékben mondjuk, valamint az ugyanebben az időben végzett egyéb misékben, amelyeknek nincs saját prefációjuk.</i><br><br>\n\nAz Úr legyen veletek. H.: És a te lelkeddel.<br>\nEmeljük föl szívünket. H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek. H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazsákos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható, örök Isten:\n  Krisztus, a mi Urunk által.<br>\n\nŐt előre hirdette a próféták szózata,\nés kimondhatatlan szeretettel hordozta a Szűzanya,\naz ő közeledtét jelezte Keresztelő János,\n–    majd bizonyságot tett ARról,\n  hogy már hozzánk érkezett.\nŐ megadja nekünk, hogy születésének ünnepét örvendezve várjuk,\n–    és így imádságban VIRrasztva,\n  dicséretében ujjongva találjon minket.\n<br>\n(És) Ezért mi is, miként az angyalok és főangyalok,\na trónod körül álló hatalmas égi szellemek,\nés minden seregek a mennyben,\n(a te) dicsőséged himnuszát zengjük,\n–    és velük EGyütt\n  vég nélkül mondjuk: (énekeljük:)"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Emmánuelnek fogják nevezni,\nami annyit jelent: Velünk az Isten. (Mt 1,23)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Urunk, Istenünk,\nadd, hogy befogadjuk lelkünk templomába irgalmas Üdvözítőnket,\nés így megváltásunk közelgő ünnepére\nméltó tisztelettel készüljünk.\nKrisztus, a mi Urunk által."
                 }
             ],

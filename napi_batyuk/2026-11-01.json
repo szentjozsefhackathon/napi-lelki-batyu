@@ -30,11 +30,11 @@
             "readingsId": "11-01",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Misekönyv 734. oldal<br>Örvendezzünk mindnyájan az Úrban\nünnepi napot ülvén Mindenszentek tiszteletére,\nkiknek ünnepén örülnek az angyalok,\nés magasztalják az Istennek Fiát."
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Mindenható, örök Isten, te megadtad,\nhogy egy napon ünnepeljük minden szented dicsőségét.\nKérünk, hogy sokszoros közbenjárásukra\nbőven áraszd reánk nagy irgalmadat.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 23,1-2.3-4ab.5-6",
-                    "teaser": "Válasz: <b>Ez az istenkeresők népe, * mely látni kívánja arcodat, Uram.</b> (Vö. 6. vers. - 5. tónus)",
-                    "text": "Válasz: <b>Ez az istenkeresők népe, * mely látni kívánja arcodat, Uram.</b> (Vö. 6. vers. - 5. tónus)<br>\nElőénekes: Az Úré a föld, és ami betölti, * a földkerekség, és minden lakója.<br>\nAlapjait ő ágyazta tengerek mélyébe, * s a vizek árján ő tartja szilárdan.<br>\nHívek: Ez az istenkeresők népe, * mely látni kívánja arcodat, Uram.<br>\nE: Ki mehet föl az Úr hegyére, * ki állhat meg az ő szent helyén. <br>\nAki ártatlan kezű, tiszta szívű, * akinek az esze nem jár csaláson.<br>\nH: Ez az istenkeresők népe, * mely látni kívánja arcodat, Uram.<br>\nE: Az nyer áldást az Úrtól, * és megigazulást üdvözítő Istenétől.<br>\nEz az istenkeresők népe, * amely arcát kutatja Jákob Istenének. <br>\nH: Ez az istenkeresők népe, * mely látni kívánja arcodat, Uram."
+                    "response": "Ez az istenkeresők népe, * mely látni kívánja arcodat, Uram.",
+                    "responseRef": "Vö. 6. vers",
+                    "tone": "5",
+                    "verses": [
+                        "Az Úré a föld, és ami betölti, * a földkerekség, és minden lakója.<br>\nAlapjait ő ágyazta tengerek mélyébe, * s a vizek árján ő tartja szilárdan.",
+                        "Ki mehet föl az Úr hegyére, * ki állhat meg az ő szent helyén.<br>\nAki ártatlan kezű, tiszta szívű, * akinek az esze nem jár csaláson.",
+                        "Az nyer áldást az Úrtól, * és megigazulást üdvözítő Istenétől.<br>\nEz az istenkeresők népe, * amely arcát kutatja Jákob Istenének."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Ez az istenkeresők népe, * mely látni kívánja arcodat, Uram.</b> (Vö. 6. vers. - 5. tónus.)<br>\nElőénekes: Az Úré a föld, és ami betölti, * a földkerekség, és minden lakója.<br>\nAlapjait ő ágyazta tengerek mélyébe, * s a vizek árján ő tartja szilárdan.<br>\nHívek: <b>Ez az istenkeresők népe, * mely látni kívánja arcodat, Uram.</b><br>\nE: Ki mehet föl az Úr hegyére, * ki állhat meg az ő szent helyén.<br>\nAki ártatlan kezű, tiszta szívű, * akinek az esze nem jár csaláson.<br>\nH: <b>Ez az istenkeresők népe, * mely látni kívánja arcodat, Uram.</b><br>\nE: Az nyer áldást az Úrtól, * és megigazulást üdvözítő Istenétől.<br>\nEz az istenkeresők népe, * amely arcát kutatja Jákob Istenének.<br>\nH: <b>Ez az istenkeresők népe, * mely látni kívánja arcodat, Uram.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,24 +83,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Hívek könyörgése",
+                    "short_title": "egyetemes könyörgések",
                     "title": "20. MINDENSZENTEK ÜNNEPÉRE (november 1.)",
                     "text": "Pap: Imádkozzunk, testvéreim, a mai szép ünnepen mennyei Atyánkhoz, és kérjük Isten minden szentjét is, hogy közbenjárásukkal támogassák könyörgésünket!<br>\n<br>\nLektor: 1. Add, Urunk, hogy néped – szentjeid példájára – minden erejével építse a te országodat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, Urunk, hogy a népek vezetői kitartóan fáradozzanak a rájuk bízottak földi boldogulásáért és békéjéért!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, Urunk, hogy a szentek hősies példája lelkesítse híveidet, és irányítsa őket az életszentség útjára!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, Urunk, hogy a szentek közbenjárása segítse szenvedő, beteg és gondokkal küzdő embertársainkat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. S végül engedd, hogy meghalt testvéreinkkel együtt mi is részesüljünk a szentek dicsőségében!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Istenünk! Te mindannyiunkat meghívtál szentjeid közé. Add kegyelmedet, hogy az ő útjukat járjuk a földön, és társaságukban elnyerjük a boldog örökkévalóságot. Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk, fogadd tetszéssel áldozati adományainkat,\namelyeket minden szented tiszteletére felajánlunk.\nHisszük, hogy ők már eljutottak a boldog halhatatlanságba;\nengedd éreznünk, hogy közbenjárnak üdvösségünkért.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "Misekönyv 735. oldal<br>\n<i>Anyánknak, a mennyei Jeruzsálemnek dicsősége.</i><br><br>\nAz Úr legyen veletek. H.: És a te lelkeddel.<br>\nEmeljük föl szívünket. H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek. H.: Méltó és igazságos.<br>\n \n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\n–  mi Urunk, szentséges ATYánk,\nmindenható, örök Isten:\n<br>\nMert a te jóságodból ünnepeljük a mai napon a dicsőség városát,\na mennyei Jeruzsálemet, mely anyánk és végső célunk,\n –  hol megdicsőült testvéreink kórusa\nmindörökké magasztal téged.<br>\nMi valamennyien, akik a hit fényében a földi élet zarándokútját járjuk,\nnagy buzgósággal törekszünk e szent városba,\nés örvendünk, hogy az Egyház tagjait ilyen dicsőség várta,\n–  s hogy gyarló embervoltunknak a szentekben adtál\npártfogót és példaképet.\n<br>\n(És) Ezért velük és az angyalok ünneplő kórusával együtt\n–  magasztalunk Téged,\nés hangos szóval mondjuk (zengjük):"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Boldogok a tiszta szívűek, mert meglátják az Istent.\nBoldogok a békességben élők, mert Isten fiainak hívják majd őket.\nBoldogok, akik üldözést szenvednek az igazságért,\nmert övék a mennyek országa. (Mt 5,8-10)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Mindenható Istenünk,\na te végtelen szentségedet csodáljuk és tiszteljük minden szentedben.\nAdd kegyelmedet,\nhogy szentté legyünk szereteted teljességében,\nés innét, a földi zarándokok asztalától\neljussunk a mennyei haza lakomájára.\nKrisztus, a mi Urunk által."
                 }
             ],

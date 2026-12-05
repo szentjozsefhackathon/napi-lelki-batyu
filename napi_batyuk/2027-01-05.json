@@ -41,8 +41,17 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 99,2.3.4.5",
-                    "teaser": "Válasz: <b>Ujjongjatok az Úrnak, * minden földek!</b> 2a. vers.",
-                    "text": "Válasz: <b>Ujjongjatok az Úrnak, * minden földek!</b> 2a. vers.<br>\nElőénekes: Ujjongjatok az Úrnak, minden földek, * szolgáljatok az Úrnak vigassággal! <br>\nJáruljatok színe elé * vidám énekszóval!<br>\nHívek: Ujjongjatok az Úrnak, * minden földek!<br>\nE: Tudjátok meg, hogy az Úr az Isten, * övé vagyunk, ő alkotott minket.<br> \nAz ő népe vagyunk, * legelőjének nyája.<br>\nH: Ujjongjatok az Úrnak, * minden földek!<br>\nE: Énekszóval lépjünk be házának ajtaján, * himnuszokkal templomába.<br>\nAdjatok hálát néki, * szent nevére áldást mondjatok!<br>\nH: Ujjongjatok az Úrnak, * minden földek!<br>\nE: Valóban jó az Úr, † irgalma örökké megmarad, * és hűsége nemzedékről nemzedékre.<br>\nH: Ujjongjatok az Úrnak, * minden földek!"
+                    "response": "Ujjongjatok az Úrnak, * minden földek!",
+                    "responseRef": "2a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Ujjongjatok az Úrnak, minden földek, * szolgáljatok az Úrnak vigassággal!<br>\nJáruljatok színe elé * vidám énekszóval!",
+                        "Tudjátok meg, hogy az Úr az Isten, * övé vagyunk, ő alkotott minket.<br>\nAz ő népe vagyunk, * legelőjének nyája.",
+                        "Énekszóval lépjünk be házának ajtaján, * himnuszokkal templomába.<br>\nAdjatok hálát néki, * szent nevére áldást mondjatok!",
+                        "Valóban jó az Úr, † irgalma örökké megmarad, * és hűsége nemzedékről nemzedékre."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Ujjongjatok az Úrnak, * minden földek!</b> (2a. vers.)<br>\nElőénekes: Ujjongjatok az Úrnak, minden földek, * szolgáljatok az Úrnak vigassággal!<br>\nJáruljatok színe elé * vidám énekszóval!<br>\nHívek: <b>Ujjongjatok az Úrnak, * minden földek!</b><br>\nE: Tudjátok meg, hogy az Úr az Isten, * övé vagyunk, ő alkotott minket.<br>\nAz ő népe vagyunk, * legelőjének nyája.<br>\nH: <b>Ujjongjatok az Úrnak, * minden földek!</b><br>\nE: Énekszóval lépjünk be házának ajtaján, * himnuszokkal templomába.<br>\nAdjatok hálát néki, * szent nevére áldást mondjatok!<br>\nH: <b>Ujjongjatok az Úrnak, * minden földek!</b><br>\nE: Valóban jó az Úr, † irgalma örökké megmarad, * és hűsége nemzedékről nemzedékre.<br>\nH: <b>Ujjongjatok az Úrnak, * minden földek!</b>"
                 },
                 {
                     "short_title": "alleluja",
@@ -60,7 +69,7 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Hívek könyörgése",
+                    "short_title": "egyetemes könyörgések",
                     "title": null,
                     "text": "Pap: Forduljunk bizalommal Jézus Krisztushoz, aki kinyilatkoztatta nekünk az Atyát:<br>\n<br>\nLektor: 1. Támogasd Egyházadat, hogy Szentlelked által az Atyával való közösségre vezesse az embereket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Segítsd országunk vezetőit, hogy munkájukat saját érdekeik helyett mindenkor a rájuk bízottak javára végezzék!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, hogy a hit nélkül felnövekvők közül minél többen rád találjanak!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Segítsd a szerzeteseket, hogy rendi karizmájukhoz hűségesek maradjanak, és folytonosan növekedjenek kegyelmedben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Irgalmasan emeld magadhoz mindazokat, akiket váratlanul ragadott el a halál!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mert te folytonosan közbenjársz értünk az Atyánál, fogadd dicsérő szavunkat! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen."
                 }

@@ -30,11 +30,11 @@
             "readingsId": "BNAB01",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Misekönyv 168. oldal<br>\nHa hozzám kiált, én meghallgatom;\nmegmentem és megdicsőítem,\nbetöltőm őt napok hosszú sorával. \n(Vö. Zsolt 90,15-16)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Add meg nekünk, mindenható Istenünk,\nhogy a nagyböjti szent időszak\névente visszatérő gyakorlatai által\neljuthassunk Krisztus titkainak megértésére,\nés méltó keresztény élettel igazodjunk hozzá.\nA mi Urunk, Jézus Krisztus, a te Fiad által, \naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 24,4bc-5ab.6-7c.8-9",
-                    "teaser": "Válasz: <b>Uram, minden utad irgalom és <u>hű</u>ség, * azoknak, kik szövetséged tör<u>vé</u>nyét megtartják.</b> (8 G. tónus.)",
-                    "text": "Válasz: <b>Uram, minden utad irgalom és <u>hű</u>ség, * azoknak, kik szövetséged tör<u>vé</u>nyét megtartják.</b> (8 G. tónus.)<br>\n\nElőénekes: Utaidat, Uram, mutasd meg <u>né</u>kem, * ösvényeidre ta<u>níts</u> meg engem.<br>\nTaníts és vezess igazságod <u>sze</u>rint, * mert te vagy üdvö<u>zí</u>tő Istenem.<br>\nHívek: <b>Uram, minden utad irgalom és <u>hű</u>ség, * azoknak, kik szövetséged tör<u>vé</u>nyét megtartják.</b><br>\n\nE: Irgalmasságodról emlékezzél meg, <u>U</u>ram, * és könyörületességedről, mely ö<u>rök</u>től való.<br>\nJóságodban, <u>U</u>ram, * gondolj rám <u>ir</u>galommal.<br>\nH: <b>Uram, minden utad irgalom és <u>hű</u>ség, * azoknak, kik szövetséged tör<u>vé</u>nyét megtartják.</b><br>\n\nE: Az Úr igazságos és </u>jó</u>ságos, * ezért a bűnösöknek is <u>u</u>tat mutat.<br>\nAz alázatost a jóban <u>ve</u>zérli, * a szelídet út<u>já</u>ra tanítja.<br>\nH: <b>Uram, minden utad irgalom és <u>hű</u>ség, * azoknak, kik szövetséged tör<u>vé</u>nyét megtartják.</b>"
+                    "response": "Uram, minden utad irgalom és <u>hű</u>ség, * azoknak, kik szövetséged tör<u>vé</u>nyét megtartják.",
+                    "responseRef": null,
+                    "tone": "8 G",
+                    "verses": [
+                        "Utaidat, Uram, mutasd meg <u>né</u>kem, * ösvényeidre ta<u>níts</u> meg engem.<br>\nTaníts és vezess igazságod <u>sze</u>rint, * mert te vagy üdvö<u>zí</u>tő Istenem.",
+                        "Irgalmasságodról emlékezzél meg, <u>U</u>ram, * és könyörületességedről, mely ö<u>rök</u>től való.<br>\nJóságodban, <u>U</u>ram, * gondolj rám <u>ir</u>galommal.",
+                        "Az Úr igazságos és </u>jó</u>ságos, * ezért a bűnösöknek is <u>u</u>tat mutat.<br>\nAz alázatost a jóban <u>ve</u>zérli, * a szelídet út<u>já</u>ra tanítja."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Uram, minden utad irgalom és <u>hű</u>ség, * azoknak, kik szövetséged tör<u>vé</u>nyét megtartják.</b> (8 G. tónus.)<br>\nElőénekes: Utaidat, Uram, mutasd meg <u>né</u>kem, * ösvényeidre ta<u>níts</u> meg engem.<br>\nTaníts és vezess igazságod <u>sze</u>rint, * mert te vagy üdvö<u>zí</u>tő Istenem.<br>\nHívek: <b>Uram, minden utad irgalom és <u>hű</u>ség, * azoknak, kik szövetséged tör<u>vé</u>nyét megtartják.</b><br>\nE: Irgalmasságodról emlékezzél meg, <u>U</u>ram, * és könyörületességedről, mely ö<u>rök</u>től való.<br>\nJóságodban, <u>U</u>ram, * gondolj rám <u>ir</u>galommal.<br>\nH: <b>Uram, minden utad irgalom és <u>hű</u>ség, * azoknak, kik szövetséged tör<u>vé</u>nyét megtartják.</b><br>\nE: Az Úr igazságos és </u>jó</u>ságos, * ezért a bűnösöknek is <u>u</u>tat mutat.<br>\nAz alázatost a jóban <u>ve</u>zérli, * a szelídet út<u>já</u>ra tanítja.<br>\nH: <b>Uram, minden utad irgalom és <u>hű</u>ség, * azoknak, kik szövetséged tör<u>vé</u>nyét megtartják.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,19 +83,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Kérjük, testvéreim, Megváltónkat, hogy kegyelmével szívesen vállaljuk az önmegtagadás gyakorlását, és tisztítsuk meg lelkünket a bűnbánattal!<br>\n<br>\nLektor: 1. A bűnbánatban eltöltött nagyböjti szent idő szolgáljon lelkünk megújulására!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Püspökeink és papjaink hozzanak meg minden áldozatot a lelkek megmentésére!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Híveid megbocsátó szeretete által növekedjék a földön a béke és az egyetértés!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Önmegtagadásaink és áldozatvállalásaink növeljék bennünk a lélek erejét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Önzetlen szeretetünk által tegyük boldogabbá családjaink életét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Jézus Krisztus! Böjtölésed és önfeláldozásod példája mutatja, hogy az üdvösséget lemondás nélkül el nem érhetjük. Segíts tehát, hogy bűnbánó és áldozatos életet éljünk! Aki élsz és uralkodol mindörökkön-örökké.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk,\ntégy méltóvá minket az áldozati adományok felajánlására,\namelyekkel az áldott nagyböjti időszak kezdetét ünnepeljük.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "<i>Krisztus megkísértéséről</i> Misekönyv 168. oldal<br>\nAz Úr legyen veletek.<br>   \nH.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>   \nH.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>   \nH.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható örök Isten:\n– Krisztus, a mi Urunk által.\n<br>\n(Ő) Amikor negyven napon át a földi tápláléktól megtartóztatta magát,\n –  megszentelte böjtjével\naz önfegyelmezésnek ezt a módját.<br>\nA sátán minden cselvetését legyőzve megtanított arra,\nhogy ellenálljunk a romlás kovászának, \n–  így méltó lélekkel ünnepeljük \na húsvét szent titkát,\nés az örök húsvétra is eljussunk.<br>\nMi ezért az angyalok és szentek kórusával együtt,\n–  dicséreted himnuszát zengjük,\nés vég nélkül mondjuk (énekeljük):"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Nem csak kenyérrel él az ember,\nhanem minden igével,\namely Isten ajkáról származik!\n(Mt 4,4)\n<br>\n<i>Vagy</i><br>\nSzárnyaival beárnyékoz téged az Úr,\nés tollai alatt menedékre találsz. \n(Vö. Zsolt 90,4)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Istenünk, te mennyei kenyérrel tápláltál minket,\namely élteti a hitet, megszilárdítja a reményt\nés erősíti a szeretetet.\nKérünk, taníts meg bennünket éhezni\naz igazi és élő Kenyérre, és add,\nhogy élni tudjunk minden igéből,\namely ajkadról származik.\nKrisztus, a mi Urunk által.\n\n<br><br>\nKönyörgés a népért:\n<br>\nKérünk, Istenünk,\nszálljon a te népedre bőséges áldásod,\nhogy reménye a szorongatás idején növekedjék,\nerénye a kísértés idején erősödjék,\nés így részese legyen örök megváltásodnak.\nKrisztus, a mi Urunk által."
                 }
             ],

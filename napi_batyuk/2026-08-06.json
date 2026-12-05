@@ -30,11 +30,11 @@
             "readingsId": "08-06",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Misekönyv 669. oldal<br>\nA ragyogó felhőben megjelent a Szentlélek,\nés az Atya hangja hallatszott:\nEz az én szeretett Fiam, akiben kedvem telik, őt hallgassátok. (Vö. Mt 17,5)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk, te egyszülött Fiad dicsőséges színeváltozásakor\nMózes és Illés tanúságtételével\nerősítetted meg hitünk szent titkait,\nés csodálatos reménységet nyújtottál,\nhogy gyermekeiddé fogadsz minket.\nAdd meg nekünk,\nhogy szeretett Fiad szavára hallgatva,\ntársörökösei lehessünk Krisztusnak.\nAki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -52,8 +52,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 96,1-2.5-6.9",
-                    "teaser": "Válasz: <b>Ki<u>rály</u> az Úr! * Legfölségesebb <u>az</u> egész világon!</b> (6. tónus)",
-                    "text": "Válasz: <b>Ki<u>rály</u> az Úr! * Legfölségesebb <u>az</u> egész világon!</b> (6. tónus)<br>\n\nElőénekes: Király az <u>Úr</u>! † Ujjong<u>jon</u> a föld, * és örvend<u>jen</u> minden sziget!<br>\nHomály és felhő lebegi <u>őt</u> körül, * trónját jog és igaz<u>ság</u> tartja szilárdan.<br>\nHívek: <b>Ki<u>rály</u> az Úr! * Legfölségesebb <u>az</u> egész világon!</b><br>\n\nE: A földkerekséget bevilágítják vil<u>lá</u>mai, * a föld látja <u>és</u> beleremeg.<br>\nA hegyek viaszként szétfolynak az Úr ar<u>ca</u> előtt, * az egész föld az <u>Úr</u> színe előtt.<br>\nH: <b>Ki<u>rály</u> az Úr! * Legfölségesebb <u>az</u> egész világon!</b><br>\n\nE: Igazságosságát hirdetik <u>az</u> egek, * és dicsőségét meg<u>lát</u>ják a népek.<br>\nMert te vagy, Uram, a legfölségesebb az e<u>gész</u> világon, * messze fölségesebb <u>vagy</u> minden istennél!<br>\nH: <b>Ki<u>rály</u> az Úr! * Legfölségesebb <u>az</u> egész világon!</b>"
+                    "response": "Ki<u>rály</u> az Úr! * Legfölségesebb <u>az</u> egész világon!",
+                    "responseRef": null,
+                    "tone": "6",
+                    "verses": [
+                        "Király az <u>Úr</u>! † Ujjong<u>jon</u> a föld, * és örvend<u>jen</u> minden sziget!<br>\nHomály és felhő lebegi <u>őt</u> körül, * trónját jog és igaz<u>ság</u> tartja szilárdan.",
+                        "A földkerekséget bevilágítják vil<u>lá</u>mai, * a föld látja <u>és</u> beleremeg.<br>\nA hegyek viaszként szétfolynak az Úr ar<u>ca</u> előtt, * az egész föld az <u>Úr</u> színe előtt.",
+                        "Igazságosságát hirdetik <u>az</u> egek, * és dicsőségét meg<u>lát</u>ják a népek.<br>\nMert te vagy, Uram, a legfölségesebb az e<u>gész</u> világon, * messze fölségesebb <u>vagy</u> minden istennél!"
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Ki<u>rály</u> az Úr! * Legfölségesebb <u>az</u> egész világon!</b> (6. tónus.)<br>\nElőénekes: Király az <u>Úr</u>! † Ujjong<u>jon</u> a föld, * és örvend<u>jen</u> minden sziget!<br>\nHomály és felhő lebegi <u>őt</u> körül, * trónját jog és igaz<u>ság</u> tartja szilárdan.<br>\nHívek: <b>Ki<u>rály</u> az Úr! * Legfölségesebb <u>az</u> egész világon!</b><br>\nE: A földkerekséget bevilágítják vil<u>lá</u>mai, * a föld látja <u>és</u> beleremeg.<br>\nA hegyek viaszként szétfolynak az Úr ar<u>ca</u> előtt, * az egész föld az <u>Úr</u> színe előtt.<br>\nH: <b>Ki<u>rály</u> az Úr! * Legfölségesebb <u>az</u> egész világon!</b><br>\nE: Igazságosságát hirdetik <u>az</u> egek, * és dicsőségét meg<u>lát</u>ják a népek.<br>\nMert te vagy, Uram, a legfölségesebb az e<u>gész</u> világon, * messze fölségesebb <u>vagy</u> minden istennél!<br>\nH: <b>Ki<u>rály</u> az Úr! * Legfölségesebb <u>az</u> egész világon!</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -100,24 +108,24 @@
                     }
                 ],
                 {
-                    "short_title": "Hívek könyörgése",
+                    "short_title": "egyetemes könyörgések",
                     "title": "12. URUNK SZÍNEVÁLTOZÁSA ÜNNEPÉRE (Augusztus 6.)",
                     "text": "Pap: Kérjük, testvéreim, Teremtő Istenünket, hogy őrizze és növelje bennünk a megszentelő kegyelmet, és földi életünkön ragyogjon át Istennek ez a természetfeletti ajándéka!<br>\n<br>\nLektor: 1. Add, Urunk, hogy napról napra növekedjünk a hitben, a reményben és a szeretetben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Engedd, hogy megismerjük szeretett Fiadat és hallgassunk szavára!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, hogy a megszentelő kegyelem formálja át gondolatainkat, szavainkat és cselekedeteinket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, hogy felebaráti szeretettel tegyünk tanúságot keresztény hitünkről!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Engedd, Urunk, hogy gyarló emberi testünkben megdicsőüljön az anyagvilág!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Jóságos Atyánk! Szeretett Fiadban az igazság teljességét és az üdvösség reményét adtad nekünk. Kérünk, engedd, hogy mindig a te tanításod által éljünk, és soha semmi le ne téríthessen minket az üdvösség útjairól. Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "felajánló könyörgés",
                     "text": "Kérünk, Istenünk, szenteld meg adományainkat,\namelyeket bemutatunk neked\negyszülött Fiad dicsőséges színeváltozásának ünnepén.\nTisztíts meg minket a bűn szennyétől\naz ő tündöklő ragyogásával.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "Misekönyv 670. oldal<br>\n<i>A színeváltozás misztériuma.</i><br>\nAz Úr legyen veletek.\tH.: És a te lelkeddel.<br>\nEmeljük föl szívünket.\tH.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.\tH.: Méltó és igazságos.\n<br>\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható, örök Isten:\n– Krisztus, a mi Urunk által.\n<br>\nŐ a kiválasztott tanúk előtt isteni dicsőségét feltárta,\nés ragyogó fénybe öltöztette a mienkhez hasonló testét,\nhogy a tanítványok szívét a kereszt botrányától megóvja,\nés önmagában mint az Egyház Fejében\n–  mutassa meg a dicsőségnek azt a fényét,\namely majd egyszer beragyogja az Egyház egész testét.\n<br>\n(És) Ezért a mennyei hatalmas angyalokkal együtt\na földön mi is szüntelenül magasztalunk téged,\n–  fölségedet dicsérjük,\nés hangos szóval vég nélkül mondjuk (zengjük):"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Amikor ismét megjelenik az Úr,\nhasonlók leszünk hozzá,\nmert úgy látjuk majd őt, amint van. \n(Vö. 1Jn 3,2)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Kérünk, Istenünk,\nhogy a mennyei táplálék, amelyet magunkhoz vettünk,\nalakítson minket hasonlóvá szent Fiadhoz,\nakinek isteni dicsőségét\nszíneváltozásával akartad megmutatni.\nAki él és uralkodik mindörökkön örökké."
                 }
             ],

@@ -30,11 +30,11 @@
             "readingsId": "AEVK18",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Istenem, jöjj segítségemre,\nUram, siess, segíts meg engem!\nSegítőm és szabadítom te vagy,\nén Istenem, ne késlekedj! (Zsolt 69,2.6)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Urunk, boldogan vallunk téged\nteremtő és gondviselő Istenünknek.\nOltalmazd mindenkor híveidet:\nújítsd meg kegyelmi adományaidat bennünk,\nés megújult életünket őrizd meg jóságosán.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 144,8-9.15-16.17-18",
-                    "teaser": "Válasz: <b>Megnyitod kezedet, <u>Is</u>tenem, * és <u>táp</u>lálsz minket.</b> (5. tónus.)",
-                    "text": "Válasz: <b>Megnyitod kezedet, <u>Is</u>tenem, * és <u>táp</u>lálsz minket.</b> (5. tónus.)<br>\n\nElőénekes: Irgalmas az Úr és <u>ke</u>gyelmes, * nagy irgalmú és <u>hos</u>szan tűrő.<br>\nAz Úr mindenkihez <u>jó</u>ságos, * és irgalmas <u>min</u>den művéhez.<br>\nHívek: <b>Megnyitod kezedet, <u>Is</u>tenem, * és <u>táp</u>lálsz minket.</b><br>\n\nE: Mindenek szeme bízón <u>rád</u> tekint, * és te enni adsz nekik <u>kel</u>lő időben.<br>\nMegnyitod <u>ke</u>zedet, * és javaiddal eltöltesz <u>min</u>den élőt.<br>\nH: <b>Megnyitod kezedet, <u>Is</u>tenem, * és <u>táp</u>lálsz minket.</b><br>\n\nE: Igazságos az Úr minden <u>út</u>ján, * és szent <u>min</u>den művében.<br>\nKözel az Úr mindazokhoz, akik őt <u>hív</u>ják, * akik hozzá kiáltanak <u>i</u>gaz szívvel.<br>\nH: <b>Megnyitod kezedet, <u>Is</u>tenem, * és <u>táp</u>lálsz minket.</b>"
+                    "response": "Megnyitod kezedet, <u>Is</u>tenem, * és <u>táp</u>lálsz minket.",
+                    "responseRef": null,
+                    "tone": "5",
+                    "verses": [
+                        "Irgalmas az Úr és <u>ke</u>gyelmes, * nagy irgalmú és <u>hos</u>szan tűrő.<br>\nAz Úr mindenkihez <u>jó</u>ságos, * és irgalmas <u>min</u>den művéhez.",
+                        "Mindenek szeme bízón <u>rád</u> tekint, * és te enni adsz nekik <u>kel</u>lő időben.<br>\nMegnyitod <u>ke</u>zedet, * és javaiddal eltöltesz <u>min</u>den élőt.",
+                        "Igazságos az Úr minden <u>út</u>ján, * és szent <u>min</u>den művében.<br>\nKözel az Úr mindazokhoz, akik őt <u>hív</u>ják, * akik hozzá kiáltanak <u>i</u>gaz szívvel."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Megnyitod kezedet, <u>Is</u>tenem, * és <u>táp</u>lálsz minket.</b> (5. tónus.)<br>\nElőénekes: Irgalmas az Úr és <u>ke</u>gyelmes, * nagy irgalmú és <u>hos</u>szan tűrő.<br>\nAz Úr mindenkihez <u>jó</u>ságos, * és irgalmas <u>min</u>den művéhez.<br>\nHívek: <b>Megnyitod kezedet, <u>Is</u>tenem, * és <u>táp</u>lálsz minket.</b><br>\nE: Mindenek szeme bízón <u>rád</u> tekint, * és te enni adsz nekik <u>kel</u>lő időben.<br>\nMegnyitod <u>ke</u>zedet, * és javaiddal eltöltesz <u>min</u>den élőt.<br>\nH: <b>Megnyitod kezedet, <u>Is</u>tenem, * és <u>táp</u>lálsz minket.</b><br>\nE: Igazságos az Úr minden <u>út</u>ján, * és szent <u>min</u>den művében.<br>\nKözel az Úr mindazokhoz, akik őt <u>hív</u>ják, * akik hozzá kiáltanak <u>i</u>gaz szívvel.<br>\nH: <b>Megnyitod kezedet, <u>Is</u>tenem, * és <u>táp</u>lálsz minket.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,15 +83,20 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Imádkozzunk, testvéreim, a mennyei Atyához, aki Fia által bőkezűen adja nekünk a földi és az örök élet kenyerét!<br>\n<br>\nLektor: 1. Hogy az Egyház szociális tanítása érvényesüljön a földi javak igazságos elosztásában!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Hogy közös felelősségvállalásunk eredményeként legyen meg a mindennapi kenyér minden család asztalán!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Hogy egyházközségünk hívei jó szívvel segítsenek rászoruló embertársaikon!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Hogy híveid mindig örömmel jöjjenek oltárod asztalához, és erősítsék lelküket az égi kenyérrel!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Hogy az élet Kenyere legyen szent útravalónk, amikor e világból távozunk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Gondviselő Atyánk! Add meg nekünk a mindennapi testi és lelki kenyeret, hogy általuk megerősödve el ne lankadjunk a földi élet zarándokútján, hanem eljussunk égi országodba! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Irgalmas Urunk, Istenünk,\nszenteld meg ezeket az adományokat,\nés elfogadva lelki áldozatunkat,\nneked szentelt örök áldozattá tegyél minket.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Kenyeret adtál a mennyből, Urunk (Istenünk), amely minden gyönyörűséggel\nés édes ízzel teljes. (Bölcs 16,20)\n<br><i>vagy </i><br>\nÉn vagyok az élet kenyere – mondja az Úr.\nAki hozzám jön, többé nem éhezik,\nés aki bennem hisz, nem szomjazik soha. (Jn 6,35)\n"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Urunk, Istenünk, mennyei eledellel tápláltad lelkünket.\nOltalmazz minket állandó pártfogásoddal,\nhogy örök megváltásodra is méltók legyünk.\nKrisztus, a mi Urunk által."
                 }
             ],

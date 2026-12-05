@@ -35,11 +35,11 @@
             "readingsId": "07-22",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Misekönyv 657. oldal<br>\nÍgy szólt az Úr Mária Magdolnához:\nMenj el testvéreimhez, és vidd nekik hírül:\nfölmegyek Atyámhoz és a ti Atyátokhoz,\nIstenemhez és a ti Istenetekhez. (Jn 20,17)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk, a te egyszülött Fiad\nMária Magdolnára bízta,\nhogy elsőként ő hirdesse a feltámadás örömhírét.\nKözbenjárására add,\nhogy példája nyomán mi is hirdessük,\nhogy Krisztus él,\nés megláthassuk őt dicsőségedben.\nAki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -53,8 +53,17 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 62,2.3-4.5-6.8-9",
-                    "teaser": "Válasz: <b>Terád szomjas a lelkem, * én Uram, Istenem.</b> (Vö. 2b. vers. - 7. b tónus)",
-                    "text": "Válasz: <b>Terád szomjas a lelkem, * én Uram, Istenem.</b> (Vö. 2b. vers. - 7. b tónus)<br>\nElőénekes: Uram, Istenem, virrasztva kereslek, * az én Istenem te vagy nékem.<br>\nTéged szomjaz a lelkem, testem utánad eped, * mint a puszta tikkadt, kiaszott földje.<br>\nHívek: Terád szomjas a lelkem, * én Uram, Istenem.<br>\nE: Szentélyedben neked szolgáltam, * hogy erődet és dicsőségedet megláthassam.<br>\nMert irgalmad többet ér, mint az élet, * ezért ajkam dicsőít téged.<br>\nH: Terád szomjas a lelkem, * én Uram, Istenem.<br>\nE: Neked mondok áldást, amíg csak élek, * a te nevedben tárom imára kezemet.<br>\nMint dús lakomával, teljék be lelkem, * ajkam ujjong, szám dicsőít téged.<br>\nH: Terád szomjas a lelkem, * én Uram, Istenem.<br>\nE: Te lettél védelmezőm, * és szárnyaid oltalmában örvendezem. <br>\nLelkem szorosan átölel téged, * és a jobbod szilárdan tart fenn engem.<br>\nH: Terád szomjas a lelkem, * én Uram, Istenem."
+                    "response": "Terád szomjas a lelkem, * én Uram, Istenem.",
+                    "responseRef": "Vö. 2b. vers",
+                    "tone": "7 b",
+                    "verses": [
+                        "Uram, Istenem, virrasztva kereslek, * az én Istenem te vagy nékem.<br>\nTéged szomjaz a lelkem, testem utánad eped, * mint a puszta tikkadt, kiaszott földje.",
+                        "Szentélyedben neked szolgáltam, * hogy erődet és dicsőségedet megláthassam.<br>\nMert irgalmad többet ér, mint az élet, * ezért ajkam dicsőít téged.",
+                        "Neked mondok áldást, amíg csak élek, * a te nevedben tárom imára kezemet.<br>\nMint dús lakomával, teljék be lelkem, * ajkam ujjong, szám dicsőít téged.",
+                        "Te lettél védelmezőm, * és szárnyaid oltalmában örvendezem.<br>\nLelkem szorosan átölel téged, * és a jobbod szilárdan tart fenn engem."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Terád szomjas a lelkem, * én Uram, Istenem.</b> (Vö. 2b. vers. - 7 b. tónus.)<br>\nElőénekes: Uram, Istenem, virrasztva kereslek, * az én Istenem te vagy nékem.<br>\nTéged szomjaz a lelkem, testem utánad eped, * mint a puszta tikkadt, kiaszott földje.<br>\nHívek: <b>Terád szomjas a lelkem, * én Uram, Istenem.</b><br>\nE: Szentélyedben neked szolgáltam, * hogy erődet és dicsőségedet megláthassam.<br>\nMert irgalmad többet ér, mint az élet, * ezért ajkam dicsőít téged.<br>\nH: <b>Terád szomjas a lelkem, * én Uram, Istenem.</b><br>\nE: Neked mondok áldást, amíg csak élek, * a te nevedben tárom imára kezemet.<br>\nMint dús lakomával, teljék be lelkem, * ajkam ujjong, szám dicsőít téged.<br>\nH: <b>Terád szomjas a lelkem, * én Uram, Istenem.</b><br>\nE: Te lettél védelmezőm, * és szárnyaid oltalmában örvendezem.<br>\nLelkem szorosan átölel téged, * és a jobbod szilárdan tart fenn engem.<br>\nH: <b>Terád szomjas a lelkem, * én Uram, Istenem.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -80,24 +89,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Hívek könyörgése",
+                    "short_title": "egyetemes könyörgések",
                     "title": "10. SZENT MÁRIA MAGDOLNÁRÓL (Július 22.)",
                     "text": "Pap: Kedves testvéreim! Csodáljuk meg Mária Magdolna életében Isten kegyelmét, amely egészen átalakította őt, és kérjük a magunk számára is Isten kegyelmi ajándékait!<br>\n<br>\nLektor: 1. Add, Urunk, hogy Egyházad is – Mária Magdolna példája szerint – hirdesse a feltámadás örömhírét minden népnek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Mentsd meg a világ ifjúságát az élvezetvágy és a könnyelmű élet igézetétől!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, hogy lélekben mi is ott állhassunk szent kereszted lábánál, hogy ott Mária Magdolnához hasonlóan mi is megtanuljuk a hősies áldozatvállalás szellemét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Önts a mi szívünkbe is lángoló szeretetet és bűnbánatot, hogy szakítsunk a bűnnel, és új életet kezdjünk a te Szíved szándéka szerint!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Védd meg híveid életét a gonosz lelkek minden ártó befolyásától!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Jóságos és irgalmas Istenünk! Te adod meg nekünk a mélységes bűnbánat és a megtérés kegyelmét. Segíts, hogy Mária Magdolna példájára mi is megtapasztaljuk megbocsátó jóságodat és bűneinktől megszabaduljunk! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk, fogadd el áldozati adományainkat,\namelyeket bemutatunk előtted Szent Mária Magdolna ünnepén,\nhiszen az ő szeretetének hódoló megnyilatkozását\negyszülött Fiad is kegyesen fogadta.\nAki él és uralkodik mindörökkön örökké."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "Misekönyv 658. oldal<br>\n<i>Az apostolok apostoláról</i><br>\n℟. Az Úr legyen veletek!<br>\n℣. És a te lelkeddel!<br>\n℟. Emeljük föl szívünket!<br>\n℣. Fölemeltük az Úrhoz!<br>\n℟. Adjunk hálát Urunknak, Istenünknek!<br>\n℣. Méltó és igazságos!\n<br>\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy Téged, mindenható Atyánk, akinek irgalma\nnem kisebb hatalmánál,\n— mindenkor dicsérni,\nKrisztus, a mi Urunk által.\n<br>\nŐ megmutatva önmagát megjelent a kertben\nMária Magdolnának,\naki szerette Őt életében,\nlátta meghalni a kereszten,\n— kereste Őt a sírban\nés elsőként imádta a halálból való\nfeltámadása után.\n<br>\n(A te) Fiad apostoli küldetéssel tisztelte meg őt\naz apostolok előtt,\n— hogy az új élet jóhíre\neljusson a világ végéig.\n<br>\nEzért mi is Urunk, az angyalokkal és minden szenttel,\n— Téged dicsérünk\nés ujjongva mondjuk (zengjük):"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Krisztus szeretete sürget minket,\nhogy akik élnek, már ne önmaguknak éljenek,\nhanem annak, aki értük meghalt és feltámadt. \n(2Kor 5,14-15)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Urunk, Istenünk, árasszon el minket\naz áldozati lakomában való részesedés\nazzal az állhatatos szeretettel,\namellyel Szent Mária Magdolna\nhűségesen ragaszkodott Krisztushoz, isteni mesteréhez.\nAki él és uralkodik mindörökkön örökké."
                 }
             ],

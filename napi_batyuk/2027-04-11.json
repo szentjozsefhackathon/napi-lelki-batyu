@@ -30,11 +30,11 @@
             "readingsId": "BHUS03",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Ujjongjatok Istennek, minden földek,\nmondjatok nevének éneket,\ndicsőségét dicsérve zengjétek, alleluja!\n(Vö. Zsolt 65,1-2)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk, te úgy akartad, \nhogy néped szüntelenül vigadozzék,\nmert visszaadtad lelke fiatalságát.\nEngedd, hogy akik most a fogadott fiúság \ndicsőségének örvendeznek,\na biztos remény örömével várják \na feltámadás napját.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,17 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 4,2.4.7.9",
-                    "teaser": "Válasz: <b>Ragyog<u>tasd</u> ránk, Uram, * arcod fényessé<u>gét</u>!</b> (4g. tónus.)",
-                    "text": "Válasz: <b>Ragyog<u>tasd</u> ránk, Uram, * arcod fényessé<u>gét</u>!</b> (4g. tónus.)<br>\nVagy: <b>Alleluja.</b> 4. szám.<br>\n\nElőénekes: Midőn segít<u>sé</u>gül hívtalak, * meghallgattál engem, igazságom Is<u>te</u>ne.<br>\nSzorult helyzetemben megsegí<u>tet</u>tél engem; * könyörülj rajtam, és hallgasd meg i<u>má</u>mat.<br>\nHívek: <b>Ragyog<u>tasd</u> ránk, Uram, * arcod fényessé<u>gét</u>!</b><br>\nVagy: <b>Alleluja.</b><br>\n\nE: Tudjátok <u>meg</u>: † Az Úr csodásan meg<u>men</u>ti hívét; * meghallgat az Úr, ha hozzá ki<u>ál</u>tok.<br>\nH: <b>Ragyog<u>tasd</u> ránk, Uram, * arcod fényessé<u>gét</u>!</b><br>\nVagy: <b>Alleluja.</b><br>\n\nE: Mondják so<u>kan</u>: † „Ki részesít <u>jó</u>ban minket?” * Ragyogtasd ránk, Uram, arcod fényessé<u>gét</u>!<br>\nH: <b>Ragyog<u>tasd</u> ránk, Uram, * arcod fényessé<u>gét</u>!</b><br>\nVagy: <b>Alleluja.</b><br>\n\nE: Alig térek nyugovóra, bé<u>ké</u>ben elalszom, * mert egyedül te adsz nékem biztonságot, U<u>ram</u>.<br>\nH: <b>Ragyog<u>tasd</u> ránk, Uram, * arcod fényessé<u>gét</u>!</b><br>\nVagy: <b>Alleluja.</b>"
+                    "response": "Ragyog<u>tasd</u> ránk, Uram, * arcod fényessé<u>gét</u>!",
+                    "responseRef": null,
+                    "tone": "4 g",
+                    "verses": [
+                        "Midőn segít<u>sé</u>gül hívtalak, * meghallgattál engem, igazságom Is<u>te</u>ne.<br>\nSzorult helyzetemben megsegí<u>tet</u>tél engem; * könyörülj rajtam, és hallgasd meg i<u>má</u>mat.",
+                        "Tudjátok <u>meg</u>: † Az Úr csodásan meg<u>men</u>ti hívét; * meghallgat az Úr, ha hozzá ki<u>ál</u>tok.",
+                        "Mondják so<u>kan</u>: † „Ki részesít <u>jó</u>ban minket?” * Ragyogtasd ránk, Uram, arcod fényessé<u>gét</u>!",
+                        "Alig térek nyugovóra, bé<u>ké</u>ben elalszom, * mert egyedül te adsz nékem biztonságot, U<u>ram</u>."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Ragyog<u>tasd</u> ránk, Uram, * arcod fényessé<u>gét</u>!</b> (4 g. tónus.)<br>\nVagy: <b>Alleluja.</b> 4. szám.<br>\nElőénekes: Midőn segít<u>sé</u>gül hívtalak, * meghallgattál engem, igazságom Is<u>te</u>ne.<br>\nSzorult helyzetemben megsegí<u>tet</u>tél engem; * könyörülj rajtam, és hallgasd meg i<u>má</u>mat.<br>\nHívek: <b>Ragyog<u>tasd</u> ránk, Uram, * arcod fényessé<u>gét</u>!</b><br>\nVagy: Alleluja.<br>\nE: Tudjátok <u>meg</u>: † Az Úr csodásan meg<u>men</u>ti hívét; * meghallgat az Úr, ha hozzá ki<u>ál</u>tok.<br>\nH: <b>Ragyog<u>tasd</u> ránk, Uram, * arcod fényessé<u>gét</u>!</b><br>\nVagy: Alleluja.<br>\nE: Mondják so<u>kan</u>: † „Ki részesít <u>jó</u>ban minket?” * Ragyogtasd ránk, Uram, arcod fényessé<u>gét</u>!<br>\nH: <b>Ragyog<u>tasd</u> ránk, Uram, * arcod fényessé<u>gét</u>!</b><br>\nVagy: Alleluja.<br>\nE: Alig térek nyugovóra, bé<u>ké</u>ben elalszom, * mert egyedül te adsz nékem biztonságot, U<u>ram</u>.<br>\nH: <b>Ragyog<u>tasd</u> ránk, Uram, * arcod fényessé<u>gét</u>!</b><br>\nVagy: Alleluja."
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,19 +84,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Testvéreim, kérjük Urunkat, a feltámadt Krisztust, világítsa meg értelmünket, hogy megértsük tanítását, és bűn nélkül éljünk!<br>\n<br>\nLektor: 1. Áraszd, Urunk, Egyházadra a megígért Szentlelket, hogy hathatósan tanúskodjunk feltámadásodról!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add kegyelmedet, Urunk, hogy a nemzetek megtartsák parancsaidat, és igazságban éljenek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Tedd, Urunk, tartóssá bennünk húsvéti engesztelő áldozatod gyümölcsét, a kegyelmi életet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Segíts minket, Urunk, hogy tanításodat megtartsuk, és így tökéletes legyen bennünk az Isten szeretete!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Vezesd el, Urunk, a késlekedőket is az igaz bűnbánatra!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Jézus Krisztus! Halálod és feltámadásod megtörte a bűn hatalmát. Kérünk, erősítsd híveidet kegyelmeddel, hogy bűntelen élettel tegyenek tanúságot rólad! Aki élsz és uralkodol mindörökkön-örökké.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Kérünk, Istenünk, fogadd el \nezeket az adományokat ujjongó Egyházadtól,\namelynek most ilyen nagy örömet okoztál.\nAdd, hogy egykor az örök boldogságot is élvezze.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "<i>I. Húsvéti prefáció</i> - Misekönyv 440-444. oldal<br>\n<br>\nAz Úr legyen veletek.<br>\nH.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\nH.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\nH.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy minden időben magasztaljunk, Urunk, téged,\nde különösen ezen a szent ünnepen,\n–    midőn áldozattá lett értünk KRISZtus,\n  a Húsvéti Bárány.\n<br>\nMert ő az igazi Bárány, aki elvette a világ bűneit,\n–    halálunkat halálával MEGtörte,\n  és feltámadásával új életet szerzett nékünk.\n<br>\nA húsvéti öröm ezért kiárad az egész földre,\na nagyvilág örvendezve ujjong,\na mennyei erők és a hatalmas angyalok,\n–  (a te) dicsőséged himnuszát ZENgik,\n  és vég nélkül mondják (éneklik):"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "<i>A évben</i><br>\nA tanítványok felismerték az Úr Jézust a kenyértöréskor, alleluja. \n(Lk 24,35)\n<br>\n<i>B évben</i><br>\nSzenvednie kellett Krisztusnak,\nés harmadnap feltámadnia a halálból,\nnevében megtérést kell hirdetni,\nés bünbocsánatot minden népnek, alleluja! \n(Lk 24,46-47)\n<br><i>C évben</i><br>\nJézus így szólt tanítványaihoz: Jöjjetek és egyetek!\nMajd fogta a kenyeret és odaadta nekik, alleluja.\n(Vö. Jn 21,12-13)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Urunk, Istenünk,\ntekints jóságosan népedre,\nés akiket örök életre szóló szentségeiddel megújítottál,\nazokat juttasd el a megdicsőülő test romolhatatlan feltámadására.\nKrisztus, a mi Urunk által."
                 }
             ],

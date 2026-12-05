@@ -30,11 +30,11 @@
             "readingsId": "CADV03",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Örüljetek az Úrban mindig,\nújra mondom: örüljetek!\nAz Úr közel van!\n(Vö. Fil 4,4.5)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk, te látod,\nhogy néped milyen hűséges lélekkel várja\nUrának születése napját.\nAdd, kérünk, hogy elérkezzünk\naz üdvösség nagy örömére,\ns örvendező lélekkel, áhítatosan ünnepeljünk.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Iz 12,2-3.4bcd.5-6",
-                    "teaser": "Válasz: <b>Ujjongj és zengjél háladalt, * mert nagy és szent a te Megváltód.</b> 6. vers. (4 g. tónus)",
-                    "text": "Válasz: <b>Ujjongj és zengjél háladalt, * mert nagy és szent a te Megváltód.</b> 6. vers. (4 g. tónus)<br>\n\nElőénekes: Íme, Isten az én üdvösségem, * bízom benne és nem félek.<br>\nMert az Úr az én erősségem és dicsőségem, * ő lett nékem szabadulásom.<br>\nÖrömmel meríttek majd vizet * az üdvösség forrásaiból.<br>\nHívek: Ujjongj és zengjél háladalt, * mert nagy és szent a te Megváltód.<br>\n\nE: Adjatok hálát az Úrnak, * magasztaljátok az ő nevét.<br>\nA népek között hirdessétek tetteit, * emlékezzetek meg arról, hogy Fölséges az ő neve.<br>\nH: Ujjongj és zengjél háladalt, * mert nagy és szent a te Megváltód.<br>\n\nE: Zengjetek dalt az Úrnak, mert csodás dolgokat művelt, * tudja meg az egész világ.<br>\nUjjongjatok és dicséretet mondjatok Sion lakói, * mert nagy a ti körötökben Izrael szentje.<br>\nH: Ujjongj és zengjél háladalt, * mert nagy és szent a te Megváltód."
+                    "response": "Ujjongj és zengjél háladalt, * mert nagy és szent a te Megváltód.",
+                    "responseRef": "6. vers",
+                    "tone": "4 g",
+                    "verses": [
+                        "Íme, Isten az én üdvösségem, * bízom benne és nem félek.<br>\nMert az Úr az én erősségem és dicsőségem, * ő lett nékem szabadulásom.<br>\nÖrömmel meríttek majd vizet * az üdvösség forrásaiból.",
+                        "Adjatok hálát az Úrnak, * magasztaljátok az ő nevét.<br>\nA népek között hirdessétek tetteit, * emlékezzetek meg arról, hogy Fölséges az ő neve.",
+                        "Zengjetek dalt az Úrnak, mert csodás dolgokat művelt, * tudja meg az egész világ.<br>\nUjjongjatok és dicséretet mondjatok Sion lakói, * mert nagy a ti körötökben Izrael szentje."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Ujjongj és zengjél háladalt, * mert nagy és szent a te Megváltód.</b> (6. vers. - 4 g. tónus.)<br>\nElőénekes: Íme, Isten az én üdvösségem, * bízom benne és nem félek.<br>\nMert az Úr az én erősségem és dicsőségem, * ő lett nékem szabadulásom.<br>\nÖrömmel meríttek majd vizet * az üdvösség forrásaiból.<br>\nHívek: <b>Ujjongj és zengjél háladalt, * mert nagy és szent a te Megváltód.</b><br>\nE: Adjatok hálát az Úrnak, * magasztaljátok az ő nevét.<br>\nA népek között hirdessétek tetteit, * emlékezzetek meg arról, hogy Fölséges az ő neve.<br>\nH: <b>Ujjongj és zengjél háladalt, * mert nagy és szent a te Megváltód.</b><br>\nE: Zengjetek dalt az Úrnak, mert csodás dolgokat művelt, * tudja meg az egész világ.<br>\nUjjongjatok és dicséretet mondjatok Sion lakói, * mert nagy a ti körötökben Izrael szentje.<br>\nH: <b>Ujjongj és zengjél háladalt, * mert nagy és szent a te Megváltód.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,19 +83,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Testvéreim! Kérjük mennyei Atyánkat, hogy felismerjük szent akaratát, és teljesítsük is, amit elvár tőlünk!<br>\n<br>\nLektor: 1. Neveld, Urunk, jóságra népedet, és engedd, hogy híveid jóságát megismerje minden ember!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, hogy Szentatyánk és püspökeink a társadalmi igazságosság és szeretet lankadatlan hirdetői legyenek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Ébreszd fel a világ népeiben a testvéri egybetartozás tudatát és a segítő szeretetet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, hogy szeressük az igazságot, és tartsuk tiszteletben embertársaink jogait!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Adj bátorságot a félénkeknek, gyógyulást a betegeknek, vigasztalást a szomorúaknak!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Tisztítsd meg szívünket a Szentlélek tüzével, hogy jól előkészüljünk a közelgő ünnepekre!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Add meg, kérünk, mindenható Istenünk, hogy Megváltónk érkezésének ünnepét örömmel fogadjuk, és részünk lehessen az örök boldogságban! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Kérünk, Urunk, álljon előtted szüntelenül\nodaadó lélekkel bemutatott áldozatunk,\nvalósítsa meg az általad rendelt szent misztériumot,\nés hatékonyan munkálja bennünk az üdvösséget.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "<i>\nII. ADVENTI PREFÁCIÓ<br>\nKettős várakozás Krisztusra<br>\n\nA következő prefációt <b>december  17-e és 24-e közötti</b> időszaki misékben mondjuk, valamint az ugyanebben az időben végzett egyéb misékben, amelyeknek nincs saját prefációjuk.</i><br><br>\n\nAz Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható, örök Isten:\n  Krisztus, a mi Urunk által.\n<br>\nŐt előre hirdette a próféták szózata,\nés kimondhatatlan szeretettel hordozta a Szűzanya,\naz ő közeledtét jelezte Keresztelő János, majd bizonyságot tett arról,\nhogy már hozzánk érkezett.<br>\nÖ megadja nekünk, hogy születésének ünnepét örvendezve várjuk, és így imádságban virrasztva,\ndicséretében ujjongva találjon minket.<br>\nÉs ezért mi is, miként az angyalok és főangyalok,\na trónod körül álló hatalmas égi szellemek,\nés minden seregek a mennyben,\n(a te) dicsőséged himnuszát zengjük, és velük együtt vég nélkül mondjuk (énekeljük):"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Mondjátok: Ti, csüggedt szívűek,\nlegyetek erősek és ne féljetek!\nÍme, a mi Istenünk eljön, és megszabadít minket. \n(Vö. Iz 35,4)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Kegyességedért esedezünk, Urunk,\nhogy ez az isteni erőforrás mossa le bűneinket,\nés készítsen elő a közelgő ünnepekre.\nKrisztus, a mi Urunk által."
                 }
             ],

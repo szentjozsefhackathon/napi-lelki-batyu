@@ -30,11 +30,11 @@
             "readingsId": "BHUS05",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Énekeljetek az Úrnak új éneket,\nmert csodálatos dolgokat cselekedett;\nkinyilatkoztatta az ő igazságát a nemzetek színe előtt, alleluja! \n(Vö. Zsolt 97,1-2)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Mindenható, örök Isten,\ntedd tökéletessé bennünk a húsvéti szentséget,\nhogy akiket a szent keresztségben megújítottál,\noltalmad alatt bő termést hozzanak,\nés eljussanak az örök boldogságra.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 21,26b-27.28 és 30.31-32",
-                    "teaser": "Válasz: <b>Dicsérlek téged, <u>Is</u>tenem, * szent né<u>ped</u> körében.</b> (2. tónus.)",
-                    "text": "Válasz: <b>Dicsérlek téged, <u>Is</u>tenem, * szent né<u>ped</u> körében.</b> (2. tónus.)<br>\nVagy: <b>Alleluja, alleluja, alleluja.</b> 2. szám.<br>\n\nElőénekes: Az istenfélők <u>e</u>lőtt, * teljesítem fo<u>ga</u>dalmam.<br>\nEgyenek a szegények és lakjanak <u>jól</u>, † áldják az Urat mind, akik <u>ke</u>resik, * „Szívük élni fog mind<u>ö</u>rökké”.<br>\nHívek: <b>Dicsérlek téged, <u>Is</u>tenem, * szent né<u>ped</u> körében.</b><br>\nVagy: <b>Alleluja, alleluja, alleluja.</b><br>\n\nE: A föld határai megemlékeznek erről és az Úrhoz <u>tér</u>nek, * leborul előtte a nemzetek min<u>den</u> családja.<br>\nEgyedül őt imádják mind, akik a földben <u>al</u>szanak, * hódoljanak előtte mind, akik a porba vis<u>sza</u>térnek.<br>\nH: <b>Dicsérlek téged, <u>Is</u>tenem, * szent né<u>ped</u> körében.</b><br>\nVagy: <b>Alleluja, alleluja, alleluja.</b><br>\n\nE: Neki él az én <u>lel</u>kem, * és neki fog szolgálni nem<u>zet</u>ségem.<br>\nBeszéljenek az Úrról a jövendő nemzedék<u>nek</u>, † igazságát hirdessék a születendő <u>nép</u>nek: * „Mindezt az Úr cse<u>le</u>kedte!”<br>\nH: <b>Dicsérlek téged, <u>Is</u>tenem, * szent né<u>ped</u> körében.</b><br>\nVagy: <b>Alleluja, alleluja, alleluja.</b>"
+                    "response": "Dicsérlek téged, <u>Is</u>tenem, * szent né<u>ped</u> körében.",
+                    "responseRef": null,
+                    "tone": "2",
+                    "verses": [
+                        "Az istenfélők <u>e</u>lőtt, * teljesítem fo<u>ga</u>dalmam.<br>\nEgyenek a szegények és lakjanak <u>jól</u>, † áldják az Urat mind, akik <u>ke</u>resik, * „Szívük élni fog mind<u>ö</u>rökké”.",
+                        "A föld határai megemlékeznek erről és az Úrhoz <u>tér</u>nek, * leborul előtte a nemzetek min<u>den</u> családja.<br>\nEgyedül őt imádják mind, akik a földben <u>al</u>szanak, * hódoljanak előtte mind, akik a porba vis<u>sza</u>térnek.",
+                        "Neki él az én <u>lel</u>kem, * és neki fog szolgálni nem<u>zet</u>ségem.<br>\nBeszéljenek az Úrról a jövendő nemzedék<u>nek</u>, † igazságát hirdessék a születendő <u>nép</u>nek: * „Mindezt az Úr cse<u>le</u>kedte!”"
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Dicsérlek téged, <u>Is</u>tenem, * szent né<u>ped</u> körében.</b> (2. tónus.)<br>\nVagy: <b>Alleluja.</b> 2. szám.<br>\nElőénekes: Az istenfélők <u>e</u>lőtt, * teljesítem fo<u>ga</u>dalmam.<br>\nEgyenek a szegények és lakjanak <u>jól</u>, † áldják az Urat mind, akik <u>ke</u>resik, * „Szívük élni fog mind<u>ö</u>rökké”.<br>\nHívek: <b>Dicsérlek téged, <u>Is</u>tenem, * szent né<u>ped</u> körében.</b><br>\nVagy: Alleluja.<br>\nE: A föld határai megemlékeznek erről és az Úrhoz <u>tér</u>nek, * leborul előtte a nemzetek min<u>den</u> családja.<br>\nEgyedül őt imádják mind, akik a földben <u>al</u>szanak, * hódoljanak előtte mind, akik a porba vis<u>sza</u>térnek.<br>\nH: <b>Dicsérlek téged, <u>Is</u>tenem, * szent né<u>ped</u> körében.</b><br>\nVagy: Alleluja.<br>\nE: Neki él az én <u>lel</u>kem, * és neki fog szolgálni nem<u>zet</u>ségem.<br>\nBeszéljenek az Úrról a jövendő nemzedék<u>nek</u>, † igazságát hirdessék a születendő <u>nép</u>nek: * „Mindezt az Úr cse<u>le</u>kedte!”<br>\nH: <b>Dicsérlek téged, <u>Is</u>tenem, * szent né<u>ped</u> körében.</b><br>\nVagy: Alleluja."
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,19 +83,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Testvéreim! Krisztus az igazi szőlőtő, és a keresztség által egybenőttünk ővele. Kérjük Istent, hogy életünkkel méltók lehessünk a keresztény névre!<br>\n<br>\nLektor: 1. Tartsd meg, Urunk, az igazságban Szentatyánkat, N. pápát, püspökeinket és papjainkat, hogy az igazi szőlőtőhöz, Krisztushoz kapcsoljanak minket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, Urunk, hogy minden nép eljusson Krisztusban a testvéri egységre!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Engedd, Urunk, hogy egyházközségünk tagjai tudatában legyenek együvé tartozásuknak, és felelősséget érezzenek egymás iránt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Engedd, Urunk, hogy Krisztus tanítása mindig bennünk maradjon, és jótettekben sok gyümölcsöt teremjünk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Árassz, Urunk, új, kegyelmi életet azokba, akik bűneik miatt nem hoznak gyümölcsöt Krisztusban!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk és Istenünk! Te egyszülött Fiad által megígérted, hogy aki őbenne marad, az bő termést hoz. Kérünk, add hogy igazi szőlővesszők módjára belőle éljünk! Aki él és uralkodik mindörökkön-örökké.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Istenünk, te a csodálatos csere által,\namely ebben az áldozatban megvalósul,\nisteni életed részeseivé tettél minket.\nAdd, kérünk, hogy az így megismert igazságot\nméltó élettel meg is valósítsuk.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "<i>I. Húsvéti prefáció</i>\n<br>\nAz Úr legyen veletek.<br>\nH.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\nH.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\nH.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy minden időben magasztaljunk, Urunk, téged,\nde különösen ezen a szent ünnepen,\n–    midőn áldozattá lett értünk KRISZtus,\n  a Húsvéti Bárány.\n<br>\nMert ő az igazi Bárány, aki elvette a világ bűneit,\n–    halálunkat halálával MEGtörte,\n  és feltámadásával új életet szerzett nékünk.\n<br>\nA húsvéti öröm ezért kiárad az egész földre,\na nagyvilág örvendezve ujjong,\na mennyei erők és a hatalmas angyalok,\n–  (a te) dicsőséged himnuszát ZENgik,\n  és vég nélkül mondják (éneklik):"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Én vagyok az igazi szőlőtö,\nti pedig a szőlővesszők - mondja az Úr.\nAki bennem marad, és én őbenne,\naz bő termést hoz, alleluja! \n(Jn 15,1.5)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Kérünk, Urunk, Istenünk, légy irgalmas a te népedhez,\nés minket, akiket a mennyei misztériumokba beavattál,\nvezess át a régiből az új életbe.\nKrisztus, a mi Urunk által."
                 }
             ],

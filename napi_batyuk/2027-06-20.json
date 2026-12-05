@@ -30,11 +30,11 @@
             "readingsId": "BEVK12",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Az Úr népének erőssége,\nFölkentjének szabadulása és menedéke.\nMentsd meg népedet, Uram,\náldd meg örökségedet,\nés kormányozd őket mindörökké. (Vö. Zsolt 27,8-9)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Urunk, Istenünk,\nadd, hogy szent nevedet mindenkor tiszteljük és szeressük,\nmert gondviselő oltalmadat soha nem vonod meg azoktól,\nakiket állhatatos szeretetedre tanítasz.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,17 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 106,23-24.25-26.28-29.30-31",
-                    "teaser": "Válasz: <b>Adjatok hálát az <u>Úr</u>nak, * mivel irgalma ö<u>rök</u>ké megmarad.</b> (8 G. tónus.) ",
-                    "text": "Válasz: <b>Adjatok hálát az <u>Úr</u>nak, * mivel irgalma ö<u>rök</u>ké megmarad.</b> (8 G. tónus.) <br>\nVagy: <b>Alleluja, alleluja, alleluja.</b><br>\n\nElőénekes: Akik hajóikon tengerre <u>száll</u>tak, * a nagy vizeken végezték <u>mun</u>kájukat,<br>\nazok látták az Úr nagy <u>tet</u>teit, * a mély tengeren szem<u>lél</u>ték csodáit.<br>\nHívek: <b>Adjatok hálát az <u>Úr</u>nak, * mivel irgalma ö<u>rök</u>ké megmarad.</b><br>\nVagy: <b>Alleluja, alleluja, alleluja.</b><br>\n\nE: Szavára szélvihar <u>tá</u>madt, * és hullámai fel<u>tor</u>nyosultak.<br>\nFelemelkedtek az égig, majd a mélységbe <u>zu</u>hantak, * nagy veszedelmükben két<u>ség</u>be estek.<br>\nH: <b>Adjatok hálát az <u>Úr</u>nak, * mivel irgalma ö<u>rök</u>ké megmarad.</b><br>\nVagy: <b>Alleluja, alleluja, alleluja.</b><br>\n\nE: Gyötrelmükben felkiáltottak az <u>Úr</u>hoz, * aki szorongatásukból ki<u>hoz</u>ta őket.<br>\nSzellővé csendesítette a <u>vi</u>hart, * hullámai <u>el</u>csitultak.<br>\nH: <b>Adjatok hálát az <u>Úr</u>nak, * mivel irgalma ö<u>rök</u>ké megmarad.</b><br>\nVagy: <b>Alleluja, alleluja, alleluja.</b><br>\n\nE: Örvendeztek, mert csendesség <u>tá</u>madt, * és a várva várt révbe ve<u>zet</u>te az őket.<br>\nNagy jóságáért adjatok hálát az <u>Úr</u>nak, * az emberek fiaival tett nagy <u>cso</u>dáiért.<br>\nH: <b>Adjatok hálát az <u>Úr</u>nak, * mivel irgalma ö<u>rök</u>ké megmarad.</b><br>\nVagy: <b>Alleluja, alleluja, alleluja.</b>"
+                    "response": "Adjatok hálát az <u>Úr</u>nak, * mivel irgalma ö<u>rök</u>ké megmarad.",
+                    "responseRef": null,
+                    "tone": "8 G",
+                    "verses": [
+                        "Akik hajóikon tengerre <u>száll</u>tak, * a nagy vizeken végezték <u>mun</u>kájukat,<br>\nazok látták az Úr nagy <u>tet</u>teit, * a mély tengeren szem<u>lél</u>ték csodáit.",
+                        "Szavára szélvihar <u>tá</u>madt, * és hullámai fel<u>tor</u>nyosultak.<br>\nFelemelkedtek az égig, majd a mélységbe <u>zu</u>hantak, * nagy veszedelmükben két<u>ség</u>be estek.",
+                        "Gyötrelmükben felkiáltottak az <u>Úr</u>hoz, * aki szorongatásukból ki<u>hoz</u>ta őket.<br>\nSzellővé csendesítette a <u>vi</u>hart, * hullámai <u>el</u>csitultak.",
+                        "Örvendeztek, mert csendesség <u>tá</u>madt, * és a várva várt révbe ve<u>zet</u>te az őket.<br>\nNagy jóságáért adjatok hálát az <u>Úr</u>nak, * az emberek fiaival tett nagy <u>cso</u>dáiért."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Adjatok hálát az <u>Úr</u>nak, * mivel irgalma ö<u>rök</u>ké megmarad.</b> (8 G. tónus.)<br>\nVagy: <b>Alleluja.</b> 8. szám.<br>\nElőénekes: Akik hajóikon tengerre <u>száll</u>tak, * a nagy vizeken végezték <u>mun</u>kájukat,<br>\nazok látták az Úr nagy <u>tet</u>teit, * a mély tengeren szem<u>lél</u>ték csodáit.<br>\nHívek: <b>Adjatok hálát az <u>Úr</u>nak, * mivel irgalma ö<u>rök</u>ké megmarad.</b><br>\nVagy: Alleluja.<br>\nE: Szavára szélvihar <u>tá</u>madt, * és hullámai fel<u>tor</u>nyosultak.<br>\nFelemelkedtek az égig, majd a mélységbe <u>zu</u>hantak, * nagy veszedelmükben két<u>ség</u>be estek.<br>\nH: <b>Adjatok hálát az <u>Úr</u>nak, * mivel irgalma ö<u>rök</u>ké megmarad.</b><br>\nVagy: Alleluja.<br>\nE: Gyötrelmükben felkiáltottak az <u>Úr</u>hoz, * aki szorongatásukból ki<u>hoz</u>ta őket.<br>\nSzellővé csendesítette a <u>vi</u>hart, * hullámai <u>el</u>csitultak.<br>\nH: <b>Adjatok hálát az <u>Úr</u>nak, * mivel irgalma ö<u>rök</u>ké megmarad.</b><br>\nVagy: Alleluja.<br>\nE: Örvendeztek, mert csendesség <u>tá</u>madt, * és a várva várt révbe ve<u>zet</u>te az őket.<br>\nNagy jóságáért adjatok hálát az <u>Úr</u>nak, * az emberek fiaival tett nagy <u>cso</u>dáiért.<br>\nH: <b>Adjatok hálát az <u>Úr</u>nak, * mivel irgalma ö<u>rök</u>ké megmarad.</b><br>\nVagy: Alleluja."
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,15 +84,20 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Testvéreim! Kérjük Istent, hogy gondviselő hatalmával irányítsa szívünket, és napról napra növelje bennünk a szeretetet!<br>\n<br>\nLektor: 1. Engedd, Urunk, hogy a népek a mai idők viharában Krisztusnál keressenek oltalmat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, Urunk, hogy Szentatyánk, N. pápa Krisztus erejével kormányozza az Egyházat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, Urunk, hogy Krisztus kegyelmével mindannyian új teremtménnyé lehessünk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, Urunk, hogy egyházközségünk hívei meghallják: Krisztus szeretete apostolkodásra sürget minket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Engedd, Urunk, hogy az élet szenvedései és megpróbáltatásai Krisztushoz vezessenek bennünket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Jóságos Atyánk! Az élet viszontagságaiban nem egyszer próbára teszed hitünket. Kérünk, add, hogy bizalmunkat ilyenkor is megőrizzük irántad! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk, fogadd el az engesztelés\nés dicséret áldozatát.\nAdd, hogy annak erejéből megtisztulva,\nszívünk odaadása is kedves áldozattá legyen előtted.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Mindenek szemei tebenned bíznak, Uram,\nmert te adsz nekik eledelt alkalmas időben. (Zsolt 144,15)\n<br><i>vagy</i><br>\nÉn vagyok a jó Pásztor, és életemet adom a juhaimért – mondja az Úr. (Jn 10,11.15)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "A szent Test és Vér áldott tápláléka\nmegújít minket, Urunk, Istenünk.\nKérjük irgalmadat, hogy amit áhítatos lélekkel\nújra meg újra ünneplünk,\nmegváltásod kegyelméből biztosan el is érjük.\nKrisztus, a mi Urunk által."
                 }
             ],

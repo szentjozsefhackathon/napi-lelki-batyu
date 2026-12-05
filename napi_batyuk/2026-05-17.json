@@ -30,11 +30,11 @@
             "readingsId": "AHUS07",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Galileai férfiak! Mit csodálkoztok az égre nézve?\nAhogy láttátok őt az égbe menni,\núgy jön el egykor újra, alleluja! \n(Vö. ApCsel 1,11)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Mindenható Istenünk, hadd ujjongjunk szent örömmel és hadd vigadjunk gyermeki hálaadással, mert szent Fiadnak, Krisztusnak mennybemenetele a mi fölemelkedésünk.\nAhová ugyanis a Fő dicsőségben eljutott,\noda kapott meghívást az egész test, az Egyház, reménységben. \nA mi Urunk, Jézus Krisztus, a te Fiad által, aki veled él és uralkodik a Szentlélekkel egységben, Isten mindörökkön örökké.\n<br><br>\n<i>Vagy</i><br>\nMindenható Istenünk, kérünk, engedd,\nhogy akik hittel valljuk,\nhogy Egyszülötted, a mi Megváltónk,\na mai napon fölment a mennybe,\nlelkünkkel mi magunk is a mennyben lakjunk.\nAki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 46,2-3.6-7.8-9",
-                    "teaser": "Válasz: <b>Ujjongás közt ment föl <u>Is</u>ten, * az Úr égbe emelkedett <u>har</u>sonaszóval.</b> (5. tónus.)",
-                    "text": "Válasz: <b>Ujjongás közt ment föl <u>Is</u>ten, * az Úr égbe emelkedett <u>har</u>sonaszóval.</b> (5. tónus.)\n<br>\nVagy: <b>Alleluja.</b> 5. szám.<br>\n\nElőénekes: Tapsoljatok, nemzetek, <u>mind</u>nyájan, * ujjongjatok Istennek <u>di</u>csérő szóval.<br>\nMert félelmetes az Úr, a fölséges <u>Is</u>ten, * nagy király az <u>e</u>gész földön.<br>\nHívek: <b>Ujjongás közt ment föl <u>Is</u>ten, * az Úr égbe emelkedett <u>har</u>sonaszóval.</b><br>\nVagy: <b>Alleluja.</b><br>\n\nE: Ujjongás közt ment föl <u>Is</u>ten, * az Úr égbe emelkedett <u>har</u>sonaszóval.<br>\nZengjetek dalt Istenünknek, <u>zeng</u>jetek, * zengjetek dalt királyunknak, <u>zsol</u>tárt zengjetek!<br>\nH: <b>Ujjongás közt ment föl <u>Is</u>ten, * az Úr égbe emelkedett <u>har</u>sonaszóval.</b><br>\nVagy: <b>Alleluja.</b><br>\n\nE: Mivel Isten az egész föld <u>ki</u>rálya, * bölcsességgel neki <u>é</u>neket zengjetek.<br>\nIsten országol a nemzetek <u>fö</u>lött, * szent trónusán <u>ül</u> az Isten.<br>\nH: <b>Ujjongás közt ment föl <u>Is</u>ten, * az Úr égbe emelkedett <u>har</u>sonaszóval.</b><br>\nVagy: <b>Alleluja.</b>"
+                    "response": "Ujjongás közt ment föl <u>Is</u>ten, * az Úr égbe emelkedett <u>har</u>sonaszóval.",
+                    "responseRef": null,
+                    "tone": "5",
+                    "verses": [
+                        "Tapsoljatok, nemzetek, <u>mind</u>nyájan, * ujjongjatok Istennek <u>di</u>csérő szóval.<br>\nMert félelmetes az Úr, a fölséges <u>Is</u>ten, * nagy király az <u>e</u>gész földön.",
+                        "Ujjongás közt ment föl <u>Is</u>ten, * az Úr égbe emelkedett <u>har</u>sonaszóval.<br>\nZengjetek dalt Istenünknek, <u>zeng</u>jetek, * zengjetek dalt királyunknak, <u>zsol</u>tárt zengjetek!",
+                        "Mivel Isten az egész föld <u>ki</u>rálya, * bölcsességgel neki <u>é</u>neket zengjetek.<br>\nIsten országol a nemzetek <u>fö</u>lött, * szent trónusán <u>ül</u> az Isten."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Ujjongás közt ment föl <u>Is</u>ten, * az Úr égbe emelkedett <u>har</u>sonaszóval.</b> (5. tónus.)<br>\nVagy: <b>Alleluja.</b> 5. szám.<br>\nElőénekes: Tapsoljatok, nemzetek, <u>mind</u>nyájan, * ujjongjatok Istennek <u>di</u>csérő szóval.<br>\nMert félelmetes az Úr, a fölséges <u>Is</u>ten, * nagy király az <u>e</u>gész földön.<br>\nHívek: <b>Ujjongás közt ment föl <u>Is</u>ten, * az Úr égbe emelkedett <u>har</u>sonaszóval.</b><br>\nVagy: Alleluja.<br>\nE: Ujjongás közt ment föl <u>Is</u>ten, * az Úr égbe emelkedett <u>har</u>sonaszóval.<br>\nZengjetek dalt Istenünknek, <u>zeng</u>jetek, * zengjetek dalt királyunknak, <u>zsol</u>tárt zengjetek!<br>\nH: <b>Ujjongás közt ment föl <u>Is</u>ten, * az Úr égbe emelkedett <u>har</u>sonaszóval.</b><br>\nVagy: Alleluja.<br>\nE: Mivel Isten az egész föld <u>ki</u>rálya, * bölcsességgel neki <u>é</u>neket zengjetek.<br>\nIsten országol a nemzetek <u>fö</u>lött, * szent trónusán <u>ül</u> az Isten.<br>\nH: <b>Ujjongás közt ment föl <u>Is</u>ten, * az Úr égbe emelkedett <u>har</u>sonaszóval.</b><br>\nVagy: Alleluja."
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,19 +83,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Forduljunk, testvéreim, örvendező lélekkel Istenünkhöz, mert a mi Urunk felment a mennybe, elfoglalta trónját Atyjának jobbján, mi pedig várva várjuk dicsőséges eljövetelét!<br>\n<br>\nLektor: 1. Könyörögjünk Isten szent Egyházáért, hogy a világban tanúságot tegyen Urunkról, Jézus Krisztusról!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Könyörögjünk az Egyház elöljáróiért, hogy az ítélet napján örömmel adhassanak számot a mi lelkünkről!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Könyörögjünk a népek vezetőiért, hogy igazságosságban és szeretetben, békében és szabadságban kormányozzák a népeket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Könyörögjünk az Egyház tagjaiért, hogy Urunk mennybemenetele adjon erőt nekik a kísértésekben, és hűségesnek találtassanak!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Könyörögjünk egyházközségünkért, hogy egykor mindnyájan együtt lehessünk Krisztusnak és az ő szentjeinek dicsőségében!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Istenünk! Segíts, hogy mindig híven szolgáljunk Szent Fölségednek, el ne veszítsük kegyelmed ajándékait, és így folytonosan velünk maradj a földön, míg egykor eljutunk hozzád a mennyei dicsőségbe. Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk, hálaáldozatot mutatunk be neked Fiad mennybemenetelének ünnepén.\nAlázattal kérünk, viszonzásul add,\nhogy szentségi ajándékaid\nmennyei életre keltsenek minket.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "<i>I—II. prefáció Urunk mennybemeneteléről</i> - Misekönyv 445-446. oldal, ünnepélyes dallammal 1068. oldal.\n<br>\nAz Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\n–    mi Urunk, szentséges ATyánk,\n  mindenható, örök Isten:\n<br>\nMert Urunk Jézus, dicsőséges királyunk\na bűnt és a halált legyőzte,\nés az angyalok csodálatára (a mai napon) fölment a mennybe,\nhogy Istennél értünk, emberekért közbenjárjon\n– ítélje a VIlágot,\n  és uralkodjék rajta.\n<br>\nŐ nem azért távozott, hogy magára hagyja az esendő embert,\nsőt reménységgel tölt el minket, titokzatos testének tagjait,\n– hogy követhetjük a MENNYbe,\n  ahová mint az Egyház feje és az élet szerzője érkezett.\n<br>\nA húsvéti öröm ezért kiárad az egész földre,\na nagyvilág örvendezve ujjong,\na mennyei erők és az angyali hatalmak,\n– (a te) dicsőséged himnuszát ZENgik,\nés vég nélkül mondják (éneklik):"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Íme, én veletek vagyok minden nap, a világ végéig, alleluja. \n(Mt 28,20)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Mindenható, örök Isten,\nte minket már a földön mennyei eledellel táplálsz.\nAdd, hogy áldozatos buzgósággal törekedjünk a mennybe,\nahová már fölvetted emberi természetünket.\nKrisztus, a mi Urunk által."
                 }
             ],

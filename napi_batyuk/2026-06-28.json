@@ -30,11 +30,11 @@
             "readingsId": "AEVK13",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Tapsoljatok, nemzetek, mindnyájan,\nörvendjetek Istennek ujjongó szóval! (Zsolt 46,2)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk, aki kegyelmeddel gyermekeiddé\nfogadtál és a világosság fiaivá tettél minket,\nkérünk, tartsd távol tőlünk a tévedés homályát,\nés segíts, hogy igazságod ragyogó fénye\nmindig tündököljön lelkünkben.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,15 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 88,2-3.16-17.18-19",
-                    "teaser": "Válasz: <b>Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát.</b> (6. tónus.<)br>",
-                    "text": "Válasz: <b>Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát.</b> (6. tónus.<)br>\n\nElőénekes: Az Úr irgalmáról énekelek örök<u>kön</u> örökké, * hűségedet nemzedékről nemzedékre <u>hir</u>deti ajkam.<br>\nÍgy szól<u>tál</u>: † „Irgalmam szilárdan áll <u>mind</u>örökké.” * Valóban, a te hűséged erős, <u>mi</u>ként a mennybolt.<br>\nHívek: <b>Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát.</b><br>\n\nE: Boldog a nép, amely tud ün<u>ne</u>pelni, * az ilyen arcod fényé<u>ben</u> járhat, Uram.<br> \nEgész nap örvendez<u>nek</u> nevednek, * és igazságod felma<u>gasz</u>talja őket.<br>\nH: <b>Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát.</b><br>\n\nE: Te vagy néped er<u>ős</u>sége, * és jóvoltodból e<u>mel</u>jük fel fejünket.<br>\nMert a mi pajzsunk <u>az</u> Úrtól van, * és királyunk <u>Iz</u>rael Szentjétől.<br>\nH: <b>Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát.</b>"
+                    "response": "Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát.",
+                    "responseRef": "(6. tónus.<)br> Előénekes: Az Úr irgalmáról énekelek örök<u>kön</u> örökké, * hűségedet nemzedékről nemzedékre <u>hir</u>deti ajkam",
+                    "tone": null,
+                    "verses": [
+                        "Boldog a nép, amely tud ün<u>ne</u>pelni, * az ilyen arcod fényé<u>ben</u> járhat, Uram.<br>\nEgész nap örvendez<u>nek</u> nevednek, * és igazságod felma<u>gasz</u>talja őket.",
+                        "Te vagy néped er<u>ős</u>sége, * és jóvoltodból e<u>mel</u>jük fel fejünket.<br>\nMert a mi pajzsunk <u>az</u> Úrtól van, * és királyunk <u>Iz</u>rael Szentjétől."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát.</b> ((6. tónus.<)br> Előénekes: Az Úr irgalmáról énekelek örök<u>kön</u> örökké, * hűségedet nemzedékről nemzedékre <u>hir</u>deti ajkam.)<br>\nElőénekes: Boldog a nép, amely tud ün<u>ne</u>pelni, * az ilyen arcod fényé<u>ben</u> járhat, Uram.<br>\nEgész nap örvendez<u>nek</u> nevednek, * és igazságod felma<u>gasz</u>talja őket.<br>\nHívek: <b>Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát.</b><br>\nE: Te vagy néped er<u>ős</u>sége, * és jóvoltodból e<u>mel</u>jük fel fejünket.<br>\nMert a mi pajzsunk <u>az</u> Úrtól van, * és királyunk <u>Iz</u>rael Szentjétől.<br>\nH: <b>Hadd énekel<u>jem</u> örökké * Urunknak <u>ir</u>galmas jóságát.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,15 +82,20 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Testvéreim! Krisztus megváltott bennünket, és a keresztség által Isten gyermekeivé lettünk. Forduljunk tehát gyermeki bizalommal mennyei Atyánkhoz!<br>\n<br>\nLektor: 1. Add, Urunk, hogy N. pápának, püspökeinknek és papjainknak tanítását követve mindig a feltámadt Krisztus győzelmének hitében éljünk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, Urunk, hogy embertársainkban mindig Jézust lássuk, és szeretettel legyünk segítségükre!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, Urunk, hogy akik a keresztségben meghaltunk a bűnnek, új életet éljünk Krisztusban!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, Urunk, hogy az elhagyottak és szomorkodók vigasztalást merítsenek szent Fiad feltámadásának hitéből!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, Urunk, hogy elhunyt testvéreink dicsőséges életre támadjanak az utolsó napon!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mennyei Atyánk! Add, hogy keresztségünk kegyelméhez méltók maradjunk, téged mindennél jobban szeressünk, embertársainkban pedig Krisztust lássuk Aki él és uralkodik mindörökkön örökké.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Istenünk, te a szentségi jelek által\nlelkünkbe árasztod a megváltás kegyelmét.\nAdd, hogy szolgálatunk\nszent titkaidhoz méltó legyen.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Áldjad, lelkem, az Urat, és egész bensőm az ő szent nevét! \n(Vö. Zsolt 102,1)\n<br><i>Vagy</i><br>\nAtyám, értük könyörgök,\nhogy ők is egy legyenek mibennünk,\nés így elhiggye a világ, hogy te küldtél engem\n– mondja az Úr. (Jn 17,20-21)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Kérünk, Urunk, Istenünk,\néltessen minket ez a szent áldozat,\namelyet felajánlottunk, és amelyben részesültünk,\nhogy örök szeretettel hozzád kapcsolódva\nörök életre szóló gyümölcsöt hozzunk.\nKrisztus, a mi Urunk által."
                 }
             ],
@@ -130,8 +142,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "36,3-4.5-6.30-31",
-                    "teaser": "Válasz: <b>Az igaz ember ajka * hirdeti a bölcsességet!</b> Vö. 30. vers.",
-                    "text": "Válasz: <b>Az igaz ember ajka * hirdeti a bölcsességet!</b> Vö. 30. vers.<br>\nElőénekes: Bízzál az Úrban és a jót cselekedd, * így lakhatsz a földeden és biztonságban élhetsz.<br>\nAz Úrban legyen örömed, * és ő teljesíti szíved vágyait.<br>\nHívek: Az igaz ember ajka * hirdeti a bölcsességet!<br>\nE: Bízd sorsodat az Úrra, benne remélj, * és ő gondoskodik rólad. <br>\nIgazságodat napfényre hozza, * mint a déli nap, úgy ragyog igazad.<br>\nH: Az igaz ember ajka * hirdeti a bölcsességet!<br>\nE: Bölcsességet szól az igaz ajka, * és nyelve az igazságot hirdeti. <br>\nIsten törvénye él a szívében, * nem is ingadoznak soha léptei.<br>\nH: Az igaz ember ajka * hirdeti a bölcsességet!"
+                    "response": "Az igaz ember ajka * hirdeti a bölcsességet!",
+                    "responseRef": "Vö. 30. vers",
+                    "tone": null,
+                    "verses": [
+                        "Bízzál az Úrban és a jót cselekedd, * így lakhatsz a földeden és biztonságban élhetsz.<br>\nAz Úrban legyen örömed, * és ő teljesíti szíved vágyait.",
+                        "Bízd sorsodat az Úrra, benne remélj, * és ő gondoskodik rólad.<br>\nIgazságodat napfényre hozza, * mint a déli nap, úgy ragyog igazad.",
+                        "Bölcsességet szól az igaz ajka, * és nyelve az igazságot hirdeti.<br>\nIsten törvénye él a szívében, * nem is ingadoznak soha léptei."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Az igaz ember ajka * hirdeti a bölcsességet!</b> (Vö. 30. vers.)<br>\nElőénekes: Bízzál az Úrban és a jót cselekedd, * így lakhatsz a földeden és biztonságban élhetsz.<br>\nAz Úrban legyen örömed, * és ő teljesíti szíved vágyait.<br>\nHívek: <b>Az igaz ember ajka * hirdeti a bölcsességet!</b><br>\nE: Bízd sorsodat az Úrra, benne remélj, * és ő gondoskodik rólad.<br>\nIgazságodat napfényre hozza, * mint a déli nap, úgy ragyog igazad.<br>\nH: <b>Az igaz ember ajka * hirdeti a bölcsességet!</b><br>\nE: Bölcsességet szól az igaz ajka, * és nyelve az igazságot hirdeti.<br>\nIsten törvénye él a szívében, * nem is ingadoznak soha léptei.<br>\nH: <b>Az igaz ember ajka * hirdeti a bölcsességet!</b>"
                 },
                 {
                     "short_title": "alleluja",
@@ -150,12 +170,12 @@
                 },
                 [
                     {
-                        "short_title": "Hívek könyörgése",
+                        "short_title": "egyetemes könyörgések",
                         "title": "31. A VÉRTANÚKRÓL",
                         "text": "Pap: Imádkozzunk, testvéreim, a mi Urunkhoz, Jézus Krisztushoz, aki a vértanúk hősiessége által mutatja meg a világnak az igaz hit értékét és az áldozatvállalás magasztosságát!<br>\n<br>\nLektor: 1. Vértanúidért, akik mindhalálig hűségesek maradtak hozzád, őrizd meg népedet az igaz hitben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Vértanúidért, akik szabad lélekkel tettek tanúságot rólad, add meg az egész világnak a lelkiismereti szabadság ajándékát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Vértanúidért, akik téged követve keresztjüket vállalták, add, hogy az élet minden baját mi is erős lélekkel viseljük!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Vértanúidért, akik tisztára mosták lelkük köntösét szent véredben, add, hogy legyőzzük a test és a világ csábításait!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Vértanúidért, akik együtt uralkodnak veled, fogadd be (N. testvérünket és összes) halottainkat örök országodba!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Győzelmes királyunk, Jézus Krisztus! Látod, hogy nélküled mennyire gyengék vagyunk. Állj híveid mellett a megpróbáltatás idején, és add meg nekik erősítő kegyelmedet! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen."
                     },
                     {
-                        "short_title": "Hívek könyörgése",
+                        "short_title": "egyetemes könyörgések",
                         "title": "32. A PÁPÁKRÓL VAGY LELKIPÁSZTOROKRÓL",
                         "text": "Pap: Kérjük, testvéreim, Krisztus Urunkat, a jó Pásztort, hogy mutassa meg szeretetét irántunk, és hallgassa meg kéréseinket!<br>\n<br>\nLektor: 1. Urunk, te vagy a pásztorok fejedelme: ne hagyd Egyházadat szent és kiváló lelkipásztorok nélkül!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Aki nyájadat Péterre és utódaira bíztad, add, hogy N. pápánk az apostoli lelkű szent főpapok nyomdokait kövesse!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Aki jóságosan tanítod és neveled a népeket, ne engedd, hogy a világ elveszítse érzékét a lelki táplálék iránt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Aki ismered tieidet, ne engedd, hogy egy is elvesszen azok közül, akikért véredet ontottad!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen."
                     }

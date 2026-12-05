@@ -30,11 +30,11 @@
             "readingsId": "CEVK19",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Tekints, Uram, szövetségedre,\nés szegényeidről ne feledkezzél el végleg.\nKelj fel, ó Isten, védd meg ügyedet,\nés ne feledkezz meg a hozzád könyörgők szaváról. (Vö. Zsolt 73,20.19.22.23)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Mindenható örök Isten,\na Szentlélektől vezetve\nbizalommal Atyánknak szólítunk téged.\nTökéletesítsd szívünkben a fogadott fiúság lelkületét,\nhogy a megígért örökséget elnyerjük.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 32,1 és 12.18-19.20 és 22",
-                    "teaser": "Válasz: <b>Boldog az a nemzet, * melyet az Úr örökségül választott magának.</b> Vö. 12b vers. (5. tónus)",
-                    "text": "Válasz: <b>Boldog az a nemzet, * melyet az Úr örökségül választott magának.</b> Vö. 12b vers. (5. tónus)<br>\n\nElőénekes: Örvendezzetek, igazak, az Úrban, * a szentekhez dicséret illik.<br>\nBoldog a nemzet, amelynek az Úr az Istene, * a nép, amelyet örökségül választott magának.<br>\nHívek: Boldog az a nemzet, * melyet az Úr örökségül választott magának.<br>\n\nE: Az istenfélőkre ügyel az Úr szeme, * akik bíznak az ő irgalmában.<br>\nMegmenti lelküket a haláltól, * és táplálja őket éhínség idején.<br>\nH: Boldog az a nemzet, * melyet az Úr örökségül választott magának.<br>\n\nE: Az Úrra hagyatkozik a lelkünk, * ő a segítőnk és ő a mi oltalmunk.<br>\nKegyes szemed legyen rajtunk, * tebenned van bizodalmunk.<br>\nH: Boldog az a nemzet; * melyet az Úr örökségül választott magának."
+                    "response": "Boldog az a nemzet, * melyet az Úr örökségül választott magának.",
+                    "responseRef": "Vö. 12b vers",
+                    "tone": "5",
+                    "verses": [
+                        "Örvendezzetek, igazak, az Úrban, * a szentekhez dicséret illik.<br>\nBoldog a nemzet, amelynek az Úr az Istene, * a nép, amelyet örökségül választott magának.",
+                        "Az istenfélőkre ügyel az Úr szeme, * akik bíznak az ő irgalmában.<br>\nMegmenti lelküket a haláltól, * és táplálja őket éhínség idején.",
+                        "Az Úrra hagyatkozik a lelkünk, * ő a segítőnk és ő a mi oltalmunk.<br>\nKegyes szemed legyen rajtunk, * tebenned van bizodalmunk."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Boldog az a nemzet, * melyet az Úr örökségül választott magának.</b> (Vö. 12b vers. - 5. tónus.)<br>\nElőénekes: Örvendezzetek, igazak, az Úrban, * a szentekhez dicséret illik.<br>\nBoldog a nemzet, amelynek az Úr az Istene, * a nép, amelyet örökségül választott magának.<br>\nHívek: <b>Boldog az a nemzet, * melyet az Úr örökségül választott magának.</b><br>\nE: Az istenfélőkre ügyel az Úr szeme, * akik bíznak az ő irgalmában.<br>\nMegmenti lelküket a haláltól, * és táplálja őket éhínség idején.<br>\nH: <b>Boldog az a nemzet, * melyet az Úr örökségül választott magának.</b><br>\nE: Az Úrra hagyatkozik a lelkünk, * ő a segítőnk és ő a mi oltalmunk.<br>\nKegyes szemed legyen rajtunk, * tebenned van bizodalmunk.<br>\nH: <b>Boldog az a nemzet, * melyet az Úr örökségül választott magának.</b>"
                 },
                 [
                     {
@@ -97,15 +105,20 @@
                     }
                 ],
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Kérjük, testvéreim, a mi Urunkat, Jézus Krisztust, hogy eljövetele mindenkor készen találjon bennünket!<br>\n<br>\nLektor: 1. Erősíts meg minket, Urunk, hogy állandóan készüljünk a veled való találkozásra!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, Urunk, hogy a népek békességben éljenek, és eljöjjön hozzájuk a te országod!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Tartsd ébren, Urunk, lelkiismeretünket, hogy soha meg ne feledkezzünk az irántad való köteles hűségről!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Segíts, Urunk, hogy súlyos bűnnel ki ne oltsuk magunkban a megszentelő kegyelem fényét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Jutalmazd, Urunk, elhunyt hű szolgáidat örök boldogsággal a mennyei hazában!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Jézus Krisztus! Te eljöveteled által teljessé teszed megváltásunkat. Segíts kegyelmeddel, hogy jutalmadra méltónak találj minket! Aki élsz és uralkodol mindörökkön-örökké.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk,\nfogadd megengesztelődve Egyházad áldozati adományait.\nJóságodból te adtad azokat,\nhogy felajánljuk neked,\nés te változtatod át hatalmaddal\nüdvözítő áldozatunkká.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Dicsérd, Jeruzsálem, az Urat,\naki jóllakat téged a búza javával. (Zsolt 147,12.14)\n<br><i>Vagy </i><br>\nA kenyér, amelyet (én) adok,\naz én testem a világ életéért – mondja az Úr. (Vö. Jn 6,51[52])"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Urunk, Istenünk,\na tőled kapott szentségi eledel vétele üdvözítsen minket,\nés erősítsen meg,\nhogy mindig igazságod fényében járjunk.\nKrisztus, a mi Urunk által."
                 }
             ],

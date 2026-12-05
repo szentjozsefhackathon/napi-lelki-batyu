@@ -30,11 +30,11 @@
             "readingsId": "BEVK10",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Misekönyv 376. oldal<br>\nAz Úr az én világosságom és üdvösségem, kitől is félnék?\nAz Úr életem oltalmazója, kitől rettegnék?  Ellenségeim, akik szorongatnak, megtántorodnak és elesnek.\n(Vö. Zsolt 26,1-2)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk, minden jó tőled származik.\nAdd meg, kérünk,\nhogy sugallatodat követve helyesen gondolkodjunk,\nés irányításoddal a jót meg is valósítsuk.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,17 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 129.1-2.3-4ab.4c-6",
-                    "teaser": "Válasz: <b>Az <u>Úr</u>nál az irgalom, * és bőséges a meg<u>vál</u>tás nála.</b> (1 D<sup><small>2</small></sup> tónus.)",
-                    "text": "Válasz: <b>Az <u>Úr</u>nál az irgalom, * és bőséges a meg<u>vál</u>tás nála.</b> (1 D<sup><small>2</small></sup> tónus.)\n<br>\nElőénekes: A mélységből kiáltok, <u>U</u>ram, hozzád, * Istenem, hall<u>gass</u> a szómra.<br>\nFüled <u>fi</u>gyeljen fel * kö<u>nyör</u>gő szavamra.<br>\nHívek: <b>Az <u>Úr</u>nál az irgalom, * és bőséges a meg<u>vál</u>tás nála.</b>\n<br>\nE: Ha számon tartod a <u>vét</u>keket, Uram, * Uram, ki az, aki előt<u>ted</u> megállhat?<br>\nDe nálad bocsánatot <u>nyer</u> a vétek, * ezért félve tisz<u>te</u>lünk téged.<br>\nH: <b>Az <u>Úr</u>nál az irgalom, * és bőséges a meg<u>vál</u>tás nála.</b><br>\n\nE: Tebenned <u>re</u>mélek, Uram, * és igédben remény<u>ke</u>dik lelkem.<br>\nLelkem <u>vár</u>ja az Urat, * jobban, mint éji <u>őr</u> a hajnalt.<br>\nH: <b>Az <u>Úr</u>nál az irgalom, * és bőséges a meg<u>vál</u>tás nála.</b><br>\n\nE: Jobban, mint éji <u>őr</u> a hajnalt, * várja az U<u>rat</u> Izrael.<br>\nMert az Úrnál az irgalom, és bőséges a meg<u>vál</u>tás nála, * ő váltja meg Izraelt min<u>den</u> bűnétől.<br>\nH: <b>Az <u>Úr</u>nál az irgalom, * és bőséges a meg<u>vál</u>tás nála.</b>"
+                    "response": "Az <u>Úr</u>nál az irgalom, * és bőséges a meg<u>vál</u>tás nála.",
+                    "responseRef": null,
+                    "tone": "1 D<sup><small>2</small></sup>",
+                    "verses": [
+                        "A mélységből kiáltok, <u>U</u>ram, hozzád, * Istenem, hall<u>gass</u> a szómra.<br>\nFüled <u>fi</u>gyeljen fel * kö<u>nyör</u>gő szavamra.",
+                        "Ha számon tartod a <u>vét</u>keket, Uram, * Uram, ki az, aki előt<u>ted</u> megállhat?<br>\nDe nálad bocsánatot <u>nyer</u> a vétek, * ezért félve tisz<u>te</u>lünk téged.",
+                        "Tebenned <u>re</u>mélek, Uram, * és igédben remény<u>ke</u>dik lelkem.<br>\nLelkem <u>vár</u>ja az Urat, * jobban, mint éji <u>őr</u> a hajnalt.",
+                        "Jobban, mint éji <u>őr</u> a hajnalt, * várja az U<u>rat</u> Izrael.<br>\nMert az Úrnál az irgalom, és bőséges a meg<u>vál</u>tás nála, * ő váltja meg Izraelt min<u>den</u> bűnétől."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Az <u>Úr</u>nál az irgalom, * és bőséges a meg<u>vál</u>tás nála.</b> (1 D<sup><small>2</small></sup>. tónus.)<br>\nElőénekes: A mélységből kiáltok, <u>U</u>ram, hozzád, * Istenem, hall<u>gass</u> a szómra.<br>\nFüled <u>fi</u>gyeljen fel * kö<u>nyör</u>gő szavamra.<br>\nHívek: <b>Az <u>Úr</u>nál az irgalom, * és bőséges a meg<u>vál</u>tás nála.</b><br>\nE: Ha számon tartod a <u>vét</u>keket, Uram, * Uram, ki az, aki előt<u>ted</u> megállhat?<br>\nDe nálad bocsánatot <u>nyer</u> a vétek, * ezért félve tisz<u>te</u>lünk téged.<br>\nH: <b>Az <u>Úr</u>nál az irgalom, * és bőséges a meg<u>vál</u>tás nála.</b><br>\nE: Tebenned <u>re</u>mélek, Uram, * és igédben remény<u>ke</u>dik lelkem.<br>\nLelkem <u>vár</u>ja az Urat, * jobban, mint éji <u>őr</u> a hajnalt.<br>\nH: <b>Az <u>Úr</u>nál az irgalom, * és bőséges a meg<u>vál</u>tás nála.</b><br>\nE: Jobban, mint éji <u>őr</u> a hajnalt, * várja az U<u>rat</u> Izrael.<br>\nMert az Úrnál az irgalom, és bőséges a meg<u>vál</u>tás nála, * ő váltja meg Izraelt min<u>den</u> bűnétől.<br>\nH: <b>Az <u>Úr</u>nál az irgalom, * és bőséges a meg<u>vál</u>tás nála.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,19 +84,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Testvéreim! A bűn rabságba dönt, de Krisztus kegyelme felszabadít bennünket. Kérjük mennyei Atyánkat, hogy együttműködjünk a kegyelemmel!<br>\n<br>\nLektor: 1. Áldd meg, Urunk, Szentatyánkat, hogy tanítása által a keresztény nép megerősödjék hitében!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Irányítsd, Urunk, a népek vezetőit, hogy felismerjék szándékaidat, és érvényt szerezzenek törvényeidnek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Törd meg, Urunk, a bűn hatalmát felettünk, hogy a tiszta lélek örömével szolgáljunk neked!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Irányítsd Szentlelked sugallatával szívünket, hogy életünk minden tettével akaratodat teljesítsük!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Tekints irgalmasan a bűn rabságában sínylődőkre, és add meg nekik a megtérés kegyelmét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Irgalmas mennyei Atyánk! Te jóságodban már az első bűn elkövetésekor szabadulást ígértél a bűnbe esett embernek. Kérünk, add meg nekünk is Isten gyermekeinek szabadságát! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Kérünk, Urunk, Istenünk, vedd jónéven szolgálatunkat,\nhogy amit felajánlunk, legyen előtted kedves áldozat,\nés gyarapítsa szeretetünket.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "Évközi I-VIII. prefáció, Misekönyv 447-454. oldal"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Az Úr az én erősségem, menedékem, és szabadítom: Istenem, én segítőm.\n(Zsolt 17,3)\n<br>\n<i>Vagy</i>\n<br>\nSzeretet az Isten, és aki a szeretetben marad, az Istenben marad, és Isten őbenne. \n(1Jn 4,16)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Irgalmas urunk, Istenünk,\na szentáldozás gyógyító kegyelme\nszabadítson meg bűneinktől\nés vezessen el minket a jóra.\nKrisztus, a mi Urunk által."
                 }
             ],

@@ -30,11 +30,11 @@
             "readingsId": "CEVK18",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Istenem, jöjj segítségemre,\nUram, siess, segíts meg engem!\nSegítőm és szabadítom te vagy,\nén Istenem, ne késlekedj! (Zsolt 69,2.6)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Urunk, boldogan vallunk téged\nteremtő és gondviselő Istenünknek.\nOltalmazd mindenkor híveidet:\nújítsd meg kegyelmi adományaidat bennünk,\nés megújult életünket őrizd meg jóságosán.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,17 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 89,3-4.5-6.12-13.14 és 17",
-                    "teaser": "Válasz: <b>Uram, menedékünk lettél * nemzedékről nemzedékre.</b> (4. g tónus)",
-                    "text": "Válasz: <b>Uram, menedékünk lettél * nemzedékről nemzedékre.</b> (4. g tónus)\n<br>\nElőénekes: Te a halandót ismét porrá teszed, * így szólsz: „Térjetek vissza, emberek fiai.”<br>\nA te szemedben ezer év akár a tegnap, * úgy tűnik tova, mint egy őrtállás éjszaka.<br>\nHívek: Uram, menedékünk lettél * nemzedékről nemzedékre.<br>\n\nE: Te elragadod őket, * olyanok lesznek, mint a hajnali álom.<br>\nMint a fű, mely reggel kisarjad és fölvirul, * de estére lefonnyad és elszárad.<br>\nH: Uram, menedékünk lettél * nemzedékről nemzedékre.<br>\n\nE: Taníts meg számotvetni napjaink sorával, * hogy bölcsességre neveljük szívünket.<br>\nTérj hozzánk, Urunk, meddig vársz még? * Légy könyörületes szolgáidhoz!<br>\nH: Uram, menedékünk lettél * nemzedékről nemzedékre.<br>\n\nE: Áraszd ránk irgalmadat, * hogy mindenkor örvendjünk és ujjongjunk.<br>\nRagyogjon fölöttünk Urunknak, Istenünknek jósága, † áldott legyen kezünk minden műve, * kísérje áldásod kezünk minden munkáját.<br>\nH: Uram, menedékünk lettél * nemzedékről nemzedékre."
+                    "response": "Uram, menedékünk lettél * nemzedékről nemzedékre.",
+                    "responseRef": null,
+                    "tone": "4 g",
+                    "verses": [
+                        "Te a halandót ismét porrá teszed, * így szólsz: „Térjetek vissza, emberek fiai.”<br>\nA te szemedben ezer év akár a tegnap, * úgy tűnik tova, mint egy őrtállás éjszaka.",
+                        "Te elragadod őket, * olyanok lesznek, mint a hajnali álom.<br>\nMint a fű, mely reggel kisarjad és fölvirul, * de estére lefonnyad és elszárad.",
+                        "Taníts meg számotvetni napjaink sorával, * hogy bölcsességre neveljük szívünket.<br>\nTérj hozzánk, Urunk, meddig vársz még? * Légy könyörületes szolgáidhoz!",
+                        "Áraszd ránk irgalmadat, * hogy mindenkor örvendjünk és ujjongjunk.<br>\nRagyogjon fölöttünk Urunknak, Istenünknek jósága, † áldott legyen kezünk minden műve, * kísérje áldásod kezünk minden munkáját."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Uram, menedékünk lettél * nemzedékről nemzedékre.</b> (4 g. tónus.)<br>\nElőénekes: Te a halandót ismét porrá teszed, * így szólsz: „Térjetek vissza, emberek fiai.”<br>\nA te szemedben ezer év akár a tegnap, * úgy tűnik tova, mint egy őrtállás éjszaka.<br>\nHívek: <b>Uram, menedékünk lettél * nemzedékről nemzedékre.</b><br>\nE: Te elragadod őket, * olyanok lesznek, mint a hajnali álom.<br>\nMint a fű, mely reggel kisarjad és fölvirul, * de estére lefonnyad és elszárad.<br>\nH: <b>Uram, menedékünk lettél * nemzedékről nemzedékre.</b><br>\nE: Taníts meg számotvetni napjaink sorával, * hogy bölcsességre neveljük szívünket.<br>\nTérj hozzánk, Urunk, meddig vársz még? * Légy könyörületes szolgáidhoz!<br>\nH: <b>Uram, menedékünk lettél * nemzedékről nemzedékre.</b><br>\nE: Áraszd ránk irgalmadat, * hogy mindenkor örvendjünk és ujjongjunk.<br>\nRagyogjon fölöttünk Urunknak, Istenünknek jósága, † áldott legyen kezünk minden műve, * kísérje áldásod kezünk minden munkáját.<br>\nH: <b>Uram, menedékünk lettél * nemzedékről nemzedékre.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,15 +84,20 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Testvéreim! Mennyei Atyánknál mindig irgalmasságra találunk. Ezért merjük hozzá emelni könyörgő szavunkat.<br>\n<br>\nLektor: 1. Vezesd, Urunk, Egyházadat, hogy a földi gondoktól minél függetlenebbül szolgálhassa a rábízottak örök boldogságát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Adj bölcsességet a világ népeinek, hogy ne az anyagi javak bőségében lássák az igazi boldogságot!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Segíts bennünket, hogy földi életünk folyamán sok jót tehessünk embertársainkkal!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Ébreszd fel ifjúságunkban a lélek éhségét és szomjúságát, hogy ne a vagyon gyűjtésében és élvezésében lássa az élet értelmét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Légy irgalmas bíránk, amikor majd számot kell adnunk életünkről!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Adj, Urunk, keresztény okosságot híveidnek, hogy miközben megbecsüljük a szükséges földi javakat, mindennél többre tartsuk mennyei örökségünket! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Irgalmas Urunk, Istenünk,\nszenteld meg ezeket az adományokat,\nés elfogadva lelki áldozatunkat,\nneked szentelt örök áldozattá tegyél minket.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Kenyeret adtál a mennyből, Urunk (Istenünk), amely minden gyönyörűséggel\nés édes ízzel teljes. (Bölcs 16,20)\n<br><i>vagy </i><br>\nÉn vagyok az élet kenyere – mondja az Úr.\nAki hozzám jön, többé nem éhezik,\nés aki bennem hisz, nem szomjazik soha. (Jn 6,35)\n"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Urunk, Istenünk, mennyei eledellel tápláltad lelkünket.\nOltalmazz minket állandó pártfogásoddal,\nhogy örök megváltásodra is méltók legyünk.\nKrisztus, a mi Urunk által."
                 }
             ],

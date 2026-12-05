@@ -35,11 +35,11 @@
             "readingsId": "02-14",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Misekönyv 585. oldal<br>\nEzek a szent férfiak, akik Isten barátai lettek,\nés Isten igazságának hirdetése által szereztek\ndicsőséget maguknak."
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk, te a két szent testvér, Cirill és Metód által\nvezetted el a szláv népeket az evangélium világosságára.\nAdd, hogy tanításodat mi is szívünkbe fogadjuk,\nés mindnyájan egy néppé legyünk \naz igaz hit megvallásában.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -53,8 +53,15 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 116,1.2",
-                    "teaser": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> (Mk 16,15 - 4. a tónus)",
-                    "text": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> (Mk 16,15 - 4. a tónus)<br>\nVagy: <b>Alleluja.</b> 4. szám.<br>\nElőénekes: Dicsérjétek az Urat, minden népek, * magasztaljátok öt, minden nemzetek.<br>\nHívek: Menjetek el az egész világra, * és hirdessétek az evangéliumot!<br>\nVagy: Alleluja.<br>\nE: Mert erős rajtunk az ő irgalma, * és az Úr hűsége örökké megmarad.<br>\nH: Menjetek el az egész világra, * és hirdessétek az evangéliumot!<br>\nVagy: Alleluja."
+                    "response": "Menjetek el az egész világra, * és hirdessétek az evangéliumot!",
+                    "responseRef": "Mk 16,15",
+                    "tone": "4 a",
+                    "verses": [
+                        "Dicsérjétek az Urat, minden népek, * magasztaljátok öt, minden nemzetek.",
+                        "Mert erős rajtunk az ő irgalma, * és az Úr hűsége örökké megmarad."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> (Mk 16,15. - 4 a. tónus.)<br>\nVagy: <b>Alleluja.</b> 4. szám.<br>\nElőénekes: Dicsérjétek az Urat, minden népek, * magasztaljátok öt, minden nemzetek.<br>\nHívek: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b><br>\nVagy: Alleluja.<br>\nE: Mert erős rajtunk az ő irgalma, * és az Úr hűsége örökké megmarad.<br>\nH: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b><br>\nVagy: Alleluja."
                 },
                 {
                     "short_title": "alleluja",
@@ -73,26 +80,26 @@
                 },
                 [
                     {
-                        "short_title": "Hívek könyörgése",
+                        "short_title": "egyetemes könyörgések",
                         "title": "32. A PÁPÁKRÓL VAGY LELKIPÁSZTOROKRÓL",
                         "text": "Pap: Kérjük, testvéreim, Krisztus Urunkat, a jó Pásztort, hogy mutassa meg szeretetét irántunk, és hallgassa meg kéréseinket!<br>\n<br>\nLektor: 1. Urunk, te vagy a pásztorok fejedelme: ne hagyd Egyházadat szent és kiváló lelkipásztorok nélkül!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Aki nyájadat Péterre és utódaira bíztad, add, hogy N. pápánk az apostoli lelkű szent főpapok nyomdokait kövesse!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Aki jóságosan tanítod és neveled a népeket, ne engedd, hogy a világ elveszítse érzékét a lelki táplálék iránt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Aki ismered tieidet, ne engedd, hogy egy is elvesszen azok közül, akikért véredet ontottad!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen."
                     },
                     {
-                        "short_title": "Hívek könyörgése",
+                        "short_title": "egyetemes könyörgések",
                         "title": "34. A HITHIRDETŐKRŐL",
                         "text": "Pap: Kérjük, testvéreim, a mindenható Atyaistent, hogy hallgassa meg könyörgésünket a hit terjedéséért!<br>\n<br>\nLektor: 1. Tedd láthatóvá Egyházadat minden ember előtt, mint a hegyen épült várost!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Szüntesd meg a népek között a káros megkülönböztetést és széthúzást az evangélium örömhíre által!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Úgy tölts el minket a hit örömével, hogy megoszthassuk azt embertársainkkal is!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Küldj munkásokat aratásodba: támassz hivatásokat az evangélium hirdetésére!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. (Szent N. érdemeiért és közbenjárására) adj erőt a hithirdetőknek, hogy lelkesedésük és jó példájuk állandó maradjon!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Add, hogy imádsággal és jótékonysággal valamennyien szívünkön viseljük a missziók ügyét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mindenható, örök Isten! Engedd, hogy minden ember megtapasztalja irgalmadat, és eljusson igazságod fényére! A tőled tanult szeretetben teremtsük meg a békét, és jussunk el mindnyájan az örök életre! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
                     }
                 ],
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk, tekints adományainkra,\nmelyeket a Szent Cirillre és Metódra emlékezve\nFölségednek felajánlunk,\nés add, hogy annak az új emberiségnek\na jelei legyenek,\namely a szeretetben kiengesztelődött veled.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "A tanítványok pedig elmentek,\nés hirdették az Evangéliumot mindenütt.\nAz Úr velük együtt munkálkodott,\na tanítást megerősítette, s csodajelekkel kísérte. (Vö. Mk 16,20)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Istenünk, minden nép Atyja,\nte bennünket az egy kenyérben\nés az egy Lélekben való részesedés által\na mennyei örök lakoma örököseivé teszel.\nAdd, kérünk, hogy Szent Cirill és Metód\nezen ünnepén gyermekeid sokasága\na közös hitben megerősödve,\negymással egyetértésben építse\naz igazságosság és a béke országát.\nKrisztus a mi Urunk által."
                 }
             ],

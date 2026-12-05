@@ -30,11 +30,11 @@
             "readingsId": "BADV02",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Sion népe! Íme, jön az Úr,\nhogy megmentse a nemzeteket;\nés hallani fogjátok dicsőséges hangját,\nszívetek örömére.\n(Vö. Iz 30,19.30)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Mindenható, irgalmas Istenünk, segíts,\nhogy szent vágyakozással siessünk Fiad elé.\nMennyei bölcsességeddel nevelj minket,\nhogy evilági elfoglaltságaink\nne akadályozzanak találkozásunkban szent Fiaddal.\nAki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 84,9ab-10,11-12.13-14",
-                    "teaser": "Válasz: <b>Urunk, mutasd meg nékünk <u>ir</u>galmas szívedet, * és üdvösségedet <u>add</u> meg nékünk!</b> (1 D<sup><small>2</small></sup> tónus.)",
-                    "text": "Válasz: <b>Urunk, mutasd meg nékünk <u>ir</u>galmas szívedet, * és üdvösségedet <u>add</u> meg nékünk!</b> (1 D<sup><small>2</small></sup> tónus.)<br>\n<br>\nElőénekes: Hadd halljam, mit mond az én <u>U</u>ram, Istenem, * mert népének és szentjeinek <u>bé</u>két ígér.<br>\nAz istenfélőkhöz valóban <u>kö</u>zel az üdvösség, * hogy országunkba di<u>cső</u>ség költözzék.<br>\nHívek: <b>Urunk, mutasd meg nékünk <u>ir</u>galmas szívedet, * és üdvösségedet <u>add</u> meg nékünk!</b><br>\n<br>\nE: Irgalom és hűség <u>egy</u>másra lelnek, * csókot vált az igazság <u>és</u> a béke.<br>\nA földből a <u>hű</u>ség kisarjad, * és az igazságosság tekint <u>le</u> az égből.<br>\nH: <b>Urunk, mutasd meg nékünk <u>ir</u>galmas szívedet, * és üdvösségedet <u>add</u> meg nékünk!</b><br>\n<br>\nE: Az Úr jóságát <u>meg</u>mutatja, * földünk is meg<u>hoz</u>za termését.<br>\nIgazság <u>jár</u> az Úr előtt, * és béke a <u>lá</u>ba nyomában.<br>\nH: <b>Urunk, mutasd meg nékünk <u>ir</u>galmas szívedet, * és üdvösségedet <u>add</u> meg nékünk!</b>"
+                    "response": "Urunk, mutasd meg nékünk <u>ir</u>galmas szívedet, * és üdvösségedet <u>add</u> meg nékünk!",
+                    "responseRef": null,
+                    "tone": "1 D<sup><small>2</small></sup>",
+                    "verses": [
+                        "Hadd halljam, mit mond az én <u>U</u>ram, Istenem, * mert népének és szentjeinek <u>bé</u>két ígér.<br>\nAz istenfélőkhöz valóban <u>kö</u>zel az üdvösség, * hogy országunkba di<u>cső</u>ség költözzék.",
+                        "Irgalom és hűség <u>egy</u>másra lelnek, * csókot vált az igazság <u>és</u> a béke.<br>\nA földből a <u>hű</u>ség kisarjad, * és az igazságosság tekint <u>le</u> az égből.",
+                        "Az Úr jóságát <u>meg</u>mutatja, * földünk is meg<u>hoz</u>za termését.<br>\nIgazság <u>jár</u> az Úr előtt, * és béke a <u>lá</u>ba nyomában."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Urunk, mutasd meg nékünk <u>ir</u>galmas szívedet, * és üdvösségedet <u>add</u> meg nékünk!</b> (1 D<sup><small>2</small></sup>. tónus.)<br>\nElőénekes: Hadd halljam, mit mond az én <u>U</u>ram, Istenem, * mert népének és szentjeinek <u>bé</u>két ígér.<br>\nAz istenfélőkhöz valóban <u>kö</u>zel az üdvösség, * hogy országunkba di<u>cső</u>ség költözzék.<br>\nHívek: <b>Urunk, mutasd meg nékünk <u>ir</u>galmas szívedet, * és üdvösségedet <u>add</u> meg nékünk!</b><br>\nE: Irgalom és hűség <u>egy</u>másra lelnek, * csókot vált az igazság <u>és</u> a béke.<br>\nA földből a <u>hű</u>ség kisarjad, * és az igazságosság tekint <u>le</u> az égből.<br>\nH: <b>Urunk, mutasd meg nékünk <u>ir</u>galmas szívedet, * és üdvösségedet <u>add</u> meg nékünk!</b><br>\nE: Az Úr jóságát <u>meg</u>mutatja, * földünk is meg<u>hoz</u>za termését.<br>\nIgazság <u>jár</u> az Úr előtt, * és béke a <u>lá</u>ba nyomában.<br>\nH: <b>Urunk, mutasd meg nékünk <u>ir</u>galmas szívedet, * és üdvösségedet <u>add</u> meg nékünk!</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,19 +83,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Kérjük, testvéreim, mennyei Atyánktól, hogy Izajás próféta és Keresztelő Szent János szavára utat készítsünk lelkünkben Megváltónknak!<br>\n<br>\nLektor: 1. Segíts, Urunk, hogy mindnyájan jóakarattal munkálkodjunk a bűn görbe útjainak egyenessé tételén!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, hogy híveid életükkel mutassák mindenkinek az üdvösségre vezető utat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, hogy nyitott szívvel utat találjunk Istentől eltávolodott testvéreinkhez!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, hogy családjaink minden tagja az igaz szeretet útján járjon!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. A földi életből távozó testvéreinknek pedig nyisd meg az üdvösségre vezető utat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mindenható Istenünk! Add kegyelmedet, hogy jól előkészítsük lelkünket szent Fiad érkezésére, és életünk adventje után eljussunk hozzád. Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Kérünk, Urunk, engeszteljenek ki\nalázatos imádságaink és felajánlott adományaink,\nés bár érdemeink elégtelenek,\nmegbocsátó jóságoddal siess segítségünkre.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "<i>I. ADVENTI PREFÁCIÓ<br>\nKrisztus kettős eljövetele<br>\n\nA következő prefációt advent első vasárnapjától december  16-ig az időszaki misékben mondjuk, valamint az ugyanebben az időben végzett egyéb misékben, amelyeknek nincs saját prefációjuk.</i><br>\n<br>\nAz Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható, örök Isten:\n— Krisztus, a mi Urunk által.\n<br>\nŐ első eljövetelekor magát megalázva testet öltött,\nteljesítette a kezdettől fogva neki rendelt küldetést,\nés megnyitotta számunkra az örök üdvösség útját:\nhogy amikor dicsőséges fényben újra, eljön,\n— látható valóságban NYERjük el,\namit most ígéretében bízva várunk.\n<br>\n(És) Ezért mi is, miként az angyalok és főangyalok,\na trónod körül álló hatalmas égi szellemek,\nés minden seregek a mennyben,\n(a te) dicsőséged himnuszát zengjük,\n— és velük EGyütt\nvég nélkül mondjuk (énekeljük):"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Jeruzsálem, kelj fel, állj a magaslatra,\nés lásd azt a gyönyörűséget, amely Istentől jön. \n(Bár 5,5;4,36)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Lelki eledellel tápláltál minket.\nEsedezve kérünk téged, Urunk, Istenünk,\ntaníts meg minket ebben a misztériumban való részesedés által,\nhogy a földi dolgokról okosan gondolkodjunk,\nés az égiekhez ragaszkodjunk.\nKrisztus, a mi Urunk által."
                 }
             ],

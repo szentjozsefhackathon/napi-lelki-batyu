@@ -30,11 +30,11 @@
             "readingsId": "BEVK26",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Mindazt, amit velünk tettél, Urunk,\nigazságosan tetted,\nmert vétkeztünk ellened és parancsaidnak\nnem engedelmeskedtünk;\nmégis dicsőítsd meg nevedet,\nés tégy velünk nagy irgalmasságod szerint.\n(Dán 3,31.29.30.43.42)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk, te leginkább azzal mutatod meg mindenhatóságodat,\nhogy könyörületes és irgalmas vagy hozzánk.\nÁraszd reánk szüntelenül kegyelmedet,\nhogy teljes odaadással törekedjünk az örök boldogságra,\namelyet megígértél.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,17 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 18,8.10.12-13.14",
-                    "teaser": "Válasz: <b>Az Úr végzései <u>i</u>gazak, * megvidámítják <u>a</u> szívet.</b> (2. tónus.)",
-                    "text": "Válasz: <b>Az Úr végzései <u>i</u>gazak, * megvidámítják <u>a</u> szívet.</b> (2. tónus.)<br>\n\nElőénekes: Tökéletes az Úr <u>tör</u>vénye, * megújítja <u>a</u> lelket.<br>\nAz Úr rendelésében <u>bíz</u>hatunk, * bölcsességet ad a ki<u>csi</u>nyeknek.<br>\nHívek: <b>Az Úr végzései <u>i</u>gazak, * megvidámítják <u>a</u> szívet.</b><br>\n\nE: Az Úr félelme <u>tisz</u>ta, * örök<u>ké</u> megmarad.<br>\nAz Úr ítéletei <u>i</u>gazak, * és mind egya<u>ránt</u> jogosak.<br>\nH: <b>Az Úr végzései <u>i</u>gazak, * megvidámítják <u>a</u> szívet.</b><br>\n\nE: Szolgád, Uram, tanul <u>be</u>lőlük, * bő jutalmat ád meg<u>tar</u>tásuk.<br>\nÁmde ki veszi észre a <u>té</u>vedést? * Rejtett bűneimtől tisztíts <u>meg</u> engem!<br>\nH: <b>Az Úr végzései <u>i</u>gazak, * megvidámítják <u>a</u> szívet.</b><br>\n\nE: A kevélységtől őrizd meg <u>szol</u>gádat, * hogy ne uralkod<u>jék</u> rajtam.<br>\nTiszta leszek akkor <u>e</u>gészen, * a nagy bűnöktől meg<u>tisz</u>tulok.<br>\nH: <b>Az Úr végzései <u>i</u>gazak, * megvidámítják <u>a</u> szívet.</b>"
+                    "response": "Az Úr végzései <u>i</u>gazak, * megvidámítják <u>a</u> szívet.",
+                    "responseRef": null,
+                    "tone": "2",
+                    "verses": [
+                        "Tökéletes az Úr <u>tör</u>vénye, * megújítja <u>a</u> lelket.<br>\nAz Úr rendelésében <u>bíz</u>hatunk, * bölcsességet ad a ki<u>csi</u>nyeknek.",
+                        "Az Úr félelme <u>tisz</u>ta, * örök<u>ké</u> megmarad.<br>\nAz Úr ítéletei <u>i</u>gazak, * és mind egya<u>ránt</u> jogosak.",
+                        "Szolgád, Uram, tanul <u>be</u>lőlük, * bő jutalmat ád meg<u>tar</u>tásuk.<br>\nÁmde ki veszi észre a <u>té</u>vedést? * Rejtett bűneimtől tisztíts <u>meg</u> engem!",
+                        "A kevélységtől őrizd meg <u>szol</u>gádat, * hogy ne uralkod<u>jék</u> rajtam.<br>\nTiszta leszek akkor <u>e</u>gészen, * a nagy bűnöktől meg<u>tisz</u>tulok."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Az Úr végzései <u>i</u>gazak, * megvidámítják <u>a</u> szívet.</b> (2. tónus.)<br>\nElőénekes: Tökéletes az Úr <u>tör</u>vénye, * megújítja <u>a</u> lelket.<br>\nAz Úr rendelésében <u>bíz</u>hatunk, * bölcsességet ad a ki<u>csi</u>nyeknek.<br>\nHívek: <b>Az Úr végzései <u>i</u>gazak, * megvidámítják <u>a</u> szívet.</b><br>\nE: Az Úr félelme <u>tisz</u>ta, * örök<u>ké</u> megmarad.<br>\nAz Úr ítéletei <u>i</u>gazak, * és mind egya<u>ránt</u> jogosak.<br>\nH: <b>Az Úr végzései <u>i</u>gazak, * megvidámítják <u>a</u> szívet.</b><br>\nE: Szolgád, Uram, tanul <u>be</u>lőlük, * bő jutalmat ád meg<u>tar</u>tásuk.<br>\nÁmde ki veszi észre a <u>té</u>vedést? * Rejtett bűneimtől tisztíts <u>meg</u> engem!<br>\nH: <b>Az Úr végzései <u>i</u>gazak, * megvidámítják <u>a</u> szívet.</b><br>\nE: A kevélységtől őrizd meg <u>szol</u>gádat, * hogy ne uralkod<u>jék</u> rajtam.<br>\nTiszta leszek akkor <u>e</u>gészen, * a nagy bűnöktől meg<u>tisz</u>tulok.<br>\nH: <b>Az Úr végzései <u>i</u>gazak, * megvidámítják <u>a</u> szívet.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,15 +84,20 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Könyörögjünk, testvéreim, mennyei Atyánkhoz, hogy gazdagon árassza el szívünket kegyelmi ajándékaival!<br>\n<br>\nLektor: 1. Add, Urunk, hogy Egyházad pásztorai: a püspökök, a papok és a szerzetesek az egész világon az igazságosság bátor hirdetői legyenek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Engedd, Urunk, hogy a szociális igazságosság és szeretet az egész földkerekségen érvényesüljön!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Ébreszd fel a jólétben élő népek lelkiismeretét, hogy segítsenek a szegényebb nemzeteken!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Óvd meg híveidet attól, hogy életükkel bárkit is megbotránkoztassanak!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, hogy az anyagi javakért való fáradozás közben se feledkezzünk el örök célunkról!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mindenható Istenünk, add, hogy a földi javakat úgy használjuk, hogy lelkiekben is gazdagodjunk! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Add meg nekünk, irgalmas Istenünk, \nhogy ez az áldozat kedves legyen előtted,\nés fakadjon belőle számunkra minden áldás forrása.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Emlékezzél meg szavadról, Uram\namit szolgádnak mondtál,\namellyel nekem reménységet adtál\nmegalázottságomban ez a vigaszom. (Vö. Zsolt 118,49-50)\n<br><i>Vagy</i><br>\nIsten szeretetét arról ismertük fel,\nhogy Ő életét adta értünk.\nNekünk is életünket kell adnunk testvéreinkért. (1Jn 3,16)\n"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Urunk, Istenünk, szolgáljon ez a mennyei misztérium\ntestünk és lelkünk megújulására,\nhogy az örök dicsőségben társörökösei legyünk Fiadnak,\nakinek halálát hirdetjük és vele együtt szenvedünk.\nAki él és uralkodik mindörökkön örökké."
                 }
             ],

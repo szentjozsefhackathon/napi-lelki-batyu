@@ -30,11 +30,11 @@
             "readingsId": "BEVK14",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Befogadtuk, Istenünk, irgalmasságodat templomod belsejében.\nMiként neved, Istenünk, ügy dicséreted is betölti a föld határait, jobbod telve igazsággal. (Vö. Zsolt 47,10-11)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk, te szent Fiad megaláztatása által\nfölemelted az elesett emberiséget.\nAdj szent örömet nekünk,\nakiket kiragadtál a bűn szolgaságából,\nés fogadj be egykor az örök boldogságba.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 122,1-2a.2bcd.3-4",
-                    "teaser": "Válasz: <b>Szemünk az Úrra <u>te</u>kint, * amíg csak meg nem könyö<u>rül</u> rajtunk.</b> (2. tónus.) ",
-                    "text": "Válasz: <b>Szemünk az Úrra <u>te</u>kint, * amíg csak meg nem könyö<u>rül</u> rajtunk.</b> (2. tónus.) <br>\n\nElőénekes: Szememet hozzád <u>e</u>melem, * hozzád, aki a menny<u>ben</u> lakozol.<br>\nÍme, miként a szolgák <u>sze</u>me * uruk kezé<u>re</u> figyel.<br>\nHívek: <b>Szemünk az Úrra <u>te</u>kint, * amíg csak meg nem könyö<u>rül</u> rajtunk.</b><br>\n\nE: Miként a szolgálók szeme úrnőjük ke<u>zé</u>re, * úgy tekintünk Urunkra, Iste<u>nünk</u>re, * amíg csak meg nem könyö<u>rül</u> rajtunk.<br>\nH: <b>Szemünk az Úrra <u>te</u>kint, * amíg csak meg nem könyö<u>rül</u> rajtunk.</b><br>\n\nE: Könyörülj rajtunk, Uram, könyörülj <u>raj</u>tunk, * mert igen elteltünk gya<u>lá</u>zattal.<br>\nTúlságosan megtelt a <u>lel</u>künk * a dúslakodók gúnyolódásával és a kevélyek megve<u>té</u>sével.<br>\nH: <b>Szemünk az Úrra <u>te</u>kint, * amíg csak meg nem könyö<u>rül</u> rajtunk.</b>"
+                    "response": "Szemünk az Úrra <u>te</u>kint, * amíg csak meg nem könyö<u>rül</u> rajtunk.",
+                    "responseRef": null,
+                    "tone": "2",
+                    "verses": [
+                        "Szememet hozzád <u>e</u>melem, * hozzád, aki a menny<u>ben</u> lakozol.<br>\nÍme, miként a szolgák <u>sze</u>me * uruk kezé<u>re</u> figyel.",
+                        "Miként a szolgálók szeme úrnőjük ke<u>zé</u>re, * úgy tekintünk Urunkra, Iste<u>nünk</u>re, * amíg csak meg nem könyö<u>rül</u> rajtunk.",
+                        "Könyörülj rajtunk, Uram, könyörülj <u>raj</u>tunk, * mert igen elteltünk gya<u>lá</u>zattal.<br>\nTúlságosan megtelt a <u>lel</u>künk * a dúslakodók gúnyolódásával és a kevélyek megve<u>té</u>sével."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Szemünk az Úrra <u>te</u>kint, * amíg csak meg nem könyö<u>rül</u> rajtunk.</b> (2. tónus.)<br>\nElőénekes: Szememet hozzád <u>e</u>melem, * hozzád, aki a menny<u>ben</u> lakozol.<br>\nÍme, miként a szolgák <u>sze</u>me * uruk kezé<u>re</u> figyel.<br>\nHívek: <b>Szemünk az Úrra <u>te</u>kint, * amíg csak meg nem könyö<u>rül</u> rajtunk.</b><br>\nE: Miként a szolgálók szeme úrnőjük ke<u>zé</u>re, * úgy tekintünk Urunkra, Iste<u>nünk</u>re, * amíg csak meg nem könyö<u>rül</u> rajtunk.<br>\nH: <b>Szemünk az Úrra <u>te</u>kint, * amíg csak meg nem könyö<u>rül</u> rajtunk.</b><br>\nE: Könyörülj rajtunk, Uram, könyörülj <u>raj</u>tunk, * mert igen elteltünk gya<u>lá</u>zattal.<br>\nTúlságosan megtelt a <u>lel</u>künk * a dúslakodók gúnyolódásával és a kevélyek megve<u>té</u>sével.<br>\nH: <b>Szemünk az Úrra <u>te</u>kint, * amíg csak meg nem könyö<u>rül</u> rajtunk.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,15 +83,20 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Testvéreim! Mennyei Atyánk üdvözíteni akar minket. Imádkozzunk most azért, hogy kegyelmét mindig készséges lélekkel fogadjuk!<br>\n<br>\nLektor: 1. Áraszd, Urunk, Egyházad pásztoraira az erősség Lelkét, hogy mindig bátran hirdessék az evangéliumot!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Vess gátat a világban a hitetlenség terjedésének, és az Egyház elleni gyűlöletnek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Óvd meg a népeket attól, hogy a földi jólét keresésében letérjenek az örök üdvösség útjáról!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Ne engedd, hogy valaha is visszautasítsuk a felismert igazságot!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, hogy az ifjúság készséggel kövesse lelkiismeretének jóra ösztönző szavát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mindenható, örök Isten! Szent Fiad mondotta, hogy aki a Szentlélek ellen vétkezik, nem nyer bocsánatot sohasem. Kérünk, óvj meg minket a megátalkodás szellemétől, hogy bűneink bocsánatát elnyerhessük! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk,\ntisztítson meg minket ez a nevednek szentelt áldozat,\nhogy napról napra szentebb életet éljünk.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Ízleljétek és lássátok, milyen édes az Úr,\nboldog az az ember, aki őbenne bízik.(Zsolt 33,9)\n<br><i>vagy</i><br>\nJöjjetek hozzám mind,\nakik fáradtak vagytok és terhet hordoztok,\nés én felüdítelek titeket – mondja az Úr. (Mt 11,28)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Urunk, Istenünk, határtalan szereteted ajándékaival eltelve\narra kérünk,\nhogy élni tudjunk üdvösségszerző javaiddal,\nés mindig buzgók legyünk dicséretedben.\nKrisztus, a mi Urunk által."
                 }
             ],

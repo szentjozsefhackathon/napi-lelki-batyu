@@ -30,11 +30,11 @@
             "readingsId": "ANAB01",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Misekönyv 168. oldal<br>\nHa hozzám kiált, én meghallgatom;\nmegmentem és megdicsőítem,\nbetöltőm őt napok hosszú sorával. \n(Vö. Zsolt 90,15-16)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Add meg nekünk, mindenható Istenünk,\nhogy a nagyböjti szent időszak\névente visszatérő gyakorlatai által\neljuthassunk Krisztus titkainak megértésére,\nés méltó keresztény élettel igazodjunk hozzá.\nA mi Urunk, Jézus Krisztus, a te Fiad által, \naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,17 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 50,3-4.5-6a.12-13.14 és 17",
-                    "teaser": "Válasz: <b>Könyörülj, <u>U</u>runk, Istenünk, * mert <u>nagy</u> a vétkünk.</b> (1 D<sup><small>2</small></sup> tónus.)",
-                    "text": "Válasz: <b>Könyörülj, <u>U</u>runk, Istenünk, * mert <u>nagy</u> a vétkünk.</b> (1 D<sup><small>2</small></sup> tónus.)\n<br>\nElőénekes: Könyörülj rajtam, Is<u>te</u>nem, † mivel irgalmas és <u>jó</u>ságos vagy, * töröld el gonoszságomat mérhetetlen <u>ir</u>galmaddal.<br>\nMosd le <u>bű</u>nömet teljesen, * és vétkemtől tisz<u>títs</u> meg engem.<br>\nHívek: <b>Könyörülj, <u>U</u>runk, Istenünk, * mert <u>nagy</u> a vétkünk.</b>\n<br>\nE: Gonoszságomat <u>be</u>ismerem, * szüntelen előttem <u>le</u>beg bűnöm.<br>\nEgyedül csak <u>el</u>lened vétettem, * ami színed előtt gonosz, <u>o</u>lyat tettem.<br>\nH: <b>Könyörülj, <u>U</u>runk, Istenünk, * mert <u>nagy</u> a vétkünk.</b>\n<br>\nE: Tiszta szívet teremts <u>ben</u>nem, Istenem, * az erős lelket éleszd fel <u>új</u>ra bennem.<br>\nNe taszíts el <u>szí</u>ned elől, * és szent lelkedet ne <u>vond</u> meg tőlem.<br>\nH: <b>Könyörülj, <u>U</u>runk, Istenünk, * mert <u>nagy</u> a vétkünk.</b>\n<br>\nE: Üdvösséged örömét <u>add</u> meg újra, * a készséges lelkületet erő<u>sítsd</u> meg bennem.<br>\nNyisd meg <u>aj</u>kamat, Uram, * és dicséretedet hir<u>de</u>ti szájam.<br>\nH: <b>Könyörülj, <u>U</u>runk, Istenünk, * mert <u>nagy</u> a vétkünk.</b>"
+                    "response": "Könyörülj, <u>U</u>runk, Istenünk, * mert <u>nagy</u> a vétkünk.",
+                    "responseRef": null,
+                    "tone": "1 D<sup><small>2</small></sup>",
+                    "verses": [
+                        "Könyörülj rajtam, Is<u>te</u>nem, † mivel irgalmas és <u>jó</u>ságos vagy, * töröld el gonoszságomat mérhetetlen <u>ir</u>galmaddal.<br>\nMosd le <u>bű</u>nömet teljesen, * és vétkemtől tisz<u>títs</u> meg engem.",
+                        "Gonoszságomat <u>be</u>ismerem, * szüntelen előttem <u>le</u>beg bűnöm.<br>\nEgyedül csak <u>el</u>lened vétettem, * ami színed előtt gonosz, <u>o</u>lyat tettem.",
+                        "Tiszta szívet teremts <u>ben</u>nem, Istenem, * az erős lelket éleszd fel <u>új</u>ra bennem.<br>\nNe taszíts el <u>szí</u>ned elől, * és szent lelkedet ne <u>vond</u> meg tőlem.",
+                        "Üdvösséged örömét <u>add</u> meg újra, * a készséges lelkületet erő<u>sítsd</u> meg bennem.<br>\nNyisd meg <u>aj</u>kamat, Uram, * és dicséretedet hir<u>de</u>ti szájam."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Könyörülj, <u>U</u>runk, Istenünk, * mert <u>nagy</u> a vétkünk.</b> (1 D<sup><small>2</small></sup>. tónus.)<br>\nElőénekes: Könyörülj rajtam, Is<u>te</u>nem, † mivel irgalmas és <u>jó</u>ságos vagy, * töröld el gonoszságomat mérhetetlen <u>ir</u>galmaddal.<br>\nMosd le <u>bű</u>nömet teljesen, * és vétkemtől tisz<u>títs</u> meg engem.<br>\nHívek: <b>Könyörülj, <u>U</u>runk, Istenünk, * mert <u>nagy</u> a vétkünk.</b><br>\nE: Gonoszságomat <u>be</u>ismerem, * szüntelen előttem <u>le</u>beg bűnöm.<br>\nEgyedül csak <u>el</u>lened vétettem, * ami színed előtt gonosz, <u>o</u>lyat tettem.<br>\nH: <b>Könyörülj, <u>U</u>runk, Istenünk, * mert <u>nagy</u> a vétkünk.</b><br>\nE: Tiszta szívet teremts <u>ben</u>nem, Istenem, * az erős lelket éleszd fel <u>új</u>ra bennem.<br>\nNe taszíts el <u>szí</u>ned elől, * és szent lelkedet ne <u>vond</u> meg tőlem.<br>\nH: <b>Könyörülj, <u>U</u>runk, Istenünk, * mert <u>nagy</u> a vétkünk.</b><br>\nE: Üdvösséged örömét <u>add</u> meg újra, * a készséges lelkületet erő<u>sítsd</u> meg bennem.<br>\nNyisd meg <u>aj</u>kamat, Uram, * és dicséretedet hir<u>de</u>ti szájam.<br>\nH: <b>Könyörülj, <u>U</u>runk, Istenünk, * mert <u>nagy</u> a vétkünk.</b>"
                 },
                 [
                     {
@@ -86,19 +95,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Imádkozzunk, testvéreim, mennyei Atyánkhoz, és kérjük kegyelmét, hogy bűnbánó szívvel és önmegtagadó lélekkel ünnepeljük a Szent Negyvennapot!<br>\n<br>\nLektor: 1. Tartsd távol, Urunk, Egyházadtól az anyagiasság és a hatalomvágy szellemét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Szabadítsd meg, Urunk, népedet a gonosz lélek kísértéseitől!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, Urunk, hogy hívő néped csak téged imádjon, és egyedül neked szolgáljon!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, Urunk, hogy imádsággal és önmegtagadással készüljünk fel a kísértések legyőzésére!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, Urunk, hogy a kísértés idején mindig téged válasszunk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Irgalmas Istenünk! Te mindenkit meghallgatsz, aki segítségedet kéri. Állj mellettünk a kísértés idején, és vezérelj mindnyájunkat igaz bűnbánatra! Krisztus, a mi Urunk által!<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk,\ntégy méltóvá minket az áldozati adományok felajánlására,\namelyekkel az áldott nagyböjti időszak kezdetét ünnepeljük.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "<i>Krisztus megkísértéséről</i> Misekönyv 168. oldal<br>\nAz Úr legyen veletek.<br>   \nH.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>   \nH.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>   \nH.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható örök Isten:\n– Krisztus, a mi Urunk által.\n<br>\n(Ő) Amikor negyven napon át a földi tápláléktól megtartóztatta magát,\n –  megszentelte böjtjével\naz önfegyelmezésnek ezt a módját.<br>\nA sátán minden cselvetését legyőzve megtanított arra,\nhogy ellenálljunk a romlás kovászának, \n–  így méltó lélekkel ünnepeljük \na húsvét szent titkát,\nés az örök húsvétra is eljussunk.<br>\nMi ezért az angyalok és szentek kórusával együtt,\n–  dicséreted himnuszát zengjük,\nés vég nélkül mondjuk (énekeljük):"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Nem csak kenyérrel él az ember,\nhanem minden igével,\namely Isten ajkáról származik!\n(Mt 4,4)\n<br>\n<i>Vagy</i><br>\nSzárnyaival beárnyékoz téged az Úr,\nés tollai alatt menedékre találsz. \n(Vö. Zsolt 90,4)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Istenünk, te mennyei kenyérrel tápláltál minket,\namely élteti a hitet, megszilárdítja a reményt\nés erősíti a szeretetet.\nKérünk, taníts meg bennünket éhezni\naz igazi és élő Kenyérre, és add,\nhogy élni tudjunk minden igéből,\namely ajkadról származik.\nKrisztus, a mi Urunk által.\n\n<br><br>\nKönyörgés a népért:\n<br>\nKérünk, Istenünk,\nszálljon a te népedre bőséges áldásod,\nhogy reménye a szorongatás idején növekedjék,\nerénye a kísértés idején erősödjék,\nés így részese legyen örök megváltásodnak.\nKrisztus, a mi Urunk által."
                 }
             ],

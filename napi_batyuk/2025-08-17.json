@@ -30,11 +30,11 @@
             "readingsId": "CEVK20",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "Oltalmazó Istenünk, tekints le ránk\nés nézz Fölkented arcára!\nMert jobb a te házadban egy nap,\nmint máshol ezer. (Zsolt 83,10-11)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Istenünk, te mennyei kincseket készítettél azoknak,\nakik szeretnek téged.\nAdj szívünkbe irántad buzgó szeretetet,\nhogy mindenben és mindennél jobban szeressünk,\nés elnyerjük ígéreteidet,\namelyek minden vágyunkat felülmúlják.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké."
                 },
                 {
@@ -48,8 +48,17 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 39,2.3.4.18.  ",
-                    "teaser": "Válasz: <b>Uram, irgalmadban ments meg engem, * Uram, siess segítségemre.</b> 14. vers. (7. b tónus)",
-                    "text": "Válasz: <b>Uram, irgalmadban ments meg engem, * Uram, siess segítségemre.</b> 14. vers. (7. b tónus)<br>\n\nElőénekes: Várva vártam az Urat, * és ő lehajolt hozzám.<br>\nHívek: Uram, irgalmadban ments meg engem, * Uram, siess segítségemre.\n<br>\nE: Meghallgatta kiáltásom, * a nyomorúság verméből és mocsarából kivont engem.<br>\nLábamat sziklára állította, * és megszilárdította lépteimet.<br>\nH: Uram, irgalmadban ments meg engem, * Uram, siess segítségemre.<br>\n\nE: Új éneket adott ajkamra, * Istenünknek zengő énekét.<br>\nMegrettenve látják azt sokan, * és eltelnek az Úr iránt bizalommal.<br>\nH: Uram, irgalmadban ments meg engem, * Uram, siess segítségemre.<br>\n\nE: Én nyomorult és szegény vagyok, * de az Úr gondomat viseli.<br>\nTe vagy segítőm és szabadítóm, * én Istenem, ne késlekedjél.<br>\nH: Uram, irgalmadban ments meg engem, * Uram, siess segítségemre."
+                    "response": "Uram, irgalmadban ments meg engem, * Uram, siess segítségemre.",
+                    "responseRef": "14. vers",
+                    "tone": "7 b",
+                    "verses": [
+                        "Várva vártam az Urat, * és ő lehajolt hozzám.",
+                        "Meghallgatta kiáltásom, * a nyomorúság verméből és mocsarából kivont engem.<br>\nLábamat sziklára állította, * és megszilárdította lépteimet.",
+                        "Új éneket adott ajkamra, * Istenünknek zengő énekét.<br>\nMegrettenve látják azt sokan, * és eltelnek az Úr iránt bizalommal.",
+                        "Én nyomorult és szegény vagyok, * de az Úr gondomat viseli.<br>\nTe vagy segítőm és szabadítóm, * én Istenem, ne késlekedjél."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Uram, irgalmadban ments meg engem, * Uram, siess segítségemre.</b> (14. vers. - 7 b. tónus.)<br>\nElőénekes: Várva vártam az Urat, * és ő lehajolt hozzám.<br>\nHívek: <b>Uram, irgalmadban ments meg engem, * Uram, siess segítségemre.</b><br>\nE: Meghallgatta kiáltásom, * a nyomorúság verméből és mocsarából kivont engem.<br>\nLábamat sziklára állította, * és megszilárdította lépteimet.<br>\nH: <b>Uram, irgalmadban ments meg engem, * Uram, siess segítségemre.</b><br>\nE: Új éneket adott ajkamra, * Istenünknek zengő énekét.<br>\nMegrettenve látják azt sokan, * és eltelnek az Úr iránt bizalommal.<br>\nH: <b>Uram, irgalmadban ments meg engem, * Uram, siess segítségemre.</b><br>\nE: Én nyomorult és szegény vagyok, * de az Úr gondomat viseli.<br>\nTe vagy segítőm és szabadítóm, * én Istenem, ne késlekedjél.<br>\nH: <b>Uram, irgalmadban ments meg engem, * Uram, siess segítségemre.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,15 +84,20 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Kedves testvéreim! Kérjük a mi Urunktól, Jézus Krisztustól a Szentlélek tüzének világosságát és melegét!<br>\n<br>\nLektor: 1. Gyullaszd fel, Urunk, az egész világon az isten- és emberszeretet tüzét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Támogasd Egyházadat, hogy minél több lélekben meggyújtsa a hit és a szeretet lángját!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Szentlelked harmata oltsa ki a földön az ádáz gyűlölködés és a pusztító háborúk tüzeit!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. A Szentlélek tüze égesse ki szívünkből a bűnös érzékiség szennyét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, hogy a keresztény családokban a gyermekek szüleiktől vegyék át az igaz vallásosság lángját!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Jézus Krisztus! Te az első pünkösdkor tüzes nyelvek alakjában küldted el Egyházadnak a Szentlelket. Add, hogy ez a tűz szüntelenül lobogjon híveidben! Aki élsz és uralkodol mindörökkön-örökké.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk, fogadd el áldozati adományainkat,\namelyekben dicsőséges csere valósul meg számunkra:\n felajánljuk a tőled kapott földi ajándékokat,\nés megnyerünk téged magadat.\nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Az Úrnál van az irgalom,\nés bőséges a megváltás nála. (Zsolt 129,7)\n<br><i>Vagy</i><br>\nÍgy szól az Úr:\nÉn vagyok az élő kenyér,\namely a mennyből szállt alá – mondja az Úr:\nha valaki e kenyérből eszik, örökké él. (Jn 6,51-52)\n"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Irgalmas Urunk, Istenünk,\ne szentségi eledel által Krisztust vettük magunkhoz.\nAlázattal kérünk,\nhogy mi, akiket Fiad képére alakítottál a földön,\ndicsőségében is részesüljünk a mennyben.\nAki él és uralkodik mindörökkön örökké."
                 }
             ],

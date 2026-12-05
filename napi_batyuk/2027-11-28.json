@@ -30,11 +30,11 @@
             "readingsId": "CADV01",
             "parts": [
                 {
-                    "short_title": "Kezdőének",
+                    "short_title": "kezdőének",
                     "text": "2022-es Misekönyv 107. oldal<br>\nHozzád emelem az én lelkemet, Uram, \nén Istenem, tebenned bízom, pirulnom ne kelljen!\nNe ujjongjon ellenség fölöttem, \nhiszen aki téged vár, meg nem szégyenül. \n(Vö. Zsolt 24,1-3)"
                 },
                 {
-                    "short_title": "Könyörgés",
+                    "short_title": "könyörgés",
                     "text": "Mindenható, örök Isten,\nönts híveid szívébe szent elhatározást,\nhogy jótettekkel siessünk a közelgő Krisztus elé,\nő pedig egykor jobbjára állítson minket országában,\nés mindnyájan együtt örvendjünk\na boldog örökkévalóságban.\nA mi Urunk, Jézus Krisztus, a te Fiad által, aki veled él és uralkodik a Szentlélekkel egységben, Isten mindörökkön örökké."
                 },
                 {
@@ -48,8 +48,16 @@
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 24,4bc-5ab.8-9.10 és 14",
-                    "teaser": "Válasz: <b>Hozzád emelem a lelkem, * én Uram, Istenem. (4 g. tónus)</b>",
-                    "text": "Válasz: <b>Hozzád emelem a lelkem, * én Uram, Istenem. (4 g. tónus)</b>\n<br>\nElőénekes: Utaidat, Uram, mutasd meg nékem, * ösvényeidre taníts meg engem.<br>\nTaníts és vezess igazságod szerint, * mert te vagy üdvözítő Istenem.<br>\nHívek: Hozzád emelem a lelkem, * én Uram, Istenem.<br>\n\nE: Az Úr igazságos és jóságos, * ezért a bűnösöknek is utat mutat.<br>\nAz alázatost a jóban vezérli, * a szelídet útjára tanítja.<br>\nH: Hozzád emelem a lelkem, * én Uram, Istenem.<br>\n\nE: Az Úr minden útja irgalom és hűség azoknak, * akik szövetségét és törvényét megtartják.<br>\nIsten barátságát élvezik, akik őt félik, * szövetségét feltárja nékik.<br>\nH: Hozzád emelem a lelkem, * én Uram, Istenem."
+                    "response": "Hozzád emelem a lelkem, * én Uram, Istenem.",
+                    "responseRef": null,
+                    "tone": "4 g",
+                    "verses": [
+                        "Utaidat, Uram, mutasd meg nékem, * ösvényeidre taníts meg engem.<br>\nTaníts és vezess igazságod szerint, * mert te vagy üdvözítő Istenem.",
+                        "Az Úr igazságos és jóságos, * ezért a bűnösöknek is utat mutat.<br>\nAz alázatost a jóban vezérli, * a szelídet útjára tanítja.",
+                        "Az Úr minden útja irgalom és hűség azoknak, * akik szövetségét és törvényét megtartják.<br>\nIsten barátságát élvezik, akik őt félik, * szövetségét feltárja nékik."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Hozzád emelem a lelkem, * én Uram, Istenem.</b> (4 g. tónus.)<br>\nElőénekes: Utaidat, Uram, mutasd meg nékem, * ösvényeidre taníts meg engem.<br>\nTaníts és vezess igazságod szerint, * mert te vagy üdvözítő Istenem.<br>\nHívek: <b>Hozzád emelem a lelkem, * én Uram, Istenem.</b><br>\nE: Az Úr igazságos és jóságos, * ezért a bűnösöknek is utat mutat.<br>\nAz alázatost a jóban vezérli, * a szelídet útjára tanítja.<br>\nH: <b>Hozzád emelem a lelkem, * én Uram, Istenem.</b><br>\nE: Az Úr minden útja irgalom és hűség azoknak, * akik szövetségét és törvényét megtartják.<br>\nIsten barátságát élvezik, akik őt félik, * szövetségét feltárja nékik.<br>\nH: <b>Hozzád emelem a lelkem, * én Uram, Istenem.</b>"
                 },
                 {
                     "short_title": "szentlecke",
@@ -75,19 +83,24 @@
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "Felajánló könyörgés",
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Az új egyházi év kezdetén, forduljunk, testvéreim, mennyei Atyánkhoz, és kérjük, hogy megváltásunk eseményeit ünnepelve, részesüljünk Isten kegyelmi ajándékaiban!<br>\n<br>\nLektor: 1. Tisztítsd meg, Urunk, szívünket a bűnbánatban, hogy bizakodva várhassuk találkozásunkat Jézus Krisztussal!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, hogy a hívek karácsonyra készülve kegyelmed segítségével megújítsák életüket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Segítsd a népek vezetőit, hogy eredményesen szolgálják a békét és az egyetértést az egész világon!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, hogy a betegeknek és a szenvedőknek vigasztalást adjon Jézus eljövetelének várása!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Elhunyt testvéreinknek pedig teljesítsd sóvárgó vágyakozását, és részesítsd őket szent színed látásában.<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk; Istenünk! Gyermeki bizalommal könyörgünk hozzád: töltsd el szívünket kegyelmeddel, hogy így méltók lehessünk a karácsony örömére és békéjére! Krisztus, a mi Urunk által.<br>\nHívek: Ámen."
+                },
+                {
+                    "short_title": "felajánló könyörgés",
                     "text": "Kérünk, Urunk, fogadd el az adományokat, \namelyeket tőled kapott javainkból felajánlunk, \nés add, hogy buzgó lélekkel bemutatott áldozatunk \nnyerje el számunkra megváltásod örök jutalmát. \nKrisztus, a mi Urunk által."
                 },
                 {
-                    "short_title": "Prefáció",
+                    "short_title": "prefáció",
                     "text": "2022-es Misekönyv 428. oldal<br>\n<i>I. ADVENTI PREFÁCIÓ<br>\nKrisztus kettős eljövetele<br>\n\nA következő prefációt advent első vasárnapjától december  16-ig az időszaki misékben mondjuk, valamint az ugyanebben az időben végzett egyéb misékben, amelyeknek nincs saját prefációjuk.</i><br>\n<br>\nAz Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható, örök Isten:\n— Krisztus, a mi Urunk által.\n<br>\nŐ első eljövetelekor magát megalázva testet öltött,\nteljesítette a kezdettől fogva neki rendelt küldetést,\nés megnyitotta számunkra az örök üdvösség útját:\nhogy amikor dicsőséges fényben újra, eljön,\n— látható valóságban NYERjük el,\namit most ígéretében bízva várunk.\n<br>\n(És) Ezért mi is, miként az angyalok és főangyalok,\na trónod körül álló hatalmas égi szellemek,\nés minden seregek a mennyben,\n(a te) dicsőséged himnuszát zengjük,\n— és velük EGyütt\nvég nélkül mondjuk (énekeljük):"
                 },
                 {
-                    "short_title": "Áldozási ének",
+                    "short_title": "áldozási ének",
                     "text": "Az Úr megadja kegyelmét, \nés földünk megtermi gyümölcsét. \n(Zsolt 84,13)"
                 },
                 {
-                    "short_title": "Áldozás utáni könyörgés",
+                    "short_title": "áldozás utáni könyörgés",
                     "text": "Urunk, Istenünk, kérünk,\nszolgáljanak javunkra az ünnepelt misztériumok,\namelyekkel már mostani múlandó életünkben\nmegtanítasz arra, hogy az égieket szeressük,\nés az örökkévalókhoz ragaszkodjunk.\nKrisztus, a mi Urunk által."
                 }
             ],
