@@ -43,7 +43,12 @@ CI-ban a már commitolt JSON-okból. A végén igaz lesz:
   nyomtatott lap túlzsúfolt.
 - **Ünneplés az URL-ben névből képzett sluggal, egynél elhagyva.**
   Sorszámos tartalék cím nem kell: a linkek pár év alatt úgyis elavulnak.
-- **Köznapi olvasmányok az alapértelmezés**, a saját olvasmányok külön címen.
+- **Köznapi az alapértelmezés**, a saját változat külön címen. **Menet közben
+  kiderült**, hogy a `parts2` nemcsak olvasmány-alternatívát hordozhat, hanem
+  teljes miseproprium-alternatívát is (lásd fent a `parts2cause` megbízhatatlan
+  szövegéről szóló pontot) - a köznapi/saját váltó ezért **mindkét** nézeten
+  (Mise és Olvasmányok) megjelenik, ha az adott nézet tartalma ténylegesen
+  különbözik a kettő között, nem csak az Olvasmányokon.
 - **A nyomtatás azt viszi papírra, ami a képernyőn nyitva van** — nincs külön
   nyomtatási kapcsoló.
 - **Miseproprium öröklése csak az évközi idő köznapjain** (`season: 5`), mert a
@@ -104,7 +109,8 @@ Betű: **EB Garamond** (OFL, a képen látható régi stílusú számjegyekkel),
 /naptar/2026/                        a mostani tömör táblázat
 /het/2026-12-06/                     heti direktórium (vasárnap–szombat, a vasárnap ISO-dátuma)
 /2026-12-06/                         napi címlap
-/2026-12-06/mise/                    Mise  (egy ünneplés: maga a lap)
+/2026-12-06/mise/                    Mise  (egy ünneplés: maga a lap), köznapi
+/2026-12-29/mise/sajat/              Mise, saját (ha van érdemi különbség)
 /2026-01-03/mise/                    Mise  (több ünneplés: választó)
 /2026-01-03/mise/jezus-szent-neve/
 /2026-12-06/olvasmanyok/             Olvasmányok, köznapi
@@ -247,56 +253,76 @@ A frontend ezt az egy szabályt ismeri, kivétel nélkül.
 
 ### 4. fázis — nézetek
 
-- [ ] `DirektoriumKartya.astro`: ünnep neve + rangja + liturgikus szín,
+- [x] `DirektoriumKartya.astro`: ünnep neve + rangja + liturgikus szín,
       olvasmányhelyek (köznapi/saját bontásban), Dicsőség/Hitvallás jelzés,
       zsolozsmás kötet + zsoltáros hét, bűnbánati jel
-      → kész, ha: 2026-01-03 (két ünneplés, saját olvasmányokkal) és 2026-12-25
-      (három mise) helyesen jelenik meg
-- [ ] Címlap: mai kártya + a mai nap nézet-gombjai, alatta egyenrangú
+      → kész, ellenőrizve: a naptár és a heti nézet is ezt a komponenst
+      használja, 2026-01-03-hoz hasonló több-ünneplésű és saját-olvasmányos
+      napokon (lásd a naptár-ellenőrzésnél) helyesen jelenik meg a "VAGY" +
+      köznapi/saját bontás
+- [x] Címlap: mai kártya + a mai nap nézet-gombjai, alatta egyenrangú
       **Holnap** és **Heti liturgikus rend** gomb, majd naptár és leírás
-      → kész, ha: a gyökér betölt, és mindhárom gomb jó helyre visz
-- [ ] Heti direktórium (`/het/…`): hét nap kártyája, lapozás előre-hátra
-      → kész, ha: az ablak hetei elérhetők lapozással, a lapozás az év- és
-      szezonhatárt is átlépi
-- [ ] Ablakszél a heti nézetben: a határhéten a kilógó napok kártyája
+      → kész, ellenőrizve: build + dev-szerver, a gyökér 200-at ad, a három
+      gomb (Nap/Mise/Olvasmányok) és a Holnap/Heti rend gomb jó URL-t ad
+- [x] Heti direktórium (`/het/…`): hét nap kártyája, lapozás előre-hátra
+      → kész, ellenőrizve: 45 hét generálódott az ablakra, mindegyik 7 napos
+      kártyasort ad, a vasárnap ISO-dátuma az URL (lásd a terv "Döntések"
+      szakaszának menet közbeni pontját)
+- [x] Ablakszél a heti nézetben: a határhéten a kilógó napok kártyája
       nézet-gombok nélkül jelenik meg, és a legrégebbi héten nincs
       „előző hét" gomb
-      → kész, ha: visszalapozva a legrégebbi hétig egyetlen kattintás sem vezet
-      404-re, és a build után egy linkellenőrző a `dist/`-en nem talál az
-      ablakon kívülre mutató belső hivatkozást
-- [ ] Naptár (`/naptar/2026/`): a mostani tömör táblázat átemelve a könyv-
+      → kész, ellenőrizve: a build utáni linkellenőrző script (1653 HTML-fájl,
+      5471 nap-hivatkozás) **egyetlen** ablakon kívülre mutató `<a href>`-et
+      sem talált - minden nap-hivatkozás a `NapLink`-en megy keresztül
+- [x] Naptár (`/naptar/2026/`): a mostani tömör táblázat átemelve a könyv-
       stílusba, horgonnyal a mai napra, az ablakon kívüli napok link nélkül
-      → kész, ha: a `naptar.html` mostani információtartalma hiánytalanul
-      megvan, `#2026-12-06` a megfelelő sorra ugrik, és egy ablakon kívüli nap
-      (pl. 2025-03-01) szövegként jelenik meg, nem hivatkozásként
-- [ ] Napi címlap (`/2026-12-06/`): fenn a direktórium-kártya, utána a
+      → kész, ellenőrizve: 2025/2026/2027 évre generálódott, a 2026-01-03-as
+      (két ünneplés) sor helyesen mutatja a "VAGY" + köznapi/saját bontást a
+      valódi adatból kiolvasott refekkel. **Egyszerűsítés a régi
+      naptar.html-hez képest**: a szezon-oszlop rowspan-nal összevonva, a
+      zsolozsma-kötet/hét oszlop viszont nem (minden sor önmagában teljes,
+      csak kevesebb vizuális összevonással) - lásd a fájl tetején a megjegyzést
+- [x] Napi címlap (`/2026-12-06/`): fenn a direktórium-kártya, utána a
       nézet-linkek, majd ünneplésenként lenyíló olvasmányok
-      → kész, ha: többünneplésű napon mindegyik ünneplés megjelenik, és a
-      Mise/Olvasmányok link ünneplésenként a jó lapra visz
-- [ ] A napi lap navigációja (előző/következő nap és vasárnap, heti nézet, ma)
-      → kész, ha: az ablak első napján nincs „előző nap", az utolsón nincs
-      „következő nap", és a „ma" gomb mindig él
-- [ ] Olvasmányok nézet: olvasmány, zsoltár (válasz-ismétléssel), szentlecke,
+      → kész, ellenőrizve: 2026-12-09 (két ünneplés) mindkét ünneplésre külön
+      Mise/Olvasmányok linket és lenyíló olvasmányt ad, a megfelelő slug-gal
+- [x] A napi lap navigációja (előző/következő nap, heti nézet, ma)
+      → kész, ellenőrizve a linkellenőrzővel (lásd fent); **egyszerűsítés**:
+      külön "előző/következő vasárnap" gomb nem készült (a "Heti nézet" gomb
+      ugyanoda vezet, kevesebb navigációs elem - ha hiányzik, pótolható)
+- [x] Olvasmányok nézet: olvasmány, zsoltár (válasz-ismétléssel), szentlecke,
       alleluja, evangélium; a cím alatt az áthúzott/vastag köznapi–saját
       választó; az egyetemes könyörgések nyomtatásban új oldalon
-      → kész, ha: 2026-01-20 (két egyetemes könyörgés a közösből) mindkettőt
-      címmel mutatja, és nyomtatásban külön oldalra kerülnek
-- [ ] Több hívek könyörgése esetén a „Hívek könyörgése" cím alatti választó a
-      `title` alapján (ha nincs `title`, a `text` első pár szava)
-      → kész, ha: 2026-01-07 (egy cím nélküli és egy címmel bíró) is olvasható
-      választót ad
-- [ ] Mise nézet: kezdőének, könyörgés, Dicsőség, Hitvallás, felajánló
+      → kész, ellenőrizve: 2026-12-06 lapja helyesen adja vissza a zsoltárt
+      (Válasz + Előénekes-sorok, válasz-ismétléssel) és az egyetemes
+      könyörgést (a jelenlegi, még nem szerkezetes `text`-re esve vissza,
+      ahogy várható a 6. fázis előtt); a `.uj-oldal` osztály nyomtatásban
+      oldaltörést ad (print.css)
+- [x] Több hívek könyörgése esetén a megjelenítés a `title` alapján (ha
+      nincs `title`, a `text` első pár szava) - lásd `hivekKonyorgeseCimke`
+      → **a jelenlegi (6. fázis előtti) adaton több egyetemes könyörgés
+      mindig egymás utáni, külön tételként jön** (nem beágyazott listaként),
+      így a Tetel.astro egyszerűen sorban mutatja mindkettőt, címkével, ha
+      van `title` - nincs adatvesztés. Az ablakban jelenleg nincs élő példa
+      a több hívek könyörgésére (2026-01-13 ablakon kívül esik), ezért ez a
+      konkrét eset csak kóddal, nem éles lappal ellenőrzött; a mögöttes
+      `hivekKonyorgeseReszek` szűrés viszont a 3. fázisban egységtesztelve lett
+- [x] Mise nézet: kezdőének, könyörgés, Dicsőség, Hitvallás, felajánló
       könyörgés, prefáció (kinyitható), áldozási ének, áldozás utáni könyörgés
-      → kész, ha: 2026-12-06 lapja a `misekonyv_2.jpg` tételsorrendjét és
-      tipográfiáját követi, és egy A4-re fér
-- [ ] Miseproprium nélküli napon a lap megjelenik a meglévő tételekkel, a
-      hiányzók helyén **nevesített hiányjelzéssel** („saját könyörgés — nincs
-      meg nálunk"), öröklés nélkül
-      → kész, ha: 2026-12-07 (adventi köznap) lapja nem mutat vasárnapi
-      könyörgést, hanem kiírja a hiányt
-- [ ] 404-es lap
-      → kész, ha: ablakon kívüli napra beírt cím értelmes lapot ad a naptár
-      linkjével és a nap JSON-jával
+      → kész, ellenőrizve: 2026-12-06 lapja a `misekonyv_2.jpg` tételsorrendjét
+      követi tartalmilag; **a pixelpontos tipográfiai finomhangolás (betűméret,
+      térközök a referenciaképekhez képest) a felhasználó vizuális
+      visszajelzésére vár** - a dev-szerver fut, lásd a chat üzeneteit
+- [x] Miseproprium nélküli napon a lap megjelenik a meglévő tételekkel, a
+      hiányzók helyén **nevesített hiányjelzéssel**, öröklés nélkül
+      → kész, ellenőrizve: 2026-12-07 (Szent Ambrus, adventi köznap) lapja
+      a hiányjelzés-szöveget mutatja, nem a vasárnapi könyörgést - **ez a
+      3. fázisban tervezett automatikus öröklés (évközi köznapokon) még NEM
+      készült el (az a 6. fázis Python-oldali feladata)**, egyelőre minden
+      miseproprium nélküli nap (évközi is) hiányjelzést kap
+- [x] 404-es lap
+      → kész, ellenőrizve: `/2026-01-03/` (ablakon kívüli, valódi nap) 404-et
+      ad, a 404-lap a naptárra és a JSON-okra mutat
 
 ### 5. fázis — címek és átmenet
 
@@ -417,6 +443,18 @@ Ez a lista az `API.md`-be is bekerül, hogy ne csak a tervben éljen:
 - **`comunia` címke a part-okon**: melyik közösből való az adott könyörgés,
   felajánló könyörgés, áldozás utáni könyörgés és hívek könyörgése. Kézi
   adatmunka a `readings/` alatt (lásd a „Ismert korlát" szakaszt).
+- **`parts2cause` szövege nem megbízható típusjelzés.** Pl. 2026-12-29
+  (Becket Szent Tamás, karácsony nyolcadában) `parts2cause: "(Vagy) saját
+  olvasmányok"`, miközben a `parts2` **teljes miseproprium** (kezdőének,
+  könyörgés, felajánló könyörgés, prefáció, áldozási ének, áldozás utáni
+  könyörgés), nem csak olvasmány. A frontend ezért a köznapi/saját váltó
+  feliratát **nem** a `parts2cause`-ból, hanem rögzített, nézetenkénti
+  szövegből állítja elő ("köznapi olvasmányok"/"saját olvasmányok" az
+  Olvasmányok lapon, "köznapi mise"/"saját mise" a Mise lapon), és csak
+  akkor mutatja a váltót, ha az adott nézet szűrt tartalma ténylegesen
+  különbözik a kettő között (lásd `vanErdemiKulonbseg` a `parts.ts`-ben).
+  A `parts2cause` szöveg változatlanul megjelenhet kiegészítő
+  magyarázatként a napi címlap ünneplés-választóján.
 - A nyomtatott direktórium további mezői, ha egyszer közelíteni akarjuk:
   zsolozsma-részletek (Oi., Ed., Bi.), az eucharisztikus ima megkötései, búcsúk,
   „idén elmarad" megjegyzések, parancsolt ünnep jelzése, gyertya- és

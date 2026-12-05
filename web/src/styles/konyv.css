@@ -136,6 +136,41 @@ a {
   margin-top: 0.75em;
 }
 
+.tetel-tonus {
+  color: var(--tinta-halvany);
+  margin-top: 0.5em;
+}
+
+.zsoltar-valasz {
+  margin: 0 0 0.75em;
+}
+
+.zsoltar-vers {
+  margin: 0 0 0.25em;
+}
+
+.zsoltar-valasz-ismetles {
+  margin: 0 0 0.75em;
+}
+
+.egyetemes-kerelmek {
+  padding-left: 1.4em;
+}
+
+.egyetemes-kerelmek li {
+  margin-bottom: 0.5em;
+}
+
+.egyetemes-cimke {
+  color: var(--rubrika);
+}
+
+.tetel-valtozat + .tetel-valtozat {
+  margin-top: var(--ter-m);
+  padding-top: var(--ter-s);
+  border-top: 1px dotted var(--szegely);
+}
+
 /* --- Dicsőség / Hitvallás jelzés --- */
 
 .liturgikus-jelzes {

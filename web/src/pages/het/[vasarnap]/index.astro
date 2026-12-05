@@ -1,0 +1,52 @@
+---
+/**
+ * Heti direktórium: a hét vasárnaptól szombatig (lásd "A hét
+ * meghatározása" a tervben), lapozással. Csak olyan hétre generálunk
+ * lapot, aminek legalább egy napja a generálási ablakban van (lásd "A
+ * generálási ablak következményei" / ablakszél-szabály).
+ */
+import Konyv from "../../../layouts/Konyv.astro";
+import DirektoriumKartya from "../../../components/DirektoriumKartya.astro";
+import { addNap, datumIso, parseIso } from "../../../lib/datum";
+import { hetekbeCsoportositva, hetiCimke, hetNapjai } from "../../../lib/hetek";
+import { ablakNapjai, ablakban } from "../../../data/batyu";
+import { napAdat } from "../../../data/batyu";
+
+export async function getStaticPaths() {
+  const csoportok = hetekbeCsoportositva(ablakNapjai());
+  return [...csoportok.keys()].map((vasarnap) => ({
+    params: { vasarnap },
+  }));
+}
+
+const { vasarnap } = Astro.params;
+const napokIso = hetNapjai(vasarnap);
+const napok = napokIso.map((iso) => napAdat(iso)).filter((n) => n !== undefined);
+const elsoNap = napok[0];
+const cimke = hetiCimke(elsoNap);
+
+const elozoVasarnap = datumIso(addNap(parseIso(vasarnap), -7));
+const kovetkezoVasarnap = datumIso(addNap(parseIso(vasarnap), 7));
+const vanElozo = hetNapjai(elozoVasarnap).some((iso) => ablakban(iso));
+const vanKovetkezo = hetNapjai(kovetkezoVasarnap).some((iso) => ablakban(iso));
+const base = import.meta.env.BASE_URL;
+---
+
+<Konyv cim={cimke || "Heti direktórium"} elofej={cimke}>
+  <h1 class="nap-cime">{cimke || "Heti direktórium"}</h1>
+
+  <p class="navigacio">
+    {vanElozo && <a href={`${base}het/${elozoVasarnap}/`}>← Előző hét</a>}
+    <a href={`${base}naptar/${parseIso(vasarnap).getFullYear()}/`}>Naptár</a>
+    {vanKovetkezo && <a href={`${base}het/${kovetkezoVasarnap}/`}>Következő hét →</a>}
+  </p>
+
+  {napok.map((nap) => (
+    <DirektoriumKartya nap={nap} />
+  ))}
+
+  <p class="navigacio">
+    {vanElozo && <a href={`${base}het/${elozoVasarnap}/`}>← Előző hét</a>}
+    {vanKovetkezo && <a href={`${base}het/${kovetkezoVasarnap}/`}>Következő hét →</a>}
+  </p>
+</Konyv>

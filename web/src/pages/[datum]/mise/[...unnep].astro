@@ -1,0 +1,66 @@
+---
+/**
+ * Mise nézet: kezdőének, könyörgés, Dicsőség/Hitvallás jelzés, felajánló
+ * könyörgés, prefáció (kinyitható), áldozási ének, áldozás utáni könyörgés -
+ * egyben, nyomtatható A4-es lapon (lásd a terv "A tipográfia forrása").
+ */
+import Konyv from "../../../layouts/Konyv.astro";
+import Tetel from "../../../components/Tetel.astro";
+import { nezetUtvonalai, type NezetProps } from "../../../lib/nezetUtvonalak";
+import { miseReszek } from "../../../lib/parts";
+import { unneplesSlugok } from "../../../lib/unnep";
+
+export async function getStaticPaths() {
+  return nezetUtvonalai(miseReszek);
+}
+
+const { mod, nap, cel, unnepSlug } = Astro.props as NezetProps;
+const { datum } = Astro.params;
+const base = import.meta.env.BASE_URL;
+const reszek = mod !== "valaszto" ? miseReszek(mod === "sajat" ? cel!.parts2 : cel!.parts) : [];
+const olvUrl =
+  mod === "valaszto"
+    ? null
+    : `${base}${datum}/olvasmanyok/${unnepSlug ? `${unnepSlug}/` : ""}${mod === "sajat" ? "sajat/" : ""}`;
+---
+
+<Konyv
+  cim={mod === "valaszto" ? "Mise - válasszon ünneplést" : `Mise - ${cel!.title}`}
+  elofej={mod === "valaszto" ? nap.date.ISO : cel!.name}
+>
+  {mod === "valaszto" ? (
+    <>
+      <h1 class="nap-cime">Melyik ünneplés miséje?</h1>
+      <p class="navigacio">
+        {unneplesSlugok(nap).map(({ celebration: c, slug }) => (
+          <a href={`${base}${datum}/mise/${slug}/`}>{c.name}</a>
+        ))}
+      </p>
+    </>
+  ) : (
+    <>
+      <h1 class="nap-cime">{cel!.title}</h1>
+      {mod === "sajat" && <p class="alcim">saját mise</p>}
+      {(cel!.gloria || cel!.credo) && (
+        <p class="liturgikus-jelzes">
+          {[cel!.gloria, cel!.credo].filter(Boolean).join(" · ")}
+        </p>
+      )}
+
+      {reszek.length === 0 ? (
+        <p class="hianyjelzes" style="max-width: var(--mertek); margin: 0 auto var(--ter-l); padding: 0 var(--ter-m);">
+          Erre a napra nincs saját miseproprium nálunk (lásd a terv "Még
+          hiányzó adat" szakaszát) - a misekönyvben az aznapi vagy időszaki
+          mise szövegei érvényesek.
+        </p>
+      ) : (
+        reszek.map((p) => <Tetel part={p} />)
+      )}
+
+      <p class="navigacio csak-kepernyon">
+        <a href={`${base}${datum}/`}>Napi címlap</a>
+        {olvUrl && <a href={olvUrl}>Olvasmányok</a>}
+      </p>
+    </>
+  )}
+</Konyv>

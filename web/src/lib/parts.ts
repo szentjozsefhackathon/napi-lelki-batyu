@@ -127,3 +127,39 @@ export function propriaCimke(p: PartAdat): string | null {
 export function comuniaCimke(p: PartAdat): string | null {
   return p.comunia ?? null;
 }
+
+/**
+ * Igaz, ha két (azonos nézethez szűrt) rész-lista ténylegesen különbözik.
+ *
+ * A `parts2cause` szövege nem megbízható típusjelzés (lásd a terv "Még
+ * hiányzó / kiszámolandó adat" szakaszát: egy "(Vagy) saját olvasmányok"
+ * feliratú `parts2` ténylegesen teljes miseproприumot is hordozhat) - ezért
+ * a köznapi/saját váltót nem a cause-szöveg, hanem a tényleges tartalmi
+ * eltérés dönti el: ha egy adott nézeten (Mise vagy Olvasmányok) a `parts`
+ * és a `parts2` szűrt tartalma megegyezik, nincs értelme váltót mutatni.
+ */
+export function vanErdemiKulonbseg(aLista: Part[], bLista: Part[]): boolean {
+  return JSON.stringify(aLista) !== JSON.stringify(bLista);
+}
+
+/**
+ * Tömör olvasmányhely-felsorolás (pl. "Iz 40,1-5; 2Pét 3,8-14; Mk 1,1-8") -
+ * a direktórium-kártyán és a naptár-táblázatban egyaránt használt forma.
+ * Csak olvasmány/szentlecke/evangélium hely - a zsoltár/alleluja kimarad,
+ * mert ott nincs önálló "hely" amire itt szükség volna.
+ */
+export function olvasmanyHelyekTomoren(parts: Part[] | undefined): string {
+  const HELY_TETELEK = new Set(["olvasmány", "szentlecke", "evangélium"]);
+  return olvasmanyokReszek(parts)
+    .filter((p) => {
+      const cim = partCime(p);
+      return cim !== null && HELY_TETELEK.has(cim);
+    })
+    .map((p) =>
+      alternativa(p)
+        ? p.map((v) => v.ref).filter(Boolean).join(" v. ")
+        : p.ref ?? "",
+    )
+    .filter(Boolean)
+    .join("; ");
+}

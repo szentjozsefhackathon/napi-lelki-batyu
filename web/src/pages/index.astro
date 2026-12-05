@@ -1,10 +1,63 @@
 ---
-// Ideiglenes placeholder - a valódi címlap a 4. fázisban készül el.
+/**
+ * index.astro - Címlap: a mai nap direktórium-kártyája, nézet-linkek,
+ * egyenrangú Holnap / Heti liturgikus rend gomb, Naptár és rövid leírás.
+ */
 import Konyv from "../layouts/Konyv.astro";
+import DirektoriumKartya from "../components/DirektoriumKartya.astro";
+import NapLink from "../components/NapLink.astro";
+import { addNap, datumIso } from "../lib/datum";
+import { hetKulcsa } from "../lib/hetek";
+import { maBuildkor, napAdat } from "../data/batyu";
+
+const ma = maBuildkor();
+const maIso = datumIso(ma);
+const holnapIso = datumIso(addNap(ma, 1));
+const maAdat = napAdat(maIso);
+const holnapAdat = napAdat(holnapIso);
+const hetVasarnapja = hetKulcsa(maIso);
+const ev = ma.getFullYear();
+const base = import.meta.env.BASE_URL;
 ---
 
-<Konyv cim="Címlap" elofej="Napi Lelki Batyú">
-  <p style="text-align:center; padding: 2rem;">
-    Hamarosan: a mai nap direktórium-kártyája.
+<Konyv cim="Címlap" elofej="Napi Lelki Batyú" leiras="A mai nap liturgikus olvasmányai és miseszövegei.">
+  <section>
+    <h1 class="nap-cime">Ma</h1>
+    {maAdat ? (
+      <>
+        <DirektoriumKartya nap={maAdat} linkelveANapra={false} />
+        <p class="navigacio">
+          <NapLink iso={maIso} href={`${base}${maIso}/`}>Nap</NapLink>
+          <NapLink iso={maIso} href={`${base}${maIso}/mise/`}>Mise</NapLink>
+          <NapLink iso={maIso} href={`${base}${maIso}/olvasmanyok/`}>Olvasmányok</NapLink>
+        </p>
+      </>
+    ) : (
+      <p class="hianyjelzes">A mai nap nincs a generált adatok között.</p>
+    )}
+  </section>
+
+  <p class="navigacio" style="margin-top: var(--ter-l);">
+    {holnapAdat && (
+      <NapLink iso={holnapIso} href={`${base}${holnapIso}/`}>Holnap</NapLink>
+    )}
+    <a href={`${base}het/${hetVasarnapja}/`}>Heti liturgikus rend</a>
+  </p>
+
+  {holnapAdat && (
+    <section style="max-width: var(--mertek); margin: 0 auto;">
+      <p class="elofej" style="border:none; text-align:left; padding-left:0;">Holnap</p>
+      <DirektoriumKartya nap={holnapAdat} />
+    </section>
+  )}
+
+  <p class="navigacio" style="margin-top: var(--ter-xl);">
+    <a href={`${base}naptar/${ev}/`}>Naptár</a>
+    <a href={`${base}het/${hetVasarnapja}/`}>Heti direktórium</a>
+  </p>
+
+  <p class="hianyjelzes" style="max-width: var(--mertek); margin: var(--ter-l) auto; text-align:center;">
+    Napi Lelki Batyú - katolikus liturgikus olvasmányok és miseszövegek,
+    könyv-tipográfiával, nyomtatható Mise- és Olvasmányok-lapokkal.
   </p>
 </Konyv>

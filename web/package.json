@@ -11,10 +11,16 @@
     "prebuild": "node scripts/copy-data.mjs",
     "build": "astro build",
     "preview": "astro preview",
+    "check": "astro check",
     "astro": "astro"
   },
   "dependencies": {
     "@fontsource/eb-garamond": "^5.3.0",
     "astro": "^7.4.14"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/node": "^26.6.11",
+    "typescript": "^6.0.3"
   }
 }

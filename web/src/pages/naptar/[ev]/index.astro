@@ -1,0 +1,181 @@
+---
+/**
+ * Naptár: a legtömörebb nézet, egy teljes év egy táblázatban (a mostani
+ * naptar.html tartalmi megfelelője, könyv-tipográfiában). Az ablakon
+ * kívüli napok sora megjelenik, de nem kattintható (ablakszél-szabály,
+ * a NapLink gondoskodik róla).
+ *
+ * Egyszerűsítés a régi naptar.html-hez képest: a zsolozsmás kötet/hét
+ * oszlopot nem vonjuk össze rowspan-nal (a szezon-oszlopot igen) - minden
+ * sor önmagában teljes információt ad, csak kevesebb vizuális összevonással.
+ */
+import Konyv from "../../../layouts/Konyv.astro";
+import NapLink from "../../../components/NapLink.astro";
+import { magyarDatumEvNelkul } from "../../../lib/format";
+import { bunbanatJel, szinHex } from "../../../lib/liturgikus";
+import { olvasmanyHelyekTomoren, vanErdemiKulonbseg, olvasmanyokReszek } from "../../../lib/parts";
+import { mindenNap } from "../../../data/batyu";
+import type { NapAdat } from "../../../data/tipusok";
+
+export async function getStaticPaths() {
+  const evek = new Set(mindenNap().map((n) => n.date.ISO.slice(0, 4)));
+  return [...evek].map((ev) => ({ params: { ev } }));
+}
+
+const { ev } = Astro.params;
+const napok = mindenNap().filter((n) => n.date.ISO.startsWith(`${ev}-`));
+
+// Season szerinti "futamok" a rowspan-hoz: csak a futam első napján
+// jelenik meg a cella, a `hossz` mezővel.
+const szezonFutamHossz: (number | null)[] = napok.map((nap, i) => {
+  const elozo = napok[i - 1];
+  if (elozo && elozo.celebration[0].season === nap.celebration[0].season) {
+    return null; // folytatás, nincs saját cellája
+  }
+  let hossz = 1;
+  while (
+    napok[i + hossz] &&
+    napok[i + hossz].celebration[0].season === nap.celebration[0].season
+  ) {
+    hossz++;
+  }
+  return hossz;
+});
+
+const base = import.meta.env.BASE_URL;
+
+function unnepSorKent(nap: NapAdat) {
+  return nap.celebration.map((cel, i) => {
+    const koznapiOlv = olvasmanyHelyekTomoren(cel.parts);
+    const sajatOlv = cel.parts2 ? olvasmanyHelyekTomoren(cel.parts2) : null;
+    const vanValasztas =
+      sajatOlv !== null &&
+      vanErdemiKulonbseg(olvasmanyokReszek(cel.parts), olvasmanyokReszek(cel.parts2));
+    return { cel, koznapiOlv, sajatOlv, vanValasztas, vagy: i > 0 };
+  });
+}
+---
+
+<Konyv cim={`Naptár ${ev}`} elofej={`Naptár - ${ev}`}>
+  <h1 class="nap-cime">{ev}. évi naptár</h1>
+
+  <table class="naptar-tabla">
+    <thead>
+      <tr>
+        <th>Időszak</th>
+        <th>Zsolozsma</th>
+        <th>Dátum</th>
+        <th>Ünnep</th>
+      </tr>
+    </thead>
+    <tbody>
+      {napok.map((nap, i) => {
+        const cel0 = nap.celebration[0];
+        const jel = bunbanatJel(cel0.dayOfPenance);
+        const vasarnap = nap.date.dayofWeekText === "vasárnap";
+        return (
+          <tr id={`nap-${nap.date.ISO}`}>
+            {szezonFutamHossz[i] !== null && (
+              <td rowspan={szezonFutamHossz[i] ?? 1} class="szezon-cella">
+                {cel0.seasonText}
+              </td>
+            )}
+            <td class="zsolozsma-cella">
+              {cel0.volumeOfBreviary}. kötet, {cel0.weekOfPsalter}. hét
+            </td>
+            <td class="datum-cella">
+              <NapLink iso={nap.date.ISO} href={`${base}${nap.date.ISO}/`}>
+                {magyarDatumEvNelkul(nap.date.ISO)}
+              </NapLink>
+              <br />
+              <small>
+                {vasarnap && <span class="vagy">† </span>}
+                {nap.date.dayofWeekText}
+                {jel && <span class="bunbanat"> {jel}</span>}
+              </small>
+            </td>
+            <td>
+              {unnepSorKent(nap).map(({ cel, koznapiOlv, sajatOlv, vanValasztas, vagy }) => {
+                const szin = szinHex(cel.colorId);
+                const nagyBetus = Number(cel.level) < 7;
+                return (
+                  <p class="naptar-unnep">
+                    {vagy && <span class="vagy">VAGY </span>}
+                    {szin && (
+                      <span
+                        class="szin-pont"
+                        style={`background:${szin}; ${cel.colorId === "2" ? "border:1px solid #999;" : ""}`}
+                      />
+                    )}
+                    <span class={cel.level === "12" ? "dolt" : "felkover"}>
+                      {nagyBetus ? cel.name.toUpperCase() : cel.name}
+                    </span>
+                    {" - "}
+                    {vanValasztas ? (
+                      <small>
+                        <span class="vagy">köznapi:</span> {koznapiOlv}{" "}
+                        <span class="vagy">v. saját:</span> {sajatOlv}
+                      </small>
+                    ) : (
+                      <small>{koznapiOlv}</small>
+                    )}
+                    {(cel.gloria || cel.credo) && (
+                      <small> · {[cel.gloria, cel.credo].filter(Boolean).join(" · ")}</small>
+                    )}
+                  </p>
+                );
+              })}
+            </td>
+          </tr>
+        );
+      })}
+    </tbody>
+  </table>
+</Konyv>
+
+<style>
+  .naptar-tabla {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+  }
+  .naptar-tabla th,
+  .naptar-tabla td {
+    border: 1px solid var(--szegely);
+    padding: 0.3em 0.5em;
+    vertical-align: top;
+  }
+  .szezon-cella {
+    writing-mode: vertical-rl;
+    text-align: center;
+    text-transform: uppercase;
+    color: var(--rubrika);
+    font-weight: 600;
+  }
+  .zsolozsma-cella {
+    white-space: nowrap;
+    text-align: center;
+  }
+  .datum-cella {
+    white-space: nowrap;
+  }
+  .naptar-unnep {
+    margin: 0 0 0.4em;
+  }
+  .szin-pont {
+    display: inline-block;
+    width: 0.7em;
+    height: 0.7em;
+    border-radius: 50%;
+    margin-right: 0.3em;
+  }
+  .bunbanat {
+    font-weight: 700;
+  }
+  .felkover {
+    font-weight: 700;
+  }
+  .dolt {
+    font-style: italic;
+  }
+</style>

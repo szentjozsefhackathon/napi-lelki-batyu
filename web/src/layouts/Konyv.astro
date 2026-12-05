@@ -17,6 +17,7 @@ import "@fontsource/eb-garamond/600.css";
 import "@fontsource/eb-garamond/700.css";
 import "../styles/konyv.css";
 import "../styles/print.css";
+import { maBuildkor } from "../data/batyu";
 
 interface Props {
   /** A <title> és a böngészőfül szövege. */
@@ -28,6 +29,7 @@ interface Props {
 }
 
 const { cim, elofej, leiras } = Astro.props;
+const naptarEv = maBuildkor().getFullYear();
 ---
 
 <!doctype html>
@@ -53,7 +55,7 @@ const { cim, elofej, leiras } = Astro.props;
     <footer class="navigacio csak-kepernyon">
       <slot name="lablec">
         <a href={`${import.meta.env.BASE_URL}`}>Címlap</a>
-        <a href={`${import.meta.env.BASE_URL}naptar/`}>Naptár</a>
+        <a href={`${import.meta.env.BASE_URL}naptar/${naptarEv}/`}>Naptár</a>
       </slot>
     </footer>
   </body>

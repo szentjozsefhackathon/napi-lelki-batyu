@@ -1,0 +1,70 @@
+---
+/**
+ * Napi címlap: fenn a direktórium-kártya, utána a nézet-linkek
+ * ünneplésenként, majd legördülőben az olvasmányok (lásd a terv "Döntések"
+ * szakaszát és a felhasználó eredeti kérését).
+ */
+import Konyv from "../../layouts/Konyv.astro";
+import DirektoriumKartya from "../../components/DirektoriumKartya.astro";
+import NapLink from "../../components/NapLink.astro";
+import Tetel from "../../components/Tetel.astro";
+import { addNap, datumIso } from "../../lib/datum";
+import { hetKulcsa } from "../../lib/hetek";
+import { olvasmanyokReszek, vanErdemiKulonbseg } from "../../lib/parts";
+import { unneplesSlugok } from "../../lib/unnep";
+import { ablakNapjai } from "../../data/batyu";
+import { napAdat } from "../../data/batyu";
+
+export async function getStaticPaths() {
+  return ablakNapjai().map((nap) => ({ params: { datum: nap.date.ISO } }));
+}
+
+const { datum } = Astro.params;
+const nap = napAdat(datum)!;
+const base = import.meta.env.BASE_URL;
+
+const elozoNap = datumIso(addNap(new Date(nap.date.ISO), -1));
+const kovetkezoNap = datumIso(addNap(new Date(nap.date.ISO), 1));
+const unneplesek = unneplesSlugok(nap);
+---
+
+<Konyv cim={nap.celebration[0].title} elofej={`${nap.date.ISO}`}>
+  <DirektoriumKartya nap={nap} linkelveANapra={false} />
+
+  <p class="navigacio">
+    <NapLink iso={elozoNap} href={`${base}${elozoNap}/`}>← Előző nap</NapLink>
+    <a href={`${base}het/${hetKulcsa(datum)}/`}>Heti nézet</a>
+    <NapLink iso={kovetkezoNap} href={`${base}${kovetkezoNap}/`}>Következő nap →</NapLink>
+  </p>
+
+  {unneplesek.map(({ celebration: cel, slug }) => {
+    const miseCel = slug ? `${base}${datum}/mise/${slug}/` : `${base}${datum}/mise/`;
+    const olvCel = slug ? `${base}${datum}/olvasmanyok/${slug}/` : `${base}${datum}/olvasmanyok/`;
+    const koznapiReszek = olvasmanyokReszek(cel.parts);
+    const sajatReszek = cel.parts2 ? olvasmanyokReszek(cel.parts2) : null;
+    const vanSajat = sajatReszek !== null && vanErdemiKulonbseg(koznapiReszek, sajatReszek);
+    return (
+      <section class="ne-torjon" style="max-width: var(--mertek); margin: 0 auto var(--ter-l);">
+        {unneplesek.length > 1 && <h2 class="nap-cime" style="font-size:1.2rem;">{cel.name}</h2>}
+        <p class="navigacio">
+          <a href={miseCel}>Mise</a>
+          <a href={olvCel}>Olvasmányok</a>
+        </p>
+        <details class="kinyithato">
+          <summary>Olvasmányok (köznapi)</summary>
+          <div>
+            {koznapiReszek.map((p) => <Tetel part={p} />)}
+          </div>
+        </details>
+        {vanSajat && (
+          <details class="kinyithato">
+            <summary>Olvasmányok (saját)</summary>
+            <div>
+              {sajatReszek!.map((p) => <Tetel part={p} />)}
+            </div>
+          </details>
+        )}
+      </section>
+    );
+  })}
+</Konyv>

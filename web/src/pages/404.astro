@@ -1,0 +1,30 @@
+---
+/**
+ * 404 - tipikus ok: a kért nap a generálási ablakon kívül esik (lásd a
+ * terv "A generálási ablak következményei" szakaszát). Nem próbálunk
+ * kliensoldali pótrenderelést - csak elmagyarázzuk a helyzetet, és
+ * felkínáljuk a naptárat meg a nap nyers JSON-ját (az mindig teljes évekre
+ * elérhető, az ablaktól függetlenül).
+ */
+import Konyv from "../layouts/Konyv.astro";
+import { maBuildkor } from "../data/batyu";
+
+const ev = maBuildkor().getFullYear();
+const base = import.meta.env.BASE_URL;
+---
+
+<Konyv cim="Az oldal nem található">
+  <section style="max-width: var(--mertek); margin: var(--ter-xl) auto; text-align:center;">
+    <h1 class="nap-cime">Ez a lap nem (vagy még nem) létezik</h1>
+    <p>
+      Ha egy napra kerestél rá: a laponkénti nézetek csak egy gördülő
+      ablakra készülnek el (nagyjából egy hónap múlttal és kilenc hónap
+      jövővel) - a többi nap nyers adata viszont mindig elérhető a
+      <code>.json</code> fájlokban (lásd a projekt <code>API.md</code>-jét).
+    </p>
+    <p class="navigacio">
+      <a href={`${base}`}>Címlap</a>
+      <a href={`${base}naptar/${ev}/`}>Naptár</a>
+    </p>
+  </section>
+</Konyv>

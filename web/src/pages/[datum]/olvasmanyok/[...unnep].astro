@@ -1,0 +1,88 @@
+---
+/**
+ * Olvasmányok nézet: olvasmány, zsoltár, szentlecke, alleluja, evangélium
+ * egyben, nyomtatásban új oldalon a hívek könyörgése (lásd a terv "A
+ * tipográfia forrása" és "olvasmányos könyv nézet" szakaszát).
+ *
+ * A köznapi/saját választó a direktórium mintájára (direktorium2.jpg):
+ * áthúzva, amelyik nincs megjelenítve, vastagon/aláhúzva, amelyik igen -
+ * mindkettő link, a váltás külön címre visz (könyvjelzőzhető, nyomtatható).
+ */
+import Konyv from "../../../layouts/Konyv.astro";
+import Tetel from "../../../components/Tetel.astro";
+import { nezetUtvonalai, type NezetProps } from "../../../lib/nezetUtvonalak";
+import { hivekKonyorgeseReszek, olvasmanyokReszek, vanErdemiKulonbseg } from "../../../lib/parts";
+import { unneplesSlugok } from "../../../lib/unnep";
+
+export async function getStaticPaths() {
+  return nezetUtvonalai(olvasmanyokReszek);
+}
+
+const { mod, nap, cel, unnepSlug } = Astro.props as NezetProps;
+const { datum } = Astro.params;
+const base = import.meta.env.BASE_URL;
+
+const elerhetoSajat =
+  mod !== "valaszto" && cel!.parts2
+    ? vanErdemiKulonbseg(olvasmanyokReszek(cel!.parts), olvasmanyokReszek(cel!.parts2))
+    : false;
+
+const aktivParts = mod === "sajat" ? cel?.parts2 : cel?.parts;
+const olvReszek = mod !== "valaszto" ? olvasmanyokReszek(aktivParts) : [];
+const hivekReszek = mod !== "valaszto" ? hivekKonyorgeseReszek(aktivParts) : [];
+
+const koznapiUrl = `${base}${datum}/olvasmanyok/${unnepSlug ? `${unnepSlug}/` : ""}`;
+const sajatUrl = `${base}${datum}/olvasmanyok/${unnepSlug ? `${unnepSlug}/` : ""}sajat/`;
+const miseUrl = `${base}${datum}/mise/${unnepSlug ? `${unnepSlug}/` : ""}${mod === "sajat" ? "sajat/" : ""}`;
+---
+
+<Konyv
+  cim={mod === "valaszto" ? "Olvasmányok - válasszon ünneplést" : `Olvasmányok - ${cel!.title}`}
+  elofej={mod === "valaszto" ? nap.date.ISO : cel!.name}
+>
+  {mod === "valaszto" ? (
+    <>
+      <h1 class="nap-cime">Melyik ünneplés olvasmányai?</h1>
+      <p class="navigacio">
+        {unneplesSlugok(nap).map(({ celebration: c, slug }) => (
+          <a href={`${base}${datum}/olvasmanyok/${slug}/`}>{c.name}</a>
+        ))}
+      </p>
+    </>
+  ) : (
+    <>
+      <h1 class="nap-cime">{cel!.title}</h1>
+
+      {elerhetoSajat && (
+        <p class="olv-valaszto">
+          <a href={koznapiUrl} class={mod === "koznapi" ? "aktiv" : "inaktiv"}>
+            köznapi olvasmányok
+          </a>
+          <a href={sajatUrl} class={mod === "sajat" ? "aktiv" : "inaktiv"}>
+            saját olvasmányok
+          </a>
+        </p>
+      )}
+
+      {olvReszek.length === 0 ? (
+        <p class="hianyjelzes" style="max-width: var(--mertek); margin: 0 auto var(--ter-l); padding: 0 var(--ter-m);">
+          Erre a napra nincs olvasmány nálunk.
+        </p>
+      ) : (
+        olvReszek.map((p) => <Tetel part={p} />)
+      )}
+
+      {hivekReszek.length > 0 && (
+        <div class="uj-oldal">
+          <h2 class="nap-cime" style="font-size: 1.2rem;">Hívek könyörgése</h2>
+          {hivekReszek.map((p) => <Tetel part={p} />)}
+        </div>
+      )}
+
+      <p class="navigacio csak-kepernyon">
+        <a href={`${base}${datum}/`}>Napi címlap</a>
+        <a href={miseUrl}>Mise</a>
+      </p>
+    </>
+  )}
+</Konyv>

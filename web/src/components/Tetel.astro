@@ -1,0 +1,106 @@
+---
+/**
+ * Tetel.astro - egyetlen olvasmányrész (vagy alternatíva-lista) megjelenítése
+ * a misekönyv-tipográfiával (lásd a terv "A tipográfia forrása" táblázatát).
+ *
+ * A short_title dönti el a belső elrendezést:
+ * - olvasmány / szentlecke / evangélium / passió / szekvencia / evangélium
+ *   előtti vers: cím + ref jobbra, teaser dőlten, törzs, záróformula
+ * - zsoltár: válasz + előénekes-sorok, a válasz minden vers után megismételve
+ * - alleluja: törzs + tónus
+ * - kezdőének / könyörgés / felajánló könyörgés / áldozási ének / áldozás
+ *   utáni könyörgés: cím + ref (ha van) jobbra, törzs
+ * - prefáció: kinyitható (<details>) - a cím kibontása a text elejéről a
+ *   6. fázis feladata (Python oldal); addig a teljes szöveg a kinyitható
+ *   testben jelenik meg, cím nélkül (a `title` mező egyelőre üres)
+ * - egyetemes könyörgések: a szerkezetes intro/prayers/outro mezőt
+ *   használja, ha megvan (6. fázis), különben a text-re esik vissza
+ *
+ * Több egyetemes könyörgés esetén (ma még nem beágyazott listaként,
+ * hanem egymás utáni tételként jön, lásd a terv "Ismert korlát" és
+ * "javítandó hiba" megjegyzését) ez a komponens egyszerűen egymás után,
+ * önálló tételként jeleníti meg mindkettőt - semmi nem vész el, a
+ * 6. fázis utáni szebb "vagy"-választó ráépül erre, nem vált ki semmit.
+ */
+import { alternativa, egyetemesKonyorgesTartalma, valtozatOka } from "../lib/parts";
+import { torzsHtml } from "../lib/szoveg";
+import type { Part, PartAdat } from "../data/tipusok";
+
+interface Props {
+  part: Part;
+}
+
+const { part } = Astro.props;
+const valtozatok: PartAdat[] = alternativa(part) ? part : [part];
+const cim = valtozatok[0]?.short_title ?? "";
+const kozosRef =
+  valtozatok.length === 1 ? valtozatok[0].ref ?? null : null;
+
+function zsoltarHtml(v: PartAdat): string {
+  const valasz = v.response ? `<p class="zsoltar-valasz"><strong>Válasz:</strong> ${v.response}</p>` : "";
+  const versszakok = (v.verses ?? [])
+    .map(
+      (vers) =>
+        `<p class="zsoltar-vers">${torzsHtml(vers)}</p>` +
+        (v.response ? `<p class="zsoltar-valasz-ismetles"><strong>${v.response}</strong></p>` : ""),
+    )
+    .join("");
+  const tonus = v.tone ? `<p class="tetel-tonus"><small>${v.tone}. tónus</small></p>` : "";
+  return valasz + versszakok + tonus;
+}
+
+function egyetemesHtml(v: PartAdat): string {
+  const cimke = v.title ? `<p class="egyetemes-cimke"><strong>${torzsHtml(v.title)}</strong></p>` : "";
+  const t = egyetemesKonyorgesTartalma(v);
+  if (t.szerkezetes) {
+    const intro = t.intro ? `<p>${torzsHtml(t.intro)}</p>` : "";
+    const kerelmek = t.prayers?.length
+      ? `<ol class="egyetemes-kerelmek">${t.prayers.map((p) => `<li>${torzsHtml(p)}</li>`).join("")}</ol>`
+      : "";
+    const outro = t.outro ? `<p>${torzsHtml(t.outro)}</p>` : "";
+    return cimke + intro + kerelmek + outro;
+  }
+  return cimke + (t.text ? `<div class="tetel-szoveg">${torzsHtml(t.text)}</div>` : "");
+}
+
+function altalanosHtml(v: PartAdat): string {
+  const teaser = v.teaser ? `<p class="tetel-teaser"><em>${torzsHtml(v.teaser)}</em></p>` : "";
+  const szoveg = v.text ? `<div class="tetel-szoveg">${torzsHtml(v.text)}</div>` : "";
+  const zarad = v.ending ? `<p class="tetel-zaradek">${v.ending}</p>` : "";
+  const tonus = v.tone ? `<p class="tetel-tonus"><small>${v.tone}. tónus</small></p>` : "";
+  return teaser + szoveg + zarad + tonus;
+}
+
+function valtozatHtml(reszCim: string, v: PartAdat): string {
+  if (reszCim === "zsoltár") return zsoltarHtml(v);
+  if (reszCim === "egyetemes könyörgések") return egyetemesHtml(v);
+  return altalanosHtml(v);
+}
+---
+
+{cim === "prefáció" ? (
+  <details class="kinyithato tetel ne-torjon">
+    <summary>{valtozatok[0].title || "prefáció"}</summary>
+    <div class="tetel-torzs" set:html={altalanosHtml(valtozatok[0])} />
+  </details>
+) : (
+  <div class="tetel ne-torjon">
+    <div class="tetel-fejlec">
+      <span class="tetel-cim">{cim}</span>
+      {kozosRef && <span class="tetel-hely">{kozosRef}</span>}
+    </div>
+
+    {valtozatok.map((valtozat, i) => (
+      <div class="tetel-valtozat">
+        {valtozatok.length > 1 && (
+          <p class="vagy">
+            {i > 0 && "vagy "}
+            {valtozatOka(valtozat) ?? "szabadon választható"}
+            {valtozat.ref && <>: {valtozat.ref}</>}
+          </p>
+        )}
+        <div class="tetel-torzs" set:html={valtozatHtml(cim, valtozat)} />
+      </div>
+    ))}
+  </div>
+)}
