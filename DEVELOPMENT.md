@@ -17,16 +17,12 @@ napi-lelki-batyu/
 │   ├── reading_processor.py     # Olvasmánykereső
 │   └── part_processor.py        # HTML olvasmányrészek feldolgozása
 │
-├── sources/                      # Eredeti CSV adatok
-│   ├── vasA.csv, vasB.csv, vasC.csv        # Vasárnapi olvasmányok (A, B, C év)
-│   ├── olvasmanyok.csv                     # Hétköznapi olvasmányok (I-II év)
-│   ├── szentek.csv                         # Szentek saját olvasmányai
-│   └── saint.csv                           # Angol nyelvű saint adatok
-│
-├── readings/                     # Feldolgozott JSON olvasmányok
-│   ├── vasA.json, vasB.json, vasC.json    # Feldolgozott vasárnapi olvasmányok
-│   ├── olvasmanyok.json                    # Feldolgozott hétköznapi olvasmányok
-│   ├── szentek.json                        # Feldolgozott szentek
+├── readings/                     # Kézzel karbantartott JSON olvasmányok
+│   │                                        # (nincs külön CSV forrás - ez a readings/*.json
+│   │                                        # maga az elsődleges, kézzel szerkesztett adat)
+│   ├── vasA.json, vasB.json, vasC.json    # Vasárnapi olvasmányok (A, B, C év)
+│   ├── olvasmanyok.json                    # Hétköznapi olvasmányok (I-II év)
+│   ├── szentek.json                        # Szentek saját olvasmányai
 │   ├── commentaries.json                   # Kommentárok
 │   └── errors.txt                          # Feldolgozási hibák napló
 │
@@ -51,7 +47,6 @@ napi-lelki-batyu/
 │   └── ...                       # elkülönítve, hogy ne vegyüljön a kisebb résszel)
 │
 ├── generate.py                   # Főprogram: napi lelki batyu generálása
-├── generateparts.py              # CSV feldolgozó (fejlesztéshez)
 ├── validate_igenaptar.py         # Igenaptar + generált fájlok validáló script
 ├── igenaptar-schema.json         # JSON Schema az igenaptar.json-hez
 ├── README.md                     # Rövid áttekintés, saját gépen futtatás
@@ -182,16 +177,6 @@ part = part_processor.partFromReading(html_text, "01-15")
 psalm = part_processor.partFromPsalm(html_psalm)
 ```
 
-## CSV → JSON feldolgozás (`generateparts.py`)
-
-⚠️ **FIGYELMEZTETÉS:** A `readings/` mappában kézzel finomított adatok vannak! Csak akkor futtasd ezt, ha új CSV adatok érkeztek!
-
-```bash
-python generateparts.py
-```
-
-Ez feldolgozza a `sources/*.csv` fájlokat és generálja a `readings/*.json` fájlokat.
-
 ## Hibakezelés és biztonsági lépések
 
 ### 🚨 JSON validálás
@@ -304,7 +289,8 @@ A feldolgozás közben fellépő hibák több helyen találhatók:
 
 - **Breviar:** https://breviar.sk/ (XML - digitális zsolozsma; Cloudflare
   JS-challenge mögött, kézi letöltés szükséges - lásd a README.md-t)
-- **Readings:** `sources/*.csv` (igenaptar.katolikus.hu adatbázis)
+- **Readings:** `readings/*.json` (kézzel karbantartva, eredetileg az
+  igenaptar.katolikus.hu adatbázisából)
 - **Commentaries:** `readings/commentaries.json` (saját és egyházi források)
 
 ## Technikai részletek
