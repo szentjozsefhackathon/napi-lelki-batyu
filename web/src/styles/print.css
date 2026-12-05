@@ -1,0 +1,58 @@
+/*
+ * print.css - A4, egy hasáb, bő margó (lásd a terv "Döntések" szakaszát).
+ *
+ * A nyomtatás azt viszi papírra, ami a képernyőn nyitva van - nincs külön
+ * nyomtatási kapcsoló, tehát a <details> elemek [open] állapota számít.
+ */
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 2cm 2.5cm;
+  }
+
+  html,
+  body {
+    background: white;
+  }
+
+  body {
+    color: black;
+    font-size: 12pt;
+  }
+
+  /* Nincs helye papíron */
+  .navigacio,
+  .csak-kepernyon {
+    display: none !important;
+  }
+
+  a {
+    text-decoration: none;
+  }
+
+  /* A kinyitható részek (pl. prefáció) nyomtatva mindig láthatók legyenek,
+     ha a felhasználó nyitva hagyta - ha zárva volt, nem kerül papírra. */
+  .kinyithato > summary::before {
+    content: none;
+  }
+
+  .kinyithato:not([open]) > summary {
+    display: none;
+  }
+
+  /* Oldaltörés az egyetemes könyörgések / hívek könyörgése előtt, és a
+     saját olvasmányok előtt, ha mindkettő egy lapon jelenne meg. */
+  .uj-oldal {
+    break-before: page;
+  }
+
+  .ne-torjon {
+    break-inside: avoid;
+  }
+
+  .direktorium-kartya {
+    background: white;
+    border-color: #999;
+  }
+}

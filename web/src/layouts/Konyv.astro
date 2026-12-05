@@ -1,0 +1,60 @@
+---
+/**
+ * Konyv.astro - közös váz minden nézethez (lásd a terv 2. fázisát).
+ *
+ * Fejléc (élőfej), lábléc, navigáció - mind a hat nézet (címlap, naptár,
+ * heti direktórium, napi címlap, Mise, Olvasmányok) ebből származik, hogy a
+ * könyv-tipográfia egységes maradjon.
+ *
+ * A navigáció tartalmát a hívó oldal adja a "navigacio" slot-on keresztül,
+ * mert nézetenként más (pl. a napi lapon előző/következő nap, a heti
+ * nézetben lapozó) - lásd a terv "A generálási ablak következményei"
+ * szakaszát: minden nap-hivatkozás a NapLink komponensen megy keresztül.
+ */
+import "@fontsource/eb-garamond/400.css";
+import "@fontsource/eb-garamond/400-italic.css";
+import "@fontsource/eb-garamond/600.css";
+import "@fontsource/eb-garamond/700.css";
+import "../styles/konyv.css";
+import "../styles/print.css";
+
+interface Props {
+  /** A <title> és a böngészőfül szövege. */
+  cim: string;
+  /** Az élőfej szövege (pl. "ADVENTI IDŐ - DECEMBER", vagy az ünnep neve). */
+  elofej?: string;
+  /** Egy mondatos leírás a <meta name="description">-höz. */
+  leiras?: string;
+}
+
+const { cim, elofej, leiras } = Astro.props;
+---
+
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{cim} - Napi Lelki Batyú</title>
+    {leiras && <meta name="description" content={leiras} />}
+    <link rel="icon" href={`${import.meta.env.BASE_URL}favicon.svg`} type="image/svg+xml" />
+  </head>
+  <body>
+    {elofej && <p class="elofej">{elofej}</p>}
+
+    <nav class="navigacio csak-kepernyon">
+      <slot name="navigacio" />
+    </nav>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer class="navigacio csak-kepernyon">
+      <slot name="lablec">
+        <a href={`${import.meta.env.BASE_URL}`}>Címlap</a>
+        <a href={`${import.meta.env.BASE_URL}naptar/`}>Naptár</a>
+      </slot>
+    </footer>
+  </body>
+</html>

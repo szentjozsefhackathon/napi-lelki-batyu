@@ -1,0 +1,257 @@
+/*
+ * konyv.css - a misekönyv-tipográfia alapja.
+ *
+ * Forrás: misekonyv.jpg, misekonyv_2.jpg (a projekt gyökerében, nem
+ * commitolt referenciaképek). A minta: fekete antikva törzsszöveg, PIROS
+ * KAPITÁLIS tételcímek a szöveggel azonos fokozatban, fekete kapitális a
+ * Dicsőség/Hitvallás jelzésre, balra zárt (nem sorkizárt) bekezdések.
+ *
+ * Egységes tipográfia minden nézeten (címlap, naptár, direktórium, napi
+ * lap, Mise, Olvasmányok), csak világos témában - lásd a terv "Döntések"
+ * szakaszát.
+ */
+
+:root {
+  /* Színtokenek */
+  --papir: #faf7f0;
+  --papir-sotetebb: #f1ecdf;
+  --tinta: #1c1a17;
+  --tinta-halvany: #5a564e;
+  --rubrika: #a3281e;
+  --rubrika-halvany: #c77a73;
+  --szegely: #ddd5c0;
+
+  /* Tipográfia */
+  --betu-torzs: "EB Garamond", "Garamond", "Times New Roman", serif;
+  --betumeret-alap: 1.25rem;
+  --sortav-alap: 1.6;
+  --mertek: 42em; /* olvasási sor-mérték, kb. 66-75 karakter */
+
+  /* Tér */
+  --ter-s: 0.5rem;
+  --ter-m: 1rem;
+  --ter-l: 2rem;
+  --ter-xl: 3rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--papir);
+}
+
+body {
+  margin: 0;
+  background: var(--papir);
+  color: var(--tinta);
+  font-family: var(--betu-torzs);
+  font-size: var(--betumeret-alap);
+  line-height: var(--sortav-alap);
+  text-rendering: optimizeLegibility;
+  font-variant-numeric: oldstyle-nums;
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+/* --- Oldalfejléc --- */
+
+.elofej {
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--rubrika);
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-bottom: 1px solid var(--szegely);
+  padding: var(--ter-s) var(--ter-m);
+}
+
+/* --- Nap/ünnep címe --- */
+
+.nap-cime {
+  text-align: center;
+  font-weight: 600;
+  font-size: 1.6rem;
+  margin: var(--ter-l) auto var(--ter-s);
+  max-width: var(--mertek);
+}
+
+/* Alcím: a propria címke ("Reggeli misén", "Köznapi olv.", stb.) */
+.alcim {
+  text-align: center;
+  color: var(--rubrika);
+  font-style: italic;
+  margin: 0 auto var(--ter-l);
+  max-width: var(--mertek);
+}
+
+/* --- Tételek (short_title szerint) --- */
+
+.tetel {
+  max-width: var(--mertek);
+  margin: 0 auto var(--ter-l);
+  padding: 0 var(--ter-m);
+}
+
+.tetel-fejlec {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--ter-m);
+  color: var(--rubrika);
+  font-weight: 600;
+}
+
+.tetel-cim {
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.tetel-hely {
+  font-style: normal;
+  white-space: nowrap;
+}
+
+.tetel-torzs {
+  margin-top: var(--ter-s);
+  text-align: left; /* nem sorkizárt */
+}
+
+.tetel-torzs p {
+  margin: 0 0 0.75em;
+}
+
+.tetel-zaradek {
+  font-weight: 600;
+  margin-top: 0.75em;
+}
+
+/* --- Dicsőség / Hitvallás jelzés --- */
+
+.liturgikus-jelzes {
+  max-width: var(--mertek);
+  margin: 0 auto var(--ter-l);
+  padding: 0 var(--ter-m);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-weight: 700;
+  color: var(--tinta);
+}
+
+/* --- Kinyitható részek (pl. prefáció) --- */
+
+.kinyithato > summary {
+  color: var(--rubrika);
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.kinyithato > summary::-webkit-details-marker {
+  display: none;
+}
+
+.kinyithato > summary::before {
+  content: "▸ ";
+}
+
+.kinyithato[open] > summary::before {
+  content: "▾ ";
+}
+
+/* --- Olvasmányválasztó (köznapi / saját) --- */
+
+.olv-valaszto {
+  display: flex;
+  gap: var(--ter-m);
+  justify-content: center;
+  flex-wrap: wrap;
+  font-style: italic;
+  color: var(--rubrika);
+  margin-bottom: var(--ter-l);
+}
+
+.olv-valaszto a {
+  text-decoration: none;
+}
+
+.olv-valaszto .aktiv {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.olv-valaszto .inaktiv {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+/* --- "vagy" alternatívák között --- */
+
+.vagy {
+  color: var(--rubrika);
+  font-style: italic;
+}
+
+/* --- Navigáció --- */
+
+.navigacio {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ter-s) var(--ter-m);
+  justify-content: center;
+  padding: var(--ter-m);
+  font-size: 0.95rem;
+}
+
+.navigacio a {
+  text-decoration: none;
+  border-bottom: 1px solid var(--szegely);
+}
+
+.navigacio a:hover {
+  border-bottom-color: var(--rubrika);
+}
+
+/* --- Direktórium-kártya --- */
+
+.direktorium-kartya {
+  max-width: var(--mertek);
+  margin: 0 auto var(--ter-l);
+  padding: var(--ter-m);
+  border: 1px solid var(--szegely);
+  border-radius: 2px;
+  background: var(--papir-sotetebb);
+}
+
+.direktorium-kartya .szin-pont {
+  display: inline-block;
+  width: 0.7em;
+  height: 0.7em;
+  border-radius: 50%;
+  margin-right: 0.4em;
+  vertical-align: middle;
+}
+
+/* --- Hiányjelzés (öröklés helyett, lásd a terv "Döntések" szakaszát) --- */
+
+.hianyjelzes {
+  color: var(--tinta-halvany);
+  font-style: italic;
+}
+
+@media (max-width: 600px) {
+  :root {
+    --betumeret-alap: 1.125rem;
+  }
+}

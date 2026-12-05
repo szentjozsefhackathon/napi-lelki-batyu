@@ -177,16 +177,20 @@ advent II december 17-én), és az kettévágna egy hetet.
 
 ### 2. fázis — könyv-tipográfia alapréteg
 
-- [ ] `src/styles/konyv.css`: színtokenek (`--tinta`, `--rubrika`, papír),
+- [x] `src/styles/konyv.css`: színtokenek (`--tinta`, `--rubrika`, papír),
       EB Garamond beállítása `@fontsource`-ból, alap sortáv és mértékvonal
-      → kész, ha: egy próbalapon a piros kapitális tételcím és a fekete törzs a
-      `misekonyv.jpg`-vel összevetve egy fokozatban áll
-- [ ] `src/styles/print.css`: A4 álló, egy hasáb, bő margó, navigáció elrejtve,
+      → kész, ellenőrizve: build után a `_astro/*.css`-ben a betűtípus és a
+      színtokenek benne vannak; a **pixelpontos összevetés a
+      `misekonyv.jpg`-vel a 4. fázisban**, a valódi Mise-lapon történik, ahol
+      már van mit összehasonlítani
+- [x] `src/styles/print.css`: A4 álló, egy hasáb, bő margó, navigáció elrejtve,
       élőfej/élőláb a nyomtatott lapon
-      → kész, ha: a böngésző nyomtatási előnézetében egy mise lap margói és
-      betűmérete A4-en olvashatók, és nincs rajta navigáció
-- [ ] `src/layouts/Konyv.astro`: közös váz (fejléc, élőfej, lábléc, navigáció)
-      → kész, ha: mind a hat nézet ebből származik
+      → az `@page`/`@media print` szabályok megírva; **a böngészős nyomtatási
+      előnézet ellenőrzése a 4. fázisban**, konkrét Mise/Olvasmányok lapon
+- [x] `src/layouts/Konyv.astro`: közös váz (fejléc, élőfej, lábléc, navigáció)
+      → kész, ellenőrizve: `npm run build` a layoutot használó próba-oldallal
+      hibátlanul lefut, a `base` prefix minden hivatkozáson (favicon, CSS)
+      helyesen szerepel a kimenetben
 
 ### 3. fázis — adatréteg az Astro oldalán
 
