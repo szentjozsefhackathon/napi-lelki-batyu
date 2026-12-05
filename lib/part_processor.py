@@ -225,68 +225,103 @@ def partFromPsalm(text: str) -> Dict[str, Optional[str]]:
 
 def generate_psalm_text(part: Dict[str, Any]) -> Dict[str, Any]:
     """
-    Zsoltár szövegét generálja verses és answer mezőkből.
-    
-    Ha egy zsoltár part rendelkezik 'verses' tömbvel és 'answer' mezővel,
-    ez a függvény automatikusan generálja a formázott 'text' mezőt az alábbi
-    sablonnal:
-    
-    Válasz: <b>answer</b><br>
+    Zsoltár szövegét generálja response/responseRef/tone/verses/
+    alleluiaValasz mezőkből.
+
+    Ha egy zsoltár part rendelkezik 'verses' tömbvel és 'response'
+    mezővel, ez a függvény automatikusan generálja a formázott 'text'
+    mezőt, a readings/*.json-ban valóban használt jelölésekkel:
+
+    Válasz: <b>response</b> (responseRef - tone. tónus.)<br>
+    [Vagy: <b>Alleluja.</b> N. szám.<br>]      (ha alleluiaValasz)
     Előénekes: verses[0]<br>
-    V: <b>answer</b><br>
+    Hívek: <b>response</b><br>
+    [Vagy: Alleluja.<br>]
     E: verses[1]<br>
-    V: <b>answer</b><br>
-    E: verses[2]<br>
-    ... (verses tömb végéig alternálva V és E között)
-    
+    H: <b>response</b><br>
+    [Vagy: Alleluja.<br>]
+    ... (verses tömb végéig)
+
+    A split_zsoltar.py tudatosan nem tárolja az "Alleluja. N. szám."
+    sorban lévő számot (redundáns - mindig a tone szám-része), ezért azt
+    itt a tone mezőből vezetjük vissza.
+
     Args:
-        part (Dict[str, Any]): Zsoltár part objektum potenciális verses és answer mezőkkel
-    
+        part (Dict[str, Any]): Zsoltár part objektum response/verses
+            mezőkkel
+
     Returns:
-        Dict[str, Any]: Az eredeti part, a generált 'text' mezővel (ha verses és answer van)
-    
+        Dict[str, Any]: Az eredeti part, a generált 'text' mezővel (ha
+            verses és response van)
+
     Examples:
         >>> part = {
         ...     'short_title': 'zsoltár',
-        ...     'answer': 'Válasz szövege',
+        ...     'response': 'Válasz szövege',
         ...     'verses': ['Első vers', 'Második vers', 'Harmadik vers']
         ... }
         >>> result = generate_psalm_text(part)
-        >>> 'V: <b>Válasz szövege</b><br>' in result['text']
+        >>> 'Hívek: <b>Válasz szövege</b><br>' in result['text']
         True
     """
-    # Csak zsoltárokra alkalmazzuk
     if part.get('short_title') != 'zsoltár':
         return part
-    
-    # Csak akkor generálunk, ha verses tömb és answer mező van
-    verses = part.get('verses')
-    answer = part.get('answer')
-    
-    if not verses or not answer or not isinstance(verses, list):
-        return part
-    
-    # Formázott szöveg generálása
-    text_parts = []
-    
-    # Kezdés: "Válasz: <b>answer</b><br>"
-    text_parts.append(f"Válasz: <b>{answer}</b><br>")
-    
-    # "Előénekes: verses[0]<br>"
-    if len(verses) > 0:
-        text_parts.append(f"Előénekes: {verses[0]}<br>")
-    
-    # Alternáló V és E versíszögek
-    for i in range(1, len(verses)):
-        text_parts.append(f"V: <b>{answer}</b><br>")
-        text_parts.append(f"E: {verses[i]}<br>")
-            
-    #  Utolsó verse után is van válasz
-    text_parts.append(f"V: <b>{answer}</b>")
 
-    # A generált szöveg hozzáadása a parthoz
-    part['text'] = ''.join(text_parts)
-    
+    verses = part.get('verses')
+    response = part.get('response')
+
+    if not verses or not response or not isinstance(verses, list):
+        return part
+
+    response_ref = part.get('responseRef')
+    tone = part.get('tone')
+    alleluia = bool(part.get('alleluiaValasz'))
+
+    extra_bits = []
+    if response_ref:
+        extra_bits.append(response_ref if response_ref.endswith('.') else response_ref + '.')
+    if tone:
+        extra_bits.append(f"{tone}. tónus.")
+    extra = ' - '.join(extra_bits)
+
+    header = f"Válasz: <b>{response}</b>"
+    if extra:
+        header += f" ({extra})"
+
+    alleluia_number = None
+    if alleluia and tone:
+        num_match = re.match(r'\d+', tone)
+        if num_match:
+            alleluia_number = num_match.group(0)
+
+    def vagy_line(first: bool) -> Optional[str]:
+        if not alleluia:
+            return None
+        if first:
+            return (f"Vagy: <b>Alleluja.</b> {alleluia_number}. szám."
+                     if alleluia_number else "Vagy: <b>Alleluja.</b>")
+        return "Vagy: Alleluja."
+
+    lines = [header]
+    first_vagy = vagy_line(first=True)
+    if first_vagy:
+        lines.append(first_vagy)
+
+    lines.append(f"Előénekes: {verses[0]}")
+    lines.append(f"Hívek: <b>{response}</b>")
+    v = vagy_line(first=False)
+    if v:
+        lines.append(v)
+
+    for i in range(1, len(verses)):
+        lines.append(f"E: {verses[i]}")
+        lines.append(f"H: <b>{response}</b>")
+        v = vagy_line(first=False)
+        if v:
+            lines.append(v)
+
+    part['text'] = '<br>\n'.join(lines)
+
     return part
 
 

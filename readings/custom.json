@@ -241,8 +241,14 @@
             {
                 "short_title": "zsoltár",
                 "ref": "Zsolt 18,2-3.4-5",
-                "teaser": "Válasz: <b>Minden földre * elhat szózatuk.</b> (2a. vers. - 2. tónus)",
-                "text": "Válasz: <b>Minden földre * elhat szózatuk.</b> (2a. vers. - 2. tónus)<br>\nElőénekes: Isten dicsőségét az egek hirdetik, * a mennybolt vallja kezének művét.<br>\nEzt harsogja át egyik nap a másiknak, * erre oktatja éj az éjszakát.<br>\nHívek: Minden földre * elhat szózatuk.<br>\nE: Nem olyan hang ez, nem olyan beszéd, * hogy meg ne értenéd szavát.<br>\nMinden földre elhat szózatuk, * a földkerekség végéig eljut igéjük.<br>\nH: Minden földre * elhat szózatuk."
+                "response": "Minden földre * elhat szózatuk.",
+                "responseRef": "2a. vers",
+                "tone": "2",
+                "verses": [
+                    "Isten dicsőségét az egek hirdetik, * a mennybolt vallja kezének művét.<br>\nEzt harsogja át egyik nap a másiknak, * erre oktatja éj az éjszakát.",
+                    "Nem olyan hang ez, nem olyan beszéd, * hogy meg ne értenéd szavát.<br>\nMinden földre elhat szózatuk, * a földkerekség végéig eljut igéjük."
+                ],
+                "alleluiaValasz": false
             },
             {
                 "short_title": "szentlecke",
