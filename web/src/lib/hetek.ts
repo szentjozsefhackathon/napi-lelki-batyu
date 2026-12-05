@@ -21,15 +21,32 @@ export function hetNapjai(vasarnapIso: string): string[] {
 }
 
 /**
- * Emberi heti címke a vasárnap celebrationjéből, pl. "adventi idő 2. hete".
- * A vasárnap első ünneplésének `seasonText` + `week` mezőjéből épül, mert
- * ez minden napon konzisztens az adott héten belül.
+ * Emberi heti címkék, soronként - általában egyetlen elem (pl. "adventi
+ * idő 2. hete"), DE a hét közben a szezon válthat (pl. advent 4. hete
+ * karácsonyba fut át, ha dec. 25. erre a hétre esik) - ilyenkor minden
+ * előforduló szezon saját sort kap, a megjelenítés dönti el, hogyan
+ * törik tördelve (lásd het/[vasarnap]/index.astro, ahol <br>-ekkel,
+ * nem egy string-ben kerülnek egymás alá).
+ *
+ * Az ELSŐ (a vasárnapé) "{seasonText} {week}. hete" formát kap, a
+ * TOVÁBBIAK csak a saját seasonText-jüket - egy új szezonban a
+ * vasárnaphoz képesti hét-sorszám már nem feltétlenül értelmes.
  */
-export function hetiCimke(vasarnapAdat: NapAdat | undefined): string {
-  const elso = vasarnapAdat?.celebration?.[0];
-  if (!elso) return "";
-  const het = elso.week ? `${elso.week}. hete` : "hete";
-  return `${elso.seasonText} ${het}`;
+export function hetiCimkek(hetNapjai: NapAdat[]): string[] {
+  const eredmeny: string[] = [];
+  let elozoSzezon: string | null = null;
+  hetNapjai.forEach((nap, i) => {
+    const cel = nap.celebration?.[0];
+    if (!cel || cel.seasonText === elozoSzezon) return;
+    elozoSzezon = cel.seasonText;
+    if (i === 0) {
+      const het = cel.week ? `${cel.week}. hete` : "hete";
+      eredmeny.push(`${cel.seasonText} ${het}`);
+    } else {
+      eredmeny.push(cel.seasonText);
+    }
+  });
+  return eredmeny;
 }
 
 /** Az adott napokat (ISO lista) vasárnap-szombat hetekbe csoportosítja. */
