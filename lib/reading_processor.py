@@ -152,15 +152,12 @@ def createReadingIds(celebration: Dict[str, Any], day: Dict[str, Any]) -> bool:
             (day_month == 12 and day_day >= 25)):
             ferial_readings_id = f"{day_month:02d}-{day_day:02d}"
         
-        # Ha már nem ugyanaz, akkor hozzáadja
-        if ferial_readings_id and ferial_readings_id != readings_code:
-            celebration['ferialReadingsId'] = ferial_readings_id
-        
-        # Karácsony nyolcadá, vagy Szűz Mária szombatjában is van munka
-        if celebration.get('season') in ['2', '3']:
-            celebration['ferialReadingsId'] = ferial_readings_id
-        
-        if celebration_name and celebration_name.startswith("Szűz Mária szombati emléknapja"):
+        # Hozzáadja a fériai azonosítót - akkor is, ha megegyezik a
+        # readings_code-dal (pl. karácsony utáni köznapokon a szent saját
+        # olvasmánya ÉS a köznapi olvasmány is ugyanazt a dátum-alapú
+        # kódot kapja, mert nincs külön "saját" szövege - ilyenkor a
+        # parts/parts2 ugyanarra a tartalomra mutat, ez nem hiba).
+        if ferial_readings_id:
             celebration['ferialReadingsId'] = ferial_readings_id
     
     # 6. Végső értékek beállítása
