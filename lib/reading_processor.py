@@ -144,12 +144,15 @@ def createReadingIds(celebration: Dict[str, Any], day: Dict[str, Any]) -> bool:
         else:
             ferial_readings_id = ""
         
-        # Karácsony után/előtt speciális kezelés
+        # Karácsony után/előtt, és az ádventi "Ó-antifónák" idején (dec.
+        # 17-24.) speciális kezelés: ezeken a napokon a readings/szentek.json
+        # dátum-kulcsú (pl. "12-21"), nem hét-alapú ("ADV041Hetfo")
+        # olvasmányokat tartalmaz.
         day_month = int(day['DateMonth'])
         day_day = int(day['DateDay'])
-        
+
         if ((day_month == 1 and day_day <= 12) or
-            (day_month == 12 and day_day >= 25)):
+            (day_month == 12 and day_day >= 17)):
             ferial_readings_id = f"{day_month:02d}-{day_day:02d}"
         
         # Hozzáadja a fériai azonosítót - akkor is, ha megegyezik a
@@ -446,7 +449,10 @@ def addreadingstolevel10(
     if not isinstance(ferial_data, dict):
         # Többféle köznapok között keresünk
         for item in ferial_data:
-            if re.search("^Karácsonyi idő - január", item.get('name', '')):
+            if re.search(
+                r"^(Karácsonyi idő - január|Adventi köznapok - december)",
+                item.get('name', '')
+            ):
                 ferial_readings = item
                 break
         
