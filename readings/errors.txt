@@ -1,67 +1,19 @@
-2026-12-04 22:55:01.160712 -- 2025-01-05: Ez az olvasmánykód (False) hiányzik a kulcsok között. Ünnep: 'Karácsony Utáni 2. Vasárnap'
-2026-12-04 22:55:01.161200 -- 2025-01-07: Köznapi olvasmányoknak is kéne lenniük, de nem találjuk az azonosítójukat.
-2026-12-04 22:55:01.161432 -- 2025-01-08: Ez az olvasmánykód (01-08) hiányzik a kulcsok között. Ünnep: 'karácsonyi idő 2. hét, szerda'
-2026-12-04 22:55:01.161676 -- 2025-01-09: Ez az olvasmánykód (01-09) hiányzik a kulcsok között. Ünnep: 'karácsonyi idő 2. hét, csütörtök'
-2026-12-04 22:55:01.161968 -- 2025-01-10: Ez az olvasmánykód (01-10) hiányzik a kulcsok között. Ünnep: 'karácsonyi idő 2. hét, péntek'
-2026-12-04 22:55:01.162134 -- 2025-01-11: Ez az olvasmánykód (01-11) hiányzik a kulcsok között. Ünnep: 'karácsonyi idő 2. hét, szombat'
-2026-12-04 22:55:01.169000 -- 2025-02-08: Ez az olvasmánykód (EVK046Szombat) hiányzik a kulcsok között. Ünnep: 'évközi idő 4. hét, szombat'
-2026-12-04 22:55:01.169108 -- 2025-02-08: A köznapi olvasmányok (EVK046Szombat) nem találhatók meg az adatbázisunkban.
-2026-12-04 22:55:01.169176 -- 2025-02-08: A köznapi olvasmányok (EVK046Szombat) nem találhatók meg az adatbázisunkban.
-2026-12-04 22:55:01.169234 -- 2025-02-08: Ez az olvasmánykód (EVK046Szombat) hiányzik a kulcsok között. Ünnep: 'Szűz Mária szombati emléknapja'
-2026-12-04 22:55:01.169274 -- 2025-02-08: A köznapi olvasmányok (EVK046Szombat) nem találhatók meg az adatbázisunkban.
-2026-12-04 22:55:01.194034 -- 2025-06-16: Ez az olvasmánykód (06-16) hiányzik a kulcsok között. Ünnep: 'Szent Márton püspök ereklyéinek átvitele'
-2026-12-04 22:55:01.194086 -- 2025-06-16: Kéne legyen saját olvasmánya is, de csak a közös olvasmányokat találtunk meg.
-2026-12-04 22:55:01.194138 -- 2025-06-16: Ez az olvasmánykód (06-16) hiányzik a kulcsok között. Ünnep: 'Szent Neitus vértanú'
-2026-12-04 22:55:01.194172 -- 2025-06-16: Kéne legyen saját olvasmánya is, de csak a közös olvasmányokat találtunk meg.
-2026-12-04 22:55:01.215280 -- 2025-09-22: Ez az olvasmánykód (09-22) hiányzik a kulcsok között. Ünnep: 'Szent Emmerám püspök és vértanú'
-2026-12-04 22:55:01.215566 -- 2025-09-22: Kéne legyen saját olvasmánya is, de csak a közös olvasmányokat találtunk meg.
-2026-12-04 22:55:01.219273 -- 2025-10-09: Nincs eléggé jól passzoló olvasmány. Keresett: 'Szent John Henry Newman áldozópap és egyháztanító'
-2026-12-04 22:55:01.219317 -- 2025-10-09: Kéne legyen saját olvasmánya is, de csak a közös olvasmányokat találtunk meg.
-2026-12-04 22:55:01.228989 -- 2025-11-29: Nincs eléggé jól passzoló olvasmány. Keresett: 'évközi idő 34. hét, szombat'
-2026-12-04 22:55:01.229058 -- 2025-11-29: Több köznapi olvasmányos csoport van itt, vagy csak nehéz megtalálni?
-2026-12-04 22:55:01.233323 -- 2025-12-23: A köznapi olvasmányok (ADV042Kedd) nem találhatók meg az adatbázisunkban.
-2026-12-04 22:55:01.235233 -- 2025-12-31: Több köznapi olvasmányos csoport van itt, vagy csak nehéz megtalálni?
-2026-12-04 22:55:01.319386 -- 2026-01-04: Ez az olvasmánykód (False) hiányzik a kulcsok között. Ünnep: 'Karácsony Utáni 2. Vasárnap'
-2026-12-04 22:55:01.319902 -- 2026-01-07: Köznapi olvasmányoknak is kéne lenniük, de nem találjuk az azonosítójukat.
-2026-12-04 22:55:01.320136 -- 2026-01-08: Ez az olvasmánykód (01-08) hiányzik a kulcsok között. Ünnep: 'karácsonyi idő 2. hét, csütörtök'
-2026-12-04 22:55:01.320341 -- 2026-01-09: Ez az olvasmánykód (01-09) hiányzik a kulcsok között. Ünnep: 'karácsonyi idő 2. hét, péntek'
-2026-12-04 22:55:01.320509 -- 2026-01-10: Ez az olvasmánykód (01-10) hiányzik a kulcsok között. Ünnep: 'karácsonyi idő 2. hét, szombat'
-2026-12-04 22:55:01.326204 -- 2026-02-07: Ez az olvasmánykód (EVK046Szombat) hiányzik a kulcsok között. Ünnep: 'évközi idő 4. hét, szombat'
-2026-12-04 22:55:01.326278 -- 2026-02-07: Ez az olvasmánykód (EVK046Szombat) hiányzik a kulcsok között. Ünnep: 'Szűz Mária szombati emléknapja'
-2026-12-04 22:55:01.326335 -- 2026-02-07: A köznapi olvasmányok (EVK046Szombat) nem találhatók meg az adatbázisunkban.
-2026-12-04 22:55:01.353029 -- 2026-06-08: Nincs eléggé jól passzoló olvasmány. Keresett: 'Boldog Sándor István'
-2026-12-04 22:55:01.353112 -- 2026-06-08: Kéne legyen saját olvasmánya is, de csak a közös olvasmányokat találtunk meg.
-2026-12-04 22:55:01.355219 -- 2026-06-16: Ez az olvasmánykód (06-16) hiányzik a kulcsok között. Ünnep: 'Szent Márton püspök ereklyéinek átvitele'
-2026-12-04 22:55:01.355267 -- 2026-06-16: Kéne legyen saját olvasmánya is, de csak a közös olvasmányokat találtunk meg.
-2026-12-04 22:55:01.355335 -- 2026-06-16: Ez az olvasmánykód (06-16) hiányzik a kulcsok között. Ünnep: 'Szent Neitus vértanú'
-2026-12-04 22:55:01.355381 -- 2026-06-16: Kéne legyen saját olvasmánya is, de csak a közös olvasmányokat találtunk meg.
-2026-12-04 22:55:01.379191 -- 2026-09-22: Ez az olvasmánykód (09-22) hiányzik a kulcsok között. Ünnep: 'Szent Emmerám püspök és vértanú'
-2026-12-04 22:55:01.379268 -- 2026-09-22: Kéne legyen saját olvasmánya is, de csak a közös olvasmányokat találtunk meg.
-2026-12-04 22:55:01.383910 -- 2026-10-09: Nincs eléggé jól passzoló olvasmány. Keresett: 'Szent John Henry Newman áldozópap és egyháztanító'
-2026-12-04 22:55:01.383962 -- 2026-10-09: Kéne legyen saját olvasmánya is, de csak a közös olvasmányokat találtunk meg.
-2026-12-04 22:55:01.394331 -- 2026-11-28: Nincs eléggé jól passzoló olvasmány. Keresett: 'évközi idő 34. hét, szombat'
-2026-12-04 22:55:01.394397 -- 2026-11-28: Több köznapi olvasmányos csoport van itt, vagy csak nehéz megtalálni?
-2026-12-04 22:55:01.394456 -- 2026-11-28: Több köznapi olvasmányos csoport van itt, vagy csak nehéz megtalálni?
-2026-12-04 22:55:01.399191 -- 2026-12-21: A köznapi olvasmányok (ADV041Hetfo) nem találhatók meg az adatbázisunkban.
-2026-12-04 22:55:01.399648 -- 2026-12-23: A köznapi olvasmányok (ADV043Szerda) nem találhatók meg az adatbázisunkban.
-2026-12-04 22:55:01.402184 -- 2026-12-31: Több köznapi olvasmányos csoport van itt, vagy csak nehéz megtalálni?
-2026-12-04 22:55:01.483980 -- 2027-01-03: Ez az olvasmánykód (False) hiányzik a kulcsok között. Ünnep: 'Karácsony Utáni 2. Vasárnap'
-2026-12-04 22:55:01.484836 -- 2027-01-07: Köznapi olvasmányoknak is kéne lenniük, de nem találjuk az azonosítójukat.
-2026-12-04 22:55:01.485122 -- 2027-01-08: Ez az olvasmánykód (01-08) hiányzik a kulcsok között. Ünnep: 'karácsonyi idő 2. hét, péntek'
-2026-12-04 22:55:01.485311 -- 2027-01-09: Ez az olvasmánykód (01-09) hiányzik a kulcsok között. Ünnep: 'karácsonyi idő 2. hét, szombat'
-2026-12-04 22:55:01.491772 -- 2027-02-06: A köznapi olvasmányok (EVK046Szombat) nem találhatók meg az adatbázisunkban.
-2026-12-04 22:55:01.515564 -- 2027-06-08: Nincs eléggé jól passzoló olvasmány. Keresett: 'Boldog Sándor István'
-2026-12-04 22:55:01.515622 -- 2027-06-08: Kéne legyen saját olvasmánya is, de csak a közös olvasmányokat találtunk meg.
-2026-12-04 22:55:01.517348 -- 2027-06-16: Ez az olvasmánykód (06-16) hiányzik a kulcsok között. Ünnep: 'Szent Márton püspök ereklyéinek átvitele'
-2026-12-04 22:55:01.517395 -- 2027-06-16: Kéne legyen saját olvasmánya is, de csak a közös olvasmányokat találtunk meg.
-2026-12-04 22:55:01.517451 -- 2027-06-16: Ez az olvasmánykód (06-16) hiányzik a kulcsok között. Ünnep: 'Szent Neitus vértanú'
-2026-12-04 22:55:01.517488 -- 2027-06-16: Kéne legyen saját olvasmánya is, de csak a közös olvasmányokat találtunk meg.
-2026-12-04 22:55:01.540510 -- 2027-09-22: Ez az olvasmánykód (09-22) hiányzik a kulcsok között. Ünnep: 'Szent Emmerám püspök és vértanú'
-2026-12-04 22:55:01.540563 -- 2027-09-22: Kéne legyen saját olvasmánya is, de csak a közös olvasmányokat találtunk meg.
-2026-12-04 22:55:01.545279 -- 2027-10-09: Nincs eléggé jól passzoló olvasmány. Keresett: 'Szent John Henry Newman áldozópap és egyháztanító'
-2026-12-04 22:55:01.545344 -- 2027-10-09: Kéne legyen saját olvasmánya is, de csak a közös olvasmányokat találtunk meg.
-2026-12-04 22:55:01.556636 -- 2027-11-27: Nincs eléggé jól passzoló olvasmány. Keresett: 'évközi idő 34. hét, szombat'
-2026-12-04 22:55:01.556734 -- 2027-11-27: Több köznapi olvasmányos csoport van itt, vagy csak nehéz megtalálni?
-2026-12-04 22:55:01.561139 -- 2027-12-21: A köznapi olvasmányok (ADV042Kedd) nem találhatók meg az adatbázisunkban.
-2026-12-04 22:55:01.561557 -- 2027-12-23: A köznapi olvasmányok (ADV044Csutortok) nem találhatók meg az adatbázisunkban.
-2026-12-04 22:55:01.563257 -- 2027-12-31: Több köznapi olvasmányos csoport van itt, vagy csak nehéz megtalálni?
+2026-12-05 12:34:48.344302 -- 2025-09-22: Ez az olvasmánykód (09-22) hiányzik a kulcsok között. Ünnep: 'Szent Emmerám püspök és vértanú'
+2026-12-05 12:34:48.344379 -- 2025-09-22: Kéne legyen saját olvasmánya is, de csak a közös olvasmányokat találtunk meg.
+2026-12-05 12:34:48.350968 -- 2025-10-09: Nincs eléggé jól passzoló olvasmány. Keresett: 'Szent John Henry Newman áldozópap és egyháztanító'
+2026-12-05 12:34:48.351023 -- 2025-10-09: Kéne legyen saját olvasmánya is, de csak a közös olvasmányokat találtunk meg.
+2026-12-05 12:34:48.380263 -- 2025-12-31: Több köznapi olvasmányos csoport van itt, vagy csak nehéz megtalálni?
+2026-12-05 12:34:48.571207 -- 2026-06-08: Nincs eléggé jól passzoló olvasmány. Keresett: 'Boldog Sándor István'
+2026-12-05 12:34:48.571300 -- 2026-06-08: Kéne legyen saját olvasmánya is, de csak a közös olvasmányokat találtunk meg.
+2026-12-05 12:34:48.616296 -- 2026-09-22: Ez az olvasmánykód (09-22) hiányzik a kulcsok között. Ünnep: 'Szent Emmerám püspök és vértanú'
+2026-12-05 12:34:48.616358 -- 2026-09-22: Kéne legyen saját olvasmánya is, de csak a közös olvasmányokat találtunk meg.
+2026-12-05 12:34:48.622258 -- 2026-10-09: Nincs eléggé jól passzoló olvasmány. Keresett: 'Szent John Henry Newman áldozópap és egyháztanító'
+2026-12-05 12:34:48.622311 -- 2026-10-09: Kéne legyen saját olvasmánya is, de csak a közös olvasmányokat találtunk meg.
+2026-12-05 12:34:48.651002 -- 2026-12-31: Több köznapi olvasmányos csoport van itt, vagy csak nehéz megtalálni?
+2026-12-05 12:34:48.832872 -- 2027-06-08: Nincs eléggé jól passzoló olvasmány. Keresett: 'Boldog Sándor István'
+2026-12-05 12:34:48.832953 -- 2027-06-08: Kéne legyen saját olvasmánya is, de csak a közös olvasmányokat találtunk meg.
+2026-12-05 12:34:48.878839 -- 2027-09-22: Ez az olvasmánykód (09-22) hiányzik a kulcsok között. Ünnep: 'Szent Emmerám püspök és vértanú'
+2026-12-05 12:34:48.878907 -- 2027-09-22: Kéne legyen saját olvasmánya is, de csak a közös olvasmányokat találtunk meg.
+2026-12-05 12:34:48.884441 -- 2027-10-09: Nincs eléggé jól passzoló olvasmány. Keresett: 'Szent John Henry Newman áldozópap és egyháztanító'
+2026-12-05 12:34:48.884508 -- 2027-10-09: Kéne legyen saját olvasmánya is, de csak a közös olvasmányokat találtunk meg.
+2026-12-05 12:34:48.918019 -- 2027-12-31: Több köznapi olvasmányos csoport van itt, vagy csak nehéz megtalálni?
