@@ -591,6 +591,36 @@ szerint, de a nyers XML-ek (a felhasználó szerint) még jók voltak, ezért
 cache-t a böngészős letöltés helyett. `validate_igenaptar.py` zölden fut,
 a figyelmeztetések tartalma változatlan.
 
+### Hiányzó osztott liturgikus színek (colorId 7, 8)
+
+A színtérkép csak `colorId` 1-6-ot ismerte (+ a 9-es osztott színt
+háromszor, külön-külön inline kódolva) - a 7 (lila|fekete, Halottak
+napja) és 8 (lila|fehér, Nagycsütörtök) teljesen hiányzott, ezért azokon
+a napokon sem a gömb, sem a színcsík nem kapott színt. `szinHatter()`
+egységesen CSS `background` értéket ad (sima szín vagy fele-fele
+`linear-gradient`, a felhasználó eredeti CSS-ötlete alapján), `szinSzegelyKell()`
+dönti el, kell-e szegély. Az `API.md` "Liturgikus szín" táblázata
+kiegészítve, a 6-os sor javítva (nem Halottak napja - az a 7-es).
+
+### Bűnbánati nap: emléknapon (level 9) is megmaradó jel
+
+A felhasználó megfigyelte, hogy a hivatalos direktórium az adventi
+"kiemelt" péntekeken (pl. "adventi idő 3. hét, péntek" december 17-24.
+között, amikor a nap `level` 9-re emelkedik) is megtartja a bűnbánati
+keresztet. A `dayOfPenance()` korábbi `level < 10` határa ezt tévesen
+nullázta (level 9 = emléknap is feloldott a bűnbánat alól, holott csak
+főünnep/ünnep, level 1-8, oldhat fel) - javítva `level < 9`-re, a
+docstringben és egy inline kommentben is megindokolva. Ellenőrizve:
+2026-12-18 és 2027-12-17 mostantól helyesen `dayOfPenance: 1`.
+
+### API.md kiegészítve a `dayOfPenance`/`proPopulo` részletes magyarázatával
+
+Mindkét mezőről eddig csak egy rövid inline komment volt - most egy
+önálló "Bűnbánati nap és pro populo nap" szakasz írja le a pontos
+szabályokat (szintenkénti jelentés, a kivétel-lista, a level-alapú
+felmentés, a parancsolt ünnepek listája), a forrás-hivatkozásokkal
+együtt, hogy ne csak a kódban (és ebben a tervben) éljen.
+
 ## Teendők a felhasználónál
 
 - A 6. fázis minden lépése után **lokálisan kell futtatni a `generate.py`-t**, és

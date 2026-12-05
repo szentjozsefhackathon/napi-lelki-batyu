@@ -99,7 +99,7 @@ Az adott nap liturgikus információi és olvasmányai:
   "comunia": null,                              // Közös részek hivatkozása (null vagy lista)
 
   "celebrationKey": 0,                          // Ha több ünnep van egy napon, a sorszáma
-  "dayOfPenance": 0,                            // Bűnbánati nap szintje (0=nem, 1=péntek, 2=nagyböjti, 3=nagypéntek/hamvazószerda)
+  "dayOfPenance": 0,                            // Bűnbánati nap szintje (ld. lent)
 
   "parts": [...],                               // Az ünnep olvasmányai (lent)
   "parts2": [...],                              // Opcionális: alternatív olvasmányok (opcionális emléknapokon)
@@ -227,6 +227,39 @@ Az ünnephez tartozó olvasmányrészek (evangélium, szentlecke, zsoltár, stb.
 A `colorText` a `|`-vel elválasztott osztott színeknél is ugyanígy adja
 vissza mindkét felet (pl. `"lila|fekete"`) - a frontend ezeket egy
 fele-fele gradienssel jeleníti meg, nem csak az elsőt.
+
+## Bűnbánati nap (`dayOfPenance`) és "pro populo" nap (`proPopulo`)
+
+Mindkettő a **napot** jellemzi, nem az egyes ünneplést - minden
+celebration-ön ugyanazt az értéket hordozza (`dayOfPenance` a
+celebration objektumon, `proPopulo` a `date` objektumon), tehát a
+frontendnek nem ünneplésenként, hanem naponta egyszer kell megjelenítenie.
+
+| `dayOfPenance` | Jelentés |
+|----|------|
+| 0 | nem bűnbánati nap |
+| 1 | bűnbánati nap (közönséges péntek) |
+| 2 | hústilalmi nap (nagyböjti péntek) |
+| 3 | szigorú böjti nap (nagypéntek vagy hamvazószerda) |
+
+Forrás: CIC 1249-1253; a Magyar Katolikus Püspöki Kar 1966. XII. 13-i
+rendelkezése (vö. Bűnbánat és Oltáriszentség Szertartáskönyv, Budapest
+1976, 318.).
+
+A pénteki bűnbánat alól csak **főünnep** (`level` 1-4) és **ünnep**
+(`level` 5-8) old fel, valamint egy fix kivétel-lista (febr. 2., márc.
+25., máj. 1., aug. 20., szept. 8., dec. 24., dec. 31., okt. 23. -
+egyházi és világi ünnepek, amikor felmentés van a bűnbánat alól).
+**Emléknapon** (`level` 9) és **kötelező emléknapon** (`level` 10-12) a
+péntek bűnbánati jellege megmarad, még ha a nap rangja a köznapnál
+magasabb is - lásd `lib.data_transformer.dayOfPenance` docstringjét a
+pontos indoklásért.
+
+`proPopulo` igaz vasárnap és a magyarországi parancsolt ünnepeken (jan.
+1., jan. 6., aug. 15., nov. 1., dec. 25.) - ezeken a napokon a
+plébánosokra (és a jog szerint érintettekre) nézve kötelező a "pro
+populo"/"ad intentionem Ordinarii" mise bemutatása (CIC 534.). Forrás:
+`lib.data_transformer.isProPopuloDay`.
 
 ## Még hiányzó / kiszámolandó adat
 

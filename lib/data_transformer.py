@@ -91,18 +91,24 @@ def dayOfPenance(celebration: Dict[str, Any]) -> int:
     - Közönséges péntek: 1 pont
     - Nagyböjti péntek: 2 pont
     - Nagypéntek és hamvazószerda: 3 pont
-    
+
+    A pénteki bűnbánat alól csak FŐÜNNEP (level 1-4) és ÜNNEP (level 5-8)
+    old fel - emléknapon (9) és kötelező emléknapon (10-12) a hivatalos
+    direktórium szerint a péntek bűnbánati jellege megmarad, még ha a nap
+    rangja a köznapnál magasabb is (pl. az ádventi "kiemelt" péntekek
+    december 17-24. között level 9-re emelkednek, mégis bűnbánati napok).
+
     Args:
         celebration (Dict[str, Any]): Az ünnep adatai (celebration objektum),
                                      amit transformCelebration() adott vissza
-    
+
     Returns:
         int: A bűnbánati szint:
             0 = nem bűnbánati nap
             1 = közönséges péntek
             2 = nagyböjti péntek
             3 = nagypéntek vagy hamvazószerda
-    
+
     Examples:
         >>> cel = {'dateISO': '2024-03-01', 'level': '12', 'season': '5', 'readingsId': 'EVK011Hetfo'}
         >>> dayOfPenance(cel)
@@ -112,20 +118,30 @@ def dayOfPenance(celebration: Dict[str, Any]) -> int:
         3
     """
     penance_level = 0
-    
+
     # A dátum naaaagy alakítása datetime objektummá
     try:
         date_obj = datetime.strptime(celebration['dateISO'], '%Y-%m-%d')
     except (KeyError, ValueError):
         return 0
-    
+
     # 1. Péntek ellenőrzése (hétfő=0, ..., péntek=4, szombat=5, vasárnap=6)
     if date_obj.weekday() == 4:  # Péntek
         # Kivételek: nagyobb ünnepek és bizonyos naptári dátumok
         exceptions = ["02-02", "03-25", "05-01", "08-20", "09-08", "12-24", "12-31", "10-23"]
         month_day = date_obj.strftime('%m-%d')
-        
-        if month_day in exceptions or int(celebration.get('level', '13')) < 10:
+
+        # A rang (level, lásd API.md "Ünnepek rangja" táblázatát) csak
+        # FŐÜNNEPEN (1-4) és ÜNNEPEN (5-8) old fel a pénteki bűnbánat alól -
+        # tehát a határ < 9, NEM < 10. Emléknapon (9) és kötelező
+        # emléknapon (10-12) a hivatalos direktórium szerint IS megmarad a
+        # bűnbánati jel, még ha a nap rangja a köznapnál magasabb is - ezt
+        # egy konkrét, megfigyelt esetre javítottuk (adventi "kiemelt"
+        # péntekek, pl. "adventi idő 3. hét, péntek" december 17-24.
+        # között level 9-re emelkednek az ádventi utolsó hét miatt, mégis
+        # bűnbánati péntekek maradnak - korábban a < 10 határ ezeket
+        # tévesen nullázta).
+        if month_day in exceptions or int(celebration.get('level', '13')) < 9:
             # Ezek a napok nem bűnbánati péntek
             penance_level = 0
         else:
