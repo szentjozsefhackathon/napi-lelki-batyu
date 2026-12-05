@@ -1,0 +1,129 @@
+/**
+ * parts.ts - a `parts`/`parts2` olvasásának közös szabálya (lásd a terv
+ * 3. fázisát és a "parts olvasásának szabálya" dobozt).
+ *
+ * A lista SORRENDJE TARTALMI: az azonos short_title-ű, egymás utáni elemek
+ * sorozatot alkotnak (pl. a húsvéti vigília hét olvasmánya, mindegyik a
+ * saját zsoltárával) - nem alternatívák. Alternatívát az jelöl, hogy egy
+ * elem maga is TÖMB; a benne lévő tételek `cause` mezője mondja meg a
+ * különbséget ("rövidebb forma", "A évben"), vagy ha nincs `cause`, szabadon
+ * választható (ez a mai, javítandó állapota a több hívek könyörgésének is,
+ * lásd a terv "Ismert korlát" szakaszát).
+ *
+ * Ismeretlen mezőt SOHA nem dobunk el (a `PartAdat` típus `[key: string]:
+ * unknown`-t enged) - a jövőbeli `comunia` címke emiatt nem fog renderelő-
+ * átírást igényelni.
+ */
+import type { Part, PartAdat } from "../data/tipusok";
+
+export function alternativa(p: Part): p is PartAdat[] {
+  return Array.isArray(p);
+}
+
+/** Egy part "vezető" változata - alternatíva esetén az első elem. */
+export function vezetoValtozat(p: Part): PartAdat {
+  return alternativa(p) ? p[0] : p;
+}
+
+export function partCime(p: Part): string | null {
+  return vezetoValtozat(p)?.short_title ?? null;
+}
+
+/** Az alternatíva egy változatának magyarázata ("rövidebb forma", stb.),
+ *  vagy null, ha szabadon választható. */
+export function valtozatOka(valtozat: PartAdat): string | null {
+  return valtozat.cause ?? null;
+}
+
+/** A Mise nézeten megjelenő tételek short_title-jei, a könyvbeli sorrendben. */
+export const MISE_TETELEK = [
+  "kezdőének",
+  "könyörgés",
+  "felajánló könyörgés",
+  "prefáció",
+  "áldozási ének",
+  "áldozás utáni könyörgés",
+] as const;
+
+/** Az Olvasmányok nézeten megjelenő tételek short_title-jei. */
+export const OLVASMANYOK_TETELEK = [
+  "olvasmány",
+  "zsoltár",
+  "szentlecke",
+  "evangélium előtti vers",
+  "alleluja",
+  "szekvencia",
+  "passió",
+  "evangélium",
+] as const;
+
+export const HIVEK_KONYORGESE_CIM = "egyetemes könyörgések";
+
+function szures(parts: Part[] | undefined, cimek: readonly string[]): Part[] {
+  return (parts ?? []).filter((p) => {
+    const cim = partCime(p);
+    return cim !== null && cimek.includes(cim);
+  });
+}
+
+/** A Mise nézethez tartozó részek, eredeti sorrendben megtartva. */
+export function miseReszek(parts: Part[] | undefined): Part[] {
+  return szures(parts, MISE_TETELEK);
+}
+
+/** Az Olvasmányok nézethez tartozó részek, eredeti sorrendben megtartva. */
+export function olvasmanyokReszek(parts: Part[] | undefined): Part[] {
+  return szures(parts, OLVASMANYOK_TETELEK);
+}
+
+/** A hívek könyörgése tétel(ek) - lehet több is, lásd a terv javítandó
+ *  pontját (ezeknek egy beágyazott listát kellene alkotniuk). */
+export function hivekKonyorgeseReszek(parts: Part[] | undefined): Part[] {
+  return szures(parts, [HIVEK_KONYORGESE_CIM]);
+}
+
+/**
+ * Egy hívek könyörgése változat választó-címkéje: a `title`, vagy ha
+ * nincs, a `text` első néhány szava (HTML-jelölés nélkül).
+ */
+export function hivekKonyorgeseCimke(valtozat: PartAdat): string {
+  if (valtozat.title) return valtozat.title;
+  const nyersSzoveg = valtozat.text ?? valtozat.intro ?? "";
+  const tisztaSzoveg = nyersSzoveg.replace(/<[^>]*>/g, " ").trim();
+  const szavak = tisztaSzoveg.split(/\s+/).filter(Boolean).slice(0, 6);
+  if (szavak.length === 0) return "";
+  return szavak.join(" ") + (tisztaSzoveg.split(/\s+/).length > 6 ? "…" : "");
+}
+
+/**
+ * Az egyetemes könyörgés megjelenítendő mezői: a szerkezetes
+ * intro/prayers/outro élvez elsőbbséget, ha megvan (6. fázis - a
+ * generátor egyelőre nem adja át, tehát ma mindig a `text`-re esünk
+ * vissza).
+ */
+export function egyetemesKonyorgesTartalma(p: PartAdat): {
+  szerkezetes: boolean;
+  intro: string | null;
+  prayers: string[] | null;
+  outro: string | null;
+  text: string | null;
+} {
+  const szerkezetes = Boolean(p.intro || p.prayers?.length || p.outro);
+  return {
+    szerkezetes,
+    intro: p.intro ?? null,
+    prayers: p.prayers ?? null,
+    outro: p.outro ?? null,
+    text: p.text ?? null,
+  };
+}
+
+/** Az átvett (örökölt) szöveg emberi címkéje, ha van (6. fázis). */
+export function propriaCimke(p: PartAdat): string | null {
+  return p.propria ?? null;
+}
+
+/** A közös-címke, ha van (lásd "Ismert korlát: a közös választása"). */
+export function comuniaCimke(p: PartAdat): string | null {
+  return p.comunia ?? null;
+}

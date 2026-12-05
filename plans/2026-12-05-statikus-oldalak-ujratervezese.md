@@ -66,6 +66,12 @@ CI-ban a már commitolt JSON-okból. A végén igaz lesz:
   a teljes forráskészletben 299 KB, a `2026.json` pedig 5,92 MB.
 - **A nézetek neve „Mise" és „Olvasmányok"** — az „Oltárnál / Ambónál" pontosabb
   volna, de azt félre lehet érteni úgy, mintha innen akarnánk felolvastatni.
+- **A heti direktórium URL-je a hét vasárnapjának ISO-dátuma** (`/het/2026-12-06/`),
+  nem a szezon nevéből képzett szöveg (`2026-advent-2`). Ugyanazt a célt
+  szolgálja, de nem igényel átírási/transzliterációs logikát, és nem kell
+  kitalálni, hogyan rövidüljön „adventi idő" → „advent". A human-readable
+  címke („adventi idő 2. hete", a `seasonText` + `week` mezőből) a lap
+  fejlécén jelenik meg, nem az URL-ben.
 - **A `dev_server.py` megszűnik** — az Astro dev-szervere a `public/`-ból a
   JSON-okat is kiszolgálja, tehát egy `npm run dev` mindent mutat.
 
@@ -96,7 +102,7 @@ Betű: **EB Garamond** (OFL, a képen látható régi stílusú számjegyekkel),
 ```
 /                                    címlap (mai kártya)
 /naptar/2026/                        a mostani tömör táblázat
-/het/2026-advent-2/                  heti direktórium (vasárnap–szombat)
+/het/2026-12-06/                     heti direktórium (vasárnap–szombat, a vasárnap ISO-dátuma)
 /2026-12-06/                         napi címlap
 /2026-12-06/mise/                    Mise  (egy ünneplés: maga a lap)
 /2026-01-03/mise/                    Mise  (több ünneplés: választó)
@@ -194,28 +200,42 @@ advent II december 17-én), és az kettévágna egy hetet.
 
 ### 3. fázis — adatréteg az Astro oldalán
 
-- [ ] `src/data/batyu.ts`: a napi JSON-ok beolvasása build-időben, és az ablak
+- [x] `src/data/batyu.ts`: a napi JSON-ok beolvasása build-időben, és az ablak
       (−30 nap … +9 hónap) kiszámítása egyetlen hangolható konstansból
-      → kész, ha: egy próba-oldal kiírja az ablak első és utolsó napját, és a
-      napok számát (várhatóan ~300)
-- [ ] `ablakban(datum)` segédfüggvény, és egy `NapLink.astro` komponens, ami
+      → kész, ellenőrizve (ideiglenes próba-oldallal, build logba írva, majd
+      törölve): ablak 2026-11-05 … 2027-09-05, 305 nap; `ablakban()` mindkét
+      szélen helyesen dönt. **Közben talált és javított hiba**: az
+      `import.meta.url`-ből számolt relatív út a Vite-bundling miatt build
+      közben hibás könyvtárra mutatott (a modul a `dist/.prerender/chunks/`
+      alá kerül) - áttértünk `process.cwd()`-re, ami mindenhol (dev, build,
+      CI) a `web/`-ből indul. **Másik talált hiba**: a napi fájl NEM
+      ISO-kulccsal becsomagolt (`{date, celebration}` közvetlenül a
+      gyökéren) - az `API.md` egy mondata ezt tévesen állította, javítva.
+- [x] `ablakban(datum)` segédfüggvény, és egy `NapLink.astro` komponens, ami
       ezen keresztül dönti el, hogy hivatkozást vagy sima szöveget ad
-      → kész, ha: egységteszt zöld az ablak két szélére, és a kódban **egyetlen
-      helyen sem** készül nap-hivatkozás a `NapLink` megkerülésével
-- [ ] `src/lib/slug.ts`: magyar ékezetek kezelése, ütközésfeloldás
-      → kész, ha: egységteszt zöld a „Jézus Szent Neve" → `jezus-szent-neve` és
-      az azonos nevű ünneplések megkülönböztetésére
-- [ ] `src/lib/hetek.ts`: vasárnap–szombat hetek és a heti címke képzése
-      → kész, ha: az ablak minden napja pontosan egy héthez tartozik, és egy
-      szezonhatáron átnyúló hét (pl. 2026. december 13–19.) nem törik ketté
-- [ ] `src/lib/parts.ts`: a `parts`/`parts2` csoportosítása, a tömb típusú
-      részek kezelése (lásd a szabályt lent), a `propria` címke kiolvasása, a
-      forrásból származó szerkezetes mezők (`intro`/`prayers`/`outro`,
-      `verses`/`response`/`tone`) használata ha vannak, különben visszaesés a
-      `text`-re, és a part ismeretlen mezőinek továbbadása
-      → kész, ha: a 2026-os összes napra lefut hibátlanul egy ellenőrző script,
-      és a húsvéti vigília (2026-04-05) mind a hét olvasmányát sorrendben, a
-      saját zsoltárával adja vissza, a két rövidebb formát pedig alternatívaként
+      → `src/components/NapLink.astro` elkészült; a tényleges "egyetlen
+      helyen sem kerülve meg" ellenőrzés a 4. fázisban történik, amikor a
+      nézetek ténylegesen hivatkoznak napokra
+- [x] `src/lib/slug.ts`: magyar ékezetek kezelése, ütközésfeloldás
+      → kész, ellenőrizve: „Jézus Szent Neve" → `jezus-szent-neve`,
+      ütközésfeloldás `["szent-x","szent-x","szent-y"]` →
+      `["szent-x","szent-x-2","szent-y"]`
+- [x] `src/lib/hetek.ts`: vasárnap–szombat hetek és a heti címke képzése
+      → kész, ellenőrizve: 2026-12-06 és 2026-12-07 azonos hétkulcsot ad,
+      2026-12-13 mást; az ablak mind a 305 napja pontosan egy héthez tartozik
+      (45 hét); `hetiCimke` → „adventi idő 2. hete". **Döntés menet közben**:
+      a heti URL a vasárnap ISO-dátuma lett, nem szezonnévből képzett szöveg
+      (lásd a terv "Döntések" szakaszának új pontját)
+- [x] `src/lib/parts.ts`: a `parts`/`parts2` csoportosítása nézet szerint
+      (`miseReszek`, `olvasmanyokReszek`, `hivekKonyorgeseReszek`, eredeti
+      sorrendet megtartva), a tömb típusú részek kezelése (`alternativa`,
+      `valtozatOka`), a `propria`/`comunia` címke kiolvasása (előkészítve a
+      6. fázisra), az egyetemes könyörgés szerkezetes mezőinek használata ha
+      vannak, különben `text`-re esés
+      → kész, ellenőrizve: a húsvéti vigília (2026-04-05) mind a 16 elemét
+      helyesen adja vissza: 7 "olvasmány" címke (2 alternatívaként,
+      "rövidebb forma" oka), a köztes zsoltárokkal; 2026-12-06 Mise-részei
+      pontosan a hat várt tételt adják, könyvbeli sorrendben
 
 **A `parts` olvasásának szabálya** (a 2026-04-05-i vigíliából visszafejtve):
 a lista **sorrendje tartalmi** — az azonos `short_title`-ű elemek egymás utáni

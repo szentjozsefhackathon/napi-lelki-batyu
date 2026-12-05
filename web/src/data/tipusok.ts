@@ -1,0 +1,101 @@
+/**
+ * tipusok.ts - a napi_batyuk/*.json szerkezete.
+ *
+ * Csak amire ténylegesen szükségünk van kimondva, a többi mező `[key:
+ * string]: unknown`-ként marad elérhető - a terv "Döntések" szakasza és a
+ * "comunia" ismert korlát miatt fontos, hogy semmilyen mezőt ne dobjunk el
+ * útközben, mert később (pl. a comunia címke) ezekre is szükség lesz.
+ */
+
+export interface Datum {
+  ISO: string;
+  dayOfYear: string;
+  dayofWeek: string;
+  dayofWeekText: string;
+}
+
+/** Egyetlen comunia-bejegyzés (lásd a terv "Ismert korlát" szakaszát). */
+export interface ComuniaBejegyzes {
+  "#text": string;
+  "@Id": string;
+  [key: string]: unknown;
+}
+
+/**
+ * Egy olvasmányrész (short_title szerint: olvasmány, zsoltár, szentlecke,
+ * alleluja, evangélium, kezdőének, könyörgés, egyetemes könyörgések, stb.)
+ *
+ * A `parts`/`parts2` olvasásának szabálya (lásd a tervet): az azonos
+ * short_title-ű, egymás utáni elemek SOROZATOT alkotnak (pl. a húsvéti
+ * vigília hét olvasmánya). Alternatívát az jelöl, hogy egy elem maga is
+ * tömb (Part[]) - ott a `cause` mondja meg a különbséget, vagy ha nincs
+ * `cause`, szabadon választható.
+ */
+export interface PartAdat {
+  short_title?: string | null;
+  title?: string | null;
+  ref?: string | null;
+  teaser?: string | null;
+  text?: string | null;
+  ending?: string | null;
+  cause?: string | null;
+  tone?: string | null;
+  response?: string | null;
+  responseRef?: string | null;
+  verses?: string[] | null;
+  alleluiaValasz?: boolean | string | null;
+  /** Az egyetemes könyörgés szerkezetes mezői, ha a generátor átadja őket
+   *  (6. fázis - amíg nincs meg, a `text`-re esünk vissza). */
+  intro?: string | null;
+  prayers?: string[] | null;
+  outro?: string | null;
+  /** A közös megjelölése, ha majd lesz (lásd "Ismert korlát a közös
+   *  választása"); egyelőre szinte sosem jelenik meg. */
+  comunia?: string | null;
+  /** Emberi címke az átvett miseproprium forrására (6. fázis). */
+  propria?: string | null;
+  [key: string]: unknown;
+}
+
+/** Egy part lehet egyszerű tétel, vagy alternatívák listája. */
+export type Part = PartAdat | PartAdat[];
+
+export interface Celebration {
+  dateISO: string;
+  yearLetter?: string;
+  yearParity?: string;
+  week?: string;
+  dayofWeek?: number;
+  weekOfPsalter?: string;
+  season: string;
+  seasonText: string;
+  typeLocal?: string | null;
+  level: string;
+  required?: string;
+  name: string;
+  title: string;
+  celebrationType?: string;
+  readingsBreviarId?: string;
+  readingsId?: string;
+  ferialReadingsId?: string;
+  volumeOfBreviary?: string;
+  colorId?: string;
+  colorText?: string;
+  comunia?: ComuniaBejegyzes[] | null;
+  celebrationKey: number;
+  dayOfPenance?: number;
+  gloria?: string;
+  credo?: string;
+  parts: Part[];
+  parts2?: Part[];
+  parts2cause?: string | null;
+  teaser?: string | null;
+  commentary?: unknown;
+  image?: string | null;
+  [key: string]: unknown;
+}
+
+export interface NapAdat {
+  date: Datum;
+  celebration: Celebration[];
+}

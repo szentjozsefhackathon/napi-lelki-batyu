@@ -45,8 +45,9 @@ jelenti, hogy még nem generálták le.
 }
 ```
 
-Egy napi fájl (`2024-01-15.json`) ugyanezt a struktúrát adja, csak egy
-kulccsal.
+Egy napi fájl (`2024-01-15.json`) a `{ "date": {...}, "celebration": [...] }`
+objektumot adja közvetlenül, ISO-kulcs nélkül - tehát nem ugyanaz a
+becsomagolás, mint az évi/szűrt fájloké fent.
 
 ### 📅 Date Object (naptári adatok)
 

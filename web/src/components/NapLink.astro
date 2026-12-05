@@ -1,0 +1,36 @@
+---
+/**
+ * NapLink.astro - az EGYETLEN hely, ahol egy nap-hivatkozás eldől, hogy
+ * link legyen-e vagy sima szöveg (lásd a terv "A generálási ablak
+ * következményei" / "Ablakszél-szabály" szakaszát).
+ *
+ * Ablakon kívüli napra SOHA nem mutathat link - ez a komponens kényszeríti
+ * ki, nem az egyes oldalak. Minden olyan helyen, ahol egy adott naphoz
+ * (vagy egy adott naptól függő laphoz, pl. heti nézet) hivatkozunk, ezt a
+ * komponenst kell használni, és SOHA nem <a href>-et közvetlenül.
+ */
+import { ablakban } from "../data/batyu";
+
+interface Props {
+  /** A hivatkozott (vagy a hivatkozástól függő) nap ISO-dátuma. */
+  iso: string;
+  /** A cél URL, ha a nap az ablakban van. */
+  href: string;
+  class?: string;
+}
+
+const { iso, href, class: className } = Astro.props;
+const aktiv = ablakban(iso);
+---
+
+{
+  aktiv ? (
+    <a href={href} class={className}>
+      <slot />
+    </a>
+  ) : (
+    <span class={className} aria-disabled="true">
+      <slot />
+    </span>
+  )
+}
