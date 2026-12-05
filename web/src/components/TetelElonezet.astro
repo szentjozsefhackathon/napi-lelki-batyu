@@ -10,21 +10,44 @@
  * gyermekként (vagy sima phrasing contentet, de nem a kettőt vegyítve) -
  * ezért az előnézeti szöveg a h3-on BELÜL van, inline span-ként, és CSS
  * teszi külön sorba (display:block), nem <p>-ként a summary-n belül.
+ *
+ * Több szabadon választható olvasmány/szentlecke/evangélium esetén (lásd
+ * Tetel.astro radiosValaszto) a rádiógombok ITT, a <summary>-ben kapnak
+ * helyet, NEM a Tetel.astro belsejében - egy becsukott <details> minden
+ * gyermeke, a <summary> kivételével, nem renderelődik, tehát egy a
+ * Tetel-be rejtett rádiógomb becsukva kattinthatatlan volna. Így a
+ * felhasználó becsukva is választhat, és csak utána nyitja ki a teljes
+ * szöveget - a Tetel.astro-nak átadott `part` ugyanazt a ref-sorrendet
+ * (és ugyanazt a radioCsoportId-t) adja, ezért a lenti Tetel saját,
+ * fejlecNelkul ágában csak a tartalom jön, a kiválasztást a közös
+ * <details> ősön :has()-sel kötő CSS intézi (lásd konyv.css).
+ *
+ * A teaser-előnézet ilyenkor is kell, VÁLTOZATONKÉNT - lásd a felhasználó
+ * visszajelzését: amelyik ref van kiválasztva, annak a teaser-e látszon.
+ * Mind a négy (max.) változat teaser-je megrendelődik egy közös
+ * `.elonezet-valtozatok` dobozba, és a CSS (ugyanaz a h3-ra épülő
+ * :has()-minta) csak a kiválasztotthoz tartozót jeleníti meg - ez is a
+ * <summary>-n belül van, tehát a rádiógombbal EGY h3-ban, nem a <details>
+ * mélyén, így a sima :has(h3) elég, nem kell a <details>-szintű verzió.
  */
 import Tetel from "./Tetel.astro";
-import { alternativa } from "../lib/parts";
+import { alternativa, radioCsoportId, radiosValasztoKell, valtozatOka } from "../lib/parts";
 import { torzsHtml } from "../lib/szoveg";
-import type { Part } from "../data/tipusok";
+import type { Part, PartAdat } from "../data/tipusok";
 
 interface Props {
   part: Part;
 }
 
 const { part } = Astro.props;
-const vezeto = alternativa(part) ? part[0] : part;
+const valtozatok: PartAdat[] = alternativa(part) ? part : [part];
+const vezeto = valtozatok[0];
 const cim = vezeto.short_title ?? "";
-const ref = alternativa(part) ? null : vezeto.ref ?? null;
-const elonezetSzoveg = cim === "zsoltár" ? vezeto.response : vezeto.teaser;
+const radiosValaszto = radiosValasztoKell(part);
+const radioCsoport = radiosValaszto ? radioCsoportId(valtozatok) : "";
+const ref = !radiosValaszto && !alternativa(part) ? vezeto.ref ?? null : null;
+const elonezetSzoveg = radiosValaszto ? null : cim === "zsoltár" ? vezeto.response : vezeto.teaser;
+const elonezetSzovegek = radiosValaszto ? valtozatok.map((v) => v.teaser ?? null) : null;
 ---
 
 <details class="kinyithato tetel-elonezet ne-torjon">
@@ -32,8 +55,35 @@ const elonezetSzoveg = cim === "zsoltár" ? vezeto.response : vezeto.teaser;
     <h3>
       <span class="tetel-cim">{cim}</span>
       {ref && <span class="tetel-hely">{ref}</span>}
+      {radiosValaszto && (
+        <span class="tetel-helyek">
+          {valtozatok.map((valtozat, i) => (
+            <>
+              {i > 0 && <span class="vagy"> vagy </span>}
+              <input
+                type="radio"
+                name={radioCsoport}
+                id={`${radioCsoport}-${i}`}
+                class="alt-radio"
+                checked={i === 0}
+              />
+              <label for={`${radioCsoport}-${i}`} class="tetel-hely-valaszto">
+                {valtozat.ref}
+                {valtozatOka(valtozat) && <small> ({valtozatOka(valtozat)})</small>}
+              </label>
+            </>
+          ))}
+        </span>
+      )}
       {elonezetSzoveg && (
         <span class="elonezet-szoveg" set:html={torzsHtml(elonezetSzoveg)} />
+      )}
+      {elonezetSzovegek && (
+        <span class="elonezet-valtozatok">
+          {elonezetSzovegek.map((teaser) => (
+            <span class="elonezet-szoveg" set:html={teaser ? torzsHtml(teaser) : ""} />
+          ))}
+        </span>
       )}
     </h3>
   </summary>

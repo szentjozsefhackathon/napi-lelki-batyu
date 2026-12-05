@@ -160,9 +160,11 @@ a {
   column-gap: var(--ter-m);
 }
 
-/* A cím balra, a hely jobbra - a .tetel-hely flexben marad jobbra
-   igazítva, mert a cím mellett "auto" margóval a sor végére tolódik. */
-.tetel-elonezet h3 .tetel-hely {
+/* A cím balra, a hely jobbra - a .tetel-hely (vagy radiós-választós
+   esetben a .tetel-helyek) flexben marad jobbra igazítva, mert a cím
+   mellett "auto" margóval a sor végére tolódik. */
+.tetel-elonezet h3 .tetel-hely,
+.tetel-elonezet h3 .tetel-helyek {
   margin-left: auto;
 }
 
@@ -182,6 +184,36 @@ a {
    visszajelzését. */
 .tetel-elonezet[open] summary .elonezet-szoveg {
   display: none;
+}
+
+/* A radiós-választós teaser (.elonezet-valtozatok, lásd lejjebb) ugyanezt
+   a szabályt a lenti h3:has()-mintájú "melyik teaser látszon" szabály
+   felülírná (az nagyobb specificitású, mert a :has() argumentuma is
+   beleszámít) - emiatt itt !important kell, különben nyitva duplán
+   jelenne meg a kiválasztott teaser (lásd a felhasználó visszajelzését:
+   "kinyitásnál... dupla teaser van"). */
+.tetel-elonezet[open] summary .elonezet-valtozatok {
+  display: none !important;
+}
+
+/* Radiós ref-választónál (lásd TetelElonezet.astro elonezetSzovegek) a
+   teaser VÁLTOZATONKÉNT más - mindegyik előre megrendelődik ebbe a közös
+   dobozba, de alapból rejtve, és csak a kiválasztott rádiógombhoz
+   tartozó jelenik meg (lásd a h3-ra épülő :has()-mintát lejjebb). */
+.elonezet-valtozatok {
+  display: block;
+  flex-basis: 100%;
+}
+
+.elonezet-valtozatok .elonezet-szoveg {
+  display: none;
+}
+
+.tetel-elonezet h3:has(.alt-radio:nth-of-type(1):checked) .elonezet-valtozatok .elonezet-szoveg:nth-of-type(1),
+.tetel-elonezet h3:has(.alt-radio:nth-of-type(2):checked) .elonezet-valtozatok .elonezet-szoveg:nth-of-type(2),
+.tetel-elonezet h3:has(.alt-radio:nth-of-type(3):checked) .elonezet-valtozatok .elonezet-szoveg:nth-of-type(3),
+.tetel-elonezet h3:has(.alt-radio:nth-of-type(4):checked) .elonezet-valtozatok .elonezet-szoveg:nth-of-type(4) {
+  display: block;
 }
 
 .tetel-elonezet + .tetel-elonezet {
@@ -358,6 +390,74 @@ a {
 .vagy {
   color: var(--rubrika);
   font-style: italic;
+}
+
+/* --- Radiós ref-választó (olvasmány/szentlecke/evangélium, ha több
+   szabadon választható van, pl. 2026-12-21 Kaníziusz Szent Péter) - lásd
+   Tetel.astro radiosValaszto ÉS TetelElonezet.astro (napi lap előnézete).
+   Tiszta CSS: rejtett rádiógombok + rájuk mutató <label>-ek, JS nélkül.
+   Nyomtatáskor is csak a kiválasztott (checked) változat kerül papírra -
+   ugyanaz az elv, mint a <details>-nél ("nyomtatás azt viszi papírra,
+   ami a képernyőn nyitva van").
+
+   KÉT HELYEN fordulhat elő: a teljes (Mise/Olvasmányok) lapon a
+   rádiógomb + a megjelenítendő tartalom közös szülő (.tetel-radiosvalaszto)
+   testvére; a napi lap előnézetében (TetelElonezet.astro) viszont a
+   rádiógomb a <summary>-ben van (hogy becsukva is kattintható legyen),
+   a tartalom pedig a <details> egy MÁSIK, mélyebb ágában - testvér nem,
+   csak közös ŐS. Ezért a láthatóságot :has()-sel, a közös ősön (vagy
+   .tetel-radiosvalaszto, vagy a <details>) döntjük el, nem testvér-
+   szelektorral. A label-stílus ellenben mindig sima testvér (input majd
+   label egymás után), ott elég a "+". */
+
+.alt-radio {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.tetel-helyek {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.3em;
+  text-align: right;
+}
+
+.tetel-hely-valaszto {
+  cursor: pointer;
+  text-decoration: line-through;
+  opacity: 0.7;
+  white-space: nowrap;
+}
+
+.tetel-hely-valaszto small {
+  font-style: italic;
+}
+
+.alt-radio:checked + .tetel-hely-valaszto {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  opacity: 1;
+}
+
+.tetel-valtozat-tartalom {
+  display: none;
+}
+
+/* Négy változatig - ennél több egyelőre nem fordul elő az adatban. */
+.tetel-radiosvalaszto:has(.alt-radio:nth-of-type(1):checked) .tetel-valtozat-tartalom:nth-child(1),
+.tetel-elonezet:has(.alt-radio:nth-of-type(1):checked) .tetel-valtozat-tartalom:nth-child(1),
+.tetel-radiosvalaszto:has(.alt-radio:nth-of-type(2):checked) .tetel-valtozat-tartalom:nth-child(2),
+.tetel-elonezet:has(.alt-radio:nth-of-type(2):checked) .tetel-valtozat-tartalom:nth-child(2),
+.tetel-radiosvalaszto:has(.alt-radio:nth-of-type(3):checked) .tetel-valtozat-tartalom:nth-child(3),
+.tetel-elonezet:has(.alt-radio:nth-of-type(3):checked) .tetel-valtozat-tartalom:nth-child(3),
+.tetel-radiosvalaszto:has(.alt-radio:nth-of-type(4):checked) .tetel-valtozat-tartalom:nth-child(4),
+.tetel-elonezet:has(.alt-radio:nth-of-type(4):checked) .tetel-valtozat-tartalom:nth-child(4) {
+  display: block;
 }
 
 /* --- Navigáció --- */

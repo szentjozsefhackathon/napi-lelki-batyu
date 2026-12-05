@@ -14,10 +14,34 @@
  * unknown`-t enged) - a jövőbeli `comunia` címke emiatt nem fog renderelő-
  * átírást igényelni.
  */
+import { slugify } from "./slug";
 import type { Part, PartAdat } from "../data/tipusok";
 
 export function alternativa(p: Part): p is PartAdat[] {
   return Array.isArray(p);
+}
+
+/** Olvasmány/szentlecke/evangélium jellegű tételek - lásd Tetel.astro
+ *  radiosValaszto: ezeknél a szabadon választható alternatívák nem egymás
+ *  alá rendezett teljes szöveggel, hanem kattintható ref-választóval
+ *  jelennek meg (lásd radiosValasztoKell/radioCsoportId lent). Közös
+ *  helyen van, mert a napi lap előnézete (TetelElonezet.astro) is
+ *  ugyanezt a döntést és ugyanazt a csoport-id-t kell hogy használja,
+ *  amit a Tetel.astro belsejében lévő rádiógombok. */
+export const OLVASMANY_JELLEGU = new Set(["olvasmány", "szentlecke", "evangélium"]);
+
+/** Igaz, ha ennek a tételnek a kattintható ref-választót kell adni
+ *  (lásd OLVASMANY_JELLEGU fent). */
+export function radiosValasztoKell(p: Part): boolean {
+  return alternativa(p) && OLVASMANY_JELLEGU.has(partCime(p) ?? "");
+}
+
+/** A rádiógombok közös `name`/id-előtagja - a változatok ref-jéből
+ *  képzett, stabil azonosító, hogy a napi lap előnézete (ami a fejlécet
+ *  a Tetel.astro-tól függetlenül, a <summary>-ben rajzolja ki) pontosan
+ *  ugyanazt az id-t tudja használni a <label for>-ban. */
+export function radioCsoportId(valtozatok: PartAdat[]): string {
+  return `alt-${slugify(valtozatok.map((v) => v.ref ?? "").join("-"))}`;
 }
 
 /** Egy part "vezető" változata - alternatíva esetén az első elem. */

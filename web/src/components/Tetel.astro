@@ -27,7 +27,14 @@
  * korlát: a közös választása" szakaszát a `comunia` címkéről, ami majd
  * pontosabb okot ad a "szabadon választható" helyett.
  */
-import { alternativa, egyetemesKonyorgesTartalma, valtozatOka } from "../lib/parts";
+import {
+  alternativa,
+  egyetemesKonyorgesTartalma,
+  OLVASMANY_JELLEGU,
+  radioCsoportId,
+  radiosValasztoKell,
+  valtozatOka,
+} from "../lib/parts";
 import { szovegBekezdesei, torzsHtml } from "../lib/szoveg";
 import type { Part, PartAdat } from "../data/tipusok";
 
@@ -51,6 +58,26 @@ const valtozatok: PartAdat[] = alternativa(part) ? part : [part];
 const cim = valtozatok[0]?.short_title ?? "";
 const kozosRef =
   valtozatok.length === 1 ? valtozatok[0].ref ?? null : null;
+
+/**
+ * Több szabadon választható olvasmány/szentlecke/evangélium (lásd a
+ * felhasználó visszajelzését, pl. 2026-12-21 Kaníziusz Szent Péter: két
+ * "olvasmány" változat) - NEM a régi, egymás alá halmozott "vagy <ok>"
+ * teljes szöveggel, hanem a fejlécbe kerülő, kattintható ref-választóval:
+ * mindegyik ref (+ cause, ha van) ott áll jobbra, piros "vagy"-gyal
+ * elválasztva, és csak a kiválasztott változat törzse látszik.
+ *
+ * Tiszta CSS-sel (rejtett rádiógombok + :checked ~ testvér-szelektor),
+ * JS nélkül - lásd a #jelmagyarazat-féle, máshol is bevált, nulla-JS
+ * megoldásokat ezen az oldalon. A hívek könyörgésére (nincs ref-je) ez a
+ * minta egyelőre NEM vonatkozik - lásd a terv "Ismert korlát" szakaszát.
+ *
+ * A döntés és a csoport-id a lib/parts.ts-ben van (radiosValasztoKell/
+ * radioCsoportId), mert a napi lap előnézete (TetelElonezet.astro) a
+ * fejlécet TŐLÜNK FÜGGETLENÜL rajzolja ki a <summary>-ben, és pontosan
+ * ugyanerre az id-re kell mutatnia. */
+const radiosValaszto = radiosValasztoKell(part);
+const radioCsoport = radiosValaszto ? radioCsoportId(valtozatok) : "";
 
 /**
  * Zsoltár - lásd a felhasználó két külön visszajelzését:
@@ -172,8 +199,9 @@ function allelujaHtml(v: PartAdat): string {
 
 /** Az olvasmány/szentlecke/evangélium jellegű, hosszabb szövegek - lásd
  *  szovegBekezdesei(): térköz helyett első sor-behúzással elkülönített
- *  bekezdések, az olvasmányos könyv tipográfiájának megfelelően. */
-const OLVASMANY_JELLEGU = new Set(["olvasmány", "szentlecke", "evangélium"]);
+ *  bekezdések, az olvasmányos könyv tipográfiájának megfelelően.
+ *  (A halmaz maga feljebb, a Props/valtozatok közelében van definiálva,
+ *  mert a radiosValaszto számítása is ezt használja.) */
 
 function olvasmanyHtml(v: PartAdat, elonezetMod: boolean): string {
   // A forrás-sor ("OLVASMÁNY Izajás próféta könyvéből") és a záróformula
@@ -215,6 +243,51 @@ function valtozatHtml(reszCim: string, v: PartAdat, elonezetMod: boolean): strin
     <summary>{valtozatok[0].title || "prefáció"}</summary>
     <div class="tetel-torzs" set:html={altalanosHtml(valtozatok[0])} />
   </details>
+) : radiosValaszto ? (
+  <div class="tetel ne-torjon tetel-radiosvalaszto">
+    {/* Ha fejlecNelkul, a napi lap előnézete (TetelElonezet.astro) már
+        kirajzolta a rádiógombokat ÉS a fejlécet a <summary>-ben - azért
+        ott és nem itt, hogy becsukott állapotban is kattinthatók
+        maradjanak (egy becsukott <details> minden MÁS gyermeke, a
+        <summary>-t kivéve, nem renderelődik, tehát egy itt lévő
+        rádiógomb becsukva kattinthatatlan lenne). Ilyenkor itt csak a
+        tartalom jön; a kiválasztást a lenti CSS a közös <details> ősön
+        :has()-sel köti össze, nem testvér-szelektorral, mert a
+        <summary>-ben lévő rádiógomb és az itteni tartalom nem testvérek. */}
+    {!fejlecNelkul && (
+      <div class="tetel-fejlec">
+        <span class="tetel-cim">{cim}</span>
+        <span class="tetel-helyek">
+          {valtozatok.map((valtozat, i) => (
+            <>
+              {i > 0 && <span class="vagy"> vagy </span>}
+              <input
+                type="radio"
+                name={radioCsoport}
+                id={`${radioCsoport}-${i}`}
+                class="alt-radio"
+                checked={i === 0}
+              />
+              <label for={`${radioCsoport}-${i}`} class="tetel-hely-valaszto">
+                {valtozat.ref}
+                {valtozatOka(valtozat) && <small> ({valtozatOka(valtozat)})</small>}
+              </label>
+            </>
+          ))}
+        </span>
+      </div>
+    )}
+    <div class="tetel-tartalmak">
+      {valtozatok.map((valtozat) => (
+        <div class="tetel-valtozat-tartalom">
+          <div class="tetel-torzs" set:html={valtozatHtml(cim, valtozat, elonezetMod)} />
+          {valtozat.propria && (
+            <p class="propria-cimke"><small>({valtozat.propria})</small></p>
+          )}
+        </div>
+      ))}
+    </div>
+  </div>
 ) : (
   <div class="tetel ne-torjon">
     {!fejlecNelkul && (
