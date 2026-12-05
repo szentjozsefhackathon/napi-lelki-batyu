@@ -140,8 +140,51 @@ def dayOfPenance(celebration: Dict[str, Any]) -> int:
     readings_id = celebration.get('readingsId', '')
     if readings_id == "NAB065Pentek" or readings_id == "NAB003Szerda":
         penance_level = 3
-    
+
     return penance_level
+
+
+# A magyarországi parancsolt ünnepek (hónap-nap, év-független) - a
+# felhasználó által megadott, pontos lista. Lásd isProPopuloDay().
+_PARANCSOLT_UNNEP_HONAP_NAP = {
+    "12-25",  # Karácsony
+    "01-01",  # Szűz Mária, Isten Anyja
+    "01-06",  # Urunk megjelenése (Vízkereszt)
+    "08-15",  # Szűz Mária mennybevétele (Nagyboldogasszony)
+    "11-01",  # Mindenszentek
+}
+
+
+def isProPopuloDay(date_iso: str, dayofweek: str) -> bool:
+    """
+    Megállapítja, hogy az adott napon érvényes-e a "pro populo" (a népért
+    bemutatandó) ill. "ad intentionem Ordinarii" mise-kötelezettség a
+    plébánosokra nézve (CIC 534.) - ez vasárnap és a magyarországi
+    parancsolt ünnepeken áll fenn.
+
+    Ez egy NAPI (nem ünneplésenkénti) tulajdonság - a date objektumba
+    kerül, nem az egyes celebration-ökbe, mert minden celebration
+    ugyanazt az értéket adná vissza, és a frontendnek sem kell emiatt
+    semmit kiszámolnia (lásd a felhasználó visszajelzését: "a frontend
+    minél kevesebbet gondolkozzon").
+
+    Args:
+        date_iso (str): A nap ISO dátuma (ÉÉÉÉ-HH-NN)
+        dayofweek (str): A hét napja zsolozsma-konvenció szerint
+            ("0" = vasárnap, ..., "6" = szombat)
+
+    Returns:
+        bool: True, ha "pro populo" nap (vasárnap vagy parancsolt ünnep)
+
+    Examples:
+        >>> isProPopuloDay('2026-01-06', '2')  # Vízkereszt, kedd
+        True
+        >>> isProPopuloDay('2026-01-12', '1')  # sima hétfő
+        False
+    """
+    if dayofweek == '0':
+        return True
+    return date_iso[5:] in _PARANCSOLT_UNNEP_HONAP_NAP
 
 
 def transformCelebration(celebration: Dict[str, Any], day: Dict[str, Any]) -> Dict[str, Any]:

@@ -13,8 +13,10 @@
  * kiszámolandó adat" szakaszát.
  */
 import NapLink from "./NapLink.astro";
+import BunbanatJel from "./BunbanatJel.astro";
+import ProPopuloJel from "./ProPopuloJel.astro";
 import { magyarDatum } from "../lib/format";
-import { bunbanatJel, szinHex } from "../lib/liturgikus";
+import { szinHex } from "../lib/liturgikus";
 import { olvasmanyHelyekTomoren, olvasmanyokReszek, vanErdemiKulonbseg } from "../lib/parts";
 import { unneplesSlugok } from "../lib/unnep";
 import type { NapAdat } from "../data/tipusok";
@@ -28,6 +30,11 @@ interface Props {
 
 const { nap, linkelveANapra = true } = Astro.props;
 const unneplesek = unneplesSlugok(nap);
+// A "pro populo" és a bűnbánati jel a NAPHOZ tartozik, nem az egyes
+// ünneplésekhez - ezért itt, egyszer olvassuk ki (minden celebrationön
+// ugyanaz az érték, mert dátum alapján számolt), NEM az unneplesek.map()
+// belsejében, hogy ne ismétlődjön ünneplésenként.
+const dayOfPenance = nap.celebration[0].dayOfPenance;
 ---
 
 <div class="direktorium-kartya">
@@ -39,6 +46,9 @@ const unneplesek = unneplesSlugok(nap);
     ) : (
       <>{magyarDatum(nap.date.ISO)}, {nap.date.dayofWeekText}</>
     )}
+    {" "}
+    <ProPopuloJel proPopulo={nap.date.proPopulo} />
+    <BunbanatJel dayOfPenance={dayOfPenance} />
   </p>
 
   {unneplesek.map(({ celebration: cel }, i) => {
@@ -50,7 +60,6 @@ const unneplesek = unneplesSlugok(nap);
     const nagyBetus = Number(cel.level) < 7;
     const dolt = cel.level === "12";
     const szin = szinHex(cel.colorId);
-    const jel = bunbanatJel(cel.dayOfPenance);
     return (
       <p class="direktorium-unnep">
         {i > 0 && <span class="vagy">vagy </span>}
@@ -66,7 +75,6 @@ const unneplesek = unneplesSlugok(nap);
         </span>
         {" "}
         <small>({cel.celebrationType ?? `rang: ${cel.level}`})</small>
-        {jel && <span class="bunbanat"> {jel}</span>}
         <br />
         {vanValasztas ? (
           <small>
@@ -116,10 +124,6 @@ const unneplesek = unneplesSlugok(nap);
     height: 0.7em;
     border-radius: 50%;
     margin-right: 0.35em;
-  }
-  .bunbanat {
-    color: var(--tinta);
-    font-weight: 700;
   }
   .direktorium-zsolozsma {
     margin: var(--ter-s) 0 0;

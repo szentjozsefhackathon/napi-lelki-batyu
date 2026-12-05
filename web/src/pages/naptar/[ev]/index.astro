@@ -4,17 +4,16 @@
  * naptar.html tartalmi megfelelője, könyv-tipográfiában). Az ablakon
  * kívüli napok sora megjelenik, de nem kattintható (ablakszél-szabály,
  * a NapLink gondoskodik róla).
- *
- * Egyszerűsítés a régi naptar.html-hez képest: a zsolozsmás kötet/hét
- * oszlopot nem vonjuk össze rowspan-nal (a szezon-oszlopot igen) - minden
- * sor önmagában teljes információt ad, csak kevesebb vizuális összevonással.
  */
 import Konyv from "../../../layouts/Konyv.astro";
 import NapLink from "../../../components/NapLink.astro";
+import BunbanatJel from "../../../components/BunbanatJel.astro";
+import ProPopuloJel from "../../../components/ProPopuloJel.astro";
+import { datumIso } from "../../../lib/datum";
 import { magyarDatumEvNelkul } from "../../../lib/format";
-import { bunbanatJel, szinHex } from "../../../lib/liturgikus";
+import { szinHex } from "../../../lib/liturgikus";
 import { olvasmanyHelyekTomoren, vanErdemiKulonbseg, olvasmanyokReszek } from "../../../lib/parts";
-import { mindenNap } from "../../../data/batyu";
+import { maBuildkor, mindenNap } from "../../../data/batyu";
 import type { NapAdat } from "../../../data/tipusok";
 
 export async function getStaticPaths() {
@@ -23,26 +22,44 @@ export async function getStaticPaths() {
 }
 
 const { ev } = Astro.params;
+const mindenEv = new Set(mindenNap().map((n) => n.date.ISO.slice(0, 4)));
 const napok = mindenNap().filter((n) => n.date.ISO.startsWith(`${ev}-`));
 
 // Season szerinti "futamok" a rowspan-hoz: csak a futam első napján
 // jelenik meg a cella, a `hossz` mezővel.
-const szezonFutamHossz: (number | null)[] = napok.map((nap, i) => {
-  const elozo = napok[i - 1];
-  if (elozo && elozo.celebration[0].season === nap.celebration[0].season) {
-    return null; // folytatás, nincs saját cellája
-  }
-  let hossz = 1;
-  while (
-    napok[i + hossz] &&
-    napok[i + hossz].celebration[0].season === nap.celebration[0].season
-  ) {
-    hossz++;
-  }
-  return hossz;
-});
+function futamHosszak(kulcs: (nap: NapAdat) => string): (number | null)[] {
+  return napok.map((nap, i) => {
+    const elozo = napok[i - 1];
+    if (elozo && kulcs(elozo) === kulcs(nap)) {
+      return null; // folytatás, nincs saját cellája
+    }
+    let hossz = 1;
+    while (napok[i + hossz] && kulcs(napok[i + hossz]) === kulcs(nap)) {
+      hossz++;
+    }
+    return hossz;
+  });
+}
+
+const szezonFutamHossz = futamHosszak((nap) => nap.celebration[0].season);
+
+// Zsolozsmás kötet és zsoltáros hét: csak akkor írjuk ki, ha változik vagy
+// ez az első nap - NEM rowspan-nal (eltérő ütemben válthatnak egymástól
+// függetlenül), hanem egyszerűen üresen hagyva a cellát, mint a régi
+// naptar.html-ben.
+const kotetValtozott: boolean[] = napok.map(
+  (nap, i) => i === 0 || napok[i - 1].celebration[0].volumeOfBreviary !== nap.celebration[0].volumeOfBreviary,
+);
+const hetValtozott: boolean[] = napok.map(
+  (nap, i) => i === 0 || napok[i - 1].celebration[0].weekOfPsalter !== nap.celebration[0].weekOfPsalter,
+);
 
 const base = import.meta.env.BASE_URL;
+const ma = maBuildkor();
+const maIso = datumIso(ma);
+const maEbbenAzEvben = ma.getFullYear() === Number(ev);
+const elozoEv = String(Number(ev) - 1);
+const kovetkezoEv = String(Number(ev) + 1);
 
 function unnepSorKent(nap: NapAdat) {
   return nap.celebration.map((cel, i) => {
@@ -59,11 +76,18 @@ function unnepSorKent(nap: NapAdat) {
 <Konyv cim={`Naptár ${ev}`} elofej={`Naptár - ${ev}`}>
   <h1 class="nap-cime">{ev}. évi naptár</h1>
 
+  <p class="navigacio">
+    {mindenEv.has(elozoEv) && <a href={`${base}naptar/${elozoEv}/`}>← {elozoEv}</a>}
+    {maEbbenAzEvben && <a href={`#nap-${maIso}`}>Ugrás a mai naphoz</a>}
+    {mindenEv.has(kovetkezoEv) && <a href={`${base}naptar/${kovetkezoEv}/`}>{kovetkezoEv} →</a>}
+  </p>
+
   <table class="naptar-tabla">
     <thead>
       <tr>
-        <th>Időszak</th>
-        <th>Zsolozsma</th>
+        <th aria-label="Liturgikus szín"></th>
+        <th class="th-keskeny" title="Időszak">Idő</th>
+        <th class="th-keskeny" title="Zsolozsma">Zsol.</th>
         <th>Dátum</th>
         <th>Ünnep</th>
       </tr>
@@ -71,17 +95,22 @@ function unnepSorKent(nap: NapAdat) {
     <tbody>
       {napok.map((nap, i) => {
         const cel0 = nap.celebration[0];
-        const jel = bunbanatJel(cel0.dayOfPenance);
-        const vasarnap = nap.date.dayofWeekText === "vasárnap";
+        const szin = szinHex(cel0.colorId);
         return (
           <tr id={`nap-${nap.date.ISO}`}>
+            <td
+              class="szin-csik"
+              style={szin ? `background:${szin};${cel0.colorId === "2" ? "border:1px solid #999;" : ""}` : ""}
+              title={cel0.colorText ?? undefined}
+            />
             {szezonFutamHossz[i] !== null && (
               <td rowspan={szezonFutamHossz[i] ?? 1} class="szezon-cella">
                 {cel0.seasonText}
               </td>
             )}
             <td class="zsolozsma-cella">
-              {cel0.volumeOfBreviary}. kötet, {cel0.weekOfPsalter}. hét
+              {kotetValtozott[i] && <>{cel0.volumeOfBreviary}. kötet<br /></>}
+              {hetValtozott[i] && <>{cel0.weekOfPsalter}. hét</>}
             </td>
             <td class="datum-cella">
               <NapLink iso={nap.date.ISO} href={`${base}${nap.date.ISO}/`}>
@@ -89,9 +118,10 @@ function unnepSorKent(nap: NapAdat) {
               </NapLink>
               <br />
               <small>
-                {vasarnap && <span class="vagy">† </span>}
+                <ProPopuloJel proPopulo={nap.date.proPopulo} />
                 {nap.date.dayofWeekText}
-                {jel && <span class="bunbanat"> {jel}</span>}
+                {" "}
+                <BunbanatJel dayOfPenance={cel0.dayOfPenance} />
               </small>
             </td>
             <td>
@@ -145,16 +175,34 @@ function unnepSorKent(nap: NapAdat) {
     padding: 0.3em 0.5em;
     vertical-align: top;
   }
+  .szin-csik {
+    width: 0.6em;
+    padding: 0 !important;
+    background: var(--papir-sotetebb);
+  }
+  .th-keskeny {
+    /* A fejléc szövege (nem a "Zsolozsma"/"Időszak" teljes szó) szabja meg
+     * az oszlop szélességét auto table-layout mellett - rövidítve és
+     * width:1%-kal jelezve, hogy ez az oszlop húzódjon össze a tartalmára,
+     * a maradék helyet az Ünnep oszlop kapja. */
+    width: 1%;
+    white-space: nowrap;
+    font-size: 0.85em;
+  }
   .szezon-cella {
     writing-mode: vertical-rl;
     text-align: center;
     text-transform: uppercase;
     color: var(--rubrika);
     font-weight: 600;
+    width: 1%;
+    white-space: nowrap;
   }
   .zsolozsma-cella {
     white-space: nowrap;
     text-align: center;
+    width: 1%;
+    font-size: 0.85em;
   }
   .datum-cella {
     white-space: nowrap;
@@ -168,9 +216,6 @@ function unnepSorKent(nap: NapAdat) {
     height: 0.7em;
     border-radius: 50%;
     margin-right: 0.3em;
-  }
-  .bunbanat {
-    font-weight: 700;
   }
   .felkover {
     font-weight: 700;

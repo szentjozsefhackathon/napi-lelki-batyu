@@ -45,6 +45,10 @@
         "dayofWeekText": {
           "type": "string",
           "description": "A hét napjának szövege magyarul"
+        },
+        "proPopulo": {
+          "type": "boolean",
+          "description": "\"pro populo\"/\"ad intentionem Ordinarii\" mise napja-e (CIC 534.) - vasárnap vagy magyarországi parancsolt ünnep"
         }
       }
     },

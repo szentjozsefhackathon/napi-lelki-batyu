@@ -12,6 +12,10 @@ export interface Datum {
   dayOfYear: string;
   dayofWeek: string;
   dayofWeekText: string;
+  /** "pro populo" kötelezettség napja (vasárnap vagy parancsolt ünnep) -
+   *  a generátor (lib.data_transformer.isProPopuloDay) számolja, a
+   *  frontend csak megjeleníti, nem dönt róla. */
+  proPopulo: boolean;
 }
 
 /** Egyetlen comunia-bejegyzés (lásd a terv "Ismert korlát" szakaszát). */

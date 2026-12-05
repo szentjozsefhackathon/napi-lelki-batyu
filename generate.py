@@ -145,7 +145,13 @@ def generateLelkiBatyuk(year: int) -> dict:
             'ISO': calendar_day['DateISO'],
             'dayOfYear': calendar_day['DayOfYear'],
             'dayofWeek': calendar_day['DayOfWeek']['@Id'],
-            'dayofWeekText': calendar_day['DayOfWeek']['#text']
+            'dayofWeekText': calendar_day['DayOfWeek']['#text'],
+            # "pro populo" kötelezettség napja (vasárnap vagy parancsolt
+            # ünnep, lásd data_transformer.isProPopuloDay) - napi, nem
+            # ünneplésenkénti tulajdonság, a frontend csak megjeleníti
+            'proPopulo': data_transformer.isProPopuloDay(
+                calendar_day['DateISO'], calendar_day['DayOfWeek']['@Id']
+            )
         }
 
         # B. Ünnepek feldolgozása

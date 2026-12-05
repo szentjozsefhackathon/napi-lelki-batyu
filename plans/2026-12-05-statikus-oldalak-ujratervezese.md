@@ -512,6 +512,85 @@ Ez a lista az `API.md`-be is bekerül, hogy ne csak a tervben éljen:
   „idén elmarad" megjegyzések, parancsolt ünnep jelzése, gyertya- és
   virágszámok (GY/V).
 
+## Finomítások a felhasználói visszajelzés alapján (a 7. fázis után)
+
+A hat nézet elkészülte után kapott, konkrét visszajelzések:
+
+- **Naptár - zsolozsma oszlop**: a kötet és a hét mostantól csak akkor
+  jelenik meg, ha változik (vagy ez az első nap) - nem rowspan-nal, hanem
+  üresen hagyva a cellát, mint a régi `naptar.html`-ben (a kettő
+  egymástól függetlenül vált).
+- **Naptár - "ugrás a mai naphoz"** és **évlapozás** (`← 2025` / `2027 →`),
+  csak akkor jelenik meg, ha a szomszédos évre tényleg van generált adat
+  (`mindenEv.has(...)` - mindkét irányban, nem csak előre).
+- **Naptár - liturgikus szín**: önálló, keskeny színcsík oszlop lett (nem
+  rowspan-nal a szezon-cellához kötve, mert a szín napi szinten is
+  változhat a szezonon belül, pl. egy fehér ünnep a zöld évközi időben).
+- **Bűnbánati/vasárnapi kereszt-jelek mindenhol**: `BunbanatJel.astro`
+  (és a vasárnap-jel inline) mostantól `title` attribútummal (desktop
+  hover) ÉS egy közös, mindig jelenlévő lábjegyzet-horgonnyal
+  (`#jelmagyarazat` a `Konyv.astro`-ban) - mobilon a jelre koppintva oda
+  ugrik az oldal. Ez az egyetlen hely, ahol a jelek jelentése áll, nem kell
+  duplikálni nézetenként.
+- **Papír-háttér halványítva** a fehérhez közelebb (`--papir`/
+  `--papir-sotetebb` a `konyv.css`-ben) a visszajelzés alapján.
+
+Ellenőrizve: `npm run build` (1656 oldal, hiba nélkül), `npm run check`
+(0 hiba), a linkellenőrző script újra lefuttatva (5471 nap-hivatkozás,
+egy sem mutat ablakon kívülre), és kézzel ellenőrizve a 2026-os naptár
+néhány konkrét napja (2026-01-01 első nap mindkettőt mutatja, 2026-01-02/03
+egyiket sem, 2026-01-04 csak a hetet; 2025 évnél nincs "előző év" gomb,
+2027-nél nincs "következő év" gomb).
+
+### További kör: a keresztjelek pontosítása, `proPopulo` a generátorba
+
+- **Naptár - Idő/Zsolozsma oszlop keskenyítve**: a fejléc szövege
+  ("Időszak"/"Zsolozsma") szabta meg az oszlopszélességet auto
+  table-layout mellett - rövidített fejlécre ("Idő"/"Zsol.", teljes szó
+  `title`-ben) és `width: 1%` trükkre váltva, hogy az Ünnep oszlop kapja
+  a felszabaduló helyet.
+- **A vasárnapi kereszt valójában NEM a bűnbánati jellel azonos
+  jelentésű** - a felhasználó pontosította: a † a napi mise előtt a
+  „pro populo"/„ad intentionem Ordinarii" mise-kötelezettséget jelzi a
+  plébánosokra nézve (CIC 534.), mindig **piros**. A bűnbánati szintek
+  pontos neve is javítva a felhasználó idézete szerint: † bűnbánati nap,
+  †† hústilalmi nap, ††† szigorú böjti nap (nem "nagyböjti péntek", ahogy
+  korábban írtam).
+- **A jel a NAPÉ, nem az ünneplésé** - a `DirektoriumKartya.astro`-ban
+  korábban az ünneplések listáján belül ismétlődött (egy többünneplésű
+  napon többször jelent volna meg); most a dátumsorhoz kötve, egyszer.
+- **`required` mező NEM alkalmas a "parancsolt ünnep" jelzésére** -
+  ellenőrizve: a nagy főünnepeken (Karácsony, Nagyboldogasszony,
+  Mindenszentek, Újév, Vízkereszt, Pünkösd) mindenhol `required: 0`,
+  miközben egy sima hétfői köznapon `required: 1` - tehát ellentétes
+  azzal, amit sejtettünk, valami más (zsolozsmás) jelentése van. Nem
+  használtuk fel.
+- **Parancsolt ünnepek fix listája a felhasználótól**: jan. 1., jan. 6.,
+  aug. 15., nov. 1., dec. 25. (áldozócsütörtök és Vízkereszt Magyarországon
+  NEM külön ünnep a felhasználó eredeti feltételezésével szemben - ez
+  menet közben derült ki, a végleges lista az övé).
+- **`proPopulo` áthelyezve a generátorba** (a felhasználó kérésére: "a
+  frontend minél kevesebbet gondolkozzon") - `lib.data_transformer.
+  isProPopuloDay()` számolja (vasárnap VAGY a fenti lista), a
+  `date.proPopulo` mezőbe kerül (napi, nem ünneplésenkénti tulajdonság),
+  dokumentálva az `API.md`-ben és az `igenaptar-schema.json`-ben is. A
+  frontend (`ProPopuloJel.astro`) ezentúl csak ezt a logikai értéket
+  jeleníti meg, nem számol semmit.
+- **A bűnbánati nap kivétel-listája már eddig is helyes volt** - a
+  felhasználó egy második, külön idézetet hozott (febr. 2., márc. 25.,
+  máj. 1., aug. 20., szept. 8., dec. 24., dec. 31., okt. 23. mentesség a
+  pénteki bűnbánat alól) - ellenőrizve: ez **szó szerint megegyezik** a
+  `dayOfPenance()` már meglévő `exceptions` listájával, élesben helyesen
+  működik (pl. 2026-05-01 péntek, mégis `dayOfPenance: 0`). Nem kellett
+  változtatni rajta.
+
+A generátort újra kellett futtatni a `proPopulo` mező miatt - a
+breviár-cache időközben elavulttá vált az 1 napos frissességi határ
+szerint, de a nyers XML-ek (a felhasználó szerint) még jók voltak, ezért
+`data_loader.convertBreviarXml()`-lel, hálózat nélkül frissítettük a
+cache-t a böngészős letöltés helyett. `validate_igenaptar.py` zölden fut,
+a figyelmeztetések tartalma változatlan.
+
 ## Teendők a felhasználónál
 
 - A 6. fázis minden lépése után **lokálisan kell futtatni a `generate.py`-t**, és

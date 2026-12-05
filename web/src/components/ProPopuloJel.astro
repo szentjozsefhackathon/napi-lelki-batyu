@@ -1,0 +1,31 @@
+---
+/**
+ * ProPopuloJel.astro - a vasárnapi és parancsolt ünnepi piros kereszt a
+ * "pro populo" mise-kötelezettségre (CIC 534, lásd a felhasználó
+ * idézetét) - NEM azonos a bűnbánati jellel, bár ugyanazt a † glifát
+ * használja. Kattintható hivatkozással a közös jelmagyarázatra.
+ *
+ * Nem számol semmit - a `date.proPopulo` mezőt csak megjeleníti, a
+ * tényleges eldöntés (vasárnap vagy parancsolt ünnep-e) a generátorban
+ * (lib.data_transformer.isProPopuloDay) történik, lásd a felhasználó
+ * visszajelzését: "a frontend minél kevesebbet gondolkozzon".
+ *
+ * A jel a NAPHOZ tartozik, nem az egyes ünneplésekhez - ezért csak
+ * egyszer jelenik meg egy napon, nem ünneplésenként.
+ */
+import { PRO_POPULO_CIM } from "../lib/liturgikus";
+
+interface Props {
+  proPopulo: boolean;
+}
+
+const { proPopulo } = Astro.props;
+---
+
+{
+  proPopulo && (
+    <a href="#jelmagyarazat" class="vasarnap-jel" title={PRO_POPULO_CIM}>
+      †{" "}
+    </a>
+  )
+}

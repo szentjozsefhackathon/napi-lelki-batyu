@@ -1,0 +1,24 @@
+---
+/**
+ * BunbanatJel.astro - a bűnbánati nap kereszt-jele (†/††/†††), kattintható
+ * hivatkozással a közös jelmagyarázatra (lásd Konyv.astro #jelmagyarazat) -
+ * desktopon title-lel hover, mobilon koppintásra ugrik a magyarázathoz
+ * (lásd a felhasználó visszajelzését: a hover önmagában nem elég).
+ */
+import { bunbanatCim, bunbanatJel } from "../lib/liturgikus";
+
+interface Props {
+  dayOfPenance: number | undefined;
+}
+
+const { dayOfPenance } = Astro.props;
+const jel = bunbanatJel(dayOfPenance);
+---
+
+{
+  jel && (
+    <a href="#jelmagyarazat" class="bunbanat" title={bunbanatCim(dayOfPenance)}>
+      {jel}
+    </a>
+  )
+}

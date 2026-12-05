@@ -12,9 +12,10 @@
  */
 
 :root {
-  /* Színtokenek */
-  --papir: #faf7f0;
-  --papir-sotetebb: #f1ecdf;
+  /* Színtokenek - a papír a fehérhez közelít, csak egy leheletnyi meleg
+     árnyalattal (a felhasználó visszajelzése alapján halványítva) */
+  --papir: #fdfcfa;
+  --papir-sotetebb: #f6f3ec;
   --tinta: #1c1a17;
   --tinta-halvany: #5a564e;
   --rubrika: #a3281e;
@@ -282,6 +283,32 @@ a {
   border-radius: 50%;
   margin-right: 0.4em;
   vertical-align: middle;
+}
+
+/* --- Bűnbánati/vasárnapi kereszt-jelek (lásd a #jelmagyarazat lábjegyzetet
+   a Konyv.astro-ban) - egérrel rávitelre title jelenik meg, érintőképernyőn
+   a jelre koppintva a lábjegyzethez ugrik. --- */
+
+.bunbanat {
+  font-weight: 700;
+  color: inherit;
+  text-decoration: none;
+  cursor: help;
+}
+
+/* A "pro populo" kereszt mindig piros (lásd a felhasználó visszajelzését -
+   ez nem a bűnbánati jellel azonos jelentés, lásd PRO_POPULO_CIM). */
+.vasarnap-jel {
+  font-weight: 700;
+  color: var(--rubrika);
+  text-decoration: none;
+  cursor: help;
+}
+
+.jelmagyarazat {
+  text-align: center;
+  color: var(--tinta-halvany);
+  padding: var(--ter-s) var(--ter-m) var(--ter-m);
 }
 
 /* --- Hiányjelzés (öröklés helyett, lásd a terv "Döntések" szakaszát) --- */

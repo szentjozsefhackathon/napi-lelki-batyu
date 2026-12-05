@@ -58,7 +58,11 @@ Minden naphoz tartozó, liturgiától független alapinformációk:
   "ISO": "2024-01-15",          // ISO dátum (éééé-hh-nn)
   "dayOfYear": "15",             // Az év hányadik napja (január 1 = 1)
   "dayofWeek": "1",              // A hét napja (vasárnap=0, hétfő=1, ... szombat=6)
-  "dayofWeekText": "hétfő"       // Nap neve betűvel
+  "dayofWeekText": "hétfő",      // Nap neve betűvel
+  "proPopulo": false             // "pro populo"/"ad intentionem Ordinarii" mise napja-e
+                                  // (CIC 534.) - vasárnap vagy a magyarországi parancsolt
+                                  // ünnepek egyike (jan. 1., jan. 6., aug. 15., nov. 1.,
+                                  // dec. 25.). Napi, nem ünneplésenkénti tulajdonság.
 }
 ```
 
