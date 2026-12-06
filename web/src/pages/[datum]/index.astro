@@ -168,9 +168,9 @@ const duplikaltForras: (number | null)[] = unnepAdatok.map((u, i) => {
         );
         return (
           <section class="ne-torjon" style="max-width: var(--mertek); margin: 0 auto var(--ter-l);">
-            <h2 class="nap-cime" style="margin-bottom: 0;">{cel.title}</h2>
+            <h2 class="nap-cime" style="margin-bottom: 0;">{nagyKezdobetu(cel.title)}</h2>
             <p class="navigacio" style="padding-top: var(--ter-s);">
-              <a href={miseCel}>Mise</a>
+              <a href={miseCel} class="mise-link">Mise</a>
               <a href={olvCel}>Olvasmányok</a>
             </p>
             {vanSajat ? (

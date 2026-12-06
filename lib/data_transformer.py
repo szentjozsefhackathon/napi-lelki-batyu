@@ -148,8 +148,14 @@ def dayOfPenance(celebration: Dict[str, Any]) -> int:
             # Közönséges péntek
             penance_level = 1
         
-        # 2. Nagyböjti péntek speciális kezelése (még erősebb bűnbánat)
-        if celebration.get('season') == "6":  # Nagyböjti idő
+        # 2. Nagyböjti péntek speciális kezelése (még erősebb bűnbánat) -
+        # csak akkor, ha a péntek ELSŐ KÖRBEN bűnbánati nap maradt (azaz
+        # nem oldotta fel főünnep/ünnep vagy a kivétel-lista) - különben
+        # egy nagyböjti péntekre eső főünnep (pl. Szent József, márc. 19.)
+        # a feloldás UTÁN visszakapná a nagyböjti szintet, holott nem
+        # bűnbánati nap többé. Lásd a felhasználó visszajelzését
+        # (2027-03-19 hibásan ††-t kapott).
+        if penance_level and celebration.get('season') == "6":  # Nagyböjti idő
             penance_level = 2
     
     # 3. Nagypéntek és hamvazószerda speciális esete

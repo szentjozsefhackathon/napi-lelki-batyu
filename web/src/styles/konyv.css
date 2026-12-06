@@ -549,3 +549,11 @@ a {
     --betumeret-alap: 1.125rem;
   }
 }
+
+/* A Mise nézetre mutató linkek ideiglenes elrejtése - a lap marad, él,
+   elérhető (lásd `pages/[datum]/mise/`), csak jelenleg nem linkelgetjük
+   sehonnan (lásd a felhasználó kérését). EGYETLEN sorral (ez a szabály)
+   vissza lehet hozni mindenütt: töröld, vagy írd át `display: inline`-ra. */
+.mise-link {
+  display: none;
+}

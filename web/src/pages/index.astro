@@ -13,7 +13,7 @@ import NapLink from "../components/NapLink.astro";
 import TetelElonezet from "../components/TetelElonezet.astro";
 import { addNap, datumIso } from "../lib/datum";
 import { hetKulcsa } from "../lib/hetek";
-import { magyarDatumEvNelkul } from "../lib/format";
+import { magyarDatumEvNelkul, nagyKezdobetu } from "../lib/format";
 import { olvasmanyokReszek, vanErdemiKulonbseg } from "../lib/parts";
 import { unneplesSlugok } from "../lib/unnep";
 import { maBuildkor, napAdat } from "../data/batyu";
@@ -108,7 +108,7 @@ const maDuplikaltForras: (number | null)[] = maUnneplesek.map((u, i) => {
           );
           return (
             <section class="ne-torjon" style="max-width: var(--mertek); margin: 0 auto var(--ter-l);">
-              {maUnneplesek.length > 1 && <h2 style="font-size:1.1rem;">{cel.name}</h2>}
+              {maUnneplesek.length > 1 && <h2 style="font-size:1.1rem;">{nagyKezdobetu(cel.name)}</h2>}
               {vanSajat ? (
                 <>
                   <h2 class="olvasmanyok-cimsor" id={`ma-koznapi-${i}`}>Köznapi olvasmányok</h2>
