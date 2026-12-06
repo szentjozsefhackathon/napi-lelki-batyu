@@ -22,7 +22,7 @@ import { maBuildkor } from "../data/batyu";
 /** Minden lapnak van leírása (SEO-terv 1. szakasz) - ha a hívó nem ad
  *  sajátot, ez az általános, a projektet is bemutató szöveg kerül bele. */
 const ALAP_LEIRAS =
-  "Napi Lelki Batyú - ingyenes, nyílt forráskódú katolikus igenaptár: " +
+  "Napi Lelki Batyu - ingyenes, nyílt forráskódú katolikus igenaptár: " +
   "napi evangélium, olvasmányok és szentmise-szövegek könyv-tipográfiával.";
 
 /** Az alap (lapspecifikus kép nélküli) megosztási kép - lásd a terv
@@ -77,14 +77,14 @@ const jsonLdLista = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{cim} - Napi Lelki Batyú</title>
+    <title>{cim} - Napi Lelki Batyu</title>
     <meta name="description" content={leiras} />
     <link rel="canonical" href={kanonikusUrl} />
     <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
-    <link rel="alternate" type="application/rss+xml" title="Napi Lelki Batyú - napi evangélium" href={`${base}rss.xml`} />
+    <link rel="alternate" type="application/rss+xml" title="Napi Lelki Batyu - napi evangélium" href={`${base}rss.xml`} />
 
     <meta property="og:type" content={ogTipus} />
-    <meta property="og:site_name" content="Napi Lelki Batyú" />
+    <meta property="og:site_name" content="Napi Lelki Batyu" />
     <meta property="og:locale" content="hu_HU" />
     <meta property="og:url" content={kanonikusUrl} />
     <meta property="og:title" content={cim} />

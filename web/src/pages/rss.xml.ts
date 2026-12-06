@@ -72,7 +72,7 @@ export async function GET(context: APIContext) {
   );
 
   return rss({
-    title: "Napi Lelki Batyú - napi evangélium és olvasmányok",
+    title: "Napi Lelki Batyu - napi evangélium és olvasmányok",
     description:
       "Ingyenes, nyílt forráskódú katolikus igenaptár: napi evangélium, olvasmányok és szentmise-szövegek minden napra.",
     // A csatorna <link>-je a site-ot NYERSEN, a base nélkül írná ki -

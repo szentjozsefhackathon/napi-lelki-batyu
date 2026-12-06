@@ -225,7 +225,7 @@ async function main() {
     if (!nap?.date?.ISO) continue;
 
     const { datum, cim, teaser, ref } = kartyaSzoveg(nap);
-    const png = await pngKeszitese(kartyaFa({ datum, cim, teaser, ref, labSzoveg: "Napi Lelki Batyú" }));
+    const png = await pngKeszitese(kartyaFa({ datum, cim, teaser, ref, labSzoveg: "Napi Lelki Batyu" }));
     writeFileSync(path.join(kimenetDir, `${iso}.png`), png);
     szamlalo++;
   }
@@ -238,7 +238,7 @@ async function main() {
       cim: "Napi evangélium és szentmise-olvasmányok",
       teaser: "Add nekem, Uram, a te igédet mindennapi kenyérül.",
       ref: null,
-      labSzoveg: "Napi Lelki Batyú",
+      labSzoveg: "Napi Lelki Batyu",
     }),
   );
   writeFileSync(path.join(kimenetDir, "alap.png"), alapPng);
@@ -251,7 +251,7 @@ async function main() {
       cim: "De a mai napnak is megvan a maga igéje",
       teaser: "Táplálkozz a mai nap igéjével.",
       ref: null,
-      labSzoveg: "Napi Lelki Batyú",
+      labSzoveg: "Napi Lelki Batyu",
     }),
   );
   writeFileSync(path.join(kimenetDir, "archiv.png"), archivPng);

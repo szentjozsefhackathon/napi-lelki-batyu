@@ -202,7 +202,7 @@ feltétlenül arra, ahogy mi nevezzük a dolgokat. Három csoportban:
       magyarul jól olvasható, felolvasva sem kulcsszóhalmaz.
 - [x] A teljes kulcsszókészlet szerepeljen valahol a címlapon vagy a
       „Mi ez?" lapon, természetes szövegben elosztva → kész.
-- [x] Új „Mi ez a Napi Lelki Batyú?" lap (`/mi-ez/`), ami ugyanezeket a
+- [x] Új „Mi ez a Napi Lelki Batyu?" lap (`/mi-ez/`), ami ugyanezeket a
       kifejezéseket kifejti (mi a különbség igenaptár és direktórium
       között, mit jelent a köznapi/saját olvasmány, mi a pro populo jel) →
       kész, a lap él, a címlapról és minden lap láblécéből linkelt
@@ -242,7 +242,7 @@ csússzon el, és ne állítsunk többet a kelleténél):
 - KAPP: *„A KAPP, a Magyar Katolikus Egyház hivatalos mobilalkalmazása a
   mi adatainkat használja – mi vagyunk a hivatalos adatbeszállítója."*
   A KAPP **nem** a mi projektünk, és ezt egyetlen szöveg se sugallja.
-- Szent József Hackathon: *„A Napi Lelki Batyú a Szent József Hackathon,
+- Szent József Hackathon: *„A Napi Lelki Batyu a Szent József Hackathon,
   a magyar keresztény programozói önkéntes közösség projektje."*
 
 - [x] Ez a négy érv a címlap kártyáiban jelenjen meg (lásd a következő
@@ -483,7 +483,7 @@ hanem a normál életciklus vége.
   önmagában többet hoz, mint ebben a tervben minden technikai pont
   együtt: a konkurencia egyetlen valódi előnye a domain-tekintély, azt
   pedig linkekkel lehet behozni. Ha a KAPP amúgy is a mi adatainkat
-  használja, egy „az adatok forrása: Napi Lelki Batyú" link az
+  használja, egy „az adatok forrása: Napi Lelki Batyu" link az
   alkalmazás leírásában vagy a katolikus.hu-n természetes és indokolt.
 - Google Search Console: tulajdon igazolása és a sitemap beküldése
   (enélkül a keresők lassabban találják meg a napokat).
