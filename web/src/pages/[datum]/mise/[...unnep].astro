@@ -6,9 +6,20 @@
  */
 import Konyv from "../../../layouts/Konyv.astro";
 import Tetel from "../../../components/Tetel.astro";
+import { magyarDatum, nagyKezdobetu } from "../../../lib/format";
 import { nezetUtvonalai, type NezetProps } from "../../../lib/nezetUtvonalak";
-import { miseReszek } from "../../../lib/parts";
+import { miseReszek, partCime } from "../../../lib/parts";
 import { unneplesSlugok } from "../../../lib/unnep";
+
+/** "Dicsőség van"/"Hitvallás van" -> "Dicsőség"/"Hitvallás" - lásd a
+ *  felhasználó kérését ("ha könnyű, akkor nem kell 'hitvallás van' csak
+ *  annyi hogy 'hitvallás'"). SZŰKEN, csak a pontos "... van" végű alakra
+ *  illesztve - a tagadó/feltételes alakokat (pl. "(Dicsőség nincs)",
+ *  "(Hitvallás az egyházmegyében van, azon kívül nincs)") szándékosan
+ *  érintetlenül hagyja, mert azok NEM erre a mintára végződnek. */
+function rovidJelzes(szoveg: string): string {
+  return szoveg.endsWith(" van") ? szoveg.slice(0, -4) : szoveg;
+}
 
 export async function getStaticPaths() {
   return nezetUtvonalai(miseReszek);
@@ -22,11 +33,25 @@ const olvUrl =
   mod === "valaszto"
     ? null
     : `${base}${datum}/olvasmanyok/${unnepSlug ? `${unnepSlug}/` : ""}${mod === "sajat" ? "sajat/" : ""}`;
+
+// SEO: kulcsszó-gazdag cím/leírás (lásd a SEO-terv "Döntések" szakaszát).
+const seoCim =
+  mod === "valaszto"
+    ? `${magyarDatum(nap.date.ISO)} – válasszon ünneplést – szentmise`
+    : `${magyarDatum(nap.date.ISO)} – ${nagyKezdobetu(cel!.title)} – szentmise szövegei`;
+const seoLeiras =
+  mod === "valaszto"
+    ? undefined
+    : `${nagyKezdobetu(cel!.title)} (${magyarDatum(nap.date.ISO)}) szentmise szövegei: kezdőének, könyörgés, prefáció, nyomtatható lapon.`;
 ---
 
 <Konyv
-  cim={mod === "valaszto" ? "Mise - válasszon ünneplést" : `Mise - ${cel!.title}`}
+  cim={seoCim}
   elofej={mod === "valaszto" ? nap.date.ISO : cel!.name}
+  leiras={seoLeiras}
+  ogTipus="article"
+  ogKep={`og/${datum}.png`}
+  jelmagyarazat={false}
 >
   {mod === "valaszto" ? (
     <>
@@ -39,13 +64,8 @@ const olvUrl =
     </>
   ) : (
     <>
-      <h1 class="nap-cime">{cel!.title}</h1>
+      <h1 class="nap-cime">{nagyKezdobetu(cel!.title)}</h1>
       {mod === "sajat" && <p class="alcim">saját mise</p>}
-      {(cel!.gloria || cel!.credo) && (
-        <p class="liturgikus-jelzes">
-          {[cel!.gloria, cel!.credo].filter(Boolean).join(" · ")}
-        </p>
-      )}
 
       {reszek.length === 0 ? (
         <p class="hianyjelzes" style="max-width: var(--mertek); margin: 0 auto var(--ter-l); padding: 0 var(--ter-m);">
@@ -54,7 +74,26 @@ const olvUrl =
           mise szövegei érvényesek.
         </p>
       ) : (
-        reszek.map((p) => <Tetel part={p} />)
+        reszek.map((p) => {
+          const cim = partCime(p);
+          return (
+            <>
+              <Tetel part={p} />
+              {/* A Dicsőség a kezdőének után, a könyörgés előtt; a
+                  Hitvallás a könyörgés után, a felajánló könyörgés előtt -
+                  lásd a felhasználó kérését. A .liturgikus-jelzes
+                  (konyv.css) ugyanazt a tipográfiát adja, mint a
+                  .tetel-cim, csak fekete tintával - a felhasználó a
+                  nyomtatott misekönyvben ("nagy könyv") ellenőrizte. */}
+              {cim === "kezdőének" && cel!.gloria && (
+                <p class="liturgikus-jelzes">{rovidJelzes(cel!.gloria)}</p>
+              )}
+              {cim === "könyörgés" && cel!.credo && (
+                <p class="liturgikus-jelzes">{rovidJelzes(cel!.credo)}</p>
+              )}
+            </>
+          );
+        })
       )}
 
       <p class="navigacio csak-kepernyon">

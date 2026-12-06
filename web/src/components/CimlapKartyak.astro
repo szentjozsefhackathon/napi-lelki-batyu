@@ -1,0 +1,162 @@
+---
+/**
+ * CimlapKartyak.astro - a címlap alján megjelenő, "ízelítő" méretű kártyák
+ * rácsa (lásd a SEO-terv "A címlap kártyái" szakaszát): KAPP, breviar.sk,
+ * Szent József Hackathon, fejlesztői API, kapcsolódó projektek, RSS,
+ * nyomtatás. Mindegyik pár mondat + egy "foot" rész - a címlap főszereplője
+ * a napi ige marad, ezek csak utána jönnek, és kulcsszavakat/bizalmi
+ * jelzéseket (E-E-A-T) visznek természetes szövegben.
+ *
+ * A "foot" (lásd `.kartya-foot`) minden kártyán a kártya KIJELÖLT fő
+ * linkjét adja, elválasztva a szövegtől. A Kapcsolódó-kártya TESTÉBEN lévő
+ * 3 külső link a tartalom, nem a foot: a foot ott a Hackathon saját
+ * GitHub-projektjeire mutat. A KAPP-kártya foot-ja két bolt-link egymás
+ * mellett, szándékosan ikon NÉLKÜL (lásd a felhasználó kérését) - sima
+ * szöveges linkként, mint minden más foot.
+ *
+ * A KAPP-mondat szó szerint a jóváhagyott megfogalmazás (lásd
+ * plans/2026-12-06-seo-es-megoszthatosag.md "Jóváhagyott megfogalmazások"
+ * szakaszát) - a KAPP NEM a mi projektünk, ezt a szöveg nem sugallja. A
+ * bolt-linkeket (Android/iOS) webes kereséssel azonosítottuk (a Play
+ * Store oldal címe "KAPP Alkalmazás", az App Store-é "Kapp-MKPK") - ha a
+ * felhasználó másik, hivatalosan megerősített linket ad, azt vesszük át.
+ */
+import { datumIso } from "../lib/datum";
+import { maBuildkor } from "../data/batyu";
+
+const base = import.meta.env.BASE_URL;
+const maIso = datumIso(maBuildkor());
+const githubRepo = "https://github.com/szentjozsefhackathon/napi-lelki-batyu";
+const hackathonGithub = "https://github.com/szentjozsefhackathon";
+const kappAndroid = "https://play.google.com/store/apps/details?id=hu.kapp.app";
+const kappIos = "https://apps.apple.com/us/app/kapp-mkpk/id6447632466";
+---
+
+<section class="cimlap-kartyak csak-kepernyon">
+  <article class="kartya">
+    <h2>A KAPP hivatalos adatbeszállítója</h2>
+    <p>
+      A <strong>KAPP</strong>, a Magyar Katolikus Egyház hivatalos
+      mobilalkalmazása a mi adatainkat használja - mi vagyunk a hivatalos
+      adatbeszállítója. Ingyenes, és az olvasmányok az
+      appon keresztül internet nélkül is elérhetők, hogy egyedül az Úrra
+      figyelhess.
+    </p>
+    <footer class="kartya-foot">
+      <a href={kappAndroid}>KAPP Android</a> · <a href={kappIos}>KAPP iTunes Store</a>
+    </footer>
+  </article>
+
+  <article class="kartya">
+    <h2>Megbízható forrás: breviar.sk</h2>
+    <p>
+      A naptár mögötti logikát - idén melyik ünnep melyiken kerekedik felül
+      - nem mi találjuk ki: a <strong>breviar.sk</strong>{" "}
+      évek óta megbízhatóan karbantartott digitális zsolozsma-naptárának
+      eredményeiből vesszük át.
+    </p>
+    <footer class="kartya-foot">
+      <a href="https://breviar.sk/">breviar.sk</a> ·{" "}
+      <a href={`${base}mi-ez/#forras`}>honnan jön az adat?</a>
+    </footer>
+  </article>
+
+  <article class="kartya">
+    <h2>Szent József Hackathon</h2>
+    <p>
+      A Napi Lelki Batyú a Szent József Hackathon, a magyar keresztény
+      programozói önkéntes közösség projektje. Nyílt forráskódú - nézd meg,
+      vagy csatlakozz hozzánk.
+    </p>
+    <footer class="kartya-foot"><a href={githubRepo}>GitHub-repó</a></footer>
+  </article>
+
+  <article class="kartya">
+    <h2>Fejlesztőknek: nyílt API</h2>
+    <p>
+      Minden nap liturgikus adata szabadon elérhető, egy évre előre,
+      ingyenes JSON API-n, kulcs és regisztráció nélkül - ugyanez
+      szolgálja ki a KAPP-ot is.
+    </p>
+    <footer class="kartya-foot"><a href={`${githubRepo}/blob/main/API.md`}>API dokumentáció</a></footer>
+  </article>
+
+  <article class="kartya">
+    <h2>Máshol is szolgálunk</h2>
+    <p>
+      Programozói önkéntes közösségünk sok nyílt forráskódú keresztény 
+      kezdeményezésen keresztül szolgál:
+    </p>
+    <p>
+      <a href="https://szentiras.eu/">szentiras.eu</a> - szentírási
+      keresés és fordítások ·{" "}
+      <a href="https://miserend.hu/">miserend.hu</a> - mikor és hol van
+      mise a közeledben ·{" "}
+      <a href="https://papima.hu/">papima.hu</a> - imádkozzunk papjainkért
+    </p>
+    <footer class="kartya-foot"><a href={hackathonGithub}>Projektjeink a GitHub-on</a></footer>
+  </article>
+
+  <article class="kartya">
+    <h2>Kövesd RSS-en</h2>
+    <p>
+      Minden napra az aktuális szentírási részek - add hozzá a napi
+      igét az RSS-olvasódhoz, vagy használd közvetlenül a JSON API-t. A
+      feedben a nap liturgikus színe és az első ünneplés teljes,
+      kinyitott olvasmányai megvannak, nem csak rövid idézet - a
+      további ünneplésekre talál linket.
+    </p>
+    <footer class="kartya-foot"><a href={`${base}rss.xml`}>RSS-feed</a></footer>
+  </article>
+
+  <article class="kartya">
+    <h2>Mint az olvasmányoskönyv</h2>
+    <p>
+      A Mise- és Olvasmányok-lapok nyomtatásra készültek: sallangmentesen,
+      könyv-tipográfiával, mintha az olvasmányos könyvet nyitnád ki - hogy
+      az ünnephez méltó maradjon a felolvasás akkor is, ha nem elérhető
+      a könyv.
+    </p>
+    <footer class="kartya-foot"><a href={`${base}${maIso}/olvasmanyok/`}>Mai olvasmányok nyomtatható lapja</a></footer>
+  </article>
+</section>
+
+<style>
+  .cimlap-kartyak {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: var(--ter-m);
+    max-width: 60rem;
+    margin: var(--ter-xl) auto;
+    padding: 0 var(--ter-m);
+  }
+
+  .kartya {
+    border: 1px solid var(--szegely);
+    border-radius: 2px;
+    padding: var(--ter-m);
+    background: var(--papir-sotetebb);
+  }
+
+  .kartya h2 {
+    font-size: 1rem;
+    color: var(--rubrika);
+    margin: 0 0 var(--ter-s);
+  }
+
+  .kartya p {
+    margin: 0 0 var(--ter-s);
+    font-size: 0.95rem;
+  }
+
+  .kartya > *:last-child {
+    margin-bottom: 0;
+  }
+
+  .kartya-foot {
+    margin-top: var(--ter-s);
+    padding-top: var(--ter-s);
+    border-top: 1px solid var(--szegely);
+    font-size: 0.9rem;
+  }
+</style>

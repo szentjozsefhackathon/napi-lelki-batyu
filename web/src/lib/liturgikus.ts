@@ -55,6 +55,17 @@ export function szinSzegelyKell(colorId: string | undefined): boolean {
   return osztott ? osztott.includes(EGYSZINU["2"]) : false;
 }
 
+/**
+ * Az osztott liturgikus szín ("lila|fehér") emberi, "vagy"-gyal összefűzött
+ * alakja ("lila vagy fehér") - lásd a SEO-terv RSS-Döntését: a nyers "|"-t
+ * nem akarjuk a feedbe tenni. Egyszínű `colorText`-en (nincs benne "|")
+ * nem változtat.
+ */
+export function szinSzoveg(colorText: string | undefined): string {
+  if (!colorText) return "";
+  return colorText.replace(/\|/g, " vagy ");
+}
+
 /** A bűnbánati nap jele (†, ††, vagy †††), vagy üres string. */
 export function bunbanatJel(dayOfPenance: number | undefined): string {
   if (!dayOfPenance) return "";

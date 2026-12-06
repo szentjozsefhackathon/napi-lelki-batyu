@@ -3,29 +3,96 @@
  * Napi címlap: fenn a direktórium-kártya, utána a nézet-linkek
  * ünneplésenként, majd legördülőben az olvasmányok (lásd a terv "Döntések"
  * szakaszát és a felhasználó eredeti kérését).
+ *
+ * ARCHÍV ÁG (lásd a SEO-terv "Kiöregedő URL-ek" szakaszát): a gördülő
+ * ablakból egyszer kiesett dátumokra (2026-01-01-től, visszamenőleg
+ * örökre) nem 404 jön, hanem egy egyszerű, támogató hangvételű lap - egy
+ * ma megosztott link egy év múlva is működjön. Az archív lap NEM linkel
+ * Mise/Olvasmányok lapra (azok csak az ablakra készülnek), csak a mai
+ * napra, a naptárra és a nyers JSON-ra - lásd lent a Döntést.
  */
 import Konyv from "../../layouts/Konyv.astro";
 import DirektoriumKartya from "../../components/DirektoriumKartya.astro";
 import NapLink from "../../components/NapLink.astro";
 import TetelElonezet from "../../components/TetelElonezet.astro";
-import { addNap, datumIso } from "../../lib/datum";
-import { hetKulcsa } from "../../lib/hetek";
-import { olvasmanyokReszek, vanErdemiKulonbseg } from "../../lib/parts";
+import { addNap, datumIso, parseIso } from "../../lib/datum";
+import { hetKulcsa, hetNapjai } from "../../lib/hetek";
+import { magyarDatum, nagyKezdobetu } from "../../lib/format";
+import { olvasmanyHelyekTomoren, olvasmanyokReszek, vanErdemiKulonbseg } from "../../lib/parts";
 import { unneplesSlugok } from "../../lib/unnep";
-import { ablakNapjai } from "../../data/batyu";
-import { napAdat } from "../../data/batyu";
+import { ablakban, ablakEleje, ablakNapjai, maBuildkor, mindenNap, napAdat } from "../../data/batyu";
 
 export async function getStaticPaths() {
-  return ablakNapjai().map((nap) => ({ params: { datum: nap.date.ISO } }));
+  // A legkorábbi nap, aminek archív lapot adunk - a 2026-01-01 előtti
+  // adatokkal nem foglalkozunk (lásd a SEO-terv "Döntések" szakaszát).
+  // FONTOS: ennek a getStaticPaths-on BELÜL kell lennie - Astro ezt a
+  // függvényt a modul többi részétől elszigetelve futtatja, egy külső
+  // konstansra nem látna rá.
+  const ARCHIV_KEZDETE = "2026-01-01";
+  const ablak = ablakNapjai();
+  const ablakIsok = new Set(ablak.map((n) => n.date.ISO));
+  const archivHatar = datumIso(ablakEleje());
+  const archivNapok = mindenNap().filter(
+    (n) => n.date.ISO >= ARCHIV_KEZDETE && n.date.ISO < archivHatar && !ablakIsok.has(n.date.ISO),
+  );
+  return [...ablak, ...archivNapok].map((nap) => ({ params: { datum: nap.date.ISO } }));
 }
 
 const { datum } = Astro.params;
 const nap = napAdat(datum)!;
 const base = import.meta.env.BASE_URL;
+const cel0 = nap.celebration[0];
+const archiv = !ablakban(datum);
+const maIso = datumIso(maBuildkor());
 
 const elozoNap = datumIso(addNap(new Date(nap.date.ISO), -1));
 const kovetkezoNap = datumIso(addNap(new Date(nap.date.ISO), 1));
+
+// Előző/következő vasárnap (= az előző/következő heti nézet) - lásd a
+// felhasználó kérését: a napi lapon az előző/következő nap mellett ez is
+// hasznos. Csak akkor linkelünk, ha annak a hétnek legalább egy napja az
+// ablakban van (ugyanaz a feltétel, mint a het/[vasarnap] lap saját
+// elozo/kovetkezo gombjainál) - plain <a>, nem NapLink, mert a NapLink
+// egyetlen napra, nem egy egész hétre vonatkozó ablak-ellenőrzést végez.
+const ezAHetVasarnapja = hetKulcsa(datum);
+const elozoVasarnap = datumIso(addNap(parseIso(ezAHetVasarnapja), -7));
+const kovetkezoVasarnap = datumIso(addNap(parseIso(ezAHetVasarnapja), 7));
+const vanElozoVasarnap = hetNapjai(elozoVasarnap).some((iso) => ablakban(iso));
+const vanKovetkezoVasarnap = hetNapjai(kovetkezoVasarnap).some((iso) => ablakban(iso));
+
 const unneplesek = unneplesSlugok(nap);
+
+// SEO: laponként más, kulcsszó-gazdag cím és leírás (lásd a SEO-terv
+// "Döntések" szakaszát) - a konkurencia minden lapján ugyanaz a title,
+// ez a legnagyobb egyedi hibájuk, amit itt elkerülünk.
+const napNev = cel0.week ? `${cel0.seasonText} ${cel0.week}. hete, ${nap.date.dayofWeekText}` : `${cel0.seasonText}, ${nap.date.dayofWeekText}`;
+const seoCim = `${magyarDatum(nap.date.ISO)} – ${nagyKezdobetu(cel0.title)} – napi olvasmányok és evangélium`;
+const olvHelyek = olvasmanyHelyekTomoren(cel0.parts).replace(/ v\. /g, " vagy ");
+const seoLeiras = archiv
+  ? `${nagyKezdobetu(napNev)} (${magyarDatum(nap.date.ISO)}) liturgikus olvasmányai: ${olvHelyek}. Ez a nap már elmúlt - nézd meg a mai nap igéjét is.`
+  : `${nagyKezdobetu(napNev)} (${magyarDatum(nap.date.ISO)}) szentmise-olvasmányai: ${olvHelyek}.`;
+const kanonikusAbszolut = new URL(`${base}${datum}/`, Astro.site).toString();
+const breadcrumb = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Címlap", item: new URL(base, Astro.site).toString() },
+    { "@type": "ListItem", position: 2, name: "Naptár", item: new URL(`${base}naptar/${datum.slice(0, 4)}/`, Astro.site).toString() },
+    { "@type": "ListItem", position: 3, name: magyarDatum(nap.date.ISO), item: kanonikusAbszolut },
+  ],
+};
+const jsonLd = [
+  breadcrumb,
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: cel0.title,
+    datePublished: nap.date.ISO,
+    about: cel0.name,
+    url: kanonikusAbszolut,
+    isPartOf: { "@type": "WebSite", name: "Napi Lelki Batyú", url: new URL(base, Astro.site).toString() },
+  },
+];
 
 // Előkészítés: minden ünneplés köznapi olvasmányai (ezt több ünneplés is
 // megoszthatja, lásd lent), és annak eldöntése, hogy egy korábbi
@@ -50,44 +117,75 @@ const duplikaltForras: (number | null)[] = unnepAdatok.map((u, i) => {
 });
 ---
 
-<Konyv cim={nap.celebration[0].title} elofej={`${nap.date.ISO}`}>
-  <p class="navigacio">
-    <NapLink iso={elozoNap} href={`${base}${elozoNap}/`}>← Előző nap</NapLink>
-    <a href={`${base}het/${hetKulcsa(datum)}/`}>Heti nézet</a>
-    <NapLink iso={kovetkezoNap} href={`${base}${kovetkezoNap}/`}>Következő nap →</NapLink>
-  </p>
-
-  <DirektoriumKartya nap={nap} linkelveANapra={false} />
-
-  {unnepAdatok.map(({ cel, slug, koznapiReszek, sajatReszek, vanSajat }, i) => {
-    const miseCel = slug ? `${base}${datum}/mise/${slug}/` : `${base}${datum}/mise/`;
-    const olvCel = slug ? `${base}${datum}/olvasmanyok/${slug}/` : `${base}${datum}/olvasmanyok/`;
-    const forrasIdx = duplikaltForras[i];
-    const koznapiTartalom = forrasIdx === null ? (
-      koznapiReszek.map((p) => <TetelElonezet part={p} />)
-    ) : (
-      <p class="hianyjelzes" style="text-align: center;">
-        Lásd feljebb: „<a href={`#koznapi-${forrasIdx}`}>{unnepAdatok[forrasIdx].cel.name}</a>" olvasmányainál
+<Konyv
+  cim={seoCim}
+  elofej={`${nap.date.ISO}`}
+  leiras={seoLeiras}
+  ogTipus="article"
+  ogKep={archiv ? "og/archiv.png" : `og/${datum}.png`}
+  jsonLd={jsonLd}
+>
+  {archiv ? (
+    <section style="max-width: var(--mertek); margin: var(--ter-xl) auto; padding: 0 var(--ter-m); text-align:center;">
+      <h1 class="nap-cime">{nagyKezdobetu(cel0.title)}</h1>
+      <p class="hianyjelzes">
+        {magyarDatum(nap.date.ISO)}, {nap.date.dayofWeekText} - ez a nap már elmúlt, a teljes
+        szöveges napi lapunk csak egy gördülő időablakra készül (kb. egy
+        hónap múlttal, kilenc hónap jövővel).
       </p>
-    );
-    return (
-      <section class="ne-torjon" style="max-width: var(--mertek); margin: 0 auto var(--ter-l);">
-        <h2 class="nap-cime" style="margin-bottom: 0;">{cel.title}</h2>
-        <p class="navigacio" style="padding-top: var(--ter-s);">
-          <a href={miseCel}>Mise</a>
-          <a href={olvCel}>Olvasmányok</a>
-        </p>
-        {vanSajat ? (
-          <>
-            <h2 class="olvasmanyok-cimsor" id={`koznapi-${i}`}>Köznapi olvasmányok</h2>
-            {koznapiTartalom}
-            <h2 class="olvasmanyok-cimsor">Saját olvasmányok</h2>
-            {sajatReszek!.map((p) => <TetelElonezet part={p} />)}
-          </>
+      {olvHelyek && (
+        <p class="hianyjelzes">Aznapi szentmise-olvasmányai: {olvHelyek}.</p>
+      )}
+      <p class="hianyjelzes">De a mai napnak is megvan a maga igéje - táplálkozz azzal.</p>
+      <p class="navigacio">
+        <NapLink iso={maIso} href={`${base}${maIso}/`}>Mai nap igéje</NapLink>
+        <a href={`${base}naptar/${datum.slice(0, 4)}/`}>Naptár</a>
+        <a href={`${base}${datum}.json`}>Nyers adat (JSON)</a>
+      </p>
+    </section>
+  ) : (
+    <>
+      <p class="navigacio">
+        {vanElozoVasarnap && <a href={`${base}het/${elozoVasarnap}/`}>← Előző vasárnap</a>}
+        <NapLink iso={elozoNap} href={`${base}${elozoNap}/`}>← Előző nap</NapLink>
+        <a href={`${base}het/${hetKulcsa(datum)}/`}>Heti nézet</a>
+        <NapLink iso={kovetkezoNap} href={`${base}${kovetkezoNap}/`}>Következő nap →</NapLink>
+        {vanKovetkezoVasarnap && <a href={`${base}het/${kovetkezoVasarnap}/`}>Következő vasárnap →</a>}
+      </p>
+
+      <DirektoriumKartya nap={nap} linkelveANapra={false} />
+
+      {unnepAdatok.map(({ cel, slug, koznapiReszek, sajatReszek, vanSajat }, i) => {
+        const miseCel = slug ? `${base}${datum}/mise/${slug}/` : `${base}${datum}/mise/`;
+        const olvCel = slug ? `${base}${datum}/olvasmanyok/${slug}/` : `${base}${datum}/olvasmanyok/`;
+        const forrasIdx = duplikaltForras[i];
+        const koznapiTartalom = forrasIdx === null ? (
+          koznapiReszek.map((p) => <TetelElonezet part={p} />)
         ) : (
-          <div id={`koznapi-${i}`}>{koznapiTartalom}</div>
-        )}
-      </section>
-    );
-  })}
+          <p class="hianyjelzes" style="text-align: center;">
+            Lásd feljebb: „<a href={`#koznapi-${forrasIdx}`}>{unnepAdatok[forrasIdx].cel.name}</a>" olvasmányainál
+          </p>
+        );
+        return (
+          <section class="ne-torjon" style="max-width: var(--mertek); margin: 0 auto var(--ter-l);">
+            <h2 class="nap-cime" style="margin-bottom: 0;">{cel.title}</h2>
+            <p class="navigacio" style="padding-top: var(--ter-s);">
+              <a href={miseCel}>Mise</a>
+              <a href={olvCel}>Olvasmányok</a>
+            </p>
+            {vanSajat ? (
+              <>
+                <h2 class="olvasmanyok-cimsor" id={`koznapi-${i}`}>Köznapi olvasmányok</h2>
+                {koznapiTartalom}
+                <h2 class="olvasmanyok-cimsor">Saját olvasmányok</h2>
+                {sajatReszek!.map((p) => <TetelElonezet part={p} />)}
+              </>
+            ) : (
+              <div id={`koznapi-${i}`}>{koznapiTartalom}</div>
+            )}
+          </section>
+        );
+      })}
+    </>
+  )}
 </Konyv>

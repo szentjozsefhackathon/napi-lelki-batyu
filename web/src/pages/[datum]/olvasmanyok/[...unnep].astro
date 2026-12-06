@@ -10,8 +10,9 @@
  */
 import Konyv from "../../../layouts/Konyv.astro";
 import Tetel from "../../../components/Tetel.astro";
+import { magyarDatum, nagyKezdobetu } from "../../../lib/format";
 import { nezetUtvonalai, type NezetProps } from "../../../lib/nezetUtvonalak";
-import { hivekKonyorgeseReszek, olvasmanyokReszek, vanErdemiKulonbseg } from "../../../lib/parts";
+import { hivekKonyorgeseReszek, olvasmanyHelyekTomoren, olvasmanyokReszek, vanErdemiKulonbseg } from "../../../lib/parts";
 import { unneplesSlugok } from "../../../lib/unnep";
 
 export async function getStaticPaths() {
@@ -34,11 +35,25 @@ const hivekReszek = mod !== "valaszto" ? hivekKonyorgeseReszek(aktivParts) : [];
 const koznapiUrl = `${base}${datum}/olvasmanyok/${unnepSlug ? `${unnepSlug}/` : ""}`;
 const sajatUrl = `${base}${datum}/olvasmanyok/${unnepSlug ? `${unnepSlug}/` : ""}sajat/`;
 const miseUrl = `${base}${datum}/mise/${unnepSlug ? `${unnepSlug}/` : ""}${mod === "sajat" ? "sajat/" : ""}`;
+
+// SEO: kulcsszó-gazdag cím/leírás (lásd a SEO-terv "Döntések" szakaszát).
+const seoCim =
+  mod === "valaszto"
+    ? `${magyarDatum(nap.date.ISO)} – válasszon ünneplést – olvasmányok`
+    : `${magyarDatum(nap.date.ISO)} – ${nagyKezdobetu(cel!.title)} – szentmise olvasmányai`;
+const seoLeiras =
+  mod === "valaszto"
+    ? undefined
+    : `${nagyKezdobetu(cel!.title)} (${magyarDatum(nap.date.ISO)}) szentmise-olvasmányai: ${olvasmanyHelyekTomoren(aktivParts).replace(/ v\. /g, " vagy ")}.`;
 ---
 
 <Konyv
-  cim={mod === "valaszto" ? "Olvasmányok - válasszon ünneplést" : `Olvasmányok - ${cel!.title}`}
+  cim={seoCim}
   elofej={mod === "valaszto" ? nap.date.ISO : cel!.name}
+  leiras={seoLeiras}
+  ogTipus="article"
+  ogKep={`og/${datum}.png`}
+  jelmagyarazat={false}
 >
   {mod === "valaszto" ? (
     <>
@@ -51,7 +66,7 @@ const miseUrl = `${base}${datum}/mise/${unnepSlug ? `${unnepSlug}/` : ""}${mod =
     </>
   ) : (
     <>
-      <h1 class="nap-cime">{cel!.title}</h1>
+      <h1 class="nap-cime">{nagyKezdobetu(cel!.title)}</h1>
 
       {elerhetoSajat && (
         <p class="olv-valaszto">

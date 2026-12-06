@@ -160,17 +160,19 @@ function egyetemesHtml(v: PartAdat): string {
   const cimke = v.title ? `<p class="egyetemes-cimke"><strong>${torzsHtml(v.title)}</strong></p>` : "";
   const t = egyetemesKonyorgesTartalma(v);
   if (t.szerkezetes) {
-    // "Pap:" az intro/outro elején, "Lektor: 1." a kérések elején, majd
-    // csak a sorszám ("2.", "3.", ...) - lásd a felhasználó visszajelzését
-    // (ugyanez a minta, mint a régi, lapított text-generálásnál volt).
+    // "Pap:" az intro/outro elején, "Lektor:" saját sorban, alatta
+    // beljebb húzva, sorszámozva a fohászok - lásd a felhasználó
+    // visszajelzését (design-váltás a korábbi "Lektor: 1. ..." egysoros
+    // mintához képest).
     const intro = t.intro ? `<p>Pap: ${torzsHtml(t.intro)}</p>` : "";
+    const lektor = t.prayers?.length ? `<p>Lektor:</p>` : "";
     const kerelmek = t.prayers?.length
       ? t.prayers
-          .map((p, i) => `<p class="egyetemes-kerelem">${i === 0 ? "Lektor: " : ""}${i + 1}. ${torzsHtml(p)}</p>`)
+          .map((p, i) => `<p class="egyetemes-kerelem">${i + 1}. ${torzsHtml(p)}</p>`)
           .join("")
       : "";
     const outro = t.outro ? `<p>Pap: ${torzsHtml(t.outro)}</p>` : "";
-    return cimke + intro + kerelmek + outro;
+    return cimke + intro + lektor + kerelmek + outro;
   }
   return cimke + (t.text ? `<div class="tetel-szoveg">${torzsHtml(t.text)}</div>` : "");
 }

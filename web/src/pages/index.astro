@@ -7,6 +7,7 @@
  * kártyában, a dátumtól jobbra), majd lejjebb ugyanilyen holnapi kártya.
  */
 import Konyv from "../layouts/Konyv.astro";
+import CimlapKartyak from "../components/CimlapKartyak.astro";
 import DirektoriumKartya from "../components/DirektoriumKartya.astro";
 import NapLink from "../components/NapLink.astro";
 import TetelElonezet from "../components/TetelElonezet.astro";
@@ -26,6 +27,32 @@ const hetVasarnapja = hetKulcsa(maIso);
 const ev = ma.getFullYear();
 const base = import.meta.env.BASE_URL;
 const maUnneplesekNyers = maAdat ? unneplesSlugok(maAdat) : [];
+
+// SEO: lásd a SEO-terv "Döntések" és "Tekintély-jelzések" szakaszát - a
+// leírás kimondja a Szent József Hackathon projekt mivoltát is.
+const seoCim = "Napi evangélium és szentmise-olvasmányok – katolikus igenaptár";
+const seoLeiras =
+  "Napi evangélium, szentírási olvasmányok és szentmise-szövegek minden napra - " +
+  "ingyenes, nyílt forráskódú katolikus igenaptár. A Szent József Hackathon, " +
+  "a magyar keresztény programozói önkéntes közösség projektje.";
+const cimlapUrl = new URL(base, Astro.site).toString();
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "Napi Lelki Batyú",
+    url: cimlapUrl,
+    description: seoLeiras,
+    inLanguage: "hu",
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: "Szent József Hackathon",
+    url: "https://github.com/szentjozsefhackathon",
+    sameAs: ["https://github.com/szentjozsefhackathon/napi-lelki-batyu"],
+  },
+];
 
 // Lásd [datum]/index.astro ugyanilyen megjegyzését: ha több ünneplés
 // köznapi olvasmánya ténylegesen azonos (pl. egy tetszés szerinti
@@ -48,7 +75,13 @@ const maDuplikaltForras: (number | null)[] = maUnneplesek.map((u, i) => {
 });
 ---
 
-<Konyv cim="Címlap" elofej="Napi Lelki Batyú" leiras="A mai nap liturgikus olvasmányai és miseszövegei.">
+<Konyv
+  cim={seoCim}
+  elofej="Napi Lelki Batyú"
+  leiras={seoLeiras}
+  ogKep={`og/${maIso}.png`}
+  jsonLd={jsonLd}
+>
   <section>
     <h1 class="nap-cime">Ma, {magyarDatumEvNelkul(maIso)}</h1>
 
@@ -103,7 +136,12 @@ const maDuplikaltForras: (number | null)[] = maUnneplesek.map((u, i) => {
   )}
 
   <p class="hianyjelzes" style="max-width: var(--mertek); margin: var(--ter-l) auto; text-align:center;">
-    Napi Lelki Batyú - katolikus liturgikus olvasmányok és miseszövegek,
-    könyv-tipográfiával, nyomtatható Mise- és Olvasmányok-lapokkal.
+    A Napi Lelki Batyú minden napra megadja a szentmise aznapi
+    olvasmányait és a napi evangéliumot - akár egy rövid napi idézetet
+    keresel Isten igéjéből, akár a teljes liturgikus naptárat (igenaptárt,
+    direktóriumot) nézed át. Ingyenes és nyílt forráskódú, katolikusoknak
+    és minden más keresztény testvérünknek egyaránt. <a href={`${base}mi-ez/`}>Bővebben: mi ez?</a>
   </p>
+
+  <CimlapKartyak />
 </Konyv>

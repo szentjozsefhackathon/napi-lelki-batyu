@@ -61,6 +61,19 @@ const maEbbenAzEvben = ma.getFullYear() === Number(ev);
 const elozoEv = String(Number(ev) - 1);
 const kovetkezoEv = String(Number(ev) + 1);
 
+// SEO: kulcsszó-gazdag cím/leírás (lásd a SEO-terv "Döntések" szakaszát).
+const seoCim = `${ev}. évi liturgikus naptár – katolikus igenaptár és direktórium`;
+const seoLeiras = `A(z) ${ev}. év teljes liturgikus naptára: minden nap ünnepe, liturgikus színe, zsolozsmás kötete és olvasmányhelyei egy táblázatban.`;
+const kanonikusAbszolut = new URL(`${base}naptar/${ev}/`, Astro.site).toString();
+const breadcrumb = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Címlap", item: new URL(base, Astro.site).toString() },
+    { "@type": "ListItem", position: 2, name: `${ev}. évi naptár`, item: kanonikusAbszolut },
+  ],
+};
+
 function unnepSorKent(nap: NapAdat) {
   return nap.celebration.map((cel, i) => {
     const koznapiOlv = olvasmanyHelyekTomoren(cel.parts);
@@ -73,7 +86,7 @@ function unnepSorKent(nap: NapAdat) {
 }
 ---
 
-<Konyv cim={`Naptár ${ev}`} elofej={`Naptár - ${ev}`}>
+<Konyv cim={seoCim} elofej={`Naptár - ${ev}`} leiras={seoLeiras} jsonLd={breadcrumb}>
   <h1 class="nap-cime">{ev}. évi naptár</h1>
 
   <p class="navigacio">

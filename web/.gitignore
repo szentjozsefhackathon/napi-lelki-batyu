@@ -8,6 +8,11 @@ dist/
 # forrás a gyökérben van
 public/*.json
 
+# az og-kartyak.mjs script generálja ide a megosztási (OG) képeket minden
+# dev/build előtt - determinisztikusan a committolt adatból, nem kell
+# verziózni (lásd a SEO-terv "Napi igekártya" szakaszát)
+public/og/
+
 # dependencies
 node_modules/
 

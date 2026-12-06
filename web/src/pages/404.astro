@@ -1,10 +1,14 @@
 ---
 /**
- * 404 - tipikus ok: a kért nap a generálási ablakon kívül esik (lásd a
- * terv "A generálási ablak következményei" szakaszát). Nem próbálunk
- * kliensoldali pótrenderelést - csak elmagyarázzuk a helyzetet, és
- * felkínáljuk a naptárat meg a nap nyers JSON-ját (az mindig teljes évekre
- * elérhető, az ablaktól függetlenül).
+ * 404 - mióta van archív napi lap (2026-01-01-től, lásd a SEO-terv
+ * "Kiöregedő URL-ek" szakaszát), egy dátum-URL-re adott 404 tipikus oka
+ * már NEM az ablakon kívüliség (arra archív lap felel), hanem: a dátum
+ * 2026-01-01 előtti, vagy nem is létező naptári nap (pl. elgépelés).
+ *
+ * Kliensoldali szkript ismeri fel, ha a kért útvonal dátumra hasonlít
+ * (ÉÉÉÉ-HH-NN), és ajánl egy, a mai naphoz közeli, valószínűleg létező
+ * linket - build-időben nem tudjuk, mi volt a kért URL, ezért ez csak
+ * JS-ben oldható meg (lásd nap.astro hasonló, query-param-os megoldását).
  */
 import Konyv from "../layouts/Konyv.astro";
 import { maBuildkor } from "../data/batyu";
@@ -17,14 +21,44 @@ const base = import.meta.env.BASE_URL;
   <section style="max-width: var(--mertek); margin: var(--ter-xl) auto; text-align:center;">
     <h1 class="nap-cime">Ez a lap nem (vagy még nem) létezik</h1>
     <p>
-      Ha egy napra kerestél rá: a laponkénti nézetek csak egy gördülő
-      ablakra készülnek el (nagyjából egy hónap múlttal és kilenc hónap
-      jövővel) - a többi nap nyers adata viszont mindig elérhető a
+      Ha egy napra kerestél rá: 2026-01-01-től minden napnak van lapja
+      nálunk (a régebbi napoknak is, nem csak a gördülő ablakban lévőknek) -
+      ha mégsem találod, a dátum vagy 2026-01-01 előtti, vagy elgépelve
+      szerepelt a linkben. A nyers adat egyébként mindig elérhető a
       <code>.json</code> fájlokban (lásd a projekt <code>API.md</code>-jét).
     </p>
+    <p id="datum-javaslat" class="hianyjelzes" style="display:none;"></p>
     <p class="navigacio">
       <a href={`${base}`}>Címlap</a>
       <a href={`${base}naptar/${ev}/`}>Naptár</a>
     </p>
   </section>
 </Konyv>
+
+<script>
+  // Ha a kért útvonal ÉÉÉÉ-HH-NN alakú, felajánljuk a mai napot és (ha a
+  // dátum érvényes naptári nap) ugyanazt a hónapot/napot az idei évben -
+  // ez utóbbi gyakran pont a keresett lap, ha valaki egy régi évszámú
+  // linket próbált (pl. egy korábbi évben lementett linket).
+  const base = import.meta.env.BASE_URL;
+  const match = location.pathname.match(/(\d{4})-(\d{2})-(\d{2})/);
+  if (match) {
+    const [, evStr, honapStr, napStr] = match;
+    const d = new Date(Date.UTC(Number(evStr), Number(honapStr) - 1, Number(napStr)));
+    const ervenyes =
+      d.getUTCMonth() === Number(honapStr) - 1 && d.getUTCDate() === Number(napStr);
+    const maEv = new Date().getFullYear();
+    const honapNap = `${honapStr}-${napStr}`;
+    const javaslatEl = document.getElementById("datum-javaslat");
+    if (javaslatEl) {
+      if (ervenyes) {
+        javaslatEl.innerHTML =
+          `Talán ezt keresed: <a href="${base}${maEv}-${honapNap}/">${maEv}-${honapNap}</a>` +
+          ` vagy <a href="${base}${maEv + 1}-${honapNap}/">${maEv + 1}-${honapNap}</a>.`;
+      } else {
+        javaslatEl.textContent = "A linkben szereplő dátum nem is létező naptári nap.";
+      }
+      javaslatEl.style.display = "";
+    }
+  }
+</script>

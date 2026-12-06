@@ -8,15 +8,19 @@
   "scripts": {
     "predev": "node scripts/copy-data.mjs",
     "dev": "astro dev",
-    "prebuild": "node scripts/copy-data.mjs",
+    "prebuild": "node scripts/copy-data.mjs && node scripts/og-kartyak.mjs",
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
     "astro": "astro"
   },
   "dependencies": {
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.7",
     "@fontsource/eb-garamond": "^5.3.0",
-    "astro": "^7.4.14"
+    "@resvg/resvg-js": "^2.6.2",
+    "astro": "^7.4.14",
+    "satori": "^0.64.3"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",

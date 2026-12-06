@@ -19,17 +19,57 @@ import "../styles/konyv.css";
 import "../styles/print.css";
 import { maBuildkor } from "../data/batyu";
 
+/** Minden lapnak van leírása (SEO-terv 1. szakasz) - ha a hívó nem ad
+ *  sajátot, ez az általános, a projektet is bemutató szöveg kerül bele. */
+const ALAP_LEIRAS =
+  "Napi Lelki Batyú - ingyenes, nyílt forráskódú katolikus igenaptár: " +
+  "napi evangélium, olvasmányok és szentmise-szövegek könyv-tipográfiával.";
+
+/** Az alap (lapspecifikus kép nélküli) megosztási kép - lásd a terv
+ *  "Napi igekártya" szakaszát; a satori/resvg generátor készíti build-
+ *  időben, lásd scripts/og-kartyak.mjs. */
+const ALAP_OG_KEP = "og/alap.png";
+
 interface Props {
-  /** A <title> és a böngészőfül szövege. */
+  /** A <title> és a böngészőfül szövege - laponként más és kulcsszó-
+   *  gazdag legyen (lásd a SEO-terv "Döntések" szakaszát), ne csak egy
+   *  márkanév minden lapon (ez volt a konkurencia legnagyobb hibája). */
   cim: string;
   /** Az élőfej szövege (pl. "ADVENTI IDŐ - DECEMBER", vagy az ünnep neve). */
   elofej?: string;
-  /** Egy mondatos leírás a <meta name="description">-höz. */
+  /** Egy mondatos leírás a <meta name="description">-höz és az OG/Twitter
+   *  kártyához - ha a hívó nem ad meg, az ALAP_LEIRAS kerül bele. */
   leiras?: string;
+  /** og:type - alapértelmezetten "website", a napi/heti lapoknak "article". */
+  ogTipus?: "website" | "article";
+  /** A megosztási kép útvonala a BASE_URL-en belül (pl. "og/2026-12-21.png"),
+   *  kép-URL nélkül az ALAP_OG_KEP kerül bele. */
+  ogKep?: string;
+  /** Szerkezetes adat (JSON-LD) - egy vagy több objektum, amit a lap ad
+   *  hozzá (WebSite/Organization, Article, BreadcrumbList - lásd a
+   *  SEO-terv 2. szakaszát). */
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+  /** Hamis, ha a lap alján nem kell a †/†† jelek magyarázata - lásd a
+   *  felhasználó kérését: a Mise és az Olvasmányok lapon felesleges,
+   *  mert a jelek maguk is csak a napi címlapon/direktóriumon jelennek
+   *  meg, itt nincs mihez magyarázatot adni. */
+  jelmagyarazat?: boolean;
 }
 
-const { cim, elofej, leiras } = Astro.props;
+const {
+  cim,
+  elofej,
+  leiras = ALAP_LEIRAS,
+  ogTipus = "website",
+  ogKep = ALAP_OG_KEP,
+  jsonLd,
+  jelmagyarazat = true,
+} = Astro.props;
 const naptarEv = maBuildkor().getFullYear();
+const base = import.meta.env.BASE_URL;
+const kanonikusUrl = new URL(Astro.url.pathname, Astro.site).toString();
+const ogKepUrl = new URL(`${base}${ogKep}`, Astro.site).toString();
+const jsonLdLista = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 ---
 
 <!doctype html>
@@ -38,8 +78,29 @@ const naptarEv = maBuildkor().getFullYear();
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{cim} - Napi Lelki Batyú</title>
-    {leiras && <meta name="description" content={leiras} />}
-    <link rel="icon" href={`${import.meta.env.BASE_URL}favicon.svg`} type="image/svg+xml" />
+    <meta name="description" content={leiras} />
+    <link rel="canonical" href={kanonikusUrl} />
+    <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
+    <link rel="alternate" type="application/rss+xml" title="Napi Lelki Batyú - napi evangélium" href={`${base}rss.xml`} />
+
+    <meta property="og:type" content={ogTipus} />
+    <meta property="og:site_name" content="Napi Lelki Batyú" />
+    <meta property="og:locale" content="hu_HU" />
+    <meta property="og:url" content={kanonikusUrl} />
+    <meta property="og:title" content={cim} />
+    <meta property="og:description" content={leiras} />
+    <meta property="og:image" content={ogKepUrl} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={cim} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={cim} />
+    <meta name="twitter:description" content={leiras} />
+    <meta name="twitter:image" content={ogKepUrl} />
+
+    {jsonLdLista.map((adat) => (
+      <script type="application/ld+json" set:html={JSON.stringify(adat)} />
+    ))}
   </head>
   <body>
     {elofej && <p class="elofej">{elofej}</p>}
@@ -54,25 +115,23 @@ const naptarEv = maBuildkor().getFullYear();
 
     <footer class="navigacio csak-kepernyon">
       <slot name="lablec">
-        <a href={`${import.meta.env.BASE_URL}`}>Címlap</a>
-        <a href={`${import.meta.env.BASE_URL}naptar/${naptarEv}/`}>Naptár</a>
+        <a href={base}>Címlap</a>
+        <a href={`${base}naptar/${naptarEv}/`}>Naptár</a>
+        <a href={`${base}mi-ez/`}>Mi ez?</a>
       </slot>
     </footer>
 
-    <p id="jelmagyarazat" class="jelmagyarazat csak-kepernyon">
-      <small>
-        <span class="vasarnap-jel">†</span> vasárnap és parancsolt ünnepeken
-        (jan. 1., jan. 6., aug. 15., nov. 1., dec. 25.): „pro populo" (a
-        népért bemutatandó) mise napja, a plébánosokra nézve kötelező
-        (CIC 534.) &nbsp;·&nbsp;
-        <strong>†</strong> bűnbánati nap &nbsp;·&nbsp;
-        <strong>††</strong> hústilalmi nap &nbsp;·&nbsp;
-        <strong>†††</strong> szigorú böjti nap
-        <br />
-        (CIC 1249-1253; a Magyar Katolikus Püspöki Kar 1966. XII. 13-i
-        rendelkezése, vö. Bűnbánat és Oltáriszentség Szertartáskönyv,
-        Budapest 1976, 318.)
-      </small>
-    </p>
+    {jelmagyarazat && (
+      <p id="jelmagyarazat" class="jelmagyarazat csak-kepernyon">
+        <small>
+          <span class="vasarnap-jel">†</span> vasárnap és parancsolt ünnepeken:
+          „pro populo" mise napja &nbsp;·&nbsp;
+          <strong>†</strong> bűnbánati nap &nbsp;·&nbsp;
+          <strong>††</strong> hústilalmi nap &nbsp;·&nbsp;
+          <strong>†††</strong> szigorú böjti nap &nbsp;·&nbsp;
+          <a href={`${base}mi-ez/#jelek`}>bővebben a jelekről</a>
+        </small>
+      </p>
+    )}
   </body>
 </html>

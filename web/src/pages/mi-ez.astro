@@ -1,0 +1,160 @@
+---
+/**
+ * "Mi ez?" lap - lásd a SEO-terv "Tartalmi (on-page) kulcsszavazás"
+ * szakaszát: a kulcsszókészlet (igenaptár/direktórium/liturgikus rend
+ * stb.) itt fejtődik ki, természetes szövegben, és itt van a KAPP/Szent
+ * József Hackathon bemutatása is (a jóváhagyott megfogalmazásokkal).
+ */
+import Konyv from "../layouts/Konyv.astro";
+
+const base = import.meta.env.BASE_URL;
+const githubRepo = "https://github.com/szentjozsefhackathon/napi-lelki-batyu";
+
+const cim = "Mi ez a Napi Lelki Batyú? – katolikus igenaptár és napi evangélium";
+const leiras =
+  "Mi a Napi Lelki Batyú, mi a különbség az igenaptár és a direktórium között, " +
+  "és hogyan használd a napi evangéliumot, olvasmányokat és szentmise-szövegeket.";
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Címlap", item: new URL(base, Astro.site).toString() },
+    { "@type": "ListItem", position: 2, name: "Mi ez?", item: new URL(`${base}mi-ez/`, Astro.site).toString() },
+  ],
+};
+---
+
+<Konyv cim={cim} elofej="Mi ez a Napi Lelki Batyú?" leiras={leiras} jsonLd={jsonLd}>
+  <h1 class="nap-cime">Mi ez a Napi Lelki Batyú?</h1>
+
+  <section style="max-width: var(--mertek); margin: 0 auto var(--ter-l); padding: 0 var(--ter-m);">
+    <p>
+      A Napi Lelki Batyú egy ingyenes, nyílt forráskódú <strong>katolikus
+      igenaptár</strong>: minden napra megadja a szentmise aznapi
+      olvasmányait (az <strong>olvasmányt</strong> és/vagy <strong>szentleckét</strong>,
+      a <strong>zsoltárt</strong> és az <strong>evangéliumot</strong>), a <strong>napi
+      evangéliumot</strong> önmagában is, és a hozzá tartozó <strong>liturgikus
+      naptári</strong> adatokat: az ünnep rangját, a
+      liturgikus színt, a zsolozsmás kötetet és a zsoltáros hetet. Aki
+      egyszerűen csak a <strong>napi igére</strong>, <strong>Isten
+      igéjére</strong> vagy <strong>Jézus szavára</strong> keres egy rövid,
+      napi idézetet - akár katolikusként, akár más keresztény felekezet
+      tagjaként -, ugyanitt megtalálja.
+    </p>
+
+    <h2>Igenaptár vagy direktórium?</h2>
+    <p>
+      A két szó a gyakorlatban ugyanazt a tartalmat takarja, csak más
+      hagyományból ered. Az <strong>igenaptár</strong> (és a hozzá közel
+      álló <strong>olvasmányrend</strong>) az olvasmányos könyvek - az
+      adott napra kijelölt igeszakaszok - beosztását jelenti. 
+      A <strong>direktórium</strong> a szolgálattevők (a papság,
+      a szerzetesek, a sekrestyések számára készült hagyományos liturgikus
+      rendtartás, amely ugyanezt az információt a zsolozsma és a mise
+      teljes rendjével (kötet, hét, ünnepek rangja) egészíti ki. A Napi
+      Lelki Batyú mindkettőt egy helyen adja: a <strong>Naptár</strong> és
+      a <strong>Heti liturgikus rend</strong> nézet a direktóriumos
+      adatokat mutatja táblázatosan, a napi lap pedig az olvasmányokat is.
+    </p>
+
+    <h2 id="forras">Honnan jön az adat?</h2>
+    <p>
+      A liturgikus naptár - hogy egy adott napon melyik ünneplés az
+      irányadó, milyen rangú és színű, melyik olvasmányhoz tartozik -
+      a Misekönyv elején olvasható <strong>Általános rendelkezések</strong> és a hozzájuk
+      tartozó naptár-normák szerint dől el, és ugyanez a
+      naptár szabja meg az <strong>imaórák liturgiáját</strong> (a
+      zsolozsmát) is: a kettő szorosan összefügg. Ez a szabályrendszer a
+      gyakorlatban meglepően összetett (a mozgó húsvéti ciklus, egymásba
+      futó ünnepi rangok, szabadon választható emléknapok). Ezt az
+      összetettséget Magyarországon a <strong>breviar.sk</strong> oldja
+      meg legjobban: évek óta karbantartott, naponta frissülő és régóta
+      bevált digitális zsolozsma-naptár. Mi nem programoztuk le újra,
+      amit ők már jól megoldottak - inkább összefogtunk, és az ő
+      eredményeikre építve adjuk hozzá az olvasmányok és a misekönyv
+      szövegeinek könyv-tipográfiás megjelenítését.
+    </p>
+
+    <h2>Köznapi és saját olvasmány</h2>
+    <p>
+      Egyes napokon - jellemzően egy szabadon választható emléknapon -
+      kétféle olvasmánykészlet is érvényes: a <strong>köznapi</strong> (az
+      adott liturgikus időszak folyamatos, hétköznapi olvasmányrendje) és a <strong>saját</strong> (az
+      adott szentre vagy ünnepre szabott
+      olvasmányok). Ahol ez a kettő ténylegesen eltér, a napi lapon és az
+      Olvasmányok nézeten is mindkettő választható.
+    </p>
+
+    <h2>Nem csak olvasmányok</h2>
+    <p>
+      Egyre több napra megtalálható az <strong>egyetemes könyörgés</strong> (a hívek
+      könyörgése) is, és igyekszünk megjeleníteni a mise saját
+      részeit - a <strong>könyörgést</strong> (kollektát), a <strong>felajánló
+      könyörgést</strong> és az <strong>áldozás utáni
+      könyörgést</strong> - is, amelyek a direktórium részei, de a
+      híveknek is hasznosak. A projekt célja ugyanis túlmutat az
+      olvasmányok közlésén: szeretné közelebb hozni az Eucharisztia
+      ünneplését, hogy jobban átelmélkedhessük a miséken elhangzó imák és
+      könyörgések szavait - és ez is segítsen minket növekedni az Úr
+      szeretetében.
+    </p>
+
+    <h2 id="jelek">A † és †† jelek</h2>
+    <p>
+      A piros † a vasárnapokon és a parancsolt ünnepeken jelenik meg: <strong>január
+      1.</strong> (Szűz Mária, Isten Anyja), <strong>január 6.</strong> (Urunk
+      megjelenése, Vízkereszt), <strong>augusztus 15.</strong> (Szűz Mária
+      mennybevétele, Nagyboldogasszony), <strong>november 1.</strong> (Mindenszentek)
+      és <strong>december 25.</strong> (Karácsony). A jel a
+      „pro populo" (a népért bemutatandó) mise napját jelzi (CIC 534.) -
+      ez a <strong>plébánosoknak</strong> szól, ugyanis ők rendszeresen a
+      rájuk bízott közösségükért is ajánlanak fel szentmiséket.
+    </p>
+    <p>
+      A fekete †/††/††† a bűnbánati napokat jelzi: † a közönséges péntek
+      (bűnbánati nap), †† a nagyböjti péntek (hústilalmi nap), ††† pedig
+      Hamvazószerda és Nagypéntek (szigorú böjti nap) - lásd CIC
+      1249-1253.; a Magyar Katolikus Püspöki Kar 1966. XII. 13-i
+      rendelkezését, vö. Bűnbánat és Oltáriszentség Szertartáskönyv,
+      Budapest 1976, 318. A pénteki bűnbánat alól csak a <strong>főünnep</strong> és az <strong>ünnep</strong> old
+      fel - egy emléknap (még a kötelező emléknap is) nem, tehát egy péntekre eső
+      szent emléknapja önmagában nem veszi el a jelet.
+    </p>
+    <p>
+      Van emellett néhány rögzített naptári nap, amin sosem jelenik meg a
+      bűnbánati jel, függetlenül attól, milyen rangú az aznapi ünneplés:
+      február 2. (Gyertyaszentelő Boldogasszony), március 25.
+      (Gyümölcsoltó Boldogasszony), május 1., augusztus 20. (Szent
+      István király), szeptember 8. (Kisboldogasszony), december 24.
+      (karácsony szenteste), december 31. és <strong>október 23.</strong> -
+      ez utóbbi liturgikusan önmagában köznap, a bűnbánat alóli
+      felmentése a magyar nemzeti ünnepeknek szól (ugyanaz a
+      püspökkari rendelkezés), nem egy liturgikus rangnak. Ha ezek a
+      napok péntekre esnek, a † akkor sem jelenik meg.
+    </p>
+
+    <h2>Kövesd RSS-en</h2>
+    <p>
+      A <a href={`${base}rss.xml`}>RSS-feedünk</a> napi bontásban hozza a
+      következő 30 nap igéjét: minden napra az aznapi első ünneplés
+      liturgikus színét és teljes, kinyitott köznapi olvasmányait (nem
+      összecsukva, hogy minden olvasó megjelenítse) - ha a napnak több
+      ünneplése is van, a többit egy rövid, linkelt felsorolás jelzi.
+    </p>
+
+    <h2>Ki áll mögötte?</h2>
+    <p>
+      A Napi Lelki Batyú a <strong>Szent József Hackathon</strong>, a
+      magyar keresztény programozói önkéntes közösség projektje:
+      ingyenes, hirdetés nélküli, és a forráskódja (a liturgikus adatok
+      feldolgozásával együtt) nyilvánosan elérhető és ellenőrizhető -
+      lásd a <a href={githubRepo}>GitHub-repót</a>. A <strong>KAPP</strong>,
+      a Magyar Katolikus Egyház hivatalos mobilalkalmazása a mi
+      adatainkat használja - mi vagyunk a hivatalos adatbeszállítója.
+    </p>
+
+    <p class="navigacio" style="padding-top: var(--ter-m);">
+      <a href={base}>Vissza a címlapra</a>
+    </p>
+  </section>
+</Konyv>

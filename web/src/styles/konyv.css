@@ -292,12 +292,14 @@ a {
   margin-bottom: 0;
 }
 
-/* A "Lektor: 1. ..." kérés-sorok, lásd Tetel.astro egyetemesHtml() - sima
-   <p>-k (nem <ol>-lista), mert a sorszám a szövegnek maga a része
-   ("Lektor: 1.", nem a lista natív számozása), picit behúzva a
-   Pap:/Lektor:/Hívek: szerepek vizuális elkülönítéséhez. */
+/* A "Lektor:" saját sora után a fohászok, lásd Tetel.astro
+   egyetemesHtml() - sima <p>-k (nem <ol>-lista), mert a sorszám a
+   szövegnek maga a része ("1.", nem a lista natív számozása). A teljes
+   blokk a "Lektor:"/"Pap:" sorokhoz képest beljebb húzva (margin-left),
+   és a sorszám még ezen belül is kiáll balra (text-indent), hogy a
+   többsoros fohász folytatása a szöveg - nem a sorszám - alá igazodjon. */
 .egyetemes-kerelem {
-  margin: 0 0 0.5em;
+  margin: 0 0 0.5em 2.8em;
   padding-left: 1.4em;
   text-indent: -1.4em;
 }
@@ -320,13 +322,22 @@ a {
 
 /* --- Dicsőség / Hitvallás jelzés --- */
 
+/* Ugyanaz a tipográfia, mint a .tetel-cim-é (uppercase, letter-spacing,
+   600-as súly), csak fekete tintával, nem pirossal - a felhasználó a
+   nyomtatott misekönyvben ("nagy könyv") ellenőrizte: a Dicsőség/
+   Hitvallás jelzés ugyanúgy néz ki, mint egy tétel-cím, csak nem
+   rubrika-piros. A margó fent-lent AZONOS (var(--ter-l), ugyanaz, mint a
+   .tetel elemek egymás közti standard távolsága) - ha a fent/lent
+   margó eltérne, a szomszédos .tetel margin-bottom:var(--ter-l)-jával
+   összeolvadva (margin collapse) az egyik oldal láthatóan nagyobb lenne
+   a másiknál, ahogy a felhasználó észrevette. */
 .liturgikus-jelzes {
   max-width: var(--mertek);
-  margin: 0 auto var(--ter-l);
+  margin: var(--ter-l) auto;
   padding: 0 var(--ter-m);
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--tinta);
 }
 
