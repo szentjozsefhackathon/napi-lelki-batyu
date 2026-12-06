@@ -1,7 +1,10 @@
 ---
 /**
- * index.astro - Címlap: a mai nap direktórium-kártyája, nézet-linkek,
- * egyenrangú Holnap / Heti liturgikus rend gomb, Naptár és rövid leírás.
+ * index.astro - Címlap: a cím ("Ma, {dátum}") alatt egy helyen a fő
+ * navigáció (Naptár, Holnap, Heti liturgikus rend - lásd a felhasználó
+ * kérését: ne legyen szétszórva a lap több pontján), utána a mai nap
+ * direktórium-kártyája (a Nap/Mise/Olvasmányok nézet-linkekkel magában a
+ * kártyában, a dátumtól jobbra), majd lejjebb ugyanilyen holnapi kártya.
  */
 import Konyv from "../layouts/Konyv.astro";
 import DirektoriumKartya from "../components/DirektoriumKartya.astro";
@@ -9,6 +12,7 @@ import NapLink from "../components/NapLink.astro";
 import TetelElonezet from "../components/TetelElonezet.astro";
 import { addNap, datumIso } from "../lib/datum";
 import { hetKulcsa } from "../lib/hetek";
+import { magyarDatumEvNelkul } from "../lib/format";
 import { olvasmanyokReszek, vanErdemiKulonbseg } from "../lib/parts";
 import { unneplesSlugok } from "../lib/unnep";
 import { maBuildkor, napAdat } from "../data/batyu";
@@ -46,15 +50,19 @@ const maDuplikaltForras: (number | null)[] = maUnneplesek.map((u, i) => {
 
 <Konyv cim="Címlap" elofej="Napi Lelki Batyú" leiras="A mai nap liturgikus olvasmányai és miseszövegei.">
   <section>
-    <h1 class="nap-cime">Ma</h1>
+    <h1 class="nap-cime">Ma, {magyarDatumEvNelkul(maIso)}</h1>
+
+    <p class="navigacio">
+      <a href={`${base}naptar/${ev}/`}>Naptár</a>
+      {holnapAdat && (
+        <NapLink iso={holnapIso} href={`${base}${holnapIso}/`}>Holnap</NapLink>
+      )}
+      <a href={`${base}het/${hetVasarnapja}/`}>Heti liturgikus rend</a>
+    </p>
+
     {maAdat ? (
       <>
-        <DirektoriumKartya nap={maAdat} linkelveANapra={false} />
-        <p class="navigacio">
-          <NapLink iso={maIso} href={`${base}${maIso}/`}>Nap</NapLink>
-          <NapLink iso={maIso} href={`${base}${maIso}/mise/`}>Mise</NapLink>
-          <NapLink iso={maIso} href={`${base}${maIso}/olvasmanyok/`}>Olvasmányok</NapLink>
-        </p>
+        <DirektoriumKartya nap={maAdat} linkelveANapra={false} nezetLinkek />
 
         {maUnneplesek.map(({ cel, koznapiReszek, sajatReszek, vanSajat }, i) => {
           const forrasIdx = maDuplikaltForras[i];
@@ -87,24 +95,12 @@ const maDuplikaltForras: (number | null)[] = maUnneplesek.map((u, i) => {
     )}
   </section>
 
-  <p class="navigacio" style="margin-top: var(--ter-l);">
-    {holnapAdat && (
-      <NapLink iso={holnapIso} href={`${base}${holnapIso}/`}>Holnap</NapLink>
-    )}
-    <a href={`${base}het/${hetVasarnapja}/`}>Heti liturgikus rend</a>
-  </p>
-
   {holnapAdat && (
     <section style="max-width: var(--mertek); margin: 0 auto;">
       <p class="elofej" style="border:none; text-align:left; padding-left:0;">Holnap</p>
-      <DirektoriumKartya nap={holnapAdat} />
+      <DirektoriumKartya nap={holnapAdat} nezetLinkek />
     </section>
   )}
-
-  <p class="navigacio" style="margin-top: var(--ter-xl);">
-    <a href={`${base}naptar/${ev}/`}>Naptár</a>
-    <a href={`${base}het/${hetVasarnapja}/`}>Heti direktórium</a>
-  </p>
 
   <p class="hianyjelzes" style="max-width: var(--mertek); margin: var(--ter-l) auto; text-align:center;">
     Napi Lelki Batyú - katolikus liturgikus olvasmányok és miseszövegek,

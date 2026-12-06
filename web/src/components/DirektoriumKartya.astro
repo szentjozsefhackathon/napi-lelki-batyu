@@ -26,9 +26,17 @@ interface Props {
   /** A kártya címe linkeljen-e a nap saját oldalára (heti/címlap nézetben
    *  igen, a nap saját oldalán magán nem - ott már ott vagyunk). */
   linkelveANapra?: boolean;
+  /** Ha igaz, nézet-linkek is megjelennek a kártyában (lásd a felhasználó
+   *  kérését: a címlapon, a mai és a holnapi kártyán) - a "Nap" a dátum
+   *  mellett jobbra, mert az egész napra vonatkozik; a "Mise" és az
+   *  "Olvasmányok" viszont ÜNNEPLÉSENKÉNT, a saját sorában jobbra, mert
+   *  egy napnak több ünneplése is lehet, és azoknak külön miséje/
+   *  olvasmánya van (saját slug-gal). */
+  nezetLinkek?: boolean;
 }
 
-const { nap, linkelveANapra = true } = Astro.props;
+const { nap, linkelveANapra = true, nezetLinkek = false } = Astro.props;
+const base = import.meta.env.BASE_URL;
 const unneplesek = unneplesSlugok(nap);
 // A "pro populo" és a bűnbánati jel a NAPHOZ tartozik, nem az egyes
 // ünneplésekhez - ezért itt, egyszer olvassuk ki (minden celebrationön
@@ -39,19 +47,26 @@ const dayOfPenance = nap.celebration[0].dayOfPenance;
 
 <div class="direktorium-kartya">
   <p class="direktorium-datum">
-    {linkelveANapra ? (
-      <NapLink iso={nap.date.ISO} href={`${import.meta.env.BASE_URL}${nap.date.ISO}/`}>
-        {magyarDatum(nap.date.ISO)}, {nap.date.dayofWeekText}
-      </NapLink>
-    ) : (
-      <>{magyarDatum(nap.date.ISO)}, {nap.date.dayofWeekText}</>
+    <span class="direktorium-datum-szoveg">
+      {linkelveANapra ? (
+        <NapLink iso={nap.date.ISO} href={`${base}${nap.date.ISO}/`}>
+          {magyarDatum(nap.date.ISO)}, {nap.date.dayofWeekText}
+        </NapLink>
+      ) : (
+        <>{magyarDatum(nap.date.ISO)}, {nap.date.dayofWeekText}</>
+      )}
+      {" "}
+      <ProPopuloJel proPopulo={nap.date.proPopulo} />
+      <BunbanatJel dayOfPenance={dayOfPenance} />
+    </span>
+    {nezetLinkek && (
+      <span class="direktorium-nezetek csak-kepernyon">
+        <NapLink iso={nap.date.ISO} href={`${base}${nap.date.ISO}/`}>Nap</NapLink>
+      </span>
     )}
-    {" "}
-    <ProPopuloJel proPopulo={nap.date.proPopulo} />
-    <BunbanatJel dayOfPenance={dayOfPenance} />
   </p>
 
-  {unneplesek.map(({ celebration: cel }, i) => {
+  {unneplesek.map(({ celebration: cel, slug }, i) => {
     const koznapiOlv = olvasmanyHelyekTomoren(cel.parts);
     const sajatOlv = cel.parts2 ? olvasmanyHelyekTomoren(cel.parts2) : null;
     const vanValasztas =
@@ -60,40 +75,53 @@ const dayOfPenance = nap.celebration[0].dayOfPenance;
     const nagyBetus = Number(cel.level) < 7;
     const dolt = cel.level === "12";
     const szin = szinHatter(cel.colorId);
+    const miseUrl = `${base}${nap.date.ISO}/mise/${slug ? `${slug}/` : ""}`;
+    const olvUrl = `${base}${nap.date.ISO}/olvasmanyok/${slug ? `${slug}/` : ""}`;
     return (
-      <p class="direktorium-unnep">
-        {i > 0 && <span class="vagy">vagy </span>}
-        {szin && (
-          <span
-            class="szin-pont"
-            style={`background:${szin}; ${szinSzegelyKell(cel.colorId) ? "border:1px solid #999;" : ""}`}
-            title={cel.colorText}
-          />
-        )}
-        <span class={dolt ? "dolt" : "felkover"}>
-          {nagyBetus ? cel.name.toUpperCase() : cel.name}
-        </span>
-        {" "}
-        <small>({cel.celebrationType ?? `rang: ${cel.level}`})</small>
-        <br />
-        {vanValasztas ? (
-          <small>
-            <span class="vagy">köznapi olv.:</span> {koznapiOlv}
+      <div class="direktorium-unnep">
+        <p class="direktorium-unnep-fejlec">
+          <span>
+            {i > 0 && <span class="vagy">vagy </span>}
+            {szin && (
+              <span
+                class="szin-pont"
+                style={`background:${szin}; ${szinSzegelyKell(cel.colorId) ? "border:1px solid #999;" : ""}`}
+                title={cel.colorText}
+              />
+            )}
+            <span class={dolt ? "dolt" : "felkover"}>
+              {nagyBetus ? cel.name.toUpperCase() : cel.name}
+            </span>
             {" "}
-            <span class="vagy">vagy saját:</span> {sajatOlv}
-          </small>
-        ) : (
-          <small>olv.: {koznapiOlv}</small>
-        )}
-        {(cel.gloria || cel.credo) && (
-          <>
-            <br />
+            <small>({cel.celebrationType ?? `rang: ${cel.level}`})</small>
+          </span>
+          {nezetLinkek && (
+            <span class="direktorium-nezetek csak-kepernyon">
+              <NapLink iso={nap.date.ISO} href={miseUrl}>Mise</NapLink>
+              <NapLink iso={nap.date.ISO} href={olvUrl}>Olvasmányok</NapLink>
+            </span>
+          )}
+        </p>
+        <p class="direktorium-unnep-reszletek">
+          {vanValasztas ? (
             <small>
-              {[cel.gloria, cel.credo].filter(Boolean).join(" · ")}
+              <span class="vagy">köznapi olv.:</span> {koznapiOlv}
+              {" "}
+              <span class="vagy">vagy saját:</span> {sajatOlv}
             </small>
-          </>
-        )}
-      </p>
+          ) : (
+            <small>olv.: {koznapiOlv}</small>
+          )}
+          {(cel.gloria || cel.credo) && (
+            <>
+              <br />
+              <small>
+                {[cel.gloria, cel.credo].filter(Boolean).join(" · ")}
+              </small>
+            </>
+          )}
+        </p>
+      </div>
     );
   })}
 
@@ -108,9 +136,39 @@ const dayOfPenance = nap.celebration[0].dayOfPenance;
   .direktorium-datum {
     font-weight: 600;
     margin: 0 0 var(--ter-s);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: var(--ter-s) var(--ter-m);
+  }
+  .direktorium-nezetek {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 var(--ter-m);
+    font-weight: normal;
+    font-size: 0.85rem;
+  }
+  .direktorium-nezetek a {
+    text-decoration: none;
+    border-bottom: 1px solid var(--szegely);
+  }
+  .direktorium-nezetek a:hover {
+    border-bottom-color: var(--rubrika);
   }
   .direktorium-unnep {
     margin: 0 0 var(--ter-s);
+  }
+  .direktorium-unnep-fejlec {
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0 var(--ter-m);
+  }
+  .direktorium-unnep-reszletek {
+    margin: 0;
   }
   .felkover {
     font-weight: 700;

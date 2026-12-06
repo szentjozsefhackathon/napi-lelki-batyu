@@ -7,6 +7,7 @@
  * egy adott napon), és az kettévágna egy naptári hetet.
  */
 import { addNap, datumIso, parseIso, vasarnapja } from "./datum";
+import { nagyKezdobetu } from "./format";
 import type { NapAdat } from "../data/tipusok";
 
 /** Az adott nap hetének vasárnapja, ISO-dátumként - ez a hét URL-kulcsa. */
@@ -41,9 +42,9 @@ export function hetiCimkek(hetNapjai: NapAdat[]): string[] {
     elozoSzezon = cel.seasonText;
     if (i === 0) {
       const het = cel.week ? `${cel.week}. hete` : "hete";
-      eredmeny.push(`${cel.seasonText} ${het}`);
+      eredmeny.push(nagyKezdobetu(`${cel.seasonText} ${het}`));
     } else {
-      eredmeny.push(cel.seasonText);
+      eredmeny.push(nagyKezdobetu(cel.seasonText));
     }
   });
   return eredmeny;
