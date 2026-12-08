@@ -259,7 +259,7 @@
             "readingsBreviarId": "8.6.",
             "volumeOfBreviary": "III",
             "celebrationType": "tetszés szerinti emléknap",
-            "title": "Boldog Sándor István",
+            "title": "Boldog Sándor István (tetszés szerinti emléknap)",
             "colorId": "1",
             "colorText": "piros",
             "comunia": [
@@ -279,13 +279,6 @@
             "celebrationKey": 2,
             "ferialReadingsId": "EVK101Hetfo",
             "readingsId": "06-08",
-            "parts2": [
-                {
-                    "teaser": "Saját olvasmányokat nem találtunk. Elnézést.",
-                    "text": "Saját olvasmányokat nem találtunk. Elnézést."
-                }
-            ],
-            "parts2cause": "(Vagy) saját olvasmányok",
             "parts": [
                 {
                     "short_title": "olvasmány",
@@ -328,6 +321,8 @@
                     "ending": "Ezek az evangélium igéi."
                 }
             ],
+            "parts2": [],
+            "parts2cause": "(Vagy) saját olvasmányok",
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""

@@ -122,7 +122,7 @@
             "readingsBreviarId": "22.9.",
             "volumeOfBreviary": "IV",
             "celebrationType": "emléknap",
-            "title": "Szent Emmerám püspök és vértanú",
+            "title": "Szent Emmerám püspök és vértanú (emléknap)",
             "colorId": "1",
             "colorText": "piros",
             "comunia": [
@@ -138,13 +138,6 @@
             "celebrationKey": 1,
             "ferialReadingsId": "EVK253Szerda",
             "readingsId": "09-22",
-            "parts2": [
-                {
-                    "teaser": "Saját olvasmányokat nem találtunk. Elnézést.",
-                    "text": "Saját olvasmányokat nem találtunk. Elnézést."
-                }
-            ],
-            "parts2cause": "(Vagy) saját olvasmányok",
             "parts": [
                 {
                     "short_title": "olvasmány",
@@ -187,6 +180,8 @@
                     "ending": "Ezek az evangélium igéi."
                 }
             ],
+            "parts2": [],
+            "parts2cause": "(Vagy) saját olvasmányok",
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""

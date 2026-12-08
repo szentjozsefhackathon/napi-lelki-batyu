@@ -121,7 +121,7 @@
             "readingsBreviarId": "9.10.",
             "volumeOfBreviary": "IV",
             "celebrationType": "tetszés szerinti emléknap",
-            "title": "Szent John Henry Newman áldozópap és egyháztanító",
+            "title": "Szent John Henry Newman áldozópap és egyháztanító (tetszés szerinti emléknap)",
             "colorId": "2",
             "colorText": "fehér",
             "comunia": [
@@ -137,13 +137,6 @@
             "celebrationKey": 1,
             "ferialReadingsId": "EVK275Pentek",
             "readingsId": "10-09",
-            "parts2": [
-                {
-                    "teaser": "Saját olvasmányokat nem találtunk. Elnézést.",
-                    "text": "Saját olvasmányokat nem találtunk. Elnézést."
-                }
-            ],
-            "parts2cause": "(Vagy) saját olvasmányok",
             "parts": [
                 {
                     "short_title": "szentlecke",
@@ -185,6 +178,8 @@
                     "ending": "Ezek az evangélium igéi."
                 }
             ],
+            "parts2": [],
+            "parts2cause": "(Vagy) saját olvasmányok",
             "dayOfPenance": 1,
             "gloria": "",
             "credo": ""
