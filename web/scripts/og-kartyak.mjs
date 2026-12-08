@@ -28,6 +28,7 @@ import { Resvg } from "@resvg/resvg-js";
 const here = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(here, "..", "..");
 const napiBatyukDir = path.join(repoRoot, "napi_batyuk");
+const kiemelesekUtvonal = path.join(repoRoot, "readings", "kiemelesek.json");
 const kimenetDir = path.resolve(here, "..", "public", "og");
 
 // Ugyanaz az ablak-szabály, mint a src/data/batyu.ts-ben (ABLAK_MULT_NAP/
@@ -86,20 +87,44 @@ function reszKereses(parts, cim) {
 /**
  * A kártyára kerülő szöveg egyetlen helye (lásd a SEO-terv döntését:
  * "kartyaSzoveg(nap) függvény... később commentaries.json-ból merít").
- * Ma: az első celebration evangéliumának teaser-e, az evangélium
- * igehelyével. Ha egy napnak nincs evangéliuma (nem fordul elő a valódi
- * adatban, de védekezünk), null-t ad vissza, és a kártya a teaser-sor
- * nélkül készül.
+ *
+ * Elsődleges forrás: readings/kiemelesek.json, az első celebration
+ * `readingsId`-je alapján kikeresett bejegyzés "szoveg"/"ref" mezője -
+ * ez egy kézzel (a napi-lelki-batyu-kep skill-lel) írt, kiemelésre szánt
+ * rövid idézet, nem a nyers teaser. A fájl még nincs minden napra kész
+ * (lásd a felhasználó visszajelzését), ezért ha nincs találat, az első
+ * celebration evangéliumának teaser-ére esünk vissza - így MINDIG van
+ * kártyaszöveg, akkor is, ha a kiemelesek.json még nem fedi azt a napot.
  */
-function kartyaSzoveg(nap) {
+function kartyaSzoveg(nap, kiemelesek) {
   const cel = nap.celebration[0];
-  const evangelium = reszKereses(cel.parts, "evangélium");
-  const v = evangelium ? vezetoValtozat(evangelium) : null;
+  const kiemelt = kiemelesek[cel.readingsId];
+  let teaser = null;
+  let ref = null;
+  if (kiemelt) {
+    teaser = kiemelt.szoveg?.trim() || null;
+    ref = kiemelt.ref ?? null;
+  } else {
+    const evangelium = reszKereses(cel.parts, "evangélium");
+    const v = evangelium ? vezetoValtozat(evangelium) : null;
+    teaser = v?.teaser?.trim() || null;
+    ref = v?.ref ?? null;
+  }
+  // A dátum után kötőjellel az időszak is (lásd a felhasználó kérését) -
+  // csak az időszak neve ("évközi idő", "karácsonyi idő"), hét-szám
+  // nélkül: az a cím-sorban úgyis szerepel, itt felesleges lenne.
+  // A többi (nem első) celebration neve - lásd a felhasználó kérését:
+  // ha egy napnak több ünneplése is van (pl. 2027-01-20: három tetszés
+  // szerinti emléknap), ezek a neve (NEM a title, ami a rangot is
+  // hozzáfűzné zárójelben - itt a tömör névlista a cél) egymás alatt
+  // jelenik meg, idézet nélkül.
+  const tovabbiNevek = nap.celebration.slice(1).map((c) => c.name).filter(Boolean);
   return {
     cim: cel.title,
-    datum: `${magyarDatum(nap.date.ISO)}, ${nap.date.dayofWeekText}`,
-    teaser: v?.teaser?.trim() || null,
-    ref: v?.ref ?? null,
+    datum: `${magyarDatum(nap.date.ISO)}, ${nap.date.dayofWeekText} - ${cel.seasonText}`,
+    teaser,
+    ref,
+    tovabbiNevek,
   };
 }
 
@@ -126,7 +151,7 @@ const el = (type, props, ...children) => ({
  * tipográfiát kövesse" pontját: piros rubrika a dátumnak/címnek/lábnak,
  * fekete tinta a fő szövegnek (idézetnek), papír háttér, vékony keret.
  */
-function kartyaFa({ datum, cim, teaser, ref, labSzoveg }) {
+function kartyaFa({ datum, cim, teaser, ref, tovabbiNevek = [], labSzoveg }) {
   return el(
     "div",
     {
@@ -135,7 +160,15 @@ function kartyaFa({ datum, cim, teaser, ref, labSzoveg }) {
         height: "630px",
         display: "flex",
         flexDirection: "column",
-        justifyContent: "center",
+        // FONTOS: "center" helyett "flex-start" - mért adat szerint a
+        // satori ennyi (változó magasságú) gyermekkel NEM egyenletesen
+        // középre igazított (fent 190px, lent 6px szabad hely maradt egy
+        // sűrű napon, pedig a tartalom összesen befért volna) - lásd a
+        // felhasználó visszajelzését. Felülről rögzített, kiszámítható
+        // pozíció helyette: a padding adja a fix felső távolságot, a
+        // tartalom lefelé nő, a lenti margó mindig ugyanannyi (a padding),
+        // amíg a tartalom a 450px-es (630 - 2*90) belmagasságba fér.
+        justifyContent: "flex-start",
         padding: "90px",
         background: SZIN.papir,
         fontFamily: "EB Garamond",
@@ -146,8 +179,9 @@ function kartyaFa({ datum, cim, teaser, ref, labSzoveg }) {
       "div",
       {
         style: {
+          width: "1020px",
           color: SZIN.rubrika,
-          fontSize: 28,
+          fontSize: 32,
           textTransform: "uppercase",
           letterSpacing: 2,
         },
@@ -158,41 +192,79 @@ function kartyaFa({ datum, cim, teaser, ref, labSzoveg }) {
       "div",
       {
         style: {
+          width: "1020px",
           color: SZIN.rubrika,
-          fontSize: 34,
+          fontSize: 38,
           textTransform: "uppercase",
           letterSpacing: 1,
-          marginTop: 14,
+          marginTop: 16,
         },
       },
       cim,
     ),
+    // width:"100%" MINDEN szöveges elemen kötelező - enélkül satori nem
+    // mindig ismeri fel a szülő flex-oszlop tényleges, 1020px-es
+    // tartalomszélességét (padding levonva a 1200px-ből), és a hosszabb
+    // sorokat (pl. a ref jobbra igazításakor, vagy egy adott idézetnél)
+    // a keret SZÉLÉN TÚL, levágva rendereli, nem tördeli be - lásd a
+    // felhasználó által mutatott hibás 2027-01-20-i kártyát.
     teaser
       ? el(
           "div",
           {
             style: {
+              width: "1020px",
               color: SZIN.tinta,
-              fontSize: 46,
-              lineHeight: 1.35,
-              marginTop: 46,
+              fontSize: 50,
+              lineHeight: 1.3,
+              marginTop: 30,
               display: "flex",
             },
           },
           `„${teaser}”`,
         )
       : null,
+    // A ref ugyanakkora és dőlés nélküli, mint az idézet, csak piros és
+    // jobbra rendezett - lásd a felhasználó kérését ("a ref az legyen a
+    // szöveg mérete és jobbra rendezve pirossal de nem kapitális").
+    ref
+      ? el(
+          "div",
+          {
+            style: {
+              width: "1020px",
+              color: SZIN.rubrika,
+              fontSize: 50,
+              marginTop: 14,
+              display: "flex",
+              justifyContent: "flex-end",
+              textAlign: "right",
+            },
+          },
+          ref,
+        )
+      : null,
+    // A további ünneplések neve és a forrásmegjelölés EGYBEN, tördelődő
+    // sorban, kis piros ponttal elválasztva - lásd a felhasználó
+    // kérését: így sok ünneplésű napon (pl. 2027-01-20, három tetszés
+    // szerinti emléknap) is két sorba fér, nem lóg le a kártya aljáról
+    // (ahogy egymás alatti, külön soros nevekkel történt).
     el(
       "div",
       {
         style: {
-          color: SZIN.tintaHalvany,
-          fontSize: 26,
-          marginTop: 46,
+          width: "1020px",
           display: "flex",
+          flexWrap: "wrap",
+          alignItems: "baseline",
+          marginTop: 26,
+          fontSize: 28,
         },
       },
-      [ref, labSzoveg].filter(Boolean).join(" · "),
+      ...[...tovabbiNevek, labSzoveg].flatMap((szoveg, i) => [
+        i > 0 ? el("div", { style: { color: SZIN.rubrika, marginRight: 10 } }, "•") : null,
+        el("div", { style: { color: SZIN.tintaHalvany, marginRight: 10 } }, szoveg),
+      ]),
     ),
   );
 }
@@ -210,6 +282,22 @@ async function pngKeszitese(tree) {
 async function main() {
   mkdirSync(kimenetDir, { recursive: true });
 
+  const kiemelesek = JSON.parse(readFileSync(kiemelesekUtvonal, "utf-8"));
+
+  // Opcionális egyetlen-dátum mód (pl. `node scripts/og-kartyak.mjs
+  // 2027-01-12`) - gyors kártya-ellenőrzéshez, nem kell végigvárni a
+  // teljes ablakot. Csak ezt az egy napot írja ki, az alap/archív
+  // kártyát nem érinti.
+  const csakEzAzIso = process.argv[2];
+  if (csakEzAzIso) {
+    const nap = JSON.parse(readFileSync(path.join(napiBatyukDir, `${csakEzAzIso}.json`), "utf-8"));
+    const { datum, cim, teaser, ref, tovabbiNevek } = kartyaSzoveg(nap, kiemelesek);
+    const png = await pngKeszitese(kartyaFa({ datum, cim, teaser, ref, tovabbiNevek, labSzoveg: "Napi Lelki Batyu" }));
+    writeFileSync(path.join(kimenetDir, `${csakEzAzIso}.png`), png);
+    console.log(`Kész: ${csakEzAzIso}.png`);
+    return;
+  }
+
   const ma = maBuildkor();
   const ablakEleje = datumIso(addNap(ma, -ABLAK_MULT_NAP));
   const ablakVege = datumIso(addHonap(ma, ABLAK_JOVO_HONAP));
@@ -224,8 +312,8 @@ async function main() {
     const nap = JSON.parse(readFileSync(path.join(napiBatyukDir, fajlnev), "utf-8"));
     if (!nap?.date?.ISO) continue;
 
-    const { datum, cim, teaser, ref } = kartyaSzoveg(nap);
-    const png = await pngKeszitese(kartyaFa({ datum, cim, teaser, ref, labSzoveg: "Napi Lelki Batyu" }));
+    const { datum, cim, teaser, ref, tovabbiNevek } = kartyaSzoveg(nap, kiemelesek);
+    const png = await pngKeszitese(kartyaFa({ datum, cim, teaser, ref, tovabbiNevek, labSzoveg: "Napi Lelki Batyu" }));
     writeFileSync(path.join(kimenetDir, `${iso}.png`), png);
     szamlalo++;
   }
