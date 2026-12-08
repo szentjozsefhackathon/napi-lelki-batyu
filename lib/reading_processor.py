@@ -544,8 +544,14 @@ def addreadingstolevel10(
     if not isinstance(ferial_data, dict):
         # Többféle köznapok között keresünk
         for item in ferial_data:
+            # "Karácsonyi idő -" december VÉGÉN (29-31.) és január ELEJÉN
+            # (2-5.) is előfordul (a karácsonyi idő átnyúlik az évváltáson,
+            # pl. 12-31: "Karácsonyi idő - december 31.") - a hónapnév
+            # korábban csak "január"-ra illeszkedett, "december"-re nem,
+            # ezért nem talált a kereső pl. 12-31-nél (Szent I. Szilveszter
+            # pápa, level 12 - lásd a felhasználó visszajelzését).
             if re.search(
-                r"^(Karácsonyi idő - január|Adventi köznapok - december|\d{1,2}\. évközi hét)",
+                r"^(Karácsonyi idő - (január|december)|Adventi köznapok - december|\d{1,2}\. évközi hét)",
                 item.get('name', '')
             ):
                 ferial_readings = item
