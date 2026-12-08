@@ -94,7 +94,7 @@ def convertBreviarXml(year: int) -> None:
     writeDataFormattedJSONfile(breviar_data, json_filename, sort_keys=True)
 
 
-def ensureBreviarDataReady(years: Iterable[int]) -> None:
+def ensureBreviarDataReady(years: Iterable[int], ignore_xml_age: bool = False) -> None:
     """
     Biztosítja, hogy minden szükséges évhez friss breviar-cache (JSON) legyen,
     MIELŐTT bármilyen feldolgozás elindulna.
@@ -115,6 +115,12 @@ def ensureBreviarDataReady(years: Iterable[int]) -> None:
     Args:
         years (Iterable[int]): a generate.py által kért évek (összefüggő
             tartomány)
+        ignore_xml_age (bool): ha igaz, egy meglévő breviarRaw_YYYY.xml-t
+            akkor is elfogad (és abból konvertál), ha 1 napnál régebbi -
+            csak a MEGLÉTÉT nézi, nem a korát. A generate.py
+            --allow-stale-breviar-raw kapcsolója adja át, kézi, tudatos
+            futtatáshoz ("tudom, hogy a nyers XML régi, mégis ezzel
+            fussunk").
     """
     years = set(years)
     full_range = range(min(years) - 1, max(years) + 2)
@@ -128,8 +134,11 @@ def ensureBreviarDataReady(years: Iterable[int]) -> None:
             continue
 
         xml_filename = breviarRawXmlFilename(year)
+        xml_usable = os.path.exists(xml_filename) and (
+            ignore_xml_age or not isFileOldOrMissing(xml_filename, max_age_seconds=86400)
+        )
 
-        if os.path.exists(xml_filename) and not isFileOldOrMissing(xml_filename, max_age_seconds=86400):
+        if xml_usable:
             convertBreviarXml(year)
             continue
 

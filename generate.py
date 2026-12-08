@@ -351,6 +351,9 @@ def main():
     --year YYYY : Az év (alapértelmezés: mostani év)
     --do-next-year : Jövő évét is generálja (alapértelmezés: nem)
     --previous-years N : Előző N évet is generálja (alapértelmezés: 0)
+    --allow-stale-breviar-raw : a meglévő breviarRaw_YYYY.xml fájlokat
+        akkor is elfogadja, ha 1 napnál régebbiek (alapértelmezés: nem -
+        ilyenkor újakat kér a felhasználótól)
 
     Returns:
         None
@@ -377,6 +380,13 @@ def main():
         default=0,
         help='generate previous N years in addition to the given year'
     )
+    parser.add_argument(
+        '--allow-stale-breviar-raw',
+        action='store_true',
+        default=False,
+        help='accept existing breviarRaw_YYYY.xml files even if older than 1 day, instead of asking for fresh ones',
+        dest='allow_stale_breviar_raw'
+    )
 
     args = parser.parse_args()
 
@@ -401,7 +411,7 @@ def main():
     # loadLocalSolemnities miatti szomszédos évek), mielőtt bármi más
     # elindulna - hiányzó/elavult cache esetén leáll, és megadja, mit kell
     # kézzel letölteni
-    data_loader.ensureBreviarDataReady(years)
+    data_loader.ensureBreviarDataReady(years, ignore_xml_age=args.allow_stale_breviar_raw)
 
     # 1. Régi generált JSON kimenet törlése, hogy a korábbi évek/futások
     # elavult fájljai ne maradjanak ott örökre
