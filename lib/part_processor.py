@@ -635,6 +635,104 @@ def process_missing_endings(parts: List[Any]) -> List[Any]:
     return parts
 
 
+def merge_weekday_choice_reading(parts: Optional[List[Any]], level: Any, dayofweek: Any) -> Optional[List[Any]]:
+    """
+    Önálló "olvasmány" + "szentlecke" pár szabadon választható listává
+    vonása köznapon, a level==5 ("Úr ünnepei") rangú napokon.
+
+    A `level` tábla (API.md) szerint 1-4 a főünnep, 5-8 az ünnep - ezen
+    belül a level ÉRTÉKE (nem csak a tartománya) finomabb megkülönböztetést
+    hordoz: a generált adat (2025-2027) szerint a level==5 pontosan a
+    Krisztus-ünnepek (az "Úr ünnepei") zárt, állandó listáját jelöli -
+    Urunk megkeresztelkedése, Urunk bemutatása (Gyertyaszentelő
+    Boldogasszony, február 2.), Urunk színeváltozása (augusztus 6.), A
+    Szent Kereszt felmagasztalása (szeptember 14.), A lateráni bazilika
+    felszentelése (november 9.), A Szent Család, és Urunk, Jézus
+    Krisztus, az Örök Főpap. Ezek közül azoknak, amik ténylegesen
+    eshetnek köznapra IS (nem csak vasárnapra kötöttek, mint a
+    Megkeresztelkedés vagy a Szent Család vasárnapi változata, és nem is
+    mindig csütörtökre eső, olvasmány/szentlecke nélküli Örökfőpap), a
+    forrásban két önálló olvasmánya van ("olvasmány" és "szentlecke", a
+    kettő között a zsoltárral - a vasárnapi, 3 olvasmányos mise-rend
+    szerint): vasárnap mindhárom elhangzik változatlanul, köznapon az
+    "olvasmány" és a "szentlecke" közül csak az egyik, szabadon
+    választva (2 olvasmányos köznapi mise-rend) - lásd a felhasználó
+    kérését (2027-02-02).
+
+    level==6/7/8 (vasárnapok, szentek emléknapjai, székesegyház-
+    felszentelések) és level 1-4 (a többi főünnep: újév, Vízkereszt,
+    Szeplőtelen Fogantatás, Nagyboldogasszony stb.) szándékosan NEM
+    tartoznak ide - azoknál köznapon is mindkét olvasmány elhangzik,
+    nincs választás, hiába néz ki szerkezetileg ugyanúgy a forrásuk
+    (pontosan egy "olvasmány" + egy "szentlecke").
+
+    Args:
+        parts: Parts tömb feldolgozásra (None esetén változatlanul visszaadva)
+        level: A celebration rangja (pl. celebration['level']) - csak
+            level==5 esetén fut a függvény
+        dayofweek: A nap hétköznapja, 0 = vasárnap (pl. celebration['dayofWeek'])
+
+    Returns:
+        List[Any]: Az összevont parts tömb (vasárnap, nem level==5, vagy
+            nem megfelelő szerkezet esetén az eredeti, változatlan tömb)
+
+    Examples:
+        >>> parts = [
+        ...     {'short_title': 'olvasmány', 'ref': 'Mal 3,1-4'},
+        ...     {'short_title': 'zsoltár'},
+        ...     {'short_title': 'szentlecke', 'ref': 'Zsid 2,14-18'},
+        ...     {'short_title': 'alleluja'},
+        ... ]
+        >>> result = merge_weekday_choice_reading(parts, level='5', dayofweek=2)
+        >>> isinstance(result[0], list)
+        True
+        >>> [v['ref'] for v in result[0]]
+        ['Mal 3,1-4', 'Zsid 2,14-18']
+        >>> result[1]['short_title']
+        'zsoltár'
+        >>> result = merge_weekday_choice_reading(parts, level='5', dayofweek=0)
+        >>> isinstance(result[0], list)
+        False
+        >>> result = merge_weekday_choice_reading(parts, level='7', dayofweek=2)
+        >>> isinstance(result[0], list)
+        False
+    """
+    if not parts:
+        return parts
+    try:
+        szint = int(level)
+    except (TypeError, ValueError):
+        return parts
+    if szint != 5:
+        return parts
+    try:
+        het_nap = int(dayofweek)
+    except (TypeError, ValueError):
+        return parts
+    if het_nap == 0:
+        return parts
+
+    olvasmany_indexek = [
+        i for i, resz in enumerate(parts)
+        if isinstance(resz, dict) and resz.get('short_title') == 'olvasmány'
+    ]
+    szentlecke_indexek = [
+        i for i, resz in enumerate(parts)
+        if isinstance(resz, dict) and resz.get('short_title') == 'szentlecke'
+    ]
+    if len(olvasmany_indexek) != 1 or len(szentlecke_indexek) != 1:
+        return parts
+
+    olvasmany_idx = olvasmany_indexek[0]
+    szentlecke_idx = szentlecke_indexek[0]
+    uj_parts = list(parts)
+    szentlecke_resz = uj_parts.pop(szentlecke_idx)
+    if szentlecke_idx < olvasmany_idx:
+        olvasmany_idx -= 1
+    uj_parts[olvasmany_idx] = [uj_parts[olvasmany_idx], szentlecke_resz]
+    return uj_parts
+
+
 def ensure_title_field(parts: List[Any]) -> List[Any]:
     """
     Biztosítja, hogy minden part-nak legyen "title" kulcsa (akár null
