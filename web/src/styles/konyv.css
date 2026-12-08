@@ -558,6 +558,25 @@ a {
   :root {
     --betumeret-alap: 1.125rem;
   }
+
+  /* Mobilon a függőleges hely drága (nem a vízszintes) - a .nap-cime és a
+     .navigacio együttes térköze desktopon elférne, de mobilon annyira
+     lenyomja az érdemi tartalmat (pl. a direktórium-kártyát), hogy az
+     csak a képernyő feléig ér le elsőre - lásd a felhasználó
+     visszajelzését és a csatolt képernyőképet. */
+  .nap-cime {
+    margin-top: var(--ter-s);
+  }
+
+  .navigacio {
+    padding-top: 0.25rem;
+    padding-bottom: 0.25rem;
+  }
+
+  .elofej {
+    padding-top: 0.25rem;
+    padding-bottom: 0.25rem;
+  }
 }
 
 /* A Mise nézetre mutató linkek ideiglenes elrejtése - a lap marad, él,
