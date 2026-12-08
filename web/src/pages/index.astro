@@ -11,10 +11,11 @@ import CimlapKartyak from "../components/CimlapKartyak.astro";
 import DirektoriumKartya from "../components/DirektoriumKartya.astro";
 import NapLink from "../components/NapLink.astro";
 import TetelElonezet from "../components/TetelElonezet.astro";
+import InfoResz from "../components/InfoResz.astro";
 import { addNap, datumIso } from "../lib/datum";
 import { hetKulcsa } from "../lib/hetek";
 import { magyarDatumEvNelkul, nagyKezdobetu } from "../lib/format";
-import { olvasmanyokReszek, vanErdemiKulonbseg } from "../lib/parts";
+import { infoReszek, olvasmanyokReszek, vanErdemiKulonbseg } from "../lib/parts";
 import { unneplesSlugok } from "../lib/unnep";
 import { maBuildkor, napAdat } from "../data/batyu";
 
@@ -62,7 +63,8 @@ const maUnneplesek = maUnneplesekNyers.map(({ celebration: cel, slug }) => {
   const koznapiReszek = olvasmanyokReszek(cel.parts);
   const sajatReszek = cel.parts2 ? olvasmanyokReszek(cel.parts2) : null;
   const vanSajat = sajatReszek !== null && vanErdemiKulonbseg(koznapiReszek, sajatReszek);
-  return { cel, slug, koznapiReszek, sajatReszek, vanSajat };
+  const infok = infoReszek(cel.parts);
+  return { cel, slug, koznapiReszek, sajatReszek, vanSajat, infok };
 });
 
 const maDuplikaltForras: (number | null)[] = maUnneplesek.map((u, i) => {
@@ -97,7 +99,7 @@ const maDuplikaltForras: (number | null)[] = maUnneplesek.map((u, i) => {
       <>
         <DirektoriumKartya nap={maAdat} linkelveANapra={false} nezetLinkek />
 
-        {maUnneplesek.map(({ cel, koznapiReszek, sajatReszek, vanSajat }, i) => {
+        {maUnneplesek.map(({ cel, koznapiReszek, sajatReszek, vanSajat, infok }, i) => {
           const forrasIdx = maDuplikaltForras[i];
           const koznapiTartalom = forrasIdx === null ? (
             koznapiReszek.map((p) => <TetelElonezet part={p} />)
@@ -109,6 +111,7 @@ const maDuplikaltForras: (number | null)[] = maUnneplesek.map((u, i) => {
           return (
             <section class="ne-torjon" style="max-width: var(--mertek); margin: 0 auto var(--ter-l);">
               {maUnneplesek.length > 1 && <h2 style="font-size:1.1rem;">{nagyKezdobetu(cel.name)}</h2>}
+              {infok.map((p) => <InfoResz resz={p} />)}
               {vanSajat ? (
                 <>
                   <h2 class="olvasmanyok-cimsor" id={`ma-koznapi-${i}`}>Köznapi olvasmányok</h2>

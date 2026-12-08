@@ -15,10 +15,11 @@ import Konyv from "../../layouts/Konyv.astro";
 import DirektoriumKartya from "../../components/DirektoriumKartya.astro";
 import NapLink from "../../components/NapLink.astro";
 import TetelElonezet from "../../components/TetelElonezet.astro";
+import InfoResz from "../../components/InfoResz.astro";
 import { addNap, datumIso, parseIso } from "../../lib/datum";
 import { hetKulcsa, hetNapjai } from "../../lib/hetek";
 import { magyarDatum, nagyKezdobetu } from "../../lib/format";
-import { olvasmanyHelyekTomoren, olvasmanyokReszek, vanErdemiKulonbseg } from "../../lib/parts";
+import { infoReszek, olvasmanyHelyekTomoren, olvasmanyokReszek, vanErdemiKulonbseg } from "../../lib/parts";
 import { unneplesSlugok } from "../../lib/unnep";
 import { ablakban, ablakEleje, ablakNapjai, maBuildkor, mindenNap, napAdat } from "../../data/batyu";
 
@@ -104,7 +105,8 @@ const unnepAdatok = unneplesek.map(({ celebration: cel, slug }) => {
   const koznapiReszek = olvasmanyokReszek(cel.parts);
   const sajatReszek = cel.parts2 ? olvasmanyokReszek(cel.parts2) : null;
   const vanSajat = sajatReszek !== null && vanErdemiKulonbseg(koznapiReszek, sajatReszek);
-  return { cel, slug, koznapiReszek, sajatReszek, vanSajat };
+  const infok = infoReszek(cel.parts);
+  return { cel, slug, koznapiReszek, sajatReszek, vanSajat, infok };
 });
 
 const duplikaltForras: (number | null)[] = unnepAdatok.map((u, i) => {
@@ -155,7 +157,7 @@ const duplikaltForras: (number | null)[] = unnepAdatok.map((u, i) => {
 
       <DirektoriumKartya nap={nap} linkelveANapra={false} />
 
-      {unnepAdatok.map(({ cel, slug, koznapiReszek, sajatReszek, vanSajat }, i) => {
+      {unnepAdatok.map(({ cel, slug, koznapiReszek, sajatReszek, vanSajat, infok }, i) => {
         const miseCel = slug ? `${base}${datum}/mise/${slug}/` : `${base}${datum}/mise/`;
         const olvCel = slug ? `${base}${datum}/olvasmanyok/${slug}/` : `${base}${datum}/olvasmanyok/`;
         const forrasIdx = duplikaltForras[i];
@@ -173,6 +175,7 @@ const duplikaltForras: (number | null)[] = unnepAdatok.map((u, i) => {
               <a href={miseCel} class="mise-link">Mise</a>
               <a href={olvCel}>Olvasmányok</a>
             </p>
+            {infok.map((p) => <InfoResz resz={p} />)}
             {vanSajat ? (
               <>
                 <h2 class="olvasmanyok-cimsor" id={`koznapi-${i}`}>Köznapi olvasmányok</h2>

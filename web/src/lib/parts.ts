@@ -106,6 +106,13 @@ export function hivekKonyorgeseReszek(parts: Part[] | undefined): Part[] {
   return szures(parts, [HIVEK_KONYORGESE_CIM]);
 }
 
+/** Az "info" tétel(ek) - rövid, szabad szöveges megjegyzés (pl. "ennek az
+ *  emléknapnak saját olvasmányai vannak") - lásd a felhasználó kérését:
+ *  csak a napi címlapon jelenik meg, a Mise/Olvasmányok lapon nem. */
+export function infoReszek(parts: Part[] | undefined): Part[] {
+  return szures(parts, ["info"]);
+}
+
 /**
  * Egy hívek könyörgése változat választó-címkéje: a `title`, vagy ha
  * nincs, a `text` első néhány szava (HTML-jelölés nélkül).

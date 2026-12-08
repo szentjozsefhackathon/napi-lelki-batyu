@@ -1,0 +1,58 @@
+---
+/**
+ * InfoResz.astro - egy "info" short_title-ű tétel (rövid, szabad szöveges
+ * megjegyzés, pl. "Ennek az emléknapnak saját olvasmányai vannak.") a
+ * napi címlapon - lásd a felhasználó kérését: csak itt jelenik meg, a
+ * Mise/Olvasmányok lapon nem (azokon az `olvasmanyokReszek`/`miseReszek`
+ * fehérlista eleve kiszűri).
+ *
+ * Szándékosan NEM `<details>`/`<summary>` (nincs "legördülés"): a
+ * felhasználó kérése szerint ez egyetlen, mindig látható szöveg a cím
+ * mellett - a `ref` mezőnek fenntartjuk a helyet (pl. egy jövőbeli CIC-
+ * hivatkozáshoz), de ma a forrásban sehol nincs kitöltve.
+ */
+import { vezetoValtozat } from "../lib/parts";
+import { torzsHtml } from "../lib/szoveg";
+import type { Part } from "../data/tipusok";
+
+interface Props {
+  resz: Part;
+}
+
+const { resz: nyersResz } = Astro.props;
+// Az "info" a mai adatban sosem alternatíva-lista, de a vezetoValtozat()
+// a biztonság kedvéért feloldja, ha mégis az lenne (lásd a Part típust).
+const resz = vezetoValtozat(nyersResz);
+---
+
+<div class="info-resz ne-torjon">
+  {resz.title && <p class="info-cim">{resz.title}</p>}
+  {resz.ref && <p class="info-ref">{resz.ref}</p>}
+  {resz.text && <p class="info-szoveg" set:html={torzsHtml(resz.text)} />}
+</div>
+
+<style>
+  .info-resz {
+    max-width: var(--mertek);
+    margin: 0 auto var(--ter-l);
+    padding: 0 var(--ter-m);
+  }
+
+  .info-cim {
+    color: var(--rubrika);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin: 0 0 0.3em;
+  }
+
+  .info-ref {
+    font-style: italic;
+    color: var(--tinta-halvany);
+    margin: 0 0 0.3em;
+  }
+
+  .info-szoveg {
+    margin: 0;
+  }
+</style>
