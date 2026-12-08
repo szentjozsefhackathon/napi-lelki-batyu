@@ -45,19 +45,24 @@
                     "text": "Istenünk, te élő kövekből, választottaidból\nemelsz örök hajlékot fölséges nevednek.\nAdd, hogy Egyházadat bőkezűen töltse el\n\taz ajándékozó Szentlélek,\nés hívő népedből egyre inkább felépüljön\n\ta mennyei Jeruzsálem.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké.<br><br>\n<i>Vagy:</i><br>\nIstenünk, te Egyháznak nevezted népedet.\nAdd, hogy az a közösség, amely nevedben egybegyűlt,\ncsak téged szolgáljon, szeressen és kövessen;\nés vezetéseddel jusson el a megígért mennyei hazába.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké.\n",
                     "title": null
                 },
-                {
-                    "short_title": "Infó",
-                    "text": "Amikor ez az ünnep nem vasárnapra esik, az evangélium előtt csak egy olvasmányt olvasunk, bármelyiket választva az itt következők közül",
-                    "title": null
-                },
-                {
-                    "short_title": "olvasmány",
-                    "ref": "Ez 47,1-2.8-9.12",
-                    "teaser": "Láttam a templomból fakadt vizet, és akikhez eljutott ez a víz, meggyógyultak.",
-                    "title": "OLVASMÁNY Ezekiel próféta könyvéből",
-                    "text": "Száműzetésünk huszonötödik esztendejében az Úr eljött isteni látomásban, és egy angyal odavezetett a jeruzsálemi templom kapuja elé. Láttam, hogy a küszöb alól víz fakadt, a ház keleti oldalán, keletre nézett ugyanis a templom főbejárata. A víz az épülettől jobbra folyt le, az oltártól dél felé. Azután az angyal kivitt az északi kapun, s a külső kapun kívül fekvő útra vezetett, amely keletre visz. És íme, jobbról forrás tört elő! <br>\nKísérőm így szólt: „A keleti vidék felé indul ez a víz, tehát keletre, onnét majd lehömpölyög a sivatag felé; a sivatagtól zúg tovább le a Holt-tengerig. Ez a víz a sós tengervizet is egészségessé teszi. Amerre árad e folyó, minden lény élni fog! Ahová eljut ez a víz, igen sok lesz a hal; amit csak öntöz e folyó, minden virulni fog! A folyó mentén mindkét parton sok gyümölcsfa nő: lombjuk le nem hull, és gyümölcsük nem fogy el. Havonként érik friss gyümölcsük, mert vizük a szentélyből fakad, gyümölcsük étel, lombjuk pedig orvosság lesz.”",
-                    "ending": "Ez az Isten igéje."
-                },
+                [
+                    {
+                        "short_title": "olvasmány",
+                        "ref": "Ez 47,1-2.8-9.12",
+                        "teaser": "Láttam a templomból fakadt vizet, és akikhez eljutott ez a víz, meggyógyultak.",
+                        "title": "OLVASMÁNY Ezekiel próféta könyvéből",
+                        "text": "Száműzetésünk huszonötödik esztendejében az Úr eljött isteni látomásban, és egy angyal odavezetett a jeruzsálemi templom kapuja elé. Láttam, hogy a küszöb alól víz fakadt, a ház keleti oldalán, keletre nézett ugyanis a templom főbejárata. A víz az épülettől jobbra folyt le, az oltártól dél felé. Azután az angyal kivitt az északi kapun, s a külső kapun kívül fekvő útra vezetett, amely keletre visz. És íme, jobbról forrás tört elő! <br>\nKísérőm így szólt: „A keleti vidék felé indul ez a víz, tehát keletre, onnét majd lehömpölyög a sivatag felé; a sivatagtól zúg tovább le a Holt-tengerig. Ez a víz a sós tengervizet is egészségessé teszi. Amerre árad e folyó, minden lény élni fog! Ahová eljut ez a víz, igen sok lesz a hal; amit csak öntöz e folyó, minden virulni fog! A folyó mentén mindkét parton sok gyümölcsfa nő: lombjuk le nem hull, és gyümölcsük nem fogy el. Havonként érik friss gyümölcsük, mert vizük a szentélyből fakad, gyümölcsük étel, lombjuk pedig orvosság lesz.”",
+                        "ending": "Ez az Isten igéje."
+                    },
+                    {
+                        "short_title": "szentlecke",
+                        "ref": "1Kor 3,9c-11.16-17",
+                        "teaser": "Ti Isten temploma vagytok! ",
+                        "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből",
+                        "text": "Testvéreim! <br>\nTi Isten épülete vagytok. Mint bölcs építőmester az Istentől nekem juttatott kegyelemmel megvetettem az alapokat; de más épít rá. Ügyeljen azonban mindenki, hogyan épít rá! A lerakott alapon kívül, amely Jézus Krisztus, mást senki sem rakhat.<br>\nNem tudjátok, hogy ti Isten temploma vagytok, és Isten Lelke lakik bennetek? És aki Isten templomát lerontja, azt Isten elpusztítja. Isten temploma ugyanis szent, és ti vagytok az!",
+                        "ending": "Ez az Isten igéje."
+                    }
+                ],
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 45,2-3.5-6.8-9",
@@ -72,14 +77,6 @@
                     "alleluiaValasz": false,
                     "text": "Válasz: <b>Csörgedező patakok vidítják Isten városát, * a Magasságbelinek Szentséges lakóhelyét.</b> (Vö. 5. vers. - 9. tónus.)<br>\nElőénekes: Isten az erőnk és menedékünk, * biztos segítségünk, mikor minket szorongatnak.<br>\nEzért nem félünk, ha megrendül a föld alattunk, * és a hegyek elmerülnek a mély tengerbe.<br>\nHívek: <b>Csörgedező patakok vidítják Isten városát, * a Magasságbelinek Szentséges lakóhelyét.</b><br>\nE: A folyók ágai vidítják Isten városát, * a fölséges Isten szent hajlékát.<br>\nMeg nem inog, mert Isten lakja, * kora hajnaltól oltalmazza.<br>\nH: <b>Csörgedező patakok vidítják Isten városát, * a Magasságbelinek Szentséges lakóhelyét.</b><br>\nE: Velünk van az erős Isten: * Jákob Istene a menedékünk.<br>\nJöjjetek és lássátok az Úrnak tetteit, * melyeket végbevitt az egész földön.<br>\nH: <b>Csörgedező patakok vidítják Isten városát, * a Magasságbelinek Szentséges lakóhelyét.</b>",
                     "title": null
-                },
-                {
-                    "short_title": "szentlecke",
-                    "ref": "1Kor 3,9c-11.16-17",
-                    "teaser": "Ti Isten temploma vagytok! ",
-                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből",
-                    "text": "Testvéreim! <br>\nTi Isten épülete vagytok. Mint bölcs építőmester az Istentől nekem juttatott kegyelemmel megvetettem az alapokat; de más épít rá. Ügyeljen azonban mindenki, hogyan épít rá! A lerakott alapon kívül, amely Jézus Krisztus, mást senki sem rakhat.<br>\nNem tudjátok, hogy ti Isten temploma vagytok, és Isten Lelke lakik bennetek? És aki Isten templomát lerontja, azt Isten elpusztítja. Isten temploma ugyanis szent, és ti vagytok az!",
-                    "ending": "Ez az Isten igéje."
                 },
                 {
                     "short_title": "alleluja",
