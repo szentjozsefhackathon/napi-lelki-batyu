@@ -1343,11 +1343,6 @@
             },
             [
                 {
-                    "short_title": "Infó",
-                    "teaser": "Ennek az emléknapnak saját olvasmányai vannak.",
-                    "text": "Ennek az emléknapnak saját olvasmányai vannak."
-                },
-                {
                     "short_title": "szentlecke",
                     "ref": "2Tim 1,1-8",
                     "teaser": "Eszembe jut a benned lévő, képmutatás nélküli hit.",
@@ -1638,7 +1633,7 @@
             {
                 "short_title": "olvasmány",
                 "ref": "Mal 3,1-4",
-                "teaser": "Hamarosan belép szentélyébe az Úr, akit kerestek. ",                
+                "teaser": "Hamarosan belép szentélyébe az Úr, akit kerestek. ",
                 "title": "OLVASMÁNY Malakiás próféta könyvéből",
                 "text": "Ezt mondja az Úr, a mi Istenünk: „Íme, elküldöm hírnökömet, hogy elkészítse előttem az utat.  Hamarosan belép szentélyébe az Úr, akit kerestek, és a szövetség angyala, aki után vágyakoztok. Lám, már jön is! – mondja a Seregek Ura. De ki tudja majd elviselni jövetele napját? És ki maradhat állva, amikor megjelenik? Mert olyan, mint az olvasztók tüze és a ványolók lúgja. Leül, mint az ezüstolvasztó és tisztító mester. Megtisztítja Lévi fiait, megnemesíti őket, mint az aranyat és az ezüstöt szokás, hogy igazságban mutassanak be áldozatot az Úrnak.”<br>\nJúda és Jeruzsálem áldozata tetszeni fog akkor az Úrnak, éppúgy, mint a régmúlt időkben, mint az első években.",
                 "ending": "Ez az Isten igéje."
@@ -5659,10 +5654,6 @@
         "name": "Szűz Mária,  keresztények segítsége",
         "parts": [
             {
-                "short_title": "Infó",
-                "text": "Ennek az emléknapnak saját olvasmányai vannak."
-            },
-            {
                 "short_title": "olvasmány",
                 "ref": "Iz 9,1-6",
                 "teaser": "Gyermek születik és Fiú adatik nekünk.",
@@ -6682,10 +6673,6 @@
         "igenaptarId": "06-11",
         "name": "Szent Barnabás apostol",
         "parts": [
-            {
-                "short_title": "Infó",
-                "text": "Ennek az emléknapnak saját olvasmányai vannak."
-            },
             {
                 "short_title": "szentlecke",
                 "ref": "ApCsel 11,21b-26;13,1-3",
@@ -9126,10 +9113,6 @@
         "name": "Szent Joakim és Szent Anna a Boldogságos Szűz Mária szülei",
         "parts": [
             {
-                "short_title": "Infó",
-                "text": "Ennek az emléknapnak saját olvasmányai vannak."
-            },
-            {
                 "short_title": "olvasmány",
                 "ref": "Sir 44,1.10-15 (+ ahol ünnep: 1Pét 3,1-9)",
                 "teaser": "Nevük él, nemzedékről nemzedékre. ",
@@ -9249,10 +9232,6 @@
         "igenaptarId": "07-29",
         "name": "Szent Márta, Szent Mária és Szent Lázár",
         "parts": [
-            {
-                "short_title": "Infó",
-                "text": "Ennek az emléknapnak saját olvasmányai vannak."
-            },
             {
                 "short_title": "szentlecke",
                 "ref": "1Jn 4,7-16",
@@ -9788,10 +9767,6 @@
                 "text": "Istenünk, te egyszülött Fiad dicsőséges színeváltozásakor\nMózes és Illés tanúságtételével\nerősítetted meg hitünk szent titkait,\nés csodálatos reménységet nyújtottál,\nhogy gyermekeiddé fogadsz minket.\nAdd meg nekünk,\nhogy szeretett Fiad szavára hallgatva,\ntársörökösei lehessünk Krisztusnak.\nAki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
             },
             {
-                "short_title": "Infó",
-                "text": "Ha ez az ünnep nem esik vasárnapra, akkor az evangélium előtt csak az egyiket olvassuk az alábbi két olvasmány közül."
-            },
-            {
                 "short_title": "olvasmány",
                 "ref": "Dán 7,9-10.13-14",
                 "teaser": "Ruhája fehér volt, mint a hó. ",
@@ -10112,17 +10087,19 @@
             },
             [
                 {
-                    "short_title": "olvasmány (újabb szentek olvasmányai)",
+                    "short_title": "olvasmány",
                     "ref": "Oz 2,16b.17b.21-22",
                     "teaser": "Eljegyezlek magamnak örökre.",
+                    "cause": "Újabb szentek olvasmányai",
                     "title": "OLVASMÁNY Ozeás próféta könyvéből",
                     "text": "Ezt mondja az Úr:<br>\nÍme, én kivezetem őt a pusztába, hogy a szívéhez szóljak, hogy úgy válaszoljon, mint ifjúsága napjaiban; mint azokban a napokban amikor feljött Egyiptom földjéről.<br>\nEljegyezlek magamnak örökre, eljegyezlek igazsággal és igazságossággal, jósággal és könyörülettel; eljegyezlek magamnak hűséggel, és te majd megtudod, hogy én vagyok az Úr!",
                     "ending": "Ez az Isten igéje."
                 },
                 {
-                    "short_title": "olvasmány (szentek olvasmányai)",
+                    "short_title": "olvasmány",
                     "ref": "Zsid 10,32-36",
                     "teaser": "Oly sok szenvedésben és küzdelemben helytálltatok.",
+                    "cause": "Szentek olvasmányai",
                     "title": "SZENTLECKE a Zsidókhoz írt levélből",
                     "text": "Testvéreim! <br>\nEmlékezzetek vissza az elmúlt időkre, amikor megvilágosodástok után annyi küzdelemben és szenvedésben helytálltatok! Egyrészt a gyalázatnak és zaklatásnak kitéve, nevetség tárgyává lettetek; másrészt részvéttel kísértétek azokat, akikkel így bántak. Együtt szenvedtetek a foglyokkal, és vagyonotok elrablását is örömmel viseltétek el abban a tudatban, hogy értékesebb és maradandóbb javakkal rendelkeztek.\nEzért ne veszítsétek el bizalmatokat, hiszen nagy jutalom jár érte! Állhatatosaknak kell lennetek, hogy Isten akaratát teljesítve elnyerjétek az ígéretet.",
                     "ending": "Ez az Isten igéje."
@@ -10130,14 +10107,16 @@
             ],
             [
                 {
-                    "short_title": "zsoltár (újabb szentek olvasmányai)",
+                    "short_title": "zsoltár",
                     "ref": "Zsolt 44,11-12.14-15.16-17",
+                    "cause": "Újabb szentek olvasmányai",
                     "teaser": "Válasz: <b>Halljad, leányom, és figyelj, * füledet hajlítsd szavamra!</b> 11. vers.<br>\nVagy: <b>Íme, jön a Vőlegény: * menjetek az Úr Krisztus elé!</b> (Vö. Mt 25,6).",
                     "text": "Válasz: <b>Halljad, leányom, és figyelj, * füledet hajlítsd szavamra!</b> 11. vers.<br>\nVagy: <b>Íme, jön a Vőlegény: * menjetek az Úr Krisztus elé!</b> (Vö. Mt 25,6).<br>\nElőénekes: Halljad, leányom, figyelj szavamra, * felejtsd el népedet és atyád házát.<br>\nSzépségedet kívánja a király, * mert ő a te urad, hódolj előtte. <br>\nHívek: Halljad, leányom, és figyelj, * füledet hajlítsd szavamra!<br>\nVagy: Íme, jön a Vőlegény: * menjetek az Úr Krisztus elé!<br>\nE: Belül a királylány csupa szépség, * arannyal van átszőve ruhája. <br>\nSzínpompás ruhában vezetik a királyhoz, * szüzek követik, és barátnői kísérik útján.<br>\nH: Halljad, leányom, és figyelj, * füledet hajlítsd szavamra!<br> \nVagy: Íme, jön a Vőlegény: * menjetek az Úr Krisztus elé!<br>\nE: Ujjongó örömmel vonulnak, * bevonulnak a király házába. <br>\nAtyáid helyett fiaid lesznek, * az egész földön fejedelmekké teszed őket.<br>\nH: Halljad, leányom, és figyelj, * füledet hajlítsd szavamra!<br>\nVagy: Íme, jön a Vőlegény: * menjetek az Úr Krisztus elé!"
                 },
                 {
-                    "short_title": "zsoltár (szentek olvasmányai)",
+                    "short_title": "zsoltár",
                     "ref": "Válasz: <b>Hálát adok az Úrnak * minden időben!</b> 2a. vers.<br>\nVagy: <b>Ízleljétek és lássátok, * milyen édes az Úr.</b> 9a. vers.",
+                    "cause": "Szentek olvasmányai",
                     "teaser": "Újabb Szentek Olvasmányai",
                     "text": "Válasz: <b>Hálát adok az Úrnak * minden időben!</b> 2a. vers.<br>\nVagy: <b>Ízleljétek és lássátok, * milyen édes az Úr.</b> 9a. vers.<br>\nElőénekes: Minden időben áldom az Urat, * dicséretét szüntelenül zengi ajkam.<br>\nLelkem az Úrban dicsekszik, * hallják meg ezt a szelídek és örvendezzenek.<br>\nHívek: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr.<br>\nE: Magasztaljátok az Urat énvelem, * dicsőítsük az ő nevét mindnyájan.<br>\nKerestem az Urat, és ő meghallgatott engem, * és kiragadott minden rettegésből.<br>\nH: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr.<br>\nE: Megvilágosultok, ha az Úrra néztek, * és arcotokat nem éri szégyen.<br>\nAz Úr meghallgatta a szegényt, aki hozzá kiáltott, * és minden szorongatásából kiszabadította.<br>\nH: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr.<br>\nE: Az Úr angyala minden istenfélőt körülsáncol, * és megszabadítja őt.<br>\nÍzleljétek és lássátok, milyen édes az Úr, * boldog az az ember, aki őbenne bízik.<br>\nH: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr.<br>\nE: Féljétek az Urat, ti, szentjei, * mert semmit sem nélkülöznek az istenfélők.<br>\nA gazdagok nyomorognak és éheznek, * de akik az Urat keresik, nem szűkölködnek.<br>\nH: Hálát adok az Úrnak * minden időben!<br>\nVagy: Ízleljétek és lássátok, * milyen édes az Úr."
                 }
@@ -10150,17 +10129,19 @@
             },
             [
                 {
-                    "short_title": "evangélium (újabb szentek olvasmányai)",
+                    "short_title": "evangélium",
                     "ref": "Mt 25,1-13",
                     "teaser": "Íme, jön a Vőlegény! Menjetek eléje! ",
+                    "cause": "Újabb szentek olvasmányai",
                     "title": "† EVANGÉLIUM Szent Máté könyvéből",
                     "text": "Abban az időben Jézus a következő példabeszédet mondta tanítványainak:<br>\nA mennyek országa olyan, mint az a tíz szűz, akik vették lámpáikat, és kimentek a vőlegény elé. Öten közülük balgák voltak, öten pedig okosak. A balgák fogták a lámpásukat, de olajat nem vittek magukkal; az okosak azonban korsóikban olajat is vittek lámpásaikhoz. Késett a vőlegény, s ők mind elálmosodtak és elaludtak. Az éjszaka közepén egyszerre kiáltás hangzott: „Íme, a vőlegény! Menjetek eléje!” Erre a szüzek mindnyájan fölébredtek és felszították lámpásaikat. A balgák kérték az okosakat: „Adjatok az olajotokból, mert lámpásaink kialvóban vannak!” Az okosak ezt válaszolták: „Nem lehet, nehogy nekünk is, nektek is kevés legyen. Inkább menjetek el a kereskedőkhöz, és vegyetek magatoknak!” Míg azok vásárolni mentek, megérkezett a vőlegény, és akik készen voltak, bementek vele a menyegzőre; az ajtó pedig bezárult. Később megérkezett a többi szűz is. Így szóltak: „Uram, Uram! Nyiss ajtót nekünk!” De ő így válaszolt: „Bizony, mondom nektek, nem ismerlek titeket!”<br>\nVirrasszatok tehát, mert nem ismeritek sem a napot, sem az órát!",
                     "ending": "Ezek az evangélium igéi."
                 },
                 {
-                    "short_title": "evangélium (szentek olvasmányai)",
+                    "short_title": "evangélium",
                     "ref": "Jn 15,9-17",
                     "teaser": "Arra rendeltelek benneteket, hogy elmenjetek és gyümölcsöt hozzatok.",
+                    "cause": "Szentek olvasmányai",
                     "title": "† EVANGÉLIUM Szent János könyvéből",
                     "text": "Jézus így tanított az utolsó vacsorán:<br>\n„Amint engem szeret az Atya, úgy szeretlek én is titeket. Maradjatok meg az én szeretetemben!<br>\nHa megtartjátok parancsaimat, megmaradtok szeretetemben, ahogy én is megtartottam Atyám parancsait, és megmaradok az ő szeretetében.<br>\nEzeket azért mondtam nektek, hogy az én örömöm legyen bennetek, és örömötök ezzel teljes legyen.<br>\nAz az én parancsom, hogy szeressétek egymást, amint én szerettelek titeket! Nagyobb szeretete senkinek sincs annál, mint annak, aki életét adja barátaiért. Ti barátaim vagytok, ha megteszitek, amit parancsolok nektek.\nNem mondalak titeket többé szolgának, mert a szolga nem tudja, mit tesz az ura. Barátaimnak mondalak benneteket, mert mindazt, amit hallottam Atyámtól, tudtul adtam nektek.<br>\nNem ti választottatok engem, hanem én választottalak titeket; és arra rendeltelek, hogy elmenjetek és gyümölcsöt hozzatok: maradandó gyümölcsöt. Bármit kértek az Atyától az én nevemben, megadja nektek.<br>\nAzt parancsolom nektek, hogy szeressétek egymást!”",
                     "ending": "Ezek az evangélium igéi."
@@ -11061,10 +11042,6 @@
         "name": "Boldogságos Szűz Mária királynő",
         "parts": [
             {
-                "short_title": "Infó",
-                "text": "Ennek az emléknapnak saját olvasmányai vannak."
-            },
-            {
                 "short_title": "olvasmány",
                 "ref": "Iz 9,1-6",
                 "teaser": "Gyermek születik és Fiú adatik nekünk.",
@@ -11537,10 +11514,6 @@
         "igenaptarId": "08-29",
         "name": "Keresztelő Szent János vértanúsága",
         "parts": [
-            {
-                "short_title": "Infó",
-                "text": "Ennek az emléknapnak saját olvasmányai vannak."
-            },
             {
                 "short_title": "olvasmány",
                 "ref": "Jer 1,17-19",
@@ -12021,10 +11994,6 @@
         "name": "Szűz Mária szent Neve",
         "parts": [
             {
-                "short_title": "Infó",
-                "text": "Ennek az emléknapnak saját olvasmányai vannak."
-            },
-            {
                 "short_title": "olvasmány",
                 "ref": "Sir 24,23-31",
                 "teaser": "Mária reménységünk az életre és minden erényre.",
@@ -12264,10 +12233,6 @@
         "igenaptarId": "09-15",
         "name": "A fájdalmas Szűzanya",
         "parts": [
-            {
-                "short_title": "Infó",
-                "text": "Ennek az emléknapnak saját olvasmányai vannak."
-            },
             {
                 "short_title": "szentlecke",
                 "ref": "Zsid 5,7-9",
@@ -12549,7 +12514,7 @@
         "name": "Kim Taegon Szent András áldozópap,\nCsong Haszang Szent Pál és társaik  vértanúk",
         "parts": [
             {
-                "short_title": "Infó",
+                "short_title": "info",
                 "text": "A Notitiae „liturgikus közlöny” 2015-ös száma szerint az olvasmány: Bölcs 3,1-9. A kék Szentek Olvasmányai könyvben viszont még a régi van benne.  "
             },
             {
@@ -12962,7 +12927,7 @@
             "name": "Szent Vencel vértanú",
             "parts": [
                 {
-                    "short_title": "Infó",
+                    "short_title": "info",
                     "text": "A Notitiae „liturgikus közlöny” 2015-ös száma szerint az olvasmány: 2Mak 7,1-2.9-14. A kék Szentek Olvasmányai könyvben viszont még a régi van benne."
                 },
                 {
@@ -13328,10 +13293,6 @@
         "name": "Szent Őrzőangyalok",
         "parts": [
             {
-                "short_title": "Infó",
-                "text": "Ennek az emléknapnak saját olvasmányai vannak."
-            },
-            {
                 "short_title": "olvasmány",
                 "ref": "Kiv 23,20-23a",
                 "teaser": "Angyalom előtted fog járni és vezet. ",
@@ -13562,10 +13523,6 @@
         "igenaptarId": "10-07",
         "name": "Rózsafüzér Királynője",
         "parts": [
-            {
-                "short_title": "Infó",
-                "text": "Ennek az emléknapnak saját olvasmányai vannak."
-            },
             {
                 "short_title": "szentlecke",
                 "ref": "ApCsel 1,12-14",
@@ -14539,7 +14496,7 @@
         "name": "Boldog IV. Károly király",
         "parts": [
             {
-                "short_title": "Infó",
+                "short_title": "info",
                 "text": "Az Esztergom-Budapesti Főegyházmegyében."
             },
             {
@@ -15098,15 +15055,20 @@
         "name": "Halottak napja",
         "parts": [
             {
+                "short_title": "info",
+                "text": "A misék, amelyek itt következnek, a miséző tetszése szerint választhatók. Ha november 2-a vasárnapra esik, a mise a halottak napjáról veendő.<br>A misekönyv három szövegváltozatot tartalmaz, mi az elsőt közöljük."
+            },
+
+            {
                 "short_title": "kezdőének",
-                "text": "<i>A misék, amelyek itt következnek, a miséző tetszése szerint választhatók. Ha november 2-a vasárnapra esik, a mise a halottak napjáról veendő.<br>A misekönyv három szövegváltozatot tartalmaz, mi az elsőt közöljük.</i><br><br>\nAmint Krisztus meghalt és feltámadt,\nugyanúgy feltámasztja Isten azokat is,\nakik Jézusban hunytak el;\nés ahogyan Ádámban minden ember meghal,\nugyanúgy Krisztusban mindenki örök életre támad. (1Tessz 4,14; 1Kor 15,22)"
+                "text": "Amint Krisztus meghalt és feltámadt,\nugyanúgy feltámasztja Isten azokat is,\nakik Jézusban hunytak el;\nés ahogyan Ádámban minden ember meghal,\nugyanúgy Krisztusban mindenki örök életre támad. (1Tessz 4,14; 1Kor 15,22)"
             },
             {
                 "short_title": "könyörgés",
                 "text": "Mennyei Atyánk, hallgasd meg jóságosan imádságunkat,\namikor húsvéti hittel valljuk,\nhogy szent Fiad a halálból életre támadt.\nKérünk, erősítsd bennünk azt a reménységet,\nhogy elhunyt híveidnek is megadod a boldog feltámadást.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
             },
             {
-                "short_title": "Infó",
+                "short_title": "info",
                 "text": "Az olvasmányokat a <b>Szentmise Olvasmányai Gyászmisékhez</b> c. könyvből szabadon vehetjük. Ezekből közlünk itt két-két változatot."
             },
             {
@@ -16128,10 +16090,6 @@
         "igenaptarId": "11-21",
         "name": "A Boldogságos Szűz Mária bemutatása a templomban",
         "parts": [
-            {
-                "short_title": "Infó",
-                "text": "Ennek az emléknapnak saját olvasmányai vannak."
-            },
             {
                 "short_title": "olvasmány",
                 "ref": "Zak 2,14-17",
@@ -18449,10 +18407,6 @@
                     "text": "Istenünk, te az emberi természet méltóságát\ncsodálatosan megalkottad,\nés még csodálatosabban megújítottad.\nAdd, kérünk, hogy részesedjünk Fiad istenségében,\naki kegyesen részese lett emberségünknek.\nAki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
                 },
                 {
-                    "short_title": "Infó",
-                    "text": "Karácsony napjának összes olvasmánya egyetlen fájlban letölthető az <a href=\"https://igenaptar.katolikus.hu/karacsonyi_miseolvasmanyok.pdf\"> alábbi linkről</a>."
-                },
-                {
                     "short_title": "olvasmány",
                     "ref": "Iz 52,7-10",
                     "teaser": "Meglátja a föld minden határa, hogy szabadítást szerez Istenünk.",
@@ -19242,10 +19196,6 @@
         "igenaptarId": "05-20a",
         "name": "Boldogságos Szűz Mária az Egyház Anyja – E",
         "parts": [
-            {
-                "short_title": "Infó",
-                "text": "Ennek az emléknapnak (pünkösdvasárnap utáni hétfő) saját olvasmányai vannak."
-            },
             {
                 "short_title": "olvasmány",
                 "ref": "Ter 3,9-15.20 v. ApCsel 1,12-14",
