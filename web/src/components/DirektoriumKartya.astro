@@ -15,10 +15,11 @@
 import NapLink from "./NapLink.astro";
 import BunbanatJel from "./BunbanatJel.astro";
 import ProPopuloJel from "./ProPopuloJel.astro";
-import { magyarDatum } from "../lib/format";
+import { magyarDatumRovidenHaAzEv } from "../lib/format";
 import { szinHatter, szinSzegelyKell } from "../lib/liturgikus";
 import { olvasmanyHelyekTomoren, olvasmanyokReszek, vanErdemiKulonbseg } from "../lib/parts";
 import { unneplesSlugok } from "../lib/unnep";
+import { maBuildkor } from "../data/batyu";
 import type { NapAdat } from "../data/tipusok";
 
 interface Props {
@@ -43,6 +44,7 @@ const unneplesek = unneplesSlugok(nap);
 // ugyanaz az érték, mert dátum alapján számolt), NEM az unneplesek.map()
 // belsejében, hogy ne ismétlődjön ünneplésenként.
 const dayOfPenance = nap.celebration[0].dayOfPenance;
+const datumSzoveg = magyarDatumRovidenHaAzEv(nap.date.ISO, maBuildkor().getFullYear());
 ---
 
 <div class="direktorium-kartya">
@@ -50,10 +52,10 @@ const dayOfPenance = nap.celebration[0].dayOfPenance;
     <span class="direktorium-datum-szoveg">
       {linkelveANapra ? (
         <NapLink iso={nap.date.ISO} href={`${base}${nap.date.ISO}/`}>
-          {magyarDatum(nap.date.ISO)}, {nap.date.dayofWeekText}
+          {datumSzoveg}, {nap.date.dayofWeekText}
         </NapLink>
       ) : (
-        <>{magyarDatum(nap.date.ISO)}, {nap.date.dayofWeekText}</>
+        <>{datumSzoveg}, {nap.date.dayofWeekText}</>
       )}
       {" "}
       <ProPopuloJel proPopulo={nap.date.proPopulo} />
