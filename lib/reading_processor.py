@@ -387,15 +387,20 @@ def findReadings(
         # 9. Ünnep adatainak frissítése az olvasmánnyal
         possibility = best_match
     
-    # Title frissítése
+    # Title frissítése - a rangot jelző zárójeles toldalék ("(főünnep)",
+    # "(ünnep)", "(emléknap)", "(tetszés szerinti emléknap)") hasznos
+    # infó, de a "köznap" és a "saját szöveg" (belső, technikai
+    # típuscímke, nem liturgikus rang) csak technikai szemét a címben -
+    # lásd a felhasználó visszajelzését (RR-2: "Húsvéthétfő (köznap)",
+    # "Nagypéntek (saját szöveg)").
+    NEM_JELZENDO_TIPUSOK = {'köznap', 'saját szöveg'}
     if possibility.get('name'):
-        if lelki_batyu.get('date', {}).get('dayofWeek') != '0' or \
-           celebration.get('celebrationType') != 'köznap':
+        if celebration.get('celebrationType') in NEM_JELZENDO_TIPUSOK:
+            celebration['title'] = celebration.get('name')
+        else:
             celebration['title'] = (
                 f"{celebration.get('name')} ({celebration.get('celebrationType')})"
             )
-        else:
-            celebration['title'] = celebration.get('name')
     
     # Parts hozzáadása
     if 'parts' in possibility:
