@@ -6,10 +6,13 @@
  * heti direktórium, napi címlap, Mise, Olvasmányok) ebből származik, hogy a
  * könyv-tipográfia egységes maradjon.
  *
- * A navigáció tartalmát a hívó oldal adja a "navigacio" slot-on keresztül,
- * mert nézetenként más (pl. a napi lapon előző/következő nap, a heti
- * nézetben lapozó) - lásd a terv "A generálási ablak következményei"
- * szakaszát: minden nap-hivatkozás a NapLink komponensen megy keresztül.
+ * EGY alsó menüsáv van (lásd RR-13 a todolistben: korábban két külön sáv
+ * volt - a lap saját, lapvégi "navigacio" bekezdése ÉS ez a lábléc -,
+ * ami feleslegesen duplázta a helyet). A sorrend: Címlap (mindig), utána
+ * a hívó lap saját, egyedi linkjei a "navigacio" named slot-on keresztül
+ * (pl. a Mise lapon "Napi címlap" + "Olvasmányok"), végül a fő menü
+ * maradék elemei (Naptár, Mi ez?). Ha egy lapnak nincs saját linkje, a
+ * slot üresen marad, a sáv akkor is helyes (Címlap · Naptár · Mi ez?).
  */
 import "@fontsource/eb-garamond/400.css";
 import "@fontsource/eb-garamond/400-italic.css";
@@ -105,20 +108,15 @@ const jsonLdLista = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
   <body>
     {elofej && <p class="elofej">{elofej}</p>}
 
-    <nav class="navigacio csak-kepernyon">
-      <slot name="navigacio" />
-    </nav>
-
     <main>
       <slot />
     </main>
 
     <footer class="navigacio csak-kepernyon">
-      <slot name="lablec">
-        <a href={base}>Címlap</a>
-        <a href={`${base}naptar/${naptarEv}/`}>Naptár</a>
-        <a href={`${base}mi-ez/`}>Mi ez?</a>
-      </slot>
+      <a href={base}>Címlap</a>
+      <slot name="navigacio" />
+      <a href={`${base}naptar/${naptarEv}/`}>Naptár</a>
+      <a href={`${base}mi-ez/`}>Mi ez?</a>
     </footer>
 
     {jelmagyarazat && (

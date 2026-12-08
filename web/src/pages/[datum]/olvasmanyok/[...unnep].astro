@@ -92,11 +92,12 @@ const seoLeiras =
           {hivekReszek.map((p) => <Tetel part={p} />)}
         </div>
       )}
-
-      <p class="navigacio csak-kepernyon">
-        <a href={`${base}${datum}/`}>Napi címlap</a>
-        <a href={miseUrl} class="mise-link">Mise</a>
-      </p>
     </>
+  )}
+  {mod !== "valaszto" && (
+    <Fragment slot="navigacio">
+      <a href={`${base}${datum}/`}>Napi címlap</a>
+      <a href={miseUrl} class="mise-link">Mise</a>
+    </Fragment>
   )}
 </Konyv>

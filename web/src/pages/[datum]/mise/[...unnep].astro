@@ -95,11 +95,12 @@ const seoLeiras =
           );
         })
       )}
-
-      <p class="navigacio csak-kepernyon">
-        <a href={`${base}${datum}/`}>Napi címlap</a>
-        {olvUrl && <a href={olvUrl}>Olvasmányok</a>}
-      </p>
     </>
+  )}
+  {mod !== "valaszto" && (
+    <Fragment slot="navigacio">
+      <a href={`${base}${datum}/`}>Napi címlap</a>
+      {olvUrl && <a href={olvUrl}>Olvasmányok</a>}
+    </Fragment>
   )}
 </Konyv>
