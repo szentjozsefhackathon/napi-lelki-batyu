@@ -10,10 +10,15 @@ Ez a script ellenőrzi, hogy az igenaptar.json fájl:
 5. Minden érintett évhez megvan-e a static/{year}.json, {year}_simple.json,
    {year}_index.json
 
-Emellett (tisztán informatív lépés) beolvassa a generate.py
-hibanaplóját (readings/errors.txt), csoportosítva kiírja konzolra, és ha
-GitHub Actions-ben fut (GITHUB_STEP_SUMMARY env var), a job summary-ba
-is beleírja markdown-ban - ez sosem befolyásolja a validálás eredményét.
+Emellett (két tisztán informatív lépés, egyik sem befolyásolja a
+validálás eredményét):
+- összegyűjti, van-e a generált adatban olyan short_title, amit a
+  frontend egyik nézete (web/src/lib/parts.ts fehérlistái) sem jelenít
+  meg - ilyenkor az a rész csendben eltűnik a kimenetből (lásd RR-23);
+- beolvassa a generate.py hibanaplóját (readings/errors.txt),
+  csoportosítva.
+Mindkettő kiírásra kerül konzolra, és ha GitHub Actions-ben fut
+(GITHUB_STEP_SUMMARY env var), a job summary-ba is markdown-ban.
 
 Ezt a CI (validate-pr.yml, static.yml) a generate.py helyett futtatja: a
 static/ és napi_batyuk/ generált tartalma kézzel, lokálisan generált és
@@ -41,7 +46,7 @@ import re
 import sys
 import argparse
 from pathlib import Path
-from typing import List, Tuple
+from typing import Dict, List, Tuple
 
 from lib import error_handler
 
@@ -56,6 +61,126 @@ except ImportError:
 _LOG_LINE_PATTERN = re.compile(r"^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}\.\d+ -- (.*)$")
 # Az üzenet elején opcionális "{dátum}: " kontextus-prefix (set_context miatt)
 _CONTEXT_PREFIX_PATTERN = re.compile(r"^(\d{4}-\d{2}-\d{2}): (.*)$")
+
+# A frontend nézetei ezeket a short_title-eket jelenítik meg - lásd
+# web/src/lib/parts.ts (MISE_TETELEK, OLVASMANYOK_TETELEK,
+# HIVEK_KONYORGESE_CIM) és web/src/components/InfoResz.astro ("info", a
+# napi címlapon). Ha ez a lista és a TS-oldali fehérlisták szétcsúsznak,
+# ezt a listát is frissíteni kell - lásd RR-23 a todolistben. Az
+# "életrajz" NEM kell ide: azt a generátor (part_processor.remove_biography)
+# már a generálás során kiveszi, sosem kerül a napi_batyuk/ kimenetbe.
+RENDERELT_SHORT_TITLEK = {
+    "kezdőének", "könyörgés", "felajánló könyörgés", "prefáció",
+    "áldozási ének", "áldozás utáni könyörgés",
+    "olvasmány", "zsoltár", "szentlecke", "evangélium előtti vers",
+    "alleluja", "szekvencia", "passió", "evangélium",
+    "egyetemes könyörgések",
+    "info",
+}
+
+
+def _reszek_bejarasa(parts):
+    """Rekurzívan bejárja a parts (és a beágyazott lista-alternatívák)
+    minden dict-elemét - lásd a hasonló mintát part_processor.py-ban."""
+    for resz in parts or []:
+        if isinstance(resz, list):
+            yield from _reszek_bejarasa(resz)
+        elif isinstance(resz, dict):
+            yield resz
+            if isinstance(resz.get("parts"), list):
+                yield from _reszek_bejarasa(resz["parts"])
+
+
+def collect_uncovered_short_titles(napi_batyuk_dir: str) -> List[Tuple[str, int, str]]:
+    """
+    A generált napi_batyuk/*.json fájlokban előforduló, a frontend egyik
+    fehérlistája (RENDERELT_SHORT_TITLEK) által sem lefedett short_title-ek
+    összegyűjtése - lásd RR-23 a plans/2016-12-06-todolist.md-ben. A null
+    short_title is idetartozik ("(nincs short_title)" címkével).
+
+    Args:
+        napi_batyuk_dir (str): A napi {date}.json fájlok mappája
+
+    Returns:
+        List[Tuple[str, int, str]]: (short_title címke, előfordulások
+            száma, egy példa "fájlnév | ünnep neve" formában), gyakoriság
+            szerint csökkenő sorrendben.
+    """
+    szamlalo: Dict[str, int] = {}
+    peldak: Dict[str, str] = {}
+
+    for path in sorted(Path(napi_batyuk_dir).glob("*.json")):
+        try:
+            with open(path, encoding="utf-8") as f:
+                nap = json.load(f)
+        except (json.JSONDecodeError, OSError):
+            continue
+        for cel in nap.get("celebration", []):
+            for kulcs in ("parts", "parts2"):
+                for resz in _reszek_bejarasa(cel.get(kulcs)):
+                    cim = resz.get("short_title")
+                    if cim in RENDERELT_SHORT_TITLEK:
+                        continue
+                    cimke = cim if cim is not None else "(nincs short_title)"
+                    szamlalo[cimke] = szamlalo.get(cimke, 0) + 1
+                    if cimke not in peldak:
+                        peldak[cimke] = f"{path.name} | {cel.get('name', '?')}"
+
+    return sorted(
+        ((cimke, n, peldak[cimke]) for cimke, n in szamlalo.items()),
+        key=lambda t: -t[1],
+    )
+
+
+def print_short_title_coverage_summary(napi_batyuk_dir: str) -> None:
+    """
+    A short_title-fedettség (lásd collect_uncovered_short_titles)
+    kiírása - konzolra mindig, és ha a GITHUB_STEP_SUMMARY környezeti
+    változó be van állítva (GitHub Actions), markdown formában abba a
+    fájlba is.
+
+    Ez tisztán informatív lépés: sosem állítja a validálás
+    eredményét/exit code-ját, csak láthatóvá teszi, ha a readings/
+    forrásban olyan short_title jelenik meg (pl. elgépelés, vagy a
+    cause mező helyett a short_title-be írt zárójeles megjegyzés),
+    aminek a frontend egyik nézete sem adott kezelést - ilyenkor az a
+    rész csendben eltűnik a megjelenítésből.
+
+    Args:
+        napi_batyuk_dir (str): A napi {date}.json fájlok mappája
+    """
+    print(f"\n7. short_title-fedettség ellenőrzése (web/src/lib/parts.ts fehérlistái)")
+
+    talalatok = collect_uncovered_short_titles(napi_batyuk_dir)
+
+    if not talalatok:
+        print("   ✓ Minden generált short_title megjelenik valamelyik nézeten")
+        return
+
+    print(f"   ⚠ {len(talalatok)} olyan short_title, amit egyik nézet fehérlistája sem fed le:")
+    for cimke, n, pelda in talalatok:
+        print(f"      {n:4d}x  {cimke!r}  (pl. {pelda})")
+
+    summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+    if not summary_path:
+        return
+
+    lines = [
+        "## ⚠️ short_title-fedettség",
+        "",
+        f"**{len(talalatok)}** olyan `short_title` van a generált adatban, amit "
+        "egyik nézet (`web/src/lib/parts.ts` fehérlistái) sem jelenít meg. Ez "
+        "tisztán informatív - nem buktatja el a validálást.",
+        "",
+    ]
+    for cimke, n, pelda in talalatok:
+        lines.append(f"- **{n}×** `{cimke}` (pl. {pelda})")
+
+    try:
+        with open(summary_path, "a", encoding="utf-8") as f:
+            f.write("\n".join(lines) + "\n")
+    except (IOError, OSError) as e:
+        print(f"   ⚠ Nem sikerült írni a GITHUB_STEP_SUMMARY fájlba: {e}")
 
 
 def _parse_error_log(path: Path) -> List[Tuple[str, str]]:
@@ -105,7 +230,7 @@ def print_error_log_summary(error_log_path: str) -> None:
     Args:
         error_log_path (str): A readings/errors.txt elérési útja
     """
-    print(f"\n7. Generálási figyelmeztetések ({error_log_path})")
+    print(f"\n8. Generálási figyelmeztetések ({error_log_path})")
 
     path = Path(error_log_path)
     entries = _parse_error_log(path) if path.exists() else []
@@ -372,11 +497,15 @@ def validate_igenaptar(igenaptar_path: str, schema_path: str, napi_batyuk_dir: s
         print(f"   ✗ HIBA: üres vagy hibás JSON évi összesítő fájl(ok)ban: {', '.join(invalid_year_files)}")
         error_count += 1
 
-    # 7. Legutóbbi generate.py-futás figyelmeztetéseinek összefoglalása
+    # 7. short_title-fedettség ellenőrzése (tisztán informatív, nem
+    # befolyásolja az error_count-ot - lásd RR-23 a todolistben)
+    print_short_title_coverage_summary(napi_batyuk_dir)
+
+    # 8. Legutóbbi generate.py-futás figyelmeztetéseinek összefoglalása
     # (tisztán informatív, nem befolyásolja az error_count-ot)
     print_error_log_summary(errors_log_path)
 
-    # 8. Összefoglalás
+    # 9. Összefoglalás
     print(f"\n" + "=" * 60)
     
     if error_count > 0:
