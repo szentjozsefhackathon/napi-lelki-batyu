@@ -143,7 +143,7 @@ function unnepSorKent(nap: NapAdat) {
                 const nagyBetus = Number(cel.level) < 7;
                 return (
                   <p class="naptar-unnep">
-                    {vagy && <span class="vagy">VAGY </span>}
+                    {vagy && <><span class="vagy vagy-naptar">VAGY</span>{" "}</>}
                     {szin && (
                       <span
                         class="szin-pont"

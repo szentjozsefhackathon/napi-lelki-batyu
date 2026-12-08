@@ -406,6 +406,13 @@ a {
   font-style: italic;
 }
 
+/* A naptár-nézet ünneplés-elválasztó "VAGY"-ja NE legyen dőlt (lásd a
+   felhasználó visszajelzését) - a .vagy színét megtartja, csak a
+   dőltséget oldja fel. */
+.vagy-naptar {
+  font-style: normal;
+}
+
 /* --- Radiós ref-választó (olvasmány/szentlecke/evangélium, ha több
    szabadon választható van, pl. 2026-12-21 Kaníziusz Szent Péter) - lásd
    Tetel.astro radiosValaszto ÉS TetelElonezet.astro (napi lap előnézete).
