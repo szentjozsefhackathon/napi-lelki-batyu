@@ -295,16 +295,15 @@ a {
 /* A "Lektor:" saját sora után a fohászok, lásd Tetel.astro
    egyetemesHtml() - sima <p>-k (nem <ol>-lista), mert a sorszám a
    szövegnek maga a része ("1.", nem a lista natív számozása). A teljes
-   blokk a "Lektor:"/"Pap:" sorokhoz képest beljebb húzva (margin-left),
-   és a sorszám még ezen belül is kiáll balra (text-indent), hogy a
-   többsoros fohász folytatása a szöveg - nem a sorszám - alá igazodjon.
-   A nagyobb specificitás (.tetel-torzs p.egyetemes-kerelem) kell, hogy
-   felülírja a fenti, általános ".tetel-torzs p" margót - ugyanaz az ok,
-   mint a .tetel-bekezdes-nél feljebb. */
+   blokk a "Lektor:"/"Pap:" sorokhoz képest beljebb húzva (margin-left) -
+   a folytatósor NEM kap külön (hanging-indent-szerű) behúzást, a
+   felhasználó kérése szerint egyszerűen a sorszám alá/mellé igazodik,
+   mint egy sima bekezdés. A nagyobb specificitás
+   (.tetel-torzs p.egyetemes-kerelem) kell, hogy felülírja a fenti,
+   általános ".tetel-torzs p" margót - ugyanaz az ok, mint a
+   .tetel-bekezdes-nél feljebb. */
 .tetel-torzs p.egyetemes-kerelem {
   margin: 0 0 0.5em 2.8em;
-  padding-left: 1.4em;
-  text-indent: -1.4em;
 }
 
 .egyetemes-cimke {
@@ -576,6 +575,13 @@ a {
   .elofej {
     padding-top: 0.25rem;
     padding-bottom: 0.25rem;
+  }
+
+  /* Mobilon az egyetemes könyörgések fohászai (RR-16) egyáltalán nem
+     húzódnak be - a keskeny, amúgy is szűkös vízszintes helyen a "Lektor:"
+     sorral egy szintben kezdődnek, nem csak a folytatósoruk. */
+  .tetel-torzs p.egyetemes-kerelem {
+    margin-left: 0;
   }
 }
 
