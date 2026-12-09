@@ -12,7 +12,7 @@ import ProPopuloJel from "../../../components/ProPopuloJel.astro";
 import { datumIso } from "../../../lib/datum";
 import { magyarDatumEvNelkul, rovidJelzes } from "../../../lib/format";
 import { rangRovidSzoveg, szinHatter, szinSzegelyKell } from "../../../lib/liturgikus";
-import { olvasmanyHelyekTomoren, vanErdemiKulonbseg, olvasmanyokReszek } from "../../../lib/parts";
+import { hivekKonyorgeseReszek, olvasmanyHelyekTomoren, vanErdemiKulonbseg, olvasmanyokReszek } from "../../../lib/parts";
 import { maBuildkor, mindenNap } from "../../../data/batyu";
 import type { NapAdat } from "../../../data/tipusok";
 
@@ -81,7 +81,13 @@ function unnepSorKent(nap: NapAdat) {
     const vanValasztas =
       sajatOlv !== null &&
       vanErdemiKulonbseg(olvasmanyokReszek(cel.parts), olvasmanyokReszek(cel.parts2));
-    return { cel, koznapiOlv, sajatOlv, vanValasztas, vagy: i > 0 };
+    // Diagnosztikai jelzés (a felhasználó kérésére): van-e "egyetemes
+    // könyörgések" short_title-ű rész ennél az ünneplésnél - akár a
+    // köznapi, akár a saját (parts2) oldalon.
+    const vanEgyetemesKonyorges =
+      hivekKonyorgeseReszek(cel.parts).length > 0 ||
+      (cel.parts2 ? hivekKonyorgeseReszek(cel.parts2).length > 0 : false);
+    return { cel, koznapiOlv, sajatOlv, vanValasztas, vagy: i > 0, vanEgyetemesKonyorges };
   });
 }
 ---
@@ -138,7 +144,7 @@ function unnepSorKent(nap: NapAdat) {
               </small>
             </td>
             <td>
-              {unnepSorKent(nap).map(({ cel, koznapiOlv, sajatOlv, vanValasztas, vagy }) => {
+              {unnepSorKent(nap).map(({ cel, koznapiOlv, sajatOlv, vanValasztas, vagy, vanEgyetemesKonyorges }) => {
                 const szin = szinHatter(cel.colorId);
                 const nagyBetus = Number(cel.level) < 7;
                 const rang = rangRovidSzoveg(cel.celebrationType);
@@ -175,6 +181,9 @@ function unnepSorKent(nap: NapAdat) {
                     )}
                     {(cel.gloria || cel.credo) && (
                       <small> · {[cel.gloria, cel.credo].filter((s): s is string => Boolean(s)).map(rovidJelzes).join(" · ")}</small>
+                    )}
+                    {vanEgyetemesKonyorges && (
+                      <small class="dolt"> · EK</small>
                     )}
                   </p>
                 );
