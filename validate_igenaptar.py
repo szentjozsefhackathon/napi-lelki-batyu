@@ -9,6 +9,9 @@ Ez a script ellenőrzi, hogy az igenaptar.json fájl:
 4. Minden benne szereplő naphoz megvan-e a napi_batyuk/{date}.json napi fájl
 5. Minden érintett évhez megvan-e a static/{year}.json, {year}_simple.json,
    {year}_index.json
+6. A readings/*.json-ban minden `sharedRef` hivatkozás feloldható-e a
+   megosztott katalógusokban (T-5) - EZ BUKTATÓ, mert egy feloldhatatlan
+   hivatkozás hiányzó liturgikus szöveget jelentene a kimenetben.
 
 Emellett (két tisztán informatív lépés, egyik sem befolyásolja a
 validálás eredményét):
@@ -18,7 +21,9 @@ validálás eredményét):
 - beolvassa a generate.py hibanaplóját (readings/errors.txt),
   csoportosítva.
 Mindkettő kiírásra kerül konzolra, és ha GitHub Actions-ben fut
-(GITHUB_STEP_SUMMARY env var), a job summary-ba is markdown-ban.
+(GITHUB_STEP_SUMMARY env var), a job summary-ba is markdown-ban. A
+sharedRef-ellenőrzés (6.) az árva (senki által nem hivatkozott)
+katalógus-tételeket is jelzi, de csak informatívan.
 
 Ezt a CI (validate-pr.yml, static.yml) a generate.py helyett futtatja: a
 static/ és napi_batyuk/ generált tartalma kézzel, lokálisan generált és
@@ -40,6 +45,7 @@ Opciók:
     --errors-log FILE  : A generate.py hibanaplója (alapértelmezés: readings/errors.txt)
 """
 
+import glob
 import json
 import os
 import re
@@ -49,6 +55,7 @@ from pathlib import Path
 from typing import Dict, List, Tuple
 
 from lib import error_handler
+from lib.data_loader import MEGOSZTOTT_KATALOGUS_FAJLOK, loadSharedCatalogs
 
 try:
     import jsonschema
@@ -132,6 +139,122 @@ def collect_uncovered_short_titles(napi_batyuk_dir: str) -> List[Tuple[str, int,
     )
 
 
+def check_sharedref_resolvability(readings_dir: str = "readings") -> Tuple[List[str], List[str]]:
+    """
+    Minden readings/*.json fájlban (a megosztott katalógus-fájlokat
+    kivéve) megkeresi a `sharedRef`-es tételeket, és ellenőrzi, hogy
+    mindegyik feloldható-e a hozzá tartozó katalógusban (lásd
+    lib.data_loader.loadSharedCatalogs/resolveSharedRefs és a terv
+    "Feloldhatósági validálás" döntését, T-5).
+
+    EZ A LÉPÉS BUKTATÓ (nem informatív, mint a 7-8. lépés): egy
+    feloldhatatlan hivatkozás a generált kimenetben HIÁNYZÓ liturgikus
+    szöveget jelentene - ez önmagában hibának számít, nem csak
+    figyelmeztetésnek.
+
+    Args:
+        readings_dir (str): A readings/ mappa elérési útja
+
+    Returns:
+        Tuple[List[str], List[str]]: `(hibak, arva_cimek)` -
+            `hibak`: minden feloldhatatlan hivatkozás emberi olvasható
+            leírása (üres lista, ha minden feloldható);
+            `arva_cimek`: a katalógusokban szereplő, de SENKI által
+            nem hivatkozott címek - tisztán informatív, nem hiba.
+    """
+    katalogusok = loadSharedCatalogs()
+    hasznalt = {short_title: set() for short_title in katalogusok}
+    katalogus_fajlnevek = set(MEGOSZTOTT_KATALOGUS_FAJLOK.values())
+
+    hibak: List[str] = []
+
+    def bejar(obj, fajl):
+        if isinstance(obj, dict):
+            if "sharedRef" in obj:
+                short_title = obj.get("short_title")
+                katalogus = katalogusok.get(short_title)
+                if katalogus is None:
+                    hibak.append(
+                        f"{fajl}: ismeretlen short_title ('{short_title}') "
+                        f"egy sharedRef mellett ('{obj.get('sharedRef')}')"
+                    )
+                elif obj["sharedRef"] not in katalogus:
+                    hibak.append(
+                        f"{fajl}: feloldhatatlan sharedRef "
+                        f"'{obj['sharedRef']}' (short_title: '{short_title}')"
+                    )
+                else:
+                    hasznalt[short_title].add(obj["sharedRef"])
+            else:
+                for v in obj.values():
+                    bejar(v, fajl)
+        elif isinstance(obj, list):
+            for v in obj:
+                bejar(v, fajl)
+
+    for fn in sorted(glob.glob(f"{readings_dir}/*.json")):
+        if Path(fn).name in katalogus_fajlnevek:
+            continue
+        with open(fn, encoding="utf8") as f:
+            adat = json.load(f)
+        bejar(adat, fn)
+
+    arva_cimek = [
+        f"{short_title}: '{cim}'"
+        for short_title, katalogus in katalogusok.items()
+        for cim in katalogus
+        if cim not in hasznalt.get(short_title, set())
+    ]
+
+    return hibak, arva_cimek
+
+
+def print_sharedref_resolvability_check(readings_dir: str = "readings") -> bool:
+    """
+    A check_sharedref_resolvability() eredményének kiírása konzolra (és
+    GITHUB_STEP_SUMMARY esetén markdownba is, az árva címek listája
+    csak oda, informatívan). Visszaadja, hogy a lépés SIKERES volt-e
+    (nincs feloldhatatlan hivatkozás) - ez, a 7-8. lépéssel ellentétben,
+    befolyásolja a validálás végeredményét.
+    """
+    print(f"\n7. sharedRef-hivatkozások feloldhatósága")
+
+    hibak, arva_cimek = check_sharedref_resolvability(readings_dir)
+
+    if hibak:
+        print(f"   ✗ HIBA: {len(hibak)} feloldhatatlan sharedRef hivatkozás:")
+        for h in hibak:
+            print(f"      {h}")
+    else:
+        print("   ✓ Minden sharedRef hivatkozás feloldható")
+
+    if arva_cimek:
+        print(f"   ⚠ {len(arva_cimek)} katalógus-tételre senki nem hivatkozik (árva szöveg, informatív):")
+        for cim in arva_cimek:
+            print(f"      {cim}")
+
+    summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary_path and (hibak or arva_cimek):
+        lines = ["## sharedRef-hivatkozások feloldhatósága", ""]
+        if hibak:
+            lines.append(f"**✗ {len(hibak)}** feloldhatatlan hivatkozás (ez hibának számít):")
+            lines.extend(f"- {h}" for h in hibak)
+            lines.append("")
+        if arva_cimek:
+            lines.append(
+                f"**{len(arva_cimek)}** katalógus-tételre senki nem hivatkozik "
+                "(informatív, nem hiba):"
+            )
+            lines.extend(f"- {cim}" for cim in arva_cimek)
+        try:
+            with open(summary_path, "a", encoding="utf-8") as f:
+                f.write("\n".join(lines) + "\n")
+        except (IOError, OSError) as e:
+            print(f"   ⚠ Nem sikerült írni a GITHUB_STEP_SUMMARY fájlba: {e}")
+
+    return not hibak
+
+
 def print_short_title_coverage_summary(napi_batyuk_dir: str) -> None:
     """
     A short_title-fedettség (lásd collect_uncovered_short_titles)
@@ -149,7 +272,7 @@ def print_short_title_coverage_summary(napi_batyuk_dir: str) -> None:
     Args:
         napi_batyuk_dir (str): A napi {date}.json fájlok mappája
     """
-    print(f"\n7. short_title-fedettség ellenőrzése (web/src/lib/parts.ts fehérlistái)")
+    print(f"\n8. short_title-fedettség ellenőrzése (web/src/lib/parts.ts fehérlistái)")
 
     talalatok = collect_uncovered_short_titles(napi_batyuk_dir)
 
@@ -230,7 +353,7 @@ def print_error_log_summary(error_log_path: str) -> None:
     Args:
         error_log_path (str): A readings/errors.txt elérési útja
     """
-    print(f"\n8. Generálási figyelmeztetések ({error_log_path})")
+    print(f"\n9. Generálási figyelmeztetések ({error_log_path})")
 
     path = Path(error_log_path)
     entries = _parse_error_log(path) if path.exists() else []
@@ -497,15 +620,21 @@ def validate_igenaptar(igenaptar_path: str, schema_path: str, napi_batyuk_dir: s
         print(f"   ✗ HIBA: üres vagy hibás JSON évi összesítő fájl(ok)ban: {', '.join(invalid_year_files)}")
         error_count += 1
 
-    # 7. short_title-fedettség ellenőrzése (tisztán informatív, nem
+    # 7. sharedRef-hivatkozások feloldhatósága (T-5) - EZ BUKTATÓ, nem
+    # csak informatív: egy feloldhatatlan hivatkozás hiányzó liturgikus
+    # szöveget jelentene a kimenetben.
+    if not print_sharedref_resolvability_check():
+        error_count += 1
+
+    # 8. short_title-fedettség ellenőrzése (tisztán informatív, nem
     # befolyásolja az error_count-ot - lásd RR-23 a todolistben)
     print_short_title_coverage_summary(napi_batyuk_dir)
 
-    # 8. Legutóbbi generate.py-futás figyelmeztetéseinek összefoglalása
+    # 9. Legutóbbi generate.py-futás figyelmeztetéseinek összefoglalása
     # (tisztán informatív, nem befolyásolja az error_count-ot)
     print_error_log_summary(errors_log_path)
 
-    # 9. Összefoglalás
+    # 10. Összefoglalás
     print(f"\n" + "=" * 60)
     
     if error_count > 0:

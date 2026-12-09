@@ -22,6 +22,7 @@ Tipikus használat:
 
 import json
 import os
+import re
 import sys
 from typing import Any, Dict, Iterable, List, Optional
 
@@ -335,6 +336,136 @@ def loadLocalSolemnities(year: int) -> Dict[str, Dict[str, Any]]:
     return local_solemnities
 
 
+# short_title -> a readings/ mappa alatti fájlnév, ahol az adott
+# típusú tételek KÖZÖS (katalógusbeli) szövegei egy helyen állnak -
+# lásd plans/2026-12-09-kozos-szovegek-hivatkozassal.md "Kiterjesztés
+# prefációra" szakaszát: ez a nyilvántartás teszi a mechanizmust más
+# short_title-ekre (pl. "prefáció") is bővíthetővé, kódmódosítás
+# nélkül - csak egy sort kell ide felvenni, és el kell készíteni a
+# saját katalógus-fájlt.
+MEGOSZTOTT_KATALOGUS_FAJLOK = {
+    "egyetemes könyörgések": "egyetemes_konyorgesek.json",
+}
+
+# A megosztott katalógusban az "N." (elhunyt/pápa/püspök/ünnepelt szent
+# neve, amit a celebráns mond ki, nem mi) típus szerint tipizált,
+# kapcsos zárójeles helyőrzőként szerepel - lásd a terv "Az N. helyén
+# tipizált helyőrző" döntését. Az 1. FÁZISBAN (ez a kód) mindegyik sima
+# "N."-re oldódik fel, hogy a kimenet a migráció előttivel bitre azonos
+# maradjon; a 2. fázis (külön terv) fogja ténylegesen kitölteni őket.
+_HELYORZO_MINTA = re.compile(r"\{(pápa|püspök|elhunyt|szent)\}")
+
+
+def _helyorzoketFeloldja(ertek: Any) -> Any:
+    if isinstance(ertek, str):
+        return _HELYORZO_MINTA.sub("N.", ertek)
+    if isinstance(ertek, list):
+        return [_helyorzoketFeloldja(elem) for elem in ertek]
+    return ertek
+
+
+def loadSharedCatalogs() -> Dict[str, Dict[str, Dict[str, Any]]]:
+    """
+    A readings/*.json-ban `sharedRef`-fel hivatkozott közös
+    (katalógusbeli) szövegek betöltése, a MEGOSZTOTT_KATALOGUS_FAJLOK
+    nyilvántartás alapján.
+
+    Returns:
+        Dict[str, Dict[str, Dict[str, Any]]]: {short_title: {cím: blokk}} -
+            pl. `katalogusok["egyetemes könyörgések"]["33. AZ
+            EGYHÁZTANÍTÓKRÓL"]` a teljes `{title, intro, prayers, outro}`
+            blokk.
+
+    Raises:
+        FileNotFoundError / JSONDecodeError: lásd exit_with_error - egy
+            hiányzó vagy hibás katalógus-fájl leállítja a programot,
+            mint minden más readings-forrás.
+    """
+    katalogusok: Dict[str, Dict[str, Dict[str, Any]]] = {}
+    for short_title, fajlnev in MEGOSZTOTT_KATALOGUS_FAJLOK.items():
+        try:
+            with open(f'readings/{fajlnev}', encoding="utf8") as f:
+                lista = json.load(f)
+        except FileNotFoundError:
+            exit_with_error(f"Hiányzik a readings/{fajlnev} fájl")
+        except json.JSONDecodeError as e:
+            exit_with_error(f"Hibás JSON a readings/{fajlnev}-ben: {e}")
+        katalogusok[short_title] = {blokk["title"]: blokk for blokk in lista}
+    return katalogusok
+
+
+def resolveSharedRefs(
+    obj: Any,
+    katalogusok: Dict[str, Dict[str, Dict[str, Any]]],
+) -> None:
+    """
+    Rekurzívan bejárja obj-ot (dict vagy list - jellemzően egy teljes
+    katolikus_data fa), és minden `sharedRef` mezővel rendelkező
+    tételt IN-PLACE feltölt a megfelelő katalógus-blokkból
+    (loadSharedCatalogs eredménye).
+
+    Az ÜTKÖZÉS-SZABÁLY szerint (lásd a tervet): ha a hivatkozó tételben
+    egy mező (title/intro/prayers/outro) MÁR szerepel, az a helyi érték
+    MARAD - csak a hiányzó mezők töltődnek a katalógusból. Ez teszi
+    lehetővé a "részleges felülírást" (pl. egy adott nap saját intro-ja
+    a többi mezőt mégis megosztva hagyja).
+
+    A `sharedRef` kulcs a feloldás UTÁN eltűnik a tételből (ne
+    szivárogjon ki a generált kimenetbe - a cél a migráció előttivel
+    bitre azonos eredmény).
+
+    Feloldhatatlan hivatkozás (ismeretlen short_title vagy cím) NEM
+    marad néma: hibát jelez az error_handler-be (lásd a terv
+    "Feloldhatósági validálás" döntését - ott ugyanez CI-szinten,
+    buktatóan is ellenőrzött).
+
+    Args:
+        obj: a bejárandó struktúra (dict vagy list; más típuson nincs
+            teendő)
+        katalogusok: loadSharedCatalogs() eredménye
+
+    Returns:
+        None (in-place módosítás)
+
+    Examples:
+        >>> katalogusok = {"egyetemes könyörgések": {
+        ...     "X": {"title": "X", "intro": "I", "prayers": ["P"], "outro": "O"}
+        ... }}
+        >>> resz = {"short_title": "egyetemes könyörgések", "sharedRef": "X"}
+        >>> resolveSharedRefs(resz, katalogusok)
+        >>> resz == {"short_title": "egyetemes könyörgések", "title": "X",
+        ...          "intro": "I", "prayers": ["P"], "outro": "O"}
+        True
+        >>> helyi = {"short_title": "egyetemes könyörgések", "sharedRef": "X", "intro": "SAJÁT"}
+        >>> resolveSharedRefs(helyi, katalogusok)
+        >>> helyi["intro"]
+        'SAJÁT'
+        >>> helyi["outro"]
+        'O'
+    """
+    if isinstance(obj, dict):
+        if "sharedRef" in obj:
+            short_title = obj.get("short_title")
+            katalogus = katalogusok.get(short_title)
+            blokk = katalogus.get(obj["sharedRef"]) if katalogus else None
+            if blokk is None:
+                error(
+                    f"Feloldhatatlan sharedRef: '{obj.get('sharedRef')}' "
+                    f"(short_title: '{short_title}')"
+                )
+            else:
+                for mezo in ("title", "intro", "prayers", "outro"):
+                    if mezo not in obj:
+                        obj[mezo] = _helyorzoketFeloldja(blokk.get(mezo))
+            del obj["sharedRef"]
+        else:
+            for v in obj.values():
+                resolveSharedRefs(v, katalogusok)
+    elif isinstance(obj, list):
+        for v in obj:
+            resolveSharedRefs(v, katalogusok)
+
+
 def loadKatolikusData() -> Dict[str, Any]:
     """
     Katolikus liturgiás adatok betöltése a readings/ mappából.
@@ -433,6 +564,13 @@ def loadKatolikusData() -> Dict[str, Any]:
         exit_with_error("Hiányzik a readings/commentaries.json fájl")
     except json.JSONDecodeError as e:
         exit_with_error(f"Hibás JSON a readings/commentaries.json-ben: {e}")
-    
+
+    # A "sharedRef"-es (megosztott, katalógusbeli) szövegek feloldása -
+    # lásd loadSharedCatalogs/resolveSharedRefs docstringjét. Azért itt,
+    # a BETÖLTÉS végén, nem a parts-feldolgozó láncban (T-5 döntés):
+    # így a lánc többi lépése (pl. flatten_prayer_of_the_faithful) soha
+    # nem szembesül "sharedRef"-fel, mindig kész, feloldott blokkot kap.
+    resolveSharedRefs(katolikus_data, loadSharedCatalogs())
+
     print(" OK")
     return katolikus_data

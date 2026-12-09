@@ -24,6 +24,10 @@ napi-lelki-batyu/
 │   ├── olvasmanyok.json                    # Hétköznapi olvasmányok (I-II év)
 │   ├── szentek.json                        # Szentek saját olvasmányai
 │   ├── commentaries.json                   # Kommentárok
+│   ├── egyetemes_konyorgesek.json          # Közös egyetemes könyörgés-katalógus (T-5,
+│   │                                        # lásd lib.data_loader.loadSharedCatalogs) -
+│   │                                        # a readings/*.json-ban "sharedRef"-fel hivatkozott
+│   │                                        # tételek ide mutatnak, nem ismétlődnek
 │   └── errors.txt                          # Feldolgozási hibák napló
 │
 ├── static/                       # A "nagy" generált JSON (commitolt build-eredmény) +
@@ -155,9 +159,52 @@ data_loader.convertBreviarXml(2024)
 # Zsolozsma JSON betöltése
 breviar = data_loader.loadBreviarData(2024)
 
-# Readings JSON betöltése
+# Readings JSON betöltése - ez MÁR feloldja a "sharedRef"-es (közös
+# katalógusbeli) tételeket is, lásd lent
 readings = data_loader.loadKatolikusData()
+
+# A "sharedRef"-tel hivatkozott közös szövegek (pl. egyetemes könyörgések)
+# betöltése nyilvántartás szerint: {short_title: {cím: blokk}}
+katalogusok = data_loader.loadSharedCatalogs()
+
+# Egy "sharedRef"-es tétel (vagy egy teljes fa) feloldása IN-PLACE - a
+# loadKatolikusData() a betöltés végén már automatikusan meghívja ezt,
+# külön csak akkor kell, ha más forrásból épített adatfán dolgozol
+data_loader.resolveSharedRefs(readings, katalogusok)
 ```
+
+**Közös (katalógusbeli) szövegek hivatkozással (T-5)** - a `readings/*.json`-
+ban az ismétlődő szövegek (ma: `egyetemes könyörgések`, pl. "31. A
+VÉRTANÚKRÓL" 56 napon szó szerint ugyanaz) egyetlen katalógus-fájlban
+állnak (`readings/egyetemes_konyorgesek.json`, lista, `{title, intro,
+prayers, outro}` elemekkel), az eredeti helyükön pedig csak egy
+hivatkozás marad:
+```json
+{"short_title": "egyetemes könyörgések", "sharedRef": "31. A VÉRTANÚKRÓL"}
+```
+Ha egy adott napon a közös szöveg egy mezőjét (pl. `intro`-ban az
+ünnepelt szent neve) felül kell írni, az a hivatkozó tételben helyben
+megadható - a HIÁNYZÓ mezők jönnek csak a katalógusból:
+```json
+{"short_title": "egyetemes könyörgések", "sharedRef": "30. AZ APOSTOLOKRÓL",
+ "intro": "Kérjük, testvéreim, ..., hogy Szent Pál és a többi apostol..."}
+```
+A katalógusban az "N." (elhunyt/pápa/püspök/ünnepelt szent neve, amit a
+celebráns mond ki, nem a generátor) kapcsos zárójeles, típusos helyőrzőként
+szerepel - `{pápa}`, `{püspök}`, `{elhunyt}`, `{szent}`. Az 1. fázisban
+(a mostani állapot) ezek mindegyike sima `"N."`-re oldódik fel, a generált
+kimenet emiatt (a kanonikus-választás közben javított elírásokat
+leszámítva) a migráció előttivel megegyezik; egy későbbi 2. fázis fogja
+ténylegesen kitölteni őket (vagy pirosan megjeleníteni, ha nem tölthetők
+ki - lásd `plans/2026-12-09-kozos-szovegek-hivatkozassal.md`).
+
+A mechanizmus más `short_title`-re (pl. "prefáció") is bővíthető: csak egy
+sor a `data_loader.MEGOSZTOTT_KATALOGUS_FAJLOK` nyilvántartásban, és egy
+saját katalógus-fájl - a betöltő/feloldó kód nem módosul.
+
+**Feloldhatósági ellenőrzés**: a `validate_igenaptar.py` buktató lépésként
+(nem csak informatívan) ellenőrzi, hogy minden `sharedRef` feloldható-e -
+lásd ott a `check_sharedref_resolvability()` függvényt.
 
 #### 📦 `lib.data_transformer`
 ```python
@@ -228,7 +275,13 @@ Ez megvédi az alkalmazást attól, hogy hibás adatok kerüljenek az igenaptar.
 5. **Generált fájlok teljesség-ellenőrzése**:
    - Minden `igenaptar.json`-ban szereplő naphoz megvan-e a `napi_batyuk/{date}.json` napi fájl (érvényes, nem üres JSON)
    - Minden érintett évhez megvan-e a `static/{year}.json`, `{year}_simple.json`, `{year}_index.json` is
-6. **Generálási figyelmeztetések összefoglalása** (tisztán informatív,
+6. **sharedRef-hivatkozások feloldhatósága** (T-5, **ez is buktató**, nem
+   csak informatív): minden `readings/*.json`-beli `sharedRef` feloldható-e
+   a megfelelő katalógusban (`check_sharedref_resolvability()`) - egy
+   feloldhatatlan hivatkozás hiányzó liturgikus szöveget jelentene a
+   kimenetben. Informatívan a nem hivatkozott ("árva") katalógus-tételeket
+   is jelzi.
+7. **Generálási figyelmeztetések összefoglalása** (tisztán informatív,
    nem befolyásolja a validálás eredményét): beolvassa a `generate.py`
    hibanaplóját (`readings/errors.txt`), csoportosítva (pontosan egyező
    üzenet szerint, dátumlistával) kiírja konzolra, és ha GitHub
