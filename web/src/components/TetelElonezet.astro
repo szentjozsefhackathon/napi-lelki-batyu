@@ -68,8 +68,8 @@ const elonezetSzovegek = radiosValaszto ? valtozatok.map((v) => v.teaser ?? null
                 checked={i === 0}
               />
               <label for={`${radioCsoport}-${i}`} class="tetel-hely-valaszto">
+                {valtozatOka(valtozat) && <>{valtozatOka(valtozat)}: </>}
                 {valtozat.ref}
-                {valtozatOka(valtozat) && <small> ({valtozatOka(valtozat)})</small>}
               </label>
             </>
           ))}

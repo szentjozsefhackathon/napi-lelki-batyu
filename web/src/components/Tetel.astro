@@ -271,8 +271,8 @@ function valtozatHtml(reszCim: string, v: PartAdat, elonezetMod: boolean): strin
                 checked={i === 0}
               />
               <label for={`${radioCsoport}-${i}`} class="tetel-hely-valaszto">
+                {valtozatOka(valtozat) && <>{valtozatOka(valtozat)}: </>}
                 {valtozat.ref}
-                {valtozatOka(valtozat) && <small> ({valtozatOka(valtozat)})</small>}
               </label>
             </>
           ))}
