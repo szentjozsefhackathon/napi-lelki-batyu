@@ -65,3 +65,17 @@ export function magyarDatumRovidenHaAzEv(iso: string, ezAzEv: number): string {
 export function nagyKezdobetu(s: string): string {
   return s.length > 0 ? s[0].toUpperCase() + s.slice(1) : s;
 }
+
+/**
+ * "Dicsőség van"/"Hitvallás van" -> "Dicsőség"/"Hitvallás" - lásd a
+ * felhasználó kérését ("ha könnyű, akkor nem kell 'hitvallás van' csak
+ * annyi hogy 'hitvallás'"). SZŰKEN, csak a pontos "... van" végű alakra
+ * illesztve - a tagadó/feltételes alakokat (pl. "(Dicsőség nincs)",
+ * "(Hitvallás az egyházmegyében van, azon kívül nincs)") szándékosan
+ * érintetlenül hagyja, mert azok NEM erre a mintára végződnek (RR-6:
+ * közös hely a Mise lap és a naptár nézet között, lásd mindkettő
+ * használatát).
+ */
+export function rovidJelzes(szoveg: string): string {
+  return szoveg.endsWith(" van") ? szoveg.slice(0, -4) : szoveg;
+}

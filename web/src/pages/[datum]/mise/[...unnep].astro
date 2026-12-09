@@ -6,20 +6,10 @@
  */
 import Konyv from "../../../layouts/Konyv.astro";
 import Tetel from "../../../components/Tetel.astro";
-import { magyarDatum, nagyKezdobetu } from "../../../lib/format";
+import { magyarDatum, nagyKezdobetu, rovidJelzes } from "../../../lib/format";
 import { nezetUtvonalai, type NezetProps } from "../../../lib/nezetUtvonalak";
 import { miseReszek, partCime } from "../../../lib/parts";
 import { unneplesSlugok } from "../../../lib/unnep";
-
-/** "Dicsőség van"/"Hitvallás van" -> "Dicsőség"/"Hitvallás" - lásd a
- *  felhasználó kérését ("ha könnyű, akkor nem kell 'hitvallás van' csak
- *  annyi hogy 'hitvallás'"). SZŰKEN, csak a pontos "... van" végű alakra
- *  illesztve - a tagadó/feltételes alakokat (pl. "(Dicsőség nincs)",
- *  "(Hitvallás az egyházmegyében van, azon kívül nincs)") szándékosan
- *  érintetlenül hagyja, mert azok NEM erre a mintára végződnek. */
-function rovidJelzes(szoveg: string): string {
-  return szoveg.endsWith(" van") ? szoveg.slice(0, -4) : szoveg;
-}
 
 export async function getStaticPaths() {
   return nezetUtvonalai(miseReszek);

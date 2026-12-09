@@ -10,7 +10,7 @@ import NapLink from "../../../components/NapLink.astro";
 import BunbanatJel from "../../../components/BunbanatJel.astro";
 import ProPopuloJel from "../../../components/ProPopuloJel.astro";
 import { datumIso } from "../../../lib/datum";
-import { magyarDatumEvNelkul } from "../../../lib/format";
+import { magyarDatumEvNelkul, rovidJelzes } from "../../../lib/format";
 import { szinHatter, szinSzegelyKell } from "../../../lib/liturgikus";
 import { olvasmanyHelyekTomoren, vanErdemiKulonbseg, olvasmanyokReszek } from "../../../lib/parts";
 import { maBuildkor, mindenNap } from "../../../data/batyu";
@@ -163,7 +163,7 @@ function unnepSorKent(nap: NapAdat) {
                       <small>{koznapiOlv}</small>
                     )}
                     {(cel.gloria || cel.credo) && (
-                      <small> · {[cel.gloria, cel.credo].filter(Boolean).join(" · ")}</small>
+                      <small> · {[cel.gloria, cel.credo].filter((s): s is string => Boolean(s)).map(rovidJelzes).join(" · ")}</small>
                     )}
                   </p>
                 );

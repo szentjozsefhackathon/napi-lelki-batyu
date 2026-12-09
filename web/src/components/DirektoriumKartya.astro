@@ -15,7 +15,7 @@
 import NapLink from "./NapLink.astro";
 import BunbanatJel from "./BunbanatJel.astro";
 import ProPopuloJel from "./ProPopuloJel.astro";
-import { magyarDatumRovidenHaAzEv } from "../lib/format";
+import { magyarDatumRovidenHaAzEv, rovidJelzes } from "../lib/format";
 import { szinHatter, szinSzegelyKell } from "../lib/liturgikus";
 import { olvasmanyHelyekTomoren, olvasmanyokReszek, vanErdemiKulonbseg } from "../lib/parts";
 import { unneplesSlugok } from "../lib/unnep";
@@ -118,7 +118,7 @@ const datumSzoveg = magyarDatumRovidenHaAzEv(nap.date.ISO, maBuildkor().getFullY
             <>
               <br />
               <small>
-                {[cel.gloria, cel.credo].filter(Boolean).join(" · ")}
+                {[cel.gloria, cel.credo].filter((s): s is string => Boolean(s)).map(rovidJelzes).join(" · ")}
               </small>
             </>
           )}
