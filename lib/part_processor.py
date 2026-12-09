@@ -635,6 +635,92 @@ def process_missing_endings(parts: List[Any]) -> List[Any]:
     return parts
 
 
+_OLVASMANY_SORSZAMOK = [
+    "első", "második", "harmadik", "negyedik", "ötödik", "hatodik", "hetedik",
+    "nyolcadik", "kilencedik", "tizedik",
+]
+
+
+def label_vigil_readings(parts: Optional[List[Any]]) -> Optional[List[Any]]:
+    """
+    Sorszámozott short_title ("első olvasmány", "második olvasmány", stb.)
+    azokon a napokon, ahol több "olvasmány" HELY is szerepel a parts
+    tömbben - a mai adatban kizárólag a húsvéti vigília érinti (hét
+    ótestamentumi olvasmány: az első kettő szabadon választható teljes/
+    rövidebb forma alternatíva-pár, a maradék öt önálló). Lásd a
+    felhasználó kérését (RR-20).
+
+    A sorszám a TELJES hely-sorrendet követi - egy alternatíva-lista (LIST,
+    szabadon választható teljes/rövidebb forma pár) egyetlen helynek számít,
+    és MINDEGYIK változata (mindkét/összes alternatíva) ugyanazt a sorszámot
+    kapja - ezért a vigílián az első hely "első olvasmány" (mindkét teljes/
+    rövidebb forma alternatíván), a 3-7. hely pedig önálló dict-ként
+    "harmadik olvasmány"-tól "hetedik olvasmány"-ig számozódik.
+
+    Az alternatíva-listáknál a rádiógombos választó (`radiosValasztoKell`,
+    `lib/parts.ts`) a sorszámozott short_title-eket is fel kell, hogy
+    ismerje - ezért az `OLVASMANY_JELLEGU` halmaz ott bővült az "első
+    olvasmány".."hetedik olvasmány" értékekkel.
+
+    Ha 2-nél kevesebb "olvasmány" HELY van összesen, a tömb változatlanul
+    visszatér - ez NEM fut le a köznapi egy-olvasmányos napokon.
+
+    Args:
+        parts: Parts tömb feldolgozásra (None esetén változatlanul visszaadva)
+
+    Returns:
+        List[Any]: A sorszámozott parts tömb (1 vagy 0 "olvasmány" hely
+            esetén az eredeti, változatlan tömb)
+
+    Examples:
+        >>> parts = [
+        ...     [
+        ...         {'short_title': 'olvasmány', 'title': 'OLVASMÁNY Mózes első könyvéből'},
+        ...         {'short_title': 'olvasmány', 'title': 'OLVASMÁNY Mózes első könyvéből', 'cause': 'rövidebb forma'},
+        ...     ],
+        ...     {'short_title': 'zsoltár'},
+        ...     {'short_title': 'olvasmány', 'title': 'OLVASMÁNY Mózes második könyvéből'},
+        ...     {'short_title': 'zsoltár'},
+        ...     {'short_title': 'olvasmány', 'title': 'OLVASMÁNY Izajás próféta könyvéből'},
+        ... ]
+        >>> result = label_vigil_readings(parts)
+        >>> [v['short_title'] for v in result[0]]
+        ['első olvasmány', 'első olvasmány']
+        >>> [v.get('short_title') for v in result if isinstance(v, dict)]
+        ['zsoltár', 'második olvasmány', 'zsoltár', 'harmadik olvasmány']
+    """
+    if not parts:
+        return parts
+
+    # Minden "olvasmány" HELY indexe - önálló dict VAGY alternatíva-lista
+    # (az alternatíva első eleme alapján felismerve), a teljes pozíció-
+    # sorrend miatt (lásd a docstring "TELJES hely-sorrendet követi" részét).
+    olvasmany_hely_indexek = []
+    for i, resz in enumerate(parts):
+        if isinstance(resz, dict) and resz.get('short_title') == 'olvasmány':
+            olvasmany_hely_indexek.append(i)
+        elif (
+            isinstance(resz, list) and resz
+            and isinstance(resz[0], dict) and resz[0].get('short_title') == 'olvasmány'
+        ):
+            olvasmany_hely_indexek.append(i)
+
+    if len(olvasmany_hely_indexek) < 2:
+        return parts
+
+    for sorszam, i in enumerate(olvasmany_hely_indexek):
+        if sorszam >= len(_OLVASMANY_SORSZAMOK):
+            break
+        sorszo = _OLVASMANY_SORSZAMOK[sorszam]
+        resz = parts[i]
+        valtozatok = resz if isinstance(resz, list) else [resz]
+        for valtozat in valtozatok:
+            if isinstance(valtozat, dict) and valtozat.get('short_title') == 'olvasmány':
+                valtozat['short_title'] = f"{sorszo} olvasmány"
+
+    return parts
+
+
 def merge_weekday_choice_reading(parts: Optional[List[Any]], level: Any, dayofweek: Any) -> Optional[List[Any]]:
     """
     Önálló "olvasmány" + "szentlecke" pár szabadon választható listává

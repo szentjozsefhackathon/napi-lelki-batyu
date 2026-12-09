@@ -423,6 +423,7 @@ def findReadings(
         if 'parts' in celebration:
             celebration['parts'] = part_processor.merge_weekday_choice_reading(
                 celebration['parts'], celebration.get('level'), celebration.get('dayofWeek'))
+            celebration['parts'] = part_processor.label_vigil_readings(celebration['parts'])
             celebration['parts'] = part_processor.process_psalm_texts(celebration['parts'])
             celebration['parts'] = part_processor.process_missing_endings(celebration['parts'])
             celebration['parts'] = part_processor.remove_biography(celebration['parts'])
@@ -432,6 +433,7 @@ def findReadings(
         if 'parts2' in celebration:
             celebration['parts2'] = part_processor.merge_weekday_choice_reading(
                 celebration['parts2'], celebration.get('level'), celebration.get('dayofWeek'))
+            celebration['parts2'] = part_processor.label_vigil_readings(celebration['parts2'])
             celebration['parts2'] = part_processor.process_psalm_texts(celebration['parts2'])
             celebration['parts2'] = part_processor.process_missing_endings(celebration['parts2'])
             celebration['parts2'] = part_processor.remove_biography(celebration['parts2'])

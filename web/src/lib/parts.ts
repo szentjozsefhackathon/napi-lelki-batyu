@@ -28,7 +28,18 @@ export function alternativa(p: Part): p is PartAdat[] {
  *  helyen van, mert a napi lap előnézete (TetelElonezet.astro) is
  *  ugyanezt a döntést és ugyanazt a csoport-id-t kell hogy használja,
  *  amit a Tetel.astro belsejében lévő rádiógombok. */
-export const OLVASMANY_JELLEGU = new Set(["olvasmány", "szentlecke", "evangélium"]);
+export const OLVASMANY_JELLEGU = new Set([
+  "olvasmány",
+  "első olvasmány",
+  "második olvasmány",
+  "harmadik olvasmány",
+  "negyedik olvasmány",
+  "ötödik olvasmány",
+  "hatodik olvasmány",
+  "hetedik olvasmány",
+  "szentlecke",
+  "evangélium",
+]);
 
 /** Igaz, ha ennek a tételnek a kattintható ref-választót kell adni
  *  (lásd OLVASMANY_JELLEGU fent). */
@@ -72,6 +83,13 @@ export const MISE_TETELEK = [
 /** Az Olvasmányok nézeten megjelenő tételek short_title-jei. */
 export const OLVASMANYOK_TETELEK = [
   "olvasmány",
+  "első olvasmány",
+  "második olvasmány",
+  "harmadik olvasmány",
+  "negyedik olvasmány",
+  "ötödik olvasmány",
+  "hatodik olvasmány",
+  "hetedik olvasmány",
   "zsoltár",
   "szentlecke",
   "evangélium előtti vers",
@@ -180,11 +198,10 @@ export function vanErdemiKulonbseg(aLista: Part[], bLista: Part[]): boolean {
  * mert ott nincs önálló "hely" amire itt szükség volna.
  */
 export function olvasmanyHelyekTomoren(parts: Part[] | undefined): string {
-  const HELY_TETELEK = new Set(["olvasmány", "szentlecke", "evangélium"]);
   return olvasmanyokReszek(parts)
     .filter((p) => {
       const cim = partCime(p);
-      return cim !== null && HELY_TETELEK.has(cim);
+      return cim !== null && OLVASMANY_JELLEGU.has(cim);
     })
     .map((p) =>
       alternativa(p)
