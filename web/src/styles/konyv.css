@@ -448,20 +448,34 @@ a {
 
 .tetel-hely-valaszto {
   cursor: pointer;
-  text-decoration: line-through;
-  opacity: 0.7;
   white-space: nowrap;
+  color: var(--tinta-halvany);
+  /* Pöttyözött aláhúzás - akkor is jelzi, hogy kattintható/koppintható,
+     ha a felhasználó nem visz fölé egeret (érintőképernyőn nincs hover) -
+     lásd a felhasználó visszajelzését: a puszta zárójel+halvány szín
+     önmagában nem biztos, hogy egyértelművé teszi a választhatóságot. */
+  text-decoration: underline dotted;
+  text-underline-offset: 0.2em;
 }
 
-.tetel-hely-valaszto small {
-  font-style: italic;
+.tetel-hely-valaszto::before {
+  content: "(";
+}
+
+.tetel-hely-valaszto::after {
+  content: ")";
 }
 
 .alt-radio:checked + .tetel-hely-valaszto {
   font-weight: 700;
   text-decoration: underline;
   text-underline-offset: 0.2em;
-  opacity: 1;
+  color: inherit;
+}
+
+.alt-radio:checked + .tetel-hely-valaszto::before,
+.alt-radio:checked + .tetel-hely-valaszto::after {
+  content: "";
 }
 
 .tetel-valtozat-tartalom {
