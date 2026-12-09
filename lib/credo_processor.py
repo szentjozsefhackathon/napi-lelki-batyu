@@ -46,7 +46,16 @@ def main (celebration: Dict[str, Any]) -> str:
                     )
                 )
             ):
-            credo = "van"
+            #### Urunk megtestesülésének ünnepe (Gyümölcsoltó Boldogasszony,
+            #### márc. 25. - ritka években, amikor nagyhétre/húsvéti időre
+            #### esne, áthelyezve később) - a Hitvallásnál ugyanúgy
+            #### térdhajtás jár, mint Karácsonykor (RR-22). Névre nézzük,
+            #### nem a dátumra, mert az áthelyezett évben is érvényes kell
+            #### legyen.
+            if "gyümölcsoltó" in str(name).lower():
+                credo = "terdhajtas"
+            else:
+                credo = "van"
         else:
             #### Karácsony 12-25 minden miséjén térdhajtással
             if (
