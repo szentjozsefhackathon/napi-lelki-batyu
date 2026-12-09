@@ -59,10 +59,20 @@ Minden naphoz tartozó, liturgiától független alapinformációk:
   "dayOfYear": "15",             // Az év hányadik napja (január 1 = 1)
   "dayofWeek": "1",              // A hét napja (vasárnap=0, hétfő=1, ... szombat=6)
   "dayofWeekText": "hétfő",      // Nap neve betűvel
-  "proPopulo": false             // "pro populo"/"ad intentionem Ordinarii" mise napja-e
+  "proPopulo": false,            // "pro populo"/"ad intentionem Ordinarii" mise napja-e
                                   // (CIC 534.) - vasárnap vagy a magyarországi parancsolt
                                   // ünnepek egyike (jan. 1., jan. 6., aug. 15., nov. 1.,
                                   // dec. 25.). Napi, nem ünneplésenkénti tulajdonság.
+  "anticipatedMass": "vigília"   // Van-e "előeste": a mai nap ESTI szentmiséjén már a
+                                  // holnapi ünneplést kell venni (a főünnepek és a
+                                  // vasárnapok saját első esti dicséretük/vesperásuk
+                                  // miatt). Három érték: null (nincs előeste), "vigília"
+                                  // (a holnap első ünneplése saját vigília-mise, pl.
+                                  // Karácsony, Húsvét, Pünkösd, Nagyboldogasszony,
+                                  // Keresztelő Szent János és Péter-Pál főünnepe előtt),
+                                  // vagy "másnap" (van előeste, de a holnap saját
+                                  // szövegeit vesszük - ez minden más vasárnap/főünnep
+                                  // esetén). Napi, nem ünneplésenkénti tulajdonság.
 }
 ```
 

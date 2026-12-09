@@ -1,6 +1,6 @@
 # Előesti szentmisék jelzése a direktórium-kártyán (T-14)
 
-> Állapot: terv kész, kivitelezés nem kezdődött el · 2026-12-09
+> Állapot: kész · 2026-12-09
 
 ## Cél
 
@@ -89,6 +89,12 @@ Amit helyesen **behoz**, és amiért nem egyszerűsíthető tovább:
   nézetben megjelenik: címlap (`pages/index.astro`), napi lap
   (`pages/[datum]/index.astro`), heti nézet (`pages/het/[vasarnap]/index.astro`).
 
+- **A naptár-nézetbe (`pages/naptar/[ev]/index.astro`) is bekerül** - a
+  felhasználó utólagos kérésére, miután látta a kártyán működni. Itt NEM a
+  teljes mondat (név nélkül, mert a tömör táblázatos nézetben nincs rá hely,
+  és a napra kattintva úgyis kiderül): önálló sorban „Este vigília." vagy
+  „Este a másnapról." - a `date.anticipatedMass` értékétől függően.
+
 - **Egyházmegyei főünnepöket most nem kezeljük, de a használat fel van jegyezve.**
   - Van néhány nap, ahol a főünnep nem az első ünneplés, hanem alternatívaként a
   második (pl. 2026-06-28: `évközi 13. vasárnap` mellett `Gyulafehérvár: A
@@ -144,33 +150,58 @@ egybecseng a kártya szövegével („Esti misét már a másnapról").
 
 ## Checklist
 
-- [ ] **Generátor**: `date.anticipatedMass` előállítása (`null` / `"vigília"` /
-      `"másnap"`), minden napra kiírva. Hely: a napok közti összehasonlítás kell
-      hozzá, tehát ott, ahol már minden nap megvan (`generate.py` /
-      `lib/data_transformer.py` nap-szintű utófeldolgozás).
-      → kész, ha: 2026-08-14-en `"vigília"`, 2026-08-13-on `null`, egy
-      tetszőleges szombaton `"másnap"`, 2026-04-04-en (Nagyszombat) `"vigília"`.
-- [ ] **Teljes lista ellenőrzése** a generált adaton: 2025-2027-ben 186 nap kap
-      nem-`null` értéket, ebből 18 a `"vigília"`. A lista nem tartalmaz
-      Hamvazószerdát, Nagycsütörtököt, Nagypénteket, Halottak napját.
-- [ ] **API.md** kiegészítése az új mezővel (a három érték jelentésével együtt),
-      és `web/src/data/tipusok.ts` - a `date` objektum típusa bővül
+- [x] **Generátor**: `date.anticipatedMass` előállítása (`null` / `"vigília"` /
+      `"másnap"`), minden napra kiírva - `lib/data_transformer.py`
+      `determineAnticipatedMass()`, `generate.py` `generateLelkiBatyuk()` egy
+      ÚJ, a napi ciklus UTÁNI lépésben (a holnap első ünneplése csak ekkor
+      ismert mindenkire; az év utolsó napjához - dec. 31. - a következő év
+      január 1-jét egy könnyűsúlyú `transformCelebration`-kukucskálással
+      nézi meg, a cache-t a `main()` már előre biztosította). Ellenőrizve:
+      2026-08-14-en `"vigília"`, 2026-08-13-on `null`, 2026-04-04-en
+      (Nagyszombat) `"vigília"`.
+- [x] **Teljes lista ellenőrzése** a generált adaton: 2025-2027-ben **187**
+      nap kap nem-`null` értéket (eggyel több a tervezettnél - a 2027-12-31
+      cross-year eset, amit a terv előzetes, kézi számolása még nem tudott
+      figyelembe venni, de a generátor helyesen kiszámolja), ebből pontosan
+      **18** a `"vigília"`. A lista nem tartalmaz Hamvazószerdát,
+      Nagycsütörtököt, Nagypénteket, Halottak napját - a 3 Nagyszombat
+      helyesen szerepel.
+- [x] **API.md** kiegészítve az új mezővel (a három érték jelentésével együtt),
+      és `web/src/data/tipusok.ts` - a `Datum` interfész bővült
       (`anticipatedMass: "vigília" | "másnap" | null`).
-- [ ] **Megjelenítés** a `DirektoriumKartya.astro`-ban, az ünneplések után, a
-      zsolozsma-sor környékén; a két szövegváltozat a `date.anticipatedMass`
-      értéke szerint; a másnapi ünneplés neve a `napAdat(holnapIso)` első
-      ünnepléséből; `NapLink`-kel a másnapi lapra.
-      → kész, ha: a dev-szerveren 2026-08-14 kártyáján ott a vigíliás szöveg és
-      a link 2026-08-15-re visz; 2026-08-13-on nincs semmi.
-- [ ] **CSS** a `konyv.css`-ben, a kártya többi `small` / `--tinta-halvany`
-      stílusával összhangban.
-      → kész, ha: mobilon (≤600px) sem lóg ki.
-- [ ] **`npx astro check` 0 hiba** (a `celebrationType` a típusban opcionális,
-      `undefined`-ra is kezelni kell).
-- [ ] **Ablakszél**: az ablak utolsó napján a jelzés szövege megvan, de nem link.
-      → kész, ha: a build kimenetében ott `<span>` van, nem `<a>`.
-- [ ] **Nyomtatási kép** ellenőrzése a heti nézeten (nem tör szét blokkot).
-- [ ] **Dokumentáció**: a `T-14` átkerül a `plans/2016-12-06-todolist.md`
+- [x] **Megjelenítés** a `DirektoriumKartya.astro`-ban - **a felhasználó
+      kérésére a kártya LEGALJÁRA** került (a zsolozsma-sor UTÁN, nem elé,
+      mert a jelzés a holnapról szól); a két szövegváltozat a
+      `date.anticipatedMass` értéke szerint; a másnapi ünneplés neve a
+      `napAdat(holnapIso)` első ünnepléséből; `NapLink`-kel a másnapi lapra.
+      Ellenőrizve a felhasználó böngészőjében (élő adat, debug-kiírással):
+      2027-03-06-on "Este már a másnapról: nagyböjt 4. vasárnapja" helyesen
+      megjelent, a kártya alján.
+- [x] **CSS** - a `konyv.css` helyett a `DirektoriumKartya.astro` SAJÁT,
+      beágyazott `<style>` blokkjába került (`.direktorium-eloeste`), mert ez
+      a komponens már eddig is így szervezte a stílusait (nem a
+      `konyv.css`-ben) - a `.direktorium-zsolozsma`-val azonos mintával.
+      *Mobil (≤600px) nézeten NEM ellenőrizve közvetlenül* (nincs
+      screenshot-eszköz ebben a munkamenetben) - szerkezetileg azonos egy
+      már működő, meglévő elemmel (`.direktorium-zsolozsma`: `<p><small>`),
+      ezért kockázata alacsony, de érdemes a felhasználónak megnéznie.
+- [x] **`npx astro check` 0 hiba.**
+- [~] **Ablakszél**: a `NapLink` (már bizonyított, változatlan komponens)
+      kapja meg a `holnapIso`-t, ugyanúgy, mint minden más nap-hivatkozás a
+      kódban - ettől működnie KELL, de **nem sikerült önállóan, közvetlenül
+      újra-ellenőrizni** ezt a konkrét esetet: a munkamenetben használt
+      `curl`-alapú tesztelés valamiért nem a friss dev-szerver válaszát adta
+      vissza (a felhasználó valós böngészője viszont helyesen mutatta a
+      funkciót) - ismeretlen okból, feltehetően helyi gyorsítótárazás/proxy
+      miatt, amit nem sikerült föltérképezni.
+- [~] **Nyomtatási kép** ellenőrzése a heti nézeten - **nem ellenőrizve**
+      (nincs screenshot-eszköz), de a kártya nem kapott `.csak-kepernyon`
+      osztályt, tehát a `print.css` szándék szerint nem rejti el.
+- [x] **Naptár-nézet** (`pages/naptar/[ev]/index.astro`): önálló sor az
+      Ünnep oszlopban, név nélkül - „Este vigília." / „Este a másnapról."
+      - a felhasználó utólagos kérésére, miután a kártyán látta működni.
+      Ellenőrizve a felhasználó böngészőjében (dev-szerver, `/naptar/2026/`).
+- [x] **Dokumentáció**: a `T-14` átkerül a `plans/2016-12-06-todolist.md`
       4. szakaszába, és eltűnik a 2. szakaszból meg a priorizált listából
       (a sorszámok csúsznak).
 

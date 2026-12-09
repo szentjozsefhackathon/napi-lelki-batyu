@@ -19,7 +19,8 @@ import { magyarDatumRovidenHaAzEv, rovidJelzes } from "../lib/format";
 import { szinHatter, szinSzegelyKell } from "../lib/liturgikus";
 import { olvasmanyHelyekTomoren, olvasmanyokReszek, vanErdemiKulonbseg } from "../lib/parts";
 import { unneplesSlugok } from "../lib/unnep";
-import { maBuildkor } from "../data/batyu";
+import { addNap, datumIso, parseIso } from "../lib/datum";
+import { maBuildkor, napAdat } from "../data/batyu";
 import type { NapAdat } from "../data/tipusok";
 
 interface Props {
@@ -45,6 +46,20 @@ const unneplesek = unneplesSlugok(nap);
 // belsejében, hogy ne ismétlődjön ünneplésenként.
 const dayOfPenance = nap.celebration[0].dayOfPenance;
 const datumSzoveg = magyarDatumRovidenHaAzEv(nap.date.ISO, maBuildkor().getFullYear());
+
+// Előeste-jelzés (T-14, lásd a terv "Döntések" szakaszát): ha a mai esti
+// szentmisén már a holnapi ünneplést kell venni, a holnap nevével és
+// linkjével jelezzük - a két szövegváltozat aszerint, hogy a holnap első
+// ünneplése saját vigília-mise-e (`date.anticipatedMass`, a generátor
+// számolja, lásd lib.data_transformer.determineAnticipatedMass).
+const eloesteSzoveg =
+  nap.date.anticipatedMass === "vigília"
+    ? "Este már vigília: "
+    : nap.date.anticipatedMass === "másnap"
+      ? "Este már a másnapról: "
+      : null;
+const holnapIso = eloesteSzoveg ? datumIso(addNap(parseIso(nap.date.ISO), 1)) : null;
+const holnapNev = holnapIso ? napAdat(holnapIso)?.celebration[0]?.name : undefined;
 ---
 
 <div class="direktorium-kartya">
@@ -132,6 +147,15 @@ const datumSzoveg = magyarDatumRovidenHaAzEv(nap.date.ISO, maBuildkor().getFullY
       {nap.celebration[0].volumeOfBreviary}. kötet, {nap.celebration[0].weekOfPsalter}. zsoltáros hét
     </small>
   </p>
+
+  {eloesteSzoveg && holnapIso && holnapNev && (
+    <p class="direktorium-eloeste">
+      <small>
+        {eloesteSzoveg}
+        <NapLink iso={holnapIso} href={`${base}${holnapIso}/`}>{holnapNev}</NapLink>
+      </small>
+    </p>
+  )}
 </div>
 
 <style>
@@ -184,6 +208,10 @@ const datumSzoveg = magyarDatumRovidenHaAzEv(nap.date.ISO, maBuildkor().getFullY
     height: 0.7em;
     border-radius: 50%;
     margin-right: 0.35em;
+  }
+  .direktorium-eloeste {
+    margin: var(--ter-s) 0 0;
+    color: var(--tinta-halvany);
   }
   .direktorium-zsolozsma {
     margin: var(--ter-s) 0 0;

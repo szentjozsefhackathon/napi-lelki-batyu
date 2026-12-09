@@ -209,6 +209,90 @@ def isProPopuloDay(date_iso: str, dayofweek: str) -> bool:
     return date_iso[5:] in _PARANCSOLT_UNNEP_HONAP_NAP
 
 
+def determineAnticipatedMass(
+    today_celebration: Dict[str, Any],
+    tomorrow_celebration: Optional[Dict[str, Any]],
+) -> Optional[str]:
+    """
+    Megállapítja, hogy a mai nap ESTI szentmiséjén már a holnapi ünneplést
+    kell-e venni ("előeste") - lásd a terv "A szabály" szakaszát
+    (`plans/2026-12-09-eloesti-misek-jelzese.md`, T-14).
+
+    Előeste csak a főünnepeket és a vasárnapokat illeti (saját első esti
+    dicséretük/vesperásuk van), és csak akkor, ha a holnapi ünneplés
+    legalább olyan magas rangú, mint a mai (a `level` számozásában minél
+    kisebb a szám, annál magasabb a rang - 1 a legmagasabb):
+
+    - a `<=` (nem `<`) szándékos: ez hozza be Nagyszombat -> Húsvétvasárnap
+      esetét (mindkettő level 1) külön szabály nélkül - ellenőrizve a teljes
+      2025-2027-es generált adaton, a `<=` a `<`-hez képest pontosan ezt a
+      három napot adja hozzá, semmi mást;
+    - a `celebrationType != "saját szöveg"` zárja ki Nagypénteket,
+      Nagyszombatot, Halottak napját a HOLNAPI oldalon (ezeknél a `level`
+      félrevezetne: Nagypéntek level 1, Halottak napja level 3, egyik sem
+      valódi "van előeste" nap);
+    - a `dayofWeek == 0` ág magától, külön kivétel nélkül kezeli az "Úr
+      ünnepei" vasárnapi alakját (Megkeresztelkedés, Gyertyaszentelő, Szent
+      Kereszt felmagasztalása, lateráni bazilika, Szent Család): ezek
+      `ünnep` rangúak (level 5), hétköznap nem volna előestéjük, de mivel
+      vasárnapra esnek és a vasárnapot helyettesítik, első vesperásuk van.
+
+    Args:
+        today_celebration: a mai nap ELSŐ ünneplése (már `transformCelebration`-ön
+            átesve - a `level`, `celebrationType` mezők kellenek)
+        tomorrow_celebration: a holnapi nap ELSŐ ünneplése ugyanígy, vagy
+            `None`, ha nem ismert (pl. a generálási tartomány utolsó napja)
+
+    Returns:
+        Optional[str]: `None`, ha nincs előeste; `"vigília"`, ha van, és a
+            holnap első ünneplése saját vigília-mise (a neve "Vigília"-val
+            kezdődik); `"másnap"`, ha van, de a holnap saját szövegeit
+            vesszük
+
+    Examples:
+        >>> ma = {'level': '13', 'celebrationType': 'köznap'}
+        >>> holnap = {
+        ...     'level': '3', 'celebrationType': 'főünnep', 'dayofWeek': 6,
+        ...     'name': 'Vigília - Szűz Mária mennybevétele (Nagyboldogasszony)',
+        ... }
+        >>> determineAnticipatedMass(ma, holnap)
+        'vigília'
+        >>> nagyszombat = {'level': '1', 'celebrationType': 'saját szöveg'}
+        >>> husvet = {
+        ...     'level': '1', 'celebrationType': 'főünnep', 'dayofWeek': 0,
+        ...     'name': 'Húsvétvasárnap, Urunk feltámadásának ünnepe - Húsvéti vigília',
+        ... }
+        >>> determineAnticipatedMass(nagyszombat, husvet)
+        'vigília'
+        >>> hamvazoelotte = {'level': '13', 'celebrationType': 'köznap'}
+        >>> hamvazoszerda = {'level': '2', 'celebrationType': 'köznap', 'dayofWeek': 3, 'name': 'Hamvazószerda'}
+        >>> determineAnticipatedMass(hamvazoelotte, hamvazoszerda) is None
+        True
+        >>> determineAnticipatedMass(ma, None) is None
+        True
+    """
+    if tomorrow_celebration is None:
+        return None
+
+    tomorrow_type = tomorrow_celebration.get('celebrationType')
+    if tomorrow_type == 'saját szöveg':
+        return None
+
+    tomorrow_dayofweek = tomorrow_celebration.get('dayofWeek')
+    if tomorrow_dayofweek != 0 and tomorrow_type != 'főünnep':
+        return None
+
+    today_level = int(today_celebration.get('level'))
+    tomorrow_level = int(tomorrow_celebration.get('level'))
+    if tomorrow_level > today_level:
+        return None
+
+    tomorrow_name = str(tomorrow_celebration.get('name') or '')
+    if 'igília' in tomorrow_name:
+        return 'vigília'
+    return 'másnap'
+
+
 def transformCelebration(celebration: Dict[str, Any], day: Dict[str, Any]) -> Dict[str, Any]:
     """
     Zsolozsma XML celebration objektumát feldolgozza és strukturált JSON-á alakítja.

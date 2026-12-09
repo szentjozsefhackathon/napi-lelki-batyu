@@ -221,19 +221,7 @@ def generateLelkiBatyuk(year: int) -> dict:
                 )
                 evkozi_vasarnap_neve = celebration.get('name')
 
-        # E. Napi fájl mentése (a napi_batyuk/ mappába, elkülönítve a
-        # static/ "nagy" évi összesítőitől). overwrite=True: sikeres
-        # írásnál ez a sor szolgál progress-indikátorként is, a következő
-        # nap felülírja - csak hiba esetén marad meg (az error() a saját
-        # sorára ír, nem keveredik ezzel)
-        file_handler.writeDataFormattedJSONfile(
-            lelki_batyu,
-            f"napi_batyuk/{date_iso}.json",
-            ensure_ascii=False,
-            overwrite=True
-        )
-
-        # F. Index frissítése
+        # E. Index frissítése
         lelki_batyuk[date_iso] = lelki_batyu
         data_transformer.index_celebration_data(
             index_dayofweek,
@@ -243,13 +231,58 @@ def generateLelkiBatyuk(year: int) -> dict:
             lelki_batyu
         )
 
-    # A napi fájlok mindegyike felülírta az előzőt (overwrite=True), így
-    # a scrollbackben nem marad nyoma, hogy egyáltalán megtörtént a
-    # napi_batyuk/ feltöltése - ez a sor egy megmaradó checkpontot ad
-    print(f"Write napi_batyuk/{year}-MM-DD.json ({len(calendar_days)} nap)... OK")
-
     # A napi kontextus már nem releváns az évi összesítők írásánál
     error_handler.set_context(None)
+
+    # F. Előeste-jelző (date.anticipatedMass, T-14) - lásd a terv
+    # "A szabály" és "Generátor-mező" szakaszát
+    # (plans/2026-12-09-eloesti-misek-jelzese.md). Ehhez minden napnál a
+    # KÖVETKEZŐ nap első ünneplése kell, ezért csak most, a teljes év
+    # feldolgozása UTÁN számolható - nem fér bele a fenti per-napos
+    # ciklusba, ahol a holnap még nincs feldolgozva.
+    #
+    # Az év utolsó napjához (dec. 31.) a következő ÉV január 1-je kell,
+    # ami ebben a függvényhívásban még nincs feldolgozva - de a breviar-
+    # cache-je a main() ensureBreviarDataReady hívása miatt már biztosan
+    # megvan (lásd data_loader.ensureBreviarDataReady docstringjét: a
+    # kért évek +-1 éves környezetét mindig előkészíti), ezért egy
+    # könnyűsúlyú, csak az első ünneplés rangjára kíváncsi "kukucskálással"
+    # (transformCelebration, a teljes napi feldolgozás nélkül) ez a
+    # határeset is megoldható, külön betöltés nélkül más évek napjaira.
+    next_year_breviar_data = data_loader.loadBreviarData(year + 1)
+    next_year_first_day = next_year_breviar_data['LHData']['CalendarDay'][0]
+    next_year_first_day_celebrations = (
+        next_year_first_day['Celebration']
+        if isinstance(next_year_first_day['Celebration'], list)
+        else [next_year_first_day['Celebration']]
+    )
+    next_year_jan1_first_celebration = data_transformer.transformCelebration(
+        next_year_first_day_celebrations[0], next_year_first_day
+    )
+
+    sorted_isos = sorted(lelki_batyuk.keys())
+    for i, iso in enumerate(sorted_isos):
+        today_first_celebration = lelki_batyuk[iso]['celebration'][0]
+        if i + 1 < len(sorted_isos):
+            tomorrow_first_celebration = lelki_batyuk[sorted_isos[i + 1]]['celebration'][0]
+        else:
+            tomorrow_first_celebration = next_year_jan1_first_celebration
+        lelki_batyuk[iso]['date']['anticipatedMass'] = data_transformer.determineAnticipatedMass(
+            today_first_celebration, tomorrow_first_celebration
+        )
+
+    # G. Napi fájlok mentése (a napi_batyuk/ mappába, elkülönítve a
+    # static/ "nagy" évi összesítőitől) - csak most, az előeste-jelző
+    # kiszámítása UTÁN, hogy a fájlokban már a végleges 'date' szerepeljen.
+    # overwrite=True: felülírja az esetleg korábbi futásból ottmaradt fájlt.
+    for iso in sorted_isos:
+        file_handler.writeDataFormattedJSONfile(
+            lelki_batyuk[iso],
+            f"napi_batyuk/{iso}.json",
+            ensure_ascii=False,
+            overwrite=True
+        )
+    print(f"Write napi_batyuk/{year}-MM-DD.json ({len(calendar_days)} nap)... OK")
 
     # 5. Összefoglaló JSON-ök mentése (a static/ mappába, a frontend mellé)
     # A. Egyszerű verzió (napi adat, celebrationok, de nincs parts feldolgozás)

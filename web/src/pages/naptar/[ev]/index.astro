@@ -168,6 +168,13 @@ function unnepSorKent(nap: NapAdat) {
                   </p>
                 );
               })}
+              {nap.date.anticipatedMass && (
+                <p class="naptar-eloeste">
+                  <small>
+                    {nap.date.anticipatedMass === "vigília" ? "Este vigília." : "Este a másnapról."}
+                  </small>
+                </p>
+              )}
             </td>
           </tr>
         );
@@ -222,6 +229,10 @@ function unnepSorKent(nap: NapAdat) {
   }
   .naptar-unnep {
     margin: 0 0 0.4em;
+  }
+  .naptar-eloeste {
+    margin: 0 0 0.4em;
+    color: var(--tinta-halvany);
   }
   .szin-pont {
     display: inline-block;

@@ -16,6 +16,12 @@ export interface Datum {
    *  a generátor (lib.data_transformer.isProPopuloDay) számolja, a
    *  frontend csak megjeleníti, nem dönt róla. */
   proPopulo: boolean;
+  /** Van-e "előeste" (T-14): a mai nap esti szentmiséjén már a holnapi
+   *  ünneplést kell venni - `null` ha nincs, `"vigília"` ha a holnap
+   *  első ünneplése saját vigília-mise, `"másnap"` ha a holnap saját
+   *  szövegeit vesszük. A generátor (lib.data_transformer
+   *  .determineAnticipatedMass) számolja, a frontend csak megjeleníti. */
+  anticipatedMass: "vigília" | "másnap" | null;
 }
 
 /** Egyetlen comunia-bejegyzés (lásd a terv "Ismert korlát" szakaszát). */
