@@ -11,7 +11,7 @@ import BunbanatJel from "../../../components/BunbanatJel.astro";
 import ProPopuloJel from "../../../components/ProPopuloJel.astro";
 import { datumIso } from "../../../lib/datum";
 import { magyarDatumEvNelkul, rovidJelzes } from "../../../lib/format";
-import { szinHatter, szinSzegelyKell } from "../../../lib/liturgikus";
+import { rangRovidSzoveg, szinHatter, szinSzegelyKell } from "../../../lib/liturgikus";
 import { olvasmanyHelyekTomoren, vanErdemiKulonbseg, olvasmanyokReszek } from "../../../lib/parts";
 import { maBuildkor, mindenNap } from "../../../data/batyu";
 import type { NapAdat } from "../../../data/tipusok";
@@ -141,6 +141,7 @@ function unnepSorKent(nap: NapAdat) {
               {unnepSorKent(nap).map(({ cel, koznapiOlv, sajatOlv, vanValasztas, vagy }) => {
                 const szin = szinHatter(cel.colorId);
                 const nagyBetus = Number(cel.level) < 7;
+                const rang = rangRovidSzoveg(cel.celebrationType);
                 return (
                   <p class="naptar-unnep">
                     {vagy && <><span class="vagy vagy-naptar">VAGY</span>{" "}</>}
@@ -153,14 +154,24 @@ function unnepSorKent(nap: NapAdat) {
                     <span class={cel.level === "12" ? "dolt" : "felkover"}>
                       {nagyBetus ? cel.name.toUpperCase() : cel.name}
                     </span>
-                    {" - "}
-                    {vanValasztas ? (
-                      <small>
-                        <span class="vagy">köznapi:</span> {koznapiOlv}{" "}
-                        <span class="vagy">v. saját:</span> {sajatOlv}
-                      </small>
-                    ) : (
-                      <small>{koznapiOlv}</small>
+                    {rang && (
+                      <>
+                        {" · "}
+                        <small class={rang.osztaly}>{rang.szoveg}</small>
+                      </>
+                    )}
+                    {(koznapiOlv || sajatOlv) && (
+                      <>
+                        {" · "}
+                        {vanValasztas ? (
+                          <small>
+                            <span class="vagy">köznapi:</span> {koznapiOlv}{" "}
+                            <span class="vagy">v. saját:</span> {sajatOlv}
+                          </small>
+                        ) : (
+                          <small>{koznapiOlv}</small>
+                        )}
+                      </>
                     )}
                     {(cel.gloria || cel.credo) && (
                       <small> · {[cel.gloria, cel.credo].filter((s): s is string => Boolean(s)).map(rovidJelzes).join(" · ")}</small>
@@ -246,5 +257,8 @@ function unnepSorKent(nap: NapAdat) {
   }
   .dolt {
     font-style: italic;
+  }
+  .piros {
+    color: var(--rubrika);
   }
 </style>

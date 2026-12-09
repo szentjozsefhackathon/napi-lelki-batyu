@@ -16,7 +16,7 @@ import NapLink from "./NapLink.astro";
 import BunbanatJel from "./BunbanatJel.astro";
 import ProPopuloJel from "./ProPopuloJel.astro";
 import { magyarDatumRovidenHaAzEv, rovidJelzes } from "../lib/format";
-import { szinHatter, szinSzegelyKell } from "../lib/liturgikus";
+import { rangSzoveg, szinHatter, szinSzegelyKell } from "../lib/liturgikus";
 import { olvasmanyHelyekTomoren, olvasmanyokReszek, vanErdemiKulonbseg } from "../lib/parts";
 import { unneplesSlugok } from "../lib/unnep";
 import { addNap, datumIso, parseIso } from "../lib/datum";
@@ -98,6 +98,7 @@ const holnapNev = holnapIso ? napAdat(holnapIso)?.celebration[0]?.name : undefin
     // csak egy "info" rész) - ilyenkor az "olv.:" sor kimarad, nem üresen
     // jelenik meg.
     const vanReszlet = Boolean(koznapiOlv || cel.gloria || cel.credo);
+    const rang = rangSzoveg(cel.celebrationType);
     return (
       <div class="direktorium-unnep">
         <p class="direktorium-unnep-fejlec">
@@ -113,8 +114,12 @@ const holnapNev = holnapIso ? napAdat(holnapIso)?.celebration[0]?.name : undefin
             <span class={dolt ? "dolt" : "felkover"}>
               {nagyBetus ? cel.name.toUpperCase() : cel.name}
             </span>
-            {" "}
-            <small>({cel.celebrationType ?? `rang: ${cel.level}`})</small>
+            {rang && (
+              <>
+                {" "}
+                <small class={rang.osztaly}>– {rang.szoveg}</small>
+              </>
+            )}
           </span>
           {nezetLinkek && (
             <span class="direktorium-nezetek csak-kepernyon">
@@ -207,6 +212,9 @@ const holnapNev = holnapIso ? napAdat(holnapIso)?.celebration[0]?.name : undefin
   }
   .dolt {
     font-style: italic;
+  }
+  .piros {
+    color: var(--rubrika);
   }
   .szin-pont {
     display: inline-block;

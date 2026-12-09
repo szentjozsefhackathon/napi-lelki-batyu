@@ -111,3 +111,58 @@ export function bunbanatCim(dayOfPenance: number | undefined): string {
  */
 export const PRO_POPULO_CIM =
   '"pro populo" (a népért bemutatandó) mise napja - CIC 534.';
+
+/**
+ * Az ünnep rangjának megjelenítendő szövege és stílusosztálya (RR-7) - a
+ * naptár-nézetben és a direktórium-kártyán egyaránt ugyanez a szabály:
+ *
+ * - "köznap" és "saját szöveg": nem jelenik meg semmi (`null`) - a
+ *   felhasználó visszajelzése szerint ezek nem adnak érdemi információt.
+ * - "tetszés szerinti emléknap": változatlanul kisbetűvel, dőlten.
+ * - "emléknap": "Emléknap", nagy kezdőbetűvel, sima stílusban.
+ * - "ünnep": "Ünnep", nagy kezdőbetűvel, pirosan.
+ * - "főünnep": "FŐÜNNEP", csupa nagybetűvel, pirosan.
+ *
+ * Minden más (ismeretlen) `celebrationType` szintén `null` - korábban a
+ * hívó oldal `rang: ${level}` tartalékra esett vissza, ezt a felhasználó
+ * kérésére megszüntettük: ismeretlen típust sem írunk ki.
+ */
+export function rangSzoveg(
+  celebrationType: string | undefined,
+): { szoveg: string; osztaly?: "dolt" | "piros" } | null {
+  switch (celebrationType) {
+    case "tetszés szerinti emléknap":
+      return { szoveg: celebrationType, osztaly: "dolt" };
+    case "emléknap":
+      return { szoveg: "Emléknap" };
+    case "ünnep":
+      return { szoveg: "Ünnep", osztaly: "piros" };
+    case "főünnep":
+      return { szoveg: "FŐÜNNEP", osztaly: "piros" };
+    default:
+      return null;
+  }
+}
+
+/**
+ * A rangSzoveg() rövidített alakja a naptár-nézet tömör táblázatához -
+ * ugyanaz a szabály (lásd ott), csak a szöveg egy-két betűre rövidítve:
+ * "e" (tetszés szerinti emléknap, kisbetű, dőlt), "E" (emléknap), "Ü"
+ * (ünnep, piros), "FÜ" (főünnep, piros). Köznap/saját szöveg/egyéb: `null`.
+ */
+export function rangRovidSzoveg(
+  celebrationType: string | undefined,
+): { szoveg: string; osztaly?: "dolt" | "piros" } | null {
+  switch (celebrationType) {
+    case "tetszés szerinti emléknap":
+      return { szoveg: "e", osztaly: "dolt" };
+    case "emléknap":
+      return { szoveg: "E" };
+    case "ünnep":
+      return { szoveg: "Ü", osztaly: "piros" };
+    case "főünnep":
+      return { szoveg: "FÜ", osztaly: "piros" };
+    default:
+      return null;
+  }
+}
