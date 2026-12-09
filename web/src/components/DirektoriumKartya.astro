@@ -94,6 +94,10 @@ const holnapNev = holnapIso ? napAdat(holnapIso)?.celebration[0]?.name : undefin
     const szin = szinHatter(cel.colorId);
     const miseUrl = `${base}${nap.date.ISO}/mise/${slug ? `${slug}/` : ""}`;
     const olvUrl = `${base}${nap.date.ISO}/olvasmanyok/${slug ? `${slug}/` : ""}`;
+    // Nincs mindig olvasmányhely (pl. 2027-03-27 Nagyszombat - nincs mise aznap,
+    // csak egy "info" rész) - ilyenkor az "olv.:" sor kimarad, nem üresen
+    // jelenik meg.
+    const vanReszlet = Boolean(koznapiOlv || cel.gloria || cel.credo);
     return (
       <div class="direktorium-unnep">
         <p class="direktorium-unnep-fejlec">
@@ -119,25 +123,27 @@ const holnapNev = holnapIso ? napAdat(holnapIso)?.celebration[0]?.name : undefin
             </span>
           )}
         </p>
-        <p class="direktorium-unnep-reszletek">
-          {vanValasztas ? (
-            <small>
-              <span class="vagy">köznapi olv.:</span> {koznapiOlv}
-              {" "}
-              <span class="vagy">vagy saját:</span> {sajatOlv}
-            </small>
-          ) : (
-            <small>olv.: {koznapiOlv}</small>
-          )}
-          {(cel.gloria || cel.credo) && (
-            <>
-              <br />
+        {vanReszlet && (
+          <p class="direktorium-unnep-reszletek">
+            {vanValasztas ? (
               <small>
-                {[cel.gloria, cel.credo].filter((s): s is string => Boolean(s)).map(rovidJelzes).join(" · ")}
+                <span class="vagy">köznapi olv.:</span> {koznapiOlv}
+                {" "}
+                <span class="vagy">vagy saját:</span> {sajatOlv}
               </small>
-            </>
-          )}
-        </p>
+            ) : koznapiOlv ? (
+              <small>olv.: {koznapiOlv}</small>
+            ) : null}
+            {(cel.gloria || cel.credo) && (
+              <>
+                <br />
+                <small>
+                  {[cel.gloria, cel.credo].filter((s): s is string => Boolean(s)).map(rovidJelzes).join(" · ")}
+                </small>
+              </>
+            )}
+          </p>
+        )}
       </div>
     );
   })}
