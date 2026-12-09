@@ -10,7 +10,7 @@ credotypes = {
     "van": "Hitvallás van",
     "nincs": "",
     "terdhajtas": "Hitvallás (térdhajtással)",
-    "keneDeNincs": "(nincs Hitvallás)",
+    "keneDeNincs": "(Nincs hitvallás)",
     "szekesegyhaz": "(Hitvallás a székesegyházban van, azon kívül nincs)",
     "szent": "(Hitvallás az egyházmegyében van, azon kívül nincs)"
 }
