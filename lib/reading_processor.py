@@ -424,6 +424,8 @@ def findReadings(
             celebration['parts'] = part_processor.merge_weekday_choice_reading(
                 celebration['parts'], celebration.get('level'), celebration.get('dayofWeek'))
             celebration['parts'] = part_processor.label_vigil_readings(celebration['parts'])
+            celebration['parts'] = part_processor.suppress_lenten_alleluja(
+                celebration['parts'], celebration.get('season'))
             celebration['parts'] = part_processor.process_psalm_texts(celebration['parts'])
             celebration['parts'] = part_processor.process_missing_endings(celebration['parts'])
             celebration['parts'] = part_processor.remove_biography(celebration['parts'])
@@ -434,6 +436,8 @@ def findReadings(
             celebration['parts2'] = part_processor.merge_weekday_choice_reading(
                 celebration['parts2'], celebration.get('level'), celebration.get('dayofWeek'))
             celebration['parts2'] = part_processor.label_vigil_readings(celebration['parts2'])
+            celebration['parts2'] = part_processor.suppress_lenten_alleluja(
+                celebration['parts2'], celebration.get('season'))
             celebration['parts2'] = part_processor.process_psalm_texts(celebration['parts2'])
             celebration['parts2'] = part_processor.process_missing_endings(celebration['parts2'])
             celebration['parts2'] = part_processor.remove_biography(celebration['parts2'])
@@ -583,6 +587,8 @@ def addreadingstolevel10(
     
     # Psalm szövegek generálása (verses + answer mezőkből)
     if 'parts' in celebration:
+        celebration['parts'] = part_processor.suppress_lenten_alleluja(
+            celebration['parts'], celebration.get('season'))
         celebration['parts'] = part_processor.process_psalm_texts(celebration['parts'])
         celebration['parts'] = part_processor.process_missing_endings(celebration['parts'])
         celebration['parts'] = part_processor.remove_biography(celebration['parts'])

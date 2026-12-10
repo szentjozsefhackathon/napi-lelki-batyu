@@ -576,6 +576,52 @@ def restore_alleluja_tone_ref(parts: List[Any]) -> List[Any]:
     return parts
 
 
+def suppress_lenten_alleluja(parts: Optional[List[Any]], season: Any) -> Optional[List[Any]]:
+    """
+    "alleluja" short_title átnevezése "evangélium előtti vers"-re nagyböjti
+    időben (season == "6").
+
+    Nagyböjtben nem mondunk alleluját - rangtól függetlenül, tehát még egy
+    nagyböjti köznapra eső főünnepen is (pl. márc. 19. Szent József), lásd
+    a felhasználó visszajelzését. A forrás (readings/*.json) viszont ilyen
+    napokra is "alleluja" short_title-t ad, ezért a generálás során itt
+    írjuk át - egyébiránt (ref, title, text, tone stb.) a part változatlan
+    marad.
+
+    Args:
+        parts: Parts tömb feldolgozásra (None esetén változatlanul
+            visszaadva)
+        season: A celebration évszaka (pl. celebration['season']) - csak
+            season == "6" esetén nevez át
+
+    Returns:
+        List[Any]: A parts tömb, nagyböjtben az "alleluja" short_title-ek
+            "evangélium előtti vers"-re átírva (más season esetén
+            változatlan)
+
+    Examples:
+        >>> parts = [{'short_title': 'alleluja', 'ref': 'Zsolt 1,1'}]
+        >>> suppress_lenten_alleluja(parts, "6")[0]['short_title']
+        'evangélium előtti vers'
+        >>> parts = [{'short_title': 'alleluja', 'ref': 'Zsolt 1,1'}]
+        >>> suppress_lenten_alleluja(parts, "5")[0]['short_title']
+        'alleluja'
+    """
+    if parts is None or season != "6":
+        return parts
+
+    for i, part in enumerate(parts):
+        if isinstance(part, list):
+            parts[i] = suppress_lenten_alleluja(part, season)
+        elif isinstance(part, dict):
+            if 'parts' in part and isinstance(part['parts'], list):
+                part['parts'] = suppress_lenten_alleluja(part['parts'], season)
+            if part.get('short_title') == 'alleluja':
+                part['short_title'] = 'evangélium előtti vers'
+
+    return parts
+
+
 def process_missing_endings(parts: List[Any]) -> List[Any]:
     """
     Hiányzó "ending" mezők kitöltése.
