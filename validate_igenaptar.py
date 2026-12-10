@@ -81,6 +81,9 @@ RENDERELT_SHORT_TITLEK = {
     "áldozási ének", "áldozás utáni könyörgés",
     "olvasmány", "zsoltár", "szentlecke", "evangélium előtti vers",
     "alleluja", "szekvencia", "passió", "evangélium",
+    "első olvasmány", "második olvasmány", "harmadik olvasmány",
+    "negyedik olvasmány", "ötödik olvasmány", "hatodik olvasmány",
+    "hetedik olvasmány",
     "egyetemes könyörgések",
     "info",
 }
