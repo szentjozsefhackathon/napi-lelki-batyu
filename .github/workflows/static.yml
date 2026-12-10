@@ -44,7 +44,7 @@ jobs:
         with:
              python-version: '3.10'
       - name: Install Python dependencies
-        run: pip install jsonschema
+        run: pip install -r requirements.txt
       - name: Validate igenaptar.json and generated files
         run: python validate_igenaptar.py
         continue-on-error: false
