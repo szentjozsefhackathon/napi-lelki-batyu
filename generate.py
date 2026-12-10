@@ -225,7 +225,13 @@ def generateLelkiBatyuk(year: int) -> dict:
                 celebration, megosztott_katalogusok
             )
 
-            # 11. Ha ez egy évközi vasárnap saját miséje, frissítjük a
+            # 11. Nagyböjt köznapi egyetemes könyörgése (hétfő-szombat) -
+            # ugyanaz a logika, mint a 10. lépésnél, csak nagyböjtre
+            reading_processor.addLentenFerialUniversalPrayers(
+                celebration, megosztott_katalogusok
+            )
+
+            # 12. Ha ez egy évközi vasárnap saját miséje, frissítjük a
             # "legutóbbi évközi vasárnap" állapotot a következő hétre
             if (calendar_day['DayOfWeek']['@Id'] == '0' and
                     celebration.get('season') == '5' and

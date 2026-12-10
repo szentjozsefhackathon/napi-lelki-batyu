@@ -56,7 +56,10 @@ from typing import Dict, List, Tuple
 
 from lib import error_handler
 from lib.data_loader import MEGOSZTOTT_KATALOGUS_FAJLOK, loadSharedCatalogs
-from lib.reading_processor import KOZNAPI_EVKOZI_EGYETEMES_KONYORGES_CIMEK
+from lib.reading_processor import (
+    KOZNAPI_EVKOZI_EGYETEMES_KONYORGES_CIMEK,
+    KOZNAPI_NAGYBOJTI_EGYETEMES_KONYORGES_CIMEK,
+)
 
 try:
     import jsonschema
@@ -165,8 +168,10 @@ def check_sharedref_resolvability(readings_dir: str = "readings") -> Tuple[List[
             leírása (üres lista, ha minden feloldható);
             `arva_cimek`: a katalógusokban szereplő, de SENKI által nem
             hivatkozott címek - tisztán informatív, nem hiba. A
-            "Köznapokra évközi időre I./II. (<nap>)" tételek (lásd
-            reading_processor.KOZNAPI_EVKOZI_EGYETEMES_KONYORGES_CIMEK)
+            "Köznapokra évközi időre I./II. (<nap>)" és "Köznapokra
+            nagyböjtre I./II." tételek (lásd
+            reading_processor.KOZNAPI_EVKOZI_EGYETEMES_KONYORGES_CIMEK és
+            reading_processor.KOZNAPI_NAGYBOJTI_EGYETEMES_KONYORGES_CIMEK)
             kivételek: azokra a generátor hivatkozik futás közben, nem a
             readings/ forrás, ezért nem számítanak árvának.
     """
@@ -174,13 +179,15 @@ def check_sharedref_resolvability(readings_dir: str = "readings") -> Tuple[List[
     hasznalt = {short_title: set() for short_title in katalogusok}
     katalogus_fajlnevek = set(MEGOSZTOTT_KATALOGUS_FAJLOK.values())
 
-    # A "Köznapokra évközi időre I./II. (<nap>)" tételekre nem a readings/
-    # forrás hivatkozik sharedRef-fel, hanem a generátor illeszti be
-    # futás közben (reading_processor.addFerialOrdinaryTimeUniversalPrayers)
-    # - ezért itt előre "használtnak" jelöljük, különben hamisan árvának
-    # jelezné őket a lenti fájl-bejárás.
+    # A "Köznapokra évközi időre I./II. (<nap>)" és "Köznapokra nagyböjtre
+    # I./II." tételekre nem a readings/ forrás hivatkozik sharedRef-fel,
+    # hanem a generátor illeszti be futás közben
+    # (reading_processor.addFerialOrdinaryTimeUniversalPrayers/
+    # addLentenFerialUniversalPrayers) - ezért itt előre "használtnak"
+    # jelöljük, különben hamisan árvának jelezné őket a lenti fájl-bejárás.
     if "egyetemes könyörgések" in hasznalt:
         hasznalt["egyetemes könyörgések"].update(KOZNAPI_EVKOZI_EGYETEMES_KONYORGES_CIMEK)
+        hasznalt["egyetemes könyörgések"].update(KOZNAPI_NAGYBOJTI_EGYETEMES_KONYORGES_CIMEK)
 
     hibak: List[str] = []
 

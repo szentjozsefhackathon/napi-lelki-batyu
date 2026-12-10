@@ -126,6 +126,65 @@ KOZNAPI_EVKOZI_EGYETEMES_KONYORGES_CIMEK = [
 ]
 
 
+# A readings/egyetemes_konyorgesek.json "Köznapokra nagyböjtre I./II."
+# tételei - nincs napi bontásuk (a hétfői és keddi szöveg szó szerint
+# egyezik, lásd a felhasználó visszajelzését), ezért ez a lista csak 2
+# elemű, szemben az évközi idő napi bontású 12 tételével.
+KOZNAPI_NAGYBOJTI_EGYETEMES_KONYORGES_CIMEK = [
+    "Köznapokra nagyböjtre I.",
+    "Köznapokra nagyböjtre II.",
+]
+
+
+def _appendFerialUniversalPrayerAlternation(
+    celebration: Dict[str, Any],
+    katalogusok: Dict[str, Dict[str, Dict[str, Any]]],
+    elso_cim: str,
+    masodik_cim: str,
+) -> bool:
+    """
+    Közös beillesztő logika addFerialOrdinaryTimeUniversalPrayers() és
+    addLentenFerialUniversalPrayers() alatt: a két megadott katalógus-cím
+    közül a hét paritása szerinti sorrendben VAGY-alternatívát illeszt
+    celebration['parts'] végére, ha még nincs saját "egyetemes
+    könyörgések" tétele. Lásd a hívó függvények docstringjét a pontos
+    feltételekért.
+
+    Args:
+        celebration: Az ünnep adatai
+        katalogusok: data_loader.loadSharedCatalogs() eredménye
+        elso_cim: a páratlan héten elöl álló katalógus-cím
+        masodik_cim: a páratlan héten hátul álló katalógus-cím (páros
+            héten ez kerül elöl)
+
+    Returns:
+        bool: True, ha történt beillesztés
+    """
+    if 'parts' not in celebration:
+        return False
+    if any(
+        isinstance(part, dict) and part.get('short_title') == 'egyetemes könyörgések'
+        for part in celebration['parts']
+    ):
+        return False
+
+    try:
+        het = int(celebration.get('week'))
+    except (TypeError, ValueError):
+        return False
+
+    sorrend = [masodik_cim, elso_cim] if het % 2 == 0 else [elso_cim, masodik_cim]
+
+    uj_alternativa = [
+        {"short_title": "egyetemes könyörgések", "sharedRef": cim}
+        for cim in sorrend
+    ]
+    data_loader.resolveSharedRefs(uj_alternativa, katalogusok)
+
+    celebration['parts'] = celebration['parts'] + [uj_alternativa]
+    return True
+
+
 def addFerialOrdinaryTimeUniversalPrayers(
     celebration: Dict[str, Any],
     katalogusok: Dict[str, Dict[str, Dict[str, Any]]],
@@ -172,31 +231,62 @@ def addFerialOrdinaryTimeUniversalPrayers(
     if not nap_neve:
         return False
 
-    if 'parts' not in celebration:
+    return _appendFerialUniversalPrayerAlternation(
+        celebration, katalogusok,
+        f"Köznapokra évközi időre I. ({nap_neve})",
+        f"Köznapokra évközi időre II. ({nap_neve})",
+    )
+
+
+def addLentenFerialUniversalPrayers(
+    celebration: Dict[str, Any],
+    katalogusok: Dict[str, Dict[str, Dict[str, Any]]],
+) -> bool:
+    """
+    Nagyböjt köznapjainak (hétfő-szombat) egyetemes könyörgése: a
+    "Köznapokra nagyböjtre I./II." katalógustételek (lásd
+    readings/egyetemes_konyorgesek.json) VAGY-alternatívaként beillesztése
+    celebration['parts'] végére, ha még nincs saját "egyetemes könyörgések"
+    tétele.
+
+    Csak season == '6' (nagyböjt) ÉS level == '9' ÉS hétfő-szombat
+    (dayofWeek 1-6) esetén fut: ez a nevesített ünnep NÉLKÜLI köznapi
+    féria - nagyböjtben ez kapja a 9-es rangot, nem 13-at, mert a
+    nagyböjti féria mindig megelőzi a tetszés szerinti emléknapokat
+    (ellentétben az évközi idővel, ahol a 13-as "szabadon választható"
+    szint a semleges köznap).
+
+    Hamvazószerda és Nagyhétfő/Nagykedd/Nagyszerda SZÁNDÉKOSAN nincs itt
+    kezelve: azoknak a readings/olvasmanyok.json-beli saját tételéhez
+    közvetlenül, forrásban van felvéve a sharedRef-es VAGY-lista (lásd a
+    felhasználó visszajelzését - nem futásidejű beillesztést kért rájuk).
+
+    A nagyböjti I./II. - az évközi idős napi bontású változattól eltérően
+    - NEM napi bontású (a hétfői és keddi szöveg szó szerint egyezik,
+    lásd a felhasználó visszajelzését), ezért itt a cím nem tartalmaz
+    napnevet. A sorrend a hét paritásától függ, mint
+    addFerialOrdinaryTimeUniversalPrayers()-nél.
+
+    Args:
+        celebration: Az ünnep adatai (már a findReadings/
+            inheritSundayMisePropers lefutott rajta)
+        katalogusok: data_loader.loadSharedCatalogs() eredménye
+
+    Returns:
+        bool: True, ha történt beillesztés
+    """
+    if celebration.get('season') != '6':
         return False
-    if any(
-        isinstance(part, dict) and part.get('short_title') == 'egyetemes könyörgések'
-        for part in celebration['parts']
-    ):
+    if celebration.get('level') != '9':
+        return False
+    if celebration.get('dayofWeek') not in _HETKOZNAP_NEVEK:
         return False
 
-    try:
-        het = int(celebration.get('week'))
-    except (TypeError, ValueError):
-        return False
-
-    elso_cim = f"Köznapokra évközi időre I. ({nap_neve})"
-    masodik_cim = f"Köznapokra évközi időre II. ({nap_neve})"
-    sorrend = [masodik_cim, elso_cim] if het % 2 == 0 else [elso_cim, masodik_cim]
-
-    uj_alternativa = [
-        {"short_title": "egyetemes könyörgések", "sharedRef": cim}
-        for cim in sorrend
-    ]
-    data_loader.resolveSharedRefs(uj_alternativa, katalogusok)
-
-    celebration['parts'] = celebration['parts'] + [uj_alternativa]
-    return True
+    return _appendFerialUniversalPrayerAlternation(
+        celebration, katalogusok,
+        "Köznapokra nagyböjtre I.",
+        "Köznapokra nagyböjtre II.",
+    )
 
 
 def createReadingIds(celebration: Dict[str, Any], day: Dict[str, Any]) -> bool:
