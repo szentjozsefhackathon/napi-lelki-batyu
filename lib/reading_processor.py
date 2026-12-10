@@ -139,23 +139,28 @@ KOZNAPI_NAGYBOJTI_EGYETEMES_KONYORGES_CIMEK = [
 def _appendFerialUniversalPrayerAlternation(
     celebration: Dict[str, Any],
     katalogusok: Dict[str, Dict[str, Dict[str, Any]]],
-    elso_cim: str,
-    masodik_cim: str,
+    cimek: List[str],
 ) -> bool:
     """
-    Közös beillesztő logika addFerialOrdinaryTimeUniversalPrayers() és
-    addLentenFerialUniversalPrayers() alatt: a két megadott katalógus-cím
-    közül a hét paritása szerinti sorrendben VAGY-alternatívát illeszt
-    celebration['parts'] végére, ha még nincs saját "egyetemes
-    könyörgések" tétele. Lásd a hívó függvények docstringjét a pontos
-    feltételekért.
+    Közös beillesztő logika addFerialOrdinaryTimeUniversalPrayers(),
+    addLentenFerialUniversalPrayers() és addEasterFerialUniversalPrayers()
+    alatt: a megadott katalógus-címeket a hét sorszáma szerint elforgatva
+    VAGY-alternatívaként illeszti celebration['parts'] végére, ha még
+    nincs saját "egyetemes könyörgések" tétele. Lásd a hívó függvények
+    docstringjét a pontos feltételekért.
+
+    A forgatás: `(hét + 1) % len(cimek)` adja a kezdő indexet, onnantól
+    ciklikusan a `cimek` eredeti sorrendjében - 2 elemű `cimek`-nél ez
+    pontosan a korábbi "páros héten a második, páratlanon az első áll
+    elöl" szabályt adja (lásd a felhasználó visszajelzését), 3 elemű
+    (húsvéti) `cimek`-nél pedig ennek a mod-3 kiterjesztése (lásd a
+    felhasználó visszajelzését).
 
     Args:
         celebration: Az ünnep adatai
         katalogusok: data_loader.loadSharedCatalogs() eredménye
-        elso_cim: a páratlan héten elöl álló katalógus-cím
-        masodik_cim: a páratlan héten hátul álló katalógus-cím (páros
-            héten ez kerül elöl)
+        cimek: a választható katalógus-címek, a forgatás 0. fázisának
+            (hét == -1 mod len(cimek)) megfelelő sorrendben
 
     Returns:
         bool: True, ha történt beillesztés
@@ -173,7 +178,8 @@ def _appendFerialUniversalPrayerAlternation(
     except (TypeError, ValueError):
         return False
 
-    sorrend = [masodik_cim, elso_cim] if het % 2 == 0 else [elso_cim, masodik_cim]
+    kezdo = (het + 1) % len(cimek)
+    sorrend = cimek[kezdo:] + cimek[:kezdo]
 
     uj_alternativa = [
         {"short_title": "egyetemes könyörgések", "sharedRef": cim}
@@ -233,8 +239,7 @@ def addFerialOrdinaryTimeUniversalPrayers(
 
     return _appendFerialUniversalPrayerAlternation(
         celebration, katalogusok,
-        f"Köznapokra évközi időre I. ({nap_neve})",
-        f"Köznapokra évközi időre II. ({nap_neve})",
+        [f"Köznapokra évközi időre I. ({nap_neve})", f"Köznapokra évközi időre II. ({nap_neve})"],
     )
 
 
@@ -284,8 +289,62 @@ def addLentenFerialUniversalPrayers(
 
     return _appendFerialUniversalPrayerAlternation(
         celebration, katalogusok,
-        "Köznapokra nagyböjtre I.",
-        "Köznapokra nagyböjtre II.",
+        KOZNAPI_NAGYBOJTI_EGYETEMES_KONYORGES_CIMEK,
+    )
+
+
+# A readings/egyetemes_konyorgesek.json "Köznapokra húsvétra I./II./III."
+# tételei - nincs napi bontásuk, mint a nagyböjti verziónak sincs; a
+# nagyböjtitől eltérően ez HÁROM változatból forgat (lásd a felhasználó
+# visszajelzését és _appendFerialUniversalPrayerAlternation()-t).
+KOZNAPI_HUSVETI_EGYETEMES_KONYORGES_CIMEK = [
+    "Köznapokra húsvétra I.",
+    "Köznapokra húsvétra II.",
+    "Köznapokra húsvétra III.",
+]
+
+
+def addEasterFerialUniversalPrayers(
+    celebration: Dict[str, Any],
+    katalogusok: Dict[str, Dict[str, Dict[str, Any]]],
+) -> bool:
+    """
+    Húsvéti idő köznapjainak (hétfő-szombat, beleértve húsvét nyolcadát
+    is) egyetemes könyörgése: a "Köznapokra húsvétra I./II./III."
+    katalógustételek (lásd readings/egyetemes_konyorgesek.json)
+    VAGY-alternatívaként beillesztése celebration['parts'] végére, ha még
+    nincs saját "egyetemes könyörgések" tétele.
+
+    Két eset fut le (lásd a felhasználó visszajelzését):
+    1. season == '9' (húsvét nyolcada) ÉS level == '2' - a nyolcad napjai
+       mindig ezt a rangot kapják, nincs önálló "köznap" szintjük.
+    2. season == '10' VAGY '11' (húsvéti idő a nyolcad után, egészen
+       pünkösdig) ÉS level == '13' - itt, ellentétben a nagyböjttel, a
+       sima köznapi féria a 13-as "szabadon választható" szintet kapja,
+       az évközi időhöz hasonlóan (az emléknapok itt felülírhatják).
+    Mindkét esetben csak hétfő-szombat (dayofWeek 1-6).
+
+    A sorrend a hét sorszáma szerint forgat 3 változat között (mod 3) -
+    lásd _appendFerialUniversalPrayerAlternation().
+
+    Args:
+        celebration: Az ünnep adatai (már a findReadings/
+            inheritSundayMisePropers lefutott rajta)
+        katalogusok: data_loader.loadSharedCatalogs() eredménye
+
+    Returns:
+        bool: True, ha történt beillesztés
+    """
+    nyolcadi_feria = celebration.get('season') == '9' and celebration.get('level') == '2'
+    kesobbi_feria = celebration.get('season') in ('10', '11') and celebration.get('level') == '13'
+    if not (nyolcadi_feria or kesobbi_feria):
+        return False
+    if celebration.get('dayofWeek') not in _HETKOZNAP_NEVEK:
+        return False
+
+    return _appendFerialUniversalPrayerAlternation(
+        celebration, katalogusok,
+        KOZNAPI_HUSVETI_EGYETEMES_KONYORGES_CIMEK,
     )
 
 
