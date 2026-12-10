@@ -194,14 +194,15 @@ export function vanErdemiKulonbseg(aLista: Part[], bLista: Part[]): boolean {
 /**
  * Tömör olvasmányhely-felsorolás (pl. "Iz 40,1-5; 2Pét 3,8-14; Mk 1,1-8") -
  * a direktórium-kártyán és a naptár-táblázatban egyaránt használt forma.
- * Csak olvasmány/szentlecke/evangélium hely - a zsoltár/alleluja kimarad,
- * mert ott nincs önálló "hely" amire itt szükség volna.
+ * Olvasmány/szentlecke/evangélium (+ passió, pl. Nagypéntek) hely - a
+ * zsoltár/alleluja kimarad, mert ott nincs önálló "hely" amire itt szükség
+ * volna.
  */
 export function olvasmanyHelyekTomoren(parts: Part[] | undefined): string {
   return olvasmanyokReszek(parts)
     .filter((p) => {
       const cim = partCime(p);
-      return cim !== null && OLVASMANY_JELLEGU.has(cim);
+      return cim !== null && (OLVASMANY_JELLEGU.has(cim) || cim === "passió");
     })
     .map((p) =>
       alternativa(p)
