@@ -26,6 +26,7 @@ import Levenshtein
 
 from .error_handler import error
 from . import part_processor
+from . import data_loader
 
 
 # A Mise nézeten megjelenő tételek short_title-jei - lásd a web/src/lib/
@@ -105,6 +106,96 @@ def inheritSundayMisePropers(
         part['propria'] = sunday_name
 
     celebration['parts'] = (celebration.get('parts') or []) + sunday_mise_parts
+    return True
+
+
+_HETKOZNAP_NEVEK = {
+    1: "hétfő", 2: "kedd", 3: "szerda", 4: "csütörtök", 5: "péntek", 6: "szombat",
+}
+
+# A readings/egyetemes_konyorgesek.json "Köznapokra évközi időre I./II.
+# (<nap>)" tételei - ezekre NEM a readings/*.json forrás hivatkozik
+# sharedRef-fel, hanem addFerialOrdinaryTimeUniversalPrayers() illeszti be
+# generáláskor, ezért a validate_igenaptar.py árva-ellenőrzésének ismernie
+# kell ezt a listát, különben hamisan árvának jelezné (lásd a felhasználó
+# visszajelzését).
+KOZNAPI_EVKOZI_EGYETEMES_KONYORGES_CIMEK = [
+    f"Köznapokra évközi időre {szam} ({nap})"
+    for szam in ("I.", "II.")
+    for nap in _HETKOZNAP_NEVEK.values()
+]
+
+
+def addFerialOrdinaryTimeUniversalPrayers(
+    celebration: Dict[str, Any],
+    katalogusok: Dict[str, Dict[str, Dict[str, Any]]],
+) -> bool:
+    """
+    Évközi idő köznapjainak (hétfő-szombat) egyetemes könyörgése: a
+    "Köznapokra évközi időre I./II. (<nap>)" katalógustételek (lásd
+    readings/egyetemes_konyorgesek.json) VAGY-alternatívaként beillesztése
+    celebration['parts'] végére, ha még nincs saját "egyetemes könyörgések"
+    tétele.
+
+    Csak season == '5' (évközi idő) ÉS level == '13' (köznap, nincs
+    felülíró ünnep/emléknap) esetén fut - ugyanaz a feltétel, mint
+    inheritSundayMisePropers()-nél: azokon a napokon, ahol a mise
+    "szabadon választható", az egyetemes könyörgésnek is a köznapi
+    formulák közül kell választania, nem egy felülíró ünnep saját
+    szövegéből (azt a sharedRef már a parts-ban hordozza, ezért ott ez a
+    függvény nem csinál semmit).
+
+    A sorrend a hét paritásától függ (celebration['week'], az évközi idő
+    hányadik hete): páros héten II., majd I., páratlanon I., majd II. -
+    mindkettő VAGY-alternatívaként (nincs "cause", szabadon választható,
+    lásd a felhasználó visszajelzését).
+
+    A katalógus-hivatkozást (sharedRef) azonnal fel is oldja
+    (data_loader.resolveSharedRefs), mert a loadKatolikusData() már
+    korábban lefutott egyszer a betöltéskor - ez az itt frissen
+    létrehozott rész különben feloldatlanul kerülne a kimenetbe.
+
+    Args:
+        celebration: Az ünnep adatai (már a findReadings/
+            inheritSundayMisePropers lefutott rajta)
+        katalogusok: data_loader.loadSharedCatalogs() eredménye
+
+    Returns:
+        bool: True, ha történt beillesztés
+    """
+    if celebration.get('season') != '5':
+        return False
+    if celebration.get('level') != '13':
+        return False
+
+    nap_neve = _HETKOZNAP_NEVEK.get(celebration.get('dayofWeek'))
+    if not nap_neve:
+        return False
+
+    if 'parts' not in celebration:
+        return False
+    if any(
+        isinstance(part, dict) and part.get('short_title') == 'egyetemes könyörgések'
+        for part in celebration['parts']
+    ):
+        return False
+
+    try:
+        het = int(celebration.get('week'))
+    except (TypeError, ValueError):
+        return False
+
+    elso_cim = f"Köznapokra évközi időre I. ({nap_neve})"
+    masodik_cim = f"Köznapokra évközi időre II. ({nap_neve})"
+    sorrend = [masodik_cim, elso_cim] if het % 2 == 0 else [elso_cim, masodik_cim]
+
+    uj_alternativa = [
+        {"short_title": "egyetemes könyörgések", "sharedRef": cim}
+        for cim in sorrend
+    ]
+    data_loader.resolveSharedRefs(uj_alternativa, katalogusok)
+
+    celebration['parts'] = celebration['parts'] + [uj_alternativa]
     return True
 
 

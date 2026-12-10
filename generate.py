@@ -112,6 +112,13 @@ def generateLelkiBatyuk(year: int) -> dict:
     # 2. Readings (olvasmányok) betöltése
     katolikus_data = data_loader.loadKatolikusData()
 
+    # Az évközi idő köznapi egyetemes könyörgéseihez (lásd
+    # reading_processor.addFerialOrdinaryTimeUniversalPrayers): a
+    # loadKatolikusData() már feloldotta a FORRÁSBAN szereplő sharedRef-
+    # eket, ez a katalógus-betöltés külön kell, mert ezeket a tételeket
+    # nem a forrás, hanem a generátor hozza létre futás közben.
+    megosztott_katalogusok = data_loader.loadSharedCatalogs()
+
     # Vasárnapra eső helyi főünnepek (a breviar ezeket kihagyja)
     local_solemnities = data_loader.loadLocalSolemnities(year)
 
@@ -211,7 +218,14 @@ def generateLelkiBatyuk(year: int) -> dict:
                 celebration, evkozi_vasarnap_mise_parts, evkozi_vasarnap_neve
             )
 
-            # 10. Ha ez egy évközi vasárnap saját miséje, frissítjük a
+            # 10. Évközi idő köznapi egyetemes könyörgése (hétfő-szombat) -
+            # a hét paritása szerinti sorrendben, VAGY-alternatívaként
+            # (lásd a felhasználó visszajelzését és a terv döntését)
+            reading_processor.addFerialOrdinaryTimeUniversalPrayers(
+                celebration, megosztott_katalogusok
+            )
+
+            # 11. Ha ez egy évközi vasárnap saját miséje, frissítjük a
             # "legutóbbi évközi vasárnap" állapotot a következő hétre
             if (calendar_day['DayOfWeek']['@Id'] == '0' and
                     celebration.get('season') == '5' and
