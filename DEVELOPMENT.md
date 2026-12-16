@@ -15,6 +15,7 @@ napi-lelki-batyu/
 │   ├── data_loader.py           # Breviar-cache biztosítása, XML/JSON adatok betöltése
 │   ├── data_transformer.py      # Adattranszformáció és feldolgozás
 │   ├── reading_processor.py     # Olvasmánykereső
+│   ├── note_processor.py        # Napi megjegyzések dátumszabályainak kiértékelése (T-12)
 │   └── part_processor.py        # HTML olvasmányrészek feldolgozása
 │
 ├── readings/                     # Kézzel karbantartott JSON olvasmányok
@@ -24,6 +25,9 @@ napi-lelki-batyu/
 │   ├── olvasmanyok.json                    # Hétköznapi olvasmányok (I-II év)
 │   ├── szentek.json                        # Szentek saját olvasmányai
 │   ├── commentaries.json                   # Kommentárok
+│   ├── megjegyzesek.json                   # Napi megjegyzések (világnapok, gyűjtések, liturgikus
+│   │                                        # megjegyzések): dátumszabály + rövid és hosszú szöveg,
+│   │                                        # lásd lib/note_processor.py és az alábbi szakaszt
 │   ├── egyetemes_konyorgesek.json          # Közös egyetemes könyörgés-katalógus (T-5,
 │   │                                        # lásd lib.data_loader.loadSharedCatalogs) -
 │   │                                        # a readings/*.json-ban "sharedRef"-fel hivatkozott
@@ -205,6 +209,43 @@ saját katalógus-fájl - a betöltő/feloldó kód nem módosul.
 **Feloldhatósági ellenőrzés**: a `validate_igenaptar.py` buktató lépésként
 (nem csak informatívan) ellenőrzi, hogy minden `sharedRef` feloldható-e -
 lásd ott a `check_sharedref_resolvability()` függvényt.
+
+#### 📦 `lib.note_processor`
+```python
+from lib import note_processor
+
+# readings/megjegyzesek.json betöltése és szerkezeti ellenőrzése (hibánál leáll)
+notes = note_processor.loadNotes()
+
+# Egy év napjaihoz (ISO -> napi batyu) hozzáírja a `notes` listát, IN-PLACE
+note_processor.addNotesToDays(lelki_batyuk, notes)
+```
+
+**Napi megjegyzések (T-12)** - a `readings/megjegyzesek.json` egy bejegyzése
+egy horgony-napot (`when`) és egy eltolást (`on`) ad meg, plusz a rövid
+(`short`, a direktórium-kártyára) és a hosszú (`text`, a napi nézetbe)
+szöveget:
+```json
+"balazs-aldas": {
+  "when": {"date": "02-03"},
+  "on": [0, "nextSunday"],
+  "title": "Balázs-áldás",
+  "short": "...", "text": "..."
+}
+```
+A `when` pontosan egyféle lehet: `date` (`"MM-DD"`), `readingsId` (pl.
+`"NAB04"` - a vasárnapi kulcs évbetű nélkül, mint a `vasA/B/C.json`-ban),
+`celebration` (az ünneplés pontos neve), `sundayOfMonth` (`"10/-2"` =
+október utolsó előtti vasárnapja). Az `on` elemei: napok száma, vagy
+`"previousSunday"` / `"nextSunday"` (szigorúan a horgony előtti/utáni),
+`"nearestSunday"`; lista is lehet (lépések egymásutánja). A `skipIfSunday`
+kihagyja a bejegyzést, ha a horgony vasárnapra esik. A pontos szabályok és
+példák: `lib/note_processor.py` modul-docstringje.
+
+A betöltés elgépelést is fog (ismeretlen mező, hibás dátumforma, `short` és
+`text` nélküli bejegyzés leállítja a futást); egy `readingsId`/`celebration`
+szabály, ami az adott év egyetlen napjára sem illik, hibát ír a
+`readings/errors.txt`-be.
 
 #### 📦 `lib.data_transformer`
 ```python

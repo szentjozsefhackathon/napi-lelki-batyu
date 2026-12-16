@@ -46,6 +46,10 @@ const unneplesek = unneplesSlugok(nap);
 // belsejében, hogy ne ismétlődjön ünneplésenként.
 const dayOfPenance = nap.celebration[0].dayOfPenance;
 const datumSzoveg = magyarDatumRovidenHaAzEv(nap.date.ISO, maBuildkor().getFullYear());
+// A nap megjegyzéseinek RÖVID üzenete (readings/megjegyzesek.json, lásd
+// plans/2026-12-16-megjegyzes-rendszer.md) - a hosszú szöveg csak a napi
+// lapon és a címlapon jelenik meg (Megjegyzes.astro).
+const rovidMegjegyzesek = nap.notes.filter((megjegyzes) => megjegyzes.short);
 
 // Előeste-jelzés (T-14, lásd a terv "Döntések" szakaszát): ha a mai esti
 // szentmisén már a holnapi ünneplést kell venni, a holnap nevével és
@@ -153,6 +157,12 @@ const holnapNev = holnapIso ? napAdat(holnapIso)?.celebration[0]?.name : undefin
     );
   })}
 
+  {rovidMegjegyzesek.map((megjegyzes) => (
+    <p class="direktorium-megjegyzes">
+      <small>{megjegyzes.short}</small>
+    </p>
+  ))}
+
   <p class="direktorium-zsolozsma">
     <small>
       {nap.celebration[0].volumeOfBreviary}. kötet, {nap.celebration[0].weekOfPsalter}. zsoltáros hét
@@ -222,6 +232,9 @@ const holnapNev = holnapIso ? napAdat(holnapIso)?.celebration[0]?.name : undefin
     height: 0.7em;
     border-radius: 50%;
     margin-right: 0.35em;
+  }
+  .direktorium-megjegyzes {
+    margin: var(--ter-s) 0 0;
   }
   .direktorium-eloeste {
     margin: var(--ter-s) 0 0;

@@ -16,6 +16,7 @@ import DirektoriumKartya from "../../components/DirektoriumKartya.astro";
 import NapLink from "../../components/NapLink.astro";
 import TetelElonezet from "../../components/TetelElonezet.astro";
 import InfoResz from "../../components/InfoResz.astro";
+import Megjegyzes from "../../components/Megjegyzes.astro";
 import { addNap, datumIso, parseIso } from "../../lib/datum";
 import { hetKulcsa, hetNapjai } from "../../lib/hetek";
 import { magyarDatum, nagyKezdobetu } from "../../lib/format";
@@ -148,14 +149,16 @@ const duplikaltForras: (number | null)[] = unnepAdatok.map((u, i) => {
   ) : (
     <>
       <p class="navigacio">
-        {vanElozoVasarnap && <a href={`${base}het/${elozoVasarnap}/`}>← Előző vasárnap</a>}
+        {vanElozoVasarnap && <a href={`${base}${elozoVasarnap}/`}>← Előző vasárnap</a>}
         <NapLink iso={elozoNap} href={`${base}${elozoNap}/`}>← Előző nap</NapLink>
         <a href={`${base}het/${hetKulcsa(datum)}/`}>Heti nézet</a>
         <NapLink iso={kovetkezoNap} href={`${base}${kovetkezoNap}/`}>Következő nap →</NapLink>
-        {vanKovetkezoVasarnap && <a href={`${base}het/${kovetkezoVasarnap}/`}>Következő vasárnap →</a>}
+        {vanKovetkezoVasarnap && <a href={`${base}${kovetkezoVasarnap}/`}>Következő vasárnap →</a>}
       </p>
 
       <DirektoriumKartya nap={nap} linkelveANapra={false} />
+
+      <Megjegyzes megjegyzesek={nap.notes} />
 
       {unnepAdatok.map(({ cel, slug, koznapiReszek, sajatReszek, vanSajat, infok }, i) => {
         const miseCel = slug ? `${base}${datum}/mise/${slug}/` : `${base}${datum}/mise/`;

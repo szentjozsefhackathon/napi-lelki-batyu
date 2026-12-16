@@ -40,7 +40,8 @@ from lib import (
     reading_processor,
     error_handler,
     credo_processor,
-    gloria_processor
+    gloria_processor,
+    note_processor
 )
 
 
@@ -121,6 +122,10 @@ def generateLelkiBatyuk(year: int) -> dict:
 
     # Vasárnapra eső helyi főünnepek (a breviar ezeket kihagyja)
     local_solemnities = data_loader.loadLocalSolemnities(year)
+
+    # Napi megjegyzések (readings/megjegyzesek.json) - a szerkezeti hibák
+    # itt, a feldolgozás elején állítják le a futást
+    notes = note_processor.loadNotes()
 
     # 3. Adatstruktúrák inicializálása
     lelki_batyuk = {}  # Összes nap
@@ -297,6 +302,12 @@ def generateLelkiBatyuk(year: int) -> dict:
         lelki_batyuk[iso]['date']['anticipatedMass'] = data_transformer.determineAnticipatedMass(
             today_first_celebration, tomorrow_first_celebration
         )
+
+    # F2. Megjegyzések (T-12, lásd plans/2026-12-16-megjegyzes-rendszer.md):
+    # nap-szintű `notes` lista minden naphoz. Szintén a teljes év
+    # feldolgozása UTÁN, mert a horgony-napok (pl. nagyböjt 4. vasárnapja)
+    # kereséséhez az egész év olvasmánykódjai kellenek.
+    note_processor.addNotesToDays(lelki_batyuk, notes)
 
     # G. Napi fájlok mentése (a napi_batyuk/ mappába, elkülönítve a
     # static/ "nagy" évi összesítőitől) - csak most, az előeste-jelző

@@ -105,7 +105,20 @@ export interface Celebration {
   [key: string]: unknown;
 }
 
+/** A nap egy megjegyzése (readings/megjegyzesek.json, lásd
+ *  lib/note_processor.py): világnap, gyűjtés, liturgikus megjegyzés. A
+ *  `short` a direktórium-kártyára, a `text` a napi nézetbe való; a kettő
+ *  közül legalább az egyik megvan. */
+export interface Megjegyzes {
+  id: string;
+  title: string;
+  short: string | null;
+  text: string | null;
+}
+
 export interface NapAdat {
   date: Datum;
   celebration: Celebration[];
+  /** A nap megjegyzései - a generátor mindig kiírja, üresen is. */
+  notes: Megjegyzes[];
 }

@@ -39,15 +39,15 @@ jelenti, hogy még nem generálták le.
 
 ```json
 {
-  "2024-01-01": { "date": {...}, "celebration": [...] },
-  "2024-01-02": { "date": {...}, "celebration": [...] },
+  "2024-01-01": { "date": {...}, "celebration": [...], "notes": [...] },
+  "2024-01-02": { "date": {...}, "celebration": [...], "notes": [...] },
   ...
 }
 ```
 
-Egy napi fájl (`2024-01-15.json`) a `{ "date": {...}, "celebration": [...] }`
-objektumot adja közvetlenül, ISO-kulcs nélkül - tehát nem ugyanaz a
-becsomagolás, mint az évi/szűrt fájloké fent.
+Egy napi fájl (`2024-01-15.json`) a `{ "date": {...}, "celebration": [...],
+"notes": [...] }` objektumot adja közvetlenül, ISO-kulcs nélkül - tehát nem
+ugyanaz a becsomagolás, mint az évi/szűrt fájloké fent.
 
 ### 📅 Date Object (naptári adatok)
 
@@ -75,6 +75,27 @@ Minden naphoz tartozó, liturgiától független alapinformációk:
                                   // esetén). Napi, nem ünneplésenkénti tulajdonság.
 }
 ```
+
+### 💬 Notes (a nap megjegyzései)
+
+A napra vonatkozó rövid üzenetek és magyarázatok: világnapok, gyűjtések,
+liturgikus megjegyzések (pl. Balázs-áldás, rózsaszín szín használata). Napi,
+nem ünneplésenkénti tulajdonság: a `date` és a `celebration` mellett, a nap
+szintjén áll. **Mindig ott van, üres listaként (`[]`) is.** Egy napnak több
+megjegyzése is lehet; előre is utalhat (pl. „jövő vasárnap gyűjtés").
+
+```json
+"notes": [
+  {
+    "id": "balazs-aldas",          // Stabil azonosító
+    "title": "Balázs-áldás",       // Cím
+    "short": "Február 3-án és ...", // Rövid üzenet a direktórium-nézetre (lehet null)
+    "text": "Szent Balázs ..."      // Hosszabb, lelki magyarázat a napi nézetre (lehet null)
+  }
+]
+```
+
+A `short` és a `text` közül legalább az egyik ki van töltve.
 
 ### ⛪ Celebration Object (ünnep/liturgia)
 

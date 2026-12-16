@@ -1,0 +1,65 @@
+---
+/**
+ * Megjegyzes.astro - a nap hosszabb, lelki magyarázatai (a megjegyzések
+ * `text` mezője) a napi lapon és a címlapon, a direktórium-kártya alatt,
+ * az olvasmányok felett (lásd plans/2026-12-16-megjegyzes-rendszer.md).
+ *
+ * Mindegyik megjegyzés külön, ALAPBÓL NYITOTT lenyíló (a felhasználó
+ * döntése) - a meglévő `.kinyithato` stílussal, mint a prefáció vagy az
+ * olvasmány-előnézet. Nyomtatásban a nyitott lenyíló papírra kerül, a
+ * zárt nem (lásd print.css).
+ *
+ * Csak azokat a megjegyzéseket rajzolja ki, amiknek van `text`-je; a csak
+ * rövid üzenetek (`short`) a direktórium-kártyán jelennek meg
+ * (DirektoriumKartya.astro).
+ */
+import { szovegBekezdesei } from "../lib/szoveg";
+import type { Megjegyzes } from "../data/tipusok";
+
+interface Props {
+  megjegyzesek: Megjegyzes[];
+}
+
+const { megjegyzesek } = Astro.props;
+const hosszuak = megjegyzesek.filter((m) => m.text);
+---
+
+{hosszuak.map((m) => (
+  <details class="kinyithato megjegyzes ne-torjon" open>
+    <summary>
+      <span class="megjegyzes-cim">{m.title}</span>
+    </summary>
+    <div class="megjegyzes-szoveg">
+      {szovegBekezdesei(m.text).map((bekezdes) => (
+        <p set:html={bekezdes} />
+      ))}
+    </div>
+  </details>
+))}
+
+<style>
+  .megjegyzes {
+    max-width: var(--mertek);
+    margin: 0 auto var(--ter-l);
+    padding: 0 var(--ter-m);
+  }
+
+  .megjegyzes-cim {
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .megjegyzes-szoveg {
+    margin-top: var(--ter-s);
+    padding-left: var(--ter-m);
+    border-left: 2px solid var(--rubrika-halvany);
+  }
+
+  .megjegyzes-szoveg p {
+    margin: 0 0 var(--ter-s);
+  }
+
+  .megjegyzes-szoveg p:last-child {
+    margin-bottom: 0;
+  }
+</style>

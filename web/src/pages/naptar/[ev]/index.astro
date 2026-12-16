@@ -195,6 +195,11 @@ function unnepSorKent(nap: NapAdat) {
                   </small>
                 </p>
               )}
+              {nap.notes.some((m) => m.short) && (
+                <p class="naptar-eloeste">
+                  <small>{nap.notes.filter((m) => m.short).map((m) => m.title).join(" · ")}</small>
+                </p>
+              )}
             </td>
           </tr>
         );

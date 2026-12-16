@@ -20,6 +20,37 @@
           "items": {
             "$ref": "#/definitions/celebration"
           }
+        },
+        "notes": {
+          "type": "array",
+          "description": "A nap megjegyzései (világnapok, gyűjtések, liturgikus megjegyzések); üres lista is lehet",
+          "items": {
+            "$ref": "#/definitions/note"
+          }
+        }
+      }
+    },
+    "note": {
+      "type": "object",
+      "required": ["id", "title"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "A megjegyzés stabil azonosítója"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "description": "A megjegyzés címe"
+        },
+        "short": {
+          "type": ["string", "null"],
+          "description": "Rövid üzenet a direktórium-nézetre"
+        },
+        "text": {
+          "type": ["string", "null"],
+          "description": "Hosszabb magyarázat a napi nézetre"
         }
       }
     },

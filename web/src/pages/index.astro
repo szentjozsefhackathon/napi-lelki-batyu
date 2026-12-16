@@ -12,6 +12,7 @@ import DirektoriumKartya from "../components/DirektoriumKartya.astro";
 import NapLink from "../components/NapLink.astro";
 import TetelElonezet from "../components/TetelElonezet.astro";
 import InfoResz from "../components/InfoResz.astro";
+import Megjegyzes from "../components/Megjegyzes.astro";
 import { addNap, datumIso } from "../lib/datum";
 import { hetKulcsa } from "../lib/hetek";
 import { magyarDatumEvNelkul, nagyKezdobetu } from "../lib/format";
@@ -98,6 +99,8 @@ const maDuplikaltForras: (number | null)[] = maUnneplesek.map((u, i) => {
     {maAdat ? (
       <>
         <DirektoriumKartya nap={maAdat} linkelveANapra={false} nezetLinkek />
+
+        <Megjegyzes megjegyzesek={maAdat.notes} />
 
         {maUnneplesek.map(({ cel, koznapiReszek, sajatReszek, vanSajat, infok }, i) => {
           const forrasIdx = maDuplikaltForras[i];

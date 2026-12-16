@@ -1,6 +1,6 @@
 # Megjegyzés-rendszer (T-12, T-13, T-15, T-16, T-23)
 
-> Állapot: terv, a fő döntések megvannak, a megvalósítás nem kezdődött el · 2026-12-16
+> Állapot: folyamatban · 2026-12-16 (a motor és a megjelenítés kész; a szövegek átnézésre várnak)
 
 ## Cél
 
@@ -111,7 +111,7 @@ aug. 15. vasárnap, ezért kimarad.
 | Isten igéjének vasárnapja | `EVK03` | 01-25 |
 | Szerzetesi hivatásokért | `02-02` | 02-02 |
 | A betegek világnapja | `02-11` | 02-11 |
-| A világ éhezőiért | `NAB003Szerda`, `[-3]` | 02-15 |
+| Könyörgő nap a világ éhezőiért | `NAB003Szerda`, `[-3]` | 02-15 |
 | Jó termésért (Búzaszentelő) | vasárnap `4/-1` | 04-26 |
 | Papi hivatásokért | `HUS04` | 04-26 |
 | Mise a Szentatyáért | `05-08` | 05-08 |
@@ -164,6 +164,22 @@ breviar-adaton ellenőrizve).
 - **Az első körbe minden bekerül**: `T-12`, `T-13`, `T-15`, `T-16`, `T-23`. *(A
   felhasználó döntése.)*
 - **A hosszú szövegek mind nyitva vannak.** *(A felhasználó döntése.)*
+- **Könyörgő nap vs. világnap.** Ami nem egyértelmű világnap, az könyörgő nap.
+  *(A felhasználó döntése.)* Ezért a szerzetesi és papi hivatásokért, az
+  Isten igéjének vasárnapja, a Szentatyáért és a világ éhezőiért, valamint a
+  búzaszentelő napja „Könyörgő nap …” szöveget kap. A „Táskaáldás” és a
+  „Terménybetakarítási hálaadás” bejegyzést nem változtattam, ezeket a
+  felhasználó még eldönti.
+- **Missziós vasárnap és missziós gyűjtés egy bejegyzés** (`misszios-vasarnap`:
+  „Missziós vasárnap. Országos gyűjtés a missziók javára."), mert ugyanarra a
+  napra esnek; az előzetes (`gyujtes-misszio-elozetes`) is egy. Ez zárta le a
+  korábbi nyitott kérdést.
+- **A Balázs-áldás és a rózsaszín rövid szövege kicsit átfogalmazva** a
+  todolist szó szerinti szövegéhez képest, hogy ugyanaz a mondat igaz legyen
+  mindkét napon, ahol megjelenik („Február 3-án és az azt követő vasárnapon…",
+  „A szombat esti és a vasárnapi szertartásokon…").
+- **A Mindenszentek esti üzenet nem említ rangszámot**, csak azt, hogy Halottak
+  napjának nincs előestéje (ez a `T-14` szabályából következik, ellenőrzött).
 - **Nap-szintű `notes` lista a kimenetben**, a `date` és a `celebration` mellett,
   `{id, title, short, text}` elemekkel. Üresen is kiírjuk (`[]`), mint a többi
   mezőt. Így az API-fogyasztók is megkapják.
@@ -179,42 +195,76 @@ breviar-adaton ellenőrizve).
 
 ## Checklist
 
-- [ ] `lib/note_processor.py`: a négy `when` és az `on` kiértékelése → kész, ha a
-      doctestek lefutnak, köztük 2028 (advent 3. = 12-17, Szent József = 03-20)
-      és az évhatár (jan. 1. előtti vasárnap az előző évben)
-- [ ] A szabályok próbája a todolist Függelékén → kész, ha mind a 15 világnap és
-      mind az 5 gyűjtés kifejezhető, és a 2026-os dátumuk egyezik a táblázattal
-- [ ] Szövegvázlatok csoportonként (`T-12`+`T-23`, `T-13`, `T-15`, `T-16`) → kész,
-      ha a felhasználó mindegyik csoportot átnézte
-- [ ] `readings/megjegyzesek.json` a jóváhagyott szövegekkel → kész, ha a fenti
-      táblázatok minden sora benne van
-- [ ] Bekötés a `generate.py`-ba, a napi ciklus utáni lépésbe → kész, ha a 2026-os
-      és 2027-es dátumok egyeznek a fenti táblázatokkal
-- [ ] Elgépelés elleni védelem: ha egy bejegyzés egy évben egyetlen napra sem
-      illik (és nem a `skipIfSunday` miatt), `error()` → kész, ha egy szándékosan elrontott név megjelenik az
-      összefoglalóban
-- [ ] `igenaptar-schema.json`, `API.md`, `DEVELOPMENT.md`, `tipusok.ts` → kész, ha
-      a `validate_igenaptar.py` hibátlan
-- [ ] `DirektoriumKartya.astro`: rövid üzenetek → kész, ha 2027-02-07-en látszik a
-      címlapi, heti és napi kártyán
-- [ ] `Megjegyzes.astro` a napi lapon és a címlapon → kész, ha nyitva jelenik meg,
-      és két megjegyzés is elfér egymás alatt
-- [ ] `npx astro check` és `npm run build` hibátlan
-- [ ] Mobil (≤600px) és nyomtatási kép ellenőrzése böngészőben
+- [x] `lib/note_processor.py`: a négy `when` és az `on` kiértékelése → 21 doctest
+      lefut hiba nélkül, köztük az évhatár (jan. 1. előtti vasárnap az előző
+      évben: 2026-12-27) és a `nearestSunday` mind a négy irányban
+- [~] 2028-as határesetek (advent 3. = 12-17, Szent József = 03-20) → **nem
+      ellenőrzött**: a 2028-as év napjait nem generáltam (a `generate.py`
+      minden futáskor törli a korábbi kimenetet). A horgony-kulcsok a nyers
+      2028-as naptárban megvannak (`3A`, `20.3.`), de a kikeresést nem futtattam
+- [x] A szabályok próbája a todolist Függelékén → mind a 16 világnap és a 4+1
+      gyűjtés-sor kifejezhető; a 2026-os és 2027-es dátumuk egyezik a
+      táblázatokkal (36 bejegyzés, 0 eltérés, a `Függelék` szerint)
+- [~] Szövegvázlatok csoportonként → a `T-12`+`T-23`, a `T-13`, a `T-15`
+      (terménybetakarítás és táskaáldás is) és a `T-16` hosszú szövege megírva
+      (**átnézésre vár**); az „előzetes" (jövő vasárnapi) bejegyzéseknek csak
+      rövid üzenetük van
+- [~] `readings/megjegyzesek.json` → létezik, mind a 36 bejegyzés benne van, de
+      a szövegek **még nem jóváhagyottak** (vázlatok) - commit előtt át kell
+      nézni
+- [x] Bekötés a `generate.py`-ba, a napi ciklus utáni lépésbe → 2025-2027
+      újragenerálva, nincs figyelmeztetés; minden napnak van `notes` kulcsa
+- [x] Elgépelés elleni védelem → egy szándékosan rossz nevű bejegyzés
+      `error()`-t ad, a jó nevű a helyére kerül
+- [x] `igenaptar-schema.json`, `API.md`, `DEVELOPMENT.md`, `tipusok.ts` →
+      `validate_igenaptar.py` sikeres (a két figyelmeztetés régi: 4 olvasmány
+      nélküli ünneplés, 15 `short_title: null`, ez a `T-1`)
+- [x] `DirektoriumKartya.astro`: rövid üzenetek → a kész HTML-ben látszik a
+      címlapon, a napi és a heti nézeten (2027-02-07); a nem érintett napon
+      (2027-02-08) nincs elem
+- [x] `Megjegyzes.astro` a napi lapon és a címlapon → a kész HTML-ben
+      `<details ... open>`; **két hosszú szöveg egymás alatt** egyetlen napon
+      sem fordul elő a mostani adatban, ezt nem láttam
+- [x] `npm run check` (0 hiba) és `npm run build` (2054 oldal) hibátlan
+- [ ] Mobil (≤600px) és nyomtatási kép ellenőrzése böngészőben → **nem
+      ellenőrizve**, nincs képernyőkép-eszköz ebben a munkamenetben
 - [ ] `T-12`, `T-13`, `T-15`, `T-16`, `T-23` átvezetése a todolist 4. szakaszába
+      → a szövegek jóváhagyása és a hiányzó hosszú szövegek után
 
 ## Nyitott kérdések
 
-- Október utolsó előtti vasárnapján a Missziós vasárnap és a missziós gyűjtés
-  ugyanarra a napra esik. Két külön megjegyzés legyen, vagy egy közös? A
-  szövegvázlatnál dől el.
+- A `T-13` és a `T-15` (12 világnap) bejegyzéseihez hosszú szöveg készült. A
+  `T-15` szövegei az interneten (Magyar Kurír, Vatikán) ellenőrzött tényekre
+  épülnek: Aperuit illis (2019), szerzetesi élet napja (1997), betegek napja
+  (1992, Lourdes), Jó Pásztor vasárnapja, Leó pápa kommunikációs üzenete. Kell-e
+  hosszú szöveg a `T-16` (gyűjtések) bejegyzéseihez, vagy elég a rövid üzenet?
+  → Kell, megírva (Péter-fillér: a pápa karitatív céljaira; Szentföld: a
+  ferencesek intézményeire; missziós: Pápai Missziós Művek; Karitász: rászoruló
+  magyar családok).
+- **A gyűjtések útja (egyházmegye → MKPK/Róma):** a keresésben nem találtam
+  forrást arra, hogy a befolyt összeg általában az egyházmegyén át jut-e
+  tovább, vagy melyik gyűjtést hol használják fel. A szövegekbe ezért csak a
+  megerősített címzett került. Ezt a püspöki körlevelekből / MKPK-ból érdemes
+  pontosítani. A katolikus iskolák gyűjtésének felhasználásáról sincs forrás.
+- **Kétszeres hosszú szöveg egy napon:** 2026-04-26-án a búzaszentelő és a papi
+  hivatások egymás alá kerül. Elfogadható, vagy a Búzaszentelő kapjon
+  elsőbbséget?
 
 ## Teendők a felhasználónál
 
 - A liturgikus állítások és hivatkozások (Præorator 147. o., RMÁR 305., PS 25.)
   ellenőrzése; ezeket a todolistből vesszük át.
 - `T-23`: a „Halottak napja 2-es, Mindenszentek 3-as rang" állítás ellenőrzése. A
-  mi adatunkban mindkettő 3-as szintű.
+  mi adatunkban mindkettő 3-as szintű; ezért a szövegbe nem került rangszám.
+- **A Præorator oldalszáma:** a Balázs-áldásnál és a terménybetakarítási
+  hálaadásnál is „147. old." áll a jegyzetedben. Az egyik elírás lehet.
+- **2031. november 1. szombat, november 2. vasárnap.** Ilyenkor Halottak napja
+  vasárnapra esik, és a „ma este még Mindenszentek miséjét mondjuk" üzenet
+  tévedhet. A generátor ma 2028-ig számol, de a szabály előtte érdemes
+  átgondolni.
+- **A szövegek átnézése** (`readings/megjegyzesek.json`, a `T-12`/`T-23`
+  hosszú szövegei), és hogy a lelkiségi állítások (pl. a Balázs-legenda, a
+  Laetare/Gaudete elnevezés) rendben vannak-e.
 
 ## Mellékesen talált hibák (nem ennek a tervnek a része)
 
