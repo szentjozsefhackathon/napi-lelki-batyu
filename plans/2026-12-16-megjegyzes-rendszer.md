@@ -1,6 +1,6 @@
 # Megjegyzés-rendszer (T-12, T-13, T-15, T-16, T-23)
 
-> Állapot: folyamatban · 2026-12-16 (a motor és a megjelenítés kész; a szövegek átnézésre várnak)
+> Állapot: kész, két ellenőrzés nyitva · 2026-12-16 (a motor, a megjelenítés és a szövegek commitolva; nyitva: a szövegek végső átnézése, a mobil/nyomtatás ellenőrzése, 2028 határesetei)
 
 ## Cél
 
@@ -189,7 +189,10 @@ breviar-adaton ellenőrizve).
 - **A napi nézetben** a kártya és az első ünneplés címe között, a nap összes
   ünneplése felett, egyszer. Mindegyik külön `<details open>`, a meglévő
   `.kinyithato` stílussal. A címlap mai napja ugyanígy.
-- **A naptár-nézetbe, az RSS-be és az OG-képre most nem kerül.**
+- **A naptár-nézetbe csak a megjegyzés címe kerül** (a rövid üzenettel
+  rendelkezőké), apró betűvel az ünnepek alatt. Az RSS-be és az OG-képre most
+  nem kerül. *(Változás: eredetileg a naptárba sem került volna; a felhasználó
+  kérte.)*
 - **Új fájlok:** az adatfájl, `lib/note_processor.py` és
   `web/src/components/Megjegyzes.astro`. Új függőség nincs.
 
@@ -205,13 +208,12 @@ breviar-adaton ellenőrizve).
 - [x] A szabályok próbája a todolist Függelékén → mind a 16 világnap és a 4+1
       gyűjtés-sor kifejezhető; a 2026-os és 2027-es dátumuk egyezik a
       táblázatokkal (36 bejegyzés, 0 eltérés, a `Függelék` szerint)
-- [~] Szövegvázlatok csoportonként → a `T-12`+`T-23`, a `T-13`, a `T-15`
-      (terménybetakarítás és táskaáldás is) és a `T-16` hosszú szövege megírva
-      (**átnézésre vár**); az „előzetes" (jövő vasárnapi) bejegyzéseknek csak
-      rövid üzenetük van
-- [~] `readings/megjegyzesek.json` → létezik, mind a 36 bejegyzés benne van, de
-      a szövegek **még nem jóváhagyottak** (vázlatok) - commit előtt át kell
-      nézni
+- [x] Szövegvázlatok csoportonként → a `T-12`+`T-23`, a `T-13`, a `T-15`
+      (terménybetakarítás és táskaáldás is) és a `T-16` hosszú szövege megírva;
+      az „előzetes" (jövő vasárnapi) bejegyzéseknek csak rövid üzenetük van.
+      A felhasználó még egyszer átnézi (lásd „Teendők a felhasználónál")
+- [x] `readings/megjegyzesek.json` → létezik, mind a 36 bejegyzés benne van,
+      commitolva (888f9cf); a szövegek végső átnézése a felhasználónál van
 - [x] Bekötés a `generate.py`-ba, a napi ciklus utáni lépésbe → 2025-2027
       újragenerálva, nincs figyelmeztetés; minden napnak van `notes` kulcsa
 - [x] Elgépelés elleni védelem → egy szándékosan rossz nevű bejegyzés
@@ -228,8 +230,12 @@ breviar-adaton ellenőrizve).
 - [x] `npm run check` (0 hiba) és `npm run build` (2054 oldal) hibátlan
 - [ ] Mobil (≤600px) és nyomtatási kép ellenőrzése böngészőben → **nem
       ellenőrizve**, nincs képernyőkép-eszköz ebben a munkamenetben
-- [ ] `T-12`, `T-13`, `T-15`, `T-16`, `T-23` átvezetése a todolist 4. szakaszába
-      → a szövegek jóváhagyása és a hiányzó hosszú szövegek után
+- [x] Naptár nézet: a megjegyzések címe röviden (csak a rövid üzenettel
+      rendelkezőké) → a kész 2027-es naptár HTML-jében a 02-03-i és 02-07-i
+      napon látszik; `npm run check` 0 hiba
+- [x] Generált kimenet commitolva (e62d133)
+- [x] `T-12`, `T-13`, `T-15`, `T-16`, `T-23` átvezetése a todolist 4. szakaszába
+      → megtörtént (a felhasználó kérésére, a szövegek végső átnézése nélkül)
 
 ## Nyitott kérdések
 
