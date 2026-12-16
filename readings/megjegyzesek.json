@@ -2,11 +2,11 @@
     "hamvazoszerda": {
         "when": {"readingsId": "NAB003Szerda"},
         "title": "Hamvazószerda",
-        "text": "Ma kezdődik a nagyböjt. Negyven nap, a vasárnapokat nem számítva. A hamu jele egyszerű: porból vagyunk, és nem mi vagyunk a világ közepe. Ez nem lehangoló. Inkább felszabadító. Nem kell tökéletesnek lenni. Ma szigorúbb a böjt: egyszer lakunk jól, és húst sem eszünk. Közben nem a lemondás a lényeg. Hanem hogy Istennek hely jusson. Egy csend. Egy imádság. Egy telefon valakinek, akit régen nem hívtunk. Kezdjük ezzel. Kicsiben. De tényleg."
+        "text": "Ma kezdődik a nagyböjt. Negyven nap, a vasárnapokat nem számítva. A hamu jele egyszerű: porból vagyunk, és nem mi vagyunk a világ közepe. Ez nem lehangoló. Inkább felszabadító. Nem kell tökéletesnek lenni. Ma szigorúbb a böjt: egyszer lakunk jól, és húst sem eszünk. Közben nem a lemondás a lényeg. Hanem hogy Istennek hely jusson."
     },
     "hamvazas-vasarnap": {
         "when": {"readingsId": "NAB01"},
-        "title": "Hamvazás a vasárnapon",
+        "title": "Hamvazás",
         "short": "Meghamvazhatók azok, akik Hamvazószerdán nem részesültek a szentelményben.",
         "text": "Lemaradtál szerdán? Nem baj. Előfordul. Munka, gyerekek, betegség. A hamvazás nem vizsga, ma is megkaphatod. Egy kis hamu. Semmi több. És mégis kimondja: indulok, mert szükségem van Istenre. A nagyböjt nem szerdán dől el. Hanem azon, hogy elindulsz-e."
     },
@@ -15,24 +15,24 @@
         "on": [0, "nextSunday"],
         "title": "Balázs-áldás",
         "short": "Február 3-án és az azt követő vasárnapon végezhető a Balázs-áldás szertartása, melyet csak püspök, pap vagy diakónus szolgáltathat ki. Rendje: Præorator, 147. old.",
-        "text": "Szent Balázs püspök és vértanú volt. A hagyomány szerint egy fuldokló gyereket mentett meg: halszálka akadt a torkán. Ezért kérjük a közbenjárását a torok és a nyak bajaiban. Az áldásnál két gyertyát tartanak keresztbe a nyakunkhoz, és imádkoznak értünk. Ez nem varázslat. Bizalom. Valaki kinyújtja a kezét felénk, és Isten nevében jót kíván a testünknek is. Jó a testünkért is hálát adni. Mindennap velünk van. Csak ritkán köszönjük meg."
+        "text": "Szent Balázs püspök és vértanú: a hagyomány szerint egy fuldokló gyereket mentett meg, amikor egy halszálka akadt a torkán. Ezért kérjük a közbenjárását a torokbajokban és minden más bajban. Az áldásnál egy kétágú gyertyát, vagy két keresztbe tett gyertyát tartanak arcunkhoz, és imádkoznak értünk. Ez nem varázslat. Bizalom. A felszentlt személy Isten gyógyító és védő jelenlétét kívánja és adja számunkra."
     },
     "szent-jozsef-nagyboltben": {
         "when": {"celebration": "Szent József, a Boldogságos Szűz Mária jegyese"},
         "title": "Szent József főünnepe a nagyböjtben",
         "short": "Ma, Szent József főünnepén, az oltár díszíthető virággal, az orgona és egyéb hangszerek az ének kíséretén kívül is szólhatnak. (Vö.: RMÁR, 305; PS, 25.)",
-        "text": "Nagyböjt közepén váratlan fény: ma Szent József ünnepe. Ő a hallgatag. Egyetlen szavát sem jegyezte fel az evangélium. Dolgozott. Vigyázott. Elfogadta, amit Isten kért tőle, akkor is, ha nem értette. Ezért enged fel ma kicsit a böjt hangulata: virág lehet az oltáron, az orgona is szólhat. Jó hír: a böjtben is lehet örülni. Szent József mellett megtanulhatunk csendben, jól dolgozni. Ott lenni, ahol szükség van ránk. Ennyi."
+        "text": "Nagyböjt közepén váratlan fény: ma Szent József ünnepe. Egyetlen szavát sem jegyezte fel az evangélium: dolgozott, vigyázott, családja mellett állt. Elfogadta, amit Isten kért tőle, akkor is, ha nem értette. Ezért enged fel ma kicsit a böjt hangulata: virág lehet az oltáron, az orgona is szólhat. Jó hír: a böjtben is lehet örülni. Szent József mellett megtanulhatunk csendben, jól dolgozni. Ott lenni, ahol szükség van ránk."
     },
     "rozsaszin-nagyboljt": {
         "when": {"readingsId": "NAB04"},
-        "on": [-1, 0],
+        "on": [0],
         "title": "Rózsaszín a nagyböjtben",
         "short": "A szombat esti és a vasárnapi szertartásokon megengedett a rózsaszín liturgikus szín használata, az oltár díszíthető virággal, az orgona és egyéb hangszerek az ének kíséretén kívül is szólhatnak. (Vö. RMÁR 305.; PS 25.)",
-        "text": "A nagyböjt felén túl vagyunk. A liturgia ma kicsit megpihen. A lila mellett megjelenik a rózsaszín. Virág lehet az oltáron. Az orgona is szólhat. Ez a Laetare, vagyis az „Örvendezz” vasárnapja. Mert a böjt végén nem szomorúság vár, hanem húsvét. Ma ezt előlegezzük. Egy korty vigasz az úton. Ha fáradt vagy, ha elmaradtál a vállalásaiddal: ez a nap neked is szól. Nézz fel. Már látszik a cél."
+        "text": "A nagyböjt felén túl vagyunk. A liturgia ma kicsit megpihen: a lila mellett megjelenik a rózsaszín, virág lehet az oltáron, és az orgona is szólhat. Ez a Laetare, vagyis az „Örvendezz” vasárnapja. Mert a böjt végén nem szomorúság vár, hanem húsvét. És most elővételezzük ezt. Ha fáradt vagy, ha elmaradtál a vállalásaiddal: ez a nap neked is szól. Nézz fel, már látszik a cél."
     },
     "rozsaszin-advent": {
         "when": {"readingsId": "ADV03"},
-        "on": [-1, 0],
+        "on": [0],
         "title": "Rózsaszín adventben",
         "short": "A szombat esti és a vasárnapi szertartásokon megengedett a rózsaszín liturgikus szín használata, az oltár díszíthető virággal, az orgona és egyéb hangszerek az ének kíséretén kívül is szólhatnak. (Vö. RMÁR 305.; PS 25.)",
         "text": "Advent harmadik vasárnapja: Gaudete, vagyis „Örüljetek!” Karácsonyig már nem sok van. A rózsaszín ezt jelzi. Virág lehet az oltáron, az orgona is megszólalhat. A várakozás ma átfordul örömbe. Még nincs itt az ünnep. De már látszik. Mint amikor este hazaérsz, és a lépcsőházig kiszűrődik a vacsora illata. Így készüljünk: ne rohanással, hanem derűvel."
@@ -41,47 +41,47 @@
         "when": {"date": "11-01"},
         "title": "Mindenszentek estéje",
         "short": "Halottak napjának nincs előestéje: ma este még Mindenszentek miséjét mondjuk.",
-        "text": "Mindenszentek után másnap Halottak napja jön. Sokan úgy érzik, egybefolyik a kettő. Pedig különböznek. Ma a szentekre nézünk. Azokra, akik már célba értek, és minket is várnak. Holnap a halottainkra gondolunk, azokra, akikért imádkozunk. A két nap között nincs fal. Egyetlen nagy család vagyunk. Csak a szentmisében más a rend. Ma este még Mindenszentek van. Halottak napja holnap kezdődik. Ma az örömé a szó. Holnap a hálás emlékezésé."
+        "text": "Mindenszentek után másnap Halottak napja jön. Ma még a szentekre nézünk. Azokra, akik már célba értek, és minket is várnak. Holnap a halottainkra gondolunk, azokra, akikért imádkozunk. A két nap között nincs fal. Egyetlen nagy család vagyunk. Csak a szentmisében más a rend. Ma az örömé a szó. Holnap a hálás emlékezésé."
     },
 
     "parancsolt-ujev": {
         "when": {"date": "01-01"},
         "on": ["previousSunday"],
         "skipIfSunday": true,
-        "title": "Parancsolt ünnep a héten",
-        "short": "A héten parancsolt ünnep: Szűz Mária, Isten Anyja (újév), január 1. Hirdessük ki az ünnepi miserendet, hogy mindenkinek legyen alkalma részt venni a szentmisén.",
-        "text": "A héten új évet kezdünk. Az Egyház ezt nem pezsgővel kezdi, hanem Máriával. Ő Isten Anyja. Ezt már az ókori Egyház ünnepélyesen kimondta. Ha a fia Isten, akkor az anya sem akárki. Ráadásul január elsején az egész világ békéért imádkozik. Miért kéri az Egyház, hogy ilyenkor szentmisén legyünk? Mert a békét nem kitalálni kell, hanem kapni. A misében is kapjuk: békét kívánunk egymásnak, és Krisztus jelen van közöttünk. Új évet nem kezdünk egyedül. Mária mellett jobb."
+        "title": "Parancsolt ünnep lesz a héten",
+        "short": "A héten parancsolt ünnep lesz: Szűz Mária, Isten Anyja (újév), január 1. Hirdessük ki az ünnepi miserendet, hogy mindenkinek legyen alkalma részt venni a szentmisén.",
+        "text": "A héten új évet kezdünk. Az Egyház ezt nem pezsgővel kezdi, hanem Máriával. Ő Isten Anyja. Ezt már az ókori Egyház ünnepélyesen kimondta. Ha a fia Isten, akkor az anya sem akárki. Ráadásul január elsején az egész világ békéért imádkozik. De a békét gyakran mi magunk nem tudjuk elérni, csak megkapni. A misében is az Úr békéjét kívánjuk egymásnak. Új évet se kezdjük egyedül: Mária is mellettünk van."
     },
     "parancsolt-vizkereszt": {
         "when": {"date": "01-06"},
         "on": ["previousSunday"],
         "skipIfSunday": true,
-        "title": "Parancsolt ünnep a héten",
-        "short": "A héten parancsolt ünnep: Vízkereszt, január 6. Hirdessük ki az ünnepi miserendet, hogy mindenkinek legyen alkalma részt venni a szentmisén.",
+        "title": "Parancsolt ünnep lesz a héten",
+        "short": "A héten parancsolt ünnep lesz: Vízkereszt, január 6. Hirdessük ki az ünnepi miserendet, hogy mindenkinek legyen alkalma részt venni a szentmisén.",
         "text": "A héten Vízkereszt van. Bölcsek indulnak el egy csillag után. Idegenek. Messziről jönnek. Mégis megtalálják a gyermeket, és letérdelnek előtte. Ez az ünnep lényege: Jézus nem csak egy kis népnek mutatkozik meg, hanem mindenkinek. Nekünk is. Az Egyház azért kéri a szentmisét, mert ott találkozunk vele. Nem csillag vezet, hanem a harang. Nem istálló vár, hanem a templom. Ők aranyat vittek. Mi legfeljebb a fáradtságunkat. Neki az is elég. Mert nem az ajándék számít, hanem hogy odamegyünk."
     },
     "parancsolt-nagyboldogasszony": {
         "when": {"date": "08-15"},
         "on": ["previousSunday"],
         "skipIfSunday": true,
-        "title": "Parancsolt ünnep a héten",
-        "short": "A héten parancsolt ünnep: Nagyboldogasszony, augusztus 15. Hirdessük ki az ünnepi miserendet, hogy mindenkinek legyen alkalma részt venni a szentmisén.",
-        "text": "A héten Nagyboldogasszony ünnepe van. Mária útja nem sírban ér véget: az Egyház hite szerint testestül-lelkestül a mennybe vétetett. Mi, magyarok, külön szeretjük ezt a napot. A hagyomány szerint Szent István király ezen a napon ajánlotta az országot Máriának. Miért kéri az Egyház, hogy misén ünnepeljünk? Mert ami Máriával történt, az nekünk is ígéret. Ő előre ment, mint az első a sorban. A misében ezt a reményt kapjuk meg újra: nem a sír a vége. Ez több, mint kötelesség. Hazahívás."
+        "title": "Parancsolt ünnep lesz a héten",
+        "short": "A héten parancsolt ünnep lesz: Nagyboldogasszony, augusztus 15. Hirdessük ki az ünnepi miserendet, hogy mindenkinek legyen alkalma részt venni a szentmisén.",
+        "text": "A héten Nagyboldogasszony ünnepe van. Mária útja nem a sírban ér véget: az Egyház hite szerint testestül-lelkestül a mennybe vétetett. Ami Máriával történt, az nekünk is ígéret. Ő előre ment, mint az első a sorban. A misében ezt a reményt kapjuk meg újra: nem a sír vég. Mi, magyarok, különösen is szeretjük ezt a napot. A hagyomány szerint Szent István király ezen a napon ajánlotta fel az országot Máriának."
     },
     "parancsolt-mindenszentek": {
         "when": {"date": "11-01"},
         "on": ["previousSunday"],
         "skipIfSunday": true,
-        "title": "Parancsolt ünnep a héten",
-        "short": "A héten parancsolt ünnep: Mindenszentek, november 1. Hirdessük ki az ünnepi miserendet, hogy mindenkinek legyen alkalma részt venni a szentmisén.",
-        "text": "A héten Mindenszentek ünnepe van. Azokra gondolunk, akik már célba értek. Híresekre és névtelenekre. Talán arra is, aki rózsafüzérrel aludt el. A szentek nem külön osztály, hanem a család, amelyik előre ment. Az Egyház ezért kéri, hogy ezen a napon együtt ünnepeljünk a misében. Mert a szentmisében a mennyei és a földi Egyház együtt dicséri Istent. Ott tapasztaljuk meg, hogy nem vagyunk egyedül. Másnap Halottak napja jön, és a halottainkért imádkozunk. Ezen a napon azoknak mondunk köszönetet, akik megmutatták: lehet. Tényleg lehet."
+        "title": "Parancsolt ünnep lesz a héten",
+        "short": "A héten parancsolt ünnep lesz: Mindenszentek, november 1. Hirdessük ki az ünnepi miserendet, hogy mindenkinek legyen alkalma részt venni a szentmisén.",
+        "text": "A héten Mindenszentek ünnepe van. Azokra gondolunk, akik már célba értek. Híresekre és ismeretlenekre. A szentmisében a mennyei és a földi Egyház együtt dicséri Istent. Ott tapasztaljuk meg, hogy nem vagyunk egyedül. Másnap Halottak napja jön, és a halottainkért imádkozunk. Ezen a napon azoknak mondunk köszönetet, akik megmutatták: lehet, tényleg lehet."
     },
     "parancsolt-karacsony": {
         "when": {"date": "12-25"},
         "on": ["previousSunday"],
         "skipIfSunday": true,
-        "title": "Parancsolt ünnep a héten",
-        "short": "A héten parancsolt ünnep: Karácsony, december 25. Hirdessük ki az ünnepi miserendet, hogy mindenkinek legyen alkalma részt venni a szentmisén.",
+        "title": "Parancsolt ünnep lesz a héten",
+        "short": "A héten parancsolt ünnep lesz: Karácsony, december 25. Hirdessük ki az ünnepi miserendet, hogy mindenkinek legyen alkalma részt venni a szentmisén.",
         "text": "A héten karácsony van. Isten gyermekként jön, és egy jászolba fektetik. A jászol az a hely, ahol enni adnak. Betlehem neve pedig: a kenyér háza. Ez nem véletlen. Ő később kenyérben adja magát. Ezért kéri az Egyház, hogy karácsonykor ne csak ajándékot bontsunk, hanem szentmisére is elmenjünk. Mert ott vesszük át azt, amit a jászol ígér. Nem emléknap. Jelenlét. Egy család nagy ünnepén mindenki ott van, aki tud. Itt is. A misétől aztán jöhet a bejgli."
     },
 
@@ -89,7 +89,7 @@
         "when": {"date": "01-01"},
         "title": "A béke világnapja",
         "short": "A béke világnapja.",
-        "text": "Január elsején a békéért is imádkozunk. A világnapot VI. Pál pápa kezdte 1968-ban, és azóta minden évben üzenetet ír hozzá a pápa. Béke. Egyszerűen hangzik. Aztán megnézzük a híreket. Mit tehetünk mi? Kevesebbet, mint szeretnénk. Többet, mint gondoljuk. Az első békekötés a saját konyhánkban történik. Egy bocsánatkérés. Egy ki nem mondott szó. Aztán jöhet a világ. Ma erre kérjük Istent, mert a békét ő adja. (Mi legfeljebb nem akadályozzuk.)"
+        "text": "Január elsején a békéért is imádkozunk. A világnapot VI. Pál pápa kezdte 1968-ban, és azóta minden évben üzenetet ír hozzá a pápa. Béke. Egyszerűen hangzik. Aztán megnézzük a híreket. Mit tehetünk mi? Kevesebbet, mint szeretnénk. Többet, mint gondoljuk. A béke a saját konyhánkban kezdődik: egy bocsánatkérés, egy kéznyújtás, egy csöndes segítség. Ez terjedhet el az egész világon. Ma ehhez kérjük Isten segítségét, mert az igazi békét ő adja."
     },
     "isten-igejenek-vasarnapja": {
         "when": {"readingsId": "EVK03"},
@@ -101,20 +101,20 @@
         "when": {"date": "02-02"},
         "title": "Könyörgő nap a szerzetesi hivatásokért",
         "short": "Könyörgő nap a szerzetesi hivatásokért.",
-        "text": "Február 2-án, Urunk bemutatásának ünnepén az Istennek szentelt életre is gondolunk. Szent II. János Pál pápa 1997-ben választotta erre a napot. Nem véletlenül. Jézust ezen a napon ajánlották fel Istennek a templomban. A szerzetesek, szerzetesnők pedig az egész életüket ajánlják fel. Nem különcök. Ők tanítottak, ápoltak, imádkoztak, sokszor észrevétlenül. Lehet, hogy éppen miattuk vagy itt. Ma hálát adhatunk értük. És kérhetjük, hogy legyenek újabb hívások. Hátha a mi családunkból is. Nem kell rögtön megijedni."
+        "text": "Február 2-án, Urunk bemutatásának ünnepén az Istennek szentelt életre is gondolunk. Szent II. János Pál pápa 1997-ben választotta erre ezt a napot. Jézust ezen a napon ajánlották fel születi Istennek. A szerzetesek, szerzetesnők pedig az egész életüket ajánlják fel. Tanítanak, ápolnak, kísérnek, sokszor észrevétlenül. De leginkább keresik (és élik) az egész szoros kapcoslatot Istennel. Lehet, hogy éppen miattuk vagy itt. Ma hálát adunk értük. És kérjük az Urat, hogy legyenek újabb hivatások. Akár a mi családunkból, a mi barátaink közül is. Itt vagyok Uram."
     },
     "betegek-vilagnapja": {
         "when": {"date": "02-11"},
         "title": "A betegek világnapja",
         "short": "A betegek világnapja.",
-        "text": "Február 11-e a lourdes-i Szűzanya emléknapja, és egyben a betegek világnapja. Szent II. János Pál pápa 1992-ben jelölte ki. Ma azokra gondolunk, akik fekszenek. Akik várnak az orvosra. Akik fájdalommal ébrednek. És azokra, akik ápolják őket. A betegség nem Isten büntetése. És nem teszi értéktelenebbé az embert. Isten éppen ott van, ahol fáj. Ha beteg vagy: nem vagy teher. Ha egészséges vagy: ne rohanj el. Egy látogatás. Egy telefon. Egy imádság. Sokkal többet jelent, mint gondolnád."
+        "text": "Február 11-e a lourdes-i Szűzanya emléknapja, és egyben a betegek világnapja. Szent II. János Pál pápa 1992-ben jelölte ki. Ma azokra gondolunk, akik betegek. Akik orvosra várnak. Akik fájdalommal ébrednek. És azokra, akik ápolják őket. A betegség nem Isten büntetése és nem is teszi értéktelenebbé az embert. Isten éppen ott van, ahol fáj. Ha beteg vagy: nem vagy teher. Ha egészséges vagy: ne rohanj el. Egy látogatás, egy telefon, egy fohász: sokkal többet jelent, mint gondolnád."
     },
     "vilag-ehezoi": {
         "when": {"readingsId": "NAB003Szerda"},
         "on": [-3],
         "title": "Könyörgő nap a világ éhezőiért",
         "short": "Könyörgő nap a világ éhezőiért.",
-        "text": "Ma a világ éhezőiért imádkozunk. Egy nagy számot nem lehet átölelni. Egy arcot igen. Ezért kezdjük kicsiben. Mi kerül ma az asztalra? Mi marad a tányéron? Mit dobunk ki? Ez nem szemrehányás. Csak kérdés. A nagyböjt kapujában különösen jó feltenni. A böjt azt tanítja, hogy amit megtakarítunk, annak helye van valakinél. Jézus sem azt mondta a tanítványoknak, hogy imádkozzanak az éhes tömegért. Azt mondta: adjatok nekik ti enni. Imádkozzunk. És adjunk is."
+        "text": "Ma a világ éhezőiért imádkozunk. Egy nagy számot nem lehet átölelni. Egy arcot igen. Ezért kezdjük kicsiben. Mi kerül ma az asztalra? Mi marad a tányéron? Mit dobunk ki? Ez nem szemrehányás, de refelxió. Jézus sem azt mondta a tanítványoknak, hogy imádkozzanak az éhes tömegért. Azt mondta: adjatok nekik ti enni. Adjunk."
     },
     "buzaszentelo": {
         "when": {"sundayOfMonth": "4/-1"},
@@ -126,13 +126,13 @@
         "when": {"readingsId": "HUS04"},
         "title": "Könyörgő nap a papi hivatásokért",
         "short": "Könyörgő nap a papi hivatásokért.",
-        "text": "Húsvét negyedik vasárnapja a Jó Pásztor vasárnapja, és a hivatások világnapja. Ma különösen a papokért imádkozunk. Meg azokért, akik most hallgatják a hívást, és még nem merték kimondani. A hivatás ritkán villámcsapás. Inkább csendes, ismétlődő kérdés: Rám gondoltál, Uram? Ehhez kell valaki, aki mellette áll. Család. Közösség. Egy plébános, aki nem csak mond, hanem él is. Ha a tiéd régen nem hallott köszönő szót, ma jó alkalom. Kérjük, hogy legyenek, akik meghallják. És hogy mi is merjünk elengedni."
+        "text": "Húsvét negyedik vasárnapja a Jó Pásztor vasárnapja, és a hivatások világnapja. Ma különösen a papokért imádkozunk. Meg azokért, akik épp meghallják a hívást, de még bizonytalanok. Isten hívása ritkán érekzik villámcsapásként. Gyakran csendes, ismétlődő kérdés: Rám gondoltál, Uram? Ehhez kell valaki, aki mellette áll. Család. Közösség. Egy plébános, aki nem csak mond, hanem él is. Ha a tiéd régen nem hallott köszönő szót, ma jó alkalom. Kérjük, hogy legyenek, akik meghallják. És hogy mi is merjünk elengedni."
     },
     "szentatya-miseje": {
         "when": {"date": "05-08"},
         "title": "Pápaválasztási évforduló",
         "short": "Könyörgő nap a Szentatyáért.",
-        "text": "Ma a Szentatyáért imádkozunk. Ez a pápaválasztás évfordulója: 2025. május 8-án választották XIV. Leót Péter utódává. A pápa nem csak hír. Ember. Világszerte sokan néznek rá, sokat várnak tőle, és sokat is bírálják. Nehéz teher. Jó, ha tudja, hogy valaki imádkozik érte. Mi például. A szentmisében minden alkalommal kimondjuk a nevét. Ma gondoljunk rá is közben. Nem formaság. Ima."
+        "text": "Ma a Szentatyáért imádkozunk. Ez a pápaválasztás évfordulója: 2025. május 8-án választották XIV. Leót Péter utódává. A pápa nem csak hír. Ember. Világszerte sokan néznek rá, sokat várnak tőle, és sokat is bírálják. Nehéz teher. Jó, ha tudja, hogy valaki imádkozik érte. Mi például. A szentmisében minden alkalommal kimondjuk a nevét. Ma gondoljunk rá is közben."
     },
     "tarsadalmi-kommunikacio": {
         "when": {"readingsId": "HUS06"},
