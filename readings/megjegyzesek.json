@@ -44,45 +44,70 @@
         "text": "Mindenszentek után másnap Halottak napja jön. Ma még a szentekre nézünk. Azokra, akik már célba értek, és minket is várnak. Holnap a halottainkra gondolunk, azokra, akikért imádkozunk. A két nap között nincs fal. Egyetlen nagy család vagyunk. Csak a szentmisében más a rend. Ma az örömé a szó. Holnap a hálás emlékezésé."
     },
 
-    "parancsolt-ujev": {
+    "parancsolt-ujev-elozetes": {
         "when": {"date": "01-01"},
         "on": ["previousSunday"],
         "skipIfSunday": true,
         "title": "Parancsolt ünnep lesz a héten",
-        "short": "A héten parancsolt ünnep lesz: Szűz Mária, Isten Anyja (újév), január 1. Hirdessük ki az ünnepi miserendet, hogy mindenkinek legyen alkalma részt venni a szentmisén.",
-        "text": "A héten új évet kezdünk. Az Egyház ezt nem pezsgővel kezdi, hanem Máriával: január elsején Szűz Mária, Isten Anyja ünnepe van. Ezt már az ókori Egyház ünnepélyesen kimondta. Ha a fia Isten, akkor az anya sem akárki. Ezért kéri az Egyház, hogy szentmisén ünnepeljük: ott kerülünk Mária közelébe, és általa Jézushoz. Az évet se kezdjük egyedül. Mária mellettünk van."
+        "short": "A héten parancsolt ünnep lesz: Szűz Mária, Isten Anyja (újév), január 1. Hirdessük ki az ünnepi miserendet, hogy mindenkinek legyen alkalma részt venni a szentmisén."
     },
-    "parancsolt-vizkereszt": {
+    "parancsolt-ujev": {
+        "when": {"date": "01-01"},
+        "title": "Parancsolt ünnep",
+        "short": "Parancsolt ünnep.",
+        "text": "Ma új évet kezdünk. Az Egyház ezt nem pezsgővel kezdi, hanem Máriával: január elsején Szűz Mária, Isten Anyja ünnepe van. Ezt már az ókori Egyház ünnepélyesen kimondta. Ha a fia Isten, akkor az anya sem akárki. Ezért kéri az Egyház, hogy szentmisén ünnepeljük: ott kerülünk Mária közelébe, és általa Jézushoz. Az évet se kezdjük egyedül. Mária mellettünk van."
+    },
+    "parancsolt-vizkereszt-elozetes": {
         "when": {"date": "01-06"},
         "on": ["previousSunday"],
         "skipIfSunday": true,
         "title": "Parancsolt ünnep lesz a héten",
-        "short": "A héten parancsolt ünnep lesz: Vízkereszt, január 6. Hirdessük ki az ünnepi miserendet, hogy mindenkinek legyen alkalma részt venni a szentmisén.",
-        "text": "A héten Vízkereszt van. Bölcsek indulnak el egy csillag után. Idegenek, messziről jönnek. Mégis megtalálják a gyermeket, és letérdelnek előtte. Ez az ünnep lényege: Jézus nem csak egy kis népnek mutatkozik meg, hanem mindenkinek. Nekünk is. Ezért kéri az Egyház, hogy ezen a napon is együtt legyünk a szentmisén: ott találkozunk vele. Minket nem csillag vezet, hanem a harang. A bölcsek aranyat vittek. Mi legfeljebb a fáradtságunkat, az örömünket, a kérdéseinket. Neki az is elég. Az számít, hogy odamegyünk."
+        "short": "A héten parancsolt ünnep lesz: Vízkereszt, január 6. Hirdessük ki az ünnepi miserendet, hogy mindenkinek legyen alkalma részt venni a szentmisén."
     },
-    "parancsolt-nagyboldogasszony": {
+    "parancsolt-vizkereszt": {
+        "when": {"date": "01-06"},
+        "title": "Parancsolt ünnep",
+        "short": "Parancsolt ünnep.",
+        "text": "Ma Vízkereszt van. Bölcsek indulnak el egy csillag után. Idegenek, messziről jönnek. Mégis megtalálják a gyermeket, és letérdelnek előtte. Ez az ünnep lényege: Jézus nem csak egy kis népnek mutatkozik meg, hanem mindenkinek. Nekünk is. Ezért kéri az Egyház, hogy ezen a napon is együtt legyünk a szentmisén: ott találkozunk vele. Minket nem csillag vezet, hanem a harang. A bölcsek aranyat vittek. Mi legfeljebb a fáradtságunkat, az örömünket, a kérdéseinket. Neki az is elég. Az számít, hogy odamegyünk."
+    },
+    "parancsolt-nagyboldogasszony-elozetes": {
         "when": {"date": "08-15"},
         "on": ["previousSunday"],
         "skipIfSunday": true,
         "title": "Parancsolt ünnep lesz a héten",
-        "short": "A héten parancsolt ünnep lesz: Nagyboldogasszony, augusztus 15. Hirdessük ki az ünnepi miserendet, hogy mindenkinek legyen alkalma részt venni a szentmisén.",
-        "text": "A héten Nagyboldogasszony ünnepe van. Mária útja nem a sírban ér véget: az Egyház hite szerint testestül-lelkestül a mennybe vétetett. Ami Máriával történt, az nekünk is ígéret. Ő előre ment, mint az első a sorban. A misében ezt a reményt kapjuk meg újra: nem a sír vég. Mi, magyarok, különösen is szeretjük ezt a napot. A hagyomány szerint Szent István király ezen a napon ajánlotta fel az országot Máriának."
+        "short": "A héten parancsolt ünnep lesz: Nagyboldogasszony, augusztus 15. Hirdessük ki az ünnepi miserendet, hogy mindenkinek legyen alkalma részt venni a szentmisén."
     },
-    "parancsolt-mindenszentek": {
+    "parancsolt-nagyboldogasszony": {
+        "when": {"date": "08-15"},
+        "title": "Parancsolt ünnep",
+        "short": "Parancsolt ünnep.",
+        "text": "Ma Nagyboldogasszony ünnepe van. Mária útja nem a sírban ér véget: az Egyház hite szerint testestül-lelkestül a mennybe vétetett. Ami Máriával történt, az nekünk is ígéret. Ő előre ment, mint az első a sorban. A misében ezt a reményt kapjuk meg újra: nem a sír vég. Mi, magyarok, különösen is szeretjük ezt a napot. A hagyomány szerint Szent István király ezen a napon ajánlotta fel az országot Máriának."
+    },
+    "parancsolt-mindenszentek-elozetes": {
         "when": {"date": "11-01"},
         "on": ["previousSunday"],
         "skipIfSunday": true,
         "title": "Parancsolt ünnep lesz a héten",
-        "short": "A héten parancsolt ünnep lesz: Mindenszentek, november 1. Hirdessük ki az ünnepi miserendet, hogy mindenkinek legyen alkalma részt venni a szentmisén.",
-        "text": "A héten Mindenszentek ünnepe van. Azokra gondolunk, akik már célba értek. Híresekre és ismeretlenekre. A szentmisében a mennyei és a földi Egyház együtt dicséri Istent. Ott tapasztaljuk meg, hogy nem vagyunk egyedül. Másnap Halottak napja jön, és a halottainkért imádkozunk. Ezen a napon azoknak mondunk köszönetet, akik megmutatták: lehet, tényleg lehet."
+        "short": "A héten parancsolt ünnep lesz: Mindenszentek, november 1. Hirdessük ki az ünnepi miserendet, hogy mindenkinek legyen alkalma részt venni a szentmisén."
     },
-    "parancsolt-karacsony": {
+    "parancsolt-mindenszentek": {
+        "when": {"date": "11-01"},
+        "title": "Parancsolt ünnep",
+        "short": "Parancsolt ünnep.",
+        "text": "Ma Mindenszentek ünnepe van. Azokra gondolunk, akik már célba értek. Híresekre és ismeretlenekre. A szentmisében a mennyei és a földi Egyház együtt dicséri Istent. Ott tapasztaljuk meg, hogy nem vagyunk egyedül. Másnap Halottak napja jön, és a halottainkért imádkozunk. Ezen a napon azoknak mondunk köszönetet, akik megmutatták: lehet, tényleg lehet."
+    },
+    "parancsolt-karacsony-elozetes": {
         "when": {"date": "12-25"},
         "on": ["previousSunday"],
         "skipIfSunday": true,
         "title": "Parancsolt ünnep lesz a héten",
-        "short": "A héten parancsolt ünnep lesz: Karácsony, december 25. Hirdessük ki az ünnepi miserendet, hogy mindenkinek legyen alkalma részt venni a szentmisén.",
-        "text": "A héten karácsony van. Isten gyermekként jön, és egy jászolba fektetik. A jászol az a hely, ahol enni adnak. Betlehem neve pedig: a kenyér háza. Ez nem véletlen. Ő később kenyérben adja magát nekünk. Ezért kéri az Egyház, hogy karácsonykor ne csak ajándékot bontsunk, hanem szentmisére is elmenjünk. Ott kapjuk meg azt, amit a jászol ígér: Jézus tényleg köztünk van. Karácsony nem csak emléknap. Jelenlét. Egy család nagy ünnepén mindenki ott van, aki tud. Itt is."
+        "short": "A héten parancsolt ünnep lesz: Karácsony, december 25. Hirdessük ki az ünnepi miserendet, hogy mindenkinek legyen alkalma részt venni a szentmisén."
+    },
+    "parancsolt-karacsony": {
+        "when": {"date": "12-25"},
+        "title": "Parancsolt ünnep",
+        "short": "Parancsolt ünnep.",
+        "text": "Ma karácsony van. Isten gyermekként jön, és egy jászolba fektetik. A jászol az a hely, ahol enni adnak. Betlehem neve pedig: a kenyér háza. Ez nem véletlen. Ő később kenyérben adja magát nekünk. Ezért kéri az Egyház, hogy karácsonykor ne csak ajándékot bontsunk, hanem szentmisére is elmenjünk. Ott kapjuk meg azt, amit a jászol ígér: Jézus tényleg köztünk van. Karácsony nem csak emléknap. Jelenlét. Egy család nagy ünnepén mindenki ott van, aki tud. Itt is."
     },
 
     "beke-vilagnapja": {
