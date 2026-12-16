@@ -17,7 +17,7 @@ import NapLink from "../../components/NapLink.astro";
 import TetelElonezet from "../../components/TetelElonezet.astro";
 import InfoResz from "../../components/InfoResz.astro";
 import Megjegyzes from "../../components/Megjegyzes.astro";
-import { addNap, datumIso, parseIso } from "../../lib/datum";
+import { addNap, datumIso, parseIso, vasarnapja } from "../../lib/datum";
 import { hetKulcsa, hetNapjai } from "../../lib/hetek";
 import { magyarDatum, nagyKezdobetu } from "../../lib/format";
 import { infoReszek, olvasmanyHelyekTomoren, olvasmanyokReszek, vanErdemiKulonbseg } from "../../lib/parts";
@@ -57,7 +57,9 @@ const kovetkezoNap = datumIso(addNap(new Date(nap.date.ISO), 1));
 // elozo/kovetkezo gombjainál) - plain <a>, nem NapLink, mert a NapLink
 // egyetlen napra, nem egy egész hétre vonatkozó ablak-ellenőrzést végez.
 const ezAHetVasarnapja = hetKulcsa(datum);
-const elozoVasarnap = datumIso(addNap(parseIso(ezAHetVasarnapja), -7));
+// A nap ELŐTTI legutóbbi vasárnap (mint a megjegyzések `previousSunday`-e):
+// hétköznap a hét saját vasárnapja, vasárnapon az egy héttel korábbi.
+const elozoVasarnap = datumIso(vasarnapja(addNap(parseIso(datum), -1)));
 const kovetkezoVasarnap = datumIso(addNap(parseIso(ezAHetVasarnapja), 7));
 const vanElozoVasarnap = hetNapjai(elozoVasarnap).some((iso) => ablakban(iso));
 const vanKovetkezoVasarnap = hetNapjai(kovetkezoVasarnap).some((iso) => ablakban(iso));
