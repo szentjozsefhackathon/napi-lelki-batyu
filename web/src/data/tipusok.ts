@@ -7,6 +7,15 @@
  * útközben, mert később (pl. a comunia címke) ezekre is szükség lesz.
  */
 
+/** Egy előeste-bejegyzés a `date.anticipatedMass` listában. */
+export interface EloesteBejegyzes {
+  type: "vigília" | "másnapról";
+  /** A holnapi ünneplés neve. */
+  name: string;
+  /** Helyi (egyházmegyei, rendi) előesténél a közösség, az általánosnál null. */
+  local: LocalAdat | null;
+}
+
 export interface Datum {
   ISO: string;
   dayOfYear: string;
@@ -16,12 +25,14 @@ export interface Datum {
    *  a generátor (lib.data_transformer.isProPopuloDay) számolja, a
    *  frontend csak megjeleníti, nem dönt róla. */
   proPopulo: boolean;
-  /** Van-e "előeste" (T-14): a mai nap esti szentmiséjén már a holnapi
-   *  ünneplést kell venni - `null` ha nincs, `"vigília"` ha a holnap
-   *  első ünneplése saját vigília-mise, `"másnap"` ha a holnap saját
-   *  szövegeit vesszük. A generátor (lib.data_transformer
-   *  .determineAnticipatedMass) számolja, a frontend csak megjeleníti. */
-  anticipatedMass: "vigília" | "másnap" | null;
+  /** "Előeste" (T-14): ha a mai nap esti szentmiséjén már a holnapi
+   *  ünneplést kell venni. Lista, üres ha nincs; az általános bejegyzés
+   *  (`local: null`) az első, utána a helyi (egyházmegyei, rendi) főünnepek
+   *  előestéi. `type`: `"vigília"` ha a holnapi ünneplés saját vigília-mise,
+   *  `"másnapról"` ha a holnap saját szövegeit vesszük. A generátor
+   *  (lib.data_transformer.determineAnticipatedMass és
+   *  .localAnticipatedMasses) számolja, a frontend csak megjeleníti. */
+  anticipatedMass: EloesteBejegyzes[];
   /** A nap GY/V jelölése a nyomtatott direktórium szerint (T-17): `gy` a
    *  gyászmise, `v` a rituális/votív/különféle alkalmakra szóló misék
    *  szintje, 0-3. A generátor (lib.gyv_processor) számolja, a frontend

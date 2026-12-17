@@ -63,16 +63,22 @@ Minden naphoz tartozó, liturgiától független alapinformációk:
                                   // (CIC 534.) - vasárnap vagy a magyarországi parancsolt
                                   // ünnepek egyike (jan. 1., jan. 6., aug. 15., nov. 1.,
                                   // dec. 25.). Napi, nem ünneplésenkénti tulajdonság.
-  "anticipatedMass": "vigília"   // Van-e "előeste": a mai nap ESTI szentmiséjén már a
-                                  // holnapi ünneplést kell venni (a főünnepek és a
-                                  // vasárnapok saját első esti dicséretük/vesperásuk
-                                  // miatt). Három érték: null (nincs előeste), "vigília"
-                                  // (a holnap első ünneplése saját vigília-mise, pl.
-                                  // Karácsony, Húsvét, Pünkösd, Nagyboldogasszony,
-                                  // Keresztelő Szent János és Péter-Pál főünnepe előtt),
-                                  // vagy "másnap" (van előeste, de a holnap saját
-                                  // szövegeit vesszük - ez minden más vasárnap/főünnep
-                                  // esetén). Napi, nem ünneplésenkénti tulajdonság.
+  "anticipatedMass": [           // "Előeste": amikor a mai nap ESTI szentmiséjén már a
+    {                             // holnapi ünneplést kell venni (a főünnepek és a
+      "type": "vigília",          // vasárnapok saját első esti dicséretük/vesperásuk
+      "name": "Vigília - …",      // miatt). Lista, MINDIG ott van, üresen (`[]`), ha nincs
+      "local": null               // előeste. Az általános bejegyzés (`local: null`) az
+    },                            // első; utána a helyi (egyházmegyei, rendi) főünnepek
+    {                             // előestéi, ahol a `local` a `celebration[].local`
+      "type": "másnapról",        // objektuma (`id`, `who`, …): pl. a ferencesek Szent
+      "name": "Szent Ferenc …",   // Ferenc előtti estéje. `type`: "vigília" (a holnapi
+      "local": { "id": "ofm", "who": ["Ferencesek"], "scope": "közösség", "note": null }
+    }                             // ünneplés saját vigília-mise, pl. Karácsony, Húsvét,
+  ],                              // Pünkösd, Nagyboldogasszony) vagy "másnapról" (van
+                                  // előeste, a holnap saját szövegeit vesszük - minden
+                                  // más vasárnap/főünnep). A `name` a holnapi ünneplés
+                                  // neve. Helyi bejegyzés akkor van, ha a helyi főünnep
+                                  // rangja nagyobb az előző napénál. Napi tulajdonság.
   "massRules": { "gy": 1, "v": 1 }  // A nap GY/V jelölése, ahogy a nyomtatott direktóriumban
                                   // áll ("GY1 V1"). Napi tulajdonság, a nap első ünneplése
                                   // adja. Lásd lent: "GY/V jelölések".
@@ -109,16 +115,15 @@ megjegyzést kaphat egyszerre):
 | Parancsolt ünnepek | `parancsolt-…` | parancsolt ünnep jelzése (és előzetese) |
 | Elmaradó ünneplés | `elmarad-<ISO>[-<rend>]` | a szent ebben az évben nem ünnepelhető (az alapnál, vagy egy rendnél) |
 | Áthelyezett ünneplés | `athelyezve-<ISO>-…` | a főünnep máskor van (a régi napon áll: „… áthelyezve: április 5.") |
-| **Helyi előeste** | `eloeste-<ISO>-<közösség>-…` | **az előző nap estéjén egy helyi (egyházmegyei, rendi) főünnep miatt már a másnapot kell venni** |
+| Helyi előeste | `eloeste-<ISO>-<közösség>-…` | az előző nap estéjén egy helyi (egyházmegyei, rendi) főünnep miatt már a másnapot kell venni |
 
-A **helyi előeste** külön fontos: a `date.anticipatedMass` csak az általános
-naptárra szól, a helyi (pl. ferences, szalézi, egyházmegyei) előestét csak
-ez a megjegyzés jelzi. Szövege: `Ferencesek: este már a másnapról` (a `title`,
-a naptár-nézethez), a `short` a nevet is tartalmazza (`Ferencesek: este már
-a másnapról: Szent Ferenc atyánk…`); vigíliánál „este már vigília". Akkor
-keletkezik, ha a helyi főünnep rangja nagyobb, mint az előző napé.
-Az elmaradó és áthelyezett ünneplések, valamint a helyi előeste
-megjegyzéseinek csak `title`/`short` mezője van, `text` nincs.
+A **helyi előeste** gépi adata a `date.anticipatedMass` listában van (a
+`local` nem üres bejegyzései); a jegyzet ebből készül, csak a megjelenítéshez.
+Szövege: `Ferencesek: este már a másnapról` (a `title`, a naptár-nézethez), a
+`short` a nevet is tartalmazza (`Ferencesek: este már a másnapról: Szent
+Ferenc atyánk…`); vigíliánál „este már vigília". Az elmaradó és áthelyezett
+ünneplések, valamint a helyi előeste megjegyzéseinek csak `title`/`short`
+mezője van, `text` nincs.
 
 ### ⛪ Celebration Object (ünnep/liturgia)
 

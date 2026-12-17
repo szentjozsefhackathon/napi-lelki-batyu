@@ -196,10 +196,10 @@ function unnepSorKent(nap: NapAdat) {
                   </p>
                 );
               })}
-              {nap.date.anticipatedMass && (
+              {nap.date.anticipatedMass.some((bejegyzes) => !bejegyzes.local) && (
                 <p class="naptar-eloeste">
                   <small>
-                    {nap.date.anticipatedMass === "vigília" ? "Este vigília." : "Este a másnapról."}
+                    {nap.date.anticipatedMass.find((bejegyzes) => !bejegyzes.local)?.type === "vigília" ? "Este vigília." : "Este a másnapról."}
                   </small>
                 </p>
               )}

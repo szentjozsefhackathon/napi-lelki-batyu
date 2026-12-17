@@ -101,6 +101,14 @@ Amit helyesen **behoz**, és amiért nem egyszerűsíthető tovább:
   székesegyház felszentelése`). A kívánt megjelenés: „Este a váci egyházmegyében
   már másnapról vesszük". Ez `typeLocal`-téma, ezért az `RR-8`-hoz jegyeztük fel.
 
+> **Későbbi változás (2026-12-17):** a `date.anticipatedMass` skalárból
+> **listává** vált (`[]`, ha nincs előeste), mert a helyi (egyházmegyei, rendi)
+> főünnepek előestéit is hordozza. Elem: `{type: "vigília" | "másnapról",
+> name, local}`; az általános bejegyzés (`local: null`) az első. A `"másnap"`
+> érték `"másnapról"` lett. Külső fogyasztó még nem használta, ezért
+> törhettünk. Lásd `API.md`, `lib.data_transformer.localAnticipatedMasses`.
+> Az alábbi szöveg a **eredeti** (skalár) tervet írja le.
+
 ## Generátor-mező
 
 A jelző **bekerül a generátorba** - így a KAPP és a többi API-fogyasztó is

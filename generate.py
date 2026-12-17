@@ -454,9 +454,16 @@ def generateLelkiBatyuk(year: int) -> dict:
             tomorrow_first_celebration = lelki_batyuk[sorted_isos[i + 1]]['celebration'][0]
         else:
             tomorrow_first_celebration = next_year_jan1_first_celebration
-        lelki_batyuk[iso]['date']['anticipatedMass'] = data_transformer.determineAnticipatedMass(
+        # date.anticipatedMass: lista (üres, ha nincs előeste); az általános
+        # bejegyzés (local: null) az első, utána a helyi főünnepek előestéi
+        general = data_transformer.determineAnticipatedMass(
             today_first_celebration, tomorrow_first_celebration
         )
+        lelki_batyuk[iso]['date']['anticipatedMass'] = [] if general is None else [
+            {'type': general, 'name': tomorrow_first_celebration['name'], 'local': None}
+        ]
+    for iso, entries in data_transformer.localAnticipatedMasses(lelki_batyuk).items():
+        lelki_batyuk[iso]['date']['anticipatedMass'].extend(entries)
 
     # F2. Megjegyzések (T-12, lásd plans/2026-12-16-megjegyzes-rendszer.md):
     # nap-szintű `notes` lista minden naphoz. Szintén a teljes év
@@ -467,8 +474,9 @@ def generateLelkiBatyuk(year: int) -> dict:
     for iso, entries in shift_notes.items():
         if iso in lelki_batyuk:
             lelki_batyuk[iso]['notes'].extend(entries)
-    # Helyi főünnepek előestéje: az előző nap megjegyzései közé
-    for iso, entries in data_transformer.localEveningNotes(lelki_batyuk).items():
+    # Helyi főünnepek előestéje (a date.anticipatedMass helyi bejegyzéseiből) a
+    # megjelenítéshez: a napi megjegyzések közé
+    for iso, entries in data_transformer.anticipatedMassNotes(lelki_batyuk).items():
         lelki_batyuk[iso]['notes'].extend(entries)
 
     # G. Napi fájlok mentése (a napi_batyuk/ mappába, elkülönítve a

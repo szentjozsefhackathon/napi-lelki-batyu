@@ -20,7 +20,7 @@ import { gyvCim, rangSzoveg, szinHatter, szinSzegelyKell } from "../lib/liturgik
 import { olvasmanyHelyekTomoren, olvasmanyokReszek, vanErdemiKulonbseg } from "../lib/parts";
 import { helyElotag, helyiUnneplesek, unneplesSlugok } from "../lib/unnep";
 import { addNap, datumIso, parseIso } from "../lib/datum";
-import { maBuildkor, napAdat } from "../data/batyu";
+import { maBuildkor } from "../data/batyu";
 import type { NapAdat } from "../data/tipusok";
 
 interface Props {
@@ -54,21 +54,32 @@ const datumSzoveg = magyarDatumRovidenHaAzEv(nap.date.ISO, maBuildkor().getFullY
 // A nap megjegyzéseinek RÖVID üzenete (readings/megjegyzesek.json, lásd
 // plans/2026-12-16-megjegyzes-rendszer.md) - a hosszú szöveg csak a napi
 // lapon és a címlapon jelenik meg (Megjegyzes.astro).
-const rovidMegjegyzesek = nap.notes.filter((megjegyzes) => megjegyzes.short);
+// Az előeste-jegyzeteket (`eloeste-…`) kihagyjuk: azokat lent, a saját
+// helyükön, linkkel mutatjuk a `date.anticipatedMass` alapján.
+const rovidMegjegyzesek = nap.notes.filter(
+  (megjegyzes) => megjegyzes.short && !megjegyzes.id.startsWith("eloeste-"),
+);
 
 // Előeste-jelzés (T-14, lásd a terv "Döntések" szakaszát): ha a mai esti
 // szentmisén már a holnapi ünneplést kell venni, a holnap nevével és
 // linkjével jelezzük - a két szövegváltozat aszerint, hogy a holnap első
 // ünneplése saját vigília-mise-e (`date.anticipatedMass`, a generátor
-// számolja, lásd lib.data_transformer.determineAnticipatedMass).
-const eloesteSzoveg =
-  nap.date.anticipatedMass === "vigília"
-    ? "Este már vigília: "
-    : nap.date.anticipatedMass === "másnap"
-      ? "Este már a másnapról: "
-      : null;
-const holnapIso = eloesteSzoveg ? datumIso(addNap(parseIso(nap.date.ISO), 1)) : null;
-const holnapNev = holnapIso ? napAdat(holnapIso)?.celebration[0]?.name : undefined;
+// számolja, lásd lib.data_transformer.determineAnticipatedMass). Az általános
+// és a helyi (pl. „Ferencesek: …") előestéket is itt mutatjuk, egymás alatt.
+const holnapIso = datumIso(addNap(parseIso(nap.date.ISO), 1));
+const eloesteSorok = nap.date.anticipatedMass.map((bejegyzes) => {
+  const kozosseg = bejegyzes.local?.who.join(", ") ?? "";
+  const szoveg = bejegyzes.type === "vigília" ? "este már vigília: " : "este már a másnapról: ";
+  // Sok helyi név már a közösség nevével kezdődik („Szombathely: A székesegyház…")
+  const nev =
+    kozosseg && bejegyzes.name.startsWith(`${kozosseg}:`)
+      ? bejegyzes.name.slice(kozosseg.length + 1).trimStart()
+      : bejegyzes.name;
+  return {
+    elotag: kozosseg ? `${kozosseg}: ${szoveg}` : `${szoveg[0].toUpperCase()}${szoveg.slice(1)}`,
+    nev,
+  };
+});
 ---
 
 <div class="direktorium-kartya">
@@ -186,14 +197,14 @@ const holnapNev = holnapIso ? napAdat(holnapIso)?.celebration[0]?.name : undefin
     )}
   </p>
 
-  {eloesteSzoveg && holnapIso && holnapNev && (
+  {eloesteSorok.map((sor) => (
     <p class="direktorium-eloeste">
       <small>
-        {eloesteSzoveg}
-        <NapLink iso={holnapIso} href={`${base}${holnapIso}/`}>{holnapNev}</NapLink>
+        {sor.elotag}
+        <NapLink iso={holnapIso} href={`${base}${holnapIso}/`}>{sor.nev}</NapLink>
       </small>
     </p>
-  )}
+  ))}
 </div>
 
 <style>
