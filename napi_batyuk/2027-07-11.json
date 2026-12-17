@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "readingsId": "BEVK15",
             "parts": [
@@ -163,9 +164,22 @@
                     "@Id": "9"
                 }
             ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Pannonhalmi Területi Főapátság"
+                ],
+                "note": null
+            },
             "celebrationKey": 1,
             "readingsId": "07-11",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Pannonhalmi Területi Főapátság: Szent Benedek apát, Európa fővédőszentje; főünnep."
+                },
                 {
                     "short_title": "kezdőének",
                     "text": "Misekönyv 651. oldal<br>\nVolt egy tiszteletre méltó életű férfi:\nBenedek, áldott a kegyelem által és nevében.\nElhagyta atyai házát és örökségét,\negyedül Istennek akart kedvében járni,\naz imádság és a munka által.",

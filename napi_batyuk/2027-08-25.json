@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK213Szerda",
             "readingsId": "EVK213Szerda",
@@ -169,6 +170,7 @@
                     "@Id": "1"
                 }
             ],
+            "local": null,
             "celebrationKey": 1,
             "ferialReadingsId": "EVK213Szerda",
             "readingsId": "08-25",
@@ -328,6 +330,7 @@
                     "@Id": "26"
                 }
             ],
+            "local": null,
             "celebrationKey": 2,
             "ferialReadingsId": "EVK213Szerda",
             "readingsId": "08-25",
@@ -461,9 +464,22 @@
                     "@Id": "23"
                 }
             ],
+            "local": {
+                "scope": "templom",
+                "id": null,
+                "who": [
+                    "Kalocsa-Kecskemét"
+                ],
+                "note": null
+            },
             "celebrationKey": 3,
             "readingsId": "08-25",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Kalocsa-Kecskemét: A főszékesegyház felszentelése; ünnep."
+                },
                 {
                     "short_title": "info",
                     "teaser": "Olvasmányok a templomszentelés évfordulójáról.",

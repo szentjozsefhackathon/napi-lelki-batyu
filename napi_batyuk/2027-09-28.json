@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK262Kedd",
             "readingsId": "EVK262Kedd",
@@ -165,6 +166,7 @@
                     "@Id": "6"
                 }
             ],
+            "local": null,
             "celebrationKey": 1,
             "ferialReadingsId": "EVK262Kedd",
             "readingsId": "09-28",
@@ -301,6 +303,7 @@
                     "@Id": "7"
                 }
             ],
+            "local": null,
             "celebrationKey": 2,
             "ferialReadingsId": "EVK262Kedd",
             "readingsId": "09-28",
@@ -432,9 +435,22 @@
                     "@Id": "23"
                 }
             ],
+            "local": {
+                "scope": "templom",
+                "id": null,
+                "who": [
+                    "Munkács"
+                ],
+                "note": null
+            },
             "celebrationKey": 3,
             "readingsId": "09-28",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Munkács: A székesegyház felszentelése; ünnep."
+                },
                 {
                     "short_title": "info",
                     "teaser": "Olvasmányok a templomszentelés évfordulójáról.",

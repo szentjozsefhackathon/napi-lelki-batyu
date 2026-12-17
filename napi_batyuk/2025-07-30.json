@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK173Szerda",
             "readingsId": "EVK173Szerda",
@@ -170,6 +171,7 @@
                     "@Id": "4"
                 }
             ],
+            "local": null,
             "celebrationKey": 1,
             "ferialReadingsId": "EVK173Szerda",
             "readingsId": "07-30",
@@ -324,10 +326,23 @@
                     "@Id": "11"
                 }
             ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "szlovákiai egyházmegyék"
+                ],
+                "note": null
+            },
             "celebrationKey": 2,
             "ferialReadingsId": "EVK173Szerda",
             "readingsId": "07-30",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szlovákiai egyházmegyék: Boldog Scheling Szidónia Cecília szűz és vértanú; tetszés szerinti emléknap."
+                },
                 {
                     "short_title": "olvasmány",
                     "ref": "Kiv 34,29-35",
@@ -369,7 +384,13 @@
                     "ending": "Ezek az evangélium igéi."
                 }
             ],
-            "parts2": [],
+            "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szlovákiai egyházmegyék: Boldog Scheling Szidónia Cecília szűz és vértanú; tetszés szerinti emléknap."
+                }
+            ],
             "parts2cause": "(Vagy) saját olvasmányok",
             "dayOfPenance": 0,
             "gloria": "",

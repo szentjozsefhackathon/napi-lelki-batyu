@@ -32,6 +32,7 @@
             "colorId": "4",
             "colorText": "lila",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "readingsId": "NAB032Kedd",
             "parts": [
@@ -132,9 +133,22 @@
                     "@Id": "23"
                 }
             ],
+            "local": {
+                "scope": "templom",
+                "id": null,
+                "who": [
+                    "Pozsony"
+                ],
+                "note": null
+            },
             "celebrationKey": 1,
             "readingsId": "SzekesegyhazFelszentelése",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Pozsony: A székesegyház felszentelése; ünnep."
+                },
                 {
                     "short_title": "info",
                     "teaser": "Olvasmányok a templomszentelés évfordulójáról.",

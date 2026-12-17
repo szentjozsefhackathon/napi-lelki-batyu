@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK171Hetfo",
             "readingsId": "EVK171Hetfo",
@@ -169,6 +170,7 @@
                     "@Id": "9"
                 }
             ],
+            "local": null,
             "celebrationKey": 1,
             "ferialReadingsId": "EVK171Hetfo",
             "readingsId": "07-27",
@@ -300,10 +302,23 @@
                     "@Id": "21"
                 }
             ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "szlovákiai egyházmegyék"
+                ],
+                "note": null
+            },
             "celebrationKey": 2,
             "ferialReadingsId": "EVK171Hetfo",
             "readingsId": "07-27",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szlovákiai egyházmegyék: Szent Gorazd és társai, hitvallók; emléknap."
+                },
                 {
                     "short_title": "olvasmány",
                     "ref": "Jer 13,1-11",
@@ -344,7 +359,13 @@
                     "ending": "Ezek az evangélium igéi."
                 }
             ],
-            "parts2": [],
+            "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szlovákiai egyházmegyék: Szent Gorazd és társai, hitvallók; emléknap."
+                }
+            ],
             "parts2cause": "(Vagy) saját olvasmányok",
             "dayOfPenance": 0,
             "gloria": "",

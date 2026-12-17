@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK112Kedd",
             "readingsId": "EVK112Kedd",
@@ -165,10 +166,24 @@
                     "@Id": "2"
                 }
             ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Szombathelyi Egyházmegye",
+                    "Pannonhalmi Területi Apátság"
+                ],
+                "note": null
+            },
             "celebrationKey": 1,
             "ferialReadingsId": "EVK112Kedd",
             "readingsId": "06-16",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szombathelyi Egyházmegye és Pannonhalmi Területi Apátság: Szent Márton püspök ereklyéinek átvitele; tetszés szerinti emléknap."
+                },
                 {
                     "short_title": "olvasmány",
                     "ref": "1Kir 21,17-29",
@@ -210,6 +225,11 @@
                 }
             ],
             "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szombathelyi Egyházmegye és Pannonhalmi Területi Apátság: Szent Márton püspök ereklyéinek átvitele; tetszés szerinti emléknap."
+                },
                 {
                     "short_title": null,
                     "ref": "MTörv 7,6-11",
@@ -303,10 +323,23 @@
                     "@Id": "6"
                 }
             ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Rozsnyói Egyházmegye"
+                ],
+                "note": null
+            },
             "celebrationKey": 2,
             "ferialReadingsId": "EVK112Kedd",
             "readingsId": "06-16",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Rozsnyói Egyházmegye: Szent Neitus vértanú; emléknap."
+                },
                 {
                     "short_title": "olvasmány",
                     "ref": "1Kir 21,17-29",
@@ -348,6 +381,11 @@
                 }
             ],
             "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Rozsnyói Egyházmegye: Szent Neitus vértanú; emléknap."
+                },
                 {
                     "short_title": null,
                     "ref": "MTörv 7,6-11",

@@ -394,6 +394,41 @@ def loadSharedCatalogs() -> Dict[str, Dict[str, Dict[str, Any]]]:
     return katalogusok
 
 
+def loadLocalMapping() -> Dict[str, Any]:
+    """
+    A breviar typeLocal szövegeit helyi ünneplésekre fordító kézi
+    megfeleltetés (readings/helyi_unnepek.json) betöltése és ellenőrzése.
+
+    Returns:
+        Dict[str, Any]: {"helyi": {szöveg: bejegyzés}, "nem_helyi": {szöveg, ...}}
+            - a bejegyzés {"szoveg", "hely": [{scope, who, note, rang, id?}], ...}
+
+    Raises:
+        FileNotFoundError / JSONDecodeError: lásd exit_with_error.
+    """
+    try:
+        with open('readings/helyi_unnepek.json', encoding="utf8") as f:
+            nyers = json.load(f)
+    except FileNotFoundError:
+        exit_with_error("Hiányzik a readings/helyi_unnepek.json fájl")
+    except json.JSONDecodeError as e:
+        exit_with_error(f"Hibás JSON a readings/helyi_unnepek.json-ben: {e}")
+
+    helyi: Dict[str, Any] = {}
+    for bejegyzes in nyers["helyi"]:
+        for hely in bejegyzes["hely"]:
+            if hely["scope"] not in ("terület", "templom", "közösség"):
+                exit_with_error(
+                    f"readings/helyi_unnepek.json: ismeretlen scope ('{hely['scope']}') "
+                    f"a '{bejegyzes['szoveg']}' szövegnél")
+            if hely["rang"] not in (None, "4", "8", "11", "12"):
+                exit_with_error(
+                    f"readings/helyi_unnepek.json: ismeretlen rang ('{hely['rang']}') "
+                    f"a '{bejegyzes['szoveg']}' szövegnél")
+        helyi[bejegyzes["szoveg"]] = bejegyzes
+    return {"helyi": helyi, "nem_helyi": set(nyers["nem_helyi"])}
+
+
 def resolveSharedRefs(
     obj: Any,
     katalogusok: Dict[str, Dict[str, Dict[str, Any]]],

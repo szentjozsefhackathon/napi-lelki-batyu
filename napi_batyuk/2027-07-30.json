@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK175Pentek",
             "readingsId": "EVK175Pentek",
@@ -169,6 +170,7 @@
                     "@Id": "4"
                 }
             ],
+            "local": null,
             "celebrationKey": 1,
             "ferialReadingsId": "EVK175Pentek",
             "readingsId": "07-30",
@@ -322,10 +324,23 @@
                     "@Id": "11"
                 }
             ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "szlovákiai egyházmegyék"
+                ],
+                "note": null
+            },
             "celebrationKey": 2,
             "ferialReadingsId": "EVK175Pentek",
             "readingsId": "07-30",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szlovákiai egyházmegyék: Boldog Scheling Szidónia Cecília szűz és vértanú; tetszés szerinti emléknap."
+                },
                 {
                     "short_title": "olvasmány",
                     "ref": "Lev 23,1.4-11.15-16.27.34b-37",
@@ -366,7 +381,13 @@
                     "ending": "Ezek az evangélium igéi."
                 }
             ],
-            "parts2": [],
+            "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szlovákiai egyházmegyék: Boldog Scheling Szidónia Cecília szűz és vértanú; tetszés szerinti emléknap."
+                }
+            ],
             "parts2cause": "(Vagy) saját olvasmányok",
             "dayOfPenance": 1,
             "gloria": "",

@@ -32,6 +32,7 @@
             "colorId": "4",
             "colorText": "lila",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "ADV016Szombat",
             "readingsId": "ADV016Szombat",
@@ -105,6 +106,7 @@
                     "@Id": "4"
                 }
             ],
+            "local": null,
             "celebrationKey": 1,
             "ferialReadingsId": "ADV016Szombat",
             "readingsId": "12-04",
@@ -251,10 +253,23 @@
                     "@Id": "11"
                 }
             ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "szlovákiai egyházmegyék"
+                ],
+                "note": null
+            },
             "celebrationKey": 2,
             "ferialReadingsId": "ADV016Szombat",
             "readingsId": "12-04",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szlovákiai egyházmegyék: Szent Borbála szűz és vértanú; tetszés szerinti emléknap."
+                },
                 {
                     "short_title": "olvasmány",
                     "ref": "Iz 30,19-21.23-26",
@@ -296,6 +311,11 @@
                 }
             ],
             "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szlovákiai egyházmegyék: Szent Borbála szűz és vértanú; tetszés szerinti emléknap."
+                },
                 {
                     "short_title": "olvasmány",
                     "ref": "Bölcs 3,1-9",

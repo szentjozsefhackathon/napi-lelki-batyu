@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK295Pentek",
             "readingsId": "EVK295Pentek",
@@ -165,6 +166,7 @@
                     "@Id": "2"
                 }
             ],
+            "local": null,
             "celebrationKey": 1,
             "ferialReadingsId": "EVK295Pentek",
             "readingsId": "10-24",
@@ -297,9 +299,22 @@
                     "@Id": "23"
                 }
             ],
+            "local": {
+                "scope": "templom",
+                "id": null,
+                "who": [
+                    "Szeged-Csanád"
+                ],
+                "note": null
+            },
             "celebrationKey": 2,
             "readingsId": "10-24",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szeged-Csanád: A székesegyház felszentelése; ünnep."
+                },
                 {
                     "short_title": "olvasmány",
                     "ref": "Iz 52,7-10",

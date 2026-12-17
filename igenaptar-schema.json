@@ -191,6 +191,32 @@
           "type": ["string", "null"],
           "description": "Az olvasmányok azonosítója"
         },
+        "local": {
+          "type": ["object", "null"],
+          "description": "Helyi ünneplés leírása (egyházmegye, templom, szerzetesrend); az általános ünneplésen null. A rang a level/celebrationType mezőben van (4 helyi főünnep, 8 helyi ünnep, 11 helyi emléknap, 12 tetszés szerinti emléknap).",
+          "properties": {
+            "scope": {
+              "type": "string",
+              "enum": ["terület", "templom", "közösség"],
+              "description": "Mire vonatkozik: terület (egyházmegye), templom, közösség (szerzetesrend)"
+            },
+            "id": {
+              "type": ["string", "null"],
+              "description": "Szerzetesrend azonosítója (pl. ofm, sj), egyébként null"
+            },
+            "who": {
+              "type": "array",
+              "items": { "type": "string" },
+              "minItems": 1,
+              "description": "Kinek az ünneplése (pl. [\"Pécsi Egyházmegye\"])"
+            },
+            "note": {
+              "type": ["string", "null"],
+              "description": "Rövid magyarázat (pl. az egyházmegye védőszentje)"
+            }
+          },
+          "required": ["scope", "who"]
+        },
         "ferialReadingsId": {
           "type": ["string", "null"],
           "description": "A fériai (köznapok) olvasmányainak azonosítója"

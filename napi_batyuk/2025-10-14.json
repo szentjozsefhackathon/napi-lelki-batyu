@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK282Kedd",
             "readingsId": "EVK282Kedd",
@@ -168,6 +169,7 @@
                     "@Id": "3"
                 }
             ],
+            "local": null,
             "celebrationKey": 1,
             "ferialReadingsId": "EVK282Kedd",
             "readingsId": "10-14",
@@ -316,9 +318,22 @@
                     "@Id": "23"
                 }
             ],
+            "local": {
+                "scope": "templom",
+                "id": null,
+                "who": [
+                    "Szabadka"
+                ],
+                "note": null
+            },
             "celebrationKey": 2,
             "readingsId": "10-14",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szabadka: A székesegyház felszentelése; ünnep."
+                },
                 {
                     "short_title": "szentlecke",
                     "ref": "1Pét 5,1-4",

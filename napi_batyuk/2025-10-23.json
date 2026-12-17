@@ -37,6 +37,7 @@
                     "@Id": "1"
                 }
             ],
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK294Csutortok",
             "readingsId": "10-23",
@@ -142,6 +143,107 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": "(Hitvallás az egyházmegyében van, azon kívül nincs)"
+        },
+        {
+            "dateISO": "2025-10-23",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "29",
+            "dayofWeek": 4,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "4",
+            "required": "1",
+            "name": "Kapisztrán Szent János áldozópap",
+            "readingsBreviarId": "23.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "főünnep",
+            "title": "Kapisztrán Szent János áldozópap (főünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – papok",
+                    "@Id": "1"
+                }
+            ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Katonai Ordinariátus"
+                ],
+                "note": "az Ordinariátus védőszentje"
+            },
+            "celebrationKey": 1,
+            "readingsId": "10-23",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Katonai Ordinariátus: Kapisztrán Szent János áldozópap, az Ordinariátus védőszentje; főünnep."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "2Kor 5,14-20",
+                    "teaser": "Isten ránk bízta a kiengesztelődés szolgálatát. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt második leveléből\t",
+                    "text": "Testvéreim! <br>\nKrisztus szeretete sürget minket, hiszen arra a meggyőződésre jutottunk, hogy ha egy meghalt mindenkiért, akkor mindenki meghalt. És ő azért halt meg mindenkiért, hogy akik élnek, ne maguknak éljenek, hanem annak, aki értük meghalt és feltámadt.<br>\nEzután tehát nem ismerünk senkit emberi szempontból. Ha Krisztust azelőtt emberi módon ismertük is, most már nem úgy ismerjük. Mindenki, aki Krisztusban van, új teremtmény. A régi megszűnt, valami új valósult meg. De ezt Isten viszi végbe, akit Krisztus kiengesztelt irántunk, és aki megbízott minket a kiengesztelődés szolgálatával. Isten ugyanis Krisztusban kiengesztelődött a világgal. Nem tartja számon vétkeinket. Sőt, ránk bízta a kiengesztelődés tanítását. Tehát Krisztus követségében járunk: Isten maga int benneteket általunk. Krisztus nevében kérünk: engesztelődjetek ki Istennel!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 15,1-2a és 5.7-8.11",
+                    "response": "Istenem, te vagy nékem * az én örökségem!",
+                    "responseRef": "Vö. 5a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Istenem, oltalmazz engem, mert benned bízom! * Azt mondom Uramnak: „Istenem te vagy nékem.”<br>\nIsten az én osztályrészem és sorsom kelyhe: * örökségemet tőle várom.",
+                        "Áldom az Urat, mert tanácsot adott nekem, * éjjel-nappal erre tanít szívem mélye.<br>\nMindenkor Istent tartom szemem előtt; * jobbomon ő áll, semmitől sem félek.",
+                        "Megmutatod nekem az élet útját, * és a végtelen boldogságot, midőn szent orcád látom.<br>\nGyönyörűségre hívtál engem, * jobbod mellett szünet nélkül."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Istenem, te vagy nékem * az én örökségem!</b> (Vö. 5a. vers.)<br>\nElőénekes: Istenem, oltalmazz engem, mert benned bízom! * Azt mondom Uramnak: „Istenem te vagy nékem.”<br>\nIsten az én osztályrészem és sorsom kelyhe: * örökségemet tőle várom.<br>\nHívek: <b>Istenem, te vagy nékem * az én örökségem!</b><br>\nE: Áldom az Urat, mert tanácsot adott nekem, * éjjel-nappal erre tanít szívem mélye.<br>\nMindenkor Istent tartom szemem előtt; * jobbomon ő áll, semmitől sem félek.<br>\nH: <b>Istenem, te vagy nékem * az én örökségem!</b><br>\nE: Megmutatod nekem az élet útját, * és a végtelen boldogságot, midőn szent orcád látom.<br>\nGyönyörűségre hívtál engem, * jobbod mellett szünet nélkül.<br>\nH: <b>Istenem, te vagy nékem * az én örökségem!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jn 8,12",
+                    "text": "Én a világ világossága vagyok –, mondja a mi Urunk. * Aki engem követ, övé lesz az élet világossága. Jn 8,12 – 4 g. tónus.",
+                    "tone": "4 g",
+                    "teaser": "Én a világ világossága vagyok –, mondja a mi Urunk. * Aki engem követ, övé lesz az élet világossága.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 9,57-62",
+                    "teaser": "Követlek téged, bárhová mégy.",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Amikor már közel voltak Jézus szenvedésének és megdicsőülésének napjai, útközben valaki így szólt hozzá: „Követlek, bárhová mégy.” Jézus így válaszolt: „A rókának van odúja, az ég madarainak fészke, de az Emberfiának nincs hová fejét lehajtania.”<br>\nEgy másikat Jézus szólított fel: „Kövess engem!” Az így válaszolt: „Uram, engedd meg, hogy előbb elmenjek és eltemessem apámat.” „Hagyd a holtakra, hadd temessék el halottaikat – mondta neki –, te pedig menj, és hirdesd az Isten országát.”<br>\nEgy harmadik ezt mondta neki: „Uram, követlek téged, de engedd meg, hogy előbb elbúcsúzzam a családomtól” Jézus így válaszolt: „Aki kezét az eke szarvára tette, és mégis hátratekint, nem alkalmas az Isten országára.”",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "egyetemes könyörgések",
+                    "title": "32. A PÁPÁKRÓL VAGY LELKIPÁSZTOROKRÓL",
+                    "text": "Pap: Kérjük, testvéreim, Krisztus Urunkat, a jó Pásztort, hogy mutassa meg szeretetét irántunk, és hallgassa meg kéréseinket!<br>\n<br>\nLektor: 1. Urunk, te vagy a pásztorok fejedelme: ne hagyd Egyházadat szent és kiváló lelkipásztorok nélkül!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Aki nyájadat Péterre és utódaira bíztad, add, hogy N. pápánk az apostoli lelkű szent főpapok nyomdokait kövesse!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Aki jóságosan tanítod és neveled a népeket, ne engedd, hogy a világ elveszítse érzékét a lelki táplálék iránt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Aki ismered tieidet, ne engedd, hogy egy is elvesszen azok közül, akikért véredet ontottad!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                    "intro": "Kérjük, testvéreim, Krisztus Urunkat, a jó Pásztort, hogy mutassa meg szeretetét irántunk, és hallgassa meg kéréseinket!",
+                    "prayers": [
+                        "Urunk, te vagy a pásztorok fejedelme: ne hagyd Egyházadat szent és kiváló lelkipásztorok nélkül!",
+                        "Aki nyájadat Péterre és utódaira bíztad, add, hogy N. pápánk az apostoli lelkű szent főpapok nyomdokait kövesse!",
+                        "Aki jóságosan tanítod és neveled a népeket, ne engedd, hogy a világ elveszítse érzékét a lelki táplálék iránt!",
+                        "Aki ismered tieidet, ne engedd, hogy egy is elvesszen azok közül, akikért véredet ontottad!",
+                        "Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!",
+                        "Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!"
+                    ],
+                    "outro": "Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.",
+                    "propria": "szentek könyörgéseiből"
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van"
         }
     ],
     "notes": []

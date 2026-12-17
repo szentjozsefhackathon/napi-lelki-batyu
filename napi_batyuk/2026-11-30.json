@@ -37,6 +37,7 @@
                     "@Id": "5"
                 }
             ],
+            "local": null,
             "celebrationKey": 0,
             "readingsId": "11-30",
             "parts": [
@@ -127,6 +128,135 @@
             "dayOfPenance": 0,
             "gloria": "Dicsőség",
             "credo": "(Hitvallás az egyházmegyében van, azon kívül nincs)"
+        },
+        {
+            "dateISO": "2026-11-30",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "1",
+            "dayofWeek": 1,
+            "weekOfPsalter": "1",
+            "season": "0",
+            "seasonText": "adventi idő",
+            "typeLocal": null,
+            "level": "4",
+            "required": "1",
+            "name": "Szent András apostol",
+            "readingsBreviarId": "30.11.",
+            "volumeOfBreviary": "I",
+            "celebrationType": "főünnep",
+            "title": "Szent András apostol (főünnep)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "apostolok",
+                    "@Id": "5"
+                }
+            ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Kassai Főegyházmegye"
+                ],
+                "note": "a főegyházmegye védőszentje"
+            },
+            "celebrationKey": 1,
+            "readingsId": "11-30",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Kassai Főegyházmegye: Szent András apostol, a főegyházmegye védőszentje; főünnep."
+                },
+                {
+                    "short_title": "kezdőének",
+                    "text": "Az Úr a Galileai-tenger partján látott két testvért,\nPétert és Andrást.\nMeghívta őket: jöjjetek utánam,\nemberhalászokká teszlek titeket. (Vö. Mt 4,18-19.)",
+                    "title": null
+                },
+                {
+                    "short_title": "könyörgés",
+                    "text": "Kérünk, Istenünk,\nlegyen közbenjárónk az örökkévalóságban Szent András apostol,\naki itt a földön igehirdetője és vezetője volt Egyházadnak.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké.",
+                    "title": null
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 10,9-18",
+                    "teaser": "A hit hallásból fakad, a hallás pedig Krisztus tanításából. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nAzt mondom: Ha száddal vallod, hogy Jézus az Úr, és szívedben hiszed, hogy Isten feltámasztotta őt a halálból, üdvözülsz. A szívbeli hit ugyanis megigazulásra, a szájjal való megvallás pedig üdvösségre szolgál. Az írás ugyanis azt mondja: Senki nem vall szégyent, aki őbenne hisz.\nNincs különbség zsidó meg pogány között, mert mindnyájunknak egy az Ura. Ő bőkezű mindazokhoz, akik segítségül hívják. Mindenki, aki segítségül hívja az Úr nevét, üdvözül.<br>\nDe hogyan hívhatják segítségül azt, akiben nem hisznek? S hogyan higgyenek abban, akiről nem hallottak? S hogyan halljanak róla, ha nincs, aki hirdesse? S hogyan hirdesse az, akit nem küldtek? Amint meg van írva: „Milyen szép annak a lába, aki jó hírt hoz, aki békét hirdet!”<br>\nDe nem mindnyájan engedelmeskednek az evangéliumnak. Ezért mondja Izajás: „Uram, ki hitt abban, amit hallottunk?” A hit tehát hallásból fakad, a hallás pedig Krisztus tanításából.<br>\nDe kérdezem: „Vajon nem hallották?” Hiszen: „Minden földre elhat szózatuk, a földkerekség végéig eljut igéjük.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 18,2-3.4-5",
+                    "response": "Minden <u>föld</u>re * el<u>hat</u> szózatuk.",
+                    "responseRef": "2a. vers",
+                    "tone": "2",
+                    "verses": [
+                        "Isten dicsőségét az egek hirdetik, * a mennybolt vallja kezének művét.<br>\nEzt harsogja át egyik nap a másiknak, * erre oktatja éj az éjszakát.",
+                        "Nem olyan hang ez, nem olyan beszéd, * hogy meg ne értenéd szavát.<br>\nMinden földre elhat szózatuk, * a földkerekség végéig eljut igéjük."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Minden <u>föld</u>re * el<u>hat</u> szózatuk.</b> (2a. vers. - 2. tónus.)<br>\nElőénekes: Isten dicsőségét az egek hirdetik, * a mennybolt vallja kezének művét.<br>\nEzt harsogja át egyik nap a másiknak, * erre oktatja éj az éjszakát.<br>\nHívek: <b>Minden <u>föld</u>re * el<u>hat</u> szózatuk.</b><br>\nE: Nem olyan hang ez, nem olyan beszéd, * hogy meg ne értenéd szavát.<br>\nMinden földre elhat szózatuk, * a földkerekség végéig eljut igéjük.<br>\nH: <b>Minden <u>föld</u>re * el<u>hat</u> szózatuk.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 4,19",
+                    "text": "Jöjjetek utánam, mondja a <u>mi</u> Urunk: * Én emberhalászokká <u>tesz</u>lek titeket. Mt 4,19 – 6. tónus.",
+                    "tone": "6",
+                    "teaser": "Jöjjetek utánam, mondja a <u>mi</u> Urunk: * Én emberhalászokká <u>tesz</u>lek titeket.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 4,18-22",
+                    "teaser": "Ők azonnal otthagyták hálóikat és követték Jézust. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "A Galileai-tenger mentén járva meglátott két testvért: Simont, akit Péternek is neveznek, és Andrást, a testvérét. Éppen hálót vetettek a tengerbe, mert halászok voltak. Így szólt hozzájuk: „Kövessetek engem, és én emberek halászává teszlek titeket!” Erre azok otthagyták hálóikat, és követték őt.<br>\nAmint onnan továbbment, meglátott másik két testvért is: Zebedeus fiát, Jakabot és testvérét, Jánost. Apjukkal, Zebedeussal a hálóikat javították a csónakban. Őket is elhívta. Ők is otthagyták a csónakot és az apjukat, és követték őt.",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "egyetemes könyörgések",
+                    "title": "30. AZ APOSTOLOKRÓL",
+                    "text": "Pap: Kérjük, testvéreim, Urunkat, mennyei főpásztorunkat, hogy Szent András és a többi apostol közbenjárására hallgassa meg kéréseinket!<br>\n<br>\nLektor: 1. Áldd meg, Urunk, Egyházadat, N. pápánkat, N. főpásztorunkat, püspökeinket és papjainkat, hogy mindig az apostolok hite és buzgósága lobogjon szívükben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Küldj, Urunk, munkásokat aratásodba, hogy az evangélium világosságát az apostolok lelkesedésével terjesszék az egész világon!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Áraszd, Urunk, áldásodat a népek vezetőire, hogy békesség és szeretet uralkodjék az egész világon!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Áldd meg, Urunk, népünk szorgalmas munkáját, tartsd távol az elemi csapásokat, hogy bőséges kenyér legyen minden család asztalán!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Végül engedd, Urunk, hogy (N. testvérünk és összes) elhunyt szeretteink már most, és majdan mi is az apostolok boldog társaságának örvendezhessünk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Hallgasd meg, Urunk, hitből fakadó kéréseinket, és teljesítsd reményünket! Hisszük és reméljük, hogy ami javunkra válik, megadod nekünk. Krisztus, a mi Urunk által.<br>\nHívek: Ámen.",
+                    "intro": "Kérjük, testvéreim, Urunkat, mennyei főpásztorunkat, hogy Szent András és a többi apostol közbenjárására hallgassa meg kéréseinket!",
+                    "prayers": [
+                        "Áldd meg, Urunk, Egyházadat, N. pápánkat, N. főpásztorunkat, püspökeinket és papjainkat, hogy mindig az apostolok hite és buzgósága lobogjon szívükben!",
+                        "Küldj, Urunk, munkásokat aratásodba, hogy az evangélium világosságát az apostolok lelkesedésével terjesszék az egész világon!",
+                        "Áraszd, Urunk, áldásodat a népek vezetőire, hogy békesség és szeretet uralkodjék az egész világon!",
+                        "Áldd meg, Urunk, népünk szorgalmas munkáját, tartsd távol az elemi csapásokat, hogy bőséges kenyér legyen minden család asztalán!",
+                        "Végül engedd, Urunk, hogy (N. testvérünk és összes) elhunyt szeretteink már most, és majdan mi is az apostolok boldog társaságának örvendezhessünk!"
+                    ],
+                    "outro": "Hallgasd meg, Urunk, hitből fakadó kéréseinket, és teljesítsd reményünket! Hisszük és reméljük, hogy ami javunkra válik, megadod nekünk. Krisztus, a mi Urunk által.",
+                    "propria": "szentek könyörgéseiből"
+                },
+                {
+                    "short_title": "felajánló könyörgés",
+                    "text": "Mindenható Istenünk,\nengedd, hogy ezeket az áldozati adományokat,\namelyeket Szent András apostol ünnepén hozunk eléd,\ntetszésedre felajánlhassuk és általuk megújuljon életünk.\nKrisztus, a mi Urunk által.",
+                    "title": null
+                },
+                {
+                    "short_title": "prefáció",
+                    "text": "<i>Az apostolok Isten népének pásztorai.<br>\n62. A következő prefációt az apostolok, különösen is Szent Péter és Pál miséiben mondjuk.</i><br>\n<br>\nAz Úr legyen veletek. H.: És a te lelkeddel.<br>\nEmeljük föl szívünket. H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek. H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\n–    mi Urunk, szentséges ATyánk,\n  mindenható, örök Isten:\n<br>\nMert nyájadat, örök Pásztorunk, magára nem hagyod,\n–    hanem szent apostolaid ÁLtal\n  mindvégig őrzöd és óvod,\nhogy azok kormányozzák hívő népedet,\n–    kik rendelésedből állnak nyájad ÉLén\n  Fiad helyett, mint pásztorok.\n<br>\n( És) Ezért mi is, miként az angyalok és főangyalok,\na trónod körül álló hatalmas égi szellemek,\nés minden seregek a mennyben,\n(a te) dicsőséged himnuszát zengjük,\n–    és velük EGyütt\n  vég nélkül mondjuk: (énekeljük:)\n<br><br>\n<i>vagy:<br> \nPREFÁCIÓ AZ APOSTOLOKRÓL II.<br>\nAz Egyház apostoli alapjai és tanúi<br>\n63. A következő prefációt az apostolok és evangélisták miséiben mondjuk.</i><br>\n\nAz Úr legyen veletek. H.: És a te lelkeddel.<br>\nEmeljük föl szívünket. H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek. H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható, örök Isten:\n  Krisztus, a mi Urunk által.\n<br>\nMert megadtad Egyházadnak, hogy az apostolok szilárd alapján álljon,\na te szentséged örök jeleként maradjon fenn itt a földön,\n  és tanúságot tegyen a mennynek országáról minden népnek.\n<br>\n(És) Ezért az angyalok egész seregével együtt\n–    most és mindörökké ZENGjük,\n  és hálás szívvel mondjuk: (énekeljük:)",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozási ének",
+                    "text": "András így szólt testvéréhez, Simonhoz:\nMegtaláltuk a Messiást, vagy más szóval a Fölkentet; s elvitte Jézushoz. (Jn 1,41-42)",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozás utáni könyörgés",
+                    "text": "Urunk, Istenünk,\nszentséged vétele erősítsen meg minket,\nhogy Szent András apostol példája nyomán\nKrisztus halálát hordozzuk magunkban,\nés vele együtt élhessünk a mennyei dicsőségben.\nAki él és uralkodik mindörökkön örökké.",
+                    "title": null
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van"
         }
     ],
     "notes": []

@@ -15,6 +15,7 @@ Tipikus használat:
     penance_level = data_transformer.dayOfPenance(celebration)
 """
 
+import copy
 import re
 from datetime import datetime
 from typing import Dict, Any, List, Optional, Tuple
@@ -480,6 +481,245 @@ def addLocalSolemnities(
         celebrations = celebrations + [celebration]
 
     return celebrations
+
+
+# Helyi ünnep rangja (breviar LiturgicalCelebrationLevel) -> (típus-id, típus neve).
+# A rang a breviar skálájából jön: 4 helyi főünnep, 8 helyi ünnep, 11 helyi emléknap.
+LOCAL_RANK_TYPES = {
+    "4": ("1", "főünnep"),
+    "8": ("2", "ünnep"),
+    "11": ("3", "emléknap"),
+    "12": ("4", "tetszés szerinti emléknap"),
+}
+
+
+def placeLabel(who: List[str]) -> str:
+    """
+    A helyek felsorolása emberi szövegként.
+
+    >>> placeLabel(["Pécsi Egyházmegye"])
+    'Pécsi Egyházmegye'
+    >>> placeLabel(["Debrecen-Nyíregyháza", "Kaposvár", "Nagyvárad"])
+    'Debrecen-Nyíregyháza, Kaposvár és Nagyvárad'
+    """
+    if len(who) <= 1:
+        return ", ".join(who)
+    return ", ".join(who[:-1]) + " és " + who[-1]
+
+
+def resolveWho(who: List[str], celebration_name: str) -> List[str]:
+    """
+    A "@nev_elotag" jelölés helyére az ünneplés nevének a ':' előtti részét írja.
+
+    >>> resolveWho(["@nev_elotag"], "Pozsony: a székesegyház felszentelése")
+    ['Pozsony']
+    >>> resolveWho(["Győri Egyházmegye"], "Bármi")
+    ['Győri Egyházmegye']
+    """
+    prefix = celebration_name.split(":")[0].strip()
+    return [prefix if w == "@nev_elotag" else w for w in who]
+
+
+def localInfoText(name: str, who: List[str], note: Optional[str], rank_level: str) -> str:
+    """
+    A helyi ünneplés 'info' részének szövege. A szent neve az ünneplés nevéből jön,
+    a rubrika (note) a mapping fájlból.
+
+    >>> localInfoText("Szent Mór püspök", ["Pécsi Egyházmegye"], "az egyházmegye társvédőszentje", "4")
+    'Pécsi Egyházmegye: Szent Mór püspök, az egyházmegye társvédőszentje; főünnep.'
+    >>> localInfoText("Szent Ilona császárné", ["szlovákiai egyházmegyék"], None, "12")
+    'Szlovákiai egyházmegyék: Szent Ilona császárné; tetszés szerinti emléknap.'
+    >>> localInfoText("Pozsony: a székesegyház felszentelése", ["Pozsony"], None, "8")
+    'Pozsony: A székesegyház felszentelése; ünnep.'
+    """
+    prefix = f"{who[0]}:" if who else ""
+    if prefix and name.startswith(prefix):
+        # A hely nevét az ünneplés neve elején nem ismételjük
+        name = name[len(prefix):].strip()
+        name = name[:1].upper() + name[1:]
+    szoveg = f"{placeLabel(who)}: {name}"
+    if note:
+        szoveg += f", {note}"
+    szoveg = szoveg[:1].upper() + szoveg[1:]
+    return f"{szoveg}; {LOCAL_RANK_TYPES[rank_level][1]}."
+
+
+def makeLocalCelebration(
+    general: Dict[str, Any],
+    name: str,
+    who: List[str],
+    scope: str,
+    note: Optional[str],
+    rank_level: str,
+    order_id: Optional[str] = None,
+) -> Dict[str, Any]:
+    """
+    Helyi ünneplés a nap általános ünneplésének másolatából: a nevet, a rangot, a
+    típust és a 'local' mezőt írja felül. Az olvasmány-kulcs (readingsId) öröklődik,
+    mert a helyi ünneplés a nap kulcsát használja. Az eredeti dict nem módosul.
+
+    >>> general = {"name": "Tours-i Szent Márton püspök", "level": "10", "celebrationType": "emléknap"}
+    >>> helyi = makeLocalCelebration(general, "Tours-i Szent Márton püspök", ["Pécsi Egyházmegye"], "terület", "az egyházmegye társvédőszentje", "4")
+    >>> (helyi["level"], helyi["celebrationType"], helyi["local"]["who"])
+    ('4', 'főünnep', ['Pécsi Egyházmegye'])
+    >>> general["level"]
+    '10'
+    """
+    helyi = copy.deepcopy(general)
+    helyi["name"] = name
+    helyi["level"] = rank_level
+    helyi["celebrationType"] = LOCAL_RANK_TYPES[rank_level][1]
+    # A helyi ünneplést a 'local' mező írja le, a breviar szabad szövege
+    # (és a rá épülő Hitvallás-következtetés) az általános elemen marad
+    helyi["typeLocal"] = None
+    helyi["local"] = {"scope": scope, "id": order_id, "who": who,
+                      "note": localNote(note, rank_level)}
+    return helyi
+
+
+def localNote(note: Optional[str], rank_level: str) -> Optional[str]:
+    """
+    A rubrika (note) tisztítása: ha csak a rangot ismételné, nincs rá szükség.
+
+    >>> localNote("tetszés szerinti emléknap", "12") is None
+    True
+    >>> localNote("az egyházmegye védőszentje", "4")
+    'az egyházmegye védőszentje'
+    """
+    if note == LOCAL_RANK_TYPES.get(rank_level, ("", ""))[1]:
+        return None
+    return note
+
+
+def localVariants(
+    general: Dict[str, Any], mapping: Dict[str, Any]
+) -> Tuple[List[Dict[str, Any]], List[str]]:
+    """
+    Egy átalakított ünneplés typeLocal szövegéből a helyi változatok leírása
+    (a mapping a data_loader.loadLocalMapping eredménye).
+
+    Egy változat: {"own": bool, "rank": szint, "hely": a mapping 'hely' bejegyzése}.
+    - own=True: maga az elem a helyi ünneplés (a nyers szint 4/8/11, vagy 12 és
+      a mapping nem ad rangot), csak a 'local' mezőt kell rátenni;
+    - own=False: az általános elem másolataként jön létre, a mapping rangjával,
+      de csak ha a típusa eltér az általánosétól (különben nem tér el semmiben).
+
+    A második visszatérési érték a problémák listája (ismeretlen szöveg, rang nélküli
+    szöveg általános elemen).
+
+    >>> m = {"nem_helyi": set(), "helyi": {"Pécs": {"hely": [
+    ...     {"scope": "terület", "who": ["Pécsi Egyházmegye"], "note": None, "rang": "4"}]}}}
+    >>> v, p = localVariants({"name": "Szent Mór", "level": "10", "celebrationType": "emléknap", "typeLocal": "Pécs"}, m)
+    >>> [(x["own"], x["rank"]) for x in v], p
+    ([(False, '4')], [])
+    >>> v, p = localVariants({"name": "Péter-Pál", "level": "3", "celebrationType": "főünnep", "typeLocal": "Pécs"}, m)
+    >>> v, p
+    ([], [])
+    >>> v, p = localVariants({"name": "Szent Mór", "level": "4", "celebrationType": "főünnep", "typeLocal": "Pécs"}, m)
+    >>> [(x["own"], x["rank"]) for x in v]
+    [(True, '4')]
+    >>> localVariants({"name": "X", "level": "10", "celebrationType": "emléknap", "typeLocal": "Ismeretlen"}, m)[1]
+    ["Ismeretlen helyi szöveg (readings/helyi_unnepek.json): 'Ismeretlen' - X"]
+    >>> m["nem_helyi"].add("Kiskarácsony")
+    >>> localVariants({"name": "X", "level": "3", "celebrationType": "főünnep", "typeLocal": "Kiskarácsony"}, m)
+    ([], [])
+    """
+    text = general.get("typeLocal")
+    if not text or text in mapping["nem_helyi"]:
+        return [], []
+    bejegyzes = mapping["helyi"].get(text)
+    if bejegyzes is None:
+        return [], [f"Ismeretlen helyi szöveg (readings/helyi_unnepek.json): {text!r} - {general.get('name')}"]
+
+    level = str(general["level"])
+    variants: List[Dict[str, Any]] = []
+    problems: List[str] = []
+    for hely in bejegyzes["hely"]:
+        rang = hely["rang"]
+        if level in ("4", "8", "11") or (level == "12" and rang is None):
+            if rang is not None and rang != level:
+                continue  # a szöveg másik helyre vonatkozik, nem erre az elemre
+            variants.append({"own": True, "rank": level, "hely": hely})
+        elif rang is None:
+            problems.append(f"Rang nélküli helyi szöveg általános elemen: {text!r} - {general.get('name')}")
+        elif LOCAL_RANK_TYPES[rang][1] != general.get("celebrationType"):
+            variants.append({"own": False, "rank": rang, "hely": hely})
+    return variants, problems
+
+
+def applyLocalCelebrations(
+    celebrations: List[Dict[str, Any]], mapping: Dict[str, Any]
+) -> Tuple[List[Dict[str, Any]], List[str]]:
+    """
+    Minden átalakított ünneplésre 'local' mezőt tesz (None, ha általános), a
+    másolatként létrehozandó helyi ünnepléseket pedig hozzáadja. A sorrend: az
+    általános ünneplések, a nyers adatban már helyi elemek, a létrehozott másolatok.
+    Így a celebration[0] mindig általános (kivéve, ha a napon nincs általános elem).
+
+    >>> m = {"nem_helyi": set(), "helyi": {"Pécs": {"hely": [
+    ...     {"scope": "terület", "who": ["Pécsi Egyházmegye"], "note": "társvédő", "rang": "4"}]}}}
+    >>> mor = {"name": "Szent Mór", "level": "10", "celebrationType": "emléknap", "typeLocal": "Pécs"}
+    >>> lista, p = applyLocalCelebrations([mor], m)
+    >>> [(c["name"], c["level"], c["local"] and c["local"]["who"]) for c in lista]
+    [('Szent Mór', '10', None), ('Szent Mór', '4', ['Pécsi Egyházmegye'])]
+    >>> p
+    []
+    """
+    problems: List[str] = []
+    general: List[Dict[str, Any]] = []
+    own_items: List[Dict[str, Any]] = []
+    copies: List[Dict[str, Any]] = []
+    for cel in celebrations:
+        variants, found = localVariants(cel, mapping)
+        problems += found
+        name = str(cel["name"])
+        own = [v for v in variants if v["own"]]
+        if own:
+            hely = own[0]["hely"]
+            cel["local"] = {"scope": hely["scope"], "id": hely.get("id"),
+                            "who": resolveWho(hely["who"], name),
+                            "note": localNote(hely["note"], own[0]["rank"])}
+            own_items.append(cel)
+        else:
+            cel["local"] = None
+            general.append(cel)
+        for v in variants:
+            if not v["own"]:
+                hely = v["hely"]
+                copies.append(makeLocalCelebration(
+                    cel, name, resolveWho(hely["who"], name), hely["scope"],
+                    hely["note"], v["rank"], hely.get("id")))
+    if not general:
+        problems.append(f"A napon nincs általános ünneplés, a sorrend változatlan: {celebrations[0].get('name')}")
+        return celebrations + copies, problems
+    return general + own_items + copies, problems
+
+
+def addLocalInfoPart(celebration: Dict[str, Any]) -> None:
+    """
+    A helyi ünneplés 'parts' (és parts2) listájának elejére teszi az 'info' részt,
+    ami megmondja, kié az ünneplés. Az olvasmányok keresése UTÁN kell hívni.
+    Általános ünneplésen nem csinál semmit.
+
+    >>> cel = {"name": "Szent Mór", "level": "4", "parts": [{"short_title": "evangélium"}],
+    ...        "local": {"scope": "terület", "id": None, "who": ["Pécsi Egyházmegye"], "note": None}}
+    >>> addLocalInfoPart(cel)
+    >>> [p["short_title"] for p in cel["parts"]], cel["parts"][0]["text"]
+    (['info', 'evangélium'], 'Pécsi Egyházmegye: Szent Mór; főünnep.')
+    >>> altalanos = {"name": "X", "level": "10", "parts": [], "local": None}
+    >>> addLocalInfoPart(altalanos)
+    >>> altalanos["parts"]
+    []
+    """
+    local = celebration.get("local")
+    if not local:
+        return
+    text = localInfoText(str(celebration["name"]), local["who"], local["note"], str(celebration["level"]))
+    info = {"short_title": "info", "title": "Helyi ünneplés", "text": text}
+    for key in ("parts", "parts2"):
+        value = celebration.get(key)
+        if key == "parts" or isinstance(value, list):
+            celebration[key] = [dict(info)] + (value if isinstance(value, list) else [])
 
 
 def addCustomCelebrationstoBreviarData(lelki_batyu: Dict[str, Any]) -> None:

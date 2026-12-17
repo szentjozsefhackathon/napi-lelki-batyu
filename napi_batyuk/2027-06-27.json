@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "readingsId": "BEVK13",
             "parts": [
@@ -159,9 +160,24 @@
             "colorId": "2",
             "colorText": "fehér",
             "comunia": null,
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Debrecen-Nyíregyháza",
+                    "Kaposvár",
+                    "Nagyvárad"
+                ],
+                "note": "az egyházmegye védőszentje"
+            },
             "celebrationKey": 1,
             "readingsId": "06-27",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Debrecen-Nyíregyháza, Kaposvár és Nagyvárad: Szent László király, az egyházmegye védőszentje; főünnep."
+                },
                 {
                     "short_title": "kezdőének",
                     "text": "Misekönyv 639. oldal<br>\nMagasztaljon téged, Uram, minden műved,\nés szentjeid áldjanak!\nHirdessék országod dicsőségét,\nés hatalmadról beszéljenek. \n(Zsolt 144,10-11)",

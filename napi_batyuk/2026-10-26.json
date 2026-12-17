@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK301Hetfo",
             "readingsId": "EVK301Hetfo",
@@ -165,9 +166,22 @@
                     "@Id": "23"
                 }
             ],
+            "local": {
+                "scope": "templom",
+                "id": null,
+                "who": [
+                    "felszentelt templomok"
+                ],
+                "note": "a saját templom felszentelése"
+            },
             "celebrationKey": 1,
             "readingsId": "10-26",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Felszentelt templomok: A saját templom felszentelése (ha annak napja nem ismeretes), a saját templom felszentelése; főünnep."
+                },
                 {
                     "short_title": "olvasmány",
                     "teaser": "...",
@@ -178,7 +192,7 @@
             ],
             "dayOfPenance": 0,
             "gloria": "Dicsőség",
-            "credo": ""
+            "credo": "Hitvallás van"
         }
     ],
     "notes": []

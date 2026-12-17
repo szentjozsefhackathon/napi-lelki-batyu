@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "readingsId": "AEVK17",
             "parts": [
@@ -164,9 +165,22 @@
                     "@Id": "26"
                 }
             ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Veszprémi Főegyházmegye"
+                ],
+                "note": "Szent Anna, a főegyházmegye védőszentje"
+            },
             "celebrationKey": 1,
             "readingsId": "07-26",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Veszprémi Főegyházmegye: Szent Joakim és Szent Anna, a Boldogságos Szűz Mária szülei, Szent Anna, a főegyházmegye védőszentje; főünnep."
+                },
                 {
                     "short_title": "olvasmány",
                     "ref": "Sir 44,1.10-15 (+ ahol ünnep: 1Pét 3,1-9)",

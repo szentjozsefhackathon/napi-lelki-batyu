@@ -41,6 +41,7 @@
                     "@Id": "2"
                 }
             ],
+            "local": null,
             "celebrationKey": 0,
             "readingsId": "09-24",
             "parts": [
@@ -159,9 +160,22 @@
                     "@Id": "23"
                 }
             ],
+            "local": {
+                "scope": "templom",
+                "id": null,
+                "who": [
+                    "Besztercebánya"
+                ],
+                "note": null
+            },
             "celebrationKey": 1,
             "readingsId": "09-24",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Besztercebánya: A székesegyház felszentelése; ünnep."
+                },
                 {
                     "short_title": "kezdőének",
                     "text": "Miskeönyv 708. oldal<br>\nEz a szent halálig küzdött\nIstenének törvényéért,\nnem félt a gonoszok szavától,\nmert életének alapja szilárd kőszikla volt.",
@@ -251,6 +265,143 @@
             "dayOfPenance": 0,
             "gloria": "Dicsőség",
             "credo": "(Hitvallás a székesegyházban van, azon kívül nincs)"
+        },
+        {
+            "dateISO": "2026-09-24",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "25",
+            "dayofWeek": 4,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "4",
+            "required": "1",
+            "name": "Szent Gellért püspök és vértanú",
+            "readingsBreviarId": "24.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "főünnep",
+            "title": "Szent Gellért püspök és vértanú (főünnep)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "vértanú férfi",
+                    "@Id": "6"
+                },
+                {
+                    "#text": "lelkipásztorok – püspökök",
+                    "@Id": "2"
+                }
+            ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Szeged-Csanádi Egyházmegye",
+                    "Temesvári Egyházmegye",
+                    "Nagybecskereki Egyházmegye"
+                ],
+                "note": "az egyházmegye védőszentje"
+            },
+            "celebrationKey": 2,
+            "readingsId": "09-24",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szeged-Csanádi Egyházmegye, Temesvári Egyházmegye és Nagybecskereki Egyházmegye: Szent Gellért püspök és vértanú, az egyházmegye védőszentje; főünnep."
+                },
+                {
+                    "short_title": "kezdőének",
+                    "text": "Miskeönyv 708. oldal<br>\nEz a szent halálig küzdött\nIstenének törvényéért,\nnem félt a gonoszok szavától,\nmert életének alapja szilárd kőszikla volt.",
+                    "title": null
+                },
+                {
+                    "short_title": "könyörgés",
+                    "text": "Istenünk, te a vértanúság győzelmével koronáztad\nés a halhatatlanság dicsőségével övezted Szent Gellért püspököt.\nEngedd jóságosan, hogy akinek emlékét\náhítatos lélekkel ünnepeljük itt a földön,\nannak örök oltalma védelmezzen a mennyben.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké.",
+                    "title": null
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bölcs 3,1-9",
+                    "teaser": "Az igazak halálát Isten úgy fogadja, mint egészen elégő áldozatot. ",
+                    "title": "OLVASMÁNY a Bölcsesség könyvéből\t",
+                    "text": "Így szól az örök Bölcsesség: Az igazak lelke Isten kezében van, és a halál kínja nem érheti őket.<br>\nAz esztelenek szemében úgy látszott, hogy meghaltak; a világból való távozásukat balsorsnak vélték, elmenetelüket megsemmisülésnek.<br>\nŐk azonban békességben vannak.<br>\nMert ha az emberek szemében szenvedtek is, a reményük telve volt halhatatlansággal.<br>\nKevés fenyítés után nagy jótéteményekben részesülnek, mert Isten próbára tette és magához méltónak találta őket.<br>\nMint aranyat a kohóban, megvizsgálta és elfogadta őket egészen elégő áldozatul.<br>\nAz (utolsó) ítélet idején majd felragyognak az igazak, és olyanok lesznek, mint a szikra, amely a tarlón tovaharapódzik.<br>\nNemzetek fölött ítélkeznek majd, és népeken uralkodnak: és az Úr lesz a királyuk mindörökre.<br>\nAkik benne bíztak, akkor majd megismerik az igazságot, és akik hűségesek voltak, szeretetben nála maradnak, mert kegyelem és irgalom lesz választottainak osztályrésze.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 125,1-2ab.2cd-3.4-5.6",
+                    "response": "Akik könnyek között vetnek, * majd ujjongva aratnak.",
+                    "responseRef": "5. vers",
+                    "tone": "8 G",
+                    "verses": [
+                        "Midőn az Úr hazahívta Sionnak foglyait, * olyanok voltunk, mint akik álmodnak.<br>\nMegtelt akkor örömmel az ajkunk, * és a nyelvünk ujjongással.",
+                        "Akkor így beszéltek a nemzetek: * „Az Úr nagy dolgot művelt vélük.”<br>\nHatalmas dolgot művelt az Úr vélünk, * azért szívből ujjongunk.",
+                        "Fordítsd, Uram, jóra sorsunkat, * amint megárasztod délen a folyókat.<br>\nAkik könnyek között vetnek, * majd ujjongva aratnak.",
+                        "Sírva viszik a magot, mikor vetni indulnak, * de ujjongva jönnek, jönnek és hozzák kévéiket."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b> (5. vers. - 8 G. tónus.)<br>\nElőénekes: Midőn az Úr hazahívta Sionnak foglyait, * olyanok voltunk, mint akik álmodnak.<br>\nMegtelt akkor örömmel az ajkunk, * és a nyelvünk ujjongással.<br>\nHívek: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b><br>\nE: Akkor így beszéltek a nemzetek: * „Az Úr nagy dolgot művelt vélük.”<br>\nHatalmas dolgot művelt az Úr vélünk, * azért szívből ujjongunk.<br>\nH: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b><br>\nE: Fordítsd, Uram, jóra sorsunkat, * amint megárasztod délen a folyókat.<br>\nAkik könnyek között vetnek, * majd ujjongva aratnak.<br>\nH: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b><br>\nE: Sírva viszik a magot, mikor vetni indulnak, * de ujjongva jönnek, jönnek és hozzák kévéiket.<br>\nH: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jak 1,12",
+                    "text": "Boldog, aki a kísértést kiállja, † mert miután kiállta a próbát, * elnyeri az örök élet koronáját. Jak 1,12 – 3 a. tónus.",
+                    "tone": "3 a",
+                    "teaser": "Boldog, aki a kísértést kiállja, † mert miután kiállta a próbát, * elnyeri az örök élet koronáját.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 10,28-33",
+                    "teaser": "Ne féljetek azoktól akik megölik a testet! ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben Jézus ezt mondta apostolainak:<br>\nNe féljetek azoktól, akik megölik a testet, de a lelket nem tudják megölni. Inkább attól féljetek, aki a lelket is, a testet is a pokolba taszíthatja.<br>\nEgy fillérért ugye két verebet adnak? És mégsem hull a földre egy se közülük Atyátok tudta nélkül! Nektek pedig minden szál hajatokat számon tartják! Ne féljetek hát: sokkal többet értek ti a verebeknél!<br>\nHa valaki megvall engem az emberek előtt, én is megvallom őt Atyám előtt, aki a mennyekben van. De ha valaki megtagad engem az emberek előtt, én is megtagadom őt Atyám előtt, aki a mennyekben van.",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "egyetemes könyörgések",
+                    "title": "18. SZENT GELLÉRTRŐL (Szeptember 24.)",
+                    "text": "Pap: Testvéreim! Szent Gellért püspök az életét áldozta magyar népünk üdvösségéért. Kérjük Istent, hogy első szent vértanúnk érdemeiért fogadja kegyesen könyörgő szavunkat!<br>\n<br>\nLektor: 1. Add, Urunk, hogy Szentatyánk, N. pápa, megyés főpásztorunk, püspökeink, papjaink és a szerzetesek áldozatosan munkálkodjanak az evangélium terjesztésén!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, Urunk, hogy a népek vezetői önfeláldozóan szolgálják az emberiség jólétét és békéjét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, Urunk, hogy Szent Gellért püspök vértanúságának példája erősítse hitünket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, Urunk, hogy Szent Gellért püspök közbenjárására egyházközségünkben mindig meglegyen a békesség és az egyetértés!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. És végül add meg a haldoklóknak Szent Gellért beléd vetett bizalmát és lelki erejét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mindenható Atyánk! Te Szent Gellért püspököt messze földről hazánkba küldted apostoli munkára. Add, hogy az általa elvetett evangéliumi mag százszoros termést hozzon. Krisztus, a mi Urunk által.<br>\nHívek: Ámen.",
+                    "intro": "Testvéreim! Szent Gellért püspök az életét áldozta magyar népünk üdvösségéért. Kérjük Istent, hogy első szent vértanúnk érdemeiért fogadja kegyesen könyörgő szavunkat!",
+                    "prayers": [
+                        "Add, Urunk, hogy Szentatyánk, N. pápa, megyés főpásztorunk, püspökeink, papjaink és a szerzetesek áldozatosan munkálkodjanak az evangélium terjesztésén!",
+                        "Add, Urunk, hogy a népek vezetői önfeláldozóan szolgálják az emberiség jólétét és békéjét!",
+                        "Add, Urunk, hogy Szent Gellért püspök vértanúságának példája erősítse hitünket!",
+                        "Add, Urunk, hogy Szent Gellért püspök közbenjárására egyházközségünkben mindig meglegyen a békesség és az egyetértés!",
+                        "És végül add meg a haldoklóknak Szent Gellért beléd vetett bizalmát és lelki erejét!"
+                    ],
+                    "outro": "Mindenható Atyánk! Te Szent Gellért püspököt messze földről hazánkba küldted apostoli munkára. Add, hogy az általa elvetett evangéliumi mag százszoros termést hozzon. Krisztus, a mi Urunk által.",
+                    "propria": "szentek könyörgéseiből"
+                },
+                {
+                    "short_title": "felajánló könyörgés",
+                    "text": "Urunk, Istenünk, szenteld meg felajánlott adományainkat.\nSzent Gellért püspök és vértanú közbenjárására\nvédj meg minket minden veszedelemtől.\nKrisztus, a mi Urunk által.",
+                    "title": null
+                },
+                {
+                    "short_title": "prefáció",
+                    "text": "A vértanúkról, Misekönyv 465. oldal",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozási ének",
+                    "text": "Aki követni akar, tagadja meg magát,\nvegye fel keresztjét és kövessen –  mondja az Úr. (Mt 16,24)",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozás utáni könyörgés",
+                    "text": "Urunk, Istenünk, betöltötted családodat\nFiad drága Testének és Vérének lakomájával.\nAdd, kérünk, hogy Szent Gellért püspök\nés vértanú közbenjárása\nlelkünk és testünk javára és üdvösségére váljék. Krisztus, a mi Urunk által.",
+                    "title": null
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van"
         }
     ],
     "notes": []

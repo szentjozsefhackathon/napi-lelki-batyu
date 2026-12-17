@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK345Pentek",
             "readingsId": "EVK345Pentek",
@@ -175,10 +176,23 @@
                     "@Id": "1"
                 }
             ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Szeged-Csanádi Egyházmegye"
+                ],
+                "note": null
+            },
             "celebrationKey": 1,
             "ferialReadingsId": "EVK345Pentek",
             "readingsId": "11-28",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szeged-Csanádi Egyházmegye: Marchiai Szent Jakab áldozópap; emléknap."
+                },
                 {
                     "short_title": "olvasmány",
                     "ref": "Dán 7,2-14",
@@ -223,7 +237,13 @@
                     "ending": "Ezek az evangélium igéi."
                 }
             ],
-            "parts2": [],
+            "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szeged-Csanádi Egyházmegye: Marchiai Szent Jakab áldozópap; emléknap."
+                }
+            ],
             "parts2cause": "(Vagy) saját olvasmányok",
             "dayOfPenance": 1,
             "gloria": "",

@@ -135,6 +135,8 @@ Az adott nap liturgikus információi és olvasmányai:
   "celebrationKey": 0,                          // Ha több ünnep van egy napon, a sorszáma
   "dayOfPenance": 0,                            // Bűnbánati nap szintje (ld. lent)
 
+  "local": null,                                // Helyi ünneplésnél objektum (ld. lent), általánosnál null
+
   "parts": [...],                               // Az ünnep olvasmányai (lent)
   "parts2": [...],                              // Opcionális: alternatív olvasmányok (opcionális emléknapokon)
   "parts2cause": "(Vagy) saját olvasmányok",   // A parts2 magyarázata
@@ -144,6 +146,39 @@ Az adott nap liturgikus információi és olvasmányai:
   "image": "..."                                // Az ünnep képe (opcionális)
 }
 ```
+
+#### Helyi ünneplések (`local`)
+
+Ha egy ünneplés csak egy helyen vagy közösségben érvényes (egyházmegye,
+székesegyház, szerzetesrend), akkor **külön elem a `celebration` listában**,
+saját rangjával, Dicsőségével és Hitvallásával, és a `local` mező leírja,
+kié. Az általános ünnepléseken a `local` értéke `null`. A helyiek a lista
+**végén** állnak, a `celebration[0]` mindig általános.
+
+```json
+{
+  "name": "Szent Mór püspök",
+  "level": "4",                                 // helyi főünnep (4), helyi ünnep (8), helyi emléknap (11)
+  "celebrationType": "főünnep",
+  "gloria": "Dicsőség",
+  "credo": "Hitvallás van",
+  "local": {
+    "scope": "terület",                         // terület | templom | közösség
+    "id": null,                                 // szerzetesrendnél pl. "ofm", "sj"
+    "who": ["Pécsi Egyházmegye"],               // kié az ünneplés
+    "note": "az egyházmegye társvédőszentje"    // rövid magyarázat (opcionális)
+  },
+  "parts": [
+    { "short_title": "info", "title": "Helyi ünneplés",
+      "text": "Pécsi Egyházmegye: Szent Mór püspök, az egyházmegye társvédőszentje; főünnep." },
+    ...
+  ]
+}
+```
+
+A helyi ünneplés `parts` listájának első eleme mindig egy `info` rész, így az is
+megtudja, kié az ünneplés, aki a `local` mezőt nem olvassa. Több azonos
+tartalmú helyet (pl. több egyházmegye) egyetlen ünneplés sorol fel a `who`-ban.
 
 ### 📖 Parts Array (olvasmányok)
 

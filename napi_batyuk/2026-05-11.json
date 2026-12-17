@@ -32,6 +32,7 @@
             "colorId": "2",
             "colorText": "fehér",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "HUS061Hetfo",
             "readingsId": "HUS061Hetfo",
@@ -150,10 +151,24 @@
                     "@Id": "11"
                 }
             ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Esztergom-Budapesti Főegyházmegye",
+                    "szlovákiai egyházmegyék"
+                ],
+                "note": null
+            },
             "celebrationKey": 1,
             "ferialReadingsId": "HUS061Hetfo",
             "readingsId": "05-11",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Esztergom-Budapesti Főegyházmegye és szlovákiai egyházmegyék: Boldog Salkaházi Sára szűz és vértanú; tetszés szerinti emléknap."
+                },
                 {
                     "short_title": "szentlecke",
                     "ref": "ApCsel 16,11-15",
@@ -194,7 +209,13 @@
                     "ending": "Ezek az evangélium igéi."
                 }
             ],
-            "parts2": [],
+            "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Esztergom-Budapesti Főegyházmegye és szlovákiai egyházmegyék: Boldog Salkaházi Sára szűz és vértanú; tetszés szerinti emléknap."
+                }
+            ],
             "parts2cause": "(Vagy) saját olvasmányok",
             "dayOfPenance": 0,
             "gloria": "",

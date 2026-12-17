@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "readingsId": "AEVK13",
             "parts": [
@@ -151,9 +152,22 @@
                     "@Id": "23"
                 }
             ],
+            "local": {
+                "scope": "templom",
+                "id": null,
+                "who": [
+                    "Gyulafehérvár"
+                ],
+                "note": null
+            },
             "celebrationKey": 1,
             "readingsId": "06-28",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Gyulafehérvár: A székesegyház felszentelése; főünnep."
+                },
                 {
                     "short_title": "szentlecke",
                     "ref": "2Tim 2,22b-26",

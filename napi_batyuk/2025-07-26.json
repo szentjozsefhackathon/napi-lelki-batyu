@@ -37,6 +37,7 @@
                     "@Id": "26"
                 }
             ],
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK166Szombat",
             "readingsId": "07-26",
@@ -142,6 +143,107 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": "(Hitvallás az egyházmegyében van, azon kívül nincs)"
+        },
+        {
+            "dateISO": "2025-07-26",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "16",
+            "dayofWeek": 6,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "4",
+            "required": "1",
+            "name": "Szent Joakim és Szent Anna, a Boldogságos Szűz Mária szülei",
+            "readingsBreviarId": "26.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "főünnep",
+            "title": "Szent Joakim és Szent Anna, a Boldogságos Szűz Mária szülei (főünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "házas szent férfiak",
+                    "@Id": "26"
+                }
+            ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Veszprémi Főegyházmegye"
+                ],
+                "note": "Szent Anna, a főegyházmegye védőszentje"
+            },
+            "celebrationKey": 1,
+            "readingsId": "07-26",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Veszprémi Főegyházmegye: Szent Joakim és Szent Anna, a Boldogságos Szűz Mária szülei, Szent Anna, a főegyházmegye védőszentje; főünnep."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Sir 44,1.10-15 (+ ahol ünnep: 1Pét 3,1-9)",
+                    "teaser": "Nevük él, nemzedékről nemzedékre. ",
+                    "title": "OLVASMÁNY Sirák fiának könyvéből\t",
+                    "text": "Hadd dicsérjük a híres férfiakat, a mi őseinket, nemzedékeik sorában. Ezek a jámbor férfiak azok, akiknek jótetteit nem felejtik el. Javaik gyermekeiknél fennmaradnak, szent örökségük unokáiknál sem vész el, mert ivadékaik, és kedvükért még fiaiknak fiai is az isteni szövetség részesei maradnak. Nemzetségük örökre megmarad, és dicsőségük nem merül feledésbe.<br>\nTestüket békében eltemették, de nevük él nemzedékről nemzedékre. Bölcsességükről beszélnek a népek, és dicséretüket hirdeti a gyülekezet.<br>\nEz az Isten igéje.\n<br><br>\n<i>+ ahol ünnep:</i><br>\nSZENTLECKE Szent Péter apostol első leveléből\t\n<br>\n<i>Reméltek az Istenben. </i><br>\nSzeretteim!<br>\nAz asszonyok engedelmeskedjenek férjüknek, hogy ha némelyek közülük nem hisznek is az Isten szavának, a feleségük magaviselete szavak nélkül is megnyerje őket, amikor látják tiszteletet érdemlő tiszta életüket. Ékességüket ne külsőségekben keressék, abban, hogy hullámos a hajuk, arany ékszereket aggatnak magukra vagy drága ruhákat viselnek. Az Isten szemében az ember rejtett énje az értékes, a szív a maga békés szelídségében és zavartalan nyugalmában.<br>\nHajdan így ékesítették magukat a szent asszonyok is: reméltek az Istenben és engedelmeskedtek a férjüknek. Így engedelmeskedett Sára is Ábrahámnak, akit urának nevezett. Az ő leányai vagytok, ha jót tesztek, és semmiféle fenyegetéstől nem riadtok vissza.\nHasonlóképpen, ti, férjek, megértően éljetek együtt az asszonyokkal, mint a gyengébb nemmel; adjátok meg nekik a tiszteletet, mint a kegyelmi életben örököstársatoknak, hogy az imádságnak ne legyen bennetek akadálya.<br>\nMindnyájan legyetek egyetértők, együtt érzők, a testvériség szeretői, irgalmasok, szerények, alázatosak. Ne fizessetek a rosszért rosszal, se a szidalomért szidalommal, hanem ellenkezőleg, mondjatok áldást, mert arra kaptatok meghívást, hogy az áldás legyen az örökségtek.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 131,6-7.9-10.13-14",
+                    "response": "Az Úristen neki adja * atyjának, Dávidnak trónját.",
+                    "responseRef": "Vö. 8. vers",
+                    "tone": null,
+                    "verses": [
+                        "Az Úr esküt tett Dávidnak, * igaz esküt, és nem vonja vissza:<br>\n„Testi utódodat * ültetem a te trónodra.\"",
+                        "Az Úr kiválasztotta Siont magának, * ezt kívánta lakóhelyül:<br>\n„Nyugalmam helye ez lesz örökre, * itt fogok lakni, ez a kívánságom.\"",
+                        "Ott Dávid hatalmát megnövelem, * fényességet hintek fölkentemre.<br>\nEllenségeit szégyennel borítom, * az ő fején azonban korona ragyog.”"
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Az Úristen neki adja * atyjának, Dávidnak trónját.</b> (Vö. 8. vers.)<br>\nElőénekes: Az Úr esküt tett Dávidnak, * igaz esküt, és nem vonja vissza:<br>\n„Testi utódodat * ültetem a te trónodra.\"<br>\nHívek: <b>Az Úristen neki adja * atyjának, Dávidnak trónját.</b><br>\nE: Az Úr kiválasztotta Siont magának, * ezt kívánta lakóhelyül:<br>\n„Nyugalmam helye ez lesz örökre, * itt fogok lakni, ez a kívánságom.\"<br>\nH: <b>Az Úristen neki adja * atyjának, Dávidnak trónját.</b><br>\nE: Ott Dávid hatalmát megnövelem, * fényességet hintek fölkentemre.<br>\nEllenségeit szégyennel borítom, * az ő fején azonban korona ragyog.”<br>\nH: <b>Az Úristen neki adja * atyjának, Dávidnak trónját.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Vö. Lk 2,25c",
+                    "text": "Várták Izrael vigasztalását, * és a Szentlélek lakott bennük. Vö. Lk 2,25c – 7 b. tónus.",
+                    "tone": "7 b",
+                    "teaser": "Várták Izrael vigasztalását, * és a Szentlélek lakott bennük.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 13,16-17",
+                    "teaser": "Sok próféta és igaz ember kívánta látni azt, amit ti láttok. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Egy alkalommal Jézus így szólt tanítványaihoz:<br>\n„Boldog a ti szemetek, mert lát, és a ti fületek, mert hall! Bizony, mondom nektek: sok próféta és igaz kívánta látni, amit ti láttok, – és nem láthatta; kívánta hallani, amit ti hallotok, – és nem hallotta.”",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "egyetemes könyörgések",
+                    "title": "11. SZENT JOAKIMRÓL ÉS ANNÁRÓL (Július 26.)",
+                    "text": "Pap: A Boldogságos Szűz Mária szüleire emlékezve imádkozzunk, testvéreim, mennyei Atyánkhoz, hogy a szülői szeretet és gondoskodás mindig elevenen éljen keresztény családjaink körében!<br>\n<br>\nLektor: 1. Add meg Egyházadnak, hogy a Szentlélek segítségével mindig megalkuvás nélkül hirdesse a házasságról és a családi életről szóló keresztény tanítást!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Segítsd a világ népeit, hogy nagylelkűen gondoskodjanak a születendő új nemzedékek testi-lelki jólétéről!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Önts áldozatkész szeretetet a szülők szívébe, hogy gyermekeiket Isten áldásának tekintsék és gondosan neveljék őket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add meg, hogy a családok alkalmas otthonhoz, a családfenntartók pedig elegendő keresethez és szabadidőhöz jussanak gyermekeik nevelésére!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Ajándékozz a nagyszülőknek jó egészséget, hogy örömüket leljék unokáik növekedésében, és szívesen működjenek közre keresztény nevelésükben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Jutalmazd meg a szülők és a nagyszülők gondoskodását örök boldogsággal, a gyermekek engedelmességét pedig hosszú élettel!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Gondviselő Istenünk! Te minden igaz élet forrása, minden emberi fáradozás értelme és végső célja vagy. A Boldogságos Szűz Mária szüleinek közbenjárására adj a gyermekeknek példás életű édesapákat és édesanyákat, a szülőknek pedig hálás gyermekeket. Krisztus, a mi Urunk által.<br>\nHívek: Ámen.",
+                    "intro": "A Boldogságos Szűz Mária szüleire emlékezve imádkozzunk, testvéreim, mennyei Atyánkhoz, hogy a szülői szeretet és gondoskodás mindig elevenen éljen keresztény családjaink körében!",
+                    "prayers": [
+                        "Add meg Egyházadnak, hogy a Szentlélek segítségével mindig megalkuvás nélkül hirdesse a házasságról és a családi életről szóló keresztény tanítást!",
+                        "Segítsd a világ népeit, hogy nagylelkűen gondoskodjanak a születendő új nemzedékek testi-lelki jólétéről!",
+                        "Önts áldozatkész szeretetet a szülők szívébe, hogy gyermekeiket Isten áldásának tekintsék és gondosan neveljék őket!",
+                        "Add meg, hogy a családok alkalmas otthonhoz, a családfenntartók pedig elegendő keresethez és szabadidőhöz jussanak gyermekeik nevelésére!",
+                        "Ajándékozz a nagyszülőknek jó egészséget, hogy örömüket leljék unokáik növekedésében, és szívesen működjenek közre keresztény nevelésükben!",
+                        "Jutalmazd meg a szülők és a nagyszülők gondoskodását örök boldogsággal, a gyermekek engedelmességét pedig hosszú élettel!"
+                    ],
+                    "outro": "Gondviselő Istenünk! Te minden igaz élet forrása, minden emberi fáradozás értelme és végső célja vagy. A Boldogságos Szűz Mária szüleinek közbenjárására adj a gyermekeknek példás életű édesapákat és édesanyákat, a szülőknek pedig hálás gyermekeket. Krisztus, a mi Urunk által.",
+                    "propria": "szentek könyörgéseiből"
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van"
         }
     ],
     "notes": []

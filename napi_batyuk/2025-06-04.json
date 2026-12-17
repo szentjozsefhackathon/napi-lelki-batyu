@@ -32,6 +32,7 @@
             "colorId": "2",
             "colorText": "fehér",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "HUS073Szerda",
             "readingsId": "HUS073Szerda",
@@ -150,10 +151,23 @@
                     "@Id": "2"
                 }
             ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Szombathelyi Egyházmegye"
+                ],
+                "note": null
+            },
             "celebrationKey": 1,
             "ferialReadingsId": "HUS073Szerda",
             "readingsId": "06-04",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szombathelyi Egyházmegye: Szent Quirinus (Kerény) püspök és vértanú; emléknap."
+                },
                 {
                     "short_title": "szentlecke",
                     "ref": "ApCsel 20,28-38",
@@ -194,7 +208,13 @@
                     "ending": "Ezek az evangélium igéi."
                 }
             ],
-            "parts2": [],
+            "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szombathelyi Egyházmegye: Szent Quirinus (Kerény) püspök és vértanú; emléknap."
+                }
+            ],
             "parts2cause": "(Vagy) saját olvasmányok",
             "dayOfPenance": 0,
             "gloria": "",

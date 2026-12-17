@@ -37,6 +37,7 @@
                     "@Id": "9"
                 }
             ],
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK271Hetfo",
             "readingsId": "10-04",
@@ -143,6 +144,107 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-10-04",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "27",
+            "dayofWeek": 1,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "4",
+            "required": "1",
+            "name": "Assisi Szent Ferenc",
+            "readingsBreviarId": "4.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "főünnep",
+            "title": "Assisi Szent Ferenc (főünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "szerzetes",
+                    "@Id": "9"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "ferences templomok"
+                ],
+                "note": "a rendalapító ünnepe"
+            },
+            "celebrationKey": 1,
+            "readingsId": "10-04",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferences templomok: Assisi Szent Ferenc, a rendalapító ünnepe; főünnep."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Gal 6,14-18",
+                    "teaser": "Krisztus által keresztre szegeztetett nekem a világ, és én a világnak. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a galatákhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nNem akarok mással dicsekedni, mint a mi Urunk, Jézus Krisztus keresztjével. Általa keresztre szegezték nekem a világot, és engem is a világnak.<br>\nMert sem a körülmetéltség nem ér semmit, sem a körülmetéletlenség, hanem csak az új teremtmény. Béke és irgalom mindazoknak, akik ezt a szabályt követik, Isten (igaz) Izraelének!\nEzután senki ne okozzon kellemetlenséget nekem, mert Jézus jegyeit viselem testemen. A mi Urunk, Jézus Krisztus kegyelme legyen lelketekkel, testvérek! Ámen.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 15,1-2a és 5.7-8.11",
+                    "response": "Urunk, jóságos Atyánk, * szereteteddel tölts el minket!",
+                    "responseRef": null,
+                    "tone": null,
+                    "verses": [
+                        "Istenem, oltalmazz engem, mert benned bízom! * Azt mondom Uramnak: „Istenem te vagy nékem.”<br>\nIsten az én osztályrészem és sorsom kelyhe: * örökségemet tőle várom.",
+                        "Áldom az Urat, mert tanácsot adott nekem, * éjjel-nappal erre tanít szívem mélye.<br>\nMindenkor Istent tartom szemem előtt; * jobbomon ő áll, semmitől sem félek.",
+                        "Megmutatod nekem az élet útját, * és a végtelen boldogságot, midőn szent orcád látom.<br>\nGyönyörűségre hívtál engem, * jobbod mellett szünet nélkül."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Urunk, jóságos Atyánk, * szereteteddel tölts el minket!</b><br>\nElőénekes: Istenem, oltalmazz engem, mert benned bízom! * Azt mondom Uramnak: „Istenem te vagy nékem.”<br>\nIsten az én osztályrészem és sorsom kelyhe: * örökségemet tőle várom.<br>\nHívek: <b>Urunk, jóságos Atyánk, * szereteteddel tölts el minket!</b><br>\nE: Áldom az Urat, mert tanácsot adott nekem, * éjjel-nappal erre tanít szívem mélye.<br>\nMindenkor Istent tartom szemem előtt; * jobbomon ő áll, semmitől sem félek.<br>\nH: <b>Urunk, jóságos Atyánk, * szereteteddel tölts el minket!</b><br>\nE: Megmutatod nekem az élet útját, * és a végtelen boldogságot, midőn szent orcád látom.<br>\nGyönyörűségre hívtál engem, * jobbod mellett szünet nélkül.<br>\nH: <b>Urunk, jóságos Atyánk, * szereteteddel tölts el minket!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Vö. Mt 11,25",
+                    "text": "Áldalak téged, Atyám, mennynek és földnek Istene, * mert feltártad a kicsinyeknek országod titkait. Vö. Mt 11,25 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Áldalak téged, Atyám, mennynek és földnek Istene, * mert feltártad a kicsinyeknek országod titkait.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 11,25-30",
+                    "teaser": "Országa titkait a mennyei Atya elrejtette a bölcsek és okosak elől, de feltárta a kicsinyeknek. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben Jézus megszólalt, és ezt mondta:<br>\nMagasztallak téged, Atyám, ég és föld Ura, mert elrejtetted mindezt a bölcsek és okosak elől, és kinyilatkoztattad a kicsinyeknek! Igen, Atyám, így tetszett ez neked! Az én Atyám mindent átadott nekem, és nem ismeri a Fiút senki más, csak az Atya, s az Atyát sem ismeri más, csak a Fiú, és akinek a Fiú ki akarja nyilatkoztatni.<br>\nJöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: én felüdítlek titeket! Vegyétek magatokra igámat, és tanuljatok tőlem, mert én szelíd vagyok és alázatos szívű – és nyugalmat talál lelketek. Mert az én igám édes, s az én terhem könnyű.",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "egyetemes könyörgések",
+                    "title": "36. A SZENT FÉRFIAKRÓL",
+                    "text": "Pap: Kérjük, testvéreim, gondviselő mennyei Atyánkat, hogy a szent hitvallók példája nyomán szentségben és igazságban járjuk a földi élet útjait!<br>\n<br>\nLektor: 1. Segítsd kegyelmeddel Egyházad minden tagját, hogy valóban a föld sója és a világ világossága legyünk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Adj egyetértést a népeknek, és támassz önzetlen békességszerzőket az egész világ javára!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, hogy úgy fáradozzunk családunk és embertársaink jólétéért, hogy mentek maradjunk a világ bűneitől!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Adj nekünk irgalmas szívet, hogy bajbajutott embertársaink segítségével rójuk le az irántad való szeretet adóját!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, hogy a betegek és a szenvedők a szentek példájára krisztusi lélekkel viseljék keresztjüket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Add, hogy N. testvérünkkel [nővérünkkel] és minden kedves halottunkkal szentjeid társaságában jobbod felől állhassunk az ítélet napján!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mennyei Atyánk, nyisd meg lelki szemünket, hogy nagy testvéreinkben, a szentekben megcsodáljuk, mire képes kegyelmeddel az ember! Erősítsd akaratunkat, hogy földi hivatásunknak hűséges betöltésével méltónak bizonyuljunk szent példaképeinkhez! Krisztus, a mi Urunk által.<br>\nHívek: Ámen.",
+                    "intro": "Kérjük, testvéreim, gondviselő mennyei Atyánkat, hogy a szent hitvallók példája nyomán szentségben és igazságban járjuk a földi élet útjait!",
+                    "prayers": [
+                        "Segítsd kegyelmeddel Egyházad minden tagját, hogy valóban a föld sója és a világ világossága legyünk!",
+                        "Adj egyetértést a népeknek, és támassz önzetlen békességszerzőket az egész világ javára!",
+                        "Add, hogy úgy fáradozzunk családunk és embertársaink jólétéért, hogy mentek maradjunk a világ bűneitől!",
+                        "Adj nekünk irgalmas szívet, hogy bajbajutott embertársaink segítségével rójuk le az irántad való szeretet adóját!",
+                        "Add, hogy a betegek és a szenvedők a szentek példájára krisztusi lélekkel viseljék keresztjüket!",
+                        "Add, hogy N. testvérünkkel [nővérünkkel] és minden kedves halottunkkal szentjeid társaságában jobbod felől állhassunk az ítélet napján!"
+                    ],
+                    "outro": "Mennyei Atyánk, nyisd meg lelki szemünket, hogy nagy testvéreinkben, a szentekben megcsodáljuk, mire képes kegyelmeddel az ember! Erősítsd akaratunkat, hogy földi hivatásunknak hűséges betöltésével méltónak bizonyuljunk szent példaképeinkhez! Krisztus, a mi Urunk által.",
+                    "propria": "szentek könyörgéseiből"
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van"
         }
     ],
     "notes": []

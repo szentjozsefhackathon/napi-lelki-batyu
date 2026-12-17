@@ -37,6 +37,7 @@
                     "@Id": "25"
                 }
             ],
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK215Pentek",
             "readingsId": "08-27",
@@ -169,9 +170,22 @@
                     "@Id": "23"
                 }
             ],
+            "local": {
+                "scope": "templom",
+                "id": null,
+                "who": [
+                    "Pannonhalma"
+                ],
+                "note": null
+            },
             "celebrationKey": 1,
             "readingsId": "SzekesegyhazFelszentelése",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Pannonhalma: A bazilika felszentelése; ünnep."
+                },
                 {
                     "short_title": "info",
                     "teaser": "Olvasmányok a templomszentelés évfordulójáról.",

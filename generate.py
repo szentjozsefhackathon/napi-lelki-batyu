@@ -124,6 +124,10 @@ def generateLelkiBatyuk(year: int) -> dict:
     # Vasárnapra eső helyi főünnepek (a breviar ezeket kihagyja)
     local_solemnities = data_loader.loadLocalSolemnities(year)
 
+    # Helyi ünneplések (egyházmegyék, székesegyházak, rendek): a breviar
+    # typeLocal szövegeinek kézi megfeleltetése (readings/helyi_unnepek.json)
+    local_mapping = data_loader.loadLocalMapping()
+
     # Napi megjegyzések (readings/megjegyzesek.json) - a szerkezeti hibák
     # itt, a feldolgozás elején állítják le a futást
     notes = note_processor.loadNotes()
@@ -186,6 +190,14 @@ def generateLelkiBatyuk(year: int) -> dict:
         # C. Speciális ünnepek szétbontása (pl. Karácsony többrészes ünneplése)
         data_transformer.addCustomCelebrationstoBreviarData(lelki_batyu)
 
+        # C2. Helyi ünneplések (RR-8): 'local' mező minden ünneplésre, a
+        # másolatként létrehozandó helyiek hozzáadása, a helyiek a lista végére
+        lelki_batyu['celebration'], local_problems = data_transformer.applyLocalCelebrations(
+            lelki_batyu['celebration'], local_mapping
+        )
+        for problem in local_problems:
+            error_handler.error(problem)
+
         # D. Minden ünnep feldolgozása
         for key in range(len(lelki_batyu['celebration'])):
             celebration = lelki_batyu['celebration'][key]
@@ -243,6 +255,10 @@ def generateLelkiBatyuk(year: int) -> dict:
             reading_processor.addEasterFerialUniversalPrayers(
                 celebration, megosztott_katalogusok
             )
+
+            # 12b. Helyi ünneplésnél az 'info' rész (kié az ünneplés) az
+            # olvasmányok keresése UTÁN kerül a parts/parts2 elejére
+            data_transformer.addLocalInfoPart(celebration)
 
             # 13. Ha ez egy évközi vasárnap saját miséje, frissítjük a
             # "legutóbbi évközi vasárnap" állapotot a következő hétre

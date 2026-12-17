@@ -32,6 +32,7 @@
             "colorId": "2",
             "colorText": "fehér",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "readingsId": "06-27",
             "parts": [
@@ -125,6 +126,314 @@
             "dayOfPenance": 0,
             "gloria": "Dicsőség",
             "credo": "(Hitvallás az egyházmegyében van, azon kívül nincs)"
+        },
+        {
+            "dateISO": "2026-06-27",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "12",
+            "dayofWeek": 6,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "4",
+            "required": "1",
+            "name": "Szent László király",
+            "readingsBreviarId": "27.6.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "főünnep",
+            "title": "Szent László király (főünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": null,
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Debrecen-Nyíregyháza",
+                    "Kaposvár",
+                    "Nagyvárad"
+                ],
+                "note": "az egyházmegye védőszentje"
+            },
+            "celebrationKey": 1,
+            "readingsId": "06-27",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Debrecen-Nyíregyháza, Kaposvár és Nagyvárad: Szent László király, az egyházmegye védőszentje; főünnep."
+                },
+                {
+                    "short_title": "kezdőének",
+                    "text": "Misekönyv 639. oldal<br>\nMagasztaljon téged, Uram, minden műved,\nés szentjeid áldjanak!\nHirdessék országod dicsőségét,\nés hatalmadról beszéljenek. \n(Zsolt 144,10-11)",
+                    "title": null
+                },
+                {
+                    "short_title": "könyörgés",
+                    "text": "Istenünk,\nte sokféle csodával dicsőítetted meg Szent László királyt.\nÉrdemeiért és közbenjárására\nőrizz meg minket minden rossztól,\nés vezess el a boldog örök életre.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké.",
+                    "title": null
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bölcs 10,10-14",
+                    "teaser": "A hívőnek az Úr megmutatja az igaz utat. ",
+                    "title": "OLVASMÁNY a Bölcsesség könyvéből\t",
+                    "text": "A hívőnek az Úr megmutatja az igaz utat: feltárja előtte Isten országát, és megtanítja a szentek tudományára. Megáldja munkáját, és gazdagon megjutalmazza fáradozását. Oltalmazza őt az ármánykodóktól, akik kifosztanák. Bőséget ad neki. Megvédi ellenségeitől, megoltalmazza üldözőitől. Kemény harcaiban neki juttatja a győzelmet, hogy belássa, mennyivel hatalmasabb a bölcsesség mindennél.<br>\nA bölcsesség nem hagyja el az igazat akkor sem, ha elárulják, hanem megszabadítja a gonoszoktól. Elkíséri a börtönbe, vele marad a bilincsekben is. Végül uralomra segíti, és oltalmat nyújt neki zsarnok elnyomóival szemben. Kimutatja azok álnokságát, akik őt gyalázták, neki pedig örök hírnevet ad a mi Istenünk.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 111,1-2.3-4.5-7a.7b-8.9",
+                    "response": "Boldog az az ember, * aki az Urat féli.",
+                    "responseRef": "1a. vers",
+                    "tone": "6",
+                    "verses": [
+                        "Boldog ember, aki féli az Urat, * aki az Úr törvényében örömét leli.<br>\nHatalmas lesz ivadéka a földön, * áldott lesz az igazak nemzetsége.",
+                        "Dicsőség és gazdagság tölti be házát, * igazsága örökre megmarad.<br>\nAz igaz világít, mint fény a sötétségben, * igazságos, jóságos és irgalmas.",
+                        "Boldog ember, aki irgalmas, † és szívesen ad kölcsön, * aki a törvény szerint intézi minden dolgát.<br>\nNem tántorodik meg soha, * az igaz emléke örökké megmarad.",
+                        "Rossz hírtől nem kell félnie, * szíve nyugodt, mert az Úrban bízik.<br>\nSzíve erős, nem ismer félelmet, * ellenségei szégyenben maradnak.",
+                        "Bőséges adományt oszt a szegényeknek, † igazsága megmarad örökre, * feje dicsőségesen felemelkedik."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Boldog az az ember, * aki az Urat féli.</b> (1a. vers. - 6. tónus.)<br>\nVagy: <b>Alleluja.</b> 6. szám.<br>\nElőénekes: Boldog ember, aki féli az Urat, * aki az Úr törvényében örömét leli.<br>\nHatalmas lesz ivadéka a földön, * áldott lesz az igazak nemzetsége.<br>\nHívek: <b>Boldog az az ember, * aki az Urat féli.</b><br>\nVagy: Alleluja.<br>\nE: Dicsőség és gazdagság tölti be házát, * igazsága örökre megmarad.<br>\nAz igaz világít, mint fény a sötétségben, * igazságos, jóságos és irgalmas.<br>\nH: <b>Boldog az az ember, * aki az Urat féli.</b><br>\nVagy: Alleluja.<br>\nE: Boldog ember, aki irgalmas, † és szívesen ad kölcsön, * aki a törvény szerint intézi minden dolgát.<br>\nNem tántorodik meg soha, * az igaz emléke örökké megmarad.<br>\nH: <b>Boldog az az ember, * aki az Urat féli.</b><br>\nVagy: Alleluja.<br>\nE: Rossz hírtől nem kell félnie, * szíve nyugodt, mert az Úrban bízik.<br>\nSzíve erős, nem ismer félelmet, * ellenségei szégyenben maradnak.<br>\nH: <b>Boldog az az ember, * aki az Urat féli.</b><br>\nVagy: Alleluja.<br>\nE: Bőséges adományt oszt a szegényeknek, † igazsága megmarad örökre, * feje dicsőségesen felemelkedik.<br>\nH: <b>Boldog az az ember, * aki az Urat féli.</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jn 13,34",
+                    "text": "Jézus mondja: † Új parancsot adok nektek: * Szeressétek egymást, ahogy én szeretlek titeket. Jn 13,34 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Jézus mondja: † Új parancsot adok nektek: * Szeressétek egymást, ahogy én szeretlek titeket.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 22,34-40",
+                    "teaser": "Szeresd Uradat Istenedet, és szeresd felebarátodat, mint saját magadat. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben amikor a farizeusok meghallották, hogy Jézus hogyan hallgattatta el a szadduceusokat, köréje gyűltek és egyikük, egy törvénytudó alattomos szándékkal a következő kérdést tette fel neki: „Mester, melyik a legfőbb parancs a törvényben?”<br>\nJézus így válaszolt: „Szeresd az Urat, a te Istenedet teljes szíveddel, teljes lelkeddel és egész értelmeddel. Ez az első és legfőbb parancsolat. A második hasonló ehhez: Szeresd felebarátodat, mint saját magadat. E két parancson nyugszik az egész törvény és a próféták.”",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "egyetemes könyörgések",
+                    "title": "7. SZENT LÁSZLÓ KIRÁLY ÜNNEPÉRE (Június 27.)",
+                    "text": "Pap: Kérjük, testvéreim, a mindenható Istent, hogy Szent László közbenjárására hallgassa meg kéréseinket!<br>\n<br>\nLektor: 1. Add, Urunk, hogy hazánk főpásztorai és papjai, Szent László király bölcsességével vezessék hívő népedet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Áldd meg, Urunk, népünk áldozatos munkáját, amint segítetted Szent László királyt hősi küzdelmeiben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Oltalmazd, Urunk, egyházközségünket minden veszedelemtől Szent László királyunk égi pártfogása alatt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add meg, Urunk, hogy férfi híveink Szent László királyban lássák meg az erős hitű, Istenben bízó ember eszményképét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, Urunk, hogy betegeink csodatevő szentednek közbenjárására gyógyulást nyerjenek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Istenünk, aki Szent László királyban a hit bajnokát és a csodát érdemlő bizalom példáját adtad nekünk, engedd, hogy a hitben és a reményben mi is az ő nyomdokain járjunk. Krisztus, a mi Urunk által.<br>\nHívek: Ámen.",
+                    "intro": "Kérjük, testvéreim, a mindenható Istent, hogy Szent László közbenjárására hallgassa meg kéréseinket!",
+                    "prayers": [
+                        "Add, Urunk, hogy hazánk főpásztorai és papjai, Szent László király bölcsességével vezessék hívő népedet!",
+                        "Áldd meg, Urunk, népünk áldozatos munkáját, amint segítetted Szent László királyt hősi küzdelmeiben!",
+                        "Oltalmazd, Urunk, egyházközségünket minden veszedelemtől Szent László királyunk égi pártfogása alatt!",
+                        "Add meg, Urunk, hogy férfi híveink Szent László királyban lássák meg az erős hitű, Istenben bízó ember eszményképét!",
+                        "Add, Urunk, hogy betegeink csodatevő szentednek közbenjárására gyógyulást nyerjenek!"
+                    ],
+                    "outro": "Urunk, Istenünk, aki Szent László királyban a hit bajnokát és a csodát érdemlő bizalom példáját adtad nekünk, engedd, hogy a hitben és a reményben mi is az ő nyomdokain járjunk. Krisztus, a mi Urunk által.",
+                    "propria": "szentek könyörgéseiből"
+                },
+                {
+                    "short_title": "felajánló könyörgés",
+                    "text": "Mindenható Istenünk, felajánljuk jóságodnak\nengesztelő adományainkat.\nKérünk, fogadd el azokat Szent László király\nérdemeiért és közbenjárására,\nés áraszd ránk áldásodat.\nKrisztus, a mi Urunk által.\n",
+                    "title": null
+                },
+                {
+                    "short_title": "prefáció",
+                    "text": "I. vagy II. prefáció a szentekről, Misekönyv 463–464. oldal",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozási ének",
+                    "text": "Örvendenek és ujjonganak az igazak Isten színe előtt,\nvigadoznak örömükben. \n(Zsolt 67,4)",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozás utáni könyörgés",
+                    "text": "Urunk, Istenünk, magunkhoz vettük\nüdvösségünk szentségét.\nAlázatosan kérjük jóságodat,\nne vond meg tőlünk jelen életünkben segítségedet,\nés Szent László király közbenjárására add,\nhogy elnyerjük az örök boldogságot.\nKrisztus, a mi Urunk által.",
+                    "title": null
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van"
+        },
+        {
+            "dateISO": "2026-06-27",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "12",
+            "dayofWeek": 6,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Szent László király",
+            "readingsBreviarId": "27.6.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Szent László király (tetszés szerinti emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": null,
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Besztercebánya",
+                    "Nagyszombat",
+                    "Nyitra",
+                    "Rozsnyó"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK126Szombat",
+            "readingsId": "06-27",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Besztercebánya, Nagyszombat, Nyitra és Rozsnyó: Szent László király; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Siral 2,2.10-14.18-19",
+                    "teaser": "Gyászének Jeruzsálem pusztulása fölött. ",
+                    "title": "OLVASMÁNY a Siralmak könyvéből",
+                    "text": "Kímélet nélkül elpusztította az Úr Jákob minden lakóhelyét, haragjában lerombolta Júda városainak bástyáit, földre sújtotta és elpusztította az országot és fejedelmeit.<br>\nNémán ülnek a földön Sion elöljárói, port hintenek fejükre, szőrruhába öltöznek; földig hajtják fejüket Jeruzsálem leányai.<br>\nSzemem elbágyadt a sírástól, bensőm megrendült, életerőm fogytán van népem nyomorúsága miatt, mert elalél a kisded és a csecsemő a város utcáin.<br>\nÍgy szóltak anyjukhoz: „Hol az étel és ital?”<br>\nAz éhségtől hullottak el, mint a sebesültek a város utcáin, amikor kilehelték lelküket anyjuk ölén.<br>\nMivel vesselek össze, és mihez hasonlítsalak, Jeruzsálem leánya? Mivel mondjalak egyenlőnek, hogy vigasztaljalak, Sion szűz leánya; mert nagy a te romlásod, mint a tenger, ki gyógyíthatna meg téged?<br>\nAmit a te prófétáid jósoltak, csalárdság volt és balgaság, nem tárták fel gonoszságodat, hogy jóra fordítsák sorsodat; hamis látomásokkal hitegettek, becsaptak és félrevezettek.\nKiálts szívből az Úrhoz, zokogj, Sion leánya, patakként folyjon könnyed éjjel és nappal, ne engedj magadnak nyugalmat, ne szűnjék meg sírni a szemed!<br>\nKelj fel, jajgass az éjben az őrváltások kezdetén, öntsd ki szívedet, mint a vizet, az Úr színe előtt!<br>\nEmeld fel hozzá kezedet kisdedeid életéért, akik elaléltak az éhségtől minden utca szögletén.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 73,1-2.3-5a.5b-7.20-21",
+                    "response": "Ne feledkezzél el végleg * szegényeid életéről!",
+                    "responseRef": "19b. vers",
+                    "tone": "5",
+                    "verses": [
+                        "Miért vetettél el végleg, Istenünk, * legelőd nyája ellen haragod miért lángol?<br>\nEmlékezzél meg közösségedről, mely kezdettől fogva birtokod, † gondolj örökségedre, a népre, melyet megváltottál, * és Sion hegyére, amely lakóhelyed.",
+                        "Irányítsd lépteidet az örök romokhoz: * szentélyedben az ellenség mindent letarolt.<br>\nKözösséged helyén ordítoznak, akik gyűlölnek téged, * és győzelmük jeléül kitűzték zászlóikat.",
+                        "Olyanok, mint akik magasan villogtatják fejszéjüket a sűrű erdőben: † a veretes kapuknak nekiestek, * és fejszével, baltával ledöntötték.<br>\nSzentélyedre tüzet vetettek, * porig alázták neved hajlékát.",
+                        "Tekints szövetségedre, Urunk: * földünk minden zuga tele van az erőszak sátraival.<br>\nNe távozzék szégyennel a megalázott, * a szegény és szerencsétlen áldja nevedet."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Ne feledkezzél el végleg * szegényeid életéről!</b> (19b. vers. - 5. tónus.)<br>\nElőénekes: Miért vetettél el végleg, Istenünk, * legelőd nyája ellen haragod miért lángol?<br>\nEmlékezzél meg közösségedről, mely kezdettől fogva birtokod, † gondolj örökségedre, a népre, melyet megváltottál, * és Sion hegyére, amely lakóhelyed.<br>\nHívek: <b>Ne feledkezzél el végleg * szegényeid életéről!</b><br>\nE: Irányítsd lépteidet az örök romokhoz: * szentélyedben az ellenség mindent letarolt.<br>\nKözösséged helyén ordítoznak, akik gyűlölnek téged, * és győzelmük jeléül kitűzték zászlóikat.<br>\nH: <b>Ne feledkezzél el végleg * szegényeid életéről!</b><br>\nE: Olyanok, mint akik magasan villogtatják fejszéjüket a sűrű erdőben: † a veretes kapuknak nekiestek, * és fejszével, baltával ledöntötték.<br>\nSzentélyedre tüzet vetettek, * porig alázták neved hajlékát.<br>\nH: <b>Ne feledkezzél el végleg * szegényeid életéről!</b><br>\nE: Tekints szövetségedre, Urunk: * földünk minden zuga tele van az erőszak sátraival.<br>\nNe távozzék szégyennel a megalázott, * a szegény és szerencsétlen áldja nevedet.<br>\nH: <b>Ne feledkezzél el végleg * szegényeid életéről!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 8,17",
+                    "text": "Krisztus gyengeségeinket magára vette, * és betegségeinket ő hordozta. Mt 8,17 – 10. tónus.",
+                    "tone": "10",
+                    "teaser": "Krisztus gyengeségeinket magára vette, * és betegségeinket ő hordozta.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 8,5-17",
+                    "teaser": "Jézus megjutalmazza hitéért a kafarnaumi századost. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Abban az időben, amikor Jézus bement Kafarnaumba, egy (pogány) százados járult eléje, és így szólt:<br>\n„Uram, szolgám bénán fekszik otthon, és szörnyen kínlódik.” Jézus így felelt: „Megyek és meggyógyítom őt.”<br>\nA százados ezt válaszolta: „Uram, nem vagyok méltó, hogy hajlékomba jöjj, hanem csak egy szóval mondd, és meggyógyul az én szolgám. Jómagam, bár alárendelt ember vagyok, katonáknak parancsolok. Ha azt mondom az egyiknek: »Menj!« – elmegy; a másiknak: »Jöjj ide!« – akkor hozzám jön; és szolgámnak: »Tedd ezt!« – és megteszi.”<br>\nAmikor Jézus ezt hallotta, elcsodálkozott, és így szólt kísérőihez: „Bizony, mondom nektek, ekkora hitet senkinél sem találtam Izraelben. Ezért azt mondom nektek: Sokan jönnek majd napkeletről és napnyugatról, és asztalhoz telepednek Ábrahám, Izsák és Jákob mellé a mennyek országában, a választott nép fiait pedig kivetik a külső sötétségre. Ott sírnak majd, és fájdalmukban csikorgatják fogukat.” A századosnak pedig azt mondta Jézus: „Menj, és legyen úgy, amint hitted.” És meggyógyult a szolga még abban az órában.<br>\nEzután Jézus Péter házába ment. Látta, hogy annak anyósa lázas betegen fekszik.<br> \nMegérintette kezét, mire a láz elhagyta őt. Fel is kelt, és szolgált neki.\nAmikor beesteledett, sok, ördögtől-megszállott embert vittek Jézushoz. Szavával kiűzte a gonosz lelkeket, és minden beteget meggyógyított, hogy beteljesedjék Izajás próféta jövendölése: „Gyengeségeinket magára vette, és betegségeinket ő hordozta.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Besztercebánya, Nagyszombat, Nyitra és Rozsnyó: Szent László király; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "kezdőének",
+                    "text": "Misekönyv 639. oldal<br>\nMagasztaljon téged, Uram, minden műved,\nés szentjeid áldjanak!\nHirdessék országod dicsőségét,\nés hatalmadról beszéljenek. \n(Zsolt 144,10-11)",
+                    "title": null
+                },
+                {
+                    "short_title": "könyörgés",
+                    "text": "Istenünk,\nte sokféle csodával dicsőítetted meg Szent László királyt.\nÉrdemeiért és közbenjárására\nőrizz meg minket minden rossztól,\nés vezess el a boldog örök életre.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké.",
+                    "title": null
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bölcs 10,10-14",
+                    "teaser": "A hívőnek az Úr megmutatja az igaz utat. ",
+                    "title": "OLVASMÁNY a Bölcsesség könyvéből\t",
+                    "text": "A hívőnek az Úr megmutatja az igaz utat: feltárja előtte Isten országát, és megtanítja a szentek tudományára. Megáldja munkáját, és gazdagon megjutalmazza fáradozását. Oltalmazza őt az ármánykodóktól, akik kifosztanák. Bőséget ad neki. Megvédi ellenségeitől, megoltalmazza üldözőitől. Kemény harcaiban neki juttatja a győzelmet, hogy belássa, mennyivel hatalmasabb a bölcsesség mindennél.<br>\nA bölcsesség nem hagyja el az igazat akkor sem, ha elárulják, hanem megszabadítja a gonoszoktól. Elkíséri a börtönbe, vele marad a bilincsekben is. Végül uralomra segíti, és oltalmat nyújt neki zsarnok elnyomóival szemben. Kimutatja azok álnokságát, akik őt gyalázták, neki pedig örök hírnevet ad a mi Istenünk.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 111,1-2.3-4.5-7a.7b-8.9",
+                    "response": "Boldog az az ember, * aki az Urat féli.",
+                    "responseRef": "1a. vers",
+                    "tone": "6",
+                    "verses": [
+                        "Boldog ember, aki féli az Urat, * aki az Úr törvényében örömét leli.<br>\nHatalmas lesz ivadéka a földön, * áldott lesz az igazak nemzetsége.",
+                        "Dicsőség és gazdagság tölti be házát, * igazsága örökre megmarad.<br>\nAz igaz világít, mint fény a sötétségben, * igazságos, jóságos és irgalmas.",
+                        "Boldog ember, aki irgalmas, † és szívesen ad kölcsön, * aki a törvény szerint intézi minden dolgát.<br>\nNem tántorodik meg soha, * az igaz emléke örökké megmarad.",
+                        "Rossz hírtől nem kell félnie, * szíve nyugodt, mert az Úrban bízik.<br>\nSzíve erős, nem ismer félelmet, * ellenségei szégyenben maradnak.",
+                        "Bőséges adományt oszt a szegényeknek, † igazsága megmarad örökre, * feje dicsőségesen felemelkedik."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Boldog az az ember, * aki az Urat féli.</b> (1a. vers. - 6. tónus.)<br>\nVagy: <b>Alleluja.</b> 6. szám.<br>\nElőénekes: Boldog ember, aki féli az Urat, * aki az Úr törvényében örömét leli.<br>\nHatalmas lesz ivadéka a földön, * áldott lesz az igazak nemzetsége.<br>\nHívek: <b>Boldog az az ember, * aki az Urat féli.</b><br>\nVagy: Alleluja.<br>\nE: Dicsőség és gazdagság tölti be házát, * igazsága örökre megmarad.<br>\nAz igaz világít, mint fény a sötétségben, * igazságos, jóságos és irgalmas.<br>\nH: <b>Boldog az az ember, * aki az Urat féli.</b><br>\nVagy: Alleluja.<br>\nE: Boldog ember, aki irgalmas, † és szívesen ad kölcsön, * aki a törvény szerint intézi minden dolgát.<br>\nNem tántorodik meg soha, * az igaz emléke örökké megmarad.<br>\nH: <b>Boldog az az ember, * aki az Urat féli.</b><br>\nVagy: Alleluja.<br>\nE: Rossz hírtől nem kell félnie, * szíve nyugodt, mert az Úrban bízik.<br>\nSzíve erős, nem ismer félelmet, * ellenségei szégyenben maradnak.<br>\nH: <b>Boldog az az ember, * aki az Urat féli.</b><br>\nVagy: Alleluja.<br>\nE: Bőséges adományt oszt a szegényeknek, † igazsága megmarad örökre, * feje dicsőségesen felemelkedik.<br>\nH: <b>Boldog az az ember, * aki az Urat féli.</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jn 13,34",
+                    "text": "Jézus mondja: † Új parancsot adok nektek: * Szeressétek egymást, ahogy én szeretlek titeket. Jn 13,34 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Jézus mondja: † Új parancsot adok nektek: * Szeressétek egymást, ahogy én szeretlek titeket.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 22,34-40",
+                    "teaser": "Szeresd Uradat Istenedet, és szeresd felebarátodat, mint saját magadat. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben amikor a farizeusok meghallották, hogy Jézus hogyan hallgattatta el a szadduceusokat, köréje gyűltek és egyikük, egy törvénytudó alattomos szándékkal a következő kérdést tette fel neki: „Mester, melyik a legfőbb parancs a törvényben?”<br>\nJézus így válaszolt: „Szeresd az Urat, a te Istenedet teljes szíveddel, teljes lelkeddel és egész értelmeddel. Ez az első és legfőbb parancsolat. A második hasonló ehhez: Szeresd felebarátodat, mint saját magadat. E két parancson nyugszik az egész törvény és a próféták.”",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "egyetemes könyörgések",
+                    "title": "7. SZENT LÁSZLÓ KIRÁLY ÜNNEPÉRE (Június 27.)",
+                    "text": "Pap: Kérjük, testvéreim, a mindenható Istent, hogy Szent László közbenjárására hallgassa meg kéréseinket!<br>\n<br>\nLektor: 1. Add, Urunk, hogy hazánk főpásztorai és papjai, Szent László király bölcsességével vezessék hívő népedet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Áldd meg, Urunk, népünk áldozatos munkáját, amint segítetted Szent László királyt hősi küzdelmeiben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Oltalmazd, Urunk, egyházközségünket minden veszedelemtől Szent László királyunk égi pártfogása alatt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add meg, Urunk, hogy férfi híveink Szent László királyban lássák meg az erős hitű, Istenben bízó ember eszményképét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, Urunk, hogy betegeink csodatevő szentednek közbenjárására gyógyulást nyerjenek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Istenünk, aki Szent László királyban a hit bajnokát és a csodát érdemlő bizalom példáját adtad nekünk, engedd, hogy a hitben és a reményben mi is az ő nyomdokain járjunk. Krisztus, a mi Urunk által.<br>\nHívek: Ámen.",
+                    "intro": "Kérjük, testvéreim, a mindenható Istent, hogy Szent László közbenjárására hallgassa meg kéréseinket!",
+                    "prayers": [
+                        "Add, Urunk, hogy hazánk főpásztorai és papjai, Szent László király bölcsességével vezessék hívő népedet!",
+                        "Áldd meg, Urunk, népünk áldozatos munkáját, amint segítetted Szent László királyt hősi küzdelmeiben!",
+                        "Oltalmazd, Urunk, egyházközségünket minden veszedelemtől Szent László királyunk égi pártfogása alatt!",
+                        "Add meg, Urunk, hogy férfi híveink Szent László királyban lássák meg az erős hitű, Istenben bízó ember eszményképét!",
+                        "Add, Urunk, hogy betegeink csodatevő szentednek közbenjárására gyógyulást nyerjenek!"
+                    ],
+                    "outro": "Urunk, Istenünk, aki Szent László királyban a hit bajnokát és a csodát érdemlő bizalom példáját adtad nekünk, engedd, hogy a hitben és a reményben mi is az ő nyomdokain járjunk. Krisztus, a mi Urunk által.",
+                    "propria": "szentek könyörgéseiből"
+                },
+                {
+                    "short_title": "felajánló könyörgés",
+                    "text": "Mindenható Istenünk, felajánljuk jóságodnak\nengesztelő adományainkat.\nKérünk, fogadd el azokat Szent László király\nérdemeiért és közbenjárására,\nés áraszd ránk áldásodat.\nKrisztus, a mi Urunk által.\n",
+                    "title": null
+                },
+                {
+                    "short_title": "prefáció",
+                    "text": "I. vagy II. prefáció a szentekről, Misekönyv 463–464. oldal",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozási ének",
+                    "text": "Örvendenek és ujjonganak az igazak Isten színe előtt,\nvigadoznak örömükben. \n(Zsolt 67,4)",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozás utáni könyörgés",
+                    "text": "Urunk, Istenünk, magunkhoz vettük\nüdvösségünk szentségét.\nAlázatosan kérjük jóságodat,\nne vond meg tőlünk jelen életünkben segítségedet,\nés Szent László király közbenjárására add,\nhogy elnyerjük az örök boldogságot.\nKrisztus, a mi Urunk által.",
+                    "title": null
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

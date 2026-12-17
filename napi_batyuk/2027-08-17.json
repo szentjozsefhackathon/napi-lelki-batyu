@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK202Kedd",
             "readingsId": "EVK202Kedd",
@@ -171,9 +172,22 @@
                     "@Id": "23"
                 }
             ],
+            "local": {
+                "scope": "templom",
+                "id": null,
+                "who": [
+                    "Kaposvár"
+                ],
+                "note": null
+            },
             "celebrationKey": 1,
             "readingsId": "SzekesegyhazFelszentelése",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Kaposvár: A székesegyház felszentelése; ünnep."
+                },
                 {
                     "short_title": "info",
                     "teaser": "Olvasmányok a templomszentelés évfordulójáról.",

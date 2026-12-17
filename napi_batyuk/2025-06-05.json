@@ -41,6 +41,7 @@
                     "@Id": "2"
                 }
             ],
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "HUS074Csutortok",
             "readingsId": "06-05",
@@ -189,9 +190,22 @@
                     "@Id": "23"
                 }
             ],
+            "local": {
+                "scope": "templom",
+                "id": null,
+                "who": [
+                    "Debrecen-Nyíregyháza"
+                ],
+                "note": null
+            },
             "celebrationKey": 1,
             "readingsId": "06-05",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Debrecen-Nyíregyháza: A székesegyház felszentelése; ünnep."
+                },
                 {
                     "short_title": "szentlecke",
                     "ref": "ApCsel 26,19-23",
@@ -293,9 +307,22 @@
                     "@Id": "23"
                 }
             ],
+            "local": {
+                "scope": "templom",
+                "id": null,
+                "who": [
+                    "Nagybecskerek"
+                ],
+                "note": null
+            },
             "celebrationKey": 2,
             "readingsId": "06-05",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Nagybecskerek: A székesegyház felszentelése; ünnep."
+                },
                 {
                     "short_title": "szentlecke",
                     "ref": "ApCsel 26,19-23",

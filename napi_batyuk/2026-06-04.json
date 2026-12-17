@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK094Csutortok",
             "readingsId": "EVK094Csutortok",
@@ -175,10 +176,23 @@
                     "@Id": "2"
                 }
             ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Szombathelyi Egyházmegye"
+                ],
+                "note": null
+            },
             "celebrationKey": 1,
             "ferialReadingsId": "EVK094Csutortok",
             "readingsId": "06-04",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szombathelyi Egyházmegye: Szent Quirinus (Kerény) püspök és vértanú; emléknap."
+                },
                 {
                     "short_title": "szentlecke",
                     "ref": "2Tim 2,8-15",
@@ -219,7 +233,13 @@
                     "ending": "Ezek az evangélium igéi."
                 }
             ],
-            "parts2": [],
+            "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szombathelyi Egyházmegye: Szent Quirinus (Kerény) püspök és vértanú; emléknap."
+                }
+            ],
             "parts2cause": "(Vagy) saját olvasmányok",
             "dayOfPenance": 0,
             "gloria": "",

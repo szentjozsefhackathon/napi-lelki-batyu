@@ -41,6 +41,7 @@
                     "@Id": "4"
                 }
             ],
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK236Szombat",
             "readingsId": "09-13",
@@ -184,9 +185,22 @@
                     "@Id": "23"
                 }
             ],
+            "local": {
+                "scope": "templom",
+                "id": null,
+                "who": [
+                    "Győr"
+                ],
+                "note": null
+            },
             "celebrationKey": 1,
             "readingsId": "09-13",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Győr: A székesegyház felszentelése; ünnep."
+                },
                 {
                     "short_title": "szentlecke",
                     "ref": "Ef 4,1-7.11-13",

@@ -37,6 +37,7 @@
                     "@Id": "7"
                 }
             ],
+            "local": null,
             "celebrationKey": 0,
             "readingsId": "09-07",
             "parts": [
@@ -128,6 +129,185 @@
             ],
             "dayOfPenance": 0,
             "gloria": "Dicsőség",
+            "credo": ""
+        },
+        {
+            "dateISO": "2026-09-07",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "23",
+            "dayofWeek": 1,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Szent Márk, István és Menyhért áldozópapok, kassai vértanúk",
+            "readingsBreviarId": "7.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Szent Márk, István és Menyhért áldozópapok, kassai vértanúk (emléknap)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "több vértanú",
+                    "@Id": "7"
+                }
+            ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "szlovákiai egyházmegyék"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK231Hetfo",
+            "readingsId": "09-07",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szlovákiai egyházmegyék: Szent Márk, István és Menyhért áldozópapok, kassai vértanúk; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Kor 5,1-8",
+                    "teaser": "Bűneinktől Krisztus halála megtisztított minket: nem lehet közösségünk többé a bűnnel. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből",
+                    "text": "Testvéreim! <br>\nAzt hallottuk, hogy megtűrtétek a paráznaságot, mégpedig olyan esetben, amely a pogányoknál sem fordul elő, hogy tudniillik valaki saját apjának feleségével él. Ti még kérkedtek? Nem kellene inkább szomorkodnotok, és azon lennetek, hogy kiközösítsétek azt, aki ilyesmit tesz?<br>\nÉn ugyan testileg távol, de lélekben közel, mintha köztetek volnék, már kimondtam az ítéletet afölött, aki így viselkedett: a mi Urunk Jézus Krisztus nevében egyesülve – ti és én – Urunk Jézus hatalmával zárjuk ki az ilyent a közösségből, hogy teste bűnhődésével lelke végül is üdvözüljön Urunk Jézus Krisztus napján.<br>\nDicsekvéstek tehát nem helyes. Nem tudjátok, hogy egy kevés kovász az egész tésztát megkeleszti? El a régi kovásszal, hogy új tésztává legyetek, aminthogy kovásztalanok is vagytok, (vagyis megtisztultatok)! Hiszen a mi húsvéti Bárányunkat, Krisztust feláldozták.\nÜnnepeljünk tehát, de ne a régi kovásszal, sem a romlottság és gonoszság kovászával, hanem a tisztaság és az igazság kovásztalan kenyerével!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 5,5-7.12",
+                    "response": "Istenem, vezess engem * igazságod útján!",
+                    "responseRef": "9a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Istenem, te a rosszat nem akarhatod, † a gonosz nem lakhat közeledben, * színed előtt álnok meg nem állhat.",
+                        "Minden gonosztevőt megvetsz, † és megsemmisíted a képmutatót, * utálod, Uram, a vérszomjas és álnok embert.",
+                        "Örvendjenek mind, akik benned bíznak, * ujjongjanak szünet nélkül.<br>\nTe véded őket, ők magasztaljanak téged, * és akik nevedet szeretik, örvendezzenek."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Istenem, vezess engem * igazságod útján!</b> (9a. vers.)<br>\nElőénekes: Istenem, te a rosszat nem akarhatod, † a gonosz nem lakhat közeledben, * színed előtt álnok meg nem állhat.<br>\nHívek: <b>Istenem, vezess engem * igazságod útján!</b><br>\nE: Minden gonosztevőt megvetsz, † és megsemmisíted a képmutatót, * utálod, Uram, a vérszomjas és álnok embert.<br>\nH: <b>Istenem, vezess engem * igazságod útján!</b><br>\nE: Örvendjenek mind, akik benned bíznak, * ujjongjanak szünet nélkül.<br>\nTe véded őket, ők magasztaljanak téged, * és akik nevedet szeretik, örvendezzenek.<br>\nH: <b>Istenem, vezess engem * igazságod útján!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jn 10,27",
+                    "text": "Jézus mondja: † „Juhaim hallgatnak szavamra; * ismerem őket, és ők a nyomomban járnak.” Jn 10,27 – 1 D<sup><small>2</small></sup>. tónus.",
+                    "tone": "1 D<sup><small>2</small></sup>",
+                    "teaser": "Jézus mondja: † „Juhaim hallgatnak szavamra; * ismerem őket, és ők a nyomomban járnak.”",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 6,6-11",
+                    "teaser": "A farizeusok szemmel tartják Jézust, és még jótetteiben is csak azt keresik, hogy mit fordíthatnak ellene. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus az egyik szombaton elment a kafarnaumi zsinagógába, és tanítani kezdett.<br>\nVolt ott egy jobb kezére béna ember. Az írástudók és a farizeusok figyelték Jézust, vajon meggyógyítja-e szombaton; hogy aztán okot találjanak a vádaskodásra.<br>\nŐ azonban ismerte gondolataikat. Megszólította tehát a béna kezű embert: „Kelj fel, és állj ide a középre!” Az felkelt és odaállt. Jézus akkor hozzájuk fordult: „Kérdem tőletek: Szabad-e szombaton jót vagy rosszat tenni, életet menteni vagy pusztulni hagyni?”<br>\nVégignézett rajtuk, aztán így szólt az emberhez: „Nyújtsd ki a kezedet!” Az megtette, és meggyógyult a keze.<br>\nErre esztelen harag szállta meg őket, és arról kezdtek tanakodni, hogy mit tegyenek Jézussal.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szlovákiai egyházmegyék: Szent Márk, István és Menyhért áldozópapok, kassai vértanúk; emléknap."
+                },
+                {
+                    "short_title": "kezdőének",
+                    "text": "Misekönyv 695. oldal<br>\nAz igazak üdve az Úrtól való,\naz Úr oltalmazza őket szenvedés idején. (Zsolt 36,39)",
+                    "title": null
+                },
+                {
+                    "short_title": "könyörgés",
+                    "text": "Urunk, Istenünk, segíts meg minket\nBoldog Márk, István és Menyhért kassai vértanúk\n\tközbenjáró imájára,\nhogy akiknek győzelmét örvendezve ünnepeljük,\nazoknak állhatatos hitét is kövessük.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké.",
+                    "title": null
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bölcs 3,1-9",
+                    "teaser": "Az igazak halálát Isten úgy fogadja, mint egészen elégő áldozatot. ",
+                    "title": "OLVASMÁNY a Bölcsesség könyvéből\t",
+                    "text": "Így szól az örök Bölcsesség:<br>\nAz igazak lelke Isten kezében van, és a halál kínja nem érheti őket.<br>\nAz esztelenek szemében úgy látszott, hogy meghaltak; a világból való távozásukat balsorsnak vélték, elmenetelüket megsemmisülésnek.<br>\nŐk azonban békességben vannak.<br>\nMert ha az emberek szemében szenvedtek is, a reményük telve volt halhatatlansággal.<br>\nKevés fenyítés után nagy jótéteményekben részesülnek, mert Isten próbára tette és magához méltónak találta őket.<br>\nMint aranyat a kohóban, megvizsgálta és elfogadta őket egészen elégő áldozatul.<br>\nAz (utolsó) ítélet idején majd felragyognak az igazak, és olyanok lesznek, mint a szikra, amely a tarlón tovaharapódzik.<br>\nNemzetek fölött ítélkeznek majd, és népeken uralkodnak: és az Úr lesz a királyuk mindörökre.<br>\nAkik benne bíztak, akkor majd megismerik az igazságot, és akik hűségesek voltak, szeretetben nála maradnak, mert kegyelem és irgalom lesz választottainak osztályrésze.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 125,1-2ab.2cd-3.4-5.6",
+                    "response": "Akik könnyek között vetnek, * majd ujjongva aratnak.",
+                    "responseRef": "5. vers",
+                    "tone": "8 G",
+                    "verses": [
+                        "Midőn az Úr hazahívta Sionnak foglyait, * olyanok voltunk, mint akik álmodnak.<br>\nMegtelt akkor örömmel az ajkunk, * és a nyelvünk ujjongással.",
+                        "Akkor így beszéltek a nemzetek: * „Az Úr nagy dolgot művelt vélük.”<br>\nHatalmas dolgot művelt az Úr vélünk, * azért szívből ujjongunk.",
+                        "Fordítsd, Uram, jóra sorsunkat, * amint megárasztod délen a folyókat.<br>\nAkik könnyek között vetnek, * majd ujjongva aratnak.",
+                        "Sírva viszik a magot, mikor vetni indulnak, * de ujjongva jönnek, jönnek és hozzák kévéiket."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b> (5. vers. - 8 G. tónus.)<br>\nElőénekes: Midőn az Úr hazahívta Sionnak foglyait, * olyanok voltunk, mint akik álmodnak.<br>\nMegtelt akkor örömmel az ajkunk, * és a nyelvünk ujjongással.<br>\nHívek: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b><br>\nE: Akkor így beszéltek a nemzetek: * „Az Úr nagy dolgot művelt vélük.”<br>\nHatalmas dolgot művelt az Úr vélünk, * azért szívből ujjongunk.<br>\nH: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b><br>\nE: Fordítsd, Uram, jóra sorsunkat, * amint megárasztod délen a folyókat.<br>\nAkik könnyek között vetnek, * majd ujjongva aratnak.<br>\nH: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b><br>\nE: Sírva viszik a magot, mikor vetni indulnak, * de ujjongva jönnek, jönnek és hozzák kévéiket.<br>\nH: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jak 1,12",
+                    "text": "Boldog, aki a kísértést kiállja, † mert miután kiállta a próbát, * elnyeri az örök élet koronáját. Jak 1,12 – 3. tónus.",
+                    "tone": "3",
+                    "teaser": "Boldog, aki a kísértést kiállja, † mert miután kiállta a próbát, * elnyeri az örök élet koronáját.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 10,28-33",
+                    "teaser": "Ne féljetek azoktól, akik megölik a testet! ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben Jézus ezt mondta apostolainak ne féljetek azoktól, akik megölik a testet, de a lelket nem tudják megölni. Inkább attól féljetek, aki a lelket is, a testet is a pokolba taszíthatja.<br>\nEgy fillérért ugye két verebet adnak? És mégsem hull a földre egy se közülük Atyátok tudta nélkül! Nektek pedig minden szál hajatokat számon tartják! Ne féljetek hát: sokkal többet értek ti a verebeknél!<br>\nHa valaki megvall engem az emberek előtt, én is megvallom őt Atyám előtt, aki a mennyekben van. De ha valaki megtagad engem az emberek előtt, én is megtagadom őt Atyám előtt, aki a mennyekben van.",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "egyetemes könyörgések",
+                    "title": "31. A VÉRTANÚKRÓL",
+                    "text": "Pap: Imádkozzunk, testvéreim, a mi Urunkhoz, Jézus Krisztushoz, aki a vértanúk hősiessége által mutatja meg a világnak az igaz hit értékét és az áldozatvállalás magasztosságát!<br>\n<br>\nLektor: 1. Vértanúidért, akik mindhalálig hűségesek maradtak hozzád, őrizd meg népedet az igaz hitben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Vértanúidért, akik szabad lélekkel tettek tanúságot rólad, add meg az egész világnak a lelkiismereti szabadság ajándékát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Vértanúidért, akik téged követve keresztjüket vállalták, add, hogy az élet minden baját mi is erős lélekkel viseljük!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Vértanúidért, akik tisztára mosták lelkük köntösét szent véredben, add, hogy legyőzzük a test és a világ csábításait!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Vértanúidért, akik együtt uralkodnak veled, fogadd be (N. testvérünket és összes) halottainkat örök országodba!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Győzelmes királyunk, Jézus Krisztus! Látod, hogy nélküled mennyire gyengék vagyunk. Állj híveid mellett a megpróbáltatás idején, és add meg nekik erősítő kegyelmedet! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                    "intro": "Imádkozzunk, testvéreim, a mi Urunkhoz, Jézus Krisztushoz, aki a vértanúk hősiessége által mutatja meg a világnak az igaz hit értékét és az áldozatvállalás magasztosságát!",
+                    "prayers": [
+                        "Vértanúidért, akik mindhalálig hűségesek maradtak hozzád, őrizd meg népedet az igaz hitben!",
+                        "Vértanúidért, akik szabad lélekkel tettek tanúságot rólad, add meg az egész világnak a lelkiismereti szabadság ajándékát!",
+                        "Vértanúidért, akik téged követve keresztjüket vállalták, add, hogy az élet minden baját mi is erős lélekkel viseljük!",
+                        "Vértanúidért, akik tisztára mosták lelkük köntösét szent véredben, add, hogy legyőzzük a test és a világ csábításait!",
+                        "Vértanúidért, akik együtt uralkodnak veled, fogadd be (N. testvérünket és összes) halottainkat örök országodba!"
+                    ],
+                    "outro": "Győzelmes királyunk, Jézus Krisztus! Látod, hogy nélküled mennyire gyengék vagyunk. Állj híveid mellett a megpróbáltatás idején, és add meg nekik erősítő kegyelmedet! Aki élsz és uralkodol mindörökkön örökké.",
+                    "propria": "szentek könyörgéseiből"
+                },
+                {
+                    "short_title": "felajánló könyörgés",
+                    "text": "Urunk, Istenünk,\nszálljon bőséges áldásod ezekre az adományokra,\nés újítson meg minket szeretetedben\nboldog vértanúid példájára.\nKrisztus, a mi Urunk által.",
+                    "title": null
+                },
+                {
+                    "short_title": "prefáció",
+                    "text": "II. prefáció a szent vértanúkról, Misekönyv 466. oldal",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozási ének",
+                    "text": "Aki elveszíti életét értem és az evangéliumért,\naz megmenti életét – mondja az Úr. (Vö. Mk 8,35)",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozás utáni könyörgés",
+                    "text": "Urunk, Istenünk, a mennyei szentség megújított minket,\nés örömmel töltötte el lelkünket.\nAdd, hogy részesedjünk szent vértanúid dicsőségében,\namelynek zálogát e szent titkokban elnyertük.\nKrisztus, a mi Urunk által.",
+                    "title": null
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
             "credo": ""
         }
     ],

@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK216Szombat",
             "readingsId": "EVK216Szombat",
@@ -149,45 +150,6 @@
             "weekOfPsalter": "1",
             "season": "5",
             "seasonText": "évközi idő",
-            "typeLocal": "A főszékesegyházban; főünnep",
-            "level": "8",
-            "required": "1",
-            "name": "Nagyszombat: A székesegyház felszentelése",
-            "readingsBreviarId": "30.8.",
-            "volumeOfBreviary": "IV",
-            "celebrationType": "ünnep",
-            "title": "Nagyszombat: A székesegyház felszentelése (ünnep)",
-            "colorId": "2",
-            "colorText": "fehér",
-            "comunia": [
-                {
-                    "#text": "templomszentelés",
-                    "@Id": "23"
-                }
-            ],
-            "celebrationKey": 1,
-            "readingsId": "SzekesegyhazFelszentelése",
-            "parts": [
-                {
-                    "short_title": "info",
-                    "teaser": "Olvasmányok a templomszentelés évfordulójáról.",
-                    "text": "Választható olvasmányok megtalálhatóak: Szentek miseolvasmányai (2001), 555-568. o.",
-                    "title": null
-                }
-            ],
-            "dayOfPenance": 0,
-            "gloria": "Dicsőség",
-            "credo": "(Hitvallás a székesegyházban van, azon kívül nincs)"
-        },
-        {
-            "dateISO": "2025-08-30",
-            "yearLetter": "C",
-            "yearParity": "I",
-            "week": "21",
-            "dayofWeek": 6,
-            "weekOfPsalter": "1",
-            "season": "5",
-            "seasonText": "évközi idő",
             "typeLocal": null,
             "level": "12",
             "required": "1",
@@ -199,7 +161,8 @@
             "colorId": "2",
             "colorText": "fehér",
             "comunia": null,
-            "celebrationKey": 2,
+            "local": null,
+            "celebrationKey": 1,
             "ferialReadingsId": "EVK216Szombat",
             "readingsId": "EVK216Szombat",
             "parts": [
@@ -317,6 +280,58 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2025-08-30",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "21",
+            "dayofWeek": 6,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": "A főszékesegyházban; főünnep",
+            "level": "8",
+            "required": "1",
+            "name": "Nagyszombat: A székesegyház felszentelése",
+            "readingsBreviarId": "30.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "ünnep",
+            "title": "Nagyszombat: A székesegyház felszentelése (ünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "templomszentelés",
+                    "@Id": "23"
+                }
+            ],
+            "local": {
+                "scope": "templom",
+                "id": null,
+                "who": [
+                    "Nagyszombat"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "readingsId": "SzekesegyhazFelszentelése",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Nagyszombat: A székesegyház felszentelése; ünnep."
+                },
+                {
+                    "short_title": "info",
+                    "teaser": "Olvasmányok a templomszentelés évfordulójáról.",
+                    "text": "Választható olvasmányok megtalálhatóak: Szentek miseolvasmányai (2001), 555-568. o.",
+                    "title": null
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "(Hitvallás a székesegyházban van, azon kívül nincs)"
         }
     ],
     "notes": []

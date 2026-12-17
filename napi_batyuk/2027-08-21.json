@@ -37,6 +37,7 @@
                     "@Id": "3"
                 }
             ],
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK206Szombat",
             "readingsId": "08-21",
@@ -169,9 +170,22 @@
                     "@Id": "23"
                 }
             ],
+            "local": {
+                "scope": "templom",
+                "id": null,
+                "who": [
+                    "Szatmár"
+                ],
+                "note": null
+            },
             "celebrationKey": 1,
             "readingsId": "08-21",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szatmár: A székesegyház felszentelése; ünnep."
+                },
                 {
                     "short_title": "szentlecke",
                     "ref": "1Tessz 2,2b-8",

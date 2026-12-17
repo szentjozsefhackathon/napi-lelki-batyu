@@ -37,6 +37,7 @@
                     "@Id": "5"
                 }
             ],
+            "local": null,
             "celebrationKey": 0,
             "readingsId": "01-25",
             "parts": [
@@ -162,12 +163,26 @@
                     "@Id": "5"
                 }
             ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Szabadkai Egyházmegye"
+                ],
+                "note": "az egyházmegye fővédőszentje"
+            },
             "celebrationKey": 1,
             "readingsId": "01-25",
-            "parts": [],
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szabadkai Egyházmegye: Szent Pál apostol, az egyházmegye fővédőszentje, az egyházmegye fővédőszentje; főünnep."
+                }
+            ],
             "dayOfPenance": 0,
             "gloria": "Dicsőség",
-            "credo": ""
+            "credo": "Hitvallás van"
         }
     ],
     "notes": []

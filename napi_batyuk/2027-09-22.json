@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK253Szerda",
             "readingsId": "EVK253Szerda",
@@ -170,10 +171,23 @@
                     "@Id": "2"
                 }
             ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Nyitrai Egyházmegye"
+                ],
+                "note": null
+            },
             "celebrationKey": 1,
             "ferialReadingsId": "EVK253Szerda",
             "readingsId": "09-22",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Nyitrai Egyházmegye: Szent Emmerám püspök és vértanú; emléknap."
+                },
                 {
                     "short_title": "olvasmány",
                     "ref": "Ezd 9,5-9",
@@ -215,7 +229,13 @@
                     "ending": "Ezek az evangélium igéi."
                 }
             ],
-            "parts2": [],
+            "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Nyitrai Egyházmegye: Szent Emmerám püspök és vértanú; emléknap."
+                }
+            ],
             "parts2cause": "(Vagy) saját olvasmányok",
             "dayOfPenance": 0,
             "gloria": "",

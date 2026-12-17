@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK342Kedd",
             "readingsId": "EVK342Kedd",
@@ -177,6 +178,7 @@
                     "@Id": "15"
                 }
             ],
+            "local": null,
             "celebrationKey": 1,
             "ferialReadingsId": "EVK342Kedd",
             "readingsId": "11-25",
@@ -327,9 +329,22 @@
                     "@Id": "23"
                 }
             ],
+            "local": {
+                "scope": "templom",
+                "id": null,
+                "who": [
+                    "Székesfehérvár"
+                ],
+                "note": null
+            },
             "celebrationKey": 2,
             "readingsId": "11-25",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Székesfehérvár: A bazilika-székesegyház felszentelése; ünnep."
+                },
                 {
                     "short_title": "szentlecke",
                     "ref": "Jel 21,5-7",

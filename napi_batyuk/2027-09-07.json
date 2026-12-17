@@ -37,6 +37,7 @@
                     "@Id": "7"
                 }
             ],
+            "local": null,
             "celebrationKey": 0,
             "readingsId": "09-07",
             "parts": [
@@ -128,6 +129,185 @@
             ],
             "dayOfPenance": 0,
             "gloria": "Dicsőség",
+            "credo": ""
+        },
+        {
+            "dateISO": "2027-09-07",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "23",
+            "dayofWeek": 2,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Szent Márk, István és Menyhért áldozópapok, kassai vértanúk",
+            "readingsBreviarId": "7.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Szent Márk, István és Menyhért áldozópapok, kassai vértanúk (emléknap)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "több vértanú",
+                    "@Id": "7"
+                }
+            ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "szlovákiai egyházmegyék"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK232Kedd",
+            "readingsId": "09-07",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szlovákiai egyházmegyék: Szent Márk, István és Menyhért áldozópapok, kassai vértanúk; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Kol 2,6-15",
+                    "teaser": "A mennyei Atya megbocsátotta bűneinket, és a keresztségben új életre támasztott Krisztussal. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a kolosszeiekhez írt leveléből",
+                    "text": "Testvéreim! <br>\nMivel elismertétek Jézus Krisztust uratoknak, éljetek is őbenne! Verjetek benne gyökeret! Épüljetek rá, és erősödjetek meg a hitben, ahogy tanultátok; és legyen túláradó a hálaadástok!<br>\nVigyázzatok, hogy senki félre ne vezessen titeket bölcselkedéssel és hamis tanítással, amely emberi hagyományokhoz és a világot hatalmukban tartó szellemekhez igazodik, nem pedig Krisztushoz. Mert Krisztusban lakik testi formában az Istenség egész teljessége; és a vele való életközösség által lettetek ennek a teljességnek részesei. Ő az égi fejedelmek és hatalmasságok feje. Benne vagytok körülmetélve, nem kézzel végzett körülmetéléssel, hanem az érzékies test leverésével, mert ez a Krisztus szerint való körülmetélés.<br>\nEzáltal a keresztségben Jézus Krisztusba temetkeztetek el, és benne fel is támadtatok annak az Istennek az erejébe vetett hit által, aki őt a halálból feltámasztotta.<br>\nTiteket tehát, akik bűneitek és testi körülmetéletlenségetek következtében halottak voltatok, vele együtt életre keltett. Megbocsátotta minden bűnünket. A követelményeivel ellenünk szóló adóslevelet eltörölte, az útból eltávolította és a keresztre szegezte. Lefegyverezte a (bukott égi) fejedelemségeket és hatalmasságokat, nyilvánosan pellengérre állította őket, és Krisztusban diadalmaskodott rajtuk.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 144,1-2.8-9.10-11",
+                    "response": "Jóságos az Isten: * kegyes az egész világhoz.",
+                    "responseRef": "9a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Magasztallak téged, Istenem, Királyom, * áldom nevedet örökkön örökké.<br>\nMindennap áldalak téged, * és dicsőítem nevedet örökkön örökké.",
+                        "Irgalmas az Úr és kegyelmes, * nagy irgalmú és hosszan tűrő.<br>\nAz Úr mindenkihez jóságos, * és irgalmas minden művéhez.",
+                        "Magasztaljon téged, Uram, minden műved, * szentjeid áldást mondjanak.<br>\nOrszágod dicsőségéről szóljanak, * és hatalmad mindenek hirdessék."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Jóságos az Isten: * kegyes az egész világhoz.</b> (9a. vers.)<br>\nElőénekes: Magasztallak téged, Istenem, Királyom, * áldom nevedet örökkön örökké.<br>\nMindennap áldalak téged, * és dicsőítem nevedet örökkön örökké.<br>\nHívek: <b>Jóságos az Isten: * kegyes az egész világhoz.</b><br>\nE: Irgalmas az Úr és kegyelmes, * nagy irgalmú és hosszan tűrő.<br>\nAz Úr mindenkihez jóságos, * és irgalmas minden művéhez.<br>\nH: <b>Jóságos az Isten: * kegyes az egész világhoz.</b><br>\nE: Magasztaljon téged, Uram, minden műved, * szentjeid áldást mondjanak.<br>\nOrszágod dicsőségéről szóljanak, * és hatalmad mindenek hirdessék.<br>\nH: <b>Jóságos az Isten: * kegyes az egész világhoz.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jn 15,16",
+                    "text": "Jézus mondja: „Én kiválasztottalak titeket a világból, † hogy menjetek és termést hozzatok, * és termésetek meg is maradjon.” Jn 15,16 – 7 b. tónus.",
+                    "tone": "7 b",
+                    "teaser": "Jézus mondja: „Én kiválasztottalak titeket a világból, † hogy menjetek és termést hozzatok, * és termésetek meg is maradjon.”",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 6,12-19",
+                    "teaser": "Jézus egy imádságban töltött éjszaka után kiválasztja tizenkét apostolát. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus egyszer fölment egy hegyre imádkozni. Az egész éjszakát Isten imádásában töltötte.<br>\nMásnap magához hívta tanítványait, és kiválasztott közülük tizenkettőt, akiket apostoloknak nevezett: Simont, akit Péternek is hívott, és testvérét, Andrást; Jakabot és Jánost, Fülöpöt és Bertalant, Mátét és Tamást; Jakabot, Alfeus fiát és a buzgó Simont; Júdást, Jakab fiát, továbbá karióti Júdást, aki később elárulta őt.<br>\nAzután lement velük, és egy sík mezőn megállt. Ott nagy csoport tanítvány sereglett köréje, és hatalmas tömeg vette körül Júdeából, Jeruzsálemből, Tírusz és Szidon tengerparti vidékéről. Ezek azért gyűltek össze, hogy hallgassák őt, és gyógyulást nyerjenek betegségükből. Meggyógyultak azok is, akiket tisztátalan lelkek gyötörtek. Az egész tömeg érinteni akarta őt, mert erő áradt ki belőle, és mindenkit meggyógyított.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szlovákiai egyházmegyék: Szent Márk, István és Menyhért áldozópapok, kassai vértanúk; emléknap."
+                },
+                {
+                    "short_title": "kezdőének",
+                    "text": "Misekönyv 695. oldal<br>\nAz igazak üdve az Úrtól való,\naz Úr oltalmazza őket szenvedés idején. (Zsolt 36,39)",
+                    "title": null
+                },
+                {
+                    "short_title": "könyörgés",
+                    "text": "Urunk, Istenünk, segíts meg minket\nBoldog Márk, István és Menyhért kassai vértanúk\n\tközbenjáró imájára,\nhogy akiknek győzelmét örvendezve ünnepeljük,\nazoknak állhatatos hitét is kövessük.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké.",
+                    "title": null
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bölcs 3,1-9",
+                    "teaser": "Az igazak halálát Isten úgy fogadja, mint egészen elégő áldozatot. ",
+                    "title": "OLVASMÁNY a Bölcsesség könyvéből\t",
+                    "text": "Így szól az örök Bölcsesség:<br>\nAz igazak lelke Isten kezében van, és a halál kínja nem érheti őket.<br>\nAz esztelenek szemében úgy látszott, hogy meghaltak; a világból való távozásukat balsorsnak vélték, elmenetelüket megsemmisülésnek.<br>\nŐk azonban békességben vannak.<br>\nMert ha az emberek szemében szenvedtek is, a reményük telve volt halhatatlansággal.<br>\nKevés fenyítés után nagy jótéteményekben részesülnek, mert Isten próbára tette és magához méltónak találta őket.<br>\nMint aranyat a kohóban, megvizsgálta és elfogadta őket egészen elégő áldozatul.<br>\nAz (utolsó) ítélet idején majd felragyognak az igazak, és olyanok lesznek, mint a szikra, amely a tarlón tovaharapódzik.<br>\nNemzetek fölött ítélkeznek majd, és népeken uralkodnak: és az Úr lesz a királyuk mindörökre.<br>\nAkik benne bíztak, akkor majd megismerik az igazságot, és akik hűségesek voltak, szeretetben nála maradnak, mert kegyelem és irgalom lesz választottainak osztályrésze.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 125,1-2ab.2cd-3.4-5.6",
+                    "response": "Akik könnyek között vetnek, * majd ujjongva aratnak.",
+                    "responseRef": "5. vers",
+                    "tone": "8 G",
+                    "verses": [
+                        "Midőn az Úr hazahívta Sionnak foglyait, * olyanok voltunk, mint akik álmodnak.<br>\nMegtelt akkor örömmel az ajkunk, * és a nyelvünk ujjongással.",
+                        "Akkor így beszéltek a nemzetek: * „Az Úr nagy dolgot művelt vélük.”<br>\nHatalmas dolgot művelt az Úr vélünk, * azért szívből ujjongunk.",
+                        "Fordítsd, Uram, jóra sorsunkat, * amint megárasztod délen a folyókat.<br>\nAkik könnyek között vetnek, * majd ujjongva aratnak.",
+                        "Sírva viszik a magot, mikor vetni indulnak, * de ujjongva jönnek, jönnek és hozzák kévéiket."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b> (5. vers. - 8 G. tónus.)<br>\nElőénekes: Midőn az Úr hazahívta Sionnak foglyait, * olyanok voltunk, mint akik álmodnak.<br>\nMegtelt akkor örömmel az ajkunk, * és a nyelvünk ujjongással.<br>\nHívek: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b><br>\nE: Akkor így beszéltek a nemzetek: * „Az Úr nagy dolgot művelt vélük.”<br>\nHatalmas dolgot művelt az Úr vélünk, * azért szívből ujjongunk.<br>\nH: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b><br>\nE: Fordítsd, Uram, jóra sorsunkat, * amint megárasztod délen a folyókat.<br>\nAkik könnyek között vetnek, * majd ujjongva aratnak.<br>\nH: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b><br>\nE: Sírva viszik a magot, mikor vetni indulnak, * de ujjongva jönnek, jönnek és hozzák kévéiket.<br>\nH: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jak 1,12",
+                    "text": "Boldog, aki a kísértést kiállja, † mert miután kiállta a próbát, * elnyeri az örök élet koronáját. Jak 1,12 – 3. tónus.",
+                    "tone": "3",
+                    "teaser": "Boldog, aki a kísértést kiállja, † mert miután kiállta a próbát, * elnyeri az örök élet koronáját.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 10,28-33",
+                    "teaser": "Ne féljetek azoktól, akik megölik a testet! ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben Jézus ezt mondta apostolainak ne féljetek azoktól, akik megölik a testet, de a lelket nem tudják megölni. Inkább attól féljetek, aki a lelket is, a testet is a pokolba taszíthatja.<br>\nEgy fillérért ugye két verebet adnak? És mégsem hull a földre egy se közülük Atyátok tudta nélkül! Nektek pedig minden szál hajatokat számon tartják! Ne féljetek hát: sokkal többet értek ti a verebeknél!<br>\nHa valaki megvall engem az emberek előtt, én is megvallom őt Atyám előtt, aki a mennyekben van. De ha valaki megtagad engem az emberek előtt, én is megtagadom őt Atyám előtt, aki a mennyekben van.",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "egyetemes könyörgések",
+                    "title": "31. A VÉRTANÚKRÓL",
+                    "text": "Pap: Imádkozzunk, testvéreim, a mi Urunkhoz, Jézus Krisztushoz, aki a vértanúk hősiessége által mutatja meg a világnak az igaz hit értékét és az áldozatvállalás magasztosságát!<br>\n<br>\nLektor: 1. Vértanúidért, akik mindhalálig hűségesek maradtak hozzád, őrizd meg népedet az igaz hitben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Vértanúidért, akik szabad lélekkel tettek tanúságot rólad, add meg az egész világnak a lelkiismereti szabadság ajándékát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Vértanúidért, akik téged követve keresztjüket vállalták, add, hogy az élet minden baját mi is erős lélekkel viseljük!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Vértanúidért, akik tisztára mosták lelkük köntösét szent véredben, add, hogy legyőzzük a test és a világ csábításait!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Vértanúidért, akik együtt uralkodnak veled, fogadd be (N. testvérünket és összes) halottainkat örök országodba!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Győzelmes királyunk, Jézus Krisztus! Látod, hogy nélküled mennyire gyengék vagyunk. Állj híveid mellett a megpróbáltatás idején, és add meg nekik erősítő kegyelmedet! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                    "intro": "Imádkozzunk, testvéreim, a mi Urunkhoz, Jézus Krisztushoz, aki a vértanúk hősiessége által mutatja meg a világnak az igaz hit értékét és az áldozatvállalás magasztosságát!",
+                    "prayers": [
+                        "Vértanúidért, akik mindhalálig hűségesek maradtak hozzád, őrizd meg népedet az igaz hitben!",
+                        "Vértanúidért, akik szabad lélekkel tettek tanúságot rólad, add meg az egész világnak a lelkiismereti szabadság ajándékát!",
+                        "Vértanúidért, akik téged követve keresztjüket vállalták, add, hogy az élet minden baját mi is erős lélekkel viseljük!",
+                        "Vértanúidért, akik tisztára mosták lelkük köntösét szent véredben, add, hogy legyőzzük a test és a világ csábításait!",
+                        "Vértanúidért, akik együtt uralkodnak veled, fogadd be (N. testvérünket és összes) halottainkat örök országodba!"
+                    ],
+                    "outro": "Győzelmes királyunk, Jézus Krisztus! Látod, hogy nélküled mennyire gyengék vagyunk. Állj híveid mellett a megpróbáltatás idején, és add meg nekik erősítő kegyelmedet! Aki élsz és uralkodol mindörökkön örökké.",
+                    "propria": "szentek könyörgéseiből"
+                },
+                {
+                    "short_title": "felajánló könyörgés",
+                    "text": "Urunk, Istenünk,\nszálljon bőséges áldásod ezekre az adományokra,\nés újítson meg minket szeretetedben\nboldog vértanúid példájára.\nKrisztus, a mi Urunk által.",
+                    "title": null
+                },
+                {
+                    "short_title": "prefáció",
+                    "text": "II. prefáció a szent vértanúkról, Misekönyv 466. oldal",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozási ének",
+                    "text": "Aki elveszíti életét értem és az evangéliumért,\naz megmenti életét – mondja az Úr. (Vö. Mk 8,35)",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozás utáni könyörgés",
+                    "text": "Urunk, Istenünk, a mennyei szentség megújított minket,\nés örömmel töltötte el lelkünket.\nAdd, hogy részesedjünk szent vértanúid dicsőségében,\namelynek zálogát e szent titkokban elnyertük.\nKrisztus, a mi Urunk által.",
+                    "title": null
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
             "credo": ""
         }
     ],

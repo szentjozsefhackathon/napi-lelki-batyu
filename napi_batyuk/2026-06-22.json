@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK121Hetfo",
             "readingsId": "EVK121Hetfo",
@@ -165,6 +166,7 @@
                     "@Id": "2"
                 }
             ],
+            "local": null,
             "celebrationKey": 1,
             "ferialReadingsId": "EVK121Hetfo",
             "readingsId": "06-22",
@@ -297,6 +299,7 @@
                     "@Id": "7"
                 }
             ],
+            "local": null,
             "celebrationKey": 2,
             "ferialReadingsId": "EVK121Hetfo",
             "readingsId": "06-22",
@@ -428,9 +431,22 @@
                     "@Id": "23"
                 }
             ],
+            "local": {
+                "scope": "templom",
+                "id": null,
+                "who": [
+                    "Pécs"
+                ],
+                "note": null
+            },
             "celebrationKey": 3,
             "readingsId": "06-22",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Pécs: A bazilika-székesegyház felszentelése; ünnep."
+                },
                 {
                     "short_title": "info",
                     "teaser": "Olvasmányok a templomszentelés évfordulójáról.",

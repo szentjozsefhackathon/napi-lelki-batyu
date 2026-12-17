@@ -32,6 +32,7 @@
             "colorId": "4",
             "colorText": "lila",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "readingsId": "NAB021Hetfo",
             "parts": [
@@ -132,6 +133,7 @@
                     "@Id": "2"
                 }
             ],
+            "local": null,
             "celebrationKey": 1,
             "ferialReadingsId": "NAB021Hetfo",
             "readingsId": "03-17",
@@ -264,10 +266,23 @@
                     "@Id": "8"
                 }
             ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Győri Egyházmegye"
+                ],
+                "note": null
+            },
             "celebrationKey": 2,
             "ferialReadingsId": "NAB021Hetfo",
             "readingsId": "03-17",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Győri Egyházmegye: A győri Könnyező Szűz Mária; tetszés szerinti emléknap."
+                },
                 {
                     "short_title": "olvasmány",
                     "ref": "Dán 9,4b-10",
@@ -310,6 +325,11 @@
                 }
             ],
             "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Győri Egyházmegye: A győri Könnyező Szűz Mária; tetszés szerinti emléknap."
+                },
                 {
                     "short_title": "szentlecke",
                     "ref": "1Pét 4,7b-11",

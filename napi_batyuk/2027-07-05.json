@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK141Hetfo",
             "readingsId": "EVK141Hetfo",
@@ -173,6 +174,7 @@
                     "@Id": "9"
                 }
             ],
+            "local": null,
             "celebrationKey": 1,
             "ferialReadingsId": "EVK141Hetfo",
             "readingsId": "07-05",
@@ -322,12 +324,26 @@
                     "@Id": "14"
                 }
             ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Muraszombati Egyházmegye"
+                ],
+                "note": "az egyházmegye védőszentjei"
+            },
             "celebrationKey": 2,
             "readingsId": "07-05",
-            "parts": [],
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Muraszombati Egyházmegye: Szent Cirill szerzetes és Szent Metód püspök, az egyházmegye védőszentjei; főünnep."
+                }
+            ],
             "dayOfPenance": 0,
             "gloria": "Dicsőség",
-            "credo": "(Hitvallás az egyházmegyében van, azon kívül nincs)"
+            "credo": "Hitvallás van"
         }
     ],
     "notes": []

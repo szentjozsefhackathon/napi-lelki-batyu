@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK025Pentek",
             "readingsId": "EVK025Pentek",
@@ -171,10 +172,23 @@
                     "@Id": "2"
                 }
             ],
+            "local": {
+                "scope": "templom",
+                "id": null,
+                "who": [
+                    "Pozsonyi főszékesegyház"
+                ],
+                "note": null
+            },
             "celebrationKey": 1,
             "ferialReadingsId": "EVK025Pentek",
             "readingsId": "01-23",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Pozsonyi főszékesegyház: Alamizsnás Szent János; emléknap."
+                },
                 {
                     "short_title": "olvasmány",
                     "ref": "1Sám 24,3-21",
@@ -215,7 +229,13 @@
                     "ending": "Ezek az evangélium igéi."
                 }
             ],
-            "parts2": [],
+            "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Pozsonyi főszékesegyház: Alamizsnás Szent János; emléknap."
+                }
+            ],
             "parts2cause": "(Vagy) saját olvasmányok",
             "dayOfPenance": 1,
             "gloria": "",

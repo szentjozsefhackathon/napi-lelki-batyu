@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK293Szerda",
             "readingsId": "EVK293Szerda",
@@ -165,10 +166,23 @@
                     "@Id": "10"
                 }
             ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Esztergom-Budapesti Főegyházmegye"
+                ],
+                "note": null
+            },
             "celebrationKey": 1,
             "ferialReadingsId": "EVK293Szerda",
             "readingsId": "10-21",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Esztergom-Budapesti Főegyházmegye: Boldog IV. Károly király; tetszés szerinti emléknap."
+                },
                 {
                     "short_title": "szentlecke",
                     "ref": "Ef 3,2-12",
@@ -210,6 +224,11 @@
                 }
             ],
             "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Esztergom-Budapesti Főegyházmegye: Boldog IV. Károly király; tetszés szerinti emléknap."
+                },
                 {
                     "short_title": "info",
                     "text": "Az Esztergom-Budapesti Főegyházmegyében.",

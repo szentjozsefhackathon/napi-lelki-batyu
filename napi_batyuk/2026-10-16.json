@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK285Pentek",
             "readingsId": "EVK285Pentek",
@@ -169,6 +170,7 @@
                     "@Id": "12"
                 }
             ],
+            "local": null,
             "celebrationKey": 1,
             "ferialReadingsId": "EVK285Pentek",
             "readingsId": "10-16",
@@ -309,6 +311,7 @@
                     "@Id": "25"
                 }
             ],
+            "local": null,
             "celebrationKey": 2,
             "ferialReadingsId": "EVK285Pentek",
             "readingsId": "10-16",
@@ -444,10 +447,23 @@
                     "@Id": "9"
                 }
             ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "szlovákiai egyházmegyék"
+                ],
+                "note": null
+            },
             "celebrationKey": 3,
             "ferialReadingsId": "EVK285Pentek",
             "readingsId": "10-16",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szlovákiai egyházmegyék: Szent Gaál áldozópap; tetszés szerinti emléknap."
+                },
                 {
                     "short_title": "szentlecke",
                     "ref": "Ef 1,11-14",
@@ -489,6 +505,11 @@
                 }
             ],
             "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szlovákiai egyházmegyék: Szent Gaál áldozópap; tetszés szerinti emléknap."
+                },
                 {
                     "short_title": "olvasmány",
                     "teaser": "...",

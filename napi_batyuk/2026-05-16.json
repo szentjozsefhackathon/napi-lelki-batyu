@@ -32,6 +32,7 @@
             "colorId": "2",
             "colorText": "fehér",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "HUS066Szombat",
             "readingsId": "HUS066Szombat",
@@ -150,6 +151,7 @@
                     "@Id": "1"
                 }
             ],
+            "local": null,
             "celebrationKey": 1,
             "ferialReadingsId": "HUS066Szombat",
             "readingsId": "05-16",
@@ -272,6 +274,298 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": "(Hitvallás az egyházmegyében van, azon kívül nincs)"
+        },
+        {
+            "dateISO": "2026-05-16",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "6",
+            "dayofWeek": 6,
+            "weekOfPsalter": "2",
+            "season": "10",
+            "seasonText": "húsvéti idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Nepomuki Szent János áldozópap és vértanú",
+            "readingsBreviarId": "16.5.",
+            "volumeOfBreviary": "II",
+            "celebrationType": "emléknap",
+            "title": "Nepomuki Szent János áldozópap és vértanú (emléknap)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "vértanú férfi",
+                    "@Id": "6"
+                },
+                {
+                    "#text": "lelkipásztorok – papok",
+                    "@Id": "1"
+                }
+            ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "szlovákiai egyházmegyék"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "HUS066Szombat",
+            "readingsId": "05-16",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szlovákiai egyházmegyék: Nepomuki Szent János áldozópap és vértanú; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "ApCsel 18,23-28",
+                    "teaser": "A zsidó származású Apolló ékesszólóan hirdeti a Szentírás nyomán, hogy Jézus a Megváltó. ",
+                    "title": "SZENTLECKE az Apostolok Cselekedeteiből",
+                    "text": "Pál apostol egy ideig a szíriai Antióchiában tartózkodott, majd sorra bejárta a galaták földjét és Frígiát, lelket öntve valamennyi tanítványba.<br>\nEközben egy Apolló nevű alexandriai származású zsidó érkezett Efezusba. Ékesszóló és az írásokban igen jártas ember volt. Már kapott valami oktatást az Úr tanításáról. Buzgón és helyesen beszélt és tanított Jézusról, de még csak a János által hirdetett bűnbánati keresztségről tudott. Bátor bizalommal kezdett beszélni a zsinagógában.<br>\nAmikor ezt Priszcilla és Akvilász meghallották, magukhoz hívták, és még behatóbban elmagyarázták neki Isten igéjét. Mivel Ahájába akart menni, a testvérek buzdították, és írtak a tanítványoknak, hogy fogadják őt szívesen.<br>\nOdaérkezve nagy segítségére volt a híveknek. A nyilvánosság előtt eredményesen cáfolta a zsidókat: a Szentírásból bizonyította ugyanis, hogy Jézus a Messiás.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 46,2-3.8-9.10",
+                    "response": "Az egész világnak * az Úr a királya és Istene.",
+                    "responseRef": "8a. vers",
+                    "tone": "5",
+                    "verses": [
+                        "Tapsoljatok, nemzetek, mindnyájan, * ujjongjatok Istennek dicsérő szóval,<br>\nmert félelmetes az Úr, a fölséges Isten; * nagy király az egész földön.",
+                        "Mivel Isten az egész föld királya, * bölcsességgel neki éneket zengjetek.<br>\nIsten országol a nemzetek fölött, * szent trónusán ül az Isten.",
+                        "A népek fejedelmei egybegyűlnek * Ábrahám Istenének népével,<br>\nmert Istené a földön minden hatalom, * fölségesebb senki sincs nála."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Az egész világnak * az Úr a királya és Istene.</b> (8a. vers. - 5. tónus.)<br>\nVagy: <b>Alleluja.</b> 5. szám.<br>\nElőénekes: Tapsoljatok, nemzetek, mindnyájan, * ujjongjatok Istennek dicsérő szóval,<br>\nmert félelmetes az Úr, a fölséges Isten; * nagy király az egész földön.<br>\nHívek: <b>Az egész világnak * az Úr a királya és Istene.</b><br>\nVagy: Alleluja.<br>\nE: Mivel Isten az egész föld királya, * bölcsességgel neki éneket zengjetek.<br>\nIsten országol a nemzetek fölött, * szent trónusán ül az Isten.<br>\nH: <b>Az egész világnak * az Úr a királya és Istene.</b><br>\nVagy: Alleluja.<br>\nE: A népek fejedelmei egybegyűlnek * Ábrahám Istenének népével,<br>\nmert Istené a földön minden hatalom, * fölségesebb senki sincs nála.<br>\nH: <b>Az egész világnak * az Úr a királya és Istene.</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jn 16,28",
+                    "text": "Az Atyától jöttem a világba: † de most itt hagyom a világot, * és visszatérek az Atyához. Jn 16,28 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Az Atyától jöttem a világba: † de most itt hagyom a világot, * és visszatérek az Atyához.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 16,23b-28",
+                    "teaser": "A Jézusban hívőket az Atya is szereti. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből",
+                    "text": "Búcsúbeszédében Jézus így szólt tanítványaihoz:<br>\nBizony, bizony, mondom nektek: Bármit kértek majd az én nevemben az Atyától, megadja nektek. Mindeddig semmit sem kértetek az én nevemben. Kérjetek, és kaptok, hogy örömötök teljes legyen!<br>\nEzeket hasonlatokban mondtam nektek. Eljön az óra, amikor már nem hasonlatokban szólok, hanem nyíltan beszélek az Atyáról.<br>\nAzon a napon majd az én nevemben kértek, és nem mondom azt nektek, hogy én kérem értetek az Atyát. Hiszen az Atya szeret titeket, mivel ti is szerettetek engem, és hittétek, hogy az Istentől jöttem.<br>\nEljöttem az Atyától és a világba jöttem. Most elhagyom a világot, és visszatérek az Atyához.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szlovákiai egyházmegyék: Nepomuki Szent János áldozópap és vértanú; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Sir 21,26-31",
+                    "teaser": null,
+                    "title": "OLVASMÁNY Sirák fiának könyvéből\t",
+                    "text": "A balga az ablakon át nézeget a házba, a jól nevelt ember azonban megáll kívül.\nNeveletlenség, ha az ember az ajtónál hallgatózik; a bölcs embert feszélyezi, ha másról rosszat hall.<br>\nOktalanságot beszél a balgák ajka, a bölcs ember viszont mérlegre teszi minden szavát.\nA balgák a szájukon hordozzák szívüket, a bölcsek pedig szájukat szívükbe rejtik.\nAmikor ellenfelét átkozza a gonosz, önnön fejére szórja átkait.<br>\nAki rágalmaz, az magát szennyezi be, s akárhol lakjék is, csak gyűlölik az ilyet, meggyűlölik azt is, aki vele tart.<br>\nA hallgatag és okos pedig tiszteletet arat.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 30,3cd-4.6 és 8ab.16bc és 17",
+                    "response": "Én Uram, én Istenem, * kezedbe ajánlom lelkemet.",
+                    "responseRef": "Vö. 6. vers",
+                    "tone": null,
+                    "verses": [
+                        "Légy oltalmazó sziklaváram és megerősített házam, * hogy megszabadíts engem!<br>\nErősségem és menedékem te vagy nékem, * nevedért vezess és irányíts engem!",
+                        "Kezedbe ajánlom lelkemet, * megváltottál engem, Uram, igazság Istene.<br>\nUjjongok és örvendezem irgalmasságod miatt, * mert kicsiny voltomat tekintetre méltattad.",
+                        "Ragadj ki az ellenség kezéből, * és azoktól, akik üldöznek engem.<br>\nRagyogjon föl arcod szolgád fölött, * irgalmasságodban szabadíts meg engem."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Én Uram, én Istenem, * kezedbe ajánlom lelkemet.</b> (Vö. 6. vers.)<br>\nElőénekes: Légy oltalmazó sziklaváram és megerősített házam, * hogy megszabadíts engem!<br>\nErősségem és menedékem te vagy nékem, * nevedért vezess és irányíts engem!<br>\nHívek: <b>Én Uram, én Istenem, * kezedbe ajánlom lelkemet.</b><br>\nE: Kezedbe ajánlom lelkemet, * megváltottál engem, Uram, igazság Istene.<br>\nUjjongok és örvendezem irgalmasságod miatt, * mert kicsiny voltomat tekintetre méltattad.<br>\nH: <b>Én Uram, én Istenem, * kezedbe ajánlom lelkemet.</b><br>\nE: Ragadj ki az ellenség kezéből, * és azoktól, akik üldöznek engem.<br>\nRagyogjon föl arcod szolgád fölött, * irgalmasságodban szabadíts meg engem.<br>\nH: <b>Én Uram, én Istenem, * kezedbe ajánlom lelkemet.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Sir 25,11",
+                    "text": "Boldog, aki nyelvével nem botlik, * s nem szolgál olyannak, aki méltatlan hozzá. Sir 25,11 – 5. tónus.",
+                    "tone": "5",
+                    "teaser": "Boldog, aki nyelvével nem botlik, * s nem szolgál olyannak, aki méltatlan hozzá.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 11,2-10",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben amikor a börtönben raboskodó János Jézus tetteiről hallott, elküldte hozzá tanítványait, hogy kérdezzék meg tőle: „Te vagy-e az, akinek el kell jönnie, vagy valaki mást várjunk?” Jézus így válaszolt nekik: „Menjetek, és adjátok tudtul Jánosnak mindazt, amit láttok és hallotok: a vakok látnak, a sánták járnak, a halottak feltámadnak, a szegényeknek pedig hirdetik az örömhírt. Boldog az, aki nem botránkozik meg bennem!”<br>\nMikor elmentek, Jézus így kezdett beszélni Jánosról a tömegnek: „Mit akartatok látni, amikor kimentetek a pusztába? Talán széltől lengetett nádszálat? Vagy miért mentetek ki? Hogy finom ruhába öltözött embert lássatok? Akik finom ruhában járnak, azok királyi palotában laknak! Vagy miért mentetek ki? Hogy prófétát lássatok?<br>\nIgen, mondom nektek: még prófétánál is nagyobbat! Ő az, akiről ezt írták:<br>\nÍme, elküldöm követemet színed előtt, hogy elkészítse az utat teelőtted.”",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                [
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "31. A VÉRTANÚKRÓL",
+                        "text": "Pap: Imádkozzunk, testvéreim, a mi Urunkhoz, Jézus Krisztushoz, aki a vértanúk hősiessége által mutatja meg a világnak az igaz hit értékét és az áldozatvállalás magasztosságát!<br>\n<br>\nLektor: 1. Vértanúidért, akik mindhalálig hűségesek maradtak hozzád, őrizd meg népedet az igaz hitben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Vértanúidért, akik szabad lélekkel tettek tanúságot rólad, add meg az egész világnak a lelkiismereti szabadság ajándékát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Vértanúidért, akik téged követve keresztjüket vállalták, add, hogy az élet minden baját mi is erős lélekkel viseljük!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Vértanúidért, akik tisztára mosták lelkük köntösét szent véredben, add, hogy legyőzzük a test és a világ csábításait!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Vértanúidért, akik együtt uralkodnak veled, fogadd be (N. testvérünket és összes) halottainkat örök országodba!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Győzelmes királyunk, Jézus Krisztus! Látod, hogy nélküled mennyire gyengék vagyunk. Állj híveid mellett a megpróbáltatás idején, és add meg nekik erősítő kegyelmedet! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                        "intro": "Imádkozzunk, testvéreim, a mi Urunkhoz, Jézus Krisztushoz, aki a vértanúk hősiessége által mutatja meg a világnak az igaz hit értékét és az áldozatvállalás magasztosságát!",
+                        "prayers": [
+                            "Vértanúidért, akik mindhalálig hűségesek maradtak hozzád, őrizd meg népedet az igaz hitben!",
+                            "Vértanúidért, akik szabad lélekkel tettek tanúságot rólad, add meg az egész világnak a lelkiismereti szabadság ajándékát!",
+                            "Vértanúidért, akik téged követve keresztjüket vállalták, add, hogy az élet minden baját mi is erős lélekkel viseljük!",
+                            "Vértanúidért, akik tisztára mosták lelkük köntösét szent véredben, add, hogy legyőzzük a test és a világ csábításait!",
+                            "Vértanúidért, akik együtt uralkodnak veled, fogadd be (N. testvérünket és összes) halottainkat örök országodba!"
+                        ],
+                        "outro": "Győzelmes királyunk, Jézus Krisztus! Látod, hogy nélküled mennyire gyengék vagyunk. Állj híveid mellett a megpróbáltatás idején, és add meg nekik erősítő kegyelmedet! Aki élsz és uralkodol mindörökkön örökké.",
+                        "propria": "szentek könyörgéseiből"
+                    },
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "32. A PÁPÁKRÓL VAGY LELKIPÁSZTOROKRÓL",
+                        "text": "Pap: Kérjük, testvéreim, Krisztus Urunkat, a jó Pásztort, hogy mutassa meg szeretetét irántunk, és hallgassa meg kéréseinket!<br>\n<br>\nLektor: 1. Urunk, te vagy a pásztorok fejedelme: ne hagyd Egyházadat szent és kiváló lelkipásztorok nélkül!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Aki nyájadat Péterre és utódaira bíztad, add, hogy N. pápánk az apostoli lelkű szent főpapok nyomdokait kövesse!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Aki jóságosan tanítod és neveled a népeket, ne engedd, hogy a világ elveszítse érzékét a lelki táplálék iránt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Aki ismered tieidet, ne engedd, hogy egy is elvesszen azok közül, akikért véredet ontottad!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                        "intro": "Kérjük, testvéreim, Krisztus Urunkat, a jó Pásztort, hogy mutassa meg szeretetét irántunk, és hallgassa meg kéréseinket!",
+                        "prayers": [
+                            "Urunk, te vagy a pásztorok fejedelme: ne hagyd Egyházadat szent és kiváló lelkipásztorok nélkül!",
+                            "Aki nyájadat Péterre és utódaira bíztad, add, hogy N. pápánk az apostoli lelkű szent főpapok nyomdokait kövesse!",
+                            "Aki jóságosan tanítod és neveled a népeket, ne engedd, hogy a világ elveszítse érzékét a lelki táplálék iránt!",
+                            "Aki ismered tieidet, ne engedd, hogy egy is elvesszen azok közül, akikért véredet ontottad!",
+                            "Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!",
+                            "Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!"
+                        ],
+                        "outro": "Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.",
+                        "propria": "szentek könyörgéseiből"
+                    }
+                ]
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2026-05-16",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "6",
+            "dayofWeek": 6,
+            "weekOfPsalter": "2",
+            "season": "10",
+            "seasonText": "húsvéti idő",
+            "typeLocal": null,
+            "level": "4",
+            "required": "1",
+            "name": "Nepomuki Szent János áldozópap és vértanú",
+            "readingsBreviarId": "16.5.",
+            "volumeOfBreviary": "II",
+            "celebrationType": "főünnep",
+            "title": "Nepomuki Szent János áldozópap és vértanú (főünnep)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "#text": "vértanú férfi",
+                    "@Id": "6"
+                },
+                {
+                    "#text": "lelkipásztorok – papok",
+                    "@Id": "1"
+                }
+            ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Rozsnyói Egyházmegye"
+                ],
+                "note": "az egyházmegye védőszentje"
+            },
+            "celebrationKey": 3,
+            "readingsId": "05-16",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Rozsnyói Egyházmegye: Nepomuki Szent János áldozópap és vértanú, az egyházmegye védőszentje; főünnep."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Sir 21,26-31",
+                    "teaser": null,
+                    "title": "OLVASMÁNY Sirák fiának könyvéből\t",
+                    "text": "A balga az ablakon át nézeget a házba, a jól nevelt ember azonban megáll kívül.\nNeveletlenség, ha az ember az ajtónál hallgatózik; a bölcs embert feszélyezi, ha másról rosszat hall.<br>\nOktalanságot beszél a balgák ajka, a bölcs ember viszont mérlegre teszi minden szavát.\nA balgák a szájukon hordozzák szívüket, a bölcsek pedig szájukat szívükbe rejtik.\nAmikor ellenfelét átkozza a gonosz, önnön fejére szórja átkait.<br>\nAki rágalmaz, az magát szennyezi be, s akárhol lakjék is, csak gyűlölik az ilyet, meggyűlölik azt is, aki vele tart.<br>\nA hallgatag és okos pedig tiszteletet arat.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 30,3cd-4.6 és 8ab.16bc és 17",
+                    "response": "Én Uram, én Istenem, * kezedbe ajánlom lelkemet.",
+                    "responseRef": "Vö. 6. vers",
+                    "tone": null,
+                    "verses": [
+                        "Légy oltalmazó sziklaváram és megerősített házam, * hogy megszabadíts engem!<br>\nErősségem és menedékem te vagy nékem, * nevedért vezess és irányíts engem!",
+                        "Kezedbe ajánlom lelkemet, * megváltottál engem, Uram, igazság Istene.<br>\nUjjongok és örvendezem irgalmasságod miatt, * mert kicsiny voltomat tekintetre méltattad.",
+                        "Ragadj ki az ellenség kezéből, * és azoktól, akik üldöznek engem.<br>\nRagyogjon föl arcod szolgád fölött, * irgalmasságodban szabadíts meg engem."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Én Uram, én Istenem, * kezedbe ajánlom lelkemet.</b> (Vö. 6. vers.)<br>\nElőénekes: Légy oltalmazó sziklaváram és megerősített házam, * hogy megszabadíts engem!<br>\nErősségem és menedékem te vagy nékem, * nevedért vezess és irányíts engem!<br>\nHívek: <b>Én Uram, én Istenem, * kezedbe ajánlom lelkemet.</b><br>\nE: Kezedbe ajánlom lelkemet, * megváltottál engem, Uram, igazság Istene.<br>\nUjjongok és örvendezem irgalmasságod miatt, * mert kicsiny voltomat tekintetre méltattad.<br>\nH: <b>Én Uram, én Istenem, * kezedbe ajánlom lelkemet.</b><br>\nE: Ragadj ki az ellenség kezéből, * és azoktól, akik üldöznek engem.<br>\nRagyogjon föl arcod szolgád fölött, * irgalmasságodban szabadíts meg engem.<br>\nH: <b>Én Uram, én Istenem, * kezedbe ajánlom lelkemet.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Sir 25,11",
+                    "text": "Boldog, aki nyelvével nem botlik, * s nem szolgál olyannak, aki méltatlan hozzá. Sir 25,11 – 5. tónus.",
+                    "tone": "5",
+                    "teaser": "Boldog, aki nyelvével nem botlik, * s nem szolgál olyannak, aki méltatlan hozzá.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 11,2-10",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben amikor a börtönben raboskodó János Jézus tetteiről hallott, elküldte hozzá tanítványait, hogy kérdezzék meg tőle: „Te vagy-e az, akinek el kell jönnie, vagy valaki mást várjunk?” Jézus így válaszolt nekik: „Menjetek, és adjátok tudtul Jánosnak mindazt, amit láttok és hallotok: a vakok látnak, a sánták járnak, a halottak feltámadnak, a szegényeknek pedig hirdetik az örömhírt. Boldog az, aki nem botránkozik meg bennem!”<br>\nMikor elmentek, Jézus így kezdett beszélni Jánosról a tömegnek: „Mit akartatok látni, amikor kimentetek a pusztába? Talán széltől lengetett nádszálat? Vagy miért mentetek ki? Hogy finom ruhába öltözött embert lássatok? Akik finom ruhában járnak, azok királyi palotában laknak! Vagy miért mentetek ki? Hogy prófétát lássatok?<br>\nIgen, mondom nektek: még prófétánál is nagyobbat! Ő az, akiről ezt írták:<br>\nÍme, elküldöm követemet színed előtt, hogy elkészítse az utat teelőtted.”",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                [
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "31. A VÉRTANÚKRÓL",
+                        "text": "Pap: Imádkozzunk, testvéreim, a mi Urunkhoz, Jézus Krisztushoz, aki a vértanúk hősiessége által mutatja meg a világnak az igaz hit értékét és az áldozatvállalás magasztosságát!<br>\n<br>\nLektor: 1. Vértanúidért, akik mindhalálig hűségesek maradtak hozzád, őrizd meg népedet az igaz hitben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Vértanúidért, akik szabad lélekkel tettek tanúságot rólad, add meg az egész világnak a lelkiismereti szabadság ajándékát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Vértanúidért, akik téged követve keresztjüket vállalták, add, hogy az élet minden baját mi is erős lélekkel viseljük!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Vértanúidért, akik tisztára mosták lelkük köntösét szent véredben, add, hogy legyőzzük a test és a világ csábításait!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Vértanúidért, akik együtt uralkodnak veled, fogadd be (N. testvérünket és összes) halottainkat örök országodba!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Győzelmes királyunk, Jézus Krisztus! Látod, hogy nélküled mennyire gyengék vagyunk. Állj híveid mellett a megpróbáltatás idején, és add meg nekik erősítő kegyelmedet! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                        "intro": "Imádkozzunk, testvéreim, a mi Urunkhoz, Jézus Krisztushoz, aki a vértanúk hősiessége által mutatja meg a világnak az igaz hit értékét és az áldozatvállalás magasztosságát!",
+                        "prayers": [
+                            "Vértanúidért, akik mindhalálig hűségesek maradtak hozzád, őrizd meg népedet az igaz hitben!",
+                            "Vértanúidért, akik szabad lélekkel tettek tanúságot rólad, add meg az egész világnak a lelkiismereti szabadság ajándékát!",
+                            "Vértanúidért, akik téged követve keresztjüket vállalták, add, hogy az élet minden baját mi is erős lélekkel viseljük!",
+                            "Vértanúidért, akik tisztára mosták lelkük köntösét szent véredben, add, hogy legyőzzük a test és a világ csábításait!",
+                            "Vértanúidért, akik együtt uralkodnak veled, fogadd be (N. testvérünket és összes) halottainkat örök országodba!"
+                        ],
+                        "outro": "Győzelmes királyunk, Jézus Krisztus! Látod, hogy nélküled mennyire gyengék vagyunk. Állj híveid mellett a megpróbáltatás idején, és add meg nekik erősítő kegyelmedet! Aki élsz és uralkodol mindörökkön örökké.",
+                        "propria": "szentek könyörgéseiből"
+                    },
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "32. A PÁPÁKRÓL VAGY LELKIPÁSZTOROKRÓL",
+                        "text": "Pap: Kérjük, testvéreim, Krisztus Urunkat, a jó Pásztort, hogy mutassa meg szeretetét irántunk, és hallgassa meg kéréseinket!<br>\n<br>\nLektor: 1. Urunk, te vagy a pásztorok fejedelme: ne hagyd Egyházadat szent és kiváló lelkipásztorok nélkül!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Aki nyájadat Péterre és utódaira bíztad, add, hogy N. pápánk az apostoli lelkű szent főpapok nyomdokait kövesse!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Aki jóságosan tanítod és neveled a népeket, ne engedd, hogy a világ elveszítse érzékét a lelki táplálék iránt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Aki ismered tieidet, ne engedd, hogy egy is elvesszen azok közül, akikért véredet ontottad!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                        "intro": "Kérjük, testvéreim, Krisztus Urunkat, a jó Pásztort, hogy mutassa meg szeretetét irántunk, és hallgassa meg kéréseinket!",
+                        "prayers": [
+                            "Urunk, te vagy a pásztorok fejedelme: ne hagyd Egyházadat szent és kiváló lelkipásztorok nélkül!",
+                            "Aki nyájadat Péterre és utódaira bíztad, add, hogy N. pápánk az apostoli lelkű szent főpapok nyomdokait kövesse!",
+                            "Aki jóságosan tanítod és neveled a népeket, ne engedd, hogy a világ elveszítse érzékét a lelki táplálék iránt!",
+                            "Aki ismered tieidet, ne engedd, hogy egy is elvesszen azok közül, akikért véredet ontottad!",
+                            "Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!",
+                            "Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!"
+                        ],
+                        "outro": "Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.",
+                        "propria": "szentek könyörgéseiből"
+                    }
+                ]
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van"
         }
     ],
     "notes": []

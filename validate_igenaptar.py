@@ -649,6 +649,20 @@ def validate_igenaptar(igenaptar_path: str, schema_path: str, napi_batyuk_dir: s
         print(f"   ✗ HIBA: üres vagy hibás JSON évi összesítő fájl(ok)ban: {', '.join(invalid_year_files)}")
         error_count += 1
 
+    # 6b. Helyi ünneplések szabályai (RR-8) - BUKTATÓ: a frontend az első
+    # ünneplést általánosnak tekinti, és az info részre támaszkodik
+    print(f"\n6b. Helyi ünneplések szabályai (RR-8)")
+    local_problems = find_local_celebration_problems(igenaptar_data)
+    local_count = sum(
+        1 for day in igenaptar_data.values()
+        for cel in day.get('celebration', []) if cel.get('local')
+    )
+    if local_problems:
+        print(f"   ✗ HIBA: {len(local_problems)} szabálysértés (pl. {local_problems[0]})")
+        error_count += 1
+    else:
+        print(f"   ✓ A {local_count} helyi ünneplés mindegyike megfelel a szabályoknak")
+
     # 7. sharedRef-hivatkozások feloldhatósága (T-5) - EZ BUKTATÓ, nem
     # csak informatív: egy feloldhatatlan hivatkozás hiányzó liturgikus
     # szöveget jelentene a kimenetben.
@@ -677,6 +691,49 @@ def validate_igenaptar(igenaptar_path: str, schema_path: str, napi_batyuk_dir: s
             print(f"Figyelmeztetések: {warning_count}")
         print("=" * 60)
         return True
+
+
+LOCAL_SCOPES = ("terület", "templom", "közösség")
+
+
+def find_local_celebration_problems(igenaptar_data: Dict[str, Any]) -> List[str]:
+    """
+    A helyi ünneplések (RR-8) szabályai minden napra:
+    - az első ünneplés általános (a `local` mezője null);
+    - helyi ünneplés után nem jön általános;
+    - a helyinél a `scope` a három érték egyike, a `who` nem üres, és a
+      `parts[0]` "info" rész.
+
+    Returns:
+        List[str]: "dátum: leírás" alakú problémák (üres, ha minden rendben)
+
+    >>> ok = {"2026-01-01": {"celebration": [{"local": None}, {"local": {"scope": "terület", "who": ["X"]}, "parts": [{"short_title": "info"}]}]}}
+    >>> find_local_celebration_problems(ok)
+    []
+    >>> rossz = {"2026-01-01": {"celebration": [{"local": {"scope": "x", "who": []}, "parts": []}, {"local": None}]}}
+    >>> len(find_local_celebration_problems(rossz))
+    5
+    """
+    problems: List[str] = []
+    for date_str, day in igenaptar_data.items():
+        seen_local = False
+        for i, cel in enumerate(day.get("celebration", [])):
+            local = cel.get("local")
+            if i == 0 and local is not None:
+                problems.append(f"{date_str}: az első ünneplés nem lehet helyi")
+            if local is None:
+                if seen_local:
+                    problems.append(f"{date_str}: általános ünneplés a helyi után ({cel.get('name')})")
+                continue
+            seen_local = True
+            if local.get("scope") not in LOCAL_SCOPES:
+                problems.append(f"{date_str}: ismeretlen local.scope ({local.get('scope')!r})")
+            if not local.get("who"):
+                problems.append(f"{date_str}: üres local.who ({cel.get('name')})")
+            parts = cel.get("parts") or []
+            if not parts or not isinstance(parts[0], dict) or parts[0].get("short_title") != "info":
+                problems.append(f"{date_str}: a helyi ünneplés parts[0]-ja nem info ({cel.get('name')})")
+    return problems
 
 
 def main():

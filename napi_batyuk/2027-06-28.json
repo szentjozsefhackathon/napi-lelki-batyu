@@ -45,6 +45,7 @@
                     "@Id": "4"
                 }
             ],
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK131Hetfo",
             "readingsId": "06-28",
@@ -194,9 +195,22 @@
                     "@Id": "23"
                 }
             ],
+            "local": {
+                "scope": "templom",
+                "id": null,
+                "who": [
+                    "Gyulafehérvár"
+                ],
+                "note": null
+            },
             "celebrationKey": 1,
             "readingsId": "06-28",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Gyulafehérvár: A székesegyház felszentelése; ünnep."
+                },
                 {
                     "short_title": "szentlecke",
                     "ref": "2Tim 2,22b-26",

@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "readingsId": "AEVK27",
             "parts": [
@@ -153,9 +154,22 @@
                     "@Id": "9"
                 }
             ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "ferences templomok"
+                ],
+                "note": "a rendalapító ünnepe"
+            },
             "celebrationKey": 1,
             "readingsId": "10-04",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferences templomok: Assisi Szent Ferenc, a rendalapító ünnepe; főünnep."
+                },
                 {
                     "short_title": "szentlecke",
                     "ref": "Gal 6,14-18",

@@ -37,6 +37,7 @@
                     "@Id": "10"
                 }
             ],
+            "local": null,
             "celebrationKey": 0,
             "readingsId": "11-05",
             "parts": [
@@ -130,6 +131,190 @@
             ],
             "dayOfPenance": 0,
             "gloria": "Dicsőség",
+            "credo": ""
+        },
+        {
+            "dateISO": "2025-11-05",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "31",
+            "dayofWeek": 3,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Szent Imre herceg",
+            "readingsBreviarId": "5.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Szent Imre herceg (tetszés szerinti emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "szent férfiak",
+                    "@Id": "10"
+                }
+            ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Nagyszombat",
+                    "Besztercebánya",
+                    "Nyitra",
+                    "Rozsnyó"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK313Szerda",
+            "readingsId": "11-05",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Nagyszombat, Besztercebánya, Nyitra és Rozsnyó: Szent Imre herceg; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 13,8-10",
+                    "teaser": "A törvény tökéletes teljesítése a szeretet. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből ",
+                    "text": "Testvéreim! <br>\nNe tartozzatok senkinek semmivel, csak kölcsönös szeretettel! Mert aki a másikat szereti, teljesíti a többi parancsot is. Hiszen a parancsok: „Ne ölj, ne törj házasságot, ne lopj, a másét ne kívánd”, és ami egyéb parancs még van, ebben az egyben foglalhatók össze: „Szeresd felebarátodat, mint önmagadat!”<br>\nA szeretet nem tesz rosszat felebarátjának. A törvény teljessége tehát a szeretet.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 111,1-2.4-5.9",
+                    "response": "Boldog az az ember, * aki irgalmas szívvel segíti társait.",
+                    "responseRef": "5a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Boldog ember, aki féli az Urat, * aki az Úr törvényében örömét leli.<br>\nHatalmas lesz ivadéka a földön, * áldott lesz az igazak nemzetsége.",
+                        "Az igaz világít, mint fény a sötétségben, * igazságos, jóságos és irgalmas.<br>\nBoldog ember, aki irgalmas, † és szívesen ad kölcsön, * aki a törvény szerint intézi minden dolgát.",
+                        "Bőséges adományt oszt a szegényeknek, † igazsága megmarad örökre, * feje dicsőségesen felemelkedik."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Boldog az az ember, * aki irgalmas szívvel segíti társait.</b> (5a. vers.)<br>\nElőénekes: Boldog ember, aki féli az Urat, * aki az Úr törvényében örömét leli.<br>\nHatalmas lesz ivadéka a földön, * áldott lesz az igazak nemzetsége.<br>\nHívek: <b>Boldog az az ember, * aki irgalmas szívvel segíti társait.</b><br>\nE: Az igaz világít, mint fény a sötétségben, * igazságos, jóságos és irgalmas.<br>\nBoldog ember, aki irgalmas, † és szívesen ad kölcsön, * aki a törvény szerint intézi minden dolgát.<br>\nH: <b>Boldog az az ember, * aki irgalmas szívvel segíti társait.</b><br>\nE: Bőséges adományt oszt a szegényeknek, † igazsága megmarad örökre, * feje dicsőségesen felemelkedik.<br>\nH: <b>Boldog az az ember, * aki irgalmas szívvel segíti társait.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "1Pét 4,14",
+                    "text": "Boldogok vagytok, ha gyalázatot szenvedtek Krisztusért, * mert Isten Lelke nyugszik rajtatok. 1Pét 4,14 – 10. tónus.",
+                    "tone": "10",
+                    "teaser": "Boldogok vagytok, ha gyalázatot szenvedtek Krisztusért, * mert Isten Lelke nyugszik rajtatok.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 14,25-33",
+                    "teaser": "Csak az lehet Jézus tanítványa, aki vele együtt vállalja a keresztet is.",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben amikor Jézust nagy népsokaság követte, ő hozzájuk fordult, és így szólt: „Aki hozzám jön, de nem gyűlöli apját, anyját, feleségét, gyermekeit, fivérét és nővéreit, sőt még saját magát is, nem lehet az én tanítványom.<br>\nAki tehát nem hordozza keresztjét, és nem így követ engem, nem lehet az én tanítványom. Ha valaki közületek tornyot akar építeni, vajon nem ül le előbb, hogy kiszámítsa a költségeket, hogy van-e miből befejeznie? Mert ha az alapokat lerakta, de (az építkezést) befejezni nem tudta, mindenki, aki csak látja, gúnyolni kezdi: »Ez az ember építkezésbe fogott, de nem tudta befejezni.«<br>\nVagy, ha egy király hadba vonul egy másik király ellen, előbb leül és számot vet, vajon a maga tízezer katonájával szembe tud-e szállni azzal, aki húszezerrel jön ellene? Mert ha nem, követséget küld hozzá, amikor még messze van, és békét kér tőle.<br>\nTehát mindaz, aki közületek nem mond le mindarról, amije van, nem lehet az én tanítványom.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Nagyszombat, Besztercebánya, Nyitra és Rozsnyó: Szent Imre herceg; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "kezdőének",
+                    "text": "Virul az igaz, akár a pálma,\ns úgy növekszik, mint a Libanon cédrusa.\nAz Úr házában van elültetve,\nIstenének csarnokában bont virágot.\n(Zsolt 91,13-14)",
+                    "title": null
+                },
+                {
+                    "short_title": "könyörgés",
+                    "text": "Istenünk, te Szent Imrét\ntündöklő ifjúságában emelted szentjeid társaságába,\nmiután sugallatodra neked szentelte életét.\nEngedd, hogy mindenkor közbenjáró segítőnk legyen nálad.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké.",
+                    "title": null
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bölcs 4,7-15",
+                    "teaser": "Az élet igazi értékét nem a hosszú, hanem a feddhetetlen tiszta élet adja. ",
+                    "title": "OLVASMÁNY a Bölcsesség könyvéből\t",
+                    "text": "Az igaz ember akkor is elnyeri a teljes boldogságot, ha fiatalon ragadja el a halál. Az emberi élet értékét ugyanis nem a hosszú öregkor adja meg, és nem az évek számával mérik érdemét. A lelki bölcsesség az igazi ősz haj: a feddhetetlen tiszta élet az igazi öregség. Az Isten kedvét találta benne: szerette és magához vette őt a bűnösök közül, akiknek körében élt. Kiragadta őt közülük, hogy a gonoszság meg ne rontsa gondolkodását, és a hamisság meg ne fertőzze lelkületét. A bűnös élet káprázata ugyanis elvakít, hogy ne lássuk a jót; a szenvedély szédülete elsodorja az ártatlan lelket. Fiatalon halt meg, mégis teljes életpályát futott be. Lelke kedves volt az Isten előtt, azért sietve kimentette őt a bűnösök közül. Az emberek látják ezt, de nem értik, és szívükben sem érzik, hogy Isten jóságos és irgalmas szentjeihez, és választottainak életére gondot visel. Az elhunyt igaz elítéli az életben maradt gonoszokat. A hamar tökéletessé lett ifjúkor pedig a bűnös életét. Látják ugyanis a bölcsnek végét, de nem értik, mit rendelt felőle az Úr, és miért helyezte őt az Úr biztonságba.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,9.10.11.12.13.14",
+                    "response": "Én Uram, Istenem, * taníts meg tetszésed szerint élnem!",
+                    "responseRef": "12b. vers",
+                    "tone": "4 g",
+                    "verses": [
+                        "Hogyan tisztíthatja meg útját az ifjú? * Úgy, hogy megtartja tanításodat.<br>\nEgész szívemből téged kereslek, * ne engedd, hogy parancsaidtól eltérjek.",
+                        "Szívem mélyére rejtem szavadat, * nehogy vétkezzem ellened.<br>\nÁldott vagy, Uram, Istenem, * taníts meg igazságaidra engem!",
+                        "Elsorolom ajkammal * szádnak minden rendelését.<br>\nVégzéseid útján nagyobb örömre találok, * mint bármilyen gazdagságban."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Én Uram, Istenem, * taníts meg tetszésed szerint élnem!</b> (12b. vers. - 4 g. tónus.)<br>\nElőénekes: Hogyan tisztíthatja meg útját az ifjú? * Úgy, hogy megtartja tanításodat.<br>\nEgész szívemből téged kereslek, * ne engedd, hogy parancsaidtól eltérjek.<br>\nHívek: <b>Én Uram, Istenem, * taníts meg tetszésed szerint élnem!</b><br>\nE: Szívem mélyére rejtem szavadat, * nehogy vétkezzem ellened.<br>\nÁldott vagy, Uram, Istenem, * taníts meg igazságaidra engem!<br>\nH: <b>Én Uram, Istenem, * taníts meg tetszésed szerint élnem!</b><br>\nE: Elsorolom ajkammal * szádnak minden rendelését.<br>\nVégzéseid útján nagyobb örömre találok, * mint bármilyen gazdagságban.<br>\nH: <b>Én Uram, Istenem, * taníts meg tetszésed szerint élnem!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 8,28-30",
+                    "teaser": "Isten arra rendelt minket, hogy fiának képmását öltsük magunkra.",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nTudjuk, hogy az Istent szeretőknek minden a javukra válik, hiszen ő saját elhatározásából választotta ki őket. Akiket ugyanis előre ismert, azokat eleve arra rendelte, hogy Fiának képmását öltsék magukra. Így lesz ő elsőszülött a sok testvér között.<br>\nAkiket előre erre rendelt, azokat meg is hívta, akiket meghívott, azokat igazzá tette, akiket pedig igazzá tett, azokat meg is dicsőítette.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Lk 21,36",
+                    "text": "Imádkozva virrasszatok szüntelen, * hogy az Emberfia elé méltón álljatok. Lk 21,36 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Imádkozva virrasszatok szüntelen, * hogy az Emberfia elé méltón álljatok.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 12,35-40",
+                    "teaser": "Álljatok mindig készen! ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Abban az időben Jézus így szólt tanítványaihoz: „Csípőtök legyen felövezve, kezetekben pedig égő gyertya legyen. Hasonlítsatok az olyan emberekhez, akik urukra várnak, hogy mihelyt megérkezik a menyegzőről és zörget, rögtön ajtót nyissanak neki.<br>\nBoldogok azok a szolgák, akiket uruk megérkezésekor ébren talál. Bizony, mondom nektek, felövezi magát, asztalhoz ülteti őket, körüljár és felszolgál nekik. És ha a második vagy a harmadik őrváltáskor érkezve is így találja őket, boldogok azok a szolgák.<br>\nGondoljátok meg: ha tudná a házigazda, hogy melyik órában jön a tolvaj, nem engedné betörni házába. Éberen várjátok tehát az Emberfiát, mert eljön abban az órában, amikor nem is gondoljátok.”",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "egyetemes könyörgések",
+                    "title": "21. SZENT IMRE HERCEGRŐL (november 5.)",
+                    "text": "Pap: Testvéreim, kérjük Istent, hogy Szent Imrének, a magyar ifjúság első szent virágának közbenjárására hallgassa meg imádságunkat!<br>\n<br>\nLektor: 1. Hogy főpásztoraink és papjaink ébren tartsák ifjúságunkban az igazlelkűség és a tiszta élet szeretetét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Hogy ifjúságunk Szent Imre példáján nevelődjék műveltségre és munkás életre!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Hogy mindnyájan kövessük Szent Imrét Egyházunk és Hazánk szeretetében!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Hogy egyházközségünk családjai az első szent magyar családban lássanak példaképet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Hogy az életük virágjában elhunyt ifjú testvéreink örök boldogságra jussanak!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, mentsd meg ifjúságunkat a bűn káprázatától és a szenvedély mámorától, hogy tiszta elmével megismerje az igazat, és bátor lélekkel kövesse a jót! Krisztus, a mi Urunk által.<br>\nHívek: Ámen.",
+                    "intro": "Testvéreim, kérjük Istent, hogy Szent Imrének, a magyar ifjúság első szent virágának közbenjárására hallgassa meg imádságunkat!",
+                    "prayers": [
+                        "Hogy főpásztoraink és papjaink ébren tartsák ifjúságunkban az igazlelkűség és a tiszta élet szeretetét!",
+                        "Hogy ifjúságunk Szent Imre példáján nevelődjék műveltségre és munkás életre!",
+                        "Hogy mindnyájan kövessük Szent Imrét Egyházunk és Hazánk szeretetében!",
+                        "Hogy egyházközségünk családjai az első szent magyar családban lássanak példaképet!",
+                        "Hogy az életük virágjában elhunyt ifjú testvéreink örök boldogságra jussanak!"
+                    ],
+                    "outro": "Urunk, mentsd meg ifjúságunkat a bűn káprázatától és a szenvedély mámorától, hogy tiszta elmével megismerje az igazat, és bátor lélekkel kövesse a jót! Krisztus, a mi Urunk által.",
+                    "propria": "szentek könyörgéseiből"
+                },
+                {
+                    "short_title": "felajánló könyörgés",
+                    "text": "Áldozati adományaink felajánlása, Istenünk,\ntisztítson meg minket minden bűntől;\nés Szent Imre herceg közbenjárása által,\nakinek ünnepét üljük,\njussunk el a mennyei haza örökségébe.\nKrisztus, a mi Urunk által.",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozási ének",
+                    "text": "Boldogok a tiszta szívűek, mert meglátják az Istent.\nBoldogok a békességben élők, mert Isten fiainak hívják majd őket.\nBoldogok, akik üldözést szenvednek az igazságért,\nmert övék a mennyek országa.\n(Mt 5,8-10)",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozás utáni könyörgés",
+                    "text": "Istenünk, védd meg népedet minden bajtól,\nhogy Szent Imre közbenjárásával\nel tudjuk kerülni a jelen élet veszélyeit,\nés a jövendő örök dicsőséget megérdemeljük.\nKrisztus, a mi Urunk által.",
+                    "title": null
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
             "credo": ""
         }
     ],

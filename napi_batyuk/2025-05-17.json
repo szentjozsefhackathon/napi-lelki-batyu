@@ -32,6 +32,7 @@
             "colorId": "2",
             "colorText": "fehér",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "HUS046Szombat",
             "readingsId": "HUS046Szombat",
@@ -150,10 +151,23 @@
                     "@Id": "2"
                 }
             ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Szatmári Egyházmegye"
+                ],
+                "note": null
+            },
             "celebrationKey": 1,
             "ferialReadingsId": "HUS046Szombat",
             "readingsId": "05-17",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szatmári Egyházmegye: Boldog Scheffler János püspök és vértanú; emléknap."
+                },
                 {
                     "short_title": "szentlecke",
                     "ref": "ApCsel 13,44-52",
@@ -194,7 +208,13 @@
                     "ending": "Ezek az evangélium igéi."
                 }
             ],
-            "parts2": [],
+            "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szatmári Egyházmegye: Boldog Scheffler János püspök és vértanú; emléknap."
+                }
+            ],
             "parts2cause": "(Vagy) saját olvasmányok",
             "dayOfPenance": 0,
             "gloria": "",

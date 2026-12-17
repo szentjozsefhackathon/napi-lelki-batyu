@@ -37,6 +37,7 @@
                     "@Id": "1"
                 }
             ],
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "ADV013Szerda",
             "readingsId": "12-03",
@@ -142,6 +143,106 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": "(Hitvallás az egyházmegyében van, azon kívül nincs)"
+        },
+        {
+            "dateISO": "2025-12-03",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "1",
+            "dayofWeek": 3,
+            "weekOfPsalter": "1",
+            "season": "0",
+            "seasonText": "adventi idő",
+            "typeLocal": null,
+            "level": "4",
+            "required": "1",
+            "name": "Xavéri Szent Ferenc áldozópap",
+            "readingsBreviarId": "3.12.",
+            "volumeOfBreviary": "I",
+            "celebrationType": "főünnep",
+            "title": "Xavéri Szent Ferenc áldozópap (főünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "lelkipásztorok – papok",
+                    "@Id": "1"
+                }
+            ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Besztercebányai Egyházmegye"
+                ],
+                "note": "az egyházmegye védőszentje"
+            },
+            "celebrationKey": 1,
+            "readingsId": "12-03",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Besztercebányai Egyházmegye: Xavéri Szent Ferenc áldozópap, az egyházmegye védőszentje; főünnep."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Kor 9,16-19.22-23",
+                    "teaser": "Jaj nekem, ha nem hirdetem az evangéliumot! ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből",
+                    "text": "Testvéreim! <br>\nHogy az evangéliumot hirdetem, azzal nem dicsekedhetem, hiszen ez kényszerű kötelességem. Jaj nekem ugyanis, ha nem hirdetem az evangéliumot!<br>\nHa önszántamból teszem, jutalmam lesz, ha nem önszántamból, csak megbízott hivatalnok vagyok. Mi tehát a jutalmam? Az, hogy mint az evangélium hirdetője, ingyen nyújtsam az evangéliumot, és ne éljek az evangéliumban gyökerező jogommal.<br>\nBár mindenkitől független voltam, mégis mindenkinek szolgája lettem, hogy minél több embert megnyerjek. A gyöngék közt gyönge lettem, hogy megnyerjem a gyöngéket. Mindenkinek mindene lettem, hogy mindenkit üdvösségre vezessek. Mindezt az evangéliumért teszem, hogy nekem is részem legyen benne.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 116,1.2",
+                    "response": "Menjetek el az egész világra, * és hirdessétek az evangéliumot!",
+                    "responseRef": "Mk 16,15",
+                    "tone": null,
+                    "verses": [
+                        "Dicsérjétek az Urat, minden népek, * magasztaljátok őt, minden nemzetek.",
+                        "Mert erős rajtunk az ő irgalma, * s az Úr hűsége örökké megmarad."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b> (Mk 16,15.)<br>\nVagy: <b>Alleluja.</b><br>\nElőénekes: Dicsérjétek az Urat, minden népek, * magasztaljátok őt, minden nemzetek.<br>\nHívek: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b><br>\nVagy: Alleluja.<br>\nE: Mert erős rajtunk az ő irgalma, * s az Úr hűsége örökké megmarad.<br>\nH: <b>Menjetek el az egész világra, * és hirdessétek az evangéliumot!</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 28,19a.20b",
+                    "text": "Jézus mondja: † Menjetek, tegyetek tanítványommá minden népet! * Én veletek vagyok a világ végéig. Mt 28,19a.20b – 5. tónus.",
+                    "tone": "5",
+                    "teaser": "Jézus mondja: † Menjetek, tegyetek tanítványommá minden népet! * Én veletek vagyok a világ végéig.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 16,15-20",
+                    "teaser": "Menjetek el az egész világra és hirdessétek az evangéliumot! ",
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből\t",
+                    "text": "Abban az időben: Jézus megjelent a Tizenegynek, és így szólt hozzájuk:<br>\n„Menjetek el az egész világra, és hirdessétek az evangéliumot minden teremtménynek! Aki hisz és megkeresztelkedik, az üdvözül, aki nem hisz, az elkárhozik. A híveket ezek a jelek fogják kísérni: A nevemben ördögöket űznek ki, új nyelveken beszélnek, kígyókat vehetnek a kezükbe, és ha valami mérget isznak, nem árt nekik. Ráteszik a kezüket a betegekre, és azok meggyógyulnak.”<br>\nAz Úr Jézus, miután ezeket elmondta nekik, felvétetett a mennybe, és helyet foglalt az Isten jobbján. Ők pedig elmentek, és mindenütt hirdették az evangéliumot. Az Úr együtt munkálkodott velük, és az igehirdetést megerősítette a jelek által, amelyek kísérték őket.",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "egyetemes könyörgések",
+                    "title": "34. A HITHIRDETŐKRŐL",
+                    "text": "Pap: Kérjük, testvéreim, a mindenható Atyaistent, hogy hallgassa meg könyörgésünket a hit terjedéséért!<br>\n<br>\nLektor: 1. Tedd láthatóvá Egyházadat minden ember előtt, mint a hegyen épült várost!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Szüntesd meg a népek között a káros megkülönböztetést és széthúzást az evangélium örömhíre által!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Úgy tölts el minket a hit örömével, hogy megoszthassuk azt embertársainkkal is!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Küldj munkásokat aratásodba: támassz hivatásokat az evangélium hirdetésére!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. (Szent N. érdemeiért és közbenjárására) adj erőt a hithirdetőknek, hogy lelkesedésük és jó példájuk állandó maradjon!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Add, hogy imádsággal és jótékonysággal valamennyien szívünkön viseljük a missziók ügyét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mindenható, örök Isten! Engedd, hogy minden ember megtapasztalja irgalmadat, és eljusson igazságod fényére! A tőled tanult szeretetben teremtsük meg a békét, és jussunk el mindnyájan az örök életre! Krisztus, a mi Urunk által.<br>\nHívek: Ámen.",
+                    "intro": "Kérjük, testvéreim, a mindenható Atyaistent, hogy hallgassa meg könyörgésünket a hit terjedéséért!",
+                    "prayers": [
+                        "Tedd láthatóvá Egyházadat minden ember előtt, mint a hegyen épült várost!",
+                        "Szüntesd meg a népek között a káros megkülönböztetést és széthúzást az evangélium örömhíre által!",
+                        "Úgy tölts el minket a hit örömével, hogy megoszthassuk azt embertársainkkal is!",
+                        "Küldj munkásokat aratásodba: támassz hivatásokat az evangélium hirdetésére!",
+                        "(Szent N. érdemeiért és közbenjárására) adj erőt a hithirdetőknek, hogy lelkesedésük és jó példájuk állandó maradjon!",
+                        "Add, hogy imádsággal és jótékonysággal valamennyien szívünkön viseljük a missziók ügyét!"
+                    ],
+                    "outro": "Mindenható, örök Isten! Engedd, hogy minden ember megtapasztalja irgalmadat, és eljusson igazságod fényére! A tőled tanult szeretetben teremtsük meg a békét, és jussunk el mindnyájan az örök életre! Krisztus, a mi Urunk által.",
+                    "propria": "szentek könyörgéseiből"
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van"
         }
     ],
     "notes": []

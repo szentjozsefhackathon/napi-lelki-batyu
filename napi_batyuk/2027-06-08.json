@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK102Kedd",
             "readingsId": "EVK102Kedd",
@@ -171,6 +172,7 @@
                     "@Id": "11"
                 }
             ],
+            "local": null,
             "celebrationKey": 1,
             "ferialReadingsId": "EVK102Kedd",
             "readingsId": "06-08",
@@ -309,10 +311,23 @@
                     "@Id": "9"
                 }
             ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Esztergom-Budapesti Főegyházmegye"
+                ],
+                "note": null
+            },
             "celebrationKey": 2,
             "ferialReadingsId": "EVK102Kedd",
             "readingsId": "06-08",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Esztergom-Budapesti Főegyházmegye: Boldog Sándor István; tetszés szerinti emléknap."
+                },
                 {
                     "short_title": "szentlecke",
                     "ref": "2Kor 1,18-22",
@@ -353,7 +368,13 @@
                     "ending": "Ezek az evangélium igéi."
                 }
             ],
-            "parts2": [],
+            "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Esztergom-Budapesti Főegyházmegye: Boldog Sándor István; tetszés szerinti emléknap."
+                }
+            ],
             "parts2cause": "(Vagy) saját olvasmányok",
             "dayOfPenance": 0,
             "gloria": "",

@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK024Csutortok",
             "readingsId": "EVK024Csutortok",
@@ -172,10 +173,23 @@
                     "@Id": "2"
                 }
             ],
+            "local": {
+                "scope": "templom",
+                "id": null,
+                "who": [
+                    "Pozsonyi főszékesegyház"
+                ],
+                "note": null
+            },
             "celebrationKey": 1,
             "ferialReadingsId": "EVK024Csutortok",
             "readingsId": "01-23",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Pozsonyi főszékesegyház: Alamizsnás Szent János; emléknap."
+                },
                 {
                     "short_title": "szentlecke",
                     "ref": "Zsid 7,25-8,6",
@@ -217,7 +231,13 @@
                     "ending": "Ezek az evangélium igéi."
                 }
             ],
-            "parts2": [],
+            "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Pozsonyi főszékesegyház: Alamizsnás Szent János; emléknap."
+                }
+            ],
             "parts2cause": "(Vagy) saját olvasmányok",
             "dayOfPenance": 0,
             "gloria": "",

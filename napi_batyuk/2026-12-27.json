@@ -32,6 +32,7 @@
             "colorId": "2",
             "colorText": "fehér",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "readingsId": "BKAR01",
             "parts": [
@@ -160,9 +161,22 @@
                     "@Id": "5"
                 }
             ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Egri Főegyházmegye"
+                ],
+                "note": "a főegyházmegye védőszentje"
+            },
             "celebrationKey": 1,
             "readingsId": "12-27",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Egri Főegyházmegye: Szent János apostol és evangélista, a főegyházmegye védőszentje; főünnep."
+                },
                 {
                     "short_title": "kezdőének",
                     "text": "Ő az a János, aki az utolsó vacsorán az Úr mellett foglalt helyet.\nBoldog apostol, mert megnyíltak előtte a mennyország titkai,\nés az egész földkerekségen hirdette az örök élet igéit.\n<br><br><i>Vagy:</i><br>\nSzólásra nyitotta ajkát az Egyházban,\na bölcsesség és az értelem lelkével töltötte be őt az Úr,\na dicsőség ruháját adta rá. (Sir 15,5)",

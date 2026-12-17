@@ -31,6 +31,8 @@ def main (celebration: Dict[str, Any]) -> str:
         if (
                 ##### Karácsony és Évközi minden vasárnap
                 (dayOfWeek == 0) or (level == "6") or
+                #### Helyi főünnep (RR-8): azon a helyen főünnep, tehát Hitvallás van
+                (level == "4" and celebration.get("local") is not None) or
                 #### Minden 3-as szintű kivéve Halottak napja
                 (level == "3" and name != "Halottak napja") or
                 #### Minden 2-es szintű kivéve ha ....

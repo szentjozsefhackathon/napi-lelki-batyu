@@ -32,6 +32,7 @@
             "colorId": "2",
             "colorText": "fehér",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "HUS046Szombat",
             "readingsId": "HUS046Szombat",
@@ -146,6 +147,7 @@
                     "@Id": "6"
                 }
             ],
+            "local": null,
             "celebrationKey": 1,
             "ferialReadingsId": "HUS046Szombat",
             "readingsId": "04-24",
@@ -281,6 +283,7 @@
                     "@Id": "1"
                 }
             ],
+            "local": null,
             "celebrationKey": 2,
             "ferialReadingsId": "HUS046Szombat",
             "readingsId": "04-24",
@@ -430,9 +433,22 @@
                     "@Id": "23"
                 }
             ],
+            "local": {
+                "scope": "templom",
+                "id": null,
+                "who": [
+                    "Temesvár"
+                ],
+                "note": null
+            },
             "celebrationKey": 3,
             "readingsId": "04-24",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Temesvár: A székesegyház felszentelése; ünnep."
+                },
                 {
                     "short_title": "info",
                     "teaser": "Olvasmányok a templomszentelés évfordulójáról.",

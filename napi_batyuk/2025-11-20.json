@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK334Csutortok",
             "readingsId": "EVK334Csutortok",
@@ -169,10 +170,23 @@
                     "@Id": "11"
                 }
             ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Kassai Főegyházmegye"
+                ],
+                "note": null
+            },
             "celebrationKey": 1,
             "ferialReadingsId": "EVK334Csutortok",
             "readingsId": "11-20",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Kassai Főegyházmegye: Boldog Kolesar Anna szűz és vértanú; emléknap."
+                },
                 {
                     "short_title": "olvasmány",
                     "ref": "1Mak 2,15-29",
@@ -213,7 +227,13 @@
                     "ending": "Ezek az evangélium igéi."
                 }
             ],
-            "parts2": [],
+            "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Kassai Főegyházmegye: Boldog Kolesar Anna szűz és vértanú; emléknap."
+                }
+            ],
             "parts2cause": "(Vagy) saját olvasmányok",
             "dayOfPenance": 0,
             "gloria": "",
@@ -244,9 +264,23 @@
                     "@Id": "23"
                 }
             ],
+            "local": {
+                "scope": "templom",
+                "id": null,
+                "who": [
+                    "Nyitra"
+                ],
+                "note": null
+            },
             "celebrationKey": 2,
             "readingsId": "11-20",
-            "parts": [],
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Nyitra: A székesegyház felszentelése; ünnep."
+                }
+            ],
             "dayOfPenance": 0,
             "gloria": "Dicsőség",
             "credo": "(Hitvallás a székesegyházban van, azon kívül nincs)"

@@ -1,0 +1,151 @@
+{
+  "_megjegyzes": "A breviar.sk typeLocal szövegei → helyi ünneplések. A 'hely' listában a 'who' mindig lista; az '@nev_elotag' jelentése: az ünneplés nevének a ':' előtti része (pl. 'Pozsony: a székesegyház felszentelése' → 'Pozsony'). 'scope': terület | templom | közösség. 'rang': a helyi ünneplés breviar-szintje (4 főünnep, 8 ünnep, 11 emléknap, 12 tetszés szerinti emléknap). Ha a nyers elem szintje már 4, 8 vagy 11 (vagy 12 és a rang null), az elem maga a helyi ünneplés, és a rang a nyers szintje; a rang akkor kell, ha a helyi ünneplést az általános elem másolataként kell létrehozni. Ha a helyi rang típusa megegyezik az általánosével, nem készül külön ünneplés.",
+  "nem_helyi": [
+    "Karácsony nyolcada – Kiskarácsony",
+    "Húsvét 2. vasárnapja – Az Isteni Irgalmasság vasárnapja"
+  ],
+  "helyi": [
+    { "szoveg": "A pozsonyi főszékesegyházban",
+      "hely": [ { "scope": "templom", "who": ["Pozsonyi főszékesegyház"], "note": null, "rang": null } ] },
+
+    { "szoveg": "A Szabadkai Egyházmegyében",
+      "hely": [ { "scope": "terület", "who": ["Szabadkai Egyházmegye"], "note": "az egyházmegye fővédőszentje", "rang": null } ] },
+
+    { "szoveg": "A székesegyházban; főünnep",
+      "hely": [ { "scope": "templom", "who": ["@nev_elotag"], "note": null, "rang": null } ] },
+
+    { "szoveg": "A Győri Egyházmegyében",
+      "hely": [ { "scope": "terület", "who": ["Győri Egyházmegye"], "note": null, "rang": null } ] },
+
+    { "szoveg": "Az Esztergom-Budapesti Főegyházmegyében: a főegyházmegye védőszentje; főünnep",
+      "hely": [ { "scope": "terület", "who": ["Esztergom-Budapesti Főegyházmegye"], "note": "a főegyházmegye védőszentje", "rang": "4" } ] },
+
+    { "szoveg": "A Veszprémi Főegyházmegyében: a főegyházmegye társvédőszentje; főünnep",
+      "hely": [ { "scope": "terület", "who": ["Veszprémi Főegyházmegye"], "note": "a főegyházmegye társvédőszentje", "rang": "4" } ] },
+
+    { "szoveg": "A bazilika-főszékesegyházban: főünnep",
+      "hely": [ { "scope": "templom", "who": ["@nev_elotag"], "note": null, "rang": null } ] },
+
+    { "szoveg": "Az Esztergom-Budapesti Főegyházmegyében\n és a szlovákiai egyházmegyékben",
+      "hely": [ { "scope": "terület", "who": ["Esztergom-Budapesti Főegyházmegye", "szlovákiai egyházmegyék"], "note": null, "rang": null } ] },
+
+    { "szoveg": "A szlovákiai egyházmegyékben: emléknap\nA Rozsnyói Egyházmegyében: az egyházmegye védőszentje; főünnep",
+      "hely": [
+        { "scope": "terület", "who": ["szlovákiai egyházmegyék"], "note": "emléknap", "rang": "11" },
+        { "scope": "terület", "who": ["Rozsnyói Egyházmegye"], "note": "az egyházmegye védőszentje", "rang": "4" }
+      ] },
+
+    { "szoveg": "A Szatmári Egyházmegyében",
+      "hely": [ { "scope": "terület", "who": ["Szatmári Egyházmegye"], "note": null, "rang": null } ],
+      "megjegyzes": "A nyers adatban 2027-05-17-én a 'Szűz Mária az Egyház Anyja' (és a votív mise) a Szatmári szöveget kapta: rang nélküli szöveg általános elemen, ezért a generátor figyelmeztet és kihagyja." },
+
+    { "szoveg": "A Szombathelyi Egyházmegyében",
+      "hely": [ { "scope": "terület", "who": ["Szombathelyi Egyházmegye"], "note": null, "rang": null } ] },
+
+    { "szoveg": "A Szombathelyi Egyházmegyében\n és a Pannonhalmi Területi Apátságban",
+      "hely": [ { "scope": "terület", "who": ["Szombathelyi Egyházmegye", "Pannonhalmi Területi Apátság"], "note": null, "rang": null } ] },
+
+    { "szoveg": "A Rozsnyói Egyházmegyében",
+      "hely": [ { "scope": "terület", "who": ["Rozsnyói Egyházmegye"], "note": null, "rang": null } ] },
+
+    { "szoveg": "A Nagyszombati Főegyházmegyében: a főegyházmegye fővédőszentje; főünnep",
+      "hely": [ { "scope": "terület", "who": ["Nagyszombati Főegyházmegye"], "note": "a főegyházmegye fővédőszentje", "rang": "4" } ] },
+
+    { "szoveg": "Debrecen-Nyíregyháza, Kaposvár és Nagyvárad: Az egyházmegye védőszentje; főünnep.\nBesztercebánya, Nagyszombat, Nyitra és Rozsnyó: tetszés szerinti emléknap",
+      "hely": [
+        { "scope": "terület", "who": ["Debrecen-Nyíregyháza", "Kaposvár", "Nagyvárad"], "note": "az egyházmegye védőszentje", "rang": "4" },
+        { "scope": "terület", "who": ["Besztercebánya", "Nagyszombat", "Nyitra", "Rozsnyó"], "note": "tetszés szerinti emléknap", "rang": "12" }
+      ] },
+
+    { "szoveg": "A Pécsi Egyházmegyében: az egyházmegye védőszentje; főünnep",
+      "hely": [ { "scope": "terület", "who": ["Pécsi Egyházmegye"], "note": "az egyházmegye védőszentje", "rang": "4" } ] },
+
+    { "szoveg": "A Muraszombati és a szlovákiai egyházmegyékben)\n(A Muraszombati Egyházmegyében: az egyházmegye védőszentjei; főünnep",
+      "hely": [ { "scope": "terület", "who": ["Muraszombati Egyházmegye"], "note": "az egyházmegye védőszentjei", "rang": "4" } ],
+      "megjegyzes": "A nyers szöveg zárójele hibás. Csak a Muraszombati rész szerepel, a szlovákiai egyházmegyékről a szöveg nem mond rangot." },
+
+    { "szoveg": "A Pannonhalmi Területi Főapátságban: főünnep",
+      "hely": [ { "scope": "terület", "who": ["Pannonhalmi Területi Főapátság"], "note": null, "rang": "4" } ] },
+
+    { "szoveg": "A Nyitrai Egyházmegyében: főünnep",
+      "hely": [ { "scope": "terület", "who": ["Nyitrai Egyházmegye"], "note": null, "rang": "4" } ] },
+
+    { "szoveg": "A Veszprémi Főegyházmegyében: Szent Anna, a főegyházmegye védőszentje; főünnep",
+      "hely": [ { "scope": "terület", "who": ["Veszprémi Főegyházmegye"], "note": "Szent Anna, a főegyházmegye védőszentje", "rang": "4" } ] },
+
+    { "szoveg": "A szlovákiai egyházmegyékben",
+      "hely": [ { "scope": "terület", "who": ["szlovákiai egyházmegyék"], "note": null, "rang": null } ] },
+
+    { "szoveg": "Győr és Székesfehérvár: az egyházmegye védőszentje; főünnep",
+      "hely": [ { "scope": "terület", "who": ["Győri Egyházmegye", "Székesfehérvári Egyházmegye"], "note": "az egyházmegye védőszentje", "rang": "4" } ] },
+
+    { "szoveg": "Kalocsa-Kecskemét és Szatmár: a (fő)egyházmegye védőszentje; főünnep",
+      "hely": [ { "scope": "terület", "who": ["Kalocsa-Kecskeméti Főegyházmegye", "Szatmári Egyházmegye"], "note": "a (fő)egyházmegye védőszentje", "rang": "4" } ] },
+
+    { "szoveg": "A főszékesegyházban; főünnep",
+      "hely": [ { "scope": "templom", "who": ["@nev_elotag"], "note": null, "rang": null } ] },
+
+    { "szoveg": "A bazilikában; főünnep",
+      "hely": [ { "scope": "templom", "who": ["@nev_elotag"], "note": null, "rang": null } ] },
+
+    { "szoveg": "A szlovákiai egyházmegyékben: emléknap",
+      "hely": [ { "scope": "terület", "who": ["szlovákiai egyházmegyék"], "note": "emléknap", "rang": "11" } ] },
+
+    { "szoveg": "A szlovákiai egyházmegyékben: Szlovákia főpátrónája; főünnep",
+      "hely": [ { "scope": "terület", "who": ["szlovákiai egyházmegyék"], "note": "Szlovákia főpátrónája", "rang": "4" } ] },
+
+    { "szoveg": "A Nyitrai Egyházmegyében",
+      "hely": [ { "scope": "terület", "who": ["Nyitrai Egyházmegye"], "note": null, "rang": null } ] },
+
+    { "szoveg": "Szeged-Csanád, Temesvár és Nagybecskerek: az egyházmegye védőszentje; főünnep",
+      "hely": [ { "scope": "terület", "who": ["Szeged-Csanádi Egyházmegye", "Temesvári Egyházmegye", "Nagybecskereki Egyházmegye"], "note": "az egyházmegye védőszentje", "rang": "4" } ] },
+
+    { "szoveg": "Vác és Gyulafehérvár: Szent Mihály főangyal, az egyházmegye védőszentje; főünnep",
+      "hely": [ { "scope": "terület", "who": ["Váci Egyházmegye", "Gyulafehérvári Főegyházmegye"], "note": "Szent Mihály főangyal, az egyházmegye védőszentje", "rang": "4" } ] },
+
+    { "szoveg": "A Nagyváradi Egyházmegyében",
+      "hely": [ { "scope": "terület", "who": ["Nagyváradi Egyházmegye"], "note": null, "rang": null } ] },
+
+    { "szoveg": "A ferences templomokban: a rendalapító ünnepe; főünnep",
+      "hely": [ { "scope": "közösség", "who": ["ferences templomok"], "id": "ofm", "note": "a rendalapító ünnepe", "rang": "4" } ] },
+
+    { "szoveg": "Az Esztergom-Budapesti Főegyházmegyében",
+      "hely": [ { "scope": "terület", "who": ["Esztergom-Budapesti Főegyházmegye"], "note": null, "rang": null } ] },
+
+    { "szoveg": "Katonai Ordinariátus: Az Ordinariátus védőszentje; főünnep",
+      "hely": [ { "scope": "terület", "who": ["Katonai Ordinariátus"], "note": "az Ordinariátus védőszentje", "rang": "4" } ] },
+
+    { "szoveg": "A Pécsi Egyházmegyében: az egyházmegye társvédőszentje; főünnep.\nA szlovákiai egyházmegyékben: tetszés szerinti emléknap",
+      "hely": [
+        { "scope": "terület", "who": ["Pécsi Egyházmegye"], "note": "az egyházmegye társvédőszentje", "rang": "4" },
+        { "scope": "terület", "who": ["szlovákiai egyházmegyék"], "note": "tetszés szerinti emléknap", "rang": "12" }
+      ] },
+
+    { "szoveg": "csak a felszentelt templomokban",
+      "hely": [ { "scope": "templom", "who": ["felszentelt templomok"], "note": "a saját templom felszentelése", "rang": null } ] },
+
+    { "szoveg": "Nagyszombat, Besztercebánya, Nyitra, Rozsnyó: tetszés szerinti emléknap",
+      "hely": [ { "scope": "terület", "who": ["Nagyszombat", "Besztercebánya", "Nyitra", "Rozsnyó"], "note": "tetszés szerinti emléknap", "rang": "12" } ] },
+
+    { "szoveg": "Szombathely, Pannonhalma, Kismarton, Munkács és Pozsony: az egyházmegye/főapátság védőszentje; főünnep",
+      "hely": [ { "scope": "terület", "who": ["Szombathelyi Egyházmegye", "Pannonhalmi Főapátság", "Kismartoni Egyházmegye", "Munkácsi Egyházmegye", "Pozsonyi Egyházmegye"], "note": "az egyházmegye/főapátság védőszentje", "rang": "4" } ] },
+
+    { "szoveg": "Kassai Főegyházmegye",
+      "hely": [ { "scope": "terület", "who": ["Kassai Főegyházmegye"], "note": null, "rang": null } ] },
+
+    { "szoveg": "A Szeged-Csanádi Egyházmegyében",
+      "hely": [ { "scope": "terület", "who": ["Szeged-Csanádi Egyházmegye"], "note": null, "rang": null } ] },
+
+    { "szoveg": "Kassa: a főegyházmegye védőszentje; főünnep",
+      "hely": [ { "scope": "terület", "who": ["Kassai Főegyházmegye"], "note": "a főegyházmegye védőszentje", "rang": "4" } ] },
+
+    { "szoveg": "Besztercebánya: az egyházmegye védőszentje; főünnep",
+      "hely": [ { "scope": "terület", "who": ["Besztercebányai Egyházmegye"], "note": "az egyházmegye védőszentje", "rang": "4" } ] },
+
+    { "szoveg": "Az Egri Főegyházmegyében: a főegyházmegye védőszentje; főünnep",
+      "hely": [ { "scope": "terület", "who": ["Egri Főegyházmegye"], "note": "a főegyházmegye védőszentje", "rang": "4" } ] },
+
+    { "szoveg": "Az Esztergom-Budapesti Főegyházmegyében; emléknap",
+      "hely": [ { "scope": "terület", "who": ["Esztergom-Budapesti Főegyházmegye"], "note": "emléknap", "rang": "11" } ] }
+  ]
+}

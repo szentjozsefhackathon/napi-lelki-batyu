@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "readingsId": "CEVK27",
             "parts": [
@@ -152,9 +153,22 @@
                     "@Id": "23"
                 }
             ],
+            "local": {
+                "scope": "templom",
+                "id": null,
+                "who": [
+                    "Veszprém"
+                ],
+                "note": null
+            },
             "celebrationKey": 1,
             "readingsId": "10-05",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Veszprém: A bazilika-székesegyház felszentelése; főünnep."
+                },
                 {
                     "short_title": "szentlecke",
                     "ref": "Ef 3,14-19",

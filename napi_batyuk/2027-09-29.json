@@ -32,6 +32,7 @@
             "colorId": "2",
             "colorText": "fehér",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "readingsId": "09-29",
             "parts": [
@@ -131,6 +132,140 @@
             "dayOfPenance": 0,
             "gloria": "Dicsőség",
             "credo": "(Hitvallás az egyházmegyében van, azon kívül nincs)"
+        },
+        {
+            "dateISO": "2027-09-29",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "26",
+            "dayofWeek": 3,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "4",
+            "required": "1",
+            "name": "Szent Mihály, Szent Gábor és Szent Rafael főangyalok",
+            "readingsBreviarId": "29.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "főünnep",
+            "title": "Szent Mihály, Szent Gábor és Szent Rafael főangyalok (főünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": null,
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Váci Egyházmegye",
+                    "Gyulafehérvári Főegyházmegye"
+                ],
+                "note": "Szent Mihály főangyal, az egyházmegye védőszentje"
+            },
+            "celebrationKey": 1,
+            "readingsId": "09-29",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Váci Egyházmegye és Gyulafehérvári Főegyházmegye: Szent Mihály, Szent Gábor és Szent Rafael főangyalok, Szent Mihály főangyal, az egyházmegye védőszentje; főünnep."
+                },
+                {
+                    "short_title": "kezdőének",
+                    "text": "Misekönyv 713. oldal<br>Áldjátok az Urat, angyalai, mind,\nti hatalmasok, akik teljesítitek szavát,\nmihelyt parancsának hangját meghalljátok.\n(Vö. Zsolt 102,20)",
+                    "title": null
+                },
+                {
+                    "short_title": "könyörgés",
+                    "text": "Istenünk, te csodálatos bölcsességgel elrendezed\naz angyalok és az emberek szolgálatát.\nEngedd, hogy angyalaid,\nakik a mennyben folytonosan szolgálnak neked,\nitt a földön szüntelenül oltalmazzák életünket.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké.",
+                    "title": null
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Dán 7,9-10.13-14",
+                    "teaser": "Az angyalok ezrei szolgáltak Istennek, és hódoltak előtte. ",
+                    "title": "OLVASMÁNY Dániel próféta könyvéből\t",
+                    "text": "Én, Dániel az éjjeli látomásban láttam, hogy egyszer csak trónokat állítottak fel, és az Ősöreg leült. Ruhája fehér volt, mint a hó, fején a haj tiszta, mint a gyapjú. Trónja lobogó lángból volt, trónja kerekei meg izzó parázsból. Tűzfolyó eredt belőle és folyt tovább. Ezerszer ezren szolgáltak neki, és tízezerszer tízezren álltak előtte, ítéletet tartottak és felnyitották a könyveket.<br>\nLáttam az éjjeli látomásban, hogy íme, az ég felhőin valaki közeledik. Olyan volt, mint az Emberfia. Amikor az Ősöreghez ért, színe elé vezették. Hatalmat, méltóságot és királyságot adott neki. Minden népnek, nemzetnek és nyelvnek neki kellett szolgálnia. Hatalma örök hatalom volt, amely nem enyészik el soha, és királysága nem megy veszendőbe.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 137,1-2a.2bc-3.4-5",
+                    "response": "Angyalaid előtt zsoltárt éneklek, * magasztallak téged, Istenem.",
+                    "responseRef": "1c. vers",
+                    "tone": null,
+                    "verses": [
+                        "Ünnepellek, Uram, szívem mélyéből, * mert meghallgattad ajkam igéit.<br>\nAngyalaid előtt zsoltárt éneklek, * szent templomodban arcra borulok.",
+                        "Szent neved mindig megvallom, * irgalmadért és igaz voltodért.<br>\nAmely napon hozzád kiáltok, hallgass meg engem, * gyarapítsd az erőt lelkemben.",
+                        "Dicsőítsen téged a föld minden királya, * amikor meghallja ajkad szózatát.<br>\nAz Úr útjairól énekeljenek, * mert nagy az Úr dicsősége."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Angyalaid előtt zsoltárt éneklek, * magasztallak téged, Istenem.</b> (1c. vers.)<br>\nElőénekes: Ünnepellek, Uram, szívem mélyéből, * mert meghallgattad ajkam igéit.<br>\nAngyalaid előtt zsoltárt éneklek, * szent templomodban arcra borulok.<br>\nHívek: <b>Angyalaid előtt zsoltárt éneklek, * magasztallak téged, Istenem.</b><br>\nE: Szent neved mindig megvallom, * irgalmadért és igaz voltodért.<br>\nAmely napon hozzád kiáltok, hallgass meg engem, * gyarapítsd az erőt lelkemben.<br>\nH: <b>Angyalaid előtt zsoltárt éneklek, * magasztallak téged, Istenem.</b><br>\nE: Dicsőítsen téged a föld minden királya, * amikor meghallja ajkad szózatát.<br>\nAz Úr útjairól énekeljenek, * mert nagy az Úr dicsősége.<br>\nH: <b>Angyalaid előtt zsoltárt éneklek, * magasztallak téged, Istenem.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Jel 12,7-12a",
+                    "teaser": "Mihály és angyalai harcoltak a sátánnal. ",
+                    "title": "SZENTLECKE a Jelenések könyvéből\t",
+                    "text": "Én, János, láttam, hogy nagy harc támadt a mennyben: Mihály és angyalai harcoltak a sárkány ellen. A sárkány és angyalai védekeztek, de nem tudtak ellenállni, s nem maradt számukra hely a mennyben. Levetették a nagy sárkányt, az őskígyót, aki maga az ördög, a sátán, aki elcsábítja az egész világot. A Földre vetették, s vele együtt letaszították angyalait is.<br>\nEkkor harsány hangot hallottam az égben: „Eljött Istenünk üdvössége, ereje és országa, és Fölkentjének királysága, mert letaszították testvéreink vádlóját, aki éjjel-nappal vádolta őket Istenünk trónja előtt. De legyőzték a Bárány vérével és tanúságuk igéjével. Még életüket sem kímélték mindhalálig!<br>\nEzért örvendezzetek, ti, mennyek, és ti, akik benne laktok!”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Zsolt 102,21",
+                    "text": "Áldjátok az Urat, mind, ti, mennyei seregek: * szolgái, akik akaratát teljesítitek! Zsolt 102,21 – 7 b. tónus.",
+                    "tone": "7 b",
+                    "teaser": "Áldjátok az Urat, mind, ti, mennyei seregek: * szolgái, akik akaratát teljesítitek!",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 1,47-51",
+                    "teaser": "Látni fogjátok, amint az Emberfia felett fel-alá szállnak Isten angyalai. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Egy alkalommal: Amikor Jézus látta, hogy Nátánáel közeledik hozzá, így szólt: „Nézzétek, ez egy igaz izraelita! Nincs benne kétszínűség!”<br>\nNátánáel megkérdezte: „Honnan ismersz engem?” Jézus így felelt: „Még mielőtt Fülöp hívott volna, láttalak a fügefa alatt.” Nátánáel erre elismerte: „Rabbi, te vagy az Isten Fia, te vagy Izrael Királya.”<br>\nJézus így szólt: „Azért hiszel, mert azt mondtam: Láttalak a fügefa alatt. Nagyobb dolgokat is fogsz látni ennél.” Majd így folytatta: „Bizony, bizony, mondom nektek: látni fogjátok, hogy megnyílik az ég, és Isten angyalai fel-alá szállnak az Emberfia felett.”",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "egyetemes könyörgések",
+                    "title": "29. AZ ANGYALOKRÓL",
+                    "text": "Pap: A mennyei seregeket ünnepelve forduljunk, testvéreim, mindnyájunk közös Atyjához, és kérjük, hogy az angyalok által is viselje gondját földi életünknek!<br>\n<br>\nLektor: 1. Küldd, Urunk, Szent Mihály főangyalt, hogy védelmezze az Anyaszentegyházat, és legyen vezérünk lelki küzdelmeinkben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add a hithirdetők mellé Szent Gábor főangyalt, hogy eljusson a világ minden népéhez az üdvösség örömhíre!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Rendeld földi zarándokságunk kísérőjéül Szent Rafael főangyalt, hogy megnyissa lelkünk szemét a te igazságaidra, és orvosolja sebzett lelkünket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Állítsd mindnyájunk mellé őrző angyalaidat, hogy meg ne botoljék lábunk a feléd vezető úton!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Engedd, hogy az ítélet napján szent Fiad jobbjához állítsanak minket az angyalok, és szüntelenül velük zenghessük dicsőséged himnuszát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mennynek és földnek Ura, Istene! Segíts minket, hogy szent angyalaid jelenlétéről soha el ne feledkezzünk, és pártfogásukat élvezve eljussunk országodba, ahol velük együtt szemléljük majd dicsőséges arcodat. Krisztus, a mi Urunk által.<br>\nHívek: Ámen.",
+                    "intro": "A mennyei seregeket ünnepelve forduljunk, testvéreim, mindnyájunk közös Atyjához, és kérjük, hogy az angyalok által is viselje gondját földi életünknek!",
+                    "prayers": [
+                        "Küldd, Urunk, Szent Mihály főangyalt, hogy védelmezze az Anyaszentegyházat, és legyen vezérünk lelki küzdelmeinkben!",
+                        "Add a hithirdetők mellé Szent Gábor főangyalt, hogy eljusson a világ minden népéhez az üdvösség örömhíre!",
+                        "Rendeld földi zarándokságunk kísérőjéül Szent Rafael főangyalt, hogy megnyissa lelkünk szemét a te igazságaidra, és orvosolja sebzett lelkünket!",
+                        "Állítsd mindnyájunk mellé őrző angyalaidat, hogy meg ne botoljék lábunk a feléd vezető úton!",
+                        "Engedd, hogy az ítélet napján szent Fiad jobbjához állítsanak minket az angyalok, és szüntelenül velük zenghessük dicsőséged himnuszát!"
+                    ],
+                    "outro": "Mennynek és földnek Ura, Istene! Segíts minket, hogy szent angyalaid jelenlétéről soha el ne feledkezzünk, és pártfogásukat élvezve eljussunk országodba, ahol velük együtt szemléljük majd dicsőséges arcodat. Krisztus, a mi Urunk által.",
+                    "propria": "szentek könyörgéseiből"
+                },
+                {
+                    "short_title": "felajánló könyörgés",
+                    "text": "Felajánljuk neked, Istenünk, a dicsérő áldozatot,\nés kérve kérünk,\nhogy azt szívesen fogadd,\nangyalaiddal vitesd fölséges színed elé,\nés fordítsd üdvösségünkre.\nKrisztus, a mi Urunk által.",
+                    "title": null
+                },
+                {
+                    "short_title": "prefáció",
+                    "text": "Az angyalokról, Misekönyv 459. oldal",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozási ének",
+                    "text": "Hálát adok neked, Uram, teljes szívemből,\nangyalaid színe előtt magasztallak.\n(Zsolt 137,1)",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozás utáni könyörgés",
+                    "text": "Mennyei kenyérrel tápláltál minket, Urunk, Istenünk.\nEngedd, hogy ennek erejében megújulva\nangyalaidnak hűséges oltalma alatt\nbátran haladjunk előre az üdvösség útján.\nKrisztus, a mi Urunk által. ",
+                    "title": null
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van"
         }
     ],
     "notes": []

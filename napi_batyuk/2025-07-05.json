@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "ferialReadingsId": "EVK136Szombat",
             "readingsId": "EVK136Szombat",
@@ -179,6 +180,7 @@
                     "@Id": "9"
                 }
             ],
+            "local": null,
             "celebrationKey": 1,
             "ferialReadingsId": "EVK136Szombat",
             "readingsId": "07-05",
@@ -312,38 +314,6 @@
             "weekOfPsalter": "1",
             "season": "5",
             "seasonText": "évközi idő",
-            "typeLocal": "A Muraszombati és a szlovákiai egyházmegyékben)\n(A Muraszombati Egyházmegyében: az egyházmegye védőszentjei; főünnep",
-            "level": "4",
-            "required": "1",
-            "name": "Szent Cirill szerzetes és Szent Metód püspök",
-            "readingsBreviarId": "5.7.",
-            "volumeOfBreviary": "III",
-            "celebrationType": "főünnep",
-            "title": "Szent Cirill szerzetes és Szent Metód püspök (főünnep)",
-            "colorId": "2",
-            "colorText": "fehér",
-            "comunia": [
-                {
-                    "#text": "több lelkipásztor",
-                    "@Id": "14"
-                }
-            ],
-            "celebrationKey": 2,
-            "readingsId": "07-05",
-            "parts": [],
-            "dayOfPenance": 0,
-            "gloria": "Dicsőség",
-            "credo": "(Hitvallás az egyházmegyében van, azon kívül nincs)"
-        },
-        {
-            "dateISO": "2025-07-05",
-            "yearLetter": "C",
-            "yearParity": "I",
-            "week": "13",
-            "dayofWeek": 6,
-            "weekOfPsalter": "1",
-            "season": "5",
-            "seasonText": "évközi idő",
             "typeLocal": null,
             "level": "12",
             "required": "1",
@@ -355,7 +325,8 @@
             "colorId": "2",
             "colorText": "fehér",
             "comunia": null,
-            "celebrationKey": 3,
+            "local": null,
+            "celebrationKey": 2,
             "ferialReadingsId": "EVK136Szombat",
             "readingsId": "EVK136Szombat",
             "parts": [
@@ -473,6 +444,52 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2025-07-05",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "13",
+            "dayofWeek": 6,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": "A Muraszombati és a szlovákiai egyházmegyékben)\n(A Muraszombati Egyházmegyében: az egyházmegye védőszentjei; főünnep",
+            "level": "4",
+            "required": "1",
+            "name": "Szent Cirill szerzetes és Szent Metód püspök",
+            "readingsBreviarId": "5.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "főünnep",
+            "title": "Szent Cirill szerzetes és Szent Metód püspök (főünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "#text": "több lelkipásztor",
+                    "@Id": "14"
+                }
+            ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Muraszombati Egyházmegye"
+                ],
+                "note": "az egyházmegye védőszentjei"
+            },
+            "celebrationKey": 3,
+            "readingsId": "07-05",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Muraszombati Egyházmegye: Szent Cirill szerzetes és Szent Metód püspök, az egyházmegye védőszentjei; főünnep."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van"
         }
     ],
     "notes": []

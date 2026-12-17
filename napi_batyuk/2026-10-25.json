@@ -32,6 +32,7 @@
             "colorId": "3",
             "colorText": "zöld",
             "comunia": null,
+            "local": null,
             "celebrationKey": 0,
             "readingsId": "AEVK30",
             "parts": [
@@ -156,9 +157,22 @@
                     "@Id": "9"
                 }
             ],
+            "local": {
+                "scope": "terület",
+                "id": null,
+                "who": [
+                    "Pécsi Egyházmegye"
+                ],
+                "note": "az egyházmegye társvédőszentje"
+            },
             "celebrationKey": 1,
             "readingsId": "10-25",
             "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Pécsi Egyházmegye: Szent Mór püspök, az egyházmegye társvédőszentje; főünnep."
+                },
                 {
                     "short_title": "szentlecke",
                     "ref": "Róm 12,3-13",
