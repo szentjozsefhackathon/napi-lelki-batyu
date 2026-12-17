@@ -10,7 +10,7 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -173,7 +173,25 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Karácsony Utáni 2. Vasárnap",
+                    "local": null
+                },
+                {
+                    "type": "másnapról",
+                    "name": "Jézus szentséges neve Jézus társasága névünnepe",
+                    "local": {
+                        "scope": "közösség",
+                        "id": "sj",
+                        "who": [
+                            "Jezsuiták"
+                        ],
+                        "note": null
+                    }
+                }
+            ]
         },
         "celebration": [
             {
@@ -364,7 +382,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -626,7 +644,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -732,7 +750,13 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Urunk megjelenése (Vízkereszt)",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -839,7 +863,7 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -997,7 +1021,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -1262,7 +1286,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -1479,7 +1503,13 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Urunk megkeresztelkedése",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -1585,7 +1615,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -1742,7 +1772,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -1974,7 +2004,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -2210,7 +2240,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -2505,7 +2535,20 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Janssen Szent Arnold áldozópap",
+                    "local": {
+                        "scope": "közösség",
+                        "id": "svd",
+                        "who": [
+                            "Verbiták"
+                        ],
+                        "note": null
+                    }
+                }
+            ]
         },
         "celebration": [
             {
@@ -2731,7 +2774,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -3140,7 +3183,13 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "évközi 2. vasárnap",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -3471,7 +3520,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -3628,7 +3677,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -3778,7 +3827,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -4040,7 +4089,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -4660,7 +4709,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -4845,7 +4894,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -5398,7 +5447,13 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "évközi 3. vasárnap",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -5820,7 +5875,20 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Szent Pál apostol, az egyházmegye fővédőszentje",
+                    "local": {
+                        "scope": "terület",
+                        "id": null,
+                        "who": [
+                            "Szabadkai Egyházmegye"
+                        ],
+                        "note": "az egyházmegye fővédőszentje"
+                    }
+                }
+            ]
         },
         "celebration": [
             {
@@ -5987,7 +6055,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -6189,7 +6257,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -6393,7 +6461,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -6707,7 +6775,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -6865,7 +6933,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -7084,7 +7152,25 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "évközi 4. vasárnap",
+                    "local": null
+                },
+                {
+                    "type": "másnapról",
+                    "name": "Bosco Szent János áldozópap, a Szalézi Szent Ferenc Társaság, a Segítő Szűz Mária Leányai Intézménye, a Szalézi Munkatársak Egyesülete és a Szűz Mária, a Keresztények Segítsége Egyesülete alapítója",
+                    "local": {
+                        "scope": "közösség",
+                        "id": "sdb",
+                        "who": [
+                            "Szaléziak"
+                        ],
+                        "note": null
+                    }
+                }
+            ]
         },
         "celebration": [
             {
@@ -7599,7 +7685,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -7890,7 +7976,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -8152,7 +8238,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -8330,7 +8416,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -8833,7 +8919,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -9175,7 +9261,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -9389,7 +9475,13 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "évközi 5. vasárnap",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -9565,7 +9657,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -9738,7 +9830,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -10207,7 +10299,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -10465,7 +10557,7 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -10613,7 +10705,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -10881,7 +10973,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -11003,7 +11095,13 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "nagyböjt 1. vasárnapja",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -11125,7 +11223,7 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -11287,7 +11385,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -11505,7 +11603,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -11628,7 +11726,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -11892,7 +11990,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -12014,7 +12112,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -12137,7 +12235,13 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "nagyböjt 2. vasárnapja",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -12259,7 +12363,7 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -12421,7 +12525,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -12568,7 +12672,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -12855,7 +12959,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -13002,7 +13106,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -13171,7 +13275,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -13387,7 +13491,13 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "nagyböjt 3. vasárnapja",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -13594,7 +13704,7 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -13859,7 +13969,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -13982,7 +14092,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -14104,7 +14214,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -14226,7 +14336,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -14605,7 +14715,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -14819,7 +14929,13 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "nagyböjt 4. vasárnapja",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -14941,7 +15057,7 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -15233,7 +15349,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -15591,7 +15707,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -15855,7 +15971,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -16125,7 +16241,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -16247,7 +16363,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -16369,7 +16485,13 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "nagyböjt 5. vasárnapja",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -16491,7 +16613,7 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -16766,7 +16888,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -16920,7 +17042,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -17043,7 +17165,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -17475,7 +17597,13 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Szent József, a Boldogságos Szűz Mária jegyese",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -17854,7 +17982,7 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -18025,7 +18153,13 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Virágvasárnap, vagyis az Úr szenvedésének vasárnapja",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -18147,7 +18281,7 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -18298,7 +18432,7 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -18431,7 +18565,7 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -18564,7 +18698,7 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -18689,7 +18823,7 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -18876,7 +19010,7 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -18966,7 +19100,13 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": "vigília"
+            "anticipatedMass": [
+                {
+                    "type": "vigília",
+                    "name": "Húsvétvasárnap, Urunk feltámadásának ünnepe - Húsvéti vigília",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -19019,7 +19159,7 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -19466,7 +19606,7 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -19603,7 +19743,7 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -19739,7 +19879,7 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -19876,7 +20016,7 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -20012,7 +20152,7 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -20148,7 +20288,13 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Vasárnap Húsvét nyolcadában",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -20284,7 +20430,7 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -20460,7 +20606,7 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -20600,7 +20746,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -20737,7 +20883,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -20922,7 +21068,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -21059,7 +21205,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -21196,7 +21342,13 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "húsvét 3. vasárnapja",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -21333,7 +21485,7 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -21484,7 +21636,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -21621,7 +21773,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -21925,7 +22077,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -22062,7 +22214,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -22201,7 +22353,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -22337,7 +22489,13 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "húsvét 4. vasárnapja",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -22474,7 +22632,7 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -22631,7 +22789,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -22782,7 +22940,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -22919,7 +23077,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -23316,7 +23474,20 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Szent Adalbert (Béla) püspök és vértanú",
+                    "local": {
+                        "scope": "terület",
+                        "id": null,
+                        "who": [
+                            "Esztergom-Budapesti Főegyházmegye"
+                        ],
+                        "note": "a főegyházmegye védőszentje"
+                    }
+                }
+            ]
         },
         "celebration": [
             {
@@ -23506,7 +23677,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -23936,7 +24107,13 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "húsvét 5. vasárnapja",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -24621,7 +24798,7 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -24783,7 +24960,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -24920,7 +25097,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -25152,7 +25329,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -25683,7 +25860,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -25822,7 +25999,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -26099,7 +26276,13 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "húsvét 6. vasárnapja",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -26377,7 +26560,7 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -26539,7 +26722,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -26684,7 +26867,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -27246,7 +27429,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -27384,7 +27567,20 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Boldog Gizella királyné",
+                    "local": {
+                        "scope": "terület",
+                        "id": null,
+                        "who": [
+                            "Veszprémi Főegyházmegye"
+                        ],
+                        "note": "a főegyházmegye társvédőszentje"
+                    }
+                }
+            ]
         },
         "celebration": [
             {
@@ -27574,7 +27770,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -28066,7 +28262,13 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Urunk mennybemenetele",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -28348,7 +28550,7 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -28519,7 +28721,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -28758,7 +28960,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -28998,7 +29200,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -29512,7 +29714,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -29934,7 +30136,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -30071,7 +30273,13 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": "vigília"
+            "anticipatedMass": [
+                {
+                    "type": "vigília",
+                    "name": "Pünkösd, vigília mise",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -30297,7 +30505,7 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -30617,7 +30825,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -30873,7 +31081,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -31397,7 +31605,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -31567,7 +31775,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -31692,7 +31900,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -32032,7 +32240,13 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Szentháromság vasárnapja",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -32600,7 +32814,7 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -32757,7 +32971,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -33070,7 +33284,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -33691,7 +33905,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -33856,7 +34070,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -34189,7 +34403,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -34451,7 +34665,13 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Krisztus Szent Teste és Vére",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -35012,7 +35232,7 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -35173,7 +35393,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -35340,7 +35560,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -35498,7 +35718,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -35807,7 +36027,13 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Jézus Szent Szíve",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -35964,7 +36190,7 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -36104,7 +36330,13 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "évközi 10. vasárnap",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -36368,7 +36600,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -36525,7 +36757,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -36693,7 +36925,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -37303,7 +37535,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -37708,7 +37940,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -37875,7 +38107,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -38033,7 +38265,37 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "évközi 11. vasárnap",
+                    "local": null
+                },
+                {
+                    "type": "másnapról",
+                    "name": "Pasarét: a templom búcsúünnepe (Páduaui Szent Antal)",
+                    "local": {
+                        "scope": "templom",
+                        "id": "ofm",
+                        "who": [
+                            "Pasarét"
+                        ],
+                        "note": "ferencesek temploma"
+                    }
+                },
+                {
+                    "type": "másnapról",
+                    "name": "Esztergom: a templom felszentelésének évfordulója",
+                    "local": {
+                        "scope": "templom",
+                        "id": "ofm",
+                        "who": [
+                            "Esztergom"
+                        ],
+                        "note": "ferencesek temploma"
+                    }
+                }
+            ]
         },
         "celebration": [
             {
@@ -38554,7 +38816,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -38888,7 +39150,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -39102,7 +39364,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -39585,7 +39847,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -40082,7 +40344,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -40242,7 +40504,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -40402,7 +40664,13 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "évközi 12. vasárnap",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -40860,7 +41128,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -41017,7 +41285,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -41175,7 +41443,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -41672,7 +41940,13 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": "vigília"
+            "anticipatedMass": [
+                {
+                    "type": "vigília",
+                    "name": "Vigília - Keresztelő Szent János születése",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -41929,7 +42203,7 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -42143,7 +42417,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -42303,7 +42577,27 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "évközi 13. vasárnap",
+                    "local": null
+                },
+                {
+                    "type": "másnapról",
+                    "name": "Szent László király",
+                    "local": {
+                        "scope": "terület",
+                        "id": null,
+                        "who": [
+                            "Debrecen-Nyíregyháza",
+                            "Kaposvár",
+                            "Nagyvárad"
+                        ],
+                        "note": "az egyházmegye védőszentje"
+                    }
+                }
+            ]
         },
         "celebration": [
             {
@@ -42798,7 +43092,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -43111,7 +43405,13 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": "vigília"
+            "anticipatedMass": [
+                {
+                    "type": "vigília",
+                    "name": "Vigília - Szent Péter és Szent Pál apostolok",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -43427,7 +43727,7 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -43649,7 +43949,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -44047,7 +44347,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -44311,7 +44611,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -44466,7 +44766,13 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "évközi 14. vasárnap",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -44611,7 +44917,20 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Szent Cirill szerzetes és Szent Metód püspök",
+                    "local": {
+                        "scope": "terület",
+                        "id": null,
+                        "who": [
+                            "Muraszombati Egyházmegye"
+                        ],
+                        "note": "az egyházmegye védőszentjei"
+                    }
+                }
+            ]
         },
         "celebration": [
             {
@@ -44766,7 +45085,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -45144,7 +45463,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -45471,7 +45790,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -45726,7 +46045,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -45977,7 +46296,20 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Rózsadomb: a templom felszentelésének évfordulója",
+                    "local": {
+                        "scope": "templom",
+                        "id": "ofm",
+                        "who": [
+                            "Rózsadomb"
+                        ],
+                        "note": "ferencesek temploma"
+                    }
+                }
+            ]
         },
         "celebration": [
             {
@@ -46474,7 +46806,25 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "évközi 15. vasárnap",
+                    "local": null
+                },
+                {
+                    "type": "másnapról",
+                    "name": "Szent Benedek apát, Európa fővédőszentje",
+                    "local": {
+                        "scope": "terület",
+                        "id": null,
+                        "who": [
+                            "Pannonhalmi Területi Főapátság"
+                        ],
+                        "note": null
+                    }
+                }
+            ]
         },
         "celebration": [
             {
@@ -46945,7 +47295,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -47249,7 +47599,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -47500,7 +47850,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -47895,7 +48245,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -48297,7 +48647,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -48864,7 +49214,20 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Szent Zoerárd-András és Benedek remeték",
+                    "local": {
+                        "scope": "terület",
+                        "id": null,
+                        "who": [
+                            "Nyitrai Egyházmegye"
+                        ],
+                        "note": null
+                    }
+                }
+            ]
         },
         "celebration": [
             {
@@ -49172,7 +49535,13 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "évközi 16. vasárnap",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -49864,7 +50233,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -50015,7 +50384,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -50270,7 +50639,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -50597,7 +50966,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -51137,7 +51506,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -51293,7 +51662,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -51436,7 +51805,13 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "évközi 17. vasárnap",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -51688,7 +52063,20 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Szent Joakim és Szent Anna, a Boldogságos Szűz Mária szülei",
+                    "local": {
+                        "scope": "terület",
+                        "id": null,
+                        "who": [
+                            "Veszprémi Főegyházmegye"
+                        ],
+                        "note": "Szent Anna, a főegyházmegye védőszentje"
+                    }
+                }
+            ]
         },
         "celebration": [
             {
@@ -51849,7 +52237,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -52114,7 +52502,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -52618,7 +53006,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -52779,7 +53167,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -52949,7 +53337,20 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Loyolai Szent Ignác áldozópap és Jézus Társaságának alapítója",
+                    "local": {
+                        "scope": "közösség",
+                        "id": "sj",
+                        "who": [
+                            "Jezsuiták"
+                        ],
+                        "note": null
+                    }
+                }
+            ]
         },
         "celebration": [
             {
@@ -53386,7 +53787,13 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "évközi 18. vasárnap",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -53663,7 +54070,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -53813,7 +54220,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -54569,7 +54976,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -54745,7 +55152,20 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Szeged: Havas Boldogasszony, a templom búcsúünnepe",
+                    "local": {
+                        "scope": "templom",
+                        "id": "ofm",
+                        "who": [
+                            "Szeged"
+                        ],
+                        "note": "ferencesek temploma"
+                    }
+                }
+            ]
         },
         "celebration": [
             {
@@ -54909,7 +55329,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -55406,7 +55826,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -55587,7 +56007,13 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "évközi 19. vasárnap",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -56213,7 +56639,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -56364,7 +56790,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -56592,7 +57018,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -56733,7 +57159,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -57006,7 +57432,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -57311,7 +57737,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -57476,7 +57902,13 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": "vigília"
+            "anticipatedMass": [
+                {
+                    "type": "vigília",
+                    "name": "Vigília - Szűz Mária mennybevétele (Nagyboldogasszony)",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -57668,7 +58100,7 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -57900,7 +58332,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -58377,7 +58809,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -58693,7 +59125,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -59363,7 +59795,13 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Szent István király, Magyarország fővédőszentje",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -59618,7 +60056,7 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -59775,7 +60213,13 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "évközi 21. vasárnap",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -60042,7 +60486,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -60194,7 +60638,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -60499,7 +60943,20 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Kalazanci Szent József, áldozópap, rendünk alapítója",
+                    "local": {
+                        "scope": "közösség",
+                        "id": "schp",
+                        "who": [
+                            "Piaristák"
+                        ],
+                        "note": null
+                    }
+                }
+            ]
         },
         "celebration": [
             {
@@ -60651,7 +61108,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -61591,7 +62048,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -62024,7 +62481,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -62237,7 +62694,13 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "évközi 22. vasárnap",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -62399,7 +62862,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -62549,7 +63012,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -62764,7 +63227,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -62978,7 +63441,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -63234,7 +63697,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -63485,7 +63948,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -63671,7 +64134,13 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "évközi 23. vasárnap",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -63987,7 +64456,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -64143,7 +64612,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -64356,7 +64825,20 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Szűz Mária születése (Kisboldogasszony)",
+                    "local": {
+                        "scope": "közösség",
+                        "id": "svd",
+                        "who": [
+                            "Verbiták"
+                        ],
+                        "note": null
+                    }
+                }
+            ]
         },
         "celebration": [
             {
@@ -64705,7 +65187,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -65027,7 +65509,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -65540,7 +66022,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -65791,7 +66273,13 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "évközi 24. vasárnap",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -66197,7 +66685,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -66348,7 +66836,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -66649,7 +67137,20 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "A Fájdalmas Szűzanya",
+                    "local": {
+                        "scope": "terület",
+                        "id": null,
+                        "who": [
+                            "szlovákiai egyházmegyék"
+                        ],
+                        "note": "Szlovákia főpátrónája"
+                    }
+                }
+            ]
         },
         "celebration": [
             {
@@ -66811,7 +67312,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -67078,7 +67579,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -67262,7 +67763,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -67990,7 +68491,13 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "évközi 25. vasárnap",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -68405,7 +68912,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -68555,7 +69062,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -68720,7 +69227,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -68865,7 +69372,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -69315,7 +69822,22 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Szent Gellért püspök és vértanú",
+                    "local": {
+                        "scope": "terület",
+                        "id": null,
+                        "who": [
+                            "Szeged-Csanádi Egyházmegye",
+                            "Temesvári Egyházmegye",
+                            "Nagybecskereki Egyházmegye"
+                        ],
+                        "note": "az egyházmegye védőszentje"
+                    }
+                }
+            ]
         },
         "celebration": [
             {
@@ -69479,7 +70001,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -69922,7 +70444,13 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "évközi 26. vasárnap",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -70239,7 +70767,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -70396,7 +70924,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -70560,7 +71088,21 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Szent Mihály, Szent Gábor és Szent Rafael főangyalok",
+                    "local": {
+                        "scope": "terület",
+                        "id": null,
+                        "who": [
+                            "Váci Egyházmegye",
+                            "Gyulafehérvári Főegyházmegye"
+                        ],
+                        "note": "Szent Mihály főangyal, az egyházmegye védőszentje"
+                    }
+                }
+            ]
         },
         "celebration": [
             {
@@ -71068,7 +71610,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -71365,7 +71907,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -71524,7 +72066,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -71726,7 +72268,13 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "évközi 27. vasárnap",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -71878,7 +72426,20 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Szent Ferenc atyánk, diakónus, a három rend alapítója",
+                    "local": {
+                        "scope": "közösség",
+                        "id": "ofm",
+                        "who": [
+                            "Ferencesek"
+                        ],
+                        "note": null
+                    }
+                }
+            ]
         },
         "celebration": [
             {
@@ -72060,7 +72621,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -72330,7 +72891,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -72815,7 +73376,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -73211,7 +73772,13 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Szűz Mária, Magyarok Nagyasszonya, Magyarország főpátronája",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -73370,7 +73937,7 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -73526,7 +74093,13 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "évközi 28. vasárnap",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -74257,7 +74830,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -74422,7 +74995,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -74724,7 +75297,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -74977,7 +75550,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -75228,7 +75801,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -75779,7 +76352,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -75964,7 +76537,13 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "évközi 29. vasárnap",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -76778,7 +77357,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -76950,7 +77529,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -77096,7 +77675,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -77809,7 +78388,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -78060,7 +78639,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -78464,7 +79043,20 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Kapisztrán Szent János áldozópap",
+                    "local": {
+                        "scope": "terület",
+                        "id": null,
+                        "who": [
+                            "Katonai Ordinariátus"
+                        ],
+                        "note": "az Ordinariátus védőszentje"
+                    }
+                }
+            ]
         },
         "celebration": [
             {
@@ -78866,7 +79458,13 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "évközi 30. vasárnap",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -79131,7 +79729,20 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "A saját templom feleszentelése",
+                    "local": {
+                        "scope": "közösség",
+                        "id": "sdb",
+                        "who": [
+                            "Szaléziak"
+                        ],
+                        "note": null
+                    }
+                }
+            ]
         },
         "celebration": [
             {
@@ -79411,7 +80022,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -79971,7 +80582,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -80187,7 +80798,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -80400,7 +81011,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -80546,7 +81157,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -80801,7 +81412,13 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "évközi 31. vasárnap",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -81208,7 +81825,13 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Mindenszentek",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -81369,7 +81992,7 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -81532,7 +82155,7 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -81737,7 +82360,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -82224,7 +82847,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -82383,7 +83006,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -82733,7 +83356,13 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "évközi 32. vasárnap",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -83187,7 +83816,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -83351,7 +83980,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -83610,7 +84239,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -83771,7 +84400,24 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Tours-i Szent Márton püspök",
+                    "local": {
+                        "scope": "terület",
+                        "id": null,
+                        "who": [
+                            "Szombathelyi Egyházmegye",
+                            "Pannonhalmi Főapátság",
+                            "Kismartoni Egyházmegye",
+                            "Munkácsi Egyházmegye",
+                            "Pozsonyi Egyházmegye"
+                        ],
+                        "note": "az egyházmegye/főapátság védőszentje"
+                    }
+                }
+            ]
         },
         "celebration": [
             {
@@ -83960,7 +84606,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -84229,7 +84875,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -84411,7 +85057,13 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "évközi 33. vasárnap",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -85146,7 +85798,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -85313,7 +85965,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -85709,7 +86361,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -86202,7 +86854,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -86508,7 +87160,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -86992,7 +87644,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -87143,7 +87795,13 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Krisztus Király",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -87792,7 +88450,7 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -87949,7 +88607,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -88135,7 +88793,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -88714,7 +89372,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -88875,7 +89533,7 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -89344,7 +90002,20 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": null
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Kalazanci Szent József, áldozópap, rendünk alapítója",
+                    "local": {
+                        "scope": "közösség",
+                        "id": "schp",
+                        "who": [
+                            "Piaristák"
+                        ],
+                        "note": null
+                    }
+                }
+            ]
         },
         "celebration": [
             {
@@ -89715,7 +90386,13 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "advent 1. vasárnapja",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -90125,7 +90802,7 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -90281,7 +90958,20 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Szent András apostol",
+                    "local": {
+                        "scope": "terület",
+                        "id": null,
+                        "who": [
+                            "Kassai Főegyházmegye"
+                        ],
+                        "note": "a főegyházmegye védőszentje"
+                    }
+                }
+            ]
         },
         "celebration": [
             {
@@ -90553,7 +91243,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -90839,7 +91529,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -91026,7 +91716,20 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Xavéri Szent Ferenc áldozópap",
+                    "local": {
+                        "scope": "terület",
+                        "id": null,
+                        "who": [
+                            "Besztercebányai Egyházmegye"
+                        ],
+                        "note": "az egyházmegye védőszentje"
+                    }
+                }
+            ]
         },
         "celebration": [
             {
@@ -91122,7 +91825,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -91491,7 +92194,13 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "advent 2. vasárnapja",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -91867,7 +92576,7 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -92024,7 +92733,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -92256,7 +92965,13 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "A Boldogságos Szűz Mária szeplőtelen fogantatása",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -92416,7 +93131,7 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -92571,7 +93286,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -92802,7 +93517,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -93025,7 +93740,13 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "advent 3. vasárnapja",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -93257,7 +93978,7 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -93420,7 +94141,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -93603,7 +94324,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -93761,7 +94482,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -93974,7 +94695,7 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -94064,7 +94785,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -94206,7 +94927,13 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "advent 4. vasárnapja",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -94347,7 +95074,7 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -94504,7 +95231,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -94645,7 +95372,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -95011,7 +95738,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -95153,7 +95880,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -95488,7 +96215,13 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": "vigília"
+            "anticipatedMass": [
+                {
+                    "type": "vigília",
+                    "name": "Urunk születése: Karácsony – Vigília mise",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {
@@ -95630,7 +96363,7 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -96210,7 +96943,20 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Szent János apostol és evangélista",
+                    "local": {
+                        "scope": "terület",
+                        "id": null,
+                        "who": [
+                            "Egri Főegyházmegye"
+                        ],
+                        "note": "a főegyházmegye védőszentje"
+                    }
+                }
+            ]
         },
         "celebration": [
             {
@@ -96396,7 +97142,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -96684,7 +97430,7 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -96830,7 +97576,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -97452,7 +98198,7 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": null
+            "anticipatedMass": []
         },
         "celebration": [
             {
@@ -97593,7 +98339,13 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": "másnap"
+            "anticipatedMass": [
+                {
+                    "type": "másnapról",
+                    "name": "Szűz Mária, Isten Anyja (újév)",
+                    "local": null
+                }
+            ]
         },
         "celebration": [
             {

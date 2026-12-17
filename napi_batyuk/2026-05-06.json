@@ -9,7 +9,20 @@
             "gy": 2,
             "v": 2
         },
-        "anticipatedMass": null
+        "anticipatedMass": [
+            {
+                "type": "másnapról",
+                "name": "Boldog Gizella királyné",
+                "local": {
+                    "scope": "terület",
+                    "id": null,
+                    "who": [
+                        "Veszprémi Főegyházmegye"
+                    ],
+                    "note": "a főegyházmegye társvédőszentje"
+                }
+            }
+        ]
     },
     "celebration": [
         {

@@ -9,7 +9,25 @@
             "gy": 3,
             "v": 3
         },
-        "anticipatedMass": "másnap"
+        "anticipatedMass": [
+            {
+                "type": "másnapról",
+                "name": "évközi 23. vasárnap",
+                "local": null
+            },
+            {
+                "type": "másnapról",
+                "name": "Kassa: A székesegyház felszentelése",
+                "local": {
+                    "scope": "templom",
+                    "id": null,
+                    "who": [
+                        "Kassa"
+                    ],
+                    "note": null
+                }
+            }
+        ]
     },
     "celebration": [
         {

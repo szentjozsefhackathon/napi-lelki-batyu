@@ -9,7 +9,25 @@
             "gy": 3,
             "v": 3
         },
-        "anticipatedMass": "másnap"
+        "anticipatedMass": [
+            {
+                "type": "másnapról",
+                "name": "évközi 4. vasárnap",
+                "local": null
+            },
+            {
+                "type": "másnapról",
+                "name": "Bosco Szent János áldozópap, a Szalézi Szent Ferenc Társaság, a Segítő Szűz Mária Leányai Intézménye, a Szalézi Munkatársak Egyesülete és a Szűz Mária, a Keresztények Segítsége Egyesülete alapítója",
+                "local": {
+                    "scope": "közösség",
+                    "id": "sdb",
+                    "who": [
+                        "Szaléziak"
+                    ],
+                    "note": null
+                }
+            }
+        ]
     },
     "celebration": [
         {

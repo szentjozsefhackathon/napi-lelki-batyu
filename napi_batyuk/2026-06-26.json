@@ -9,7 +9,22 @@
             "gy": 3,
             "v": 3
         },
-        "anticipatedMass": null
+        "anticipatedMass": [
+            {
+                "type": "másnapról",
+                "name": "Szent László király",
+                "local": {
+                    "scope": "terület",
+                    "id": null,
+                    "who": [
+                        "Debrecen-Nyíregyháza",
+                        "Kaposvár",
+                        "Nagyvárad"
+                    ],
+                    "note": "az egyházmegye védőszentje"
+                }
+            }
+        ]
     },
     "celebration": [
         {

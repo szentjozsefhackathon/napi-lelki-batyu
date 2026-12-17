@@ -9,7 +9,25 @@
             "gy": 2,
             "v": 2
         },
-        "anticipatedMass": "másnap"
+        "anticipatedMass": [
+            {
+                "type": "másnapról",
+                "name": "évközi 22. vasárnap",
+                "local": null
+            },
+            {
+                "type": "másnapról",
+                "name": "Nagyszombat: A székesegyház felszentelése",
+                "local": {
+                    "scope": "templom",
+                    "id": null,
+                    "who": [
+                        "Nagyszombat"
+                    ],
+                    "note": null
+                }
+            }
+        ]
     },
     "celebration": [
         {

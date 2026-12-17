@@ -9,7 +9,25 @@
             "gy": 3,
             "v": 3
         },
-        "anticipatedMass": "másnap"
+        "anticipatedMass": [
+            {
+                "type": "másnapról",
+                "name": "évközi 22. vasárnap",
+                "local": null
+            },
+            {
+                "type": "másnapról",
+                "name": "Esztergom-Budapest: A prímási bazilika- főszékesegyház felszentelése",
+                "local": {
+                    "scope": "templom",
+                    "id": null,
+                    "who": [
+                        "Esztergom-Budapest"
+                    ],
+                    "note": null
+                }
+            }
+        ]
     },
     "celebration": [
         {

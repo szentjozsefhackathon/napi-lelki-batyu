@@ -9,7 +9,37 @@
             "gy": 3,
             "v": 3
         },
-        "anticipatedMass": "másnap"
+        "anticipatedMass": [
+            {
+                "type": "másnapról",
+                "name": "évközi 11. vasárnap",
+                "local": null
+            },
+            {
+                "type": "másnapról",
+                "name": "Pasarét: a templom búcsúünnepe (Páduaui Szent Antal)",
+                "local": {
+                    "scope": "templom",
+                    "id": "ofm",
+                    "who": [
+                        "Pasarét"
+                    ],
+                    "note": "ferencesek temploma"
+                }
+            },
+            {
+                "type": "másnapról",
+                "name": "Esztergom: a templom felszentelésének évfordulója",
+                "local": {
+                    "scope": "templom",
+                    "id": "ofm",
+                    "who": [
+                        "Esztergom"
+                    ],
+                    "note": "ferencesek temploma"
+                }
+            }
+        ]
     },
     "celebration": [
         {

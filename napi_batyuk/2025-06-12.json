@@ -9,7 +9,32 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": null
+        "anticipatedMass": [
+            {
+                "type": "másnapról",
+                "name": "Esztergom: a templom felszentelésének évfordulója",
+                "local": {
+                    "scope": "templom",
+                    "id": "ofm",
+                    "who": [
+                        "Esztergom"
+                    ],
+                    "note": "ferencesek temploma"
+                }
+            },
+            {
+                "type": "másnapról",
+                "name": "Pasarét: a templom búcsúünnepe (Páduaui Szent Antal)",
+                "local": {
+                    "scope": "templom",
+                    "id": "ofm",
+                    "who": [
+                        "Pasarét"
+                    ],
+                    "note": "ferencesek temploma"
+                }
+            }
+        ]
     },
     "celebration": [
         {

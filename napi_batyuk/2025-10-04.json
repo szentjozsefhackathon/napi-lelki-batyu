@@ -9,7 +9,25 @@
             "gy": 2,
             "v": 2
         },
-        "anticipatedMass": "másnap"
+        "anticipatedMass": [
+            {
+                "type": "másnapról",
+                "name": "évközi 27. vasárnap",
+                "local": null
+            },
+            {
+                "type": "másnapról",
+                "name": "Veszprém: A bazilika-székesegyház felszentelése",
+                "local": {
+                    "scope": "templom",
+                    "id": null,
+                    "who": [
+                        "Veszprém"
+                    ],
+                    "note": null
+                }
+            }
+        ]
     },
     "celebration": [
         {

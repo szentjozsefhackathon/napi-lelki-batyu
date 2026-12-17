@@ -9,7 +9,24 @@
             "gy": 2,
             "v": 2
         },
-        "anticipatedMass": null
+        "anticipatedMass": [
+            {
+                "type": "másnapról",
+                "name": "Tours-i Szent Márton püspök",
+                "local": {
+                    "scope": "terület",
+                    "id": null,
+                    "who": [
+                        "Szombathelyi Egyházmegye",
+                        "Pannonhalmi Főapátság",
+                        "Kismartoni Egyházmegye",
+                        "Munkácsi Egyházmegye",
+                        "Pozsonyi Egyházmegye"
+                    ],
+                    "note": "az egyházmegye/főapátság védőszentje"
+                }
+            }
+        ]
     },
     "celebration": [
         {

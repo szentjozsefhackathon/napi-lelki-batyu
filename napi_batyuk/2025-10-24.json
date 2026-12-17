@@ -9,7 +9,32 @@
             "gy": 3,
             "v": 3
         },
-        "anticipatedMass": null
+        "anticipatedMass": [
+            {
+                "type": "másnapról",
+                "name": "Szent Mór püspök",
+                "local": {
+                    "scope": "terület",
+                    "id": null,
+                    "who": [
+                        "Pécsi Egyházmegye"
+                    ],
+                    "note": "az egyházmegye társvédőszentje"
+                }
+            },
+            {
+                "type": "másnapról",
+                "name": "A saját templom feleszentelése",
+                "local": {
+                    "scope": "közösség",
+                    "id": "sdb",
+                    "who": [
+                        "Szaléziak"
+                    ],
+                    "note": null
+                }
+            }
+        ]
     },
     "celebration": [
         {

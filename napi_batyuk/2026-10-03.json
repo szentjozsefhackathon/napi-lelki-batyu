@@ -9,7 +9,25 @@
             "gy": 3,
             "v": 3
         },
-        "anticipatedMass": "másnap"
+        "anticipatedMass": [
+            {
+                "type": "másnapról",
+                "name": "évközi 27. vasárnap",
+                "local": null
+            },
+            {
+                "type": "másnapról",
+                "name": "Szent Ferenc atyánk, diakónus, a három rend alapítója",
+                "local": {
+                    "scope": "közösség",
+                    "id": "ofm",
+                    "who": [
+                        "Ferencesek"
+                    ],
+                    "note": null
+                }
+            }
+        ]
     },
     "celebration": [
         {

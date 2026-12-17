@@ -9,7 +9,25 @@
             "gy": 2,
             "v": 2
         },
-        "anticipatedMass": "másnap"
+        "anticipatedMass": [
+            {
+                "type": "másnapról",
+                "name": "Karácsony Utáni 2. Vasárnap",
+                "local": null
+            },
+            {
+                "type": "másnapról",
+                "name": "Jézus szentséges neve Jézus társasága névünnepe",
+                "local": {
+                    "scope": "közösség",
+                    "id": "sj",
+                    "who": [
+                        "Jezsuiták"
+                    ],
+                    "note": null
+                }
+            }
+        ]
     },
     "celebration": [
         {

@@ -9,7 +9,22 @@
             "gy": 2,
             "v": 2
         },
-        "anticipatedMass": null
+        "anticipatedMass": [
+            {
+                "type": "másnapról",
+                "name": "Szent Gellért püspök és vértanú",
+                "local": {
+                    "scope": "terület",
+                    "id": null,
+                    "who": [
+                        "Szeged-Csanádi Egyházmegye",
+                        "Temesvári Egyházmegye",
+                        "Nagybecskereki Egyházmegye"
+                    ],
+                    "note": "az egyházmegye védőszentje"
+                }
+            }
+        ]
     },
     "celebration": [
         {

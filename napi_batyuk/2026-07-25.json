@@ -9,7 +9,25 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": "másnap"
+        "anticipatedMass": [
+            {
+                "type": "másnapról",
+                "name": "évközi 17. vasárnap",
+                "local": null
+            },
+            {
+                "type": "másnapról",
+                "name": "Szent Joakim és Szent Anna, a Boldogságos Szűz Mária szülei",
+                "local": {
+                    "scope": "terület",
+                    "id": null,
+                    "who": [
+                        "Veszprémi Főegyházmegye"
+                    ],
+                    "note": "Szent Anna, a főegyházmegye védőszentje"
+                }
+            }
+        ]
     },
     "celebration": [
         {

@@ -9,7 +9,20 @@
             "gy": 3,
             "v": 3
         },
-        "anticipatedMass": null
+        "anticipatedMass": [
+            {
+                "type": "másnapról",
+                "name": "Rózsadomb: a templom felszentelésének évfordulója",
+                "local": {
+                    "scope": "templom",
+                    "id": "ofm",
+                    "who": [
+                        "Rózsadomb"
+                    ],
+                    "note": "ferencesek temploma"
+                }
+            }
+        ]
     },
     "celebration": [
         {

@@ -9,7 +9,25 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": "másnap"
+        "anticipatedMass": [
+            {
+                "type": "másnapról",
+                "name": "A Szent Család: Jézus, Mária és József",
+                "local": null
+            },
+            {
+                "type": "másnapról",
+                "name": "Szent János apostol és evangélista",
+                "local": {
+                    "scope": "terület",
+                    "id": null,
+                    "who": [
+                        "Egri Főegyházmegye"
+                    ],
+                    "note": "a főegyházmegye védőszentje"
+                }
+            }
+        ]
     },
     "celebration": [
         {

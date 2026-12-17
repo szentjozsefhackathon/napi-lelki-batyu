@@ -9,7 +9,20 @@
             "gy": 2,
             "v": 2
         },
-        "anticipatedMass": null
+        "anticipatedMass": [
+            {
+                "type": "másnapról",
+                "name": "Szeged: Havas Boldogasszony, a templom búcsúünnepe",
+                "local": {
+                    "scope": "templom",
+                    "id": "ofm",
+                    "who": [
+                        "Szeged"
+                    ],
+                    "note": "ferencesek temploma"
+                }
+            }
+        ]
     },
     "celebration": [
         {
