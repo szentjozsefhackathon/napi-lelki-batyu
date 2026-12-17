@@ -364,43 +364,6 @@ def localAnticipatedMasses(days: Dict[str, Dict[str, Any]]) -> Dict[str, List[Di
     return out
 
 
-def anticipatedMassNotes(days: Dict[str, Dict[str, Any]]) -> Dict[str, List[Dict[str, Any]]]:
-    """
-    A helyi előeste-bejegyzésekből (`date.anticipatedMass`, ahol a `local` nem
-    üres) nap-szintű megjegyzések a megjelenítéshez („Ferencesek: este már a
-    másnapról"). A `title` a rövid forma (a naptár nézet ezt mutatja), a
-    `short` a nevet is tartalmazza (a direktórium-kártya ezt mutatja).
-
-    >>> ferences = {'id': 'ofm', 'who': ['Ferencesek']}
-    >>> days = {'2026-10-03': {'date': {'anticipatedMass': [
-    ...     {'type': 'másnapról', 'name': 'Szent Ferenc', 'local': ferences}]}}}
-    >>> n = anticipatedMassNotes(days)['2026-10-03'][0]
-    >>> n['title'], n['short']
-    ('Ferencesek: este már a másnapról', 'Ferencesek: este már a másnapról: Szent Ferenc')
-    >>> szeged = {'id': 'sz', 'who': ['Szeged']}
-    >>> days = {'2026-10-03': {'date': {'anticipatedMass': [
-    ...     {'type': 'vigília', 'name': 'Szeged: A székesegyház felszentelése', 'local': szeged}]}}}
-    >>> anticipatedMassNotes(days)['2026-10-03'][0]['short']
-    'Szeged: este már vigília: A székesegyház felszentelése'
-    """
-    out: Dict[str, List[Dict[str, Any]]] = {}
-    for iso, day in days.items():
-        for entry in day['date']['anticipatedMass']:
-            local = entry['local']
-            if not local:
-                continue
-            who = ', '.join(local.get('who') or [])
-            kind = 'vigília' if entry['type'] == 'vigília' else 'a másnapról'
-            name = entry['name']
-            # Sok helyi név már a közösség nevével kezdődik („Szombathely: A székesegyház…")
-            shown_name = name[len(who) + 1:].lstrip() if who and name.startswith(f"{who}:") else name
-            lead = f"{who}: este már {kind}" if who else f"Este már {kind}"
-            out.setdefault(iso, []).append(
-                {'id': f"eloeste-{iso}-{local.get('id')}-{name}", 'title': lead, 'short': f"{lead}: {shown_name}"}
-            )
-    return out
-
-
 def transformCelebration(celebration: Dict[str, Any], day: Dict[str, Any]) -> Dict[str, Any]:
     """
     Zsolozsma XML celebration objektumát feldolgozza és strukturált JSON-á alakítja.

@@ -21,10 +21,6 @@ MAX_SHIFT = 21
 FIXED_RID = re.compile(r"^\d+\.\d+\.$")
 # Templomi ünnepek (felszentelés, búcsú): a saját templomukban főünnepek, nem jelezzük
 CHURCH_FEAST = re.compile(r"felszentelés|búcsú|templom", re.IGNORECASE)
-HU_MONTHS = [
-    "január", "február", "március", "április", "május", "június",
-    "július", "augusztus", "szeptember", "október", "november", "december",
-]
 
 
 def dayMap(calendar_days: List[Dict[str, Any]]) -> Dict[str, List[Dict[str, Any]]]:
@@ -174,33 +170,6 @@ def findShifts(
     return shifts, errors
 
 
-def rankLetter(level: int) -> str:
-    """
-    A rang rövid jelölése a kártyán (lásd web/src/lib/liturgikus.ts).
-
-    >>> [rankLetter(r) for r in (3, 7, 8, 10, 11, 12)]
-    ['FÜ', 'Ü', 'Ü', 'E', 'E', 'e']
-    """
-    if level <= 4:
-        return "FÜ"
-    if level in (7, 8):
-        return "Ü"
-    if level in (10, 11):
-        return "E"
-    return "e"
-
-
-def huDate(iso: str) -> str:
-    """
-    Magyar dátum rövid alakban.
-
-    >>> huDate("2026-04-05")
-    'április 5.'
-    """
-    day = dt.date.fromisoformat(iso)
-    return f"{HU_MONTHS[day.month - 1]} {day.day}."
-
-
 def movedReadingsIds(shifts: List[Dict[str, Any]]) -> Dict[Tuple[str, str], str]:
     """
     (új nap ISO, ünneplés neve) -> a törzsnap olvasmánykódja ("25.3."), a T-22 szerint.
@@ -233,64 +202,63 @@ def movedRaw(raw: Dict[str, Any], iso: str, moved: Dict[Tuple[str, str], str]) -
     return dict(raw, LiturgicalReadingsId=rid)
 
 
-def noteEntries(
+def orderLocal(order: Dict[str, str]) -> Dict[str, Any]:
+    """
+    A rend `local` objektuma, ugyanolyan alakban, mint a rendi ünneplésen.
+
+    >>> orderLocal({"id": "ofm", "who": "Ferencesek"})
+    {'scope': 'közösség', 'id': 'ofm', 'who': ['Ferencesek'], 'note': None}
+    """
+    return {"scope": "közösség", "id": order["id"], "who": [order["who"]], "note": None}
+
+
+def shiftEntries(
     shifts: List[Dict[str, Any]],
-    who: Optional[str],
+    order: Optional[Dict[str, str]],
     base_shifts: List[Dict[str, Any]],
-    other_days: List[Tuple[str, Dict[str, List[Dict[str, Any]]]]],
+    other_days: List[Tuple[Dict[str, str], Dict[str, List[Dict[str, Any]]]]],
 ) -> Dict[str, List[Dict[str, Any]]]:
     """
-    Nap-szintű megjegyzés-bejegyzések (ISO -> lista) egy naptár eltéréseiből.
+    A `date.celebrationShifts` bejegyzései (ISO -> lista) egy naptár eltéréseiből.
+    Egy bejegyzés: {type: "elmarad" | "áthelyezve", name, level, movedTo, local, except}.
 
-    Az alap naptárnál (who=None) az „(kivéve: …)” azokat a rendeket sorolja fel,
-    amelyeknél a szent a napon ott van (other_days: (rend neve, nyers napok)).
-    Rendi naptárnál (who="Ferencesek") csak az jelenik meg, ami az alapnál nincs
-    elmaradva ugyanúgy.
+    Az alap naptárnál (order=None) a `local` null, és az elmaradásnál az `except`
+    azokat a rendeket sorolja fel, amelyeknél a szent a napon ott van
+    (other_days: (rend, nyers napok)). Rendi naptárnál csak az szerepel, ami az
+    alapnál nincs ugyanúgy elmaradva vagy áthelyezve.
 
     >>> s = [{"kind": "elmarad", "iso": "2026-11-30", "to": None, "name": "Szent András", "level": 7}]
-    >>> notes = noteEntries(s, None, [], [])
-    >>> notes["2026-11-30"][0]["title"]
-    'Elmarad: Szent András – Ü'
+    >>> shiftEntries(s, None, [], [])["2026-11-30"][0]
+    {'type': 'elmarad', 'name': 'Szent András', 'level': 7, 'movedTo': None, 'local': None, 'except': []}
+    >>> m = [{"kind": "athelyezett", "iso": "2027-03-25", "to": "2027-04-05", "name": "Gy", "level": 3}]
+    >>> shiftEntries(m, {"id": "sj", "who": "Jezsuiták"}, [], [])["2027-03-25"][0]["local"]["who"]
+    ['Jezsuiták']
+    >>> shiftEntries(m, {"id": "sj", "who": "Jezsuiták"}, m, [])
+    {}
     """
-    grouped: Dict[Tuple[str, str], List[str]] = collections.defaultdict(list)
     out: Dict[str, List[Dict[str, Any]]] = collections.defaultdict(list)
 
     for shift in shifts:
         iso, name, level = shift["iso"], shift["name"], shift["level"]
-        if shift["kind"] == "athelyezett":
-            if who and any(
-                s["kind"] == "athelyezett" and s["iso"] == iso and sameSaint(name, s["name"]) for s in base_shifts
-            ):
-                continue  # az alap áthelyezése a rendeknél is érvényes, nem ismételjük
-            prefix = f"{who}: " if who else ""
-            title = f"{prefix}{name} áthelyezve: {huDate(shift['to'])}"
-            out[iso].append({"id": f"athelyezve-{iso}-{who or ''}-{name}", "title": title, "short": title})
-            continue
-        if who is None:
-            kivetel = [
-                order_name for order_name, days in other_days
+        if order and any(
+            s["kind"] == shift["kind"] and s["iso"] == iso and sameSaint(name, s["name"]) for s in base_shifts
+        ):
+            continue  # az alap eltérése a rendeknél is érvényes, nem ismételjük
+        kept_by = []
+        if shift["kind"] == "elmarad" and order is None:
+            kept_by = [
+                orderLocal(other) for other, days in other_days
                 if any(sameSaint(name, cleanName(r["LiturgicalCelebrationName"]) or "")
                        for r in days.get(iso, []))
             ]
-            text = f"{name} – {rankLetter(level)}"
-            if kivetel:
-                text += f" (kivéve: {', '.join(kivetel)})"
-            grouped[(iso, "")].append(text)
-        else:
-            if any(
-                s["iso"] == iso and sameSaint(name, s["name"]) for s in base_shifts if s["kind"] == "elmarad"
-            ):
-                continue
-            grouped[(iso, who)].append(f"{name} – {rankLetter(level)}")
-
-    for (iso, group_who), texts in grouped.items():
-        if group_who:
-            title = f"{group_who}, elmarad: {'; '.join(texts)}"
-            note_id = f"elmarad-{iso}-{group_who}"
-        else:
-            title = f"Elmarad: {'; '.join(texts)}"
-            note_id = f"elmarad-{iso}"
-        out[iso].append({"id": note_id, "title": title, "short": title})
+        out[iso].append({
+            "type": "elmarad" if shift["kind"] == "elmarad" else "áthelyezve",
+            "name": name,
+            "level": level,
+            "movedTo": shift["to"],
+            "local": orderLocal(order) if order else None,
+            "except": kept_by,
+        })
     return dict(out)
 
 

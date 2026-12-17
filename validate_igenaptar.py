@@ -56,7 +56,7 @@ from pathlib import Path
 from typing import Any, Dict, List, Tuple
 
 from lib import error_handler
-from lib.calendar_shifts import HU_MONTHS, MAX_SHIFT
+from lib.calendar_shifts import MAX_SHIFT
 from lib.data_loader import MEGOSZTOTT_KATALOGUS_FAJLOK, loadSharedCatalogs
 from lib.reading_processor import (
     KOZNAPI_EVKOZI_EGYETEMES_KONYORGES_CIMEK,
@@ -666,13 +666,13 @@ def validate_igenaptar(igenaptar_path: str, schema_path: str, napi_batyuk_dir: s
         print(f"   ✓ A {local_count} helyi ünneplés mindegyike megfelel a szabályoknak")
 
     # 6c. Áthelyezési jelzések (T-22): a célnap és a célnapi ünneplés léte
-    print(f"\n6c. Áthelyezési jelzések (T-22)")
-    shift_problems = find_shift_note_problems(igenaptar_data)
+    print(f"\n6c. Elmaradó és áthelyezett ünneplések (T-11, T-22)")
+    shift_problems = find_shift_problems(igenaptar_data)
     if shift_problems:
-        print(f"   ✗ HIBA: {len(shift_problems)} hibás jelzés (pl. {shift_problems[0]})")
+        print(f"   ✗ HIBA: {len(shift_problems)} hibás bejegyzés (pl. {shift_problems[0]})")
         error_count += 1
     else:
-        print(f"   ✓ Az áthelyezési jelzések mind a célnapra mutatnak")
+        print(f"   ✓ Az áthelyezések mind a célnapra mutatnak")
 
     # 7. sharedRef-hivatkozások feloldhatósága (T-5) - EZ BUKTATÓ, nem
     # csak informatív: egy feloldhatatlan hivatkozás hiányzó liturgikus
@@ -747,52 +747,52 @@ def find_local_celebration_problems(igenaptar_data: Dict[str, Any]) -> List[str]
     return problems
 
 
-SHIFT_NOTE = re.compile(
-    r"^(?:(?:Ferencesek|Verbiták|Jezsuiták|Szaléziak|Piaristák): )?(.+) áthelyezve: (\S+) (\d+)\.$"
-)
-
-
-def find_shift_note_problems(igenaptar_data: Dict[str, Any]) -> List[str]:
+def find_shift_problems(igenaptar_data: Dict[str, Any]) -> List[str]:
     """
-    Az áthelyezett ünneplések jelzései (T-22, lásd
-    plans/2026-12-17-elmarado-es-athelyezett-unneplesek.md). Egy „áthelyezve”
-    jelzés a törzsnapon áll, és:
-    - a szövegben lévő célnap a törzsnaptól 1–MAX_SHIFT nappal később van;
+    Az elmaradó és áthelyezett ünneplések (`date.celebrationShifts`, T-11/T-22,
+    lásd plans/2026-12-17-elmarado-es-athelyezett-unneplesek.md). Egy
+    „áthelyezve” bejegyzés a törzsnapon áll, és:
+    - a `movedTo` a törzsnaptól 1–MAX_SHIFT nappal később van;
     - a célnapon van ilyen nevű ünneplés.
+    Az „elmarad” bejegyzésnek nincs `movedTo`-ja.
 
     Returns:
         List[str]: "dátum: leírás" alakú problémák (üres, ha minden rendben)
 
-    >>> ok = {"2027-03-25": {"notes": [{"title": "Gy áthelyezve: április 5."}], "celebration": []},
-    ...       "2027-04-05": {"notes": [], "celebration": [{"name": "Gy"}]}}
-    >>> find_shift_note_problems(ok)
+    >>> def sh(**k): return dict({"type": "áthelyezve", "name": "Gy", "movedTo": "2027-04-05"}, **k)
+    >>> ok = {"2027-03-25": {"date": {"celebrationShifts": [sh()]}, "celebration": []},
+    ...       "2027-04-05": {"date": {"celebrationShifts": []}, "celebration": [{"name": "Gy"}]}}
+    >>> find_shift_problems(ok)
     []
-    >>> nincs = {"2027-03-25": {"notes": [{"title": "Gy áthelyezve: április 5."}], "celebration": []},
-    ...          "2027-04-05": {"notes": [], "celebration": [{"name": "Más"}]}}
-    >>> len(find_shift_note_problems(nincs))
+    >>> nincs = {"2027-03-25": {"date": {"celebrationShifts": [sh()]}, "celebration": []},
+    ...          "2027-04-05": {"date": {"celebrationShifts": []}, "celebration": [{"name": "Más"}]}}
+    >>> len(find_shift_problems(nincs))
     1
-    >>> messze = {"2027-03-25": {"notes": [{"title": "Gy áthelyezve: október 1."}], "celebration": []},
-    ...           "2027-10-01": {"notes": [], "celebration": [{"name": "Gy"}]}}
-    >>> len(find_shift_note_problems(messze))
+    >>> messze = {"2027-03-25": {"date": {"celebrationShifts": [sh(movedTo="2027-10-01")]}, "celebration": []},
+    ...           "2027-10-01": {"date": {"celebrationShifts": []}, "celebration": [{"name": "Gy"}]}}
+    >>> len(find_shift_problems(messze))
+    1
+    >>> len(find_shift_problems({"2027-03-25": {"date": {"celebrationShifts": [
+    ...     {"type": "elmarad", "name": "X", "movedTo": "2027-03-26"}]}, "celebration": []}}))
     1
     """
     problems: List[str] = []
     for date_str, day in igenaptar_data.items():
-        for note in day.get("notes", []):
-            if "áthelyezve: " not in note.get("title", ""):
+        for shift in day.get("date", {}).get("celebrationShifts", []):
+            target = shift.get("movedTo")
+            if shift.get("type") == "elmarad":
+                if target is not None:
+                    problems.append(f"{date_str}: az elmaradó ünneplésnek nem lehet célnapja ({shift.get('name')})")
                 continue
-            match = SHIFT_NOTE.match(note["title"])
-            month = HU_MONTHS.index(match.group(2)) + 1 if match and match.group(2) in HU_MONTHS else None
-            if match is None or month is None:
-                problems.append(f"{date_str}: nem értelmezhető áthelyezési jelzés ({note['title']!r})")
+            if target is None:
+                problems.append(f"{date_str}: az áthelyezett ünneplésnek nincs célnapja ({shift.get('name')})")
                 continue
-            name, target = match.group(1), f"{date_str[:4]}-{month:02d}-{int(match.group(3)):02d}"
             delta = (dt.date.fromisoformat(target) - dt.date.fromisoformat(date_str)).days
             if not 1 <= delta <= MAX_SHIFT:
                 problems.append(f"{date_str}: a célnap nem a törzsnap utáni 1–{MAX_SHIFT}. napon ({target})")
             target_day = igenaptar_data.get(target)
-            if target_day is None or not any(c.get("name") == name for c in target_day.get("celebration", [])):
-                problems.append(f"{date_str}: a célnapon ({target}) nincs ilyen ünneplés ({name})")
+            if target_day is None or not any(c.get("name") == shift["name"] for c in target_day.get("celebration", [])):
+                problems.append(f"{date_str}: a célnapon ({target}) nincs ilyen ünneplés ({shift['name']})")
     return problems
 
 

@@ -179,7 +179,7 @@ def generateLelkiBatyuk(year: int) -> dict:
     # Elmaradó és áthelyezett ünneplések (T-11, T-22; lásd
     # plans/2026-12-17-elmarado-es-athelyezett-unneplesek.md): az alap és a
     # rendi naptárak összevetése a szomszédos évekkel. A törzsnap olvasmányait
-    # kapja az áthelyezett ünneplés (movedRaw), a jelzések a napi notes-ba kerülnek.
+    # kapja az áthelyezett ünneplés (movedRaw), az eltérések a date.celebrationShifts-be kerülnek.
     base_calendars = {}
     for y in (year - 1, year, year + 1):
         try:
@@ -197,7 +197,7 @@ def generateLelkiBatyuk(year: int) -> dict:
     # Rendi naptárak: a saját eltérésük, az alapé mellett (az alap olvasmány-
     # áthelyezése is érvényes rájuk, a nap közös)
     order_years_calendars = {}
-    shift_notes = {}
+    shift_entries = {}  # ISO -> a date.celebrationShifts bejegyzései
     moved_by_order = {}
     for order, _, _ in order_calendars:
         order_years = {}
@@ -213,16 +213,17 @@ def generateLelkiBatyuk(year: int) -> dict:
                 error_handler.error(f"Elmaradás/áthelyezés ({order['id']}): {message}")
         moved_by_order[order['id']] = {**base_moved, **calendar_shifts.movedReadingsIds(order_shifts)}
         print(f"Elmaradó/áthelyezett ({order['id']}, {year}): {len(order_shifts)} eltérés")
-        for iso, entries in calendar_shifts.noteEntries(
-                order_shifts, order['who'], base_shifts, []).items():
-            shift_notes.setdefault(iso, []).extend(entries)
+        for iso, entries in calendar_shifts.shiftEntries(
+                order_shifts, order, base_shifts, []).items():
+            shift_entries.setdefault(iso, []).extend(entries)
 
-    # Az alap jelzései: a rendi naptárak "kivéve" listájához a rendi napok kellenek
-    base_notes = calendar_shifts.noteEntries(
+    # Az alap eltérései: az "except" listához a rendi napok kellenek; az alap
+    # bejegyzései a rendiek előtt állnak
+    base_entries = calendar_shifts.shiftEntries(
         base_shifts, None, [],
-        [(order['who'], order_years_calendars[order['id']]) for order, _, _ in order_calendars])
-    for iso, entries in base_notes.items():
-        shift_notes.setdefault(iso, [])[:0] = entries
+        [(order, order_years_calendars[order['id']]) for order, _, _ in order_calendars])
+    for iso, entries in base_entries.items():
+        shift_entries.setdefault(iso, [])[:0] = entries
 
     # 3. Adatstruktúrák inicializálása
     lelki_batyuk = {}  # Összes nap
@@ -465,19 +466,17 @@ def generateLelkiBatyuk(year: int) -> dict:
     for iso, entries in data_transformer.localAnticipatedMasses(lelki_batyuk).items():
         lelki_batyuk[iso]['date']['anticipatedMass'].extend(entries)
 
+    # F1. date.celebrationShifts (T-11, T-22): a nap elmaradó és áthelyezett
+    # ünneplései, mindig kiírva (üres lista, ha nincs); a megjelenítés szövegét
+    # a weboldal rakja össze
+    for iso in sorted_isos:
+        lelki_batyuk[iso]['date']['celebrationShifts'] = shift_entries.get(iso, [])
+
     # F2. Megjegyzések (T-12, lásd plans/2026-12-16-megjegyzes-rendszer.md):
     # nap-szintű `notes` lista minden naphoz. Szintén a teljes év
     # feldolgozása UTÁN, mert a horgony-napok (pl. nagyböjt 4. vasárnapja)
     # kereséséhez az egész év olvasmánykódjai kellenek.
     note_processor.addNotesToDays(lelki_batyuk, notes)
-    # T-11: elmaradó és áthelyezett ünneplések, a napi megjegyzések után
-    for iso, entries in shift_notes.items():
-        if iso in lelki_batyuk:
-            lelki_batyuk[iso]['notes'].extend(entries)
-    # Helyi főünnepek előestéje (a date.anticipatedMass helyi bejegyzéseiből) a
-    # megjelenítéshez: a napi megjegyzések közé
-    for iso, entries in data_transformer.anticipatedMassNotes(lelki_batyuk).items():
-        lelki_batyuk[iso]['notes'].extend(entries)
 
     # G. Napi fájlok mentése (a napi_batyuk/ mappába, elkülönítve a
     # static/ "nagy" évi összesítőitől) - csak most, az előeste-jelző

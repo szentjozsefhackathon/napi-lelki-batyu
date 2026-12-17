@@ -16,6 +16,21 @@ export interface EloesteBejegyzes {
   local: LocalAdat | null;
 }
 
+/** Egy elmaradó vagy áthelyezett ünneplés a `date.celebrationShifts` listában
+ *  (T-11, T-22). Az áthelyezés a RÉGI (törzs-)napon áll, a célnapon nincs. */
+export interface EltolodasBejegyzes {
+  type: "elmarad" | "áthelyezve";
+  name: string;
+  /** A liturgikus rang száma (kisebb = magasabb). */
+  level: number;
+  /** Az áthelyezés célnapja (ISO); elmaradásnál null. */
+  movedTo: string | null;
+  /** A rend vagy közösség, akire az eltérés vonatkozik; az alapnaptárnál null. */
+  local: LocalAdat | null;
+  /** Az alap elmaradásánál azok a rendek, ahol a szent a napon ott van („kivéve"). */
+  except: LocalAdat[];
+}
+
 export interface Datum {
   ISO: string;
   dayOfYear: string;
@@ -33,6 +48,9 @@ export interface Datum {
    *  (lib.data_transformer.determineAnticipatedMass és
    *  .localAnticipatedMasses) számolja, a frontend csak megjeleníti. */
   anticipatedMass: EloesteBejegyzes[];
+  /** A nap elmaradó és áthelyezett ünneplései (T-11, T-22), üres lista, ha
+   *  nincs. A generátor (lib.calendar_shifts.shiftEntries) számolja. */
+  celebrationShifts: EltolodasBejegyzes[];
   /** A nap GY/V jelölése a nyomtatott direktórium szerint (T-17): `gy` a
    *  gyászmise, `v` a rituális/votív/különféle alkalmakra szóló misék
    *  szintje, 0-3. A generátor (lib.gyv_processor) számolja, a frontend

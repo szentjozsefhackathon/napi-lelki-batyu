@@ -14,6 +14,7 @@ import { magyarDatumEvNelkul, rovidJelzes } from "../../../lib/format";
 import { rangRovidSzoveg, szinHatter, szinSzegelyKell } from "../../../lib/liturgikus";
 import { hivekKonyorgeseReszek, olvasmanyHelyekTomoren, vanErdemiKulonbseg, olvasmanyokReszek } from "../../../lib/parts";
 import { helyElotag } from "../../../lib/unnep";
+import { eloesteRovid, eltolodasSzoveg } from "../../../lib/valtozasok";
 import { maBuildkor, mindenNap } from "../../../data/batyu";
 import type { NapAdat } from "../../../data/tipusok";
 
@@ -121,6 +122,13 @@ function unnepSorKent(nap: NapAdat) {
     <tbody>
       {napok.map((nap, i) => {
         const cel0 = nap.celebration[0];
+        // Megjegyzések, elmaradó/áthelyezett ünneplések és a helyi előestek
+        // (a nevük nélkül, rövid alakban), egy sorban, pöttyel elválasztva
+        const jelzesek = [
+          ...nap.notes.filter((m) => m.short).map((m) => m.title),
+          ...nap.date.celebrationShifts.map(eltolodasSzoveg),
+          ...nap.date.anticipatedMass.filter((b) => b.local).map(eloesteRovid),
+        ];
         const szin = szinHatter(cel0.colorId);
         return (
           <tr id={`nap-${nap.date.ISO}`}>
@@ -203,9 +211,9 @@ function unnepSorKent(nap: NapAdat) {
                   </small>
                 </p>
               )}
-              {nap.notes.some((m) => m.short) && (
+              {jelzesek.length > 0 && (
                 <p class="naptar-eloeste">
-                  <small>{nap.notes.filter((m) => m.short).map((m) => m.title).join(" · ")}</small>
+                  <small>{jelzesek.join(" · ")}</small>
                 </p>
               )}
             </td>

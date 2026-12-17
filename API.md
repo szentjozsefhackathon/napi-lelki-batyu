@@ -79,6 +79,18 @@ Minden naphoz tartozó, liturgiától független alapinformációk:
                                   // más vasárnap/főünnep). A `name` a holnapi ünneplés
                                   // neve. Helyi bejegyzés akkor van, ha a helyi főünnep
                                   // rangja nagyobb az előző napénál. Napi tulajdonság.
+  "celebrationShifts": [         // Elmaradó és áthelyezett ünneplések (T-11, T-22). Lista,
+    {                             // MINDIG ott van, üresen (`[]`), ha nincs eltérés.
+      "type": "elmarad",          // "elmarad" (ebben az évben nem ünnepelhető, mert egy
+      "name": "Szent András",     // magasabb rangú ünneplés kiszorítja) vagy "áthelyezve"
+      "level": 7,                 // (a főünnep máskor van; a RÉGI napon áll, a célnapon
+      "movedTo": null,            // nincs róla bejegyzés). `movedTo`: az új nap (ISO),
+      "local": null,              // áthelyezésnél. `local`: a rend, akire az eltérés
+      "except": [                 // vonatkozik (null = az alapnaptár). `except`: az alap
+        { "scope": "közösség", "id": "ofm", "who": ["Ferencesek"], "note": null }
+      ]                           // elmaradásánál azok a rendek, ahol a szent a napon ott
+    }                             // van ("kivéve"). Csak előre (legfeljebb 21 nap) csúszik.
+  ],
   "massRules": { "gy": 1, "v": 1 }  // A nap GY/V jelölése, ahogy a nyomtatott direktóriumban
                                   // áll ("GY1 V1"). Napi tulajdonság, a nap első ünneplése
                                   // adja. Lásd lent: "GY/V jelölések".
@@ -106,24 +118,12 @@ megjegyzése is lehet; előre is utalhat (pl. „jövő vasárnap gyűjtés").
 
 A `short` és a `text` közül legalább az egyik ki van töltve.
 
-**Milyen megjegyzések vannak?** Az `id` mutatja a fajtát (egy nap sokféle
-megjegyzést kaphat egyszerre):
-
-| Fajta | `id` mintája | Mit jelent |
-|---|---|---|
-| Világnapok, gyűjtések, liturgikus megjegyzések | pl. `balazs-aldas`, `gyujtes-karitasz`, `rozsaszin-advent` | kézzel írt (`readings/`), előre is utalhatnak (`…-elozetes`) |
-| Parancsolt ünnepek | `parancsolt-…` | parancsolt ünnep jelzése (és előzetese) |
-| Elmaradó ünneplés | `elmarad-<ISO>[-<rend>]` | a szent ebben az évben nem ünnepelhető (az alapnál, vagy egy rendnél) |
-| Áthelyezett ünneplés | `athelyezve-<ISO>-…` | a főünnep máskor van (a régi napon áll: „… áthelyezve: április 5.") |
-| Helyi előeste | `eloeste-<ISO>-<közösség>-…` | az előző nap estéjén egy helyi (egyházmegyei, rendi) főünnep miatt már a másnapot kell venni |
-
-A **helyi előeste** gépi adata a `date.anticipatedMass` listában van (a
-`local` nem üres bejegyzései); a jegyzet ebből készül, csak a megjelenítéshez.
-Szövege: `Ferencesek: este már a másnapról` (a `title`, a naptár-nézethez), a
-`short` a nevet is tartalmazza (`Ferencesek: este már a másnapról: Szent
-Ferenc atyánk…`); vigíliánál „este már vigília". Az elmaradó és áthelyezett
-ünneplések, valamint a helyi előeste megjegyzéseinek csak `title`/`short`
-mezője van, `text` nincs.
+**Milyen megjegyzések vannak?** Csak kézzel írtak (`readings/`): világnapok,
+gyűjtések, liturgikus megjegyzések (pl. `balazs-aldas`, `gyujtes-karitasz`,
+`rozsaszin-advent`, előre utalók: `…-elozetes`) és a parancsolt ünnepek jelzései
+(`parancsolt-…`). A generált jelzések (elmaradó és áthelyezett ünneplések,
+helyi előeste) nem itt vannak, hanem a `date` strukturált mezőiben:
+`date.celebrationShifts` és `date.anticipatedMass`.
 
 ### ⛪ Celebration Object (ünnep/liturgia)
 

@@ -72,7 +72,7 @@ Mind a hat egyezik: 2025-11-30 Szent András – Ü; 2025-12-07 Szent Ambrus –
 - **Székesegyház felszentelését nem jelezzük.** A saját templomában főünnep, a vasárnapokra a generátor már most visszateszi.
 
 ### Megjelenés
-- **A `notes` listába kerül, új mező nélkül.** Címzettenként egy bejegyzés (általános, egyházmegye, rend); a `text` üres. A KAPP is megkapja.
+- **~~A `notes` listába kerül, új mező nélkül.~~ Későbbi változás (2026-12-17):** az eltérések a `date.celebrationShifts` strukturált listába kerülnek (`type`, `name`, `level`, `movedTo`, `local`, `except`), a `notes` így csak kézzel írt megjegyzéseket tartalmaz. A szöveget a weboldal rakja össze (`web/src/lib/valtozasok.ts`). Külső fogyasztó még nem használta a jegyzeteket, ezért törhettünk. A `kivéve` az `except` lista. Lásd `API.md`. Az alábbi szövegekben a „jegyzet" ezt a bejegyzést jelenti.
 - **A naptárnézetben is látszik**, a nap összes megjegyzése egymás után, „ · ” jellel (a felhasználó döntése). A naptár ezt már most így teszi a `title`-ökkel, ezért abban is ott a név, és a webhez nem kell nyúlni.
 - **Áthelyezésnél csak a régi nap kap jelzést**, az új nap nem (a felhasználó döntése).
 
