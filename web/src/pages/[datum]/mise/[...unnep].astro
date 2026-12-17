@@ -5,10 +5,11 @@
  * egyben, nyomtatható A4-es lapon (lásd a terv "A tipográfia forrása").
  */
 import Konyv from "../../../layouts/Konyv.astro";
+import InfoResz from "../../../components/InfoResz.astro";
 import Tetel from "../../../components/Tetel.astro";
 import { magyarDatum, nagyKezdobetu, rovidJelzes } from "../../../lib/format";
 import { nezetUtvonalai, type NezetProps } from "../../../lib/nezetUtvonalak";
-import { miseReszek, partCime } from "../../../lib/parts";
+import { csakInfoReszek, miseReszek, partCime } from "../../../lib/parts";
 import { unneplesSlugok } from "../../../lib/unnep";
 
 export async function getStaticPaths() {
@@ -18,7 +19,10 @@ export async function getStaticPaths() {
 const { mod, nap, cel, unnepSlug } = Astro.props as NezetProps;
 const { datum } = Astro.params;
 const base = import.meta.env.BASE_URL;
-const reszek = mod !== "valaszto" ? miseReszek(mod === "sajat" ? cel!.parts2 : cel!.parts) : [];
+const aktivParts = mod === "sajat" ? cel?.parts2 : cel?.parts;
+const reszek = mod !== "valaszto" ? miseReszek(aktivParts) : [];
+// Pl. Nagyszombat: nincs szentmise, a nap rendjét egyetlen "info" rész mondja el.
+const csakInfo = mod !== "valaszto" ? csakInfoReszek(aktivParts) : [];
 const olvUrl =
   mod === "valaszto"
     ? null
@@ -30,7 +34,7 @@ const seoCim =
     ? `${magyarDatum(nap.date.ISO)} – válasszon ünneplést – szentmise`
     : `${magyarDatum(nap.date.ISO)} – ${nagyKezdobetu(cel!.title)} – szentmise szövegei`;
 const seoLeiras =
-  mod === "valaszto"
+  mod === "valaszto" || csakInfo.length > 0
     ? undefined
     : `${nagyKezdobetu(cel!.title)} (${magyarDatum(nap.date.ISO)}) szentmise szövegei: kezdőének, könyörgés, prefáció, nyomtatható lapon.`;
 ---
@@ -57,7 +61,9 @@ const seoLeiras =
       <h1 class="nap-cime">{nagyKezdobetu(cel!.title)}</h1>
       {mod === "sajat" && <p class="alcim">saját mise</p>}
 
-      {reszek.length === 0 ? (
+      {csakInfo.length > 0 ? (
+        csakInfo.map((p) => <InfoResz resz={p} />)
+      ) : reszek.length === 0 ? (
         <p class="hianyjelzes" style="max-width: var(--mertek); margin: 0 auto var(--ter-l); padding: 0 var(--ter-m);">
           Erre a napra nincs saját miseproprium nálunk (lásd a terv "Még
           hiányzó adat" szakaszát) - a misekönyvben az aznapi vagy időszaki

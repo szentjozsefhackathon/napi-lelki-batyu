@@ -72,7 +72,9 @@ const unneplesek = unneplesSlugok(nap);
 const napNev = cel0.week ? `${cel0.seasonText} ${cel0.week}. hete, ${nap.date.dayofWeekText}` : `${cel0.seasonText}, ${nap.date.dayofWeekText}`;
 const seoCim = `${magyarDatum(nap.date.ISO)} – ${nagyKezdobetu(cel0.title)} – napi olvasmányok és evangélium`;
 const olvHelyek = olvasmanyHelyekTomoren(cel0.parts).replace(/ v\. /g, " vagy ");
-const seoLeiras = archiv
+const seoLeiras = !olvHelyek
+  ? `${nagyKezdobetu(napNev)} (${magyarDatum(nap.date.ISO)}): a nap liturgikus rendje.`
+  : archiv
   ? `${nagyKezdobetu(napNev)} (${magyarDatum(nap.date.ISO)}) liturgikus olvasmányai: ${olvHelyek}. Ez a nap már elmúlt - nézd meg a mai nap igéjét is.`
   : `${nagyKezdobetu(napNev)} (${magyarDatum(nap.date.ISO)}) szentmise-olvasmányai: ${olvHelyek}.`;
 const kanonikusAbszolut = new URL(`${base}${datum}/`, Astro.site).toString();

@@ -126,9 +126,18 @@ export function hivekKonyorgeseReszek(parts: Part[] | undefined): Part[] {
 
 /** Az "info" tétel(ek) - rövid, szabad szöveges megjegyzés (pl. "ennek az
  *  emléknapnak saját olvasmányai vannak") - lásd a felhasználó kérését:
- *  csak a napi címlapon jelenik meg, a Mise/Olvasmányok lapon nem. */
+ *  csak a napi címlapon jelenik meg, a Mise/Olvasmányok lapon nem
+ *  (kivétel: csakInfoReszek). */
 export function infoReszek(parts: Part[] | undefined): Part[] {
   return szures(parts, ["info"]);
+}
+
+/** Az "info" tétel(ek), de csak ha az ünneplésnek SEMMI más része nincs
+ *  (pl. Nagyszombat: nincs szentmise) - ilyenkor a Mise/Olvasmányok lap is
+ *  ezt írja ki a "nincs nálunk" üzenet helyett. Különben üres lista. */
+export function csakInfoReszek(parts: Part[] | undefined): Part[] {
+  const infok = infoReszek(parts);
+  return infok.length === parts?.length ? infok : [];
 }
 
 /**

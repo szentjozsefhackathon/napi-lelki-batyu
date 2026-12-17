@@ -9,10 +9,11 @@
  * mindkettő link, a váltás külön címre visz (könyvjelzőzhető, nyomtatható).
  */
 import Konyv from "../../../layouts/Konyv.astro";
+import InfoResz from "../../../components/InfoResz.astro";
 import Tetel from "../../../components/Tetel.astro";
 import { magyarDatum, nagyKezdobetu } from "../../../lib/format";
 import { nezetUtvonalai, type NezetProps } from "../../../lib/nezetUtvonalak";
-import { hivekKonyorgeseReszek, olvasmanyHelyekTomoren, olvasmanyokReszek, vanErdemiKulonbseg } from "../../../lib/parts";
+import { csakInfoReszek, hivekKonyorgeseReszek, olvasmanyHelyekTomoren, olvasmanyokReszek, vanErdemiKulonbseg } from "../../../lib/parts";
 import { unneplesSlugok } from "../../../lib/unnep";
 
 export async function getStaticPaths() {
@@ -31,6 +32,9 @@ const elerhetoSajat =
 const aktivParts = mod === "sajat" ? cel?.parts2 : cel?.parts;
 const olvReszek = mod !== "valaszto" ? olvasmanyokReszek(aktivParts) : [];
 const hivekReszek = mod !== "valaszto" ? hivekKonyorgeseReszek(aktivParts) : [];
+// Pl. Nagyszombat: nincs szentmise, a nap rendjét egyetlen "info" rész mondja el.
+const csakInfo = mod !== "valaszto" ? csakInfoReszek(aktivParts) : [];
+const olvHelyek = olvasmanyHelyekTomoren(aktivParts).replace(/ v\. /g, " vagy ");
 
 const koznapiUrl = `${base}${datum}/olvasmanyok/${unnepSlug ? `${unnepSlug}/` : ""}`;
 const sajatUrl = `${base}${datum}/olvasmanyok/${unnepSlug ? `${unnepSlug}/` : ""}sajat/`;
@@ -42,9 +46,9 @@ const seoCim =
     ? `${magyarDatum(nap.date.ISO)} – válasszon ünneplést – olvasmányok`
     : `${magyarDatum(nap.date.ISO)} – ${nagyKezdobetu(cel!.title)} – szentmise olvasmányai`;
 const seoLeiras =
-  mod === "valaszto"
+  mod === "valaszto" || !olvHelyek
     ? undefined
-    : `${nagyKezdobetu(cel!.title)} (${magyarDatum(nap.date.ISO)}) szentmise-olvasmányai: ${olvasmanyHelyekTomoren(aktivParts).replace(/ v\. /g, " vagy ")}.`;
+    : `${nagyKezdobetu(cel!.title)} (${magyarDatum(nap.date.ISO)}) szentmise-olvasmányai: ${olvHelyek}.`;
 ---
 
 <Konyv
@@ -79,7 +83,9 @@ const seoLeiras =
         </p>
       )}
 
-      {olvReszek.length === 0 ? (
+      {csakInfo.length > 0 ? (
+        csakInfo.map((p) => <InfoResz resz={p} />)
+      ) : olvReszek.length === 0 ? (
         <p class="hianyjelzes" style="max-width: var(--mertek); margin: 0 auto var(--ter-l); padding: 0 var(--ter-m);">
           Erre a napra nincs olvasmány nálunk.
         </p>
