@@ -73,6 +73,9 @@ Minden naphoz tartozó, liturgiától független alapinformációk:
                                   // vagy "másnap" (van előeste, de a holnap saját
                                   // szövegeit vesszük - ez minden más vasárnap/főünnep
                                   // esetén). Napi, nem ünneplésenkénti tulajdonság.
+  "massRules": { "gy": 1, "v": 1 }  // A nap GY/V jelölése, ahogy a nyomtatott direktóriumban
+                                  // áll ("GY1 V1"). Napi tulajdonság, a nap első ünneplése
+                                  // adja. Lásd lent: "GY/V jelölések".
 }
 ```
 
@@ -292,6 +295,23 @@ plébánosokra (és a jog szerint érintettekre) nézve kötelező a "pro
 populo"/"ad intentionem Ordinarii" mise bemutatása (CIC 534.). Forrás:
 `lib.data_transformer.isProPopuloDay`.
 
+## GY/V jelölések (`massRules`)
+
+A nap gyászmise (`gy`) és rituális / különféle alkalmakra szóló / votív
+mise (`v`) szintje, 0-3 között, a kisebb a szigorúbb. Szabályozás: RMÁR
+372., 373-374., 376., 380-381. A besorolást a nap **első** ünneplése adja, a
+szabadon választható emléknapok a köznap jelölését nem változtatják. Forrás:
+`lib.gyv_processor`.
+
+| Jelölés | Napok |
+|---|---|
+| GY0 V0 | parancsolt főünnepek; advent, nagyböjt, húsvét vasárnapjai; nagycsütörtök és a Szent Háromnap |
+| GY1 V0 | nem parancsolt főünnepek; halottak napja; hamvazószerda; nagyhét hétfő-szerda; húsvét nyolcada |
+| GY1 V1 | ünnepek; karácsony és az évközi idő vasárnapjai |
+| GY2 V1 | advent köznapjai dec. 17-24.; karácsony nyolcada alatti köznapok; nagyböjt köznapjai |
+| GY2 V2 | (kötelező) emléknapok; advent köznapjai dec. 16-ig; karácsonyi idő köznapjai jan. 2-től; húsvéti idő köznapjai |
+| GY3 V3 | évközi köznapok |
+
 ## Még hiányzó / kiszámolandó adat
 
 Ami a jelenlegi forrásból (lásd DEVELOPMENT.md "Adatforrások") még nem
@@ -320,4 +340,4 @@ Ami a jelenlegi forrásból (lásd DEVELOPMENT.md "Adatforrások") még nem
 - A nyomtatott egyházi direktórium további mezői, ha egyszer közelíteni
   akarjuk: zsolozsma-részletek (Oi., Ed., Bi.), az eucharisztikus ima
   megkötései, búcsúk, "idén elmarad" megjegyzések, parancsolt ünnep
-  jelzése, gyertya- és virágszámok (GY/V).
+  jelzése, gyertya- és virágszámok.

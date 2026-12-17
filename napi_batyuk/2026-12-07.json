@@ -5,6 +5,10 @@
         "dayofWeek": "1",
         "dayofWeekText": "hétfő",
         "proPopulo": false,
+        "massRules": {
+            "gy": 2,
+            "v": 2
+        },
         "anticipatedMass": "másnap"
     },
     "celebration": [

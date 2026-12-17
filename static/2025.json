@@ -6,6 +6,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": true,
+            "massRules": {
+                "gy": 0,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -164,6 +168,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -344,6 +352,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -547,6 +559,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -648,6 +664,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -815,6 +835,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": true,
+            "massRules": {
+                "gy": 0,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -968,6 +992,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -1227,6 +1255,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -1328,6 +1360,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -1429,6 +1465,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -1530,6 +1570,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -1631,6 +1675,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -1768,6 +1816,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -2055,6 +2107,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -2175,6 +2231,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -2438,6 +2498,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -2558,6 +2622,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -2711,6 +2779,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -2856,6 +2928,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -3002,6 +3078,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -3614,6 +3694,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -3793,6 +3877,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -4251,6 +4339,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -4494,6 +4586,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -4673,6 +4769,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -4855,6 +4955,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -5023,6 +5127,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -5331,6 +5439,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -5485,6 +5597,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -5648,6 +5764,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -5810,6 +5930,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -5992,6 +6116,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -6309,6 +6437,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -6477,6 +6609,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -6979,6 +7115,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -7141,6 +7281,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -7319,6 +7463,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -7512,6 +7660,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -7705,6 +7857,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -8366,6 +8522,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -8534,6 +8694,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -8695,6 +8859,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -9003,6 +9171,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -9165,6 +9337,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -9327,6 +9503,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -9484,6 +9664,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -9804,6 +9988,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -9956,6 +10144,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -10260,6 +10452,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -10422,6 +10618,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -10584,6 +10784,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -10746,6 +10950,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -11074,6 +11282,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -11216,6 +11428,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -11370,6 +11586,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -11512,6 +11732,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -11675,6 +11899,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -11840,6 +12068,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -12085,6 +12317,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -12250,6 +12486,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -12566,6 +12806,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -12718,6 +12962,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -12881,6 +13129,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -13300,6 +13552,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -13438,6 +13694,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -13555,6 +13815,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -13810,6 +14074,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -14072,6 +14340,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 0,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -14225,6 +14497,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -14383,6 +14659,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -14501,6 +14781,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -14618,6 +14902,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -14735,6 +15023,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -14853,6 +15145,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -14970,6 +15266,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 0,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -15131,6 +15431,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -15531,6 +15835,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -15814,6 +16122,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -15980,6 +16292,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -16097,6 +16413,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -16214,6 +16534,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -16332,6 +16656,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 0,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -16600,6 +16928,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -16718,6 +17050,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -16847,6 +17183,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -16964,6 +17304,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -17081,6 +17425,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -17199,6 +17547,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -17316,6 +17668,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 0,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -17597,6 +17953,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -17714,6 +18074,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -17831,6 +18195,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -18087,6 +18455,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -18204,6 +18576,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -18486,6 +18862,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -18743,6 +19123,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 0,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -19020,6 +19404,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -19366,6 +19754,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -19484,6 +19876,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -19604,6 +20000,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -19721,6 +20121,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -20005,6 +20409,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -20122,6 +20530,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 0,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -20268,6 +20680,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -20390,6 +20806,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -20512,6 +20932,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -20632,6 +21056,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 0,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -20807,6 +21235,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 0,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -20892,6 +21324,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 0,
+                "v": 0
+            },
             "anticipatedMass": "vigília"
         },
         "celebration": [
@@ -20940,6 +21376,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 0,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -21381,6 +21821,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -21513,6 +21957,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -21644,6 +22092,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -21776,6 +22228,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -21907,6 +22363,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -22038,6 +22498,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 0
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -22169,6 +22633,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 0,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -22321,6 +22789,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -22754,6 +23226,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -22888,6 +23364,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -23163,6 +23643,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -23435,6 +23919,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -23614,6 +24102,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -23754,6 +24246,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 0,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -23915,6 +24411,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -24047,6 +24547,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -24179,6 +24683,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -24544,6 +25052,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -24685,6 +25197,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -24816,6 +25332,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -25049,6 +25569,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 0,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -25201,6 +25725,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -25655,6 +26183,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -25926,6 +26458,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -26058,6 +26594,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -26190,6 +26730,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -26487,6 +27031,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -26702,6 +27250,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 0,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -26847,6 +27399,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -26979,6 +27535,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -27278,6 +27838,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -27576,6 +28140,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -27862,6 +28430,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -28153,6 +28725,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -28306,6 +28882,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 0,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -28458,6 +29038,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -28617,6 +29201,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -28912,6 +29500,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -29045,6 +29637,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -29318,6 +29914,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -29600,6 +30200,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -29732,6 +30336,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 0,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -29877,6 +30485,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -30148,6 +30760,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -30299,6 +30915,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -30514,6 +31134,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -30918,6 +31542,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -31191,6 +31819,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": "vigília"
         },
         "celebration": [
@@ -31322,6 +31954,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 0,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -31615,6 +32251,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -31856,6 +32496,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -32018,6 +32662,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -32173,6 +32821,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -32287,6 +32939,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -32471,6 +33127,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -32831,6 +33491,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -32976,6 +33640,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -33434,6 +34102,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -33597,6 +34269,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -33759,6 +34435,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -34061,6 +34741,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -34223,6 +34907,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -34376,6 +35064,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -34529,6 +35221,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": "vigília"
         },
         "celebration": [
@@ -34691,6 +35387,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -34899,6 +35599,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -35062,6 +35766,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -35391,6 +36099,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -35512,6 +36224,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": "vigília"
         },
         "celebration": [
@@ -35752,6 +36468,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -35975,6 +36695,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -36278,6 +37002,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -36440,6 +37168,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -36590,6 +37322,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -36730,6 +37466,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -37038,6 +37778,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -37557,6 +38301,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -37716,6 +38464,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -37871,6 +38623,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -38027,6 +38783,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -38322,6 +39082,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -38477,6 +39241,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -38615,6 +39383,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -38925,6 +39697,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -39056,6 +39832,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -39357,6 +40137,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -39537,6 +40321,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -39833,6 +40621,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -40131,6 +40923,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -40286,6 +41082,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -40615,6 +41415,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -40754,6 +41558,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -41085,6 +41893,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -41236,6 +42048,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -41374,6 +42190,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -41529,6 +42349,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -41671,6 +42495,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -41824,6 +42652,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -41971,6 +42803,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -42126,6 +42962,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -42291,6 +43131,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -42698,6 +43542,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -42858,6 +43706,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -43037,6 +43889,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -43633,6 +44489,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -43773,6 +44633,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -43940,6 +44804,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -44266,6 +45134,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -44442,6 +45314,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -44905,6 +45781,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -45063,6 +45943,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -45286,6 +46170,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -45462,6 +46350,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -45619,6 +46511,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -45920,6 +46816,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -46074,6 +46974,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": "vigília"
         },
         "celebration": [
@@ -46261,6 +47165,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": true,
+            "massRules": {
+                "gy": 0,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -46487,6 +47395,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -47102,6 +48014,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -47282,6 +48198,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -47817,6 +48737,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -47974,6 +48898,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -48126,6 +49054,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -48375,6 +49307,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -48529,6 +49465,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -48983,6 +49923,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -49121,6 +50065,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -49635,6 +50583,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -49789,6 +50741,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -49982,6 +50938,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -50139,6 +51099,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -50293,6 +51257,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -50643,6 +51611,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -50823,6 +51795,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -50986,6 +51962,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -51141,6 +52121,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -51320,6 +52304,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -51475,6 +52463,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -51803,6 +52795,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -52153,6 +53149,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -52301,6 +53301,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -52459,6 +53463,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -52780,6 +53788,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -52935,6 +53947,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -53090,6 +54106,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -53260,6 +54280,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -53542,6 +54566,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -53688,6 +54716,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -53842,6 +54874,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -54022,6 +55058,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -54430,6 +55470,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -54592,6 +55636,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -54900,6 +55948,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -55060,6 +56112,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -55214,6 +56270,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -55454,6 +56514,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -55607,6 +56671,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -55882,6 +56950,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -56037,6 +57109,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -56334,6 +57410,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -56493,6 +57573,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -56680,6 +57764,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -56825,6 +57913,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -56978,6 +58070,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -57175,6 +58271,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -57324,6 +58424,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -57564,6 +58668,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -57716,6 +58824,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -57948,6 +59060,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -58249,6 +59365,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -58403,6 +59523,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -58554,6 +59678,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -59121,6 +60249,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -59276,6 +60408,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -59727,6 +60863,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -59873,6 +61013,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -60028,6 +61172,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -60462,6 +61610,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -60642,6 +61794,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -61182,6 +62338,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -61361,6 +62521,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -61502,6 +62666,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -61649,6 +62817,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -61804,6 +62976,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -62090,6 +63266,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -62385,6 +63565,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -62538,6 +63722,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -62928,6 +64116,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -63108,6 +64300,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -63295,6 +64491,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -63490,6 +64690,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -63631,6 +64835,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -63785,6 +64993,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -63940,6 +65152,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -64260,6 +65476,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": true,
+            "massRules": {
+                "gy": 0,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -64418,6 +65638,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -64559,6 +65783,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -64854,6 +66082,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -65008,6 +66240,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -65152,6 +66388,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -65307,6 +66547,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -65462,6 +66706,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -65772,6 +67020,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -65923,6 +67175,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -66104,6 +67360,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -66257,6 +67517,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -66434,6 +67698,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -66737,6 +68005,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -66898,6 +68170,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -67359,6 +68635,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -67511,6 +68791,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -67811,6 +69095,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -68107,6 +69395,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -68253,6 +69545,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -68523,6 +69819,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -68677,6 +69977,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -68855,6 +70159,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -69006,6 +70314,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -69162,6 +70474,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -69607,6 +70923,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -69772,6 +71092,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -69938,6 +71262,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -70187,6 +71515,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 3,
+                "v": 3
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -70438,6 +71770,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 0,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -70585,6 +71921,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -70687,6 +72027,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -70773,6 +72117,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -70926,6 +72274,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -71276,6 +72628,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -71361,6 +72717,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -71587,6 +72947,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 0,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -71733,6 +73097,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -71883,6 +73251,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -72110,6 +73482,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -72327,6 +73703,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -72553,6 +73933,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -72778,6 +74162,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -72956,6 +74344,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 0,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -73108,6 +74500,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -73315,6 +74711,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 2
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -73400,6 +74800,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -73537,6 +74941,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -73673,6 +75081,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -73809,6 +75221,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -73945,6 +75361,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 0,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -74097,6 +75517,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -74234,6 +75658,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -74563,6 +75991,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": "vigília"
         },
         "celebration": [
@@ -74700,6 +76132,10 @@
             "dayofWeek": "4",
             "dayofWeekText": "csütörtök",
             "proPopulo": true,
+            "massRules": {
+                "gy": 0,
+                "v": 0
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -75272,6 +76708,10 @@
             "dayofWeek": "5",
             "dayofWeekText": "péntek",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -75413,6 +76853,10 @@
             "dayofWeek": "6",
             "dayofWeekText": "szombat",
             "proPopulo": false,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [
@@ -75554,6 +76998,10 @@
             "dayofWeek": "0",
             "dayofWeekText": "vasárnap",
             "proPopulo": true,
+            "massRules": {
+                "gy": 1,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -75706,6 +77154,10 @@
             "dayofWeek": "1",
             "dayofWeekText": "hétfő",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -76072,6 +77524,10 @@
             "dayofWeek": "2",
             "dayofWeekText": "kedd",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": null
         },
         "celebration": [
@@ -76208,6 +77664,10 @@
             "dayofWeek": "3",
             "dayofWeekText": "szerda",
             "proPopulo": false,
+            "massRules": {
+                "gy": 2,
+                "v": 1
+            },
             "anticipatedMass": "másnap"
         },
         "celebration": [

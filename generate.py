@@ -41,6 +41,7 @@ from lib import (
     error_handler,
     credo_processor,
     gloria_processor,
+    gyv_processor,
     note_processor
 )
 
@@ -252,6 +253,12 @@ def generateLelkiBatyuk(year: int) -> dict:
                     celebration['parts']
                 )
                 evkozi_vasarnap_neve = celebration.get('name')
+
+        # D2. GY/V jelölés (T-17, lásd plans/2026-12-17-gyv-jelolesek.md):
+        # a NAP jellemzője (mint a proPopulo), a nap első ünneplése adja.
+        lelki_batyu['date']['massRules'] = gyv_processor.main(
+            lelki_batyu['celebration'][0]
+        )
 
         # E. Index frissítése
         lelki_batyuk[date_iso] = lelki_batyu

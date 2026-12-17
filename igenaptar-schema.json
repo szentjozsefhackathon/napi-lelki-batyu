@@ -80,6 +80,25 @@
         "proPopulo": {
           "type": "boolean",
           "description": "\"pro populo\"/\"ad intentionem Ordinarii\" mise napja-e (CIC 534.) - vasárnap vagy magyarországi parancsolt ünnep"
+        },
+        "massRules": {
+          "type": ["object", "null"],
+          "required": ["gy", "v"],
+          "properties": {
+            "gy": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 3,
+              "description": "Gyászmise (GY) szintje a nyomtatott direktórium szerint: 0 semmilyen, 1 temetési, 2 halálhír/temetés/évforduló alkalmával is, 3 megemlékező is"
+            },
+            "v": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 3,
+              "description": "Rituális, különféle alkalmakra szóló és votív misék (V) szintje: 0 nem mondható, 1 rituális igen, votív csak az ordinárius engedélyével, 2 a templomigazgató/miséző pap megítélése szerint, 3 szabadon"
+            }
+          },
+          "description": "A nap GY/V jelölése (RMÁR 372-381.), a nap első ünneplése adja"
         }
       }
     },
