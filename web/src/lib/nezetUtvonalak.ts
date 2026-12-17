@@ -51,7 +51,8 @@ export function nezetUtvonalai(
     // és egy mostanra helyinek jelölt elem), az általánosnak névvel képzett
     // címe volt - azon is kiszolgáljuk ugyanazt az oldalt.
     const regiAlias =
-      nap.celebration.length === 1 && nap.helyi.some((c) => c.name !== nap.celebration[0].name)
+      nap.celebration.length === 1 &&
+      nap.helyi.some((c) => !c.local?.id && c.name !== nap.celebration[0].name)
         ? [{ celebration: nap.celebration[0], slug: slugify(nap.celebration[0].name) }]
         : [];
     const mind = [

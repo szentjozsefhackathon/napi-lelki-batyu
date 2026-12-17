@@ -13,7 +13,7 @@ import { datumIso } from "../../../lib/datum";
 import { magyarDatumEvNelkul, rovidJelzes } from "../../../lib/format";
 import { rangRovidSzoveg, szinHatter, szinSzegelyKell } from "../../../lib/liturgikus";
 import { hivekKonyorgeseReszek, olvasmanyHelyekTomoren, vanErdemiKulonbseg, olvasmanyokReszek } from "../../../lib/parts";
-import { helyLista } from "../../../lib/unnep";
+import { helyElotag } from "../../../lib/unnep";
 import { maBuildkor, mindenNap } from "../../../data/batyu";
 import type { NapAdat } from "../../../data/tipusok";
 
@@ -92,7 +92,7 @@ function unnepSorKent(nap: NapAdat) {
     return {
       cel, koznapiOlv, sajatOlv, vanValasztas,
       vagy: i > 0 && !cel.local,
-      helyiHely: cel.local ? helyLista(cel) : null,
+      helyiHely: cel.local ? helyElotag(cel) : null,
       vanEgyetemesKonyorges,
     };
   });
@@ -158,7 +158,7 @@ function unnepSorKent(nap: NapAdat) {
                 return (
                   <p class="naptar-unnep">
                     {vagy && <><span class="vagy vagy-naptar">VAGY</span>{" "}</>}
-                    {helyiHely && <span class="dolt">{helyiHely}: </span>}
+                    {helyiHely && <span class="dolt">{helyiHely}</span>}
                     {szin && (
                       <span
                         class="szin-pont"

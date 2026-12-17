@@ -14,7 +14,7 @@ import Tetel from "../../../components/Tetel.astro";
 import { magyarDatum, nagyKezdobetu } from "../../../lib/format";
 import { nezetUtvonalai, type NezetProps } from "../../../lib/nezetUtvonalak";
 import { csakInfoReszek, hivekKonyorgeseReszek, infoReszek, olvasmanyHelyekTomoren, olvasmanyokReszek, vanErdemiKulonbseg } from "../../../lib/parts";
-import { helyiUnneplesek, helyLista, unneplesSlugok } from "../../../lib/unnep";
+import { helyElotag, helyiUnneplesek, unneplesSlugok } from "../../../lib/unnep";
 
 export async function getStaticPaths() {
   return nezetUtvonalai(olvasmanyokReszek);
@@ -33,7 +33,8 @@ const aktivParts = mod === "sajat" ? cel?.parts2 : cel?.parts;
 const olvReszek = mod !== "valaszto" ? olvasmanyokReszek(aktivParts) : [];
 const hivekReszek = mod !== "valaszto" ? hivekKonyorgeseReszek(aktivParts) : [];
 // Pl. Nagyszombat: nincs szentmise, a nap rendjét egyetlen "info" rész mondja el.
-const csakInfo = mod !== "valaszto" ? csakInfoReszek(aktivParts) : [];
+// Helyi ünneplésnél az info csak azt mondja meg, kié: ott kell a "nincs nálunk" is.
+const csakInfo = mod !== "valaszto" && !cel?.local ? csakInfoReszek(aktivParts) : [];
 const olvHelyek = olvasmanyHelyekTomoren(aktivParts).replace(/ v\. /g, " vagy ");
 
 const koznapiUrl = `${base}${datum}/olvasmanyok/${unnepSlug ? `${unnepSlug}/` : ""}`;
@@ -67,7 +68,7 @@ const seoLeiras =
           <a href={`${base}${datum}/olvasmanyok/${slug}/`}>{c.name}</a>
         ))}
         {helyiUnneplesek(nap).map(({ celebration: c, slug }) => (
-          <a href={`${base}${datum}/olvasmanyok/${slug}/`}>{helyLista(c)}: {c.name}</a>
+          <a href={`${base}${datum}/olvasmanyok/${slug}/`}>{helyElotag(c)}{c.name}</a>
         ))}
       </p>
     </>

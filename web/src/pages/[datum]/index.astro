@@ -116,6 +116,7 @@ const unnepAdatok = unneplesek.map(({ celebration: cel, slug }) => {
 });
 
 const duplikaltForras: (number | null)[] = unnepAdatok.map((u, i) => {
+  if (u.koznapiReszek.length === 0) return null;
   for (let j = 0; j < i; j++) {
     if (!vanErdemiKulonbseg(u.koznapiReszek, unnepAdatok[j].koznapiReszek)) {
       return j;
@@ -169,7 +170,9 @@ const duplikaltForras: (number | null)[] = unnepAdatok.map((u, i) => {
         const miseCel = slug ? `${base}${datum}/mise/${slug}/` : `${base}${datum}/mise/`;
         const olvCel = slug ? `${base}${datum}/olvasmanyok/${slug}/` : `${base}${datum}/olvasmanyok/`;
         const forrasIdx = duplikaltForras[i];
-        const koznapiTartalom = forrasIdx === null ? (
+        const koznapiTartalom = cel.local && koznapiReszek.length === 0 ? (
+          <p class="hianyjelzes" style="text-align: center;">Ennek az ünneplésnek nincs olvasmánya nálunk.</p>
+        ) : forrasIdx === null ? (
           koznapiReszek.map((p) => <TetelElonezet part={p} />)
         ) : (
           <p class="hianyjelzes" style="text-align: center;">
