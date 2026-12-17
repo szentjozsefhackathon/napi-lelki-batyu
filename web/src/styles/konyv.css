@@ -74,7 +74,30 @@ a {
   font-size: 0.85rem;
   font-weight: 600;
   border-bottom: 1px solid var(--szegely);
-  padding: var(--ter-s) var(--ter-m);
+  /* Oldalt akkora hely, amekkora az ikon: a hosszú cím se fusson rá, és a
+     szöveg szimmetrikusan, középen maradjon. */
+  padding: var(--ter-s) 2.75rem;
+  position: relative;
+}
+
+/* Vissza a címlapra (RR-14): kis ház a bal szélen, az élőfej színével. A
+   cím középen marad, az ikon abszolút pozícióval kerül mellé. A tapintható
+   felület nagyobb, mint a rajz (mobilon is kényelmesen eltalálható). */
+.elofej-home {
+  position: absolute;
+  left: var(--ter-s);
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  padding: 0.4rem;
+  color: var(--rubrika);
+  line-height: 0;
+}
+
+.elofej-home:hover,
+.elofej-home:focus-visible {
+  color: var(--tinta);
 }
 
 /* --- Nap/ünnep címe --- */

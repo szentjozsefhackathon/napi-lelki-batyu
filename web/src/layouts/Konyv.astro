@@ -71,6 +71,8 @@ const {
 const naptarEv = maBuildkor().getFullYear();
 const base = import.meta.env.BASE_URL;
 const kanonikusUrl = new URL(Astro.url.pathname, Astro.site).toString();
+/** A címlapon nincs értelme a "vissza a címlapra" jelnek az élőfejben. */
+const cimlapon = Astro.url.pathname === base;
 const ogKepUrl = new URL(`${base}${ogKep}`, Astro.site).toString();
 const jsonLdLista = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 ---
@@ -106,7 +108,20 @@ const jsonLdLista = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
     ))}
   </head>
   <body>
-    {elofej && <p class="elofej">{elofej}</p>}
+    {elofej && (
+      <p class="elofej">
+        {!cimlapon && (
+          <a class="elofej-home csak-kepernyon" href={base} aria-label="Vissza a címlapra" title="Címlap">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 11.5 12 4l9 7.5" />
+              <path d="M5.5 10v10h13V10" />
+              <path d="M10 20v-6h4v6" />
+            </svg>
+          </a>
+        )}
+        {elofej}
+      </p>
+    )}
 
     <main>
       <slot />
