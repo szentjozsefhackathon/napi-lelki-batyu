@@ -82,9 +82,11 @@ const breadcrumb = {
     {vanKovetkezo && <a href={`${base}het/${kovetkezoVasarnap}/`}>Következő hét →</a>}
   </p>
 
-  {napok.map((nap) => (
-    <DirektoriumKartya nap={nap} />
-  ))}
+  <div class="heti-rend">
+    {napok.map((nap) => (
+      <DirektoriumKartya nap={nap} />
+    ))}
+  </div>
 
   <p class="navigacio">
     {vanElozo && <a href={`${base}het/${elozoVasarnap}/`}>← Előző hét</a>}

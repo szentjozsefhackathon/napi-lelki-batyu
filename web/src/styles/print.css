@@ -31,13 +31,15 @@
     text-decoration: none;
   }
 
-  /* A kinyitható részek (pl. prefáció) nyomtatva mindig láthatók legyenek,
-     ha a felhasználó nyitva hagyta - ha zárva volt, nem kerül papírra. */
+  /* A kinyitható részek úgy kerülnek papírra, ahogy a képernyőn állnak: a
+     nyitott teljes szöveggel, a becsukott csak a saját sorával (címlap és
+     napi lap: cím, hely, előnézet). Kivétel a Mise lap prefációja (.tetel):
+     az becsukva egyáltalán nem kerül papírra. */
   .kinyithato > summary::before {
     content: none;
   }
 
-  .kinyithato:not([open]) > summary {
+  .kinyithato.tetel:not([open]) {
     display: none;
   }
 
@@ -54,5 +56,20 @@
   .direktorium-kartya {
     background: white;
     border-color: #999;
+  }
+
+  /* Heti nézet (RR-12): keret nélkül, szorosan. Egy napon belül nincs
+     hézag, a napok között fél sornyi van - e nélkül összefolynának. */
+  .heti-rend .direktorium-kartya {
+    border: none;
+    margin-bottom: 0.5em;
+    padding: 0;
+    line-height: 1.35;
+    break-inside: avoid;
+  }
+
+  .heti-rend .direktorium-kartya p,
+  .heti-rend .direktorium-kartya .direktorium-unnep {
+    margin: 0;
   }
 }
