@@ -9,7 +9,17 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent Kozma és Damján vértanúk",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -136,11 +146,6 @@
             "title": "Az elvándorlók és menekültek világnapja",
             "short": "Az elvándorlók és menekültek világnapja.",
             "text": "Ma az elvándorlókra és a menekültekre gondolunk. Lássuk meg a hatalmas számok mögött a történeteket. Ahogy családok szétszakadva elhagynak házat, tulajdont, biztonságot, mert muszáj. Olyanok mint mi. Nem ez volt a tervük, nem erre készültek, de egy jobb élet reményében aztán útnak indultak az ismeretlenbe. Jézus is menekült gyerek volt: Egyiptomba vitték. Nem elvárás, hogy mi magunk oldjuk meg minden nehézségüket. De embernek kell maradnunk, emberségesnek kell maradnunk. Akkor is, ha ennek ára van."
-        },
-        {
-            "id": "elmarad-2027-09-26",
-            "title": "Elmarad: Szent Kozma és Damján vértanúk – e",
-            "short": "Elmarad: Szent Kozma és Damján vértanúk – e"
         }
     ]
 }

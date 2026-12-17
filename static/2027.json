@@ -10,7 +10,8 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -191,7 +192,8 @@
                         "note": null
                     }
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -363,13 +365,7 @@
                 "credo": ""
             }
         ],
-        "notes": [
-            {
-                "id": "eloeste-2027-01-02-sj-Jézus szentséges neve Jézus társasága névünnepe",
-                "title": "Jezsuiták: este már a másnapról",
-                "short": "Jezsuiták: este már a másnapról: Jézus szentséges neve Jézus társasága névünnepe"
-            }
-        ]
+        "notes": []
     },
     "2027-01-03": {
         "date": {
@@ -382,7 +378,26 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Jézus Szent Neve",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": null,
+                    "except": [
+                        {
+                            "scope": "közösség",
+                            "id": "sj",
+                            "who": [
+                                "Jezsuiták"
+                            ],
+                            "note": null
+                        }
+                    ]
+                }
+            ]
         },
         "celebration": [
             {
@@ -625,11 +640,6 @@
                 "title": "Parancsolt ünnep lesz a héten",
                 "short": "A héten parancsolt ünnep lesz: Vízkereszt, január 6. Hirdessük ki az ünnepi miserendet, hogy mindenkinek legyen alkalma részt venni a szentmisén.",
                 "text": null
-            },
-            {
-                "id": "elmarad-2027-01-03",
-                "title": "Elmarad: Jézus Szent Neve – e (kivéve: Jezsuiták)",
-                "short": "Elmarad: Jézus Szent Neve – e (kivéve: Jezsuiták)"
             }
         ]
     },
@@ -644,7 +654,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -756,7 +767,8 @@
                     "name": "Urunk megjelenése (Vízkereszt)",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -863,7 +875,8 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -1021,7 +1034,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -1286,7 +1300,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -1509,7 +1524,8 @@
                     "name": "Urunk megkeresztelkedése",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -1615,7 +1631,8 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -1772,7 +1789,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -2004,7 +2022,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -2240,7 +2259,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -2548,7 +2568,8 @@
                         "note": null
                     }
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -2755,13 +2776,7 @@
                 "credo": ""
             }
         ],
-        "notes": [
-            {
-                "id": "eloeste-2027-01-14-svd-Janssen Szent Arnold áldozópap",
-                "title": "Verbiták: este már a másnapról",
-                "short": "Verbiták: este már a másnapról: Janssen Szent Arnold áldozópap"
-            }
-        ]
+        "notes": []
     },
     "2027-01-15": {
         "date": {
@@ -2774,7 +2789,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -3189,7 +3205,8 @@
                     "name": "évközi 2. vasárnap",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -3520,7 +3537,17 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Szent Antal apát",
+                    "level": 10,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -3658,13 +3685,7 @@
                 "credo": "Hitvallás van"
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-01-17",
-                "title": "Elmarad: Szent Antal apát – E",
-                "short": "Elmarad: Szent Antal apát – E"
-            }
-        ]
+        "notes": []
     },
     "2027-01-18": {
         "date": {
@@ -3677,7 +3698,8 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -3827,7 +3849,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -4089,7 +4112,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -4709,7 +4733,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -4894,7 +4919,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -5453,7 +5479,8 @@
                     "name": "évközi 3. vasárnap",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -5888,6 +5915,16 @@
                         "note": "az egyházmegye fővédőszentje"
                     }
                 }
+            ],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Szalézi Szent Ferenc püspök és egyháztanító",
+                    "level": 10,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
             ]
         },
         "celebration": [
@@ -6031,16 +6068,6 @@
                 "title": "Isten igéjének vasárnapja",
                 "short": "Könyörgő nap Isten igéjének vasárnapján.",
                 "text": "Ma Isten igéjének vasárnapja. Ferenc pápa hozta létre 2019-ben, és az évközi harmadik vasárnapra tette. A nevét Lukács evangéliumából kapta: a feltámadt Jézus megnyitja a tanítványok értelmét, hogy értsék az Írást. Vagyis nem elég olvasni. Meg is kell érteni. De ott sem szabad megállni: be kell zárni a szívünkbe, és abból élni. Hol van otthon a Szentírásod? Nyitva van, vagy csak áll? Ma levehetnéd a polcról. Egy fejezet. Egy mondat is elég. Ha valami megragad, olvasd újra. Lassan. Vidd magaddal a napodba."
-            },
-            {
-                "id": "elmarad-2027-01-24",
-                "title": "Elmarad: Szalézi Szent Ferenc püspök és egyháztanító – E",
-                "short": "Elmarad: Szalézi Szent Ferenc püspök és egyháztanító – E"
-            },
-            {
-                "id": "eloeste-2027-01-24-None-Szent Pál apostol, az egyházmegye fővédőszentje",
-                "title": "Szabadkai Egyházmegye: este már a másnapról",
-                "short": "Szabadkai Egyházmegye: este már a másnapról: Szent Pál apostol, az egyházmegye fővédőszentje"
             }
         ]
     },
@@ -6055,7 +6082,8 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -6257,7 +6285,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -6461,7 +6490,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -6775,7 +6805,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -6933,7 +6964,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -7170,7 +7202,8 @@
                         "note": null
                     }
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -7666,13 +7699,7 @@
                 "credo": ""
             }
         ],
-        "notes": [
-            {
-                "id": "eloeste-2027-01-30-sdb-Bosco Szent János áldozópap, a Szalézi Szent Ferenc Társaság, a Segítő Szűz Mária Leányai Intézménye, a Szalézi Munkatársak Egyesülete és a Szűz Mária, a Keresztények Segítsége Egyesülete alapítója",
-                "title": "Szaléziak: este már a másnapról",
-                "short": "Szaléziak: este már a másnapról: Bosco Szent János áldozópap, a Szalézi Szent Ferenc Társaság, a Segítő Szűz Mária Leányai Intézménye, a Szalézi Munkatársak Egyesülete és a Szűz Mária, a Keresztények Segítsége Egyesülete alapítója"
-            }
-        ]
+        "notes": []
     },
     "2027-01-31": {
         "date": {
@@ -7685,7 +7712,26 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Bosco Szent János áldozópap",
+                    "level": 10,
+                    "movedTo": null,
+                    "local": null,
+                    "except": [
+                        {
+                            "scope": "közösség",
+                            "id": "sdb",
+                            "who": [
+                                "Szaléziak"
+                            ],
+                            "note": null
+                        }
+                    ]
+                }
+            ]
         },
         "celebration": [
             {
@@ -7957,13 +8003,7 @@
                 "credo": "Hitvallás van"
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-01-31",
-                "title": "Elmarad: Bosco Szent János áldozópap – E (kivéve: Szaléziak)",
-                "short": "Elmarad: Bosco Szent János áldozópap – E (kivéve: Szaléziak)"
-            }
-        ]
+        "notes": []
     },
     "2027-02-01": {
         "date": {
@@ -7976,7 +8016,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -8238,7 +8279,8 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -8416,7 +8458,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -8919,7 +8962,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -9261,7 +9305,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -9481,7 +9526,8 @@
                     "name": "évközi 5. vasárnap",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -9657,7 +9703,39 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Szent Koléta, szűz a II. Rendből",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": {
+                        "scope": "közösség",
+                        "id": "ofm",
+                        "who": [
+                            "Ferencesek"
+                        ],
+                        "note": null
+                    },
+                    "except": []
+                },
+                {
+                    "type": "elmarad",
+                    "name": "Boldog IX. Piusz pápa",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": {
+                        "scope": "közösség",
+                        "id": "sdb",
+                        "who": [
+                            "Szaléziak"
+                        ],
+                        "note": null
+                    },
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -9806,16 +9884,6 @@
                 "title": "Könyörgő nap a világ éhezőiért",
                 "short": "Könyörgő nap a világ éhezőiért.",
                 "text": "Ma a világ éhezőiért imádkozunk. Egy nagy számot nem lehet átölelni. Egy arcot igen. Ezért kezdjük kicsiben. Mi kerül ma az asztalra? Mi marad a tányéron? Mit dobunk ki? Ez nem szemrehányás, de refelxió. Jézus sem azt mondta a tanítványoknak, hogy imádkozzanak az éhes tömegért. Azt mondta: adjatok nekik ti enni. Adjunk."
-            },
-            {
-                "id": "elmarad-2027-02-07-Ferencesek",
-                "title": "Ferencesek, elmarad: Szent Koléta, szűz a II. Rendből – e",
-                "short": "Ferencesek, elmarad: Szent Koléta, szűz a II. Rendből – e"
-            },
-            {
-                "id": "elmarad-2027-02-07-Szaléziak",
-                "title": "Szaléziak, elmarad: Boldog IX. Piusz pápa – e",
-                "short": "Szaléziak, elmarad: Boldog IX. Piusz pápa – e"
             }
         ]
     },
@@ -9830,7 +9898,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -10299,7 +10368,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -10557,7 +10627,17 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Szent Skolasztika szűz",
+                    "level": 10,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -10686,11 +10766,6 @@
                 "title": "Hamvazószerda",
                 "short": null,
                 "text": "Ma kezdődik a nagyböjt. Negyven nap, a vasárnapokat nem számítva. A hamu jele egyszerű: porból vagyunk, és nem mi vagyunk a világ közepe. Ez nem lehangoló. Inkább felszabadító. Nem kell tökéletesnek lenni. Ma szigorúbb a böjt: egyszer lakunk jól, és húst sem eszünk. Közben nem a lemondás a lényeg. Hanem hogy Istennek hely jusson."
-            },
-            {
-                "id": "elmarad-2027-02-10",
-                "title": "Elmarad: Szent Skolasztika szűz – E",
-                "short": "Elmarad: Szent Skolasztika szűz – E"
             }
         ]
     },
@@ -10705,7 +10780,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -10973,7 +11049,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -11101,7 +11178,8 @@
                     "name": "nagyböjt 1. vasárnapja",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -11223,7 +11301,17 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Szent Cirill szerzetes és Szent Metód püspök, Európa társvédőszentjei",
+                    "level": 7,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -11366,11 +11454,6 @@
                 "title": "Hamvazás",
                 "short": "Meghamvazhatók azok, akik Hamvazószerdán nem részesültek a szentelményben.",
                 "text": "Lemaradtál szerdán? Nem baj. Előfordul. Munka, gyerekek, betegség. A hamvazás nem vizsga, ma is megkaphatod. Egy kis hamu. Semmi több. És mégis kimondja: indulok, mert szükségem van Istenre. A nagyböjt nem szerdán dől el. Hanem azon, hogy elindulsz-e."
-            },
-            {
-                "id": "elmarad-2027-02-14",
-                "title": "Elmarad: Szent Cirill szerzetes és Szent Metód püspök, Európa társvédőszentjei – Ü",
-                "short": "Elmarad: Szent Cirill szerzetes és Szent Metód püspök, Európa társvédőszentjei – Ü"
             }
         ]
     },
@@ -11385,7 +11468,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -11603,7 +11687,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -11726,7 +11811,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -11990,7 +12076,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -12112,7 +12199,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -12241,7 +12329,8 @@
                     "name": "nagyböjt 2. vasárnapja",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -12363,7 +12452,17 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Damiáni Szent Péter püspök és egyháztanító",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -12506,11 +12605,6 @@
                 "title": "Gyűjtés: katolikus iskolák javára",
                 "short": "Jövő vasárnap országos gyűjtés a katolikus iskolák javára.",
                 "text": null
-            },
-            {
-                "id": "elmarad-2027-02-21",
-                "title": "Elmarad: Damiáni Szent Péter püspök és egyháztanító – e",
-                "short": "Elmarad: Damiáni Szent Péter püspök és egyháztanító – e"
             }
         ]
     },
@@ -12525,7 +12619,8 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -12672,7 +12767,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -12959,7 +13055,8 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -13106,7 +13203,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -13275,7 +13373,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -13497,7 +13596,8 @@
                     "name": "nagyböjt 3. vasárnapja",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -13704,7 +13804,8 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -13969,7 +14070,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -14092,7 +14194,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -14214,7 +14317,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -14336,7 +14440,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -14715,7 +14820,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -14935,7 +15041,8 @@
                     "name": "nagyböjt 4. vasárnapja",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -15057,7 +15164,17 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Szent Perpétua és Felicitász vértanúk",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -15330,11 +15447,6 @@
                 "title": "Gyűjtés a Szentföld javára",
                 "short": "Jövő vasárnap országos gyűjtés a Szentföld javára.",
                 "text": null
-            },
-            {
-                "id": "elmarad-2027-03-07",
-                "title": "Elmarad: Szent Perpétua és Felicitász vértanúk – e",
-                "short": "Elmarad: Szent Perpétua és Felicitász vértanúk – e"
             }
         ]
     },
@@ -15349,7 +15461,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -15707,7 +15820,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -15971,7 +16085,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -16241,7 +16356,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -16363,7 +16479,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -16491,7 +16608,8 @@
                     "name": "nagyböjt 5. vasárnapja",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -16613,7 +16731,8 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -16888,7 +17007,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -17042,7 +17162,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -17165,7 +17286,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -17603,7 +17725,8 @@
                     "name": "Szent József, a Boldogságos Szűz Mária jegyese",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -17982,7 +18105,8 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -18159,7 +18283,8 @@
                     "name": "Virágvasárnap, vagyis az Úr szenvedésének vasárnapja",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -18281,7 +18406,8 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -18432,7 +18558,24 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Szent Benvenútusz püspök",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": {
+                        "scope": "közösség",
+                        "id": "ofm",
+                        "who": [
+                            "Ferencesek"
+                        ],
+                        "note": null
+                    },
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -18546,13 +18689,7 @@
                 "credo": ""
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-03-22-Ferencesek",
-                "title": "Ferencesek, elmarad: Szent Benvenútusz püspök – e",
-                "short": "Ferencesek, elmarad: Szent Benvenútusz püspök – e"
-            }
-        ]
+        "notes": []
     },
     "2027-03-23": {
         "date": {
@@ -18565,7 +18702,17 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Mongrovejói Szent Turibiusz püspök",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -18679,13 +18826,7 @@
                 "credo": ""
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-03-23",
-                "title": "Elmarad: Mongrovejói Szent Turibiusz püspök – e",
-                "short": "Elmarad: Mongrovejói Szent Turibiusz püspök – e"
-            }
-        ]
+        "notes": []
     },
     "2027-03-24": {
         "date": {
@@ -18698,7 +18839,8 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -18823,7 +18965,17 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "áthelyezve",
+                    "name": "Urunk születésének hírüladása (Gyümölcsoltó Boldogasszony)",
+                    "level": 3,
+                    "movedTo": "2027-04-05",
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -18991,13 +19143,7 @@
                 "credo": ""
             }
         ],
-        "notes": [
-            {
-                "id": "athelyezve-2027-03-25--Urunk születésének hírüladása (Gyümölcsoltó Boldogasszony)",
-                "title": "Urunk születésének hírüladása (Gyümölcsoltó Boldogasszony) áthelyezve: április 5.",
-                "short": "Urunk születésének hírüladása (Gyümölcsoltó Boldogasszony) áthelyezve: április 5."
-            }
-        ]
+        "notes": []
     },
     "2027-03-26": {
         "date": {
@@ -19010,7 +19156,8 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -19106,7 +19253,8 @@
                     "name": "Húsvétvasárnap, Urunk feltámadásának ünnepe - Húsvéti vigília",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -19159,7 +19307,8 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -19606,7 +19755,8 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -19743,7 +19893,8 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -19879,7 +20030,8 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -20016,7 +20168,8 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -20152,7 +20305,8 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -20294,7 +20448,8 @@
                     "name": "Vasárnap Húsvét nyolcadában",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -20430,7 +20585,17 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Szent Izidor püspök és egyháztanító",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -20587,13 +20752,7 @@
                 "credo": "Hitvallás van"
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-04-04",
-                "title": "Elmarad: Szent Izidor püspök és egyháztanító – e",
-                "short": "Elmarad: Szent Izidor püspök és egyháztanító – e"
-            }
-        ]
+        "notes": []
     },
     "2027-04-05": {
         "date": {
@@ -20606,7 +20765,17 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Ferrer Szent Vince áldozópap",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -20727,13 +20896,7 @@
                 "credo": "Hitvallás (térdhajtással)"
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-04-05",
-                "title": "Elmarad: Ferrer Szent Vince áldozópap – e",
-                "short": "Elmarad: Ferrer Szent Vince áldozópap – e"
-            }
-        ]
+        "notes": []
     },
     "2027-04-06": {
         "date": {
@@ -20746,7 +20909,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -20883,7 +21047,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -21068,7 +21233,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -21205,7 +21371,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -21348,7 +21515,8 @@
                     "name": "húsvét 3. vasárnapja",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -21485,7 +21653,8 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -21636,7 +21805,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -21773,7 +21943,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -22077,7 +22248,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -22214,7 +22386,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -22353,7 +22526,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -22495,7 +22669,8 @@
                     "name": "húsvét 4. vasárnapja",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -22632,7 +22807,8 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -22789,7 +22965,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -22940,7 +23117,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -23077,7 +23255,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -23487,7 +23666,8 @@
                         "note": "a főegyházmegye védőszentje"
                     }
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -23658,13 +23838,7 @@
                 ]
             }
         ],
-        "notes": [
-            {
-                "id": "eloeste-2027-04-22-None-Szent Adalbert (Béla) püspök és vértanú",
-                "title": "Esztergom-Budapesti Főegyházmegye: este már a másnapról",
-                "short": "Esztergom-Budapesti Főegyházmegye: este már a másnapról: Szent Adalbert (Béla) püspök és vértanú"
-            }
-        ]
+        "notes": []
     },
     "2027-04-23": {
         "date": {
@@ -23677,7 +23851,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -24113,7 +24288,8 @@
                     "name": "húsvét 5. vasárnapja",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -24798,7 +24974,17 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Szent Márk evangélista",
+                    "level": 7,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -24941,11 +25127,6 @@
                 "title": "Könyörgő nap a jó termésért (Búzaszentelő)",
                 "short": "A jó termésért könyörgés és körmenet is tartható („Búzaszentelő”). Rendjét lásd: Præorator, 160-174. old.",
                 "text": "A jó termésért könyörgünk. Sokan ma már nem látnak földet, csak a boltot. A kenyér mégis a földből jön. Meg a gazda kezéből. Meg az időből, amit nem mi csinálunk. Ezért könyörgünk, és közben hálát is adunk. Kérjük a jó időt, a termést, a gazdák munkáját. Aki a Miatyánkban kenyeret kér, az az egész teremtésért is kér. A körmenet régi szokás: kimegyünk oda, ahol a kenyér terem. Ha van a környéken, érdemes csatlakozni. Egy kis séta. Egy kis bizalom."
-            },
-            {
-                "id": "elmarad-2027-04-25",
-                "title": "Elmarad: Szent Márk evangélista – Ü",
-                "short": "Elmarad: Szent Márk evangélista – Ü"
             }
         ]
     },
@@ -24960,7 +25141,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -25097,7 +25279,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -25329,7 +25512,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -25860,7 +26044,8 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -25999,7 +26184,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -26282,7 +26468,8 @@
                     "name": "húsvét 6. vasárnapja",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -26560,7 +26747,17 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Szent Atanáz püspök és egyháztanító",
+                    "level": 10,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -26703,11 +26900,6 @@
                 "title": "A társadalmi kommunikáció világnapja",
                 "short": "A társadalmi kommunikáció világnapja.",
                 "text": "Ma a társadalmi kommunikáció világnapja. Vagyis a szavaké, a képeké, a híreké. A telefonunkat naponta százszor megnézzük. Vajon hány jó szó fut át rajta? Leó pápa egyik üzenete az emberi hangok és arcok megőrzésére hív, a mesterséges intelligencia korában. Mert egy hangot lehet másolni. De azt, aki mögötte áll, nem. Beszélni több, mint információt cserélni. Találkozás. Ma írj valakinek úgy, ahogy te is szívesen olvasnál. Vagy hívd fel. Igen, hangosan."
-            },
-            {
-                "id": "elmarad-2027-05-02",
-                "title": "Elmarad: Szent Atanáz püspök és egyháztanító – E",
-                "short": "Elmarad: Szent Atanáz püspök és egyháztanító – E"
             }
         ]
     },
@@ -26722,7 +26914,8 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -26867,7 +27060,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -27429,7 +27623,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -27580,7 +27775,8 @@
                         "note": "a főegyházmegye társvédőszentje"
                     }
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -27751,13 +27947,7 @@
                 ]
             }
         ],
-        "notes": [
-            {
-                "id": "eloeste-2027-05-06-None-Boldog Gizella királyné",
-                "title": "Veszprémi Főegyházmegye: este már a másnapról",
-                "short": "Veszprémi Főegyházmegye: este már a másnapról: Boldog Gizella királyné"
-            }
-        ]
+        "notes": []
     },
     "2027-05-07": {
         "date": {
@@ -27770,7 +27960,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -28268,7 +28459,8 @@
                     "name": "Urunk mennybemenetele",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -28550,7 +28742,24 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Bolognai Szent Katalin, szűz a II. Rendből",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": {
+                        "scope": "közösség",
+                        "id": "ofm",
+                        "who": [
+                            "Ferencesek"
+                        ],
+                        "note": null
+                    },
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -28702,13 +28911,7 @@
                 "credo": "Hitvallás van"
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-05-09-Ferencesek",
-                "title": "Ferencesek, elmarad: Bolognai Szent Katalin, szűz a II. Rendből – e",
-                "short": "Ferencesek, elmarad: Bolognai Szent Katalin, szűz a II. Rendből – e"
-            }
-        ]
+        "notes": []
     },
     "2027-05-10": {
         "date": {
@@ -28721,7 +28924,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -28960,7 +29164,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -29200,7 +29405,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -29714,7 +29920,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -30136,7 +30343,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -30279,7 +30487,8 @@
                     "name": "Pünkösd, vigília mise",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -30505,7 +30714,62 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Nepomuki Szent János áldozópap és vértanú",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                },
+                {
+                    "type": "elmarad",
+                    "name": "Cortonai Szent Margit bűnbánó",
+                    "level": 10,
+                    "movedTo": null,
+                    "local": {
+                        "scope": "közösség",
+                        "id": "ofm",
+                        "who": [
+                            "Ferencesek"
+                        ],
+                        "note": null
+                    },
+                    "except": []
+                },
+                {
+                    "type": "elmarad",
+                    "name": "Bobola Szent András, áldozópap és vértanú, a Közép- és Keleteurópai asszisztencia társvédőszentje",
+                    "level": 7,
+                    "movedTo": null,
+                    "local": {
+                        "scope": "közösség",
+                        "id": "sj",
+                        "who": [
+                            "Jezsuiták"
+                        ],
+                        "note": null
+                    },
+                    "except": []
+                },
+                {
+                    "type": "elmarad",
+                    "name": "Orione Szent Alajos áldozópap",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": {
+                        "scope": "közösség",
+                        "id": "sdb",
+                        "who": [
+                            "Szaléziak"
+                        ],
+                        "note": null
+                    },
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -30791,28 +31055,7 @@
                 "credo": "Hitvallás van"
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-05-16",
-                "title": "Elmarad: Nepomuki Szent János áldozópap és vértanú – e",
-                "short": "Elmarad: Nepomuki Szent János áldozópap és vértanú – e"
-            },
-            {
-                "id": "elmarad-2027-05-16-Ferencesek",
-                "title": "Ferencesek, elmarad: Cortonai Szent Margit bűnbánó – E",
-                "short": "Ferencesek, elmarad: Cortonai Szent Margit bűnbánó – E"
-            },
-            {
-                "id": "elmarad-2027-05-16-Jezsuiták",
-                "title": "Jezsuiták, elmarad: Bobola Szent András, áldozópap és vértanú, a Közép- és Keleteurópai asszisztencia társvédőszentje – Ü",
-                "short": "Jezsuiták, elmarad: Bobola Szent András, áldozópap és vértanú, a Közép- és Keleteurópai asszisztencia társvédőszentje – Ü"
-            },
-            {
-                "id": "elmarad-2027-05-16-Szaléziak",
-                "title": "Szaléziak, elmarad: Orione Szent Alajos áldozópap – e",
-                "short": "Szaléziak, elmarad: Orione Szent Alajos áldozópap – e"
-            }
-        ]
+        "notes": []
     },
     "2027-05-17": {
         "date": {
@@ -30825,7 +31068,32 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Boldog Scheffler János püspök és vértanú",
+                    "level": 11,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                },
+                {
+                    "type": "elmarad",
+                    "name": "Baylon Szent Paszkál, szerzetes az I. Rendből",
+                    "level": 10,
+                    "movedTo": null,
+                    "local": {
+                        "scope": "közösség",
+                        "id": "ofm",
+                        "who": [
+                            "Ferencesek"
+                        ],
+                        "note": null
+                    },
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -31057,18 +31325,7 @@
                 "credo": ""
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-05-17",
-                "title": "Elmarad: Boldog Scheffler János püspök és vértanú – E",
-                "short": "Elmarad: Boldog Scheffler János püspök és vértanú – E"
-            },
-            {
-                "id": "elmarad-2027-05-17-Ferencesek",
-                "title": "Ferencesek, elmarad: Baylon Szent Paszkál, szerzetes az I. Rendből – E",
-                "short": "Ferencesek, elmarad: Baylon Szent Paszkál, szerzetes az I. Rendből – E"
-            }
-        ]
+        "notes": []
     },
     "2027-05-18": {
         "date": {
@@ -31081,7 +31338,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -31605,7 +31863,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -31775,7 +32034,17 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Sienai Szent Bernardin áldozópap",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -31881,13 +32150,7 @@
                 "credo": ""
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-05-20",
-                "title": "Elmarad: Sienai Szent Bernardin áldozópap – e",
-                "short": "Elmarad: Sienai Szent Bernardin áldozópap – e"
-            }
-        ]
+        "notes": []
     },
     "2027-05-21": {
         "date": {
@@ -31900,7 +32163,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -32246,7 +32510,8 @@
                     "name": "Szentháromság vasárnapja",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -32814,7 +33079,17 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Boldog Apor Vilmos püspök és vértanú",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -32952,13 +33227,7 @@
                 "credo": "Hitvallás van"
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-05-23",
-                "title": "Elmarad: Boldog Apor Vilmos püspök és vértanú – e",
-                "short": "Elmarad: Boldog Apor Vilmos püspök és vértanú – e"
-            }
-        ]
+        "notes": []
     },
     "2027-05-24": {
         "date": {
@@ -32971,7 +33240,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -33284,7 +33554,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -33905,7 +34176,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -34070,7 +34342,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -34403,7 +34676,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -34671,7 +34945,8 @@
                     "name": "Krisztus Szent Teste és Vére",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -35232,7 +35507,32 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Szent István király ereklyéinek átvitele",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                },
+                {
+                    "type": "elmarad",
+                    "name": "Boldog Baptista Verano, szűz a II. Rendből",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": {
+                        "scope": "közösség",
+                        "id": "ofm",
+                        "who": [
+                            "Ferencesek"
+                        ],
+                        "note": null
+                    },
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -35369,18 +35669,7 @@
                 "credo": "Hitvallás van"
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-05-30",
-                "title": "Elmarad: Szent István király ereklyéinek átvitele – e",
-                "short": "Elmarad: Szent István király ereklyéinek átvitele – e"
-            },
-            {
-                "id": "elmarad-2027-05-30-Ferencesek",
-                "title": "Ferencesek, elmarad: Boldog Baptista Verano, szűz a II. Rendből – e",
-                "short": "Ferencesek, elmarad: Boldog Baptista Verano, szűz a II. Rendből – e"
-            }
-        ]
+        "notes": []
     },
     "2027-05-31": {
         "date": {
@@ -35393,7 +35682,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -35560,7 +35850,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -35718,7 +36009,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -36033,7 +36325,8 @@
                     "name": "Jézus Szent Szíve",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -36190,7 +36483,17 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Szent Quirinus (Kerény) püspök és vértanú",
+                    "level": 11,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -36311,13 +36614,7 @@
                 "credo": "Hitvallás van"
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-06-04",
-                "title": "Elmarad: Szent Quirinus (Kerény) püspök és vértanú – E",
-                "short": "Elmarad: Szent Quirinus (Kerény) püspök és vértanú – E"
-            }
-        ]
+        "notes": []
     },
     "2027-06-05": {
         "date": {
@@ -36335,6 +36632,16 @@
                     "type": "másnapról",
                     "name": "évközi 10. vasárnap",
                     "local": null
+                }
+            ],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Szent Bonifác püspök és vértanú",
+                    "level": 10,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
                 }
             ]
         },
@@ -36581,13 +36888,7 @@
                 "credo": "(Hitvallás a székesegyházban van, azon kívül nincs)"
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-06-05",
-                "title": "Elmarad: Szent Bonifác püspök és vértanú – E",
-                "short": "Elmarad: Szent Bonifác püspök és vértanú – E"
-            }
-        ]
+        "notes": []
     },
     "2027-06-06": {
         "date": {
@@ -36600,7 +36901,17 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Szent Norbert püspök",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -36738,13 +37049,7 @@
                 "credo": "Hitvallás van"
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-06-06",
-                "title": "Elmarad: Szent Norbert püspök – e",
-                "short": "Elmarad: Szent Norbert püspök – e"
-            }
-        ]
+        "notes": []
     },
     "2027-06-07": {
         "date": {
@@ -36757,7 +37062,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -36925,7 +37231,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -37535,7 +37842,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -37940,7 +38248,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -38107,7 +38416,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -38295,7 +38605,8 @@
                         "note": "ferencesek temploma"
                     }
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -38792,18 +39103,7 @@
                 "credo": ""
             }
         ],
-        "notes": [
-            {
-                "id": "eloeste-2027-06-12-ofm-Pasarét: a templom búcsúünnepe (Páduaui Szent Antal)",
-                "title": "Pasarét: este már a másnapról",
-                "short": "Pasarét: este már a másnapról: a templom búcsúünnepe (Páduaui Szent Antal)"
-            },
-            {
-                "id": "eloeste-2027-06-12-ofm-Esztergom: a templom felszentelésének évfordulója",
-                "title": "Esztergom: este már a másnapról",
-                "short": "Esztergom: este már a másnapról: a templom felszentelésének évfordulója"
-            }
-        ]
+        "notes": []
     },
     "2027-06-13": {
         "date": {
@@ -38816,7 +39116,26 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Páduai Szent Antal áldozópap és egyháztanító",
+                    "level": 10,
+                    "movedTo": null,
+                    "local": null,
+                    "except": [
+                        {
+                            "scope": "közösség",
+                            "id": "ofm",
+                            "who": [
+                                "Ferencesek"
+                            ],
+                            "note": null
+                        }
+                    ]
+                }
+            ]
         },
         "celebration": [
             {
@@ -39131,13 +39450,7 @@
                 "credo": "Hitvallás van"
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-06-13",
-                "title": "Elmarad: Páduai Szent Antal áldozópap és egyháztanító – E (kivéve: Ferencesek)",
-                "short": "Elmarad: Páduai Szent Antal áldozópap és egyháztanító – E (kivéve: Ferencesek)"
-            }
-        ]
+        "notes": []
     },
     "2027-06-14": {
         "date": {
@@ -39150,7 +39463,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -39364,7 +39678,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -39847,7 +40162,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -40344,7 +40660,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -40504,7 +40821,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -40670,7 +40988,8 @@
                     "name": "évközi 12. vasárnap",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -41128,7 +41447,24 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Boldog Patrik, Conn, Conor és János, ír vértanúk",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": {
+                        "scope": "közösség",
+                        "id": "ofm",
+                        "who": [
+                            "Ferencesek"
+                        ],
+                        "note": null
+                    },
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -41266,11 +41602,6 @@
                 "title": "Péter-fillérek gyűjtés lesz.",
                 "short": "Jövő vasárnap Péter-fillérek országos gyűjtése lesz.",
                 "text": null
-            },
-            {
-                "id": "elmarad-2027-06-20-Ferencesek",
-                "title": "Ferencesek, elmarad: Boldog Patrik, Conn, Conor és János, ír vértanúk – e",
-                "short": "Ferencesek, elmarad: Boldog Patrik, Conn, Conor és János, ír vértanúk – e"
             }
         ]
     },
@@ -41285,7 +41616,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -41443,7 +41775,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -41946,7 +42279,8 @@
                     "name": "Vigília - Keresztelő Szent János születése",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -42203,7 +42537,8 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -42417,7 +42752,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -42597,7 +42933,8 @@
                         "note": "az egyházmegye védőszentje"
                     }
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -43073,13 +43410,7 @@
                 "credo": ""
             }
         ],
-        "notes": [
-            {
-                "id": "eloeste-2027-06-26-None-Szent László király",
-                "title": "Debrecen-Nyíregyháza, Kaposvár, Nagyvárad: este már a másnapról",
-                "short": "Debrecen-Nyíregyháza, Kaposvár, Nagyvárad: este már a másnapról: Szent László király"
-            }
-        ]
+        "notes": []
     },
     "2027-06-27": {
         "date": {
@@ -43092,7 +43423,17 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Szent László király",
+                    "level": 7,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -43386,11 +43727,6 @@
                 "title": "Gyűjtés: Péter-fillérek",
                 "short": "Péter-fillérek országos gyűjtése.",
                 "text": "Szent Péter és Szent Pál ünnepéhez, június 29-éhez kötődik a római pápa karitatív céljaira világraszóló gyűjtés. A pápa osztatja tovább a rászorulóknak, azokon a helyeken, ahová mi nem érünk el. Minden bedobott fillér a Vatikánba, Rómába megy. De onnan tovább, hiszen a pápa nem magának kéri. Ez a szeretet láncolata: mi adunk, ő továbbadja, és valakinek, akit sosem ismerünk meg, sokat jelent. Egy kis pénz. Egy nagy összefogás."
-            },
-            {
-                "id": "elmarad-2027-06-27",
-                "title": "Elmarad: Szent László király – Ü",
-                "short": "Elmarad: Szent László király – Ü"
             }
         ]
     },
@@ -43411,7 +43747,8 @@
                     "name": "Vigília - Szent Péter és Szent Pál apostolok",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -43727,7 +44064,8 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -43949,7 +44287,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -44347,7 +44686,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -44611,7 +44951,8 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -44772,7 +45113,8 @@
                     "name": "évközi 14. vasárnap",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -44930,6 +45272,16 @@
                         "note": "az egyházmegye védőszentjei"
                     }
                 }
+            ],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Portugáliai Szent Erzsébet",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
             ]
         },
         "celebration": [
@@ -45061,18 +45413,7 @@
                 "credo": "Hitvallás van"
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-07-04",
-                "title": "Elmarad: Portugáliai Szent Erzsébet – e",
-                "short": "Elmarad: Portugáliai Szent Erzsébet – e"
-            },
-            {
-                "id": "eloeste-2027-07-04-None-Szent Cirill szerzetes és Szent Metód püspök",
-                "title": "Muraszombati Egyházmegye: este már a másnapról",
-                "short": "Muraszombati Egyházmegye: este már a másnapról: Szent Cirill szerzetes és Szent Metód püspök"
-            }
-        ]
+        "notes": []
     },
     "2027-07-05": {
         "date": {
@@ -45085,7 +45426,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -45463,7 +45805,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -45790,7 +46133,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -46045,7 +46389,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -46309,7 +46654,8 @@
                         "note": "ferencesek temploma"
                     }
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -46787,13 +47133,7 @@
                 "credo": ""
             }
         ],
-        "notes": [
-            {
-                "id": "eloeste-2027-07-09-ofm-Rózsadomb: a templom felszentelésének évfordulója",
-                "title": "Rózsadomb: este már a másnapról",
-                "short": "Rózsadomb: este már a másnapról: a templom felszentelésének évfordulója"
-            }
-        ]
+        "notes": []
     },
     "2027-07-10": {
         "date": {
@@ -46824,7 +47164,8 @@
                         "note": null
                     }
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -47276,13 +47617,7 @@
                 "credo": "Hitvallás van"
             }
         ],
-        "notes": [
-            {
-                "id": "eloeste-2027-07-10-None-Szent Benedek apát, Európa fővédőszentje",
-                "title": "Pannonhalmi Területi Főapátság: este már a másnapról",
-                "short": "Pannonhalmi Területi Főapátság: este már a másnapról: Szent Benedek apát, Európa fővédőszentje"
-            }
-        ]
+        "notes": []
     },
     "2027-07-11": {
         "date": {
@@ -47295,7 +47630,17 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Szent Benedek apát, Európa fővédőszentje",
+                    "level": 7,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -47580,13 +47925,7 @@
                 "credo": "Hitvallás van"
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-07-11",
-                "title": "Elmarad: Szent Benedek apát, Európa fővédőszentje – Ü",
-                "short": "Elmarad: Szent Benedek apát, Európa fővédőszentje – Ü"
-            }
-        ]
+        "notes": []
     },
     "2027-07-12": {
         "date": {
@@ -47599,7 +47938,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -47850,7 +48190,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -48245,7 +48586,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -48647,7 +48989,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -49227,7 +49570,8 @@
                         "note": null
                     }
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -49516,13 +49860,7 @@
                 "credo": ""
             }
         ],
-        "notes": [
-            {
-                "id": "eloeste-2027-07-16-None-Szent Zoerárd-András és Benedek remeték",
-                "title": "Nyitrai Egyházmegye: este már a másnapról",
-                "short": "Nyitrai Egyházmegye: este már a másnapról: Szent Zoerárd-András és Benedek remeték"
-            }
-        ]
+        "notes": []
     },
     "2027-07-17": {
         "date": {
@@ -49541,7 +49879,8 @@
                     "name": "évközi 16. vasárnap",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -50233,7 +50572,17 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Szent Hedvig királynő",
+                    "level": 10,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -50365,13 +50714,7 @@
                 "credo": "Hitvallás van"
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-07-18",
-                "title": "Elmarad: Szent Hedvig királynő – E",
-                "short": "Elmarad: Szent Hedvig királynő – E"
-            }
-        ]
+        "notes": []
     },
     "2027-07-19": {
         "date": {
@@ -50384,7 +50727,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -50639,7 +50983,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -50966,7 +51311,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -51506,7 +51852,8 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -51662,7 +52009,8 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -51811,7 +52159,8 @@
                     "name": "évközi 17. vasárnap",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -52076,6 +52425,16 @@
                         "note": "Szent Anna, a főegyházmegye védőszentje"
                     }
                 }
+            ],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Szent Jakab apostol",
+                    "level": 7,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
             ]
         },
         "celebration": [
@@ -52213,16 +52572,6 @@
                 "title": "A nagyszülők és idősek világnapja",
                 "short": "A nagyszülők és idősek világnapja.",
                 "text": "Ma a nagyszülők és az idősek napja van. Ferenc pápa kezdeményezte 2021-ben, Jézus nagyszülei, Joachim és Anna ünnepének környékére téve. Az időseket nem lehet egyszerű teherként kezelni. Ők a gyökér, ami eredet is és stabilitás is. Ők tudják, mit jelent kitartani, várni, imádkozni. Ha él még a nagyszülőd, hívd fel. Ha már nem, gyújts érte gyertyát. Ha te vagy a nagyszülő: tudd, hogy az unokáknak az imádságod nagyobb ajándék, mint gondolnád. Meg a süteményed is."
-            },
-            {
-                "id": "elmarad-2027-07-25",
-                "title": "Elmarad: Szent Jakab apostol – Ü",
-                "short": "Elmarad: Szent Jakab apostol – Ü"
-            },
-            {
-                "id": "eloeste-2027-07-25-None-Szent Joakim és Szent Anna, a Boldogságos Szűz Mária szülei",
-                "title": "Veszprémi Főegyházmegye: este már a másnapról",
-                "short": "Veszprémi Főegyházmegye: este már a másnapról: Szent Joakim és Szent Anna, a Boldogságos Szűz Mária szülei"
             }
         ]
     },
@@ -52237,7 +52586,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -52502,7 +52852,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -53006,7 +53357,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -53167,7 +53519,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -53350,7 +53703,8 @@
                         "note": null
                     }
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -53768,13 +54122,7 @@
                 "credo": ""
             }
         ],
-        "notes": [
-            {
-                "id": "eloeste-2027-07-30-sj-Loyolai Szent Ignác áldozópap és Jézus Társaságának alapítója",
-                "title": "Jezsuiták: este már a másnapról",
-                "short": "Jezsuiták: este már a másnapról: Loyolai Szent Ignác áldozópap és Jézus Társaságának alapítója"
-            }
-        ]
+        "notes": []
     },
     "2027-07-31": {
         "date": {
@@ -53793,7 +54141,8 @@
                     "name": "évközi 18. vasárnap",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -54070,7 +54419,17 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Liguori Szent Alfonz Mária püspök és egyháztanító",
+                    "level": 10,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -54201,13 +54560,7 @@
                 "credo": "Hitvallás van"
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-08-01",
-                "title": "Elmarad: Liguori Szent Alfonz Mária püspök és egyháztanító – E",
-                "short": "Elmarad: Liguori Szent Alfonz Mária püspök és egyháztanító – E"
-            }
-        ]
+        "notes": []
     },
     "2027-08-02": {
         "date": {
@@ -54220,7 +54573,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -54976,7 +55330,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -55165,7 +55520,8 @@
                         "note": "ferencesek temploma"
                     }
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -55310,13 +55666,7 @@
                 "credo": ""
             }
         ],
-        "notes": [
-            {
-                "id": "eloeste-2027-08-04-ofm-Szeged: Havas Boldogasszony, a templom búcsúünnepe",
-                "title": "Szeged: este már a másnapról",
-                "short": "Szeged: este már a másnapról: Havas Boldogasszony, a templom búcsúünnepe"
-            }
-        ]
+        "notes": []
     },
     "2027-08-05": {
         "date": {
@@ -55329,7 +55679,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -55826,7 +56177,8 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -56013,7 +56365,8 @@
                     "name": "évközi 19. vasárnap",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -56639,7 +56992,17 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Szent Domonkos áldozópap",
+                    "level": 10,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -56771,13 +57134,7 @@
                 "credo": "Hitvallás van"
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-08-08",
-                "title": "Elmarad: Szent Domonkos áldozópap – E",
-                "short": "Elmarad: Szent Domonkos áldozópap – E"
-            }
-        ]
+        "notes": []
     },
     "2027-08-09": {
         "date": {
@@ -56790,7 +57147,8 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -57018,7 +57376,8 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -57159,7 +57518,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -57432,7 +57792,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -57737,7 +58098,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -57908,7 +58270,8 @@
                     "name": "Vigília - Szűz Mária mennybevétele (Nagyboldogasszony)",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -58100,7 +58463,8 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -58332,7 +58696,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -58809,7 +59174,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -59125,7 +59491,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -59801,7 +60168,8 @@
                     "name": "Szent István király, Magyarország fővédőszentje",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -60056,7 +60424,8 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -60219,7 +60588,8 @@
                     "name": "évközi 21. vasárnap",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -60486,7 +60856,17 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Boldogságos Szűz Mária Királynő",
+                    "level": 10,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -60619,13 +60999,7 @@
                 "credo": "Hitvallás van"
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-08-22",
-                "title": "Elmarad: Boldogságos Szűz Mária Királynő – E",
-                "short": "Elmarad: Boldogságos Szűz Mária Királynő – E"
-            }
-        ]
+        "notes": []
     },
     "2027-08-23": {
         "date": {
@@ -60638,7 +61012,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -60956,7 +61331,8 @@
                         "note": null
                     }
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -61089,13 +61465,7 @@
                 "credo": ""
             }
         ],
-        "notes": [
-            {
-                "id": "eloeste-2027-08-24-schp-Kalazanci Szent József, áldozópap, rendünk alapítója",
-                "title": "Piaristák: este már a másnapról",
-                "short": "Piaristák: este már a másnapról: Kalazanci Szent József, áldozópap, rendünk alapítója"
-            }
-        ]
+        "notes": []
     },
     "2027-08-25": {
         "date": {
@@ -61108,7 +61478,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -62048,7 +62419,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -62481,7 +62853,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -62700,7 +63073,8 @@
                     "name": "évközi 22. vasárnap",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -62862,7 +63236,17 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Keresztelő Szent János vértanúsága",
+                    "level": 10,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -62993,13 +63377,7 @@
                 "credo": "Hitvallás van"
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-08-29",
-                "title": "Elmarad: Keresztelő Szent János vértanúsága – E",
-                "short": "Elmarad: Keresztelő Szent János vértanúsága – E"
-            }
-        ]
+        "notes": []
     },
     "2027-08-30": {
         "date": {
@@ -63012,7 +63390,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -63227,7 +63606,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -63441,7 +63821,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -63697,7 +64078,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -63948,7 +64330,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -64140,7 +64523,8 @@
                     "name": "évközi 23. vasárnap",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -64456,7 +64840,17 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Kalkuttai Szent Teréz szűz",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -64593,11 +64987,6 @@
                 "title": "Táskaáldás",
                 "short": "Javaslat: a tanév kezdetén áldjuk meg a diákok táskáit (táskaáldás).",
                 "text": "Szeptember eleje: új tanév. Sok gyereknek nehéz a táskáka. A lélkük néha még nehezebb. Egy új hagyomány formálódik: több helyen a tanévnyitó szentmisén, a Veni Sancte-n megáldják az iskolatáskákat is. Az áldás azt üzeni, hogy nem indulunk egyedül a tanévnek, nem egyedül hordozzuk a terheket. Diáknak és szülőnek egyaránt szüksége van erre."
-            },
-            {
-                "id": "elmarad-2027-09-05",
-                "title": "Elmarad: Kalkuttai Szent Teréz szűz – e",
-                "short": "Elmarad: Kalkuttai Szent Teréz szűz – e"
             }
         ]
     },
@@ -64612,7 +65001,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -64838,7 +65228,8 @@
                         "note": null
                     }
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -65168,13 +65559,7 @@
                 "credo": ""
             }
         ],
-        "notes": [
-            {
-                "id": "eloeste-2027-09-07-svd-Szűz Mária születése (Kisboldogasszony)",
-                "title": "Verbiták: este már a másnapról",
-                "short": "Verbiták: este már a másnapról: Szűz Mária születése (Kisboldogasszony)"
-            }
-        ]
+        "notes": []
     },
     "2027-09-08": {
         "date": {
@@ -65187,7 +65572,8 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -65509,7 +65895,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -66022,7 +66409,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -66279,7 +66667,8 @@
                     "name": "évközi 24. vasárnap",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -66685,7 +67074,17 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Szűz Mária Szent Neve",
+                    "level": 10,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -66817,13 +67216,7 @@
                 "credo": "Hitvallás van"
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-09-12",
-                "title": "Elmarad: Szűz Mária Szent Neve – E",
-                "short": "Elmarad: Szűz Mária Szent Neve – E"
-            }
-        ]
+        "notes": []
     },
     "2027-09-13": {
         "date": {
@@ -66836,7 +67229,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -67150,7 +67544,8 @@
                         "note": "Szlovákia főpátrónája"
                     }
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -67293,13 +67688,7 @@
                 "credo": ""
             }
         ],
-        "notes": [
-            {
-                "id": "eloeste-2027-09-14-None-A Fájdalmas Szűzanya",
-                "title": "szlovákiai egyházmegyék: este már a másnapról",
-                "short": "szlovákiai egyházmegyék: este már a másnapról: A Fájdalmas Szűzanya"
-            }
-        ]
+        "notes": []
     },
     "2027-09-15": {
         "date": {
@@ -67312,7 +67701,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -67579,7 +67969,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -67763,7 +68154,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -68497,7 +68889,8 @@
                     "name": "évközi 25. vasárnap",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -68912,7 +69305,17 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Szent Januáriusz püspök és vértanú",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -69043,13 +69446,7 @@
                 "credo": "Hitvallás van"
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-09-19",
-                "title": "Elmarad: Szent Januáriusz püspök és vértanú – e",
-                "short": "Elmarad: Szent Januáriusz püspök és vértanú – e"
-            }
-        ]
+        "notes": []
     },
     "2027-09-20": {
         "date": {
@@ -69062,7 +69459,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -69227,7 +69625,8 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -69372,7 +69771,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -69837,7 +70237,8 @@
                         "note": "az egyházmegye védőszentje"
                     }
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -69982,13 +70383,7 @@
                 "credo": ""
             }
         ],
-        "notes": [
-            {
-                "id": "eloeste-2027-09-23-None-Szent Gellért püspök és vértanú",
-                "title": "Szeged-Csanádi Egyházmegye, Temesvári Egyházmegye, Nagybecskereki Egyházmegye: este már a másnapról",
-                "short": "Szeged-Csanádi Egyházmegye, Temesvári Egyházmegye, Nagybecskereki Egyházmegye: este már a másnapról: Szent Gellért püspök és vértanú"
-            }
-        ]
+        "notes": []
     },
     "2027-09-24": {
         "date": {
@@ -70001,7 +70396,8 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -70450,7 +70846,8 @@
                     "name": "évközi 26. vasárnap",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -70767,7 +71164,17 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Szent Kozma és Damján vértanúk",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -70905,11 +71312,6 @@
                 "title": "Az elvándorlók és menekültek világnapja",
                 "short": "Az elvándorlók és menekültek világnapja.",
                 "text": "Ma az elvándorlókra és a menekültekre gondolunk. Lássuk meg a hatalmas számok mögött a történeteket. Ahogy családok szétszakadva elhagynak házat, tulajdont, biztonságot, mert muszáj. Olyanok mint mi. Nem ez volt a tervük, nem erre készültek, de egy jobb élet reményében aztán útnak indultak az ismeretlenbe. Jézus is menekült gyerek volt: Egyiptomba vitték. Nem elvárás, hogy mi magunk oldjuk meg minden nehézségüket. De embernek kell maradnunk, emberségesnek kell maradnunk. Akkor is, ha ennek ára van."
-            },
-            {
-                "id": "elmarad-2027-09-26",
-                "title": "Elmarad: Szent Kozma és Damján vértanúk – e",
-                "short": "Elmarad: Szent Kozma és Damján vértanúk – e"
             }
         ]
     },
@@ -70924,7 +71326,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -71102,7 +71505,8 @@
                         "note": "Szent Mihály főangyal, az egyházmegye védőszentje"
                     }
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -71591,13 +71995,7 @@
                 "credo": "(Hitvallás a székesegyházban van, azon kívül nincs)"
             }
         ],
-        "notes": [
-            {
-                "id": "eloeste-2027-09-28-None-Szent Mihály, Szent Gábor és Szent Rafael főangyalok",
-                "title": "Váci Egyházmegye, Gyulafehérvári Főegyházmegye: este már a másnapról",
-                "short": "Váci Egyházmegye, Gyulafehérvári Főegyházmegye: este már a másnapról: Szent Mihály, Szent Gábor és Szent Rafael főangyalok"
-            }
-        ]
+        "notes": []
     },
     "2027-09-29": {
         "date": {
@@ -71610,7 +72008,8 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -71907,7 +72306,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -72066,7 +72466,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -72274,7 +72675,8 @@
                     "name": "évközi 27. vasárnap",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -72439,6 +72841,31 @@
                         "note": null
                     }
                 }
+            ],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Boldog Bogdánffy Szilárd püspök és vértanú",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                },
+                {
+                    "type": "elmarad",
+                    "name": "De Borja Szent Ferenc, áldozópap",
+                    "level": 10,
+                    "movedTo": null,
+                    "local": {
+                        "scope": "közösség",
+                        "id": "sj",
+                        "who": [
+                            "Jezsuiták"
+                        ],
+                        "note": null
+                    },
+                    "except": []
+                }
             ]
         },
         "celebration": [
@@ -72592,21 +73019,6 @@
                 "title": "Terménybetakarítási hálaadás",
                 "short": "Ma terménybetakarítási hálaadás tartható. Rendjét lásd: Præorator, 147. old.",
                 "text": "Október első vasárnapján terménybetakarítási hálaadás tartható. Nem kötelező, de szép szokás. A kenyér és a bor, amit az oltárra teszünk, a föld termése és az emberi munka gyümölcse, ahogy elhangzik a felajánláskor. Ezen a napon sok helyen terményből díszítik az oltárt, és a mise végén megáldják a termést. Néhol új kenyér is van, körmenet, utána közös agapé. Hozhatsz egy marék lisztet, mézet, lekvárt, almát. Nem a mennyiség számít. Hanem hogy kimondjuk: ez nem csak a mi érdemünk. Köszönjük."
-            },
-            {
-                "id": "elmarad-2027-10-03",
-                "title": "Elmarad: Boldog Bogdánffy Szilárd püspök és vértanú – e",
-                "short": "Elmarad: Boldog Bogdánffy Szilárd püspök és vértanú – e"
-            },
-            {
-                "id": "elmarad-2027-10-03-Jezsuiták",
-                "title": "Jezsuiták, elmarad: De Borja Szent Ferenc, áldozópap – E",
-                "short": "Jezsuiták, elmarad: De Borja Szent Ferenc, áldozópap – E"
-            },
-            {
-                "id": "eloeste-2027-10-03-ofm-Szent Ferenc atyánk, diakónus, a három rend alapítója",
-                "title": "Ferencesek: este már a másnapról",
-                "short": "Ferencesek: este már a másnapról: Szent Ferenc atyánk, diakónus, a három rend alapítója"
             }
         ]
     },
@@ -72621,7 +73033,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -72891,7 +73304,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -73376,7 +73790,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -73778,7 +74193,8 @@
                     "name": "Szűz Mária, Magyarok Nagyasszonya, Magyarország főpátronája",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -73937,7 +74353,8 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -74099,7 +74516,8 @@
                     "name": "évközi 28. vasárnap",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -74830,7 +75248,24 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Szent Dániel és vértanú társai az I. Rendből",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": {
+                        "scope": "közösség",
+                        "id": "ofm",
+                        "who": [
+                            "Ferencesek"
+                        ],
+                        "note": null
+                    },
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -74976,13 +75411,7 @@
                 "credo": "Hitvallás van"
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-10-10-Ferencesek",
-                "title": "Ferencesek, elmarad: Szent Dániel és vértanú társai az I. Rendből – e",
-                "short": "Ferencesek, elmarad: Szent Dániel és vértanú társai az I. Rendből – e"
-            }
-        ]
+        "notes": []
     },
     "2027-10-11": {
         "date": {
@@ -74995,7 +75424,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -75297,7 +75727,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -75550,7 +75981,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -75801,7 +76233,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -76352,7 +76785,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -76543,7 +76977,8 @@
                     "name": "évközi 29. vasárnap",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -77357,7 +77792,17 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Antiochiai Szent Ignác püspök és vértanú",
+                    "level": 10,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -77510,11 +77955,6 @@
                 "title": "Missziók javára lesz gyűjtés.",
                 "short": "Jövő vasárnap missziós vasárnap, országos gyűjtés a missziók javára.",
                 "text": null
-            },
-            {
-                "id": "elmarad-2027-10-17",
-                "title": "Elmarad: Antiochiai Szent Ignác püspök és vértanú – E",
-                "short": "Elmarad: Antiochiai Szent Ignác püspök és vértanú – E"
             }
         ]
     },
@@ -77529,7 +77969,8 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -77675,7 +78116,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -78388,7 +78830,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -78639,7 +79082,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -79056,7 +79500,8 @@
                         "note": "az Ordinariátus védőszentje"
                     }
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -79439,13 +79884,7 @@
                 "credo": ""
             }
         ],
-        "notes": [
-            {
-                "id": "eloeste-2027-10-22-None-Kapisztrán Szent János áldozópap",
-                "title": "Katonai Ordinariátus: este már a másnapról",
-                "short": "Katonai Ordinariátus: este már a másnapról: Kapisztrán Szent János áldozópap"
-            }
-        ]
+        "notes": []
     },
     "2027-10-23": {
         "date": {
@@ -79464,7 +79903,8 @@
                     "name": "évközi 30. vasárnap",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -79742,6 +80182,46 @@
                         "note": null
                     }
                 }
+            ],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Claret Szent Antal Mária püspök",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                },
+                {
+                    "type": "elmarad",
+                    "name": "Szent Annáról nevezett Szent Galvão Antal áldozópap",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": {
+                        "scope": "közösség",
+                        "id": "ofm",
+                        "who": [
+                            "Ferencesek"
+                        ],
+                        "note": null
+                    },
+                    "except": []
+                },
+                {
+                    "type": "elmarad",
+                    "name": "Guanalla Szent Alajos áldozópap",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": {
+                        "scope": "közösség",
+                        "id": "sdb",
+                        "who": [
+                            "Szaléziak"
+                        ],
+                        "note": null
+                    },
+                    "except": []
+                }
             ]
         },
         "celebration": [
@@ -79988,26 +80468,6 @@
                 "title": "Missziós vasárnap",
                 "short": "Missziós vasárnap. Országos gyűjtés a missziók javára.",
                 "text": "Ma missziós vasárnap. Minden megkeresztelt ember küldött. Nem csak a távoli országokban dolgozó misszionáriusok. Mi is: a családban, a munkahelyen, a szomszédságban. Ma azokért imádkozunk, akik messze viszik az evangéliumot. A mai gyűjtés a Pápai Missziós Művekhez kerül. Onnan a pápa nevében osztják szét a világ missziós területeinek szükségei között, közös alapból. A kis adományok összeadódnak és valahol egy templom, egy iskola, egy közösség lesz belőle."
-            },
-            {
-                "id": "elmarad-2027-10-24",
-                "title": "Elmarad: Claret Szent Antal Mária püspök – e",
-                "short": "Elmarad: Claret Szent Antal Mária püspök – e"
-            },
-            {
-                "id": "elmarad-2027-10-24-Ferencesek",
-                "title": "Ferencesek, elmarad: Szent Annáról nevezett Szent Galvão Antal áldozópap – e",
-                "short": "Ferencesek, elmarad: Szent Annáról nevezett Szent Galvão Antal áldozópap – e"
-            },
-            {
-                "id": "elmarad-2027-10-24-Szaléziak",
-                "title": "Szaléziak, elmarad: Guanalla Szent Alajos áldozópap – e",
-                "short": "Szaléziak, elmarad: Guanalla Szent Alajos áldozópap – e"
-            },
-            {
-                "id": "eloeste-2027-10-24-sdb-A saját templom feleszentelése",
-                "title": "Szaléziak: este már a másnapról",
-                "short": "Szaléziak: este már a másnapról: A saját templom feleszentelése"
             }
         ]
     },
@@ -80022,7 +80482,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -80582,7 +81043,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -80798,7 +81260,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -81011,7 +81474,8 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -81157,7 +81621,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -81418,7 +81883,8 @@
                     "name": "évközi 31. vasárnap",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -81831,6 +82297,31 @@
                     "name": "Mindenszentek",
                     "local": null
                 }
+            ],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Boldog Romzsa Tódor püspök és vértanú",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                },
+                {
+                    "type": "elmarad",
+                    "name": "Rodríguez Szent Alfonz, szerzetes",
+                    "level": 10,
+                    "movedTo": null,
+                    "local": {
+                        "scope": "közösség",
+                        "id": "sj",
+                        "who": [
+                            "Jezsuiták"
+                        ],
+                        "note": null
+                    },
+                    "except": []
+                }
             ]
         },
         "celebration": [
@@ -81968,16 +82459,6 @@
                 "title": "Parancsolt ünnep lesz a héten",
                 "short": "A héten parancsolt ünnep lesz: Mindenszentek, november 1. Hirdessük ki az ünnepi miserendet, hogy mindenkinek legyen alkalma részt venni a szentmisén.",
                 "text": null
-            },
-            {
-                "id": "elmarad-2027-10-31",
-                "title": "Elmarad: Boldog Romzsa Tódor püspök és vértanú – e",
-                "short": "Elmarad: Boldog Romzsa Tódor püspök és vértanú – e"
-            },
-            {
-                "id": "elmarad-2027-10-31-Jezsuiták",
-                "title": "Jezsuiták, elmarad: Rodríguez Szent Alfonz, szerzetes – E",
-                "short": "Jezsuiták, elmarad: Rodríguez Szent Alfonz, szerzetes – E"
             }
         ]
     },
@@ -81992,7 +82473,8 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -82155,7 +82637,8 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -82360,7 +82843,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -82847,7 +83331,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -83006,7 +83491,8 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -83362,7 +83848,8 @@
                     "name": "évközi 32. vasárnap",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -83816,7 +84303,24 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Megemlékezés Jézus Társasága minden halottjáról",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": {
+                        "scope": "közösség",
+                        "id": "sj",
+                        "who": [
+                            "Jezsuiták"
+                        ],
+                        "note": null
+                    },
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -83961,13 +84465,7 @@
                 "credo": "Hitvallás van"
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-11-07-Jezsuiták",
-                "title": "Jezsuiták, elmarad: Megemlékezés Jézus Társasága minden halottjáról – e",
-                "short": "Jezsuiták, elmarad: Megemlékezés Jézus Társasága minden halottjáról – e"
-            }
-        ]
+        "notes": []
     },
     "2027-11-08": {
         "date": {
@@ -83980,7 +84478,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -84239,7 +84738,8 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -84417,7 +84917,8 @@
                         "note": "az egyházmegye/főapátság védőszentje"
                     }
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -84587,13 +85088,7 @@
                 "credo": ""
             }
         ],
-        "notes": [
-            {
-                "id": "eloeste-2027-11-10-None-Tours-i Szent Márton püspök",
-                "title": "Szombathelyi Egyházmegye, Pannonhalmi Főapátság, Kismartoni Egyházmegye, Munkácsi Egyházmegye, Pozsonyi Egyházmegye: este már a másnapról",
-                "short": "Szombathelyi Egyházmegye, Pannonhalmi Főapátság, Kismartoni Egyházmegye, Munkácsi Egyházmegye, Pozsonyi Egyházmegye: este már a másnapról: Tours-i Szent Márton püspök"
-            }
-        ]
+        "notes": []
     },
     "2027-11-11": {
         "date": {
@@ -84606,7 +85101,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -84875,7 +85371,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -85063,7 +85560,8 @@
                     "name": "évközi 33. vasárnap",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -85798,7 +86296,39 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Tavelic Szent Miklós, pap és vértanú társai az I. Rendből",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": {
+                        "scope": "közösség",
+                        "id": "ofm",
+                        "who": [
+                            "Ferencesek"
+                        ],
+                        "note": null
+                    },
+                    "except": []
+                },
+                {
+                    "type": "elmarad",
+                    "name": "Pignatelli Szent József, áldozópap",
+                    "level": 10,
+                    "movedTo": null,
+                    "local": {
+                        "scope": "közösség",
+                        "id": "sj",
+                        "who": [
+                            "Jezsuiták"
+                        ],
+                        "note": null
+                    },
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -85941,16 +86471,6 @@
                 "title": "Karitász gyűjtés lesz.",
                 "short": "Jövő vasárnap országos gyűjtés lesz a Karitász javára.",
                 "text": null
-            },
-            {
-                "id": "elmarad-2027-11-14-Ferencesek",
-                "title": "Ferencesek, elmarad: Tavelic Szent Miklós, pap és vértanú társai az I. Rendből – e",
-                "short": "Ferencesek, elmarad: Tavelic Szent Miklós, pap és vértanú társai az I. Rendből – e"
-            },
-            {
-                "id": "elmarad-2027-11-14-Jezsuiták",
-                "title": "Jezsuiták, elmarad: Pignatelli Szent József, áldozópap – E",
-                "short": "Jezsuiták, elmarad: Pignatelli Szent József, áldozópap – E"
             }
         ]
     },
@@ -85965,7 +86485,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -86361,7 +86882,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -86854,7 +87376,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -87160,7 +87683,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -87644,7 +88168,8 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -87801,7 +88326,8 @@
                     "name": "Krisztus Király",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -88450,7 +88976,8 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -88607,7 +89134,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -88793,7 +89321,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -89372,7 +89901,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -89533,7 +90063,8 @@
                 "gy": 3,
                 "v": 3
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -90015,7 +90546,8 @@
                         "note": null
                     }
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -90367,13 +90899,7 @@
                 "credo": ""
             }
         ],
-        "notes": [
-            {
-                "id": "eloeste-2027-11-26-schp-Kalazanci Szent József, áldozópap, rendünk alapítója",
-                "title": "Piaristák: este már a másnapról",
-                "short": "Piaristák: este már a másnapról: Kalazanci Szent József, áldozópap, rendünk alapítója"
-            }
-        ]
+        "notes": []
     },
     "2027-11-27": {
         "date": {
@@ -90392,7 +90918,8 @@
                     "name": "advent 1. vasárnapja",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -90802,7 +91329,17 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Marchiai Szent Jakab áldozópap",
+                    "level": 11,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -90939,13 +91476,7 @@
                 "credo": "Hitvallás van"
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-11-28",
-                "title": "Elmarad: Marchiai Szent Jakab áldozópap – E",
-                "short": "Elmarad: Marchiai Szent Jakab áldozópap – E"
-            }
-        ]
+        "notes": []
     },
     "2027-11-29": {
         "date": {
@@ -90971,7 +91502,8 @@
                         "note": "a főegyházmegye védőszentje"
                     }
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -91224,13 +91756,7 @@
                 "credo": ""
             }
         ],
-        "notes": [
-            {
-                "id": "eloeste-2027-11-29-None-Szent András apostol",
-                "title": "Kassai Főegyházmegye: este már a másnapról",
-                "short": "Kassai Főegyházmegye: este már a másnapról: Szent András apostol"
-            }
-        ]
+        "notes": []
     },
     "2027-11-30": {
         "date": {
@@ -91243,7 +91769,8 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -91529,7 +92056,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -91729,7 +92257,8 @@
                         "note": "az egyházmegye védőszentje"
                     }
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -91806,13 +92335,7 @@
                 "credo": ""
             }
         ],
-        "notes": [
-            {
-                "id": "eloeste-2027-12-02-None-Xavéri Szent Ferenc áldozópap",
-                "title": "Besztercebányai Egyházmegye: este már a másnapról",
-                "short": "Besztercebányai Egyházmegye: este már a másnapról: Xavéri Szent Ferenc áldozópap"
-            }
-        ]
+        "notes": []
     },
     "2027-12-03": {
         "date": {
@@ -91825,7 +92348,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -92200,7 +92724,8 @@
                     "name": "advent 2. vasárnapja",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -92576,7 +93101,24 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Boldog Rinaldi Fülöp áldozópap",
+                    "level": 10,
+                    "movedTo": null,
+                    "local": {
+                        "scope": "közösség",
+                        "id": "sdb",
+                        "who": [
+                            "Szaléziak"
+                        ],
+                        "note": null
+                    },
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -92714,13 +93256,7 @@
                 "credo": "Hitvallás van"
             }
         ],
-        "notes": [
-            {
-                "id": "elmarad-2027-12-05-Szaléziak",
-                "title": "Szaléziak, elmarad: Boldog Rinaldi Fülöp áldozópap – E",
-                "short": "Szaléziak, elmarad: Boldog Rinaldi Fülöp áldozópap – E"
-            }
-        ]
+        "notes": []
     },
     "2027-12-06": {
         "date": {
@@ -92733,7 +93269,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -92971,7 +93508,8 @@
                     "name": "A Boldogságos Szűz Mária szeplőtelen fogantatása",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -93131,7 +93669,8 @@
                 "gy": 1,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -93286,7 +93825,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -93517,7 +94057,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -93746,7 +94287,8 @@
                     "name": "advent 3. vasárnapja",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -93978,7 +94520,17 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "A Guadalupei Boldogságos Szűz Mária",
+                    "level": 12,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
+            ]
         },
         "celebration": [
             {
@@ -94122,11 +94674,6 @@
                 "title": "Rózsaszín adventben",
                 "short": "A szombat esti és a vasárnapi szertartásokon megengedett a rózsaszín liturgikus szín használata, az oltár díszíthető virággal, az orgona és egyéb hangszerek az ének kíséretén kívül is szólhatnak. (Vö. RMÁR 305.; PS 25.)",
                 "text": "Advent harmadik vasárnapja: Gaudete, vagyis „Örüljetek!” Karácsonyig már nem sok van. A rózsaszín ezt jelzi. Virág lehet az oltáron, az orgona is megszólalhat. A várakozás ma átfordul örömbe. Még nincs itt az ünnep. De már látszik. Mint amikor este hazaérsz, és a lépcsőházig kiszűrődik a vacsora illata. Így készüljünk: ne rohanással, hanem derűvel."
-            },
-            {
-                "id": "elmarad-2027-12-12",
-                "title": "Elmarad: A Guadalupei Boldogságos Szűz Mária – e",
-                "short": "Elmarad: A Guadalupei Boldogságos Szűz Mária – e"
             }
         ]
     },
@@ -94141,7 +94688,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -94324,7 +94872,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -94482,7 +95031,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -94695,7 +95245,8 @@
                 "gy": 2,
                 "v": 2
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -94785,7 +95336,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -94933,7 +95485,8 @@
                     "name": "advent 4. vasárnapja",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -95074,7 +95627,8 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -95231,7 +95785,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -95372,7 +95927,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -95738,7 +96294,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -95880,7 +96437,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -96221,7 +96779,8 @@
                     "name": "Urunk születése: Karácsony – Vigília mise",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -96363,7 +96922,8 @@
                 "gy": 0,
                 "v": 0
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -96956,6 +97516,16 @@
                         "note": "a főegyházmegye védőszentje"
                     }
                 }
+            ],
+            "celebrationShifts": [
+                {
+                    "type": "elmarad",
+                    "name": "Szent István első vértanú",
+                    "level": 7,
+                    "movedTo": null,
+                    "local": null,
+                    "except": []
+                }
             ]
         },
         "celebration": [
@@ -97118,16 +97688,6 @@
                 "title": "Parancsolt ünnep lesz a héten",
                 "short": "A héten parancsolt ünnep lesz: Szűz Mária, Isten Anyja (újév), január 1. Hirdessük ki az ünnepi miserendet, hogy mindenkinek legyen alkalma részt venni a szentmisén.",
                 "text": null
-            },
-            {
-                "id": "elmarad-2027-12-26",
-                "title": "Elmarad: Szent István első vértanú – Ü",
-                "short": "Elmarad: Szent István első vértanú – Ü"
-            },
-            {
-                "id": "eloeste-2027-12-26-None-Szent János apostol és evangélista",
-                "title": "Egri Főegyházmegye: este már a másnapról",
-                "short": "Egri Főegyházmegye: este már a másnapról: Szent János apostol és evangélista"
             }
         ]
     },
@@ -97142,7 +97702,8 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -97430,7 +97991,8 @@
                 "gy": 1,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -97576,7 +98138,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -98198,7 +98761,8 @@
                 "gy": 2,
                 "v": 1
             },
-            "anticipatedMass": []
+            "anticipatedMass": [],
+            "celebrationShifts": []
         },
         "celebration": [
             {
@@ -98345,7 +98909,8 @@
                     "name": "Szűz Mária, Isten Anyja (újév)",
                     "local": null
                 }
-            ]
+            ],
+            "celebrationShifts": []
         },
         "celebration": [
             {

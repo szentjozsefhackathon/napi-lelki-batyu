@@ -9,7 +9,17 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Limai Szent Róza szűz",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -129,11 +139,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2026-08-23",
-            "title": "Elmarad: Limai Szent Róza szűz – e",
-            "short": "Elmarad: Limai Szent Róza szűz – e"
-        }
-    ]
+    "notes": []
 }

@@ -9,7 +9,17 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent Januáriusz püspök és vértanú",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -129,11 +139,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2027-09-19",
-            "title": "Elmarad: Szent Januáriusz püspök és vértanú – e",
-            "short": "Elmarad: Szent Januáriusz püspök és vértanú – e"
-        }
-    ]
+    "notes": []
 }

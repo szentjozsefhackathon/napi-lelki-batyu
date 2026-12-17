@@ -9,7 +9,17 @@
             "gy": 0,
             "v": 0
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Római Szent Franciska szerzetesnő",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -141,11 +151,6 @@
             "title": "Hamvazás",
             "short": "Meghamvazhatók azok, akik Hamvazószerdán nem részesültek a szentelményben.",
             "text": "Lemaradtál szerdán? Nem baj. Előfordul. Munka, gyerekek, betegség. A hamvazás nem vizsga, ma is megkaphatod. Egy kis hamu. Semmi több. És mégis kimondja: indulok, mert szükségem van Istenre. A nagyböjt nem szerdán dől el. Hanem azon, hogy elindulsz-e."
-        },
-        {
-            "id": "elmarad-2025-03-09",
-            "title": "Elmarad: Római Szent Franciska szerzetesnő – e",
-            "short": "Elmarad: Római Szent Franciska szerzetesnő – e"
         }
     ]
 }

@@ -9,7 +9,17 @@
             "gy": 0,
             "v": 0
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent Fülöp és Szent Jakab apostolok",
+                "level": 7,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -134,11 +144,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2026-05-03",
-            "title": "Elmarad: Szent Fülöp és Szent Jakab apostolok – Ü",
-            "short": "Elmarad: Szent Fülöp és Szent Jakab apostolok – Ü"
-        }
-    ]
+    "notes": []
 }

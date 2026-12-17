@@ -9,7 +9,32 @@
             "gy": 1,
             "v": 0
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent Anzelm püspök és egyháztanító",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "Parzhami Szent Konrád, szerzetes az I. Rendből",
+                "level": 12,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "ofm",
+                    "who": [
+                        "Ferencesek"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -123,16 +148,5 @@
             "credo": "(Nincs hitvallás)"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2025-04-21",
-            "title": "Elmarad: Szent Anzelm püspök és egyháztanító – e",
-            "short": "Elmarad: Szent Anzelm püspök és egyháztanító – e"
-        },
-        {
-            "id": "elmarad-2025-04-21-Ferencesek",
-            "title": "Ferencesek, elmarad: Parzhami Szent Konrád, szerzetes az I. Rendből – e",
-            "short": "Ferencesek, elmarad: Parzhami Szent Konrád, szerzetes az I. Rendből – e"
-        }
-    ]
+    "notes": []
 }

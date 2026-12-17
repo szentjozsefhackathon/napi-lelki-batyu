@@ -9,7 +9,17 @@
             "gy": 0,
             "v": 0
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Damiáni Szent Péter püspök és egyháztanító",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -140,11 +150,6 @@
             "title": "Gyűjtés: katolikus iskolák javára",
             "short": "Jövő vasárnap országos gyűjtés a katolikus iskolák javára.",
             "text": null
-        },
-        {
-            "id": "elmarad-2027-02-21",
-            "title": "Elmarad: Damiáni Szent Péter püspök és egyháztanító – e",
-            "short": "Elmarad: Damiáni Szent Péter püspök és egyháztanító – e"
         }
     ]
 }

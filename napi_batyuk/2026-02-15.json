@@ -9,7 +9,24 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "La Colombiėre Szent Kolos áldozópap",
+                "level": 10,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "sj",
+                    "who": [
+                        "Jezsuiták"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -158,11 +175,6 @@
             "title": "Gyűjtés: katolikus iskolák javára",
             "short": "Jövő vasárnap országos gyűjtés a katolikus iskolák javára.",
             "text": null
-        },
-        {
-            "id": "elmarad-2026-02-15-Jezsuiták",
-            "title": "Jezsuiták, elmarad: La Colombiėre Szent Kolos áldozópap – E",
-            "short": "Jezsuiták, elmarad: La Colombiėre Szent Kolos áldozópap – E"
         }
     ]
 }

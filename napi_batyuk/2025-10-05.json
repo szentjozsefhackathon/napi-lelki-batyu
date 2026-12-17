@@ -9,7 +9,32 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent Faustina Kowalska szűz",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "Boldog Maravelli Albert laikus",
+                "level": 12,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "sdb",
+                    "who": [
+                        "Szaléziak"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -230,16 +255,6 @@
             "title": "Terménybetakarítási hálaadás",
             "short": "Ma terménybetakarítási hálaadás tartható. Rendjét lásd: Præorator, 147. old.",
             "text": "Október első vasárnapján terménybetakarítási hálaadás tartható. Nem kötelező, de szép szokás. A kenyér és a bor, amit az oltárra teszünk, a föld termése és az emberi munka gyümölcse, ahogy elhangzik a felajánláskor. Ezen a napon sok helyen terményből díszítik az oltárt, és a mise végén megáldják a termést. Néhol új kenyér is van, körmenet, utána közös agapé. Hozhatsz egy marék lisztet, mézet, lekvárt, almát. Nem a mennyiség számít. Hanem hogy kimondjuk: ez nem csak a mi érdemünk. Köszönjük."
-        },
-        {
-            "id": "elmarad-2025-10-05",
-            "title": "Elmarad: Szent Faustina Kowalska szűz – e",
-            "short": "Elmarad: Szent Faustina Kowalska szűz – e"
-        },
-        {
-            "id": "elmarad-2025-10-05-Szaléziak",
-            "title": "Szaléziak, elmarad: Boldog Maravelli Albert laikus – e",
-            "short": "Szaléziak, elmarad: Boldog Maravelli Albert laikus – e"
         }
     ]
 }

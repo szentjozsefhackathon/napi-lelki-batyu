@@ -15,6 +15,16 @@
                 "name": "évközi 10. vasárnap",
                 "local": null
             }
+        ],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent Bonifác püspök és vértanú",
+                "level": 10,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
         ]
     },
     "celebration": [
@@ -243,11 +253,5 @@
             "credo": "(Hitvallás a székesegyházban van, azon kívül nincs)"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2027-06-05",
-            "title": "Elmarad: Szent Bonifác püspök és vértanú – E",
-            "short": "Elmarad: Szent Bonifác püspök és vértanú – E"
-        }
-    ]
+    "notes": []
 }

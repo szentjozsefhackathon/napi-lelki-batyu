@@ -9,7 +9,24 @@
             "gy": 1,
             "v": 0
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent János József áldozópap",
+                "level": 12,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "ofm",
+                    "who": [
+                        "Ferencesek"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -128,11 +145,6 @@
             "title": "Hamvazószerda",
             "short": null,
             "text": "Ma kezdődik a nagyböjt. Negyven nap, a vasárnapokat nem számítva. A hamu jele egyszerű: porból vagyunk, és nem mi vagyunk a világ közepe. Ez nem lehangoló. Inkább felszabadító. Nem kell tökéletesnek lenni. Ma szigorúbb a böjt: egyszer lakunk jól, és húst sem eszünk. Közben nem a lemondás a lényeg. Hanem hogy Istennek hely jusson."
-        },
-        {
-            "id": "elmarad-2025-03-05-Ferencesek",
-            "title": "Ferencesek, elmarad: Szent János József áldozópap – e",
-            "short": "Ferencesek, elmarad: Szent János József áldozópap – e"
         }
     ]
 }

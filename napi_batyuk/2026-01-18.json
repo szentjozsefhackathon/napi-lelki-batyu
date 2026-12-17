@@ -9,7 +9,17 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Árpád-házi Szent Margit szűz",
+                "level": 7,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -135,11 +145,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2026-01-18",
-            "title": "Elmarad: Árpád-házi Szent Margit szűz – Ü",
-            "short": "Elmarad: Árpád-házi Szent Margit szűz – Ü"
-        }
-    ]
+    "notes": []
 }

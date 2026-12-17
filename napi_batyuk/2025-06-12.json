@@ -34,6 +34,38 @@
                     "note": "ferencesek temploma"
                 }
             }
+        ],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Boldog Mzyk Lajos áldozópap és társai vértanúk",
+                "level": 12,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "svd",
+                    "who": [
+                        "Verbiták"
+                    ],
+                    "note": null
+                },
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "Boldog Kęsy Ferenc és négy oratorista társa vértanúk",
+                "level": 12,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "sdb",
+                    "who": [
+                        "Szaléziak"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
         ]
     },
     "celebration": [
@@ -131,26 +163,5 @@
             "credo": ""
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2025-06-12-Verbiták",
-            "title": "Verbiták, elmarad: Boldog Mzyk Lajos áldozópap és társai vértanúk – e",
-            "short": "Verbiták, elmarad: Boldog Mzyk Lajos áldozópap és társai vértanúk – e"
-        },
-        {
-            "id": "elmarad-2025-06-12-Szaléziak",
-            "title": "Szaléziak, elmarad: Boldog Kęsy Ferenc és négy oratorista társa vértanúk – e",
-            "short": "Szaléziak, elmarad: Boldog Kęsy Ferenc és négy oratorista társa vértanúk – e"
-        },
-        {
-            "id": "eloeste-2025-06-12-ofm-Esztergom: a templom felszentelésének évfordulója",
-            "title": "Esztergom: este már a másnapról",
-            "short": "Esztergom: este már a másnapról: a templom felszentelésének évfordulója"
-        },
-        {
-            "id": "eloeste-2025-06-12-ofm-Pasarét: a templom búcsúünnepe (Páduaui Szent Antal)",
-            "title": "Pasarét: este már a másnapról",
-            "short": "Pasarét: este már a másnapról: a templom búcsúünnepe (Páduaui Szent Antal)"
-        }
-    ]
+    "notes": []
 }

@@ -9,7 +9,17 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Zaccaria Szent Antal Mária áldozópap",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -176,11 +186,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2026-07-05",
-            "title": "Elmarad: Zaccaria Szent Antal Mária áldozópap – e",
-            "short": "Elmarad: Zaccaria Szent Antal Mária áldozópap – e"
-        }
-    ]
+    "notes": []
 }

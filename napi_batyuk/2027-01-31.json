@@ -9,7 +9,26 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Bosco Szent János áldozópap",
+                "level": 10,
+                "movedTo": null,
+                "local": null,
+                "except": [
+                    {
+                        "scope": "közösség",
+                        "id": "sdb",
+                        "who": [
+                            "Szaléziak"
+                        ],
+                        "note": null
+                    }
+                ]
+            }
+        ]
     },
     "celebration": [
         {
@@ -259,11 +278,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2027-01-31",
-            "title": "Elmarad: Bosco Szent János áldozópap – E (kivéve: Szaléziak)",
-            "short": "Elmarad: Bosco Szent János áldozópap – E (kivéve: Szaléziak)"
-        }
-    ]
+    "notes": []
 }

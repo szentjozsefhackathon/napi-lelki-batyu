@@ -9,7 +9,32 @@
             "gy": 0,
             "v": 0
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szűz Mária, keresztények Segítsége",
+                "level": 10,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            },
+            {
+                "type": "áthelyezve",
+                "name": "Szűz Mária, keresztények Segítsége, a Szalézi Szent Ferenc Társaság, a Segítő Szűz Mária Leányai Intézménye és a Don Bosco Voluntáriák Világi Intézménye főpatrónája",
+                "level": 3,
+                "movedTo": "2026-05-25",
+                "local": {
+                    "scope": "közösség",
+                    "id": "sdb",
+                    "who": [
+                        "Szaléziak"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -222,16 +247,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2026-05-24",
-            "title": "Elmarad: Szűz Mária, keresztények Segítsége – E",
-            "short": "Elmarad: Szűz Mária, keresztények Segítsége – E"
-        },
-        {
-            "id": "athelyezve-2026-05-24-Szaléziak-Szűz Mária, keresztények Segítsége, a Szalézi Szent Ferenc Társaság, a Segítő Szűz Mária Leányai Intézménye és a Don Bosco Voluntáriák Világi Intézménye főpatrónája",
-            "title": "Szaléziak: Szűz Mária, keresztények Segítsége, a Szalézi Szent Ferenc Társaság, a Segítő Szűz Mária Leányai Intézménye és a Don Bosco Voluntáriák Világi Intézménye főpatrónája áthelyezve: május 25.",
-            "short": "Szaléziak: Szűz Mária, keresztények Segítsége, a Szalézi Szent Ferenc Társaság, a Segítő Szűz Mária Leányai Intézménye és a Don Bosco Voluntáriák Világi Intézménye főpatrónája áthelyezve: május 25."
-        }
-    ]
+    "notes": []
 }

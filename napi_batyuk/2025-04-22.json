@@ -9,7 +9,24 @@
             "gy": 1,
             "v": 0
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Boldogságos Szűz Mária, Jézus Társasága Édesanyja",
+                "level": 7,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "sj",
+                    "who": [
+                        "Jezsuiták"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -122,11 +139,5 @@
             "credo": "(Nincs hitvallás)"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2025-04-22-Jezsuiták",
-            "title": "Jezsuiták, elmarad: Boldogságos Szűz Mária, Jézus Társasága Édesanyja – Ü",
-            "short": "Jezsuiták, elmarad: Boldogságos Szűz Mária, Jézus Társasága Édesanyja – Ü"
-        }
-    ]
+    "notes": []
 }

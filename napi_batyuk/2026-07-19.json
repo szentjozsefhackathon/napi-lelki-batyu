@@ -9,7 +9,24 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Duklai Szent János áldozópap",
+                "level": 12,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "ofm",
+                    "who": [
+                        "Ferencesek"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -140,11 +157,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2026-07-19-Ferencesek",
-            "title": "Ferencesek, elmarad: Duklai Szent János áldozópap – e",
-            "short": "Ferencesek, elmarad: Duklai Szent János áldozópap – e"
-        }
-    ]
+    "notes": []
 }

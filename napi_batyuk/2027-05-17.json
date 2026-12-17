@@ -9,7 +9,32 @@
             "gy": 2,
             "v": 2
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Boldog Scheffler János püspök és vértanú",
+                "level": 11,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "Baylon Szent Paszkál, szerzetes az I. Rendből",
+                "level": 10,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "ofm",
+                    "who": [
+                        "Ferencesek"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -227,16 +252,5 @@
             "credo": ""
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2027-05-17",
-            "title": "Elmarad: Boldog Scheffler János püspök és vértanú – E",
-            "short": "Elmarad: Boldog Scheffler János püspök és vértanú – E"
-        },
-        {
-            "id": "elmarad-2027-05-17-Ferencesek",
-            "title": "Ferencesek, elmarad: Baylon Szent Paszkál, szerzetes az I. Rendből – E",
-            "short": "Ferencesek, elmarad: Baylon Szent Paszkál, szerzetes az I. Rendből – E"
-        }
-    ]
+    "notes": []
 }

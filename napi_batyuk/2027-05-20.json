@@ -9,7 +9,17 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Sienai Szent Bernardin áldozópap",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -106,11 +116,5 @@
             "credo": ""
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2027-05-20",
-            "title": "Elmarad: Sienai Szent Bernardin áldozópap – e",
-            "short": "Elmarad: Sienai Szent Bernardin áldozópap – e"
-        }
-    ]
+    "notes": []
 }

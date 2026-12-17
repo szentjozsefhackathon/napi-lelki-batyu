@@ -9,7 +9,47 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Skóciai Szent Margit",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "Assisi Szent Ágnes, szűz A II. Rendből",
+                "level": 10,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "ofm",
+                    "who": [
+                        "Ferencesek"
+                    ],
+                    "note": null
+                },
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "González Szent Rókus, Rodríguez Szent Alfonz, del Castillo Szent János, áldozópapok és vértanúk",
+                "level": 10,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "sj",
+                    "who": [
+                        "Jezsuiták"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -141,21 +181,6 @@
             "title": "Karitász gyűjtés lesz.",
             "short": "Jövő vasárnap országos gyűjtés lesz a Karitász javára.",
             "text": null
-        },
-        {
-            "id": "elmarad-2025-11-16",
-            "title": "Elmarad: Skóciai Szent Margit – e",
-            "short": "Elmarad: Skóciai Szent Margit – e"
-        },
-        {
-            "id": "elmarad-2025-11-16-Ferencesek",
-            "title": "Ferencesek, elmarad: Assisi Szent Ágnes, szűz A II. Rendből – E",
-            "short": "Ferencesek, elmarad: Assisi Szent Ágnes, szűz A II. Rendből – E"
-        },
-        {
-            "id": "elmarad-2025-11-16-Jezsuiták",
-            "title": "Jezsuiták, elmarad: González Szent Rókus, Rodríguez Szent Alfonz, del Castillo Szent János, áldozópapok és vértanúk – E",
-            "short": "Jezsuiták, elmarad: González Szent Rókus, Rodríguez Szent Alfonz, del Castillo Szent János, áldozópapok és vértanúk – E"
         }
     ]
 }

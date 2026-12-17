@@ -9,7 +9,26 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Assisi Szent Ferenc",
+                "level": 10,
+                "movedTo": null,
+                "local": null,
+                "except": [
+                    {
+                        "scope": "közösség",
+                        "id": "ofm",
+                        "who": [
+                            "Ferencesek"
+                        ],
+                        "note": null
+                    }
+                ]
+            }
+        ]
     },
     "celebration": [
         {
@@ -241,11 +260,6 @@
             "title": "Terménybetakarítási hálaadás",
             "short": "Ma terménybetakarítási hálaadás tartható. Rendjét lásd: Præorator, 147. old.",
             "text": "Október első vasárnapján terménybetakarítási hálaadás tartható. Nem kötelező, de szép szokás. A kenyér és a bor, amit az oltárra teszünk, a föld termése és az emberi munka gyümölcse, ahogy elhangzik a felajánláskor. Ezen a napon sok helyen terményből díszítik az oltárt, és a mise végén megáldják a termést. Néhol új kenyér is van, körmenet, utána közös agapé. Hozhatsz egy marék lisztet, mézet, lekvárt, almát. Nem a mennyiség számít. Hanem hogy kimondjuk: ez nem csak a mi érdemünk. Köszönjük."
-        },
-        {
-            "id": "elmarad-2026-10-04",
-            "title": "Elmarad: Assisi Szent Ferenc – E (kivéve: Ferencesek)",
-            "short": "Elmarad: Assisi Szent Ferenc – E (kivéve: Ferencesek)"
         }
     ]
 }

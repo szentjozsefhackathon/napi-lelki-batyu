@@ -9,7 +9,17 @@
             "gy": 1,
             "v": 0
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "De la Salle Szent János áldozópap",
+                "level": 10,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -122,11 +132,5 @@
             "credo": "(Nincs hitvallás)"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2026-04-07",
-            "title": "Elmarad: De la Salle Szent János áldozópap – E",
-            "short": "Elmarad: De la Salle Szent János áldozópap – E"
-        }
-    ]
+    "notes": []
 }

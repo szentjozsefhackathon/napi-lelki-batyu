@@ -9,7 +9,17 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent Polikárp püspök és vértanú",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -142,11 +152,6 @@
             "title": "Gyűjtés: katolikus iskolák javára",
             "short": "Országos gyűjtés a katolikus iskolák javára.",
             "text": "Az egyházi iskola nem csak tudást ad: hitet, hagyományokat, emberséget is. Sokan közülünk ilyen iskolában tanultak, sokan ide járatják a gyereküket. A mai perselyadomány a katolikus iskolák javára szól, országos gyűjtésként. Egy kis összeg is számít. És nem csak a pénz: imádkozzunk a tanárokért is, akik sokszor észrevétlenül hordozzák a gyerekeket. Köszönjük nekik."
-        },
-        {
-            "id": "elmarad-2025-02-23",
-            "title": "Elmarad: Szent Polikárp püspök és vértanú – e",
-            "short": "Elmarad: Szent Polikárp püspök és vértanú – e"
         }
     ]
 }

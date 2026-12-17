@@ -9,7 +9,17 @@
             "gy": 1,
             "v": 0
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent Cecília szűz és vértanú",
+                "level": 10,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -141,11 +151,6 @@
             "title": "Gyűjtés: a Karitász javára",
             "short": "Országos gyűjtés a Karitász javára.",
             "text": "Ma a Katolikus Karitász javára gyűjtünk az ország minden katolikus templomában. Árpád-házi Szent Erzsébet ünnepéhez kapcsolódik ez a gyűjtés. Ő volt, aki a szegényeknek vitte a kenyeret. Amikor ezért kérdőre vonták a hatalmasok, a legenda szerint, a kenyér rózsává változott. A mai adomány a Karitász munkáját segíti, és rajta keresztül a rászoruló családokat. Lehet, hogy a szomszédunkat. Lehet, hogy olyanokat, akikről nem is sejtjük hogy rászorulnak. A szeretet ma sem elmélet: Pénz, idő, egy szatyor élelmiszer."
-        },
-        {
-            "id": "elmarad-2026-11-22",
-            "title": "Elmarad: Szent Cecília szűz és vértanú – E",
-            "short": "Elmarad: Szent Cecília szűz és vértanú – E"
         }
     ]
 }

@@ -9,7 +9,39 @@
             "gy": 1,
             "v": 0
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Boldog Mzyk Lajos áldozópap és társai vértanúk",
+                "level": 12,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "svd",
+                    "who": [
+                        "Verbiták"
+                    ],
+                    "note": null
+                },
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "Boldog Kęsy Ferenc és négy oratorista társa vértanúk",
+                "level": 12,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "sdb",
+                    "who": [
+                        "Szaléziak"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -112,16 +144,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2026-06-12-Verbiták",
-            "title": "Verbiták, elmarad: Boldog Mzyk Lajos áldozópap és társai vértanúk – e",
-            "short": "Verbiták, elmarad: Boldog Mzyk Lajos áldozópap és társai vértanúk – e"
-        },
-        {
-            "id": "elmarad-2026-06-12-Szaléziak",
-            "title": "Szaléziak, elmarad: Boldog Kęsy Ferenc és négy oratorista társa vértanúk – e",
-            "short": "Szaléziak, elmarad: Boldog Kęsy Ferenc és négy oratorista társa vértanúk – e"
-        }
-    ]
+    "notes": []
 }

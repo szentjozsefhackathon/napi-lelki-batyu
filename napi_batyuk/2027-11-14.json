@@ -9,7 +9,39 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Tavelic Szent Miklós, pap és vértanú társai az I. Rendből",
+                "level": 12,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "ofm",
+                    "who": [
+                        "Ferencesek"
+                    ],
+                    "note": null
+                },
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "Pignatelli Szent József, áldozópap",
+                "level": 10,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "sj",
+                    "who": [
+                        "Jezsuiták"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -141,16 +173,6 @@
             "title": "Karitász gyűjtés lesz.",
             "short": "Jövő vasárnap országos gyűjtés lesz a Karitász javára.",
             "text": null
-        },
-        {
-            "id": "elmarad-2027-11-14-Ferencesek",
-            "title": "Ferencesek, elmarad: Tavelic Szent Miklós, pap és vértanú társai az I. Rendből – e",
-            "short": "Ferencesek, elmarad: Tavelic Szent Miklós, pap és vértanú társai az I. Rendből – e"
-        },
-        {
-            "id": "elmarad-2027-11-14-Jezsuiták",
-            "title": "Jezsuiták, elmarad: Pignatelli Szent József, áldozópap – E",
-            "short": "Jezsuiták, elmarad: Pignatelli Szent József, áldozópap – E"
         }
     ]
 }

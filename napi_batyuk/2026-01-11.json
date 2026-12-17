@@ -9,7 +9,24 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Cori Szent Tamás áldozópap",
+                "level": 12,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "ofm",
+                    "who": [
+                        "Ferencesek"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -134,11 +151,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2026-01-11-Ferencesek",
-            "title": "Ferencesek, elmarad: Cori Szent Tamás áldozópap – e",
-            "short": "Ferencesek, elmarad: Cori Szent Tamás áldozópap – e"
-        }
-    ]
+    "notes": []
 }

@@ -9,7 +9,17 @@
             "gy": 0,
             "v": 0
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Paolai Szent Ferenc remete",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -167,11 +177,5 @@
             "credo": ""
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2026-04-02",
-            "title": "Elmarad: Paolai Szent Ferenc remete – e",
-            "short": "Elmarad: Paolai Szent Ferenc remete – e"
-        }
-    ]
+    "notes": []
 }

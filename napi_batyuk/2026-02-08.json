@@ -9,7 +9,25 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Emiliáni Szent Jeromos",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "Bakhita Szent Jozefina szűz",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -140,11 +158,6 @@
             "title": "Balázs-áldás",
             "short": "Február 3-án és az azt követő vasárnapon végezhető a Balázs-áldás szertartása, melyet csak püspök, pap vagy diakónus szolgáltathat ki. Rendje: Præorator, 147. old.",
             "text": "Szent Balázs püspök és vértanú: a hagyomány szerint egy fuldokló gyereket mentett meg, amikor egy halszálka akadt a torkán. Ezért kérjük a közbenjárását a torokbajokban és minden más bajban. Az áldásnál egy kétágú gyertyát, vagy két keresztbe tett gyertyát tartanak arcunkhoz, és imádkoznak értünk. Ez nem varázslat. Bizalom. A felszentelt személy Isten gyógyító és védő jelenlétét kívánja és adja számunkra."
-        },
-        {
-            "id": "elmarad-2026-02-08",
-            "title": "Elmarad: Emiliáni Szent Jeromos – e; Bakhita Szent Jozefina szűz – e",
-            "short": "Elmarad: Emiliáni Szent Jeromos – e; Bakhita Szent Jozefina szűz – e"
         }
     ]
 }

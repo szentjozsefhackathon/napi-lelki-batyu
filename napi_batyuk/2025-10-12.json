@@ -9,7 +9,24 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Boldog Beyzym János, áldozópap",
+                "level": 12,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "sj",
+                    "who": [
+                        "Jezsuiták"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -135,11 +152,6 @@
             "title": "Missziók javára lesz gyűjtés.",
             "short": "Jövő vasárnap missziós vasárnap, országos gyűjtés a missziók javára.",
             "text": null
-        },
-        {
-            "id": "elmarad-2025-10-12-Jezsuiták",
-            "title": "Jezsuiták, elmarad: Boldog Beyzym János, áldozópap – e",
-            "short": "Jezsuiták, elmarad: Boldog Beyzym János, áldozópap – e"
         }
     ]
 }

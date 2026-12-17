@@ -9,7 +9,17 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Antiochiai Szent Ignác püspök és vértanú",
+                "level": 10,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -147,11 +157,6 @@
             "title": "Missziók javára lesz gyűjtés.",
             "short": "Jövő vasárnap missziós vasárnap, országos gyűjtés a missziók javára.",
             "text": null
-        },
-        {
-            "id": "elmarad-2027-10-17",
-            "title": "Elmarad: Antiochiai Szent Ignác püspök és vértanú – E",
-            "short": "Elmarad: Antiochiai Szent Ignác püspök és vértanú – E"
         }
     ]
 }

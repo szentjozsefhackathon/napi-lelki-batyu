@@ -9,7 +9,24 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Boldog Jézus Viktória Valverde González szűz és vértanú",
+                "level": 12,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "schp",
+                    "who": [
+                        "Piaristák"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -126,11 +143,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2025-01-12-Piaristák",
-            "title": "Piaristák, elmarad: Boldog Jézus Viktória Valverde González szűz és vértanú – e",
-            "short": "Piaristák, elmarad: Boldog Jézus Viktória Valverde González szűz és vértanú – e"
-        }
-    ]
+    "notes": []
 }

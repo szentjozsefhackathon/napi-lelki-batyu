@@ -9,7 +9,32 @@
             "gy": 0,
             "v": 0
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Istenes Szent János szerzetes",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "Szent Faustino Míguez, áldozópap",
+                "level": 12,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "schp",
+                    "who": [
+                        "Piaristák"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -145,16 +170,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2026-03-08",
-            "title": "Elmarad: Istenes Szent János szerzetes – e",
-            "short": "Elmarad: Istenes Szent János szerzetes – e"
-        },
-        {
-            "id": "elmarad-2026-03-08-Piaristák",
-            "title": "Piaristák, elmarad: Szent Faustino Míguez, áldozópap – e",
-            "short": "Piaristák, elmarad: Szent Faustino Míguez, áldozópap – e"
-        }
-    ]
+    "notes": []
 }

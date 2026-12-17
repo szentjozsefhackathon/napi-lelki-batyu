@@ -9,7 +9,17 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent Benedek apát, Európa fővédőszentje",
+                "level": 7,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -268,11 +278,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2027-07-11",
-            "title": "Elmarad: Szent Benedek apát, Európa fővédőszentje – Ü",
-            "short": "Elmarad: Szent Benedek apát, Európa fővédőszentje – Ü"
-        }
-    ]
+    "notes": []
 }

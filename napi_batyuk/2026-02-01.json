@@ -9,7 +9,24 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Megemlékezés az összes elhunyt szalézi rendtársról",
+                "level": 11,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "sdb",
+                    "who": [
+                        "Szaléziak"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -134,11 +151,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2026-02-01-Szaléziak",
-            "title": "Szaléziak, elmarad: Megemlékezés az összes elhunyt szalézi rendtársról – E",
-            "short": "Szaléziak, elmarad: Megemlékezés az összes elhunyt szalézi rendtársról – E"
-        }
-    ]
+    "notes": []
 }

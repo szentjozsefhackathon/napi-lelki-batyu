@@ -9,7 +9,24 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Megemlékezés Jézus Társasága minden halottjáról",
+                "level": 12,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "sj",
+                    "who": [
+                        "Jezsuiták"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -139,11 +156,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2027-11-07-Jezsuiták",
-            "title": "Jezsuiták, elmarad: Megemlékezés Jézus Társasága minden halottjáról – e",
-            "short": "Jezsuiták, elmarad: Megemlékezés Jézus Társasága minden halottjáról – e"
-        }
-    ]
+    "notes": []
 }

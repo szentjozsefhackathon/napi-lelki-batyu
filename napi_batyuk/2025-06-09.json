@@ -9,7 +9,32 @@
             "gy": 2,
             "v": 2
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent Efrém diakónus és egyháztanító",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "De Anchieta SzentJózsef, áldozópap",
+                "level": 12,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "sj",
+                    "who": [
+                        "Jezsuiták"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -229,16 +254,5 @@
             "credo": ""
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2025-06-09",
-            "title": "Elmarad: Szent Efrém diakónus és egyháztanító – e",
-            "short": "Elmarad: Szent Efrém diakónus és egyháztanító – e"
-        },
-        {
-            "id": "elmarad-2025-06-09-Jezsuiták",
-            "title": "Jezsuiták, elmarad: De Anchieta SzentJózsef, áldozópap – e",
-            "short": "Jezsuiták, elmarad: De Anchieta SzentJózsef, áldozópap – e"
-        }
-    ]
+    "notes": []
 }

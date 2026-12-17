@@ -9,7 +9,17 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Aranyszájú (Krizosztomosz) Szent János püspök és egyháztanító",
+                "level": 10,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -243,11 +253,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2026-09-13",
-            "title": "Elmarad: Aranyszájú (Krizosztomosz) Szent János püspök és egyháztanító – E",
-            "short": "Elmarad: Aranyszájú (Krizosztomosz) Szent János püspök és egyháztanító – E"
-        }
-    ]
+    "notes": []
 }

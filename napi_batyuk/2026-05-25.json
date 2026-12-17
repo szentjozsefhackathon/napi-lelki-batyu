@@ -9,7 +9,33 @@
             "gy": 2,
             "v": 2
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Tiszteletreméltó Szent Béda áldozópap és egyháztanító",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "Szent VII. Gergely pápa",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "Pazzi Szent Mária Magdolna szűz",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -328,11 +354,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2026-05-25",
-            "title": "Elmarad: Tiszteletreméltó Szent Béda áldozópap és egyháztanító – e; Szent VII. Gergely pápa – e; Pazzi Szent Mária Magdolna szűz – e",
-            "short": "Elmarad: Tiszteletreméltó Szent Béda áldozópap és egyháztanító – e; Szent VII. Gergely pápa – e; Pazzi Szent Mária Magdolna szűz – e"
-        }
-    ]
+    "notes": []
 }

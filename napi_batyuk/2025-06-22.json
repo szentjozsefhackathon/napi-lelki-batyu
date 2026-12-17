@@ -9,7 +9,25 @@
             "gy": 1,
             "v": 0
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Nolai Szent Paulínusz püspök",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "Fisher Szent János püspök és Morus Szent Tamás vértanúk",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -141,11 +159,6 @@
             "title": "Péter-fillérek gyűjtés lesz.",
             "short": "Jövő vasárnap Péter-fillérek országos gyűjtése lesz.",
             "text": null
-        },
-        {
-            "id": "elmarad-2025-06-22",
-            "title": "Elmarad: Nolai Szent Paulínusz püspök – e; Fisher Szent János püspök és Morus Szent Tamás vértanúk – e",
-            "short": "Elmarad: Nolai Szent Paulínusz püspök – e; Fisher Szent János püspök és Morus Szent Tamás vértanúk – e"
         }
     ]
 }

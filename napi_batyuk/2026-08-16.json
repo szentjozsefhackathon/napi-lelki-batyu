@@ -9,7 +9,25 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent Ponciánusz pápa és Szent Hippolitusz áldozópap vértanúk",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "Szent Rókus hitvalló",
+                "level": 11,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -128,11 +146,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2026-08-16",
-            "title": "Elmarad: Szent Ponciánusz pápa és Szent Hippolitusz áldozópap vértanúk – e; Szent Rókus hitvalló – E",
-            "short": "Elmarad: Szent Ponciánusz pápa és Szent Hippolitusz áldozópap vértanúk – e; Szent Rókus hitvalló – E"
-        }
-    ]
+    "notes": []
 }

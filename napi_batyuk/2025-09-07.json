@@ -22,6 +22,31 @@
                     "note": null
                 }
             }
+        ],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent Márk, István és Menyhért áldozópapok, kassai vértanúk",
+                "level": 7,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "Pongrácz Szent István, Grodzieski Szent Menyhért áldozópapok és Kőrösi Márk esztergomi kanonok, a Magyarországi Rendtartomány védőszentjei, vértanúk",
+                "level": 7,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "sj",
+                    "who": [
+                        "Jezsuiták"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
         ]
     },
     "celebration": [
@@ -150,21 +175,6 @@
             "title": "Táskaáldás",
             "short": "Javaslat: a tanév kezdetén áldjuk meg a diákok táskáit (táskaáldás).",
             "text": "Szeptember eleje: új tanév. Sok gyereknek nehéz a táskáka. A lélkük néha még nehezebb. Egy új hagyomány formálódik: több helyen a tanévnyitó szentmisén, a Veni Sancte-n megáldják az iskolatáskákat is. Az áldás azt üzeni, hogy nem indulunk egyedül a tanévnek, nem egyedül hordozzuk a terheket. Diáknak és szülőnek egyaránt szüksége van erre."
-        },
-        {
-            "id": "elmarad-2025-09-07",
-            "title": "Elmarad: Szent Márk, István és Menyhért áldozópapok, kassai vértanúk – Ü",
-            "short": "Elmarad: Szent Márk, István és Menyhért áldozópapok, kassai vértanúk – Ü"
-        },
-        {
-            "id": "elmarad-2025-09-07-Jezsuiták",
-            "title": "Jezsuiták, elmarad: Pongrácz Szent István, Grodzieski Szent Menyhért áldozópapok és Kőrösi Márk esztergomi kanonok, a Magyarországi Rendtartomány védőszentjei, vértanúk – Ü",
-            "short": "Jezsuiták, elmarad: Pongrácz Szent István, Grodzieski Szent Menyhért áldozópapok és Kőrösi Márk esztergomi kanonok, a Magyarországi Rendtartomány védőszentjei, vértanúk – Ü"
-        },
-        {
-            "id": "eloeste-2025-09-07-svd-Szűz Mária születése (Kisboldogasszony)",
-            "title": "Verbiták: este már a másnapról",
-            "short": "Verbiták: este már a másnapról: Szűz Mária születése (Kisboldogasszony)"
         }
     ]
 }

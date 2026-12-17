@@ -9,7 +9,17 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent XXIII. János pápa",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -147,11 +157,6 @@
             "title": "Missziók javára lesz gyűjtés.",
             "short": "Jövő vasárnap missziós vasárnap, országos gyűjtés a missziók javára.",
             "text": null
-        },
-        {
-            "id": "elmarad-2026-10-11",
-            "title": "Elmarad: Szent XXIII. János pápa – e",
-            "short": "Elmarad: Szent XXIII. János pápa – e"
         }
     ]
 }

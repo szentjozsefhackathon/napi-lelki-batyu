@@ -9,7 +9,17 @@
             "gy": 1,
             "v": 0
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Mongrovejói Szent Turibiusz püspök",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -114,11 +124,5 @@
             "credo": ""
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2027-03-23",
-            "title": "Elmarad: Mongrovejói Szent Turibiusz püspök – e",
-            "short": "Elmarad: Mongrovejói Szent Turibiusz püspök – e"
-        }
-    ]
+    "notes": []
 }

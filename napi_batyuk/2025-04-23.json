@@ -9,7 +9,32 @@
             "gy": 1,
             "v": 0
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent Adalbert (Béla) püspök és vértanú",
+                "level": 10,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "Assisi Boldog Egyed, szerzetes az I. Rendből",
+                "level": 12,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "ofm",
+                    "who": [
+                        "Ferencesek"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -123,16 +148,5 @@
             "credo": "(Nincs hitvallás)"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2025-04-23",
-            "title": "Elmarad: Szent Adalbert (Béla) püspök és vértanú – E",
-            "short": "Elmarad: Szent Adalbert (Béla) püspök és vértanú – E"
-        },
-        {
-            "id": "elmarad-2025-04-23-Ferencesek",
-            "title": "Ferencesek, elmarad: Assisi Boldog Egyed, szerzetes az I. Rendből – e",
-            "short": "Ferencesek, elmarad: Assisi Boldog Egyed, szerzetes az I. Rendből – e"
-        }
-    ]
+    "notes": []
 }

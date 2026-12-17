@@ -9,7 +9,17 @@
             "gy": 0,
             "v": 0
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent Jusztínusz vértanú",
+                "level": 10,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -134,11 +144,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2025-06-01",
-            "title": "Elmarad: Szent Jusztínusz vértanú – E",
-            "short": "Elmarad: Szent Jusztínusz vértanú – E"
-        }
-    ]
+    "notes": []
 }

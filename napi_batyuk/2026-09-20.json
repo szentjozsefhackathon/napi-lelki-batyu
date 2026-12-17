@@ -9,7 +9,17 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Kim Tae-gon Szent András áldozópap, Csong Ha-szang Szent Pál és társaik, koreai vértanúk",
+                "level": 10,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -129,11 +139,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2026-09-20",
-            "title": "Elmarad: Kim Tae-gon Szent András áldozópap, Csong Ha-szang Szent Pál és társaik, koreai vértanúk – E",
-            "short": "Elmarad: Kim Tae-gon Szent András áldozópap, Csong Ha-szang Szent Pál és társaik, koreai vértanúk – E"
-        }
-    ]
+    "notes": []
 }

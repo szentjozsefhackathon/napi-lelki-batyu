@@ -9,7 +9,17 @@
             "gy": 1,
             "v": 0
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent Márk evangélista",
+                "level": 7,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -122,11 +132,5 @@
             "credo": "(Nincs hitvallás)"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2025-04-25",
-            "title": "Elmarad: Szent Márk evangélista – Ü",
-            "short": "Elmarad: Szent Márk evangélista – Ü"
-        }
-    ]
+    "notes": []
 }

@@ -9,7 +9,24 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent Jones János és Wall János áldozópapok, angol vértanúk",
+                "level": 12,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "ofm",
+                    "who": [
+                        "Ferencesek"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -141,11 +158,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2026-07-12-Ferencesek",
-            "title": "Ferencesek, elmarad: Szent Jones János és Wall János áldozópapok, angol vértanúk – e",
-            "short": "Ferencesek, elmarad: Szent Jones János és Wall János áldozópapok, angol vértanúk – e"
-        }
-    ]
+    "notes": []
 }

@@ -9,7 +9,24 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Ogilvie Szent János áldozópap; Boldog De Azevedo Ignác áldozópap és társai; Boldog Salės Jakab áldozópap; Boldog Saultemouche Vilmos szerzetes, vértanúk",
+                "level": 12,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "sj",
+                    "who": [
+                        "Jezsuiták"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -135,11 +152,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2025-01-19-Jezsuiták",
-            "title": "Jezsuiták, elmarad: Ogilvie Szent János áldozópap; Boldog De Azevedo Ignác áldozópap és társai; Boldog Salės Jakab áldozópap; Boldog Saultemouche Vilmos szerzetes, vértanúk – e",
-            "short": "Jezsuiták, elmarad: Ogilvie Szent János áldozópap; Boldog De Azevedo Ignác áldozópap és társai; Boldog Salės Jakab áldozópap; Boldog Saultemouche Vilmos szerzetes, vértanúk – e"
-        }
-    ]
+    "notes": []
 }

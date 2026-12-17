@@ -15,6 +15,16 @@
                 "name": "Vigília - Szent Péter és Szent Pál apostolok",
                 "local": null
             }
+        ],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent Iréneusz püspök és vértanú, egyháztanító",
+                "level": 10,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
         ]
     },
     "celebration": [
@@ -244,11 +254,5 @@
             "credo": "(Hitvallás a székesegyházban van, azon kívül nincs)"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2025-06-28",
-            "title": "Elmarad: Szent Iréneusz püspök és vértanú, egyháztanító – E",
-            "short": "Elmarad: Szent Iréneusz püspök és vértanú, egyháztanító – E"
-        }
-    ]
+    "notes": []
 }

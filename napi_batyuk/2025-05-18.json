@@ -9,7 +9,47 @@
             "gy": 0,
             "v": 0
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent I. János pápa és vértanú",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "Cantalicei Szent Félix szerzetes",
+                "level": 10,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "ofm",
+                    "who": [
+                        "Ferencesek"
+                    ],
+                    "note": null
+                },
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "Murialdo Szent Leonardo áldozópap",
+                "level": 12,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "sdb",
+                    "who": [
+                        "Szaléziak"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -134,21 +174,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2025-05-18",
-            "title": "Elmarad: Szent I. János pápa és vértanú – e",
-            "short": "Elmarad: Szent I. János pápa és vértanú – e"
-        },
-        {
-            "id": "elmarad-2025-05-18-Ferencesek",
-            "title": "Ferencesek, elmarad: Cantalicei Szent Félix szerzetes – E",
-            "short": "Ferencesek, elmarad: Cantalicei Szent Félix szerzetes – E"
-        },
-        {
-            "id": "elmarad-2025-05-18-Szaléziak",
-            "title": "Szaléziak, elmarad: Murialdo Szent Leonardo áldozópap – e",
-            "short": "Szaléziak, elmarad: Murialdo Szent Leonardo áldozópap – e"
-        }
-    ]
+    "notes": []
 }

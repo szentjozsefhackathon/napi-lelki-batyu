@@ -9,7 +9,17 @@
             "gy": 0,
             "v": 0
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "áthelyezve",
+                "name": "Urunk születésének hírüladása (Gyümölcsoltó Boldogasszony)",
+                "level": 3,
+                "movedTo": "2027-04-05",
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -167,11 +177,5 @@
             "credo": ""
         }
     ],
-    "notes": [
-        {
-            "id": "athelyezve-2027-03-25--Urunk születésének hírüladása (Gyümölcsoltó Boldogasszony)",
-            "title": "Urunk születésének hírüladása (Gyümölcsoltó Boldogasszony) áthelyezve: április 5.",
-            "short": "Urunk születésének hírüladása (Gyümölcsoltó Boldogasszony) áthelyezve: április 5."
-        }
-    ]
+    "notes": []
 }

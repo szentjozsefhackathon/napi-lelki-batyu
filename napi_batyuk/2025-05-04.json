@@ -9,7 +9,55 @@
             "gy": 0,
             "v": 0
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent Flórián vértanú",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "Boldog Ceferino Giménez Malla vértanú",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "Boldog Tamás, Henrik, Artúr, János és Károly, angol vértanúk",
+                "level": 12,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "ofm",
+                    "who": [
+                        "Ferencesek"
+                    ],
+                    "note": null
+                },
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "Rubio Szent József Mária, áldozópap",
+                "level": 12,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "sj",
+                    "who": [
+                        "Jezsuiták"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -146,21 +194,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2025-05-04",
-            "title": "Elmarad: Szent Flórián vértanú – e; Boldog Ceferino Giménez Malla vértanú – e",
-            "short": "Elmarad: Szent Flórián vértanú – e; Boldog Ceferino Giménez Malla vértanú – e"
-        },
-        {
-            "id": "elmarad-2025-05-04-Ferencesek",
-            "title": "Ferencesek, elmarad: Boldog Tamás, Henrik, Artúr, János és Károly, angol vértanúk – e",
-            "short": "Ferencesek, elmarad: Boldog Tamás, Henrik, Artúr, János és Károly, angol vértanúk – e"
-        },
-        {
-            "id": "elmarad-2025-05-04-Jezsuiták",
-            "title": "Jezsuiták, elmarad: Rubio Szent József Mária, áldozópap – e",
-            "short": "Jezsuiták, elmarad: Rubio Szent József Mária, áldozópap – e"
-        }
-    ]
+    "notes": []
 }

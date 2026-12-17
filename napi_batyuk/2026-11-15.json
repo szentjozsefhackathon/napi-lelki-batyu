@@ -9,7 +9,32 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Nagy Szent Albert püspök és egyháztanító",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "Boldog Morano Magdolna szűz",
+                "level": 12,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "sdb",
+                    "who": [
+                        "Szaléziak"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -152,16 +177,6 @@
             "title": "Karitász gyűjtés lesz.",
             "short": "Jövő vasárnap országos gyűjtés lesz a Karitász javára.",
             "text": null
-        },
-        {
-            "id": "elmarad-2026-11-15",
-            "title": "Elmarad: Nagy Szent Albert püspök és egyháztanító – e",
-            "short": "Elmarad: Nagy Szent Albert püspök és egyháztanító – e"
-        },
-        {
-            "id": "elmarad-2026-11-15-Szaléziak",
-            "title": "Szaléziak, elmarad: Boldog Morano Magdolna szűz – e",
-            "short": "Szaléziak, elmarad: Boldog Morano Magdolna szűz – e"
         }
     ]
 }

@@ -9,7 +9,17 @@
             "gy": 0,
             "v": 0
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent Ambrus püspök és egyháztanító",
+                "level": 10,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -135,11 +145,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2025-12-07",
-            "title": "Elmarad: Szent Ambrus püspök és egyháztanító – E",
-            "short": "Elmarad: Szent Ambrus püspök és egyháztanító – E"
-        }
-    ]
+    "notes": []
 }

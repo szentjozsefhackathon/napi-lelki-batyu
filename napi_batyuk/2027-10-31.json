@@ -15,6 +15,31 @@
                 "name": "Mindenszentek",
                 "local": null
             }
+        ],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Boldog Romzsa Tódor püspök és vértanú",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "Rodríguez Szent Alfonz, szerzetes",
+                "level": 10,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "sj",
+                    "who": [
+                        "Jezsuiták"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
         ]
     },
     "celebration": [
@@ -141,16 +166,6 @@
             "title": "Parancsolt ünnep lesz a héten",
             "short": "A héten parancsolt ünnep lesz: Mindenszentek, november 1. Hirdessük ki az ünnepi miserendet, hogy mindenkinek legyen alkalma részt venni a szentmisén.",
             "text": null
-        },
-        {
-            "id": "elmarad-2027-10-31",
-            "title": "Elmarad: Boldog Romzsa Tódor püspök és vértanú – e",
-            "short": "Elmarad: Boldog Romzsa Tódor püspök és vértanú – e"
-        },
-        {
-            "id": "elmarad-2027-10-31-Jezsuiták",
-            "title": "Jezsuiták, elmarad: Rodríguez Szent Alfonz, szerzetes – E",
-            "short": "Jezsuiták, elmarad: Rodríguez Szent Alfonz, szerzetes – E"
         }
     ]
 }

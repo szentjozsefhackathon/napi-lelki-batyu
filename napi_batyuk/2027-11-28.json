@@ -9,7 +9,17 @@
             "gy": 0,
             "v": 0
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Marchiai Szent Jakab áldozópap",
+                "level": 11,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -134,11 +144,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2027-11-28",
-            "title": "Elmarad: Marchiai Szent Jakab áldozópap – E",
-            "short": "Elmarad: Marchiai Szent Jakab áldozópap – E"
-        }
-    ]
+    "notes": []
 }

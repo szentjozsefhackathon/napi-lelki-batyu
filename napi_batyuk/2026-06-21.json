@@ -9,7 +9,17 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Gonzága Szent Alajos szerzetes",
+                "level": 10,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -137,11 +147,6 @@
             "title": "Péter-fillérek gyűjtés lesz.",
             "short": "Jövő vasárnap Péter-fillérek országos gyűjtése lesz.",
             "text": null
-        },
-        {
-            "id": "elmarad-2026-06-21",
-            "title": "Elmarad: Gonzága Szent Alajos szerzetes – E",
-            "short": "Elmarad: Gonzága Szent Alajos szerzetes – E"
         }
     ]
 }

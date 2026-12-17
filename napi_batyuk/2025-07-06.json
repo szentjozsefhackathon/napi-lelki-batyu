@@ -9,7 +9,17 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Goretti Szent Mária szűz és vértanú",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -145,11 +155,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2025-07-06",
-            "title": "Elmarad: Goretti Szent Mária szűz és vértanú – e",
-            "short": "Elmarad: Goretti Szent Mária szűz és vértanú – e"
-        }
-    ]
+    "notes": []
 }

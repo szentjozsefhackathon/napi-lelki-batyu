@@ -9,7 +9,17 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent Lőrinc diakónus és vértanú",
+                "level": 7,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -157,11 +167,6 @@
             "title": "Parancsolt ünnep lesz a héten",
             "short": "A héten parancsolt ünnep lesz: Nagyboldogasszony, augusztus 15. Hirdessük ki az ünnepi miserendet, hogy mindenkinek legyen alkalma részt venni a szentmisén.",
             "text": null
-        },
-        {
-            "id": "elmarad-2025-08-10",
-            "title": "Elmarad: Szent Lőrinc diakónus és vértanú – Ü",
-            "short": "Elmarad: Szent Lőrinc diakónus és vértanú – Ü"
         }
     ]
 }

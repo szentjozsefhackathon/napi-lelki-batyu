@@ -22,6 +22,16 @@
                     "note": "a főegyházmegye védőszentje"
                 }
             }
+        ],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent István első vértanú",
+                "level": 7,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
         ]
     },
     "celebration": [
@@ -164,16 +174,6 @@
             "title": "Parancsolt ünnep lesz a héten",
             "short": "A héten parancsolt ünnep lesz: Szűz Mária, Isten Anyja (újév), január 1. Hirdessük ki az ünnepi miserendet, hogy mindenkinek legyen alkalma részt venni a szentmisén.",
             "text": null
-        },
-        {
-            "id": "elmarad-2027-12-26",
-            "title": "Elmarad: Szent István első vértanú – Ü",
-            "short": "Elmarad: Szent István első vértanú – Ü"
-        },
-        {
-            "id": "eloeste-2027-12-26-None-Szent János apostol és evangélista",
-            "title": "Egri Főegyházmegye: este már a másnapról",
-            "short": "Egri Főegyházmegye: este már a másnapról: Szent János apostol és evangélista"
         }
     ]
 }

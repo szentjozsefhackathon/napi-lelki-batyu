@@ -9,7 +9,26 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Jézus Szent Neve",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": [
+                    {
+                        "scope": "közösség",
+                        "id": "sj",
+                        "who": [
+                            "Jezsuiták"
+                        ],
+                        "note": null
+                    }
+                ]
+            }
+        ]
     },
     "celebration": [
         {
@@ -231,11 +250,6 @@
             "title": "Parancsolt ünnep lesz a héten",
             "short": "A héten parancsolt ünnep lesz: Vízkereszt, január 6. Hirdessük ki az ünnepi miserendet, hogy mindenkinek legyen alkalma részt venni a szentmisén.",
             "text": null
-        },
-        {
-            "id": "elmarad-2027-01-03",
-            "title": "Elmarad: Jézus Szent Neve – e (kivéve: Jezsuiták)",
-            "short": "Elmarad: Jézus Szent Neve – e (kivéve: Jezsuiták)"
         }
     ]
 }

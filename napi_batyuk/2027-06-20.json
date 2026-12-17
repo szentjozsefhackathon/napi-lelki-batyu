@@ -9,7 +9,24 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Boldog Patrik, Conn, Conor és János, ír vértanúk",
+                "level": 12,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "ofm",
+                    "who": [
+                        "Ferencesek"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -136,11 +153,6 @@
             "title": "Péter-fillérek gyűjtés lesz.",
             "short": "Jövő vasárnap Péter-fillérek országos gyűjtése lesz.",
             "text": null
-        },
-        {
-            "id": "elmarad-2027-06-20-Ferencesek",
-            "title": "Ferencesek, elmarad: Boldog Patrik, Conn, Conor és János, ír vértanúk – e",
-            "short": "Ferencesek, elmarad: Boldog Patrik, Conn, Conor és János, ír vértanúk – e"
         }
     ]
 }

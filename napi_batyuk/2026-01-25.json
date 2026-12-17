@@ -9,7 +9,58 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent Pál apostol megtérése (Pál fordulása)",
+                "level": 7,
+                "movedTo": null,
+                "local": null,
+                "except": [
+                    {
+                        "scope": "közösség",
+                        "id": "ofm",
+                        "who": [
+                            "Ferencesek"
+                        ],
+                        "note": null
+                    },
+                    {
+                        "scope": "közösség",
+                        "id": "svd",
+                        "who": [
+                            "Verbiták"
+                        ],
+                        "note": null
+                    },
+                    {
+                        "scope": "közösség",
+                        "id": "sj",
+                        "who": [
+                            "Jezsuiták"
+                        ],
+                        "note": null
+                    },
+                    {
+                        "scope": "közösség",
+                        "id": "sdb",
+                        "who": [
+                            "Szaléziak"
+                        ],
+                        "note": null
+                    },
+                    {
+                        "scope": "közösség",
+                        "id": "schp",
+                        "who": [
+                            "Piaristák"
+                        ],
+                        "note": null
+                    }
+                ]
+            }
+        ]
     },
     "celebration": [
         {
@@ -197,11 +248,6 @@
             "title": "Isten igéjének vasárnapja",
             "short": "Könyörgő nap Isten igéjének vasárnapján.",
             "text": "Ma Isten igéjének vasárnapja. Ferenc pápa hozta létre 2019-ben, és az évközi harmadik vasárnapra tette. A nevét Lukács evangéliumából kapta: a feltámadt Jézus megnyitja a tanítványok értelmét, hogy értsék az Írást. Vagyis nem elég olvasni. Meg is kell érteni. De ott sem szabad megállni: be kell zárni a szívünkbe, és abból élni. Hol van otthon a Szentírásod? Nyitva van, vagy csak áll? Ma levehetnéd a polcról. Egy fejezet. Egy mondat is elég. Ha valami megragad, olvasd újra. Lassan. Vidd magaddal a napodba."
-        },
-        {
-            "id": "elmarad-2026-01-25",
-            "title": "Elmarad: Szent Pál apostol megtérése (Pál fordulása) – Ü (kivéve: Ferencesek, Verbiták, Jezsuiták, Szaléziak, Piaristák)",
-            "short": "Elmarad: Szent Pál apostol megtérése (Pál fordulása) – Ü (kivéve: Ferencesek, Verbiták, Jezsuiták, Szaléziak, Piaristák)"
         }
     ]
 }

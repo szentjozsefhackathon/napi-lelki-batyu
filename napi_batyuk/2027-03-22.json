@@ -9,7 +9,24 @@
             "gy": 1,
             "v": 0
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent Benvenútusz püspök",
+                "level": 12,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "ofm",
+                    "who": [
+                        "Ferencesek"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -114,11 +131,5 @@
             "credo": ""
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2027-03-22-Ferencesek",
-            "title": "Ferencesek, elmarad: Szent Benvenútusz püspök – e",
-            "short": "Ferencesek, elmarad: Szent Benvenútusz püspök – e"
-        }
-    ]
+    "notes": []
 }

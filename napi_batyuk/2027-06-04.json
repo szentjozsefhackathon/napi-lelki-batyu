@@ -9,7 +9,17 @@
             "gy": 1,
             "v": 0
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent Quirinus (Kerény) püspök és vértanú",
+                "level": 11,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -119,11 +129,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2027-06-04",
-            "title": "Elmarad: Szent Quirinus (Kerény) püspök és vértanú – E",
-            "short": "Elmarad: Szent Quirinus (Kerény) püspök és vértanú – E"
-        }
-    ]
+    "notes": []
 }

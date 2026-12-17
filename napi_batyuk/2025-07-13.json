@@ -9,7 +9,32 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent II. Henrik császár",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "Marscianói Boldog Angelina, szerzetesnő a III. Rendből",
+                "level": 10,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "ofm",
+                    "who": [
+                        "Ferencesek"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -121,16 +146,5 @@
             "credo": "Hitvallás van"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2025-07-13",
-            "title": "Elmarad: Szent II. Henrik császár – e",
-            "short": "Elmarad: Szent II. Henrik császár – e"
-        },
-        {
-            "id": "elmarad-2025-07-13-Ferencesek",
-            "title": "Ferencesek, elmarad: Marscianói Boldog Angelina, szerzetesnő a III. Rendből – E",
-            "short": "Ferencesek, elmarad: Marscianói Boldog Angelina, szerzetesnő a III. Rendből – E"
-        }
-    ]
+    "notes": []
 }

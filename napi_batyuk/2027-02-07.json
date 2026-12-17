@@ -9,7 +9,39 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent Koléta, szűz a II. Rendből",
+                "level": 12,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "ofm",
+                    "who": [
+                        "Ferencesek"
+                    ],
+                    "note": null
+                },
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "Boldog IX. Piusz pápa",
+                "level": 12,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "sdb",
+                    "who": [
+                        "Szaléziak"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -146,16 +178,6 @@
             "title": "Könyörgő nap a világ éhezőiért",
             "short": "Könyörgő nap a világ éhezőiért.",
             "text": "Ma a világ éhezőiért imádkozunk. Egy nagy számot nem lehet átölelni. Egy arcot igen. Ezért kezdjük kicsiben. Mi kerül ma az asztalra? Mi marad a tányéron? Mit dobunk ki? Ez nem szemrehányás, de refelxió. Jézus sem azt mondta a tanítványoknak, hogy imádkozzanak az éhes tömegért. Azt mondta: adjatok nekik ti enni. Adjunk."
-        },
-        {
-            "id": "elmarad-2027-02-07-Ferencesek",
-            "title": "Ferencesek, elmarad: Szent Koléta, szűz a II. Rendből – e",
-            "short": "Ferencesek, elmarad: Szent Koléta, szűz a II. Rendből – e"
-        },
-        {
-            "id": "elmarad-2027-02-07-Szaléziak",
-            "title": "Szaléziak, elmarad: Boldog IX. Piusz pápa – e",
-            "short": "Szaléziak, elmarad: Boldog IX. Piusz pápa – e"
         }
     ]
 }

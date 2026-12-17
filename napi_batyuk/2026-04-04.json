@@ -15,6 +15,16 @@
                 "name": "Húsvétvasárnap, Urunk feltámadásának ünnepe - Húsvéti vigília",
                 "local": null
             }
+        ],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent Izidor püspök és egyháztanító",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
         ]
     },
     "celebration": [
@@ -54,11 +64,5 @@
             "credo": ""
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2026-04-04",
-            "title": "Elmarad: Szent Izidor püspök és egyháztanító – e",
-            "short": "Elmarad: Szent Izidor püspök és egyháztanító – e"
-        }
-    ]
+    "notes": []
 }

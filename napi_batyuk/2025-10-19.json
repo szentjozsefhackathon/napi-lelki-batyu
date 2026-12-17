@@ -9,7 +9,55 @@
             "gy": 1,
             "v": 1
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "De Brébeuf Szent János és Jogues Szent Izsák áldozópapok és társaik, észak-amerikai vértanúk",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "Keresztes Szent Pál áldozópap",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "Alkantarai Szent Péter, pap az I. Rendből",
+                "level": 10,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "ofm",
+                    "who": [
+                        "Ferencesek"
+                    ],
+                    "note": null
+                },
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "De Brebeuf Szent János, Jogues Izsák, áldozópapok és társaik vértanúk",
+                "level": 10,
+                "movedTo": null,
+                "local": {
+                    "scope": "közösség",
+                    "id": "sj",
+                    "who": [
+                        "Jezsuiták"
+                    ],
+                    "note": null
+                },
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -136,21 +184,6 @@
             "title": "Missziós vasárnap",
             "short": "Missziós vasárnap. Országos gyűjtés a missziók javára.",
             "text": "Ma missziós vasárnap. Minden megkeresztelt ember küldött. Nem csak a távoli országokban dolgozó misszionáriusok. Mi is: a családban, a munkahelyen, a szomszédságban. Ma azokért imádkozunk, akik messze viszik az evangéliumot. A mai gyűjtés a Pápai Missziós Művekhez kerül. Onnan a pápa nevében osztják szét a világ missziós területeinek szükségei között, közös alapból. A kis adományok összeadódnak és valahol egy templom, egy iskola, egy közösség lesz belőle."
-        },
-        {
-            "id": "elmarad-2025-10-19",
-            "title": "Elmarad: De Brébeuf Szent János és Jogues Szent Izsák áldozópapok és társaik, észak-amerikai vértanúk – e; Keresztes Szent Pál áldozópap – e",
-            "short": "Elmarad: De Brébeuf Szent János és Jogues Szent Izsák áldozópapok és társaik, észak-amerikai vértanúk – e; Keresztes Szent Pál áldozópap – e"
-        },
-        {
-            "id": "elmarad-2025-10-19-Ferencesek",
-            "title": "Ferencesek, elmarad: Alkantarai Szent Péter, pap az I. Rendből – E",
-            "short": "Ferencesek, elmarad: Alkantarai Szent Péter, pap az I. Rendből – E"
-        },
-        {
-            "id": "elmarad-2025-10-19-Jezsuiták",
-            "title": "Jezsuiták, elmarad: De Brebeuf Szent János, Jogues Izsák, áldozópapok és társaik vértanúk – E",
-            "short": "Jezsuiták, elmarad: De Brebeuf Szent János, Jogues Izsák, áldozópapok és társaik vértanúk – E"
         }
     ]
 }

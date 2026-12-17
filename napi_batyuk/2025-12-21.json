@@ -9,7 +9,17 @@
             "gy": 0,
             "v": 0
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Kaníziusz Szent Péter áldozópap és egyháztanító",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -140,11 +150,6 @@
             "title": "Parancsolt ünnep lesz a héten",
             "short": "A héten parancsolt ünnep lesz: Karácsony, december 25. Hirdessük ki az ünnepi miserendet, hogy mindenkinek legyen alkalma részt venni a szentmisén.",
             "text": null
-        },
-        {
-            "id": "elmarad-2025-12-21",
-            "title": "Elmarad: Kaníziusz Szent Péter áldozópap és egyháztanító – e",
-            "short": "Elmarad: Kaníziusz Szent Péter áldozópap és egyháztanító – e"
         }
     ]
 }

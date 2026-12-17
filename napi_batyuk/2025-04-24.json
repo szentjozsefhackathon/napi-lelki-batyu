@@ -9,7 +9,25 @@
             "gy": 1,
             "v": 0
         },
-        "anticipatedMass": []
+        "anticipatedMass": [],
+        "celebrationShifts": [
+            {
+                "type": "elmarad",
+                "name": "Szent György vértanú",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            },
+            {
+                "type": "elmarad",
+                "name": "Sigmaringeni Szent Fidél áldozópap és vértanú",
+                "level": 12,
+                "movedTo": null,
+                "local": null,
+                "except": []
+            }
+        ]
     },
     "celebration": [
         {
@@ -122,11 +140,5 @@
             "credo": "(Nincs hitvallás)"
         }
     ],
-    "notes": [
-        {
-            "id": "elmarad-2025-04-24",
-            "title": "Elmarad: Szent György vértanú – e; Sigmaringeni Szent Fidél áldozópap és vértanú – e",
-            "short": "Elmarad: Szent György vértanú – e; Sigmaringeni Szent Fidél áldozópap és vértanú – e"
-        }
-    ]
+    "notes": []
 }
