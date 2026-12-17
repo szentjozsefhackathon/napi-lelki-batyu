@@ -385,6 +385,96 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-05-12",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "6",
+            "dayofWeek": 2,
+            "weekOfPsalter": "2",
+            "season": "10",
+            "seasonText": "húsvéti idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Szent Leopold Mandić áldozópap",
+            "readingsBreviarId": "12.5.",
+            "volumeOfBreviary": "II",
+            "celebrationType": "emléknap",
+            "title": "Szent Leopold Mandić áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                },
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "HUS062Kedd",
+            "readingsId": "05-12",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Szent Leopold Mandić áldozópap; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "ApCsel 16,22-34",
+                    "teaser": "Aki hisz és megkeresztelkedik, üdvözül. ",
+                    "title": "SZENTLECKE az Apostolok Cselekedeteiből",
+                    "text": "A nép – Pál ellenfeleinek biztatására – Filippiben is Pál és Szilás ellen fordult, a bírák pedig letépték róluk a ruhát, és megvesszőztették őket. Sok ütést mértek rájuk, majd börtönbe vetették őket. A börtönőrnek meghagyták, hogy gondosan ügyeljen rájuk. A kapott parancs értelmében a belső börtönbe vetette őket, és lábukat kalodába zárta.<br>\nÉjféltájban Pál és Szilás zsoltárokat énekelve dicsérték Istent, a foglyok pedig hallgatták őket. Ekkor hirtelen olyan erős földrengés támadt, hogy még a börtön alapfalai is beleremegtek. Az ajtók hirtelen mind kinyíltak, és mindenkiről leoldódtak a bilincsek.<br>\nAmikor álmából fölriadva a börtönőr látta, hogy a börtön ajtói tárva-nyitva állnak, kihúzta kardját, és öngyilkosságot akart elkövetni. Azt hitte ugyanis, hogy a foglyok megszöktek. Pál azonban harsány hangon rákiáltott: „Ne tégy kárt magadban, hiszen mindnyájan itt vagyunk!”<br>\nAz őr világosságot kért, berohant, és remegve borult Pál és Szilás lábához; majd pedig kivezette őket, és ezt kérdezte: „Uraim, mit kell tennem, hogy üdvözüljek?” Azok így válaszoltak: „Higgy az Úr Jézusban, és házad népével együtt üdvözülsz!”<br>\nEzután hirdették neki és egész háza népének Isten igéjét. Ő pedig éjnek idején, még abban az órában megmosta sebüket, és rögtön meg is keresztelkedett minden hozzátartozójával együtt. Bevezette őket otthonába, és asztalt terített nekik. Az Istenbe vetett hit örömmel töltötte el őt és egész háza népét.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 137,l-2a.2bc-3.7c-8",
+                    "response": "Uram, a te jobb kezed * megszabadít engem!",
+                    "responseRef": "Vö. 4a. vers",
+                    "tone": "12",
+                    "verses": [
+                        "Ünnepellek, Uram, szívem mélyéből, * mert meghallgattad ajkam igéit.<br>\nAngyalaid előtt zsoltárt éneklek, * magasztallak téged, Istenem.",
+                        "Szent nevedet mindig megvallom, * irgalmadért és igaz voltodért.<br>\nAmely napon hozzád kiáltok, hallgass meg engem, * gyarapítsd az erőt lelkemben.",
+                        "Megszabadít engem a te jobb kezed, * az Úr javamra dönti el ügyem.<br>\nÖrökké tart, Uram, a te irgalmad, * ne vesd meg kezed alkotásait."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Uram, a te jobb kezed * megszabadít engem!</b> (Vö. 4a. vers. - 12. tónus.)<br>\nVagy: <b>Alleluja.</b> 12. szám.<br>\nElőénekes: Ünnepellek, Uram, szívem mélyéből, * mert meghallgattad ajkam igéit.<br>\nAngyalaid előtt zsoltárt éneklek, * magasztallak téged, Istenem.<br>\nHívek: <b>Uram, a te jobb kezed * megszabadít engem!</b><br>\nVagy: Alleluja.<br>\nE: Szent nevedet mindig megvallom, * irgalmadért és igaz voltodért.<br>\nAmely napon hozzád kiáltok, hallgass meg engem, * gyarapítsd az erőt lelkemben.<br>\nH: <b>Uram, a te jobb kezed * megszabadít engem!</b><br>\nVagy: Alleluja.<br>\nE: Megszabadít engem a te jobb kezed, * az Úr javamra dönti el ügyem.<br>\nÖrökké tart, Uram, a te irgalmad, * ne vesd meg kezed alkotásait.<br>\nH: <b>Uram, a te jobb kezed * megszabadít engem!</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jn 16,7 és 13",
+                    "text": "Jézus mondja: † „Az Igazság Lelkét küldöm nektek. * Ő minden igazságra megtanít titeket.” Jn 16,7 és 13 – 5. tónus.",
+                    "tone": "5",
+                    "teaser": "Jézus mondja: † „Az Igazság Lelkét küldöm nektek. * Ő minden igazságra megtanít titeket.”",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 16,5-11",
+                    "teaser": "Jézusnak el kell távoznia az apostolok köréből, hogy eljöjjön a Szentlélek. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből",
+                    "text": "Búcsúbeszédében Jézus ezt mondotta tanítványainak:<br>\n„Most elmegyek ahhoz, aki küldött engem. Senki sem kérdi közületek: hová mégy? De mivel ezt mondtam nektek, szomorúság tölti el szíveteket.<br>\nPedig én az igazságot mondom: Jobb nektek, ha én elmegyek, mert ha nem megyek el, a Vigasztaló nem jön el hozzátok. De ha elmegyek, majd elküldöm őt nektek.<br>\nAmikor eljön, meggyőzi majd a világot a bűnről, az igazságról és az ítéletről. A bűnről: mert nem hittek bennem. Az igazságról: mert az Atyához megyek, és már nem láttok engem. Az ítéletről: mert a világ fejedelmét már elítélték.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

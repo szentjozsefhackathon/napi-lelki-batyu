@@ -20,6 +20,8 @@ import re
 from datetime import datetime
 from typing import Dict, Any, List, Optional, Tuple
 
+import Levenshtein
+
 
 # Helyi főünnepek, amelyeket a breviar nem jelöl: "hh-nn" -> ünnepnév -> helyi megjegyzés
 EXTRA_LOCAL_SOLEMNITIES = {
@@ -490,6 +492,7 @@ LOCAL_RANK_TYPES = {
     "8": ("2", "ünnep"),
     "11": ("3", "emléknap"),
     "12": ("4", "tetszés szerinti emléknap"),
+    "13": ("0", "köznap"),  # rendnél elmaradó emléknap (RR-24)
 }
 
 
@@ -693,6 +696,215 @@ def applyLocalCelebrations(
         problems.append(f"A napon nincs általános ünneplés, a sorrend változatlan: {celebrations[0].get('name')}")
         return celebrations + copies, problems
     return general + own_items + copies, problems
+
+
+# --- Szerzetesrendi naptárak (RR-24, plans/2026-12-17-szerzetesrendi-naptarak.md) ---
+
+# A nevek összevetésekor nem számító szavak (rang, hivatás, rendi toldalék)
+_NAME_NOISE = re.compile(
+    r"\b(szent|boldog|boldogságos|áldozópap(ok)?|pap|püspök|szűz|vértanúk?|szerzetes(nő)?|"
+    r"egyháztanító|hitvalló|atyánk|atya|diakónus|király|apát|remete|pápa|"
+    r"és|társai|vértanú|az?|i{1,3}\. rendből)\b", re.IGNORECASE)
+
+
+def cleanName(raw: Any) -> Optional[str]:
+    """
+    Nyers breviar-név egyszerű szövegként (xmltodict-alak, HTML és sortörés nélkül).
+
+    >>> cleanName({"#text": "De Brébeuf\\nSzent  János", "br": None})
+    'De Brébeuf Szent János'
+    >>> cleanName(None) is None
+    True
+    """
+    if isinstance(raw, dict):
+        raw = raw.get("#text")
+    if raw is None:
+        return None
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", str(raw))).strip()
+
+
+def nameVariants(name: str) -> List[str]:
+    """
+    Egy ünneplés nevének összevethető magjai: a "Hely:" előtag és az első vessző
+    utáni rész nélkül, illetve a zárójeles rész külön.
+
+    >>> nameVariants("Szent Bonaventura, püspök és egyháztanító az I. Rendből")
+    ['bonaventura']
+    >>> nameVariants("Pasarét: a templom búcsúünnepe (Páduai Szent Antal)")
+    ['templom búcsúünnepe', 'páduai antal']
+    """
+    name = re.sub(r"^[^:]+:", "", name)
+    pieces = [re.sub(r"\([^)]*\)", " ", name).split(",")[0]] + re.findall(r"\(([^)]*)\)", name)
+    cleaned = [re.sub(r"\s+", " ", _NAME_NOISE.sub(" ", p.lower())).strip(" .") for p in pieces]
+    return [c for c in cleaned if c]
+
+
+def sameSaint(a: str, b: str) -> bool:
+    """
+    Ugyanarról a szentről (ünnepről) szól-e a két név.
+
+    >>> sameSaint("Szent Bonaventura, püspök és egyháztanító az I. Rendből", "Szent Bonaventura püspök és egyháztanító")
+    True
+    >>> sameSaint("Cortonai Szent Margit bűnbánó", "Nepomuki Szent János áldozópap és vértanú")
+    False
+    >>> sameSaint("Assisi Szent Ágnes, szűz A II. Rendből", "Skóciai Szent Margit")
+    False
+    >>> sameSaint("Loyolai Szent Ignác áldozópap és Jézus Társaságának alapítója", "Loyolai Szent Ignác áldozópap")
+    True
+    >>> sameSaint("Assisi Szent Klára, szűz a II. Rendből", "Szent Klára szűz")
+    True
+    >>> sameSaint("Szűz Mária, keresztények Segítsége", "Pazzi Szent Mária Magdolna szűz")
+    False
+    """
+    for x in nameVariants(a):
+        for y in nameVariants(b):
+            words_x, words_y = set(x.split()), set(y.split())
+            # Az egyik név szavai mind benne vannak a másikban, vagy nagyon hasonlítanak
+            # (a puszta "Mária" túl általános: azzal csak a hasonlóság számít)
+            shorter = min(words_x, words_y, key=len)
+            contained = words_x <= words_y or words_y <= words_x
+            if (contained and shorter != {"mária"}) or Levenshtein.ratio(x, y) > 0.65:
+                return True
+    return False
+
+
+def sharesName(a: str, b: str) -> bool:
+    """
+    Van-e közös (legalább 4 betűs) tulajdonnév a két teljes névben.
+
+    >>> sharesName("Keresztelő Szent Péter, Miki Pál és vértanú társai", "Miki Szent Pál és társai vértanúk")
+    True
+    >>> sharesName("Pirrotti Szent Pompilius, áldozópap", "Szent Bonaventura püspök és egyháztanító")
+    False
+    """
+    words = [{w for w in re.findall(r"\w{4,}", _NAME_NOISE.sub(" ", n.lower()))} for n in (a, b)]
+    return bool(words[0] & words[1])
+
+
+def _rawKey(raw: Dict[str, Any]) -> Tuple[Optional[str], str]:
+    return cleanName(raw['LiturgicalCelebrationName']), raw['LiturgicalCelebrationType']['#text']
+
+
+def _sameKey(key: Tuple[Optional[str], str], keys: List[Tuple[Optional[str], str]]) -> bool:
+    """Azonos név (írásjeltől és kis-nagybetűtől eltekintve) és típus van-e a listában."""
+    def plain(k):
+        return re.sub(r"\W+", " ", k[0] or "").strip().lower(), k[1]
+    return plain(key) in [plain(k) for k in keys]
+
+
+def compareOrderDay(
+    base: List[Dict[str, Any]], order: List[Dict[str, Any]], order_id: str, decisions: Dict[Any, str]
+) -> Tuple[List[Dict[str, Any]], List[Tuple[str, str]], bool]:
+    """
+    Egy nap nyers rendi ünnepléseinek összevetése az alap naptáréival.
+
+    Returns:
+        (új elemek, csak névben eltérők [(rendi név, alapnév)], csak hiány van-e).
+        A csak névben eltérő valószínűleg hiba: nem új elem, hanem döntésre vár
+        (decisions: (rend, név) -> "azonos" | "kulon").
+
+    >>> def c(name, typ): return {"LiturgicalCelebrationName": name, "LiturgicalCelebrationType": {"#text": typ}}
+    >>> names = lambda r: [x["LiturgicalCelebrationName"] for x in r[0]]
+    >>> margit = [c("Cortonai Szent Margit", "emléknap")]
+    >>> names(compareOrderDay([c(None, "féria"), c("Nepomuki Szent János", "tetszés szerinti emléknap")], margit, "ofm", {}))
+    ['Cortonai Szent Margit']
+    >>> names(compareOrderDay([c("Szent Antal", "emléknap")], [c("Szent Antal", "ünnep")], "ofm", {}))
+    ['Szent Antal']
+    >>> compareOrderDay([c("Kolbe", "emléknap")], [c("Kolbe", "emléknap")], "ofm", {})
+    ([], [], False)
+    >>> antal = [c("Antal", "emléknap")], [c("Antal az I. Rendből", "emléknap")]
+    >>> compareOrderDay(*antal, "ofm", {})
+    ([], [('Antal az I. Rendből', 'Antal')], False)
+    >>> names(compareOrderDay(*antal, "ofm", {("ofm", "Antal az I. Rendből"): "kulon"}))
+    ['Antal az I. Rendből']
+    >>> names(compareOrderDay([c("Jolán", "emléknap")], [c(None, "féria"), c("Jolán", "tetszés szerinti emléknap")], "ofm", {}))
+    [None, 'Jolán']
+    >>> compareOrderDay([c(None, "féria"), c("X", "emléknap")], [c(None, "féria")], "ofm", {})
+    ([], [], True)
+    """
+    base_keys = [_rawKey(b) for b in base]
+    order_keys = [_rawKey(o) for o in order]
+    missing = [k for k in base_keys if not _sameKey(k, order_keys)]
+    new: List[Dict[str, Any]] = []
+    name_only: List[Tuple[str, str]] = []
+    decided = False
+    for raw, (name, kind) in zip(order, order_keys):
+        if _sameKey((name, kind), base_keys):
+            continue
+        twin = next(
+            (b for b, b_kind in missing
+             if name and b and b_kind == kind and
+             (sameSaint if kind == "tetszés szerinti emléknap" else sharesName)(name, b)),
+            None)
+        if twin is not None:
+            decision = decisions.get((order_id, name))
+            if decision is None:
+                name_only.append((name, twin))
+            if decision != "kulon":
+                decided = True
+                continue
+        new.append(raw)
+    return new, name_only, bool(missing) and not new and not decided
+
+
+def displacedChurchFeasts(
+    calendar_day: Dict[str, Any],
+    base: List[Dict[str, Any]],
+    order: List[Dict[str, Any]],
+    neighbours: List[Dict[str, List[Dict[str, Any]]]],
+) -> List[Dict[str, Any]]:
+    """
+    Vasárnapra eső templomi főünnepek (szint 4) a rend szomszédos évi naptárából:
+    a breviar ezeket vasárnap kihagyja. A szabály ugyanaz, mint az addLocalSolemnities-é.
+    """
+    if calendar_day['DayOfWeek']['@Id'] != '0' or int(base[0]['LiturgicalCelebrationLevel']) <= 4:
+        return []
+    seen = {cleanName(o['LiturgicalCelebrationName']) for o in order}
+    year, month_day = int(calendar_day['DateISO'][:4]), calendar_day['DateISO'][4:]
+    found = []
+    for calendar in neighbours:
+        for other_year in (year - 1, year + 1):
+            for raw in calendar.get(f"{other_year}{month_day}", []):
+                name = cleanName(raw['LiturgicalCelebrationName'])
+                if raw['LiturgicalCelebrationLevel'] != '4' or name in seen:
+                    continue
+                seen.add(name)
+                raw = raw.copy()
+                for key in ['LiturgicalSeason', 'LiturgicalWeek', 'LiturgicalWeekOfPsalter', 'LiturgicalYearLetter']:
+                    raw[key] = base[0][key]
+                found.append(raw)
+    return found
+
+
+def makeOrderCelebration(
+    raw: Dict[str, Any], calendar_day: Dict[str, Any], order: Dict[str, str], known_texts: Any
+) -> Dict[str, Any]:
+    """
+    Nyers rendi elemből helyi ünneplés. A rang a típusból jön (a rendi fájl
+    általános szinteket ír, pl. 7-es ünnepet, ez nálunk 8-as helyi ünnep). A "Hely: ..."
+    nevű 4-es szintű elem egyetlen templomé, nem az egész rendé.
+    """
+    result = transformCelebration(raw, calendar_day)
+    name = cleanName(raw['LiturgicalCelebrationName'])
+    if name:
+        result['name'] = result['title'] = name
+    raw_level = str(result['level'])
+    by_type = {kind: level for level, (_, kind) in LOCAL_RANK_TYPES.items()}
+    result['level'] = by_type.get(result['celebrationType'], raw_level)
+
+    # A már ismert egyházmegyei szöveg rendi elemen a forrás hibája
+    text = cleanName(result['typeLocal'])
+    note = None
+    if text and text not in {cleanName(t) for t in known_texts}:
+        note = text[:1].lower() + re.sub(r":\s*(\w)", lambda m: " " + m.group(1).lower(), text[1:])
+    result['typeLocal'] = None
+
+    if raw_level == "4" and name and ":" in name:
+        result['local'] = {"scope": "templom", "id": order["id"], "who": [name.split(":")[0].strip()],
+                           "note": f"{order['who'].lower()} temploma"}
+    else:
+        result['local'] = {"scope": "közösség", "id": order["id"], "who": [order["who"]], "note": note}
+    return result
 
 
 def addLocalInfoPart(celebration: Dict[str, Any]) -> None:

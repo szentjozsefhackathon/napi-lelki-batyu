@@ -243,6 +243,142 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-01-15",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "1",
+            "dayofWeek": 4,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "4",
+            "required": "1",
+            "name": "Janssen Szent Arnold áldozópap",
+            "readingsBreviarId": "15.1.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "főünnep",
+            "title": "Janssen Szent Arnold áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                },
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "svd",
+                "who": [
+                    "Verbiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "readingsId": "01-15",
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Verbiták: Janssen Szent Arnold áldozópap; főünnep."
+                }
+            ]
+        },
+        {
+            "dateISO": "2026-01-15",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "1",
+            "dayofWeek": 4,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Boldog Variara Alajos áldozópap",
+            "readingsBreviarId": "15.1.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Boldog Variara Alajos áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": "az FMA és VDB számára tetszés szerinti emléknap"
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK014Csutortok",
+            "readingsId": "01-15",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Boldog Variara Alajos áldozópap, az FMA és VDB számára tetszés szerinti emléknap; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "1Sám 4,1-11",
+                    "teaser": null,
+                    "title": "OLVASMÁNY Sámuel első könyvéből<br><i>Isten büntetése volt a csatavesztés és a frigyszekrény elvesztése. </i>",
+                    "text": "A filiszteusok csatarendbe álltak Izraellel szemben. Nehéz küzdelem volt, és Izrael vereséget szenvedett a filiszteusoktól. A harcban körülbelül négyezer férfi esett el a csatamezőn.<br>\nMidőn a nép visszatért a táborba, vezetőik tanácskozni kezdtek: „Miért engedte meg Isten, hogy ma vereséget szenvedjünk a filiszteusoktól? Hozzuk el Silóból az Úr szövetségének szekrényét! Jöjjön közénk, és szabadítson meg ellenségeink kezéből!”<br>\nA nép követeket küldött Silóba. El is hozták onnan a frigyszekrényt, melynek tetején a Seregek Ura trónol a kerubok felett. Héli két fia, Ofni és Fineász kísérték az Úr szövetségének szekrényét. Amint megérkezett a táborba, az egész nép akkora örömrivalgásban tört ki, hogy még a föld is rengett belé.<br>\nAmikor a filiszteusok meghallották az ujjongás zaját, tanakodni kezdtek: „Mit jelent ez a nagy örömrivalgás a héberek táborában?” Mihelyt megtudták, hogy az Úr szekrénye érkezett meg a táborba, rémülten mondták egymásnak: „Az ő Istenük itt van a táborban.” Majd jajveszékelni kezdtek: „Jaj nekünk, mert nem volt ekkora ujjongás sem tegnap, sem tegnapelőtt! Jaj nekünk! Hogyan szabadulhatnánk meg ennek a hatalmas Istennek kezéből? Hisz ő az az Isten, aki oly sok csapással sújtotta az egyiptomiakat a pusztában. De ti, filiszteusok, legyetek bátrak és igazi férfiak, hogy ne kelljen szolgálnotok a hébereknek, mint ahogy azok nektek szolgáltak. Harcoljatok férfiakhoz méltó módon!”<br>\nMeg is ütköztek a filiszteusok, és úgy megverték az izraelitákat, hogy mindenki hazafelé menekült. Igen nagy volt a vereség: harmincezer gyalogos esett el Izraelből. Héli két fia, Ofni és Fineász is a halottak között volt, sőt a frigyszekrény is az ellenség kezébe került.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 43,10-11.14-15.24-25",
+                    "response": "Válts meg minket, Uram, * mivel irgalmas vagy.",
+                    "responseRef": "26d. vers",
+                    "tone": "4 g",
+                    "verses": [
+                        "Elvetettél és megaláztál minket, * már nem vonulsz ki seregünkkel együtt, Istenünk.<br>\nMegfutamítottál ellenségeink elől, * és kifosztottak, akik gyűlölnek minket.",
+                        "Szomszédaink előtt gyalázattá tettél minket, * csúfolnak és gúnyolódnak, akik körülöttünk laknak.<br>\nPéldálóznak rólunk a pogány nemzetek, * fejüket csóválják a népek.",
+                        "Ébredj föl, Uram, miért alszol, * kelj fel, és ne taszíts el végleg. Miért fordítod el arcodat, * miért felejted el ínségünket és gyötrelmeinket?"
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Válts meg minket, Uram, * mivel irgalmas vagy.</b> (26d. vers. - 4 g. tónus.)<br>\nElőénekes: Elvetettél és megaláztál minket, * már nem vonulsz ki seregünkkel együtt, Istenünk.<br>\nMegfutamítottál ellenségeink elől, * és kifosztottak, akik gyűlölnek minket.<br>\nHívek: <b>Válts meg minket, Uram, * mivel irgalmas vagy.</b><br>\nE: Szomszédaink előtt gyalázattá tettél minket, * csúfolnak és gúnyolódnak, akik körülöttünk laknak.<br>\nPéldálóznak rólunk a pogány nemzetek, * fejüket csóválják a népek.<br>\nH: <b>Válts meg minket, Uram, * mivel irgalmas vagy.</b><br>\nE: Ébredj föl, Uram, miért alszol, * kelj fel, és ne taszíts el végleg. Miért fordítod el arcodat, * miért felejted el ínségünket és gyötrelmeinket?<br>\nH: <b>Válts meg minket, Uram, * mivel irgalmas vagy.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 4,23",
+                    "text": "Jézus hirdette országának örömhírét, * és minden betegséget meggyógyított a nép körében. Mt 4,23 – 2. tónus.",
+                    "tone": "2",
+                    "teaser": "Jézus hirdette országának örömhírét, * és minden betegséget meggyógyított a nép körében.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 1,40-45",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Abban az időben egy leprás jött Jézushoz. Térdre borult előtte, és így kérlelte: „Ha akarod, te megtisztíthatsz engem!” Jézusnak megesett rajta a szíve. Kinyújtotta kezét, megérintette, és azt mondta neki: „Akarom! Tisztulj meg!” Erre rögtön elmúlt a leprája, és megtisztult.\nJézus szigorúan ráparancsolt, azonnal elküldte, és így szólt hozzá: „Nézd, senkinek se szólj erről, hanem menj, mutasd meg magadat a papnak, és tisztulásodért ajánld fel a Mózes által rendelt áldozatot, bizonyságul nekik.”<br>\nŐ azonban, alighogy elment, mindenfelé hirdetni és híresztelni kezdte a dolgot. Emiatt Jézus nem mehetett többé nyilvánosan a városba, inkább távolabbi, elhagyatott helyeken tartózkodott. Mégis, mindenünnen özönlöttek hozzá az emberek.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

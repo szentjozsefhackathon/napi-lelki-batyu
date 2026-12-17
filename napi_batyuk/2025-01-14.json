@@ -110,6 +110,96 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2025-01-14",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "1",
+            "dayofWeek": 2,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Pordenonei Boldog Odorik áldozópap, misszionárius",
+            "readingsBreviarId": "14.1.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Pordenonei Boldog Odorik áldozópap, misszionárius",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                },
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK012Kedd",
+            "readingsId": "01-14",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Pordenonei Boldog Odorik áldozópap, misszionárius; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Zsid 2,5-12",
+                    "teaser": "Jézus, az üdvösség szerzője, a szenvedésben dicsőült meg. ",
+                    "title": "SZENTLECKE a Zsidókhoz írt levélből",
+                    "text": "Testvéreim! <br>\nAz eljövendő világot, amelyről beszélünk, nem az angyalok uralma alá rendelte Isten. Hiszen egy helyen a Szentírásban ez olvasható:<br>\n„Ugyan mi az ember, hogy törődsz vele, az ember fia, hogy gondod van rá?\nKevéssel tetted kisebbé az angyaloknál, dicsőséggel és méltósággal koronáztad őt, fölébe emelted kezed műveinek.”<br>\nHa pedig mindent uralma alá vetett, semmit sem hagyott, ami nem volna neki alávetve. Most ugyan még nem látjuk, hogy uralma alatt lenne minden. De annyit azért már látunk, hogy Jézus, aki (emberi természete szerint) kisebb az angyaloknál, a halál elszenvedéséért elnyerte a dicsőség és a méltóság koronáját, hiszen Isten irántunk való irgalmából mindnyájunkért megízlelte a halált.\n<br>\nIllett ugyanis, hogy Isten – akiért és aki által a mindenség lett, és aki számtalan fiát elvezette az üdvösségre – Jézust, üdvösségük szerzőjét a szenvedésben megdicsőítse. Mert a megszentelő is, és a megszenteltek is ugyanattól az egy Istentől vannak. Ezért (Jézus) nem szégyenli testvéreinek nevezni azokat, akiket megszentelt, amikor azt mondja (Istennek az ő Atyjának):<br>\n„Hirdetlek majd téged testvéreimnek,\nÉs a hívek közösségében dicsőítelek téged.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 8,2a és 5-9",
+                    "response": "Fiad hatalmába adtad * kezed minden művét.",
+                    "responseRef": "Vö. 7. vers",
+                    "tone": "5",
+                    "verses": [
+                        "Urunk, Istenünk, * a te neved széles e világon mily csodálatos.<br>\nUgyan mi az ember, hogy megemlékezel róla, * az ember fia, hogy gondot viselsz rá?",
+                        "Az embert kevéssel tetted kisebbé az angyaloknál, † megkoronáztad dicsőséggel és fönséggel, * hatalmába adtad kezed műveit.",
+                        "Mindent lába alá vetettél, † minden juhot és barmot, * hozzá még a mezők vadjait,<br>\naz ég madarait és a tenger halait, * melyek a tenger ösvényét járják."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Fiad hatalmába adtad * kezed minden művét.</b> (Vö. 7. vers. - 5. tónus.)<br>\nElőénekes: Urunk, Istenünk, * a te neved széles e világon mily csodálatos.<br>\nUgyan mi az ember, hogy megemlékezel róla, * az ember fia, hogy gondot viselsz rá?<br>\nHívek: <b>Fiad hatalmába adtad * kezed minden művét.</b><br>\nE: Az embert kevéssel tetted kisebbé az angyaloknál, † megkoronáztad dicsőséggel és fönséggel, * hatalmába adtad kezed műveit.<br>\nH: <b>Fiad hatalmába adtad * kezed minden művét.</b><br>\nE: Mindent lába alá vetettél, † minden juhot és barmot, * hozzá még a mezők vadjait,<br>\naz ég madarait és a tenger halait, * melyek a tenger ösvényét járják.<br>\nH: <b>Fiad hatalmába adtad * kezed minden művét.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Vö. 1Tessz 2,13",
+                    "text": "Isten tanítását ne vegyétek emberi szónak, * hanem Isten igéjének, mert valóban az. Vö. 1Tessz 2,13 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Isten tanítását ne vegyétek emberi szónak, * hanem Isten igéjének, mert valóban az.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 1,21-28",
+                    "teaser": "Jézus úgy tanított, mint akinek hatalma van. ",
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Kafarnaum városában Jézus egy szombaton bement a kafarnaumi zsinagógába, és tanított. Mindenki nagyon csodálkozott tanításán, mert úgy tanította őket, mint akinek hatalma van, és nem úgy, mint az írástudók.<br>\nA zsinagógában volt egy ember, akit megszállt a tisztátalan lélek, így kiáltozott: „Mi közünk egymáshoz, názáreti Jézus? Azért jöttél, hogy elpusztíts minket? Tudom, ki vagy: az Isten Szentje!”<br>\nJézus ráparancsolt: „Hallgass el, és menj ki belőle!” A tisztátalan lélek erre összevissza rángatta az embert, aztán nagy kiáltással kiment belőle.<br>\nMindenki nagyon megdöbbent. Az emberek egymást kérdezgették: „Mi ez? Új tanítás, és milyen hatalmas! Még a tisztátalan lelkeknek is parancsol, és azok engedelmeskednek neki!” El is terjedt a híre hamarosan Galilea egész vidékén.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

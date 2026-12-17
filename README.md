@@ -74,6 +74,11 @@ Ha megvannak a fájlok, futtasd újra a `python generate.py`-t - ez a
 mentett nyers XML-eket lokálisan, hálózat nélkül konvertálja JSON
 cache-re, majd folytatja a generálást.
 
+A szerzetesrendek naptárai (`breviarRaw_huofm_2026.xml` és társai, a
+rendek listája: `ORDERS` a `lib/data_loader.py`-ban) nem kötelezők: ami
+hiányzik, az kimarad, és a futás végén egy sor jelzi. Figyelem: ilyenkor a
+korábban generált adatból is eltűnnek az adott rend ünneplései.
+
 ### 3. Validálás
 
 ```bash

@@ -110,6 +110,111 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-01-12",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "1",
+            "dayofWeek": 1,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Jézus Viktória Valverde González szűz és vértanú",
+            "readingsBreviarId": "12.1.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Jézus Viktória Valverde González szűz és vértanú",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "@Id": "15",
+                    "#text": "vértanú nő"
+                },
+                {
+                    "@Id": "11",
+                    "#text": "szüzek"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "schp",
+                "who": [
+                    "Piaristák"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "01-12",
+            "readingsId": "01-12",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Piaristák: Boldog Jézus Viktória Valverde González szűz és vértanú; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Jn 5,14-21",
+                    "teaser": "Amit Isten akarata szerint kérünk, az meghallgatást nyer.",
+                    "title": "SZENTLECKE Szent János apostol első leveléből",
+                    "text": "Szeretteim!<br>\nAz a bizalom él bennünk Jézus iránt, hogy bármit is kérünk akarata szerint, meghallgat minket. Ha pedig tudjuk, hogy minden kérelmünket meghallgatja, akkor tudjuk azt is, hogy már megkaptuk azt, amit kérünk tőle.<br>\nHa valaki látja, hogy testvére vétkezik, de nem halált hozó bűnnel, imádkozzék érte, és Isten életet ad neki. Ez arra áll, aki nem halált hozó bűnt követett el. Mert van halált hozó bűn is. Nem az ilyenről mondom, hogy könyörögjön érte. Minden igazságtalanság bűn. De van olyan bűn is, amely nem okoz halált.<br>\nTudjuk, hogy aki az Istentől való, nem vétkezik. Az Isten Szülöttjének ereje megóvja, és a gonosz nem keríti hatalmába. Mi tudjuk, hogy Istentől vagyunk, az egész világ viszont a gonosz hatalmában van. Tudjuk azt is, hogy az Isten Fia eljött, és érzéket adott nekünk az igaz Isten ismeretére. Így tehát az ő igaz Fiában, Jézus Krisztusban vagyunk. Ő az igaz Isten és az örök élet.<br>\nGyermekeim, őrizkedjetek a bálványoktól! Ámen.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 149,1-2.3-4,5 és 6a és 9b",
+                    "response": "Népében az Úr kedvét találja, * üdvösségre vezeti a szelídeket.",
+                    "responseRef": "4a. vers",
+                    "tone": "3 a",
+                    "verses": [
+                        "Az Úrnak új dalt énekeljetek, * a szentek közösségében zengjen dicsérete.<br>\nTeremtőjének örvendjen Izrael, * és Sion gyermekei ujjongjanak királyuknak.",
+                        "Nevét körtánccal dicsérjék: * zengjen a zsoltár dobbal és citerával.<br>\nNépében az Úr kedvét találja, * üdvösségre vezeti a szelídeket.",
+                        "Örvendjenek a szentek dicsőségükben, * pihenőhelyükön is ujjongjanak.<br>\nIsten magasztalása zeng az ajkukon, * összes szentjeinek ez lesz dicsősége."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Népében az Úr kedvét találja, * üdvösségre vezeti a szelídeket.</b> (4a. vers. - 3 a. tónus.)<br>\nVagy: <b>Alleluja.</b> 3. szám.<br>\nElőénekes: Az Úrnak új dalt énekeljetek, * a szentek közösségében zengjen dicsérete.<br>\nTeremtőjének örvendjen Izrael, * és Sion gyermekei ujjongjanak királyuknak.<br>\nHívek: <b>Népében az Úr kedvét találja, * üdvösségre vezeti a szelídeket.</b><br>\nVagy: Alleluja.<br>\nE: Nevét körtánccal dicsérjék: * zengjen a zsoltár dobbal és citerával.<br>\nNépében az Úr kedvét találja, * üdvösségre vezeti a szelídeket.<br>\nH: <b>Népében az Úr kedvét találja, * üdvösségre vezeti a szelídeket.</b><br>\nVagy: Alleluja.<br>\nE: Örvendjenek a szentek dicsőségükben, * pihenőhelyükön is ujjongjanak.<br>\nIsten magasztalása zeng az ajkukon, * összes szentjeinek ez lesz dicsősége.<br>\nH: <b>Népében az Úr kedvét találja, * üdvösségre vezeti a szelídeket.</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 4,16",
+                    "text": "A sötétségben lakó népre nagy fényesség áradt, * és világosságot láttak, akik a halál szomorú földjén éltek. Mt 4,16 – 1 D<sup><small>2</small></sup>. tónus.",
+                    "tone": "1 D<sup><small>2</small></sup>",
+                    "teaser": "A sötétségben lakó népre nagy fényesség áradt, * és világosságot láttak, akik a halál szomorú földjén éltek.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 3,22-30",
+                    "teaser": "Keresztelő János örül barátja, Jézus fellépésének.",
+                    "title": "† EVANGÉLIUM Szent János könyvéből",
+                    "text": "Jézus egy alkalommal tanítványaival Júdea földjére ment. Ott tartózkodott velük, és keresztelt. János is keresztelt Enonban, Szálim közelében: ott ugyanis sok víz volt. Az emberek odamentek, és megkeresztelkedtek. Mindez János bebörtönzése előtt történt.\nVita támadt ekkor a tisztulási szertartásról János tanítványai és egy zsidó között, ezért Jánoshoz mentek. „Mester – mondták neki –, aki nálad volt a Jordánon túl, és akiről tanúságot tettél, most szintén keresztel, és mindenki hozzá tódul.”<br>\nJános így válaszolt: „Az ember semmit sem vallhat magáénak, hacsak a mennyből nem kapta. Ti magatok vagytok tanúim, hogy megmondtam: Én nem vagyok a Messiás, hanem csak az ő előfutára. Akié a menyasszony, az a vőlegény; a vőlegény barátja csak ott áll a vőlegény mellett, hallgatja szavát, és szívből örül neki. Ezzel most az én örömöm is teljes. Neki növekednie kell, nekem pedig kisebbednem.”",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Testvéreim! Kérjük a mennyei Atyát, hogy nagyra értékeljük és gondosan őrizzük lelkünkben az isteni élet ajándékát!<br>\n<br>\nLektor: 1. Hogy a mindennapi életünk állandóan tanúsítsa keresztény voltunkat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Hogy a rendszeres imaélet, szentmisére járás és a szentségek buzgó vétele által erősítsük hitünket.<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Hogy gyermeki bizalommal fogadjuk el mindig és mindenben a mennyei Atya akaratát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Hogy egyházközségünk tagjai igaz testvéri szeretettel viseltessenek egymás iránt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Hogy nagy testvéreinkben, a szentekben vonzó példaképekre és hathatós közbenjárókra leljünk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Jézus Krisztus! Te emberré lettél, hogy mi Isten gyermekei és a mennyország örökösei lehessünk. Add, hogy kegyelmedet felhasználva, buzgó keresztény életet éljünk, életünk végén pedig eljussunk az Isten gyermekei számára készített boldog örök életre. Aki élsz és uralkodol mindörökkön-örökké.<br>\nHívek: Ámen.",
+                    "intro": "Testvéreim! Kérjük a mennyei Atyát, hogy nagyra értékeljük és gondosan őrizzük lelkünkben az isteni élet ajándékát!",
+                    "prayers": [
+                        "Hogy a mindennapi életünk állandóan tanúsítsa keresztény voltunkat!",
+                        "Hogy a rendszeres imaélet, szentmisére járás és a szentségek buzgó vétele által erősítsük hitünket.",
+                        "Hogy gyermeki bizalommal fogadjuk el mindig és mindenben a mennyei Atya akaratát!",
+                        "Hogy egyházközségünk tagjai igaz testvéri szeretettel viseltessenek egymás iránt!",
+                        "Hogy nagy testvéreinkben, a szentekben vonzó példaképekre és hathatós közbenjárókra leljünk!"
+                    ],
+                    "outro": "Urunk, Jézus Krisztus! Te emberré lettél, hogy mi Isten gyermekei és a mennyország örökösei lehessünk. Add, hogy kegyelmedet felhasználva, buzgó keresztény életet éljünk, életünk végén pedig eljussunk az Isten gyermekei számára készített boldog örök életre. Aki élsz és uralkodol mindörökkön-örökké.",
+                    "propria": null
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

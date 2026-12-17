@@ -276,6 +276,92 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-11-15",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "33",
+            "dayofWeek": 1,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Morano Magdolna szűz",
+            "readingsBreviarId": "15.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Morano Magdolna szűz",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "11",
+                    "#text": "szüzek"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": "az FMA számára emléknap"
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK331Hetfo",
+            "readingsId": "11-15",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Boldog Morano Magdolna szűz, az FMA számára emléknap; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "1Mak 1,10-15.41-43.54-57.62-64",
+                    "teaser": "A választott népre Isten haragja nehezedik, mert elhagyta az Úr törvényét; a harag eszköze Antiokusz Epifánész király. ",
+                    "title": "OLVASMÁNY a Makkabeusok első könyvéből",
+                    "text": "Nagy Sándor macedón király utódai közül származott egy gonosz sarjadék, Antiokusz Epifánész. Ez Rómában is élt, mint túsz. Majd a görög uralom százharminchetedik esztendejében királlyá lett. Ebben az időben a választott nép között támadt néhány gonosz lelkű ember is.<br>\nEzek aztán felbujtogattak sokakat: „Szövetkezzünk a szomszéd pogány népekkel! Hiszen azóta szakadt ránk ez a tengernyi baj, mióta elkülönítettük tőlük magunkat!” Ésszerűnek látszott ez az érvelés, és néhányan a király elé járultak. Ez azután meg is engedte nekik, hogy a pogány szokások szerint éljenek. Erre a pogányok módjára testgyakorló iskolát építettek Jeruzsálemben. Szégyellték a választott nép szertartásait: a szövetségtől elszakadtak, és eltüntették annak jelét, a körülmetélkedést.<br>\nA pogányokhoz csatlakoztak: eladták magukat, hogy gonoszt cselekedjenek. Ugyancsak ez idő tájt Antiokusz írásban rendelte el, mégpedig az egész birodalom lakóinak, hogy minden nép eggyé legyen, és hagyja el saját törvényeit. Alkalmazkodott is minden nemzet Antiokusz rendeletéhez. A választott népből is sokan hajlottak szavára: kiszolgálták őt, bálványoknak áldoztak, és nem tartották szentnek már a szombatot. A száznegyvenötödik esztendőben Antiokusz király undok bálványokat emelt az Isten oltárán. Júda minden városa körös-körül követte ezt a példát. A házak bejáratánál meg a tereken tömjén égett szüntelen. Isten szent könyvét összetépték, és tűzben elégették. Azokat pedig, akiknél az Úr szövetségének könyvéből találtak, vagy akik megtartották az Úr törvényét, a király rendelete értelmében megölték. Mégis akadtak az Isten népe közül számosan, akik eltökélték magukban, hogy inkább meghalnak, de nem esznek tisztátalant: tisztán megőrzik és nem szegik meg az Úr törvényeit. Ezért aztán sokat megöltek közülük. Az Isten büntetése akkor ily súlyosan nehezedett népünkre.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,53.61.134.150.155.158",
+                    "response": "Kelts életre engem, Uram, * hogy parancsaidat megtartsam!",
+                    "responseRef": "Vö. 88. vers",
+                    "tone": null,
+                    "verses": [
+                        "Gonosztevők láttán elragad az indulat, * akik törvényedet félredobták.<br>\nHiába vonnak körül kötéllel a gonoszok, * törvényedet nem felejtem.",
+                        "Rágalmazóim kínzásától válts meg, * hogy parancsaidat megtarthassam.<br>\nTúl közel vannak már álnok üldözőim * de törvényedtől távol vannak.",
+                        "Úgysem érheti el üdvét a gonosz, * mert nem keresi végzéseidet.<br>\nUtálkozva nézem a hűtleneket, * mert nem tartják meg igéidet."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Kelts életre engem, Uram, * hogy parancsaidat megtartsam!</b> (Vö. 88. vers.)<br>\nElőénekes: Gonosztevők láttán elragad az indulat, * akik törvényedet félredobták.<br>\nHiába vonnak körül kötéllel a gonoszok, * törvényedet nem felejtem.<br>\nHívek: <b>Kelts életre engem, Uram, * hogy parancsaidat megtartsam!</b><br>\nE: Rágalmazóim kínzásától válts meg, * hogy parancsaidat megtarthassam.<br>\nTúl közel vannak már álnok üldözőim * de törvényedtől távol vannak.<br>\nH: <b>Kelts életre engem, Uram, * hogy parancsaidat megtartsam!</b><br>\nE: Úgysem érheti el üdvét a gonosz, * mert nem keresi végzéseidet.<br>\nUtálkozva nézem a hűtleneket, * mert nem tartják meg igéidet.<br>\nH: <b>Kelts életre engem, Uram, * hogy parancsaidat megtartsam!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jn 8,12",
+                    "text": "Én vagyok a világ világossága - mondja az Úr, * aki engem követ, övé lesz az élet világossága. Jn 8,12 – 4 g. tónus.",
+                    "tone": "4 g",
+                    "teaser": "Én vagyok a világ világossága - mondja az Úr, * aki engem követ, övé lesz az élet világossága.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 18,35-43",
+                    "teaser": "A jerikói vak azt kívánta, hogy lásson. Lássuk meg mi is a helyes utat! ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Amikor Jeruzsálembe menet Jézus Jerikó városához közeledett, egy vak koldus ült az út szélén. Amint ez meghallotta, hogy sokan vonulnak arra, megkérdezte, mi történik. Mondták neki, hogy a názáreti Jézus jön errefelé. Erre kiáltozni kezdett: „Jézus, Dávid fia könyörülj rajtam!” Akik elöl mentek, csitították, hogy hallgasson. De ő annál jobban kiáltotta: „Dávid fia, könyörülj rajtam!”<br>\nJézus ekkor megállt, és szólt, hogy vezessék hozzá. Amikor odaért, megkérdezte: „Mit akarsz, mit tegyek veled?” A vak könyörgött: „Uram, hogy lássak!” Jézus így szólt hozzá: „Láss! Hited meggyógyított téged.” Azonnal visszanyerte látását. Dicsőítette Istent, és követte őt. Ennek láttára az egész nép áldotta Istent.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

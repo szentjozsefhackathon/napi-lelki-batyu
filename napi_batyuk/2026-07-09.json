@@ -270,6 +270,180 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-07-09",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "14",
+            "dayofWeek": 4,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Szent Nicolaus Pick, Wilhaldus és vértanú társai az I. Rendből",
+            "readingsBreviarId": "9.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Szent Nicolaus Pick, Wilhaldus és vértanú társai az I. Rendből",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "@Id": "7",
+                    "#text": "több vértanú"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK144Csutortok",
+            "readingsId": "07-09",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Szent Nicolaus Pick, Wilhaldus és vértanú társai az I. Rendből; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Oz 11,1-4.8c-9",
+                    "teaser": "Isten megbocsátó szeretete népe iránt első – öröktől való – szeretetéből fakad. ",
+                    "title": "OLVASMÁNY Ozeás próféta könyvéből",
+                    "text": "Ezt mondja az Úr:<br>\nGyermek volt még Izrael, amikor megszerettem. Egyiptomból hívtam ki az én fiamat. De minél inkább hívtam őket, annál inkább távolodtak tőlem; a Baáloknak áldoztak, és a bálványoknak mutattak be áldozatokat. Én tanítottam megjárni Efraimot, karomon hordoztam, mégsem ismerték el, hogy gondjukat viseltem. Puha kötelékekkel vonzottam őket, a szeretet kötelékeivel. Olyan voltam hozzájuk, mint aki arcához emeli a csecsemőt, lehajoltam hozzá, enni adtam neki.<br>\nSzívem elváltozott, egész bensőm remeg. Nem hagyom, hogy fellobbanjon haragom: Efraimot nem pusztítom el többé, mert Isten vagyok, nem ember, a közöttetek élő Szent, aki nem a harag tüzével jön.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 79,2ac és 3b.15-16",
+                    "response": "Ragyogtasd ránk arcodat, Istenünk, * és mi szabadok leszünk!",
+                    "responseRef": "4b. vers",
+                    "tone": "4 g",
+                    "verses": [
+                        "Figyelj ránk, Izrael pásztora, * ragyogj fel, aki trónolsz a kerubok fölött!<br>\nMutasd meg hatalmadat, * jöjj, hogy megszabadíts minket!",
+                        "Seregek Ura, fordulj hozzánk, † tekints le az égből, * lásd, és látogasd meg ezt a szőlőt!<br>\nVédd meg, amit jobbod ültetett, * és az emberfiát, akit magadnak megerősítettél."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Ragyogtasd ránk arcodat, Istenünk, * és mi szabadok leszünk!</b> (4b. vers. - 4 g. tónus.)<br>\nElőénekes: Figyelj ránk, Izrael pásztora, * ragyogj fel, aki trónolsz a kerubok fölött!<br>\nMutasd meg hatalmadat, * jöjj, hogy megszabadíts minket!<br>\nHívek: <b>Ragyogtasd ránk arcodat, Istenünk, * és mi szabadok leszünk!</b><br>\nE: Seregek Ura, fordulj hozzánk, † tekints le az égből, * lásd, és látogasd meg ezt a szőlőt!<br>\nVédd meg, amit jobbod ültetett, * és az emberfiát, akit magadnak megerősítettél.<br>\nH: <b>Ragyogtasd ránk arcodat, Istenünk, * és mi szabadok leszünk!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mk 1,15",
+                    "text": "Közel van az Isten országa, * tartsatok bűnbánatot, és higgyetek az evangéliumban. Mk 1,15 – 2. tónus.",
+                    "tone": "2",
+                    "teaser": "Közel van az Isten országa, * tartsatok bűnbánatot, és higgyetek az evangéliumban.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 10,7-15",
+                    "teaser": "Az apostolok ingyen kapták hatalmukat Istentől.Ingyen kell azt gyakorolniuk. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Jézus e szavakkal küldte a nép közé apostolait:<br>\nMenjetek, és hirdessétek, hogy közel van a mennyek országa! Gyógyítsatok betegeket, támasszatok fel halottakat, tisztítsatok meg leprásokat, és űzzetek ki ördögöket! Ingyen kaptátok, ingyen is adjátok! Ne legyen övetekben se arany, se ezüst, se rézpénz! Ne vigyetek magatokkal úti tarisznyát, se két ruhát, se sarut, se botot! Méltó ugyanis a munkás a kenyerére.<br>\nHa egy városba vagy faluba érkeztek, érdeklődjetek, hogy ki az, aki méltó arra, hogy nála maradjatok, amíg csak el nem távoztok! Amikor pedig beléptek a házba, köszöntsétek a ház népét. Ha érdemes rá a ház, akkor a békétek rászáll; ha pedig érdemtelen, akkor békétek visszaszáll rátok.<br>\nHa valaki nem fogad be titeket, sem szavatokra nem hallgat, akkor menjetek ki a házból, de még a városból is, és rázzátok le a port a lábatokról! Bizony, mondom nektek: Szodoma és Gomorra földjének tűrhetőbb sorsa lesz az ítélet napján, mint annak a városnak.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2026-07-09",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "14",
+            "dayofWeek": 4,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Mangin Szent Leó Ignác áldozópap, Zhu Wu Mária és társaik, vértanúk",
+            "readingsBreviarId": "9.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Mangin Szent Leó Ignác áldozópap, Zhu Wu Mária és társaik, vértanúk",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "@Id": "7",
+                    "#text": "több vértanú"
+                },
+                {
+                    "@Id": "14",
+                    "#text": "több lelkipásztor"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK144Csutortok",
+            "readingsId": "07-09",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Mangin Szent Leó Ignác áldozópap, Zhu Wu Mária és társaik, vértanúk; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Oz 11,1-4.8c-9",
+                    "teaser": "Isten megbocsátó szeretete népe iránt első – öröktől való – szeretetéből fakad. ",
+                    "title": "OLVASMÁNY Ozeás próféta könyvéből",
+                    "text": "Ezt mondja az Úr:<br>\nGyermek volt még Izrael, amikor megszerettem. Egyiptomból hívtam ki az én fiamat. De minél inkább hívtam őket, annál inkább távolodtak tőlem; a Baáloknak áldoztak, és a bálványoknak mutattak be áldozatokat. Én tanítottam megjárni Efraimot, karomon hordoztam, mégsem ismerték el, hogy gondjukat viseltem. Puha kötelékekkel vonzottam őket, a szeretet kötelékeivel. Olyan voltam hozzájuk, mint aki arcához emeli a csecsemőt, lehajoltam hozzá, enni adtam neki.<br>\nSzívem elváltozott, egész bensőm remeg. Nem hagyom, hogy fellobbanjon haragom: Efraimot nem pusztítom el többé, mert Isten vagyok, nem ember, a közöttetek élő Szent, aki nem a harag tüzével jön.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 79,2ac és 3b.15-16",
+                    "response": "Ragyogtasd ránk arcodat, Istenünk, * és mi szabadok leszünk!",
+                    "responseRef": "4b. vers",
+                    "tone": "4 g",
+                    "verses": [
+                        "Figyelj ránk, Izrael pásztora, * ragyogj fel, aki trónolsz a kerubok fölött!<br>\nMutasd meg hatalmadat, * jöjj, hogy megszabadíts minket!",
+                        "Seregek Ura, fordulj hozzánk, † tekints le az égből, * lásd, és látogasd meg ezt a szőlőt!<br>\nVédd meg, amit jobbod ültetett, * és az emberfiát, akit magadnak megerősítettél."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Ragyogtasd ránk arcodat, Istenünk, * és mi szabadok leszünk!</b> (4b. vers. - 4 g. tónus.)<br>\nElőénekes: Figyelj ránk, Izrael pásztora, * ragyogj fel, aki trónolsz a kerubok fölött!<br>\nMutasd meg hatalmadat, * jöjj, hogy megszabadíts minket!<br>\nHívek: <b>Ragyogtasd ránk arcodat, Istenünk, * és mi szabadok leszünk!</b><br>\nE: Seregek Ura, fordulj hozzánk, † tekints le az égből, * lásd, és látogasd meg ezt a szőlőt!<br>\nVédd meg, amit jobbod ültetett, * és az emberfiát, akit magadnak megerősítettél.<br>\nH: <b>Ragyogtasd ránk arcodat, Istenünk, * és mi szabadok leszünk!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mk 1,15",
+                    "text": "Közel van az Isten országa, * tartsatok bűnbánatot, és higgyetek az evangéliumban. Mk 1,15 – 2. tónus.",
+                    "tone": "2",
+                    "teaser": "Közel van az Isten országa, * tartsatok bűnbánatot, és higgyetek az evangéliumban.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 10,7-15",
+                    "teaser": "Az apostolok ingyen kapták hatalmukat Istentől.Ingyen kell azt gyakorolniuk. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Jézus e szavakkal küldte a nép közé apostolait:<br>\nMenjetek, és hirdessétek, hogy közel van a mennyek országa! Gyógyítsatok betegeket, támasszatok fel halottakat, tisztítsatok meg leprásokat, és űzzetek ki ördögöket! Ingyen kaptátok, ingyen is adjátok! Ne legyen övetekben se arany, se ezüst, se rézpénz! Ne vigyetek magatokkal úti tarisznyát, se két ruhát, se sarut, se botot! Méltó ugyanis a munkás a kenyerére.<br>\nHa egy városba vagy faluba érkeztek, érdeklődjetek, hogy ki az, aki méltó arra, hogy nála maradjatok, amíg csak el nem távoztok! Amikor pedig beléptek a házba, köszöntsétek a ház népét. Ha érdemes rá a ház, akkor a békétek rászáll; ha pedig érdemtelen, akkor békétek visszaszáll rátok.<br>\nHa valaki nem fogad be titeket, sem szavatokra nem hallgat, akkor menjetek ki a házból, de még a városból is, és rázzátok le a port a lábatokról! Bizony, mondom nektek: Szodoma és Gomorra földjének tűrhetőbb sorsa lesz az ítélet napján, mint annak a városnak.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

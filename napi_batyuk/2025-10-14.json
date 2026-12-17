@@ -411,6 +411,95 @@
             "dayOfPenance": 0,
             "gloria": "Dicsőség",
             "credo": ""
+        },
+        {
+            "dateISO": "2025-10-14",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "28",
+            "dayofWeek": 2,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Ogilvie Szent János áldozópap és vértanú",
+            "readingsBreviarId": "14.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Ogilvie Szent János áldozópap és vértanú",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "@Id": "6",
+                    "#text": "vértanú férfi"
+                },
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK282Kedd",
+            "readingsId": "10-14",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Ogilvie Szent János áldozópap és vértanú; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 1,16-25",
+                    "teaser": "Nincs mentség azok számára, akik bár felismerik Isten létezését, mégsem imádják őt. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből ",
+                    "text": "Testvéreim! <br>\nNem szégyellem az evangéliumot, hiszen Isten üdvösséget hozó ereje az minden hívőnek: először is a zsidóknak, azután a pogányoknak. Isten igazsága nyilvánul meg ugyanis benne, amelyet a hívő a hittel nyer el, amint írva van: „Az igaz a hitből él.” Isten büntetése eléri az égből az emberek minden istentelenségét, mivel Isten tanítását rosszindulatból elfojtják. Ami ugyanis megtudható Istenről, az világos előttük. Isten maga gondoskodott arról, hogy őt megismerhessék. Ami ugyanis benne láthatatlan: örök ereje és isteni mivolta, a világ teremtése óta művei alapján értelemmel felismerhető.<br>\nÉppen ezért nincs mentség azok számára, akik felismerték ugyan az Istent, de nem dicsőítették Istenként, és nem adtak hálát neki. Belevesztek okoskodásaikba, és ítélőképességük elhomályosult. Azzal kérkedtek, hogy bölcsek, de oktalanná váltak. A halhatatlan Isten dicsőségét felcserélték halandó emberek, madarak, négylábúak, sőt csúszómászók bálványozásával.<br>\nEzért Isten szívük vágya szerint kiszolgáltatta őket a tisztátalanságnak, hadd gyalázzák meg saját testüket. Hiszen Isten igazságát felcserélték a maguk hamis elképzelésével, és inkább a teremtményeknek hódoltak és szolgáltak, mint a teremtő Istennek, aki áldott mindörökké. Ámen.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 18,2-5",
+                    "response": "Istenünk dicsőségét * hirdetik az egek.",
+                    "responseRef": "2a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Isten dicsőségét az egek hirdetik, * a mennybolt vallja kezének művét.<br>\nEzt harsogja át egyik nap a másiknak, * erre oktatja éj az éjszakát.",
+                        "Nem olyan hang ez, nem olyan beszéd, * hogy meg ne értenéd szavát.<br>\nMinden földre elhat szózatuk, * a földkerekség végéig eljut igéjük."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Istenünk dicsőségét * hirdetik az egek.</b> (2a. vers.)<br>\nElőénekes: Isten dicsőségét az egek hirdetik, * a mennybolt vallja kezének művét.<br>\nEzt harsogja át egyik nap a másiknak, * erre oktatja éj az éjszakát.<br>\nHívek: <b>Istenünk dicsőségét * hirdetik az egek.</b><br>\nE: Nem olyan hang ez, nem olyan beszéd, * hogy meg ne értenéd szavát.<br>\nMinden földre elhat szózatuk, * a földkerekség végéig eljut igéjük.<br>\nH: <b>Istenünk dicsőségét * hirdetik az egek.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Zsid 4,12",
+                    "text": "Isten szava élő és átható, * megítéli a gondolatot és szándékot szívünk mélyén. Zsid 4,12 – 9. tónus.",
+                    "tone": "9",
+                    "teaser": "Isten szava élő és átható, * megítéli a gondolatot és szándékot szívünk mélyén.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 11,37-41",
+                    "teaser": "Jézus elítéli azokat, akik a külső látszatra sokat adnak, de a belső, lelki tisztasággal nem törődnek. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Egyik beszéde alkalmával meghívta Jézust egy farizeus, hogy étkezzék nála. Ő el is ment, és asztalhoz telepedett.<br>\nAmikor a farizeus látta, hogy Jézus étkezés előtt nem mosott kezet, megütközött rajta.\nAz Úr ekkor így szólt hozzá: „Ti, farizeusok, tisztán tartjátok ugyan a pohár és a tál külsejét, de belül tele vagytok rablással és gonoszsággal. Esztelenek! Hát nem az alkotta a belsőt, aki a külsőt is? Adjátok inkább oda a rászorulóknak azt, amitek van, és akkor majd mindjárt tiszták lesztek egészen!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

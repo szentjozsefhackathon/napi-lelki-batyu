@@ -157,6 +157,121 @@
             "dayOfPenance": 1,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2025-09-12",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "23",
+            "dayofWeek": 5,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "8",
+            "required": "1",
+            "name": "Szűz Mária szent neve, rendünk titulusa",
+            "readingsBreviarId": "12.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "ünnep",
+            "title": "Szűz Mária szent neve, rendünk titulusa (ünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "8",
+                    "#text": "Szűz Mária"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "schp",
+                "who": [
+                    "Piaristák"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "readingsId": "09-12",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Piaristák: Szűz Mária szent neve, rendünk titulusa; ünnep."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Sir 24,23-31",
+                    "teaser": "Mária reménységünk az életre és minden erényre.",
+                    "title": "OLVASMÁNY Sirák fia könyvéből",
+                    "text": "Jó illatot fakasztok én, mint a szőlőtő, és virágaimból pompás, dús gyümölcs terem.<br>\nAnyja vagyok én a szép szeretetnek, az istenfélelemnek, a hitnek és a szent reménynek.<br>\nNálam van az út és az igazság minden kegyelme, nálam az élet és erény minden reménye.<br>\nJertek hozzám mind, akik megkívántok engem, és teljetek el gyümölcseimmel.<br>\nMert lelkem édesebb a méznél, és birtoklásom a lépes méznél!<br>\nEmlékezetem él minden idők nemzedékeiben.<br>\nAkik engem esznek, még inkább éheznek, akik engem isznak, még inkább szomjaznak.<br>\nAki reám hallgat, meg nem szégyenül, akik értem fáradnak, nem esnek bűnbe.<br>\nAkik fényt derítenek rám, örök életet nyernek.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Gal 4,4-7",
+                    "teaser": "Isten elküldte Fiát, aki asszonytól született.",
+                    "title": "SZENTLECKE Szent Pál apostolnak a galatákhoz írt leveléből",
+                    "text": " Testvéreim! <br>\nAmikor elérkezett az idők teljessége, Isten elküldte Fiát, aki asszonytól született, alávetette magát a mózesi törvénynek, hogy felszabadítson minket a törvény szolgaságából, és a fogadott fiúságot elnyerjük.<br>\nMivel pedig Isten fiai vagyunk, Isten szívünkbe elküldte Fiának Lelkét, aki ezt kiáltja: „Abba! Atyám!”<br>\nNem vagy tehát többé szolga, hanem fiú, és ha fiú, akkor Isten kegyelméből örökös is.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Ef 1,3-6.11-12",
+                    "teaser": "Isten Krisztusban választott ki minket a világ teremtése előtt, hogy fogadott fiakká legyünk.",
+                    "title": "SZENTLECKE Szent Pál apostolnak az efezusiakhoz írt leveléből",
+                    "text": "Testvéreim!<br>\nÁldott legyen az Isten, Urunk, Jézus Krisztus Atyja, aki Lelkének minden mennyei áldásával a szeretetben megáldott minket Krisztus által. Őbenne választott ki minket a világ teremtése előtt, hogy szentek és feddhetetlenek legyünk színe előtt. Szeretetből eleve arra rendelt minket, hogy akaratának tetszése szerint Jézus Krisztus által fogadott fiakká legyünk, és magasztaljuk fölséges kegyelmét, amellyel szeretett Fiában jóságosan megajándékozott minket.<br>\nŐbenne nyertük el mi is az örökséget annak rendelése szerint, aki mindent szabad elhatározásából tesz. Szolgáljunk hát fölsége dicsőségére, mi, akik már korábban is Krisztusba vetettük reményünket.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "1Sám 2,1.4-5.6-7.8abcd vagy Lk 1,46-47.48-49.50-51.52-53.54-55",
+                    "teaser": "Válasz: <b>Szívem ujjong az Úrban, * megváltó Istenemben.</b> Vö. 1a. vers.",
+                    "text": "Válasz: <b>Szívem ujjong az Úrban, * megváltó Istenemben.</b> Vö. 1a. vers.<br>\nElőénekes: Szívem ujjong az Úrban, * erővel tölt el Istenem. <br>\nEllenségeimmel bátran szembeszállok * mert örvendezem segítségeden.<br>\nHívek: Szívem ujjong az Úrban, * megváltó Istenemben.<br>\nE: A hatalmasok íja eltörött, * a gyengéket azonban erő övezi. <br>\nKenyérért szegődnek el, kik azelőtt bővelkedtek, * jóllakhatnak, akik nélkülöztek.<br>\nAnya lesz, kinek nem volt gyermeke, * erőtlenné válik a nagy családú.<br>\nH: Szívem ujjong az Úrban, * megváltó Istenemben.<br>\nE: Az Úr adja a halált és az életet, * letaszít az alvilágra és felhoz onnan.<br>\nAz Úr tesz szegénnyé és ő tesz gazdaggá, * ő az, aki megaláz és felmagasztal.<br>\nH: Szívem ujjong az Úrban, * megváltó Istenemben.<br>\nE: Fölemeli a porból a rászorulót, * a sárból a szegényt fölsegíti.<br>\nA fejedelmek sorába ülteti, * a dicsőség trónusára.<br>\nH: Szívem ujjong az Úrban, * megváltó Istenemben.<br><br>\n\n<i>vagy</i><br>\nVálasz: <b>Boldog vagy, Szűz Mária, * mert az örök Atya szent Fiát te hordoztad!</b><br>\nElőénekes: Magasztalja lelkem az Urat, * és szívem ujjong üdvözítő Istenemben.<br>\nHívek: Boldog vagy, Szűz Mária, * mert az örök Atya szent Fiát te hordoztad!<br>\nE: Tekintetre méltatta alázatos szolgálóleányát: * Íme, ezentúl boldognak hirdetnek az összes nemzedékek,<br>\nmert nagyot művelt velem ő, aki Hatalmas: * ő, akit Szentnek hívunk.<br>\nH: Boldog vagy, Szűz Mária, * mert az örök Atya szent Fiát te hordoztad!<br>\nE: Nemzedékről nemzedékre megmarad irgalma azokon, * akik istenfélők.<br>\nCsodát művelt erős karjával: * a kevélykedőket széjjelszórta.<br>\nH: Boldog vagy, Szűz Mária, * mert az örök Atya szent Fiát te hordoztad!<br>\nE: Hatalmasokat elűzött trónjukról, * kicsinyeket pedig felmagasztalt;<br>\naz éhezőket minden jóval betölti, * a gazdagokat elbocsátja üres kézzel.<br>\nH: Boldog vagy, Szűz Mária, * mert az örök Atya szent Fiát te hordoztad!<br>\nE: Gondjába vette gyermekét, Izraelt: * megemlékezett irgalmáról,<br>\nmelyet atyáinknak hajdan megígért, * Ábrahámnak és utódainak mindörökké.<br>\nH: Boldog vagy, Szűz Mária, * mert az örök Atya szent Fiát te hordoztad!",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "teaser": "<i>vagy</i><br>\nSzülésed után szeplőtelen szűz maradtál; * Istennek szent anyja, könyörögj érettünk. – 7b. t.<br>\n<i>vagy</i><br>\nBoldog vagy, Szűz Mária, † mert hitted, hogy beteljesedik mindaz, * amit az Úr mondott néked. – 5.t.",
+                    "text": "<i>vagy</i><br>\nSzülésed után szeplőtelen szűz maradtál; * Istennek szent anyja, könyörögj érettünk. – 7b. t.<br>\n<i>vagy</i><br>\nBoldog vagy, Szűz Mária, † mert hitted, hogy beteljesedik mindaz, * amit az Úr mondott néked. – 5.t.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 1,26-38",
+                    "teaser": "Üdvöz légy, Mária, kegyelemmel teljes! Az Úr veled van! ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Abban az időben Isten elküldte Gábor angyalt Galilea Názáret nevű városába egy szűzhöz, aki jegyese volt egy férfinak, a Dávid házából való Józsefnek. A szűz neve Mária volt. Az angyal belépett hozzá és így szólt: „Üdvöz légy, kegyelemmel teljes! Az Úr veled van! Áldottabb vagy te minden asszonynál!” Ennek hallatára Mária zavarba jött, és gondolkodóba esett, hogy miféle köszöntés ez.<br>\nAz angyal azonban folytatta: Ne félj, Mária! Hisz kegyelmet találtál Istennél! Mert íme, gyermeket fogansz méhedben és fiút szülsz, s Jézusnak fogod őt nevezni! Nagy lesz ő: a Magasságbeli Fiának fogják hívni. Az Úristen neki adja atyjának, Dávidnak trónját. Uralkodni fog Jákob házán mindörökké, és uralmának soha nem lesz vége!<br>\nMária ekkor megkérdezte az angyalt: „Hogyan történhet meg ez, amikor én férfit nem ismerek?” <br>Az angyal ezt válaszolta neki: „A Szentlélek száll le rád, és a Magasságbeli ereje borít be árnyékával. Ezért szent lesz az, ki tőled születik: Isten Fiának fogják őt hívni. Lásd, rokonod, Erzsébet is gyermeket fogant öregségében, sőt, már a hatodik hónapban van, bár magtalannak tartják az emberek. Istennél semmi sem lehetetlen.”<br>\nErre Mária így szólt: „Íme, az Úr szolgálóleánya: történjék velem szavaid szerint!” Ezután az angyal eltávozott",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "egyetemes könyörgések",
+                    "title": "28. A BOLDOGSÁGOS SZŰZ MÁRIÁRÓL",
+                    "text": "Pap: Imádkozzunk, testvéreim, a Boldogságos Szűzanyával együtt, mert ha ő velünk imádkozik, szent Fia bizonnyal meghallgatja kéréseinket!<br>\n<br>\nLektor: 1. Urunk, te Szűz Anyádat rendelted Egyházad anyjává. Az ő közbenjárására tartsd meg a szent hitben N. pápánkat, N. főpásztorunkat, a püspökök testületét, papjainkat és az egész hívő népet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Urunk, Szűz Anyád a világ királynője. Az ő közbenjárására add meg, hogy az emberek békében és boldogságban éljenek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Urunk, Szűz Anyád a mi nagyasszonyunk és patrónánk. Az ő közbenjárására add meg, hogy nemzetünk békében és egyetértésben gyarapodjék és boldoguljon!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Urunk, Szűz Anyád a mi édes reménységünk. Az ő közbenjárására nyerjen védelmet az erőtlen és az elhagyott, találjon rá az igazságra a tévelygő, és térjen hozzád a bűnös!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Urunk, Szűz Anyád a mennyország ajtaja. Az ő közbenjárására engedd el (N. testvérünk és összes) elhunyt testvéreink hátralevő büntetését, és vezesd be őket az örök életre!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, szálljon fel imádságunk dicsőséges trónusodhoz, és ne engedd, hogy csalódottan, üres kézzel távozzunk! Szűz Anyádnak, mennyei édesanyánknak közbenjárására hallgasd meg kéréseinket! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                    "intro": "Imádkozzunk, testvéreim, a Boldogságos Szűzanyával együtt, mert ha ő velünk imádkozik, szent Fia bizonnyal meghallgatja kéréseinket!",
+                    "prayers": [
+                        "Urunk, te Szűz Anyádat rendelted Egyházad anyjává. Az ő közbenjárására tartsd meg a szent hitben N. pápánkat, N. főpásztorunkat, a püspökök testületét, papjainkat és az egész hívő népet!",
+                        "Urunk, Szűz Anyád a világ királynője. Az ő közbenjárására add meg, hogy az emberek békében és boldogságban éljenek!",
+                        "Urunk, Szűz Anyád a mi nagyasszonyunk és patrónánk. Az ő közbenjárására add meg, hogy nemzetünk békében és egyetértésben gyarapodjék és boldoguljon!",
+                        "Urunk, Szűz Anyád a mi édes reménységünk. Az ő közbenjárására nyerjen védelmet az erőtlen és az elhagyott, találjon rá az igazságra a tévelygő, és térjen hozzád a bűnös!",
+                        "Urunk, Szűz Anyád a mennyország ajtaja. Az ő közbenjárására engedd el (N. testvérünk és összes) elhunyt testvéreink hátralevő büntetését, és vezesd be őket az örök életre!"
+                    ],
+                    "outro": "Urunk, szálljon fel imádságunk dicsőséges trónusodhoz, és ne engedd, hogy csalódottan, üres kézzel távozzunk! Szűz Anyádnak, mennyei édesanyánknak közbenjárására hallgasd meg kéréseinket! Aki élsz és uralkodol mindörökkön örökké.",
+                    "propria": "szentek könyörgéseiből"
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 1,26-38 vagy Lk 1,39-47",
+                    "teaser": "Nagy dolgokat művelt a Hatalmas Isten, felmagasztalta az alázatosakat. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Azokban a napokban Mária útra kelt, és a hegyek közé, Júda egyik városába sietett. Belépett Zakariás házába, és köszöntötte Erzsébetet. Amikor Erzsébet meghallotta Mária köszöntését, szíve alatt megmozdult a magzat, és a Szentlélek betöltötte Erzsébetet.\nHangos szóval így kiáltott: „Áldott vagy te az asszonyok között, és áldott a te méhednek gyümölcse! De hogyan lehet az, hogy Uramnak anyja látogat el hozzám? Mert íme, amikor fülembe csendült köszöntésed szava, örvendezve felujjongott méhemben a magzat!\nBoldog, aki hitt annak beteljesedésében, amit az Úr mondott neki!”<br>\nMária megszólalt: „Magasztalja lelkem az Urat, és szívem ujjong megváltó Istenemben!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": ""
         }
     ],
     "notes": []

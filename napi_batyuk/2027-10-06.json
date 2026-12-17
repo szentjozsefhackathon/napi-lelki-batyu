@@ -276,6 +276,92 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-10-06",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "27",
+            "dayofWeek": 3,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Az Úr Jézus Öt Sebéről nevezett Szent Mária Franciska, szűz A III. Rendből",
+            "readingsBreviarId": "6.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Az Úr Jézus Öt Sebéről nevezett Szent Mária Franciska, szűz A III. Rendből",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "11",
+                    "#text": "szüzek"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK273Szerda",
+            "readingsId": "10-06",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Az Úr Jézus Öt Sebéről nevezett Szent Mária Franciska, szűz A III. Rendből; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Jón 4,1-11",
+                    "teaser": "Jónás méltatlankodik, hogy az Úr megkönyörült Ninivén, a bűnös városon;Isten azonban kioktatja Jónást. ",
+                    "title": "OLVASMÁNY Jónás próféta könyvéből",
+                    "text": "Ninive lakóinak megtérése és az Úr nagy irgalma miatt Jónás nagyon méltatlankodott. Könyörögve fordult az Úrhoz:<br>\n„Uram, vajon nem erre gondoltam-e akkor, amikor még otthon voltam?<br>\nVajon nem ezért menekültem Tarzisz felé?<br>\nTudtam ugyanis, hogy te kegyes és irgalmas Isten vagy, türelmes és nagy irgalmú, aki kész vagy feledni a büntetést. Így hát, Uram, tégy jót velem, és vedd el az életem, mert jobb nekem a halál, mint az élet.”<br>\nAz Úr megkérdezte tőle: „Azt hiszed, hogy jogos a haragod?” <br>\nJónás kiment a városból, és a várostól keletre letelepedett. Hajlékot épített magának. Annak árnyékában ült, és figyelte, hogy mi történik majd a várossal. Az Úr, az Isten, repkénybokrot növesztett oda, hogy árnyék födje Jónás fejét, mert már bágyadt volt nagyon. A repkény láttán viszont Jónás igen megörvendezett.<br>\nAz Úr azonban másnap reggel férget bocsátott a repkényre. A féreg megszúrta a repkény gyökerét, úgyhogy az elszáradt. A tájra napkeletkor forró szelet bocsátott az Úr, s a tűző napsugár már igen sütötte Jónás fejét. Fojtó melegség szállta meg, és nem kívánt már élni sem. Így sóhajtozott: „Az életnél jobb már nekem a halál!”<br>\nEkkor az Úr így szólt Jónáshoz: „Azt hiszed, hogy jogos a haragod a repkény miatt?” <br>\nJónás így válaszolt: „Igen, jogos a haragom mindhalálig!”<br>\nErre az Úr azt mondta: „Te most bánkódsz a repkény miatt? Pedig nem te gondoztad, és nem te nevelted! Lám, az egyik éjjel kivirult, a másik éjjel elpusztult. Én pedig ne kíméljem Ninivét, a népes várost, amelyben százhúszezer olyan ember él, aki még azt sem tudja, hol keresse jobb vagy bal kezét? És még mennyi a jószág? (Én ezért szánom Ninivét.)”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 85,3-6.9-10",
+                    "response": "Jóságos Uram, Istenem, * te irgalmas vagy hozzám!",
+                    "responseRef": "15b. vers",
+                    "tone": null,
+                    "verses": [
+                        "Könyörülj rajtam, Uram, * mert egész nap hozzád kiáltok.<br>\nTedd vidámmá szolgád lelkét, * hiszen hozzád emelem a szívem.",
+                        "Uram, te szelíd és jóságos vagy, * nagy irgalmú mindazokhoz, akik hívnak téged.<br>\nHallgasd meg, Uram, imádságom, * figyelj könyörgésem szavára.",
+                        "Térjen hozzád minden nemzet, melyet csak alkottál, † boruljanak le előtted, Uram, * és magasztalják nevedet,<br>\nmert nagy vagy, és csodákat művelsz: * te vagy Isten egyes-egyedül."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Jóságos Uram, Istenem, * te irgalmas vagy hozzám!</b> (15b. vers.)<br>\nElőénekes: Könyörülj rajtam, Uram, * mert egész nap hozzád kiáltok.<br>\nTedd vidámmá szolgád lelkét, * hiszen hozzád emelem a szívem.<br>\nHívek: <b>Jóságos Uram, Istenem, * te irgalmas vagy hozzám!</b><br>\nE: Uram, te szelíd és jóságos vagy, * nagy irgalmú mindazokhoz, akik hívnak téged.<br>\nHallgasd meg, Uram, imádságom, * figyelj könyörgésem szavára.<br>\nH: <b>Jóságos Uram, Istenem, * te irgalmas vagy hozzám!</b><br>\nE: Térjen hozzád minden nemzet, melyet csak alkottál, † boruljanak le előtted, Uram, * és magasztalják nevedet,<br>\nmert nagy vagy, és csodákat művelsz: * te vagy Isten egyes-egyedül.<br>\nH: <b>Jóságos Uram, Istenem, * te irgalmas vagy hozzám!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Róm 8,15",
+                    "text": "Megkaptátok a fogadott fiúság Lelkét, * általa így szólítjuk Istent: „Abba, Atyánk!” Róm 8,15 – 10. tónus.",
+                    "tone": "10",
+                    "teaser": "Megkaptátok a fogadott fiúság Lelkét, * általa így szólítjuk Istent: „Abba, Atyánk!”",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 11,1-4",
+                    "teaser": "Ma Lukács evangéliumából halljuk az Úr imádságának egy rövidebb változatát; a hosszabbat a Máté-evangélium közli. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Történt egyszer, hogy Jézus éppen befejezte imádságát: Ekkor egyik tanítványa arra kérte: „Uram, taníts meg minket imádkozni, mint ahogy János is tanította imádkozni tanítványait.” Jézus erre így szólt hozzájuk: „Amikor imádkoztok, ezt mondjátok:<br>\nAtyánk! Szenteltessék meg a te neved.<br>\nJöjjön el a te országod.<br>\nMindennapi kenyerünket add meg nekünk ma.<br>\nBocsásd meg vétkeinket, miképpen mi is megbocsátunk minden ellenünk vétőnek.<br>\nÉs ne vígy minket kísértésbe.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

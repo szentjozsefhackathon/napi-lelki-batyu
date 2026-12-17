@@ -142,6 +142,98 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-07-01",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "13",
+            "dayofWeek": 3,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Realino Szent Benardin, Régis Szent János Ferenc és de Geronimo Szent Ferenc; Boldog Maunoir Julián és Boldog Baldinucci Antal, áldozópapok",
+            "readingsBreviarId": "1.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Realino Szent Benardin, Régis Szent János Ferenc és de Geronimo Szent Ferenc; Boldog Maunoir Julián és Boldog Baldinucci Antal, áldozópapok",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "14",
+                    "#text": "több lelkipásztor"
+                },
+                {
+                    "@Id": "19",
+                    "#text": "jótékonykodó férfiak"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK133Szerda",
+            "readingsId": "07-01",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Realino Szent Benardin, Régis Szent János Ferenc és de Geronimo Szent Ferenc; Boldog Maunoir Julián és Boldog Baldinucci Antal, áldozópapok; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Ám 5,14-15.21-24",
+                    "teaser": "Az Úr megkönyörül népén, de őszinte megtérést kíván. ",
+                    "title": "OLVASMÁNY Ámosz próféta könyvéből",
+                    "text": "A hűtlen népet prófétája által így inti az Úr:<br>\nA jót keressétek, ne a rosszat, és akkor élni fogtok; és veletek lesz az Úr, a Seregek Istene, úgy, amint valljátok.<br>\nGyűlöljétek a rosszat, szeressétek a jót, juttassátok diadalra az igazságot, amikor ítélkeztek; így talán megkönyörül az Úr, a Seregek Istene József maradékán.<br>\nGyűlölöm és elvetem ünnepeiteket, ünnepségeitek nem tetszenek nekem.<br>\nHa egészen elégő áldozatokat mutattok be nekem: ajándékaitokat el nem fogadom; rá sem tekintek a békeáldozatra, amelyet hizlalt állatokból mutattok be.<br>\nVidd el előlem énekeid zaját, hárfád zenéjét meg nem hallgatom.<br>\nMint a víz, áradjon inkább az igazság, mint a sebes patak az igazságosság.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 49,7.8-9.10-11.12-13.16bc-17",
+                    "response": "Aki szeplőtelenül járja az élet útját, * annak mutatom meg az Isten üdvösségét.",
+                    "responseRef": "23b. vers",
+                    "tone": "9",
+                    "verses": [
+                        "Halljad, én népem, hadd szóljak: † Én vagyok Isten, a te Istened, * Izrael, ellened tanúskodom.",
+                        "Nem áldozataid miatt dorgállak meg én, * égőáldozataidat mindig látom.<br>\nNem fogadok el borjakat házadtól, * kecskéket sem kívánok legelődről.",
+                        "Úgyis enyém az erdők minden vadja, * és a hegyeknek ezernyi vadállata.<br>\nIsmerem én az ég minden madarát, * és az enyém, ami csak a réten mozdul.",
+                        "Ha éheznék, nem szólnék neked, * mert enyém a föld és egész teljessége.<br>\nMegeszem talán a bikák húsát, * vagy a bakok vérét iszom?",
+                        "Törvényeimet miért emlegeted, * és miért veszed ajkadra szövetségem?<br>\nHiszen gyűlölöd a törvény fegyelmét, * hátat fordítasz szavaimnak."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Aki szeplőtelenül járja az élet útját, * annak mutatom meg az Isten üdvösségét.</b> (23b. vers. - 9. tónus.)<br>\nElőénekes: Halljad, én népem, hadd szóljak: † Én vagyok Isten, a te Istened, * Izrael, ellened tanúskodom.<br>\nHívek: <b>Aki szeplőtelenül járja az élet útját, * annak mutatom meg az Isten üdvösségét.</b><br>\nE: Nem áldozataid miatt dorgállak meg én, * égőáldozataidat mindig látom.<br>\nNem fogadok el borjakat házadtól, * kecskéket sem kívánok legelődről.<br>\nH: <b>Aki szeplőtelenül járja az élet útját, * annak mutatom meg az Isten üdvösségét.</b><br>\nE: Úgyis enyém az erdők minden vadja, * és a hegyeknek ezernyi vadállata.<br>\nIsmerem én az ég minden madarát, * és az enyém, ami csak a réten mozdul.<br>\nH: <b>Aki szeplőtelenül járja az élet útját, * annak mutatom meg az Isten üdvösségét.</b><br>\nE: Ha éheznék, nem szólnék neked, * mert enyém a föld és egész teljessége.<br>\nMegeszem talán a bikák húsát, * vagy a bakok vérét iszom?<br>\nH: <b>Aki szeplőtelenül járja az élet útját, * annak mutatom meg az Isten üdvösségét.</b><br>\nE: Törvényeimet miért emlegeted, * és miért veszed ajkadra szövetségem?<br>\nHiszen gyűlölöd a törvény fegyelmét, * hátat fordítasz szavaimnak.<br>\nH: <b>Aki szeplőtelenül járja az élet útját, * annak mutatom meg az Isten üdvösségét.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jak 1,18",
+                    "text": "Mennyei Atyánk életre hívott minket az igazság igéje által, * hogy a teremtmények első zsengéje legyünk. Jak 1,18 – 4 g. tónus.",
+                    "tone": "4 g",
+                    "teaser": "Mennyei Atyánk életre hívott minket az igazság igéje által, * hogy a teremtmények első zsengéje legyünk.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 8,28-34",
+                    "teaser": "Jézus kiűzi a gonosz lelket két megszállottból. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Amikor Jézus a Genezáreti-tó keleti partján Gadara vidékére ért, két ördögtől megszállott ember jött vele szemben. A sírboltokból bújtak elő. Már annyira elvadultak, hogy senki se mert arra járni.<br>\nA megszállottak kiáltozni kezdtek: „Mi közünk hozzád, Isten Fia? Azért jöttél ide, hogy idő előtt gyötörj minket?”<br>\nTőlük távol nagy sertéskonda legelészett. Az ördögök arra kérték Jézust: „Ha kiűzöl minket, küldj a sertéskondába.” Erre ezt mondta nekik: „Menjetek!” Azok ki is mentek, és megszállták a sertéseket, mire az egész konda a meredek partról a tóba rohant, és odaveszett.<br>\nA kanászok elfutottak, és a városba érve mindent jelentettek, azt is, ami a megszállottakkal történt. Akkor az egész város kiment Jézus elé, és amint meglátták, kérték, hogy távozzék határukból.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

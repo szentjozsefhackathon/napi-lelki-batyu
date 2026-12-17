@@ -140,6 +140,138 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2025-11-06",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "31",
+            "dayofWeek": 4,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Megemlékezés a három ferences rend elhunytjairól",
+            "readingsBreviarId": "6.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Megemlékezés a három ferences rend elhunytjairól",
+            "colorId": "7",
+            "colorText": "lila|fekete",
+            "comunia": [
+                {
+                    "@Id": "24",
+                    "#text": "halottakért"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK314Csutortok",
+            "readingsId": "11-06",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Megemlékezés a három ferences rend elhunytjairól; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 14,7-12",
+                    "teaser": "Életünkben és halálunkban egyaránt az Úré vagyunk. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nEgyikünk sem él csak önmagának, és egyikünk sem hal meg csak önmagának. Amíg élünk, Istennek élünk, és ha meghalunk, Istennek halunk meg. Tehát akár élünk, akár meghalunk, mindig az Úré vagyunk. Krisztus ugyanis azért halt meg és azért támadt fel, hogy mind a holtaknak, mind az élőknek Ura legyen.<br>\nNe ítéld el tehát testvéredet, és ne vesd meg felebarátodat! Hiszen mindnyájan Isten ítélőszéke elé jutunk. A Szentírásban ugyanis ezt olvassuk:<br>\nAmint igaz, hogy élek – mondja az Úr –, előttem meghajlik minden térd, és minden nyelv magasztalja az Istent.<br>\nTehát mindegyikünk számot ad magáról Istennek.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 26,1.4.13-14",
+                    "response": "Hiszem, hogy meglátom az Úr javait * az élők földjén.",
+                    "responseRef": "13. vers",
+                    "tone": null,
+                    "verses": [
+                        "Világosságom és üdvösségem az Úr, * kitől félnék?<br>\nÉletem oltalmazója az Úr, * kitől rettegnék?",
+                        "Egyet kérek az Úrtól, csak egy a vágyam, * hogy az Úr házában lakjam életem minden napján,<br>\nhogy élvezhessem az Úr örömét, * és szemlélhessem szent templomát.",
+                        "Hiszem, hogy meglátom az Úr javait * az élők földjén.<br>\nRemélj az Úrban, bátran cselekedj, * szíved legyen erős, és bízzál az Úrban."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Hiszem, hogy meglátom az Úr javait * az élők földjén.</b> (13. vers.)<br>\nElőénekes: Világosságom és üdvösségem az Úr, * kitől félnék?<br>\nÉletem oltalmazója az Úr, * kitől rettegnék?<br>\nHívek: <b>Hiszem, hogy meglátom az Úr javait * az élők földjén.</b><br>\nE: Egyet kérek az Úrtól, csak egy a vágyam, * hogy az Úr házában lakjam életem minden napján,<br>\nhogy élvezhessem az Úr örömét, * és szemlélhessem szent templomát.<br>\nH: <b>Hiszem, hogy meglátom az Úr javait * az élők földjén.</b><br>\nE: Hiszem, hogy meglátom az Úr javait * az élők földjén.<br>\nRemélj az Úrban, bátran cselekedj, * szíved legyen erős, és bízzál az Úrban.<br>\nH: <b>Hiszem, hogy meglátom az Úr javait * az élők földjén.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 11,28",
+                    "text": "Jöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: * Én felüdítlek titeket – mondja a mi Urunk. Mt 11,28 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Jöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: * Én felüdítlek titeket – mondja a mi Urunk.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 15,1-10",
+                    "teaser": "A mennyország örül minden megtérő bűnösnek.",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben vámosok és bűnösök jöttek Jézushoz, hogy hallgassák őt. A farizeusok és az írástudók zúgolódtak emiatt, és azt mondták: „Ez szóba áll a bűnösökkel és együtt étkezik velük.”<br>\nJézus erre a következő példabeszédet mondta nekik: „Ha közületek valakinek száz juha van, és egy elvész belőlük, nem hagyja-e ott a kilencvenkilencet, s nem megy-e az elveszett juh után, amíg meg nem találja? Ha megtalálta, örömében vállára veszi, hazasiet vele, összehívja barátait és szomszédait, és azt mondja nekik: »Örüljetek velem, mert megtaláltam elveszett juhomat.« Mondom nektek, éppen így nagyobb öröm lesz a mennyben egy megtérő bűnösön, mint kilencvenkilenc igazon, akinek nincs szüksége megtérésre.<br>\nHa pedig egy asszonynak tíz drachmája van, és elveszít egy drachmát, nem gyújt-e világot, nem sepri-e ki a házát, nem keresi-e gondosan, amíg meg nem találja? És ha megtalálta, összehívja barátnőit meg a szomszédasszonyokat, és azt mondja: »Örüljetek velem, mert megtaláltam elveszett drachmámat.« Mondom nektek, az Isten angyalai is éppen így örülnek majd egy megtérő bűnösnek.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2025-11-06",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "31",
+            "dayofWeek": 4,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "8",
+            "required": "1",
+            "name": "Jézus Társasága minden szentje és boldogja",
+            "readingsBreviarId": "6.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "ünnep",
+            "title": "Jézus Társasága minden szentje és boldogja",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "8",
+                    "#text": "Szűz Mária"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "readingsId": "11-06",
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Jézus Társasága minden szentje és boldogja; ünnep."
+                }
+            ]
         }
     ],
     "notes": []

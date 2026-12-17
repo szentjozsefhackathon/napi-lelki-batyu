@@ -422,6 +422,92 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2025-11-15",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "32",
+            "dayofWeek": 6,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Morano Magdolna szűz",
+            "readingsBreviarId": "15.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Morano Magdolna szűz",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "11",
+                    "#text": "szüzek"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": "az FMA számára emléknap"
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK326Szombat",
+            "readingsId": "11-15",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Boldog Morano Magdolna szűz, az FMA számára emléknap; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bölcs 18,14-16;19,6-9",
+                    "teaser": "Az Ószövetség nagy csodája a Vörös-tengeren való átkelés; a gonoszok meghaltak, a választott nép szíve pedig gyermeki örömre gyulladt, és új életre támadt. ",
+                    "title": "OLVASMÁNY a Bölcsesség könyvéből",
+                    "text": "Így szól az örök Bölcsesség: Mialatt mély csend borult mindenre, és az éjszaka sietős útja közepén tartott, mindenható igéd, Urunk, királyi trónjáról eljött közénk. Mint harcos állt a pusztulásra szánt föld közepén. Változhatatlan szent parancsodat hordozta éles pallos gyanánt. Minden gonoszt megölt. A földön állt, de égig ért. A tengeren való átvonulás napján az egész teremtés újjá alakult: parancsaid szolgálatára minden készen állt, hogy gyermekeid sértetlenül megmaradjanak. Felhő árnyéka védte Isten népe táborát, és ahol víz állott még előbb, ott száraz föld bukkant elő: jól járható út nyílt nekik a Vörös-tengeren, és zöld mező a tengermélység kellős közepén. Oltalmad védte népedet, míg mindenki átvonult, és bámulhatta nagy csodáidat. Úgy ugrándoztak, mint mezőn a bárány vagy csikó, és magasztaltak, Urunk, téged: Megmentőjüket.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 104,2-3.36-37.42-43",
+                    "response": "Emlékezzetek a számos csodára, * melyet az Isten művelt!",
+                    "responseRef": "5a. Vers",
+                    "tone": null,
+                    "verses": [
+                        "Énekeljetek és zsoltárt zengjetek neki, * emlegessétek minden csodáját!<br>\nDicsekedjetek az ő szent nevével, * az Urat kereső szívek örvendezzenek!",
+                        "Egyiptomban minden elsőszülöttet megölt, * minden zsengéjét a férfinemnek.<br>\nKivezette őket arannyal, ezüsttel megrakottan, * és a törzsek között egy sem volt beteg.",
+                        "Mert szent ígéretéről megemlékezett, * amelyet szolgájának, Ábrahámnak tett.<br>\nÖrvendezés között vezette ki népét, * és választottait ujjongás között."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Emlékezzetek a számos csodára, * melyet az Isten művelt!</b> (5a. Vers.)<br>\nVagy: <b>Alleluja.</b><br>\nElőénekes: Énekeljetek és zsoltárt zengjetek neki, * emlegessétek minden csodáját!<br>\nDicsekedjetek az ő szent nevével, * az Urat kereső szívek örvendezzenek!<br>\nHívek: <b>Emlékezzetek a számos csodára, * melyet az Isten művelt!</b><br>\nVagy: Alleluja.<br>\nE: Egyiptomban minden elsőszülöttet megölt, * minden zsengéjét a férfinemnek.<br>\nKivezette őket arannyal, ezüsttel megrakottan, * és a törzsek között egy sem volt beteg.<br>\nH: <b>Emlékezzetek a számos csodára, * melyet az Isten művelt!</b><br>\nVagy: Alleluja.<br>\nE: Mert szent ígéretéről megemlékezett, * amelyet szolgájának, Ábrahámnak tett.<br>\nÖrvendezés között vezette ki népét, * és választottait ujjongás között.<br>\nH: <b>Emlékezzetek a számos csodára, * melyet az Isten művelt!</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "2Tessz 2,14",
+                    "text": "Az evangéliumban Isten meghívott minket, * hogy Urunk, Jézus Krisztus dicsőségéből részt adjon nékünk. 2Tessz 2,14 – 5. tónus.",
+                    "tone": "5",
+                    "teaser": "Az evangéliumban Isten meghívott minket, * hogy Urunk, Jézus Krisztus dicsőségéből részt adjon nékünk.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 18,1-8",
+                    "teaser": "Isten meghallgatja azokat, akik őt állhatatosan kérik. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből ",
+                    "text": "Abban az időben: Jézus példabeszédet mondott arról, hogy szüntelenül kell imádkoznunk és nem szabad belefáradnunk. Így szólt: „Az egyik városban élt egy bíró, aki Istentől nem félt és embertől nem tartott. Élt abban a városban egy özvegyasszony is. Ez elment hozzá, és kérte: »Szolgáltass nekem igazságot ellenfelemmel szemben.« A bíró egy ideig vonakodott, aztán mégis így szólt magában: »Noha Istentől nem félek, embertől nem tartok, de ez az özvegy annyira terhemre van, hogy igazságot szolgáltatok neki, mert a végén még nekem jön és megver.«” Az Úr így szólt: „Hallottátok, hogy mit mond az igazságtalan bíró. Vajon Isten nem szolgáltat igazságot választottjainak, akik éjjel-nappal hozzá folyamodnak? Talán megvárakoztatja őket? Mondom nektek, hamarosan igazságot szolgáltat nekik. Csak az a kérdés, hogy amikor az Emberfia eljön, talál-e hitet a földön?”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

@@ -147,6 +147,56 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-01-29",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "3",
+            "dayofWeek": 4,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "8",
+            "required": "1",
+            "name": "Freinademetz Szent József áldozópap",
+            "readingsBreviarId": "29.1.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "ünnep",
+            "title": "Freinademetz Szent József áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                },
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "svd",
+                "who": [
+                    "Verbiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "readingsId": "01-29",
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Verbiták: Freinademetz Szent József áldozópap; ünnep."
+                }
+            ]
         }
     ],
     "notes": []

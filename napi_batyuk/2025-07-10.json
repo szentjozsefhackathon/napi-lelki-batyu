@@ -140,6 +140,148 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2025-07-10",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "14",
+            "dayofWeek": 4,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Giuliani Szent Veronika, szűz a II. Rendből",
+            "readingsBreviarId": "10.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Giuliani Szent Veronika, szűz a II. Rendből",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "11",
+                    "#text": "szüzek"
+                },
+                {
+                    "@Id": "12",
+                    "#text": "apáca"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK144Csutortok",
+            "readingsId": "07-10",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Giuliani Szent Veronika, szűz a II. Rendből; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Ter 44,18-21.23b-29;45,1-5",
+                    "teaser": "Józsefet a Gondviselés vezérelte Egyiptomba,hogy általa meneküljenek meg testvérei. ",
+                    "title": "OLVASMÁNY Mózes első könyvéből",
+                    "text": "Amikor a kis Benjámin zsákjában megtalálták az ezüst poharat, Júda közelebb lépett Józsefhez, és bizalommal így szólt: „Kérlek, uram, hadd szóljon szolgád egy szót hozzád! Ne haragudj szolgádra, hiszen te egyenlő vagy a fáraóval. Amikor uram azt kérdezte szolgáitól, hogy van-e atyátok vagy testvéretek, mi azt feleltük az én uramnak: »Van nekünk egy idős atyánk és egy fiatal öcsénk, aki az ő öregségében született. Ennek a bátyja meghalt, így egyedül maradt meg anyjától, és atyja nagyon szereti.« Te akkor azt mondtad szolgáidnak: »Hozzátok el hozzám, hadd lássam saját szememmel! Ha legkisebb öcsétek nem jön el veletek, többé nem kerülhettek a színem elé.«<br>\nMi akkor fölmentünk atyánkhoz, a te szolgádhoz, és elmondtuk neki az én uram szavait. Amikor aztán azt mondta atyánk: »Menjetek, vegyetek egy kis élelmet!« – mi azt válaszoltuk neki: »Nem mehetünk. Csak ha velünk jön a legkisebb öcsénk is, akkor megyünk el; mert a színe elé se juthatunk annak az embernek, ha a legkisebb öcsénk nem lesz velünk.« Erre azt mondta atyánk: »Ti is tudjátok, hogy csak két fiam született attól a feleségemtől. Az egyik eltávozott tőlem, és én azt gondoltam, bizonyára vadállat tépte szét. Nem is láttam többé a mai napig. Ha ezt is elviszitek tőlem, és valami baj éri, ősz fejemet a bánattal ti juttatjátok a sírba.«”<br>\nEkkor József már nem tudta magát tovább türtőztetni a körülötte álló sok ember előtt, ezért megparancsolta: „Menjen ki mindenki!” Nem is maradt senki vele, amikor József megismertette magát testvéreivel.<br>\nAztán hangos sírásra fakadt, úgyhogy meghallották az egyiptomiak, sőt meghallotta a fáraó háza is. József azt mondta testvéreinek: „Én vagyok József. Él-e még atyám?” De testvérei úgy megrémültek, hogy felelni sem tudtak.<br>\nAkkor József azt mondta testvéreinek: „Jöjjetek közelebb hozzám!” Amikor közelebb léptek, azt mondta: „Én vagyok József, a ti testvéretek, akit eladtatok Egyiptomba. De most már ne bánkódjatok, és ne rémüldözzetek, hogy engem eladtatok, mert azért küldött ide az Isten előttetek, hogy életben maradjatok.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 104,16-17.18-19.20-21",
+                    "response": "Emlékezzetek a csodás tettekre, * melyeket Isten művelt.",
+                    "responseRef": "5a. vers",
+                    "tone": "8 G",
+                    "verses": [
+                        "Éhséget támasztott egykor a földön, * és elpusztított minden falat kenyeret.<br>\nDe elküldött előttük egy férfit, Józsefet, * akit rabszolgának adtak el.",
+                        "Lábát bilincsbe verték, * nyakát vasba szorították,<br>\namíg be nem teljesedett, amit mondott, * amíg nem igazolta őt az Úr szava.",
+                        "A király üzent, hogy oldják föl bilincsét, * a népek fejedelme tette szabaddá.<br>\nMegtette őt házának urává, * és minden vagyona fölé rendelte."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Emlékezzetek a csodás tettekre, * melyeket Isten művelt.</b> (5a. vers. - 8 G. tónus.)<br>\nElőénekes: Éhséget támasztott egykor a földön, * és elpusztított minden falat kenyeret.<br>\nDe elküldött előttük egy férfit, Józsefet, * akit rabszolgának adtak el.<br>\nHívek: <b>Emlékezzetek a csodás tettekre, * melyeket Isten művelt.</b><br>\nE: Lábát bilincsbe verték, * nyakát vasba szorították,<br>\namíg be nem teljesedett, amit mondott, * amíg nem igazolta őt az Úr szava.<br>\nH: <b>Emlékezzetek a csodás tettekre, * melyeket Isten művelt.</b><br>\nE: A király üzent, hogy oldják föl bilincsét, * a népek fejedelme tette szabaddá.<br>\nMegtette őt házának urává, * és minden vagyona fölé rendelte.<br>\nH: <b>Emlékezzetek a csodás tettekre, * melyeket Isten művelt.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mk 1,15",
+                    "text": "Közel van az Isten országa, * tartsatok bűnbánatot, és higgyetek az evangéliumban. Mk 1,15 – 2. tónus.",
+                    "tone": "2",
+                    "teaser": "Közel van az Isten országa, * tartsatok bűnbánatot, és higgyetek az evangéliumban.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 10,7-15",
+                    "teaser": "Az apostolok ingyen kapták hatalmukat Istentől.Ingyen kell azt gyakorolniuk. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Jézus e szavakkal küldte a nép közé apostolait:<br>\nMenjetek, és hirdessétek, hogy közel van a mennyek országa! Gyógyítsatok betegeket, támasszatok fel halottakat, tisztítsatok meg leprásokat, és űzzetek ki ördögöket! Ingyen kaptátok, ingyen is adjátok! Ne legyen övetekben se arany, se ezüst, se rézpénz! Ne vigyetek magatokkal úti tarisznyát, se két ruhát, se sarut, se botot! Méltó ugyanis a munkás a kenyerére.<br>\nHa egy városba vagy faluba érkeztek, érdeklődjetek, hogy ki az, aki méltó arra, hogy nála maradjatok, amíg csak el nem távoztok! Amikor pedig beléptek a házba, köszöntsétek a ház népét. Ha érdemes rá a ház, akkor a békétek rászáll; ha pedig érdemtelen, akkor békétek visszaszáll rátok.<br>\nHa valaki nem fogad be titeket, sem szavatokra nem hallgat, akkor menjetek ki a házból, de még a városból is, és rázzátok le a port a lábatokról! Bizony, mondom nektek: Szodoma és Gomorra földjének tűrhetőbb sorsa lesz az ítélet napján, mint annak a városnak.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2025-07-10",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "14",
+            "dayofWeek": 4,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "4",
+            "required": "1",
+            "name": "Rózsadomb: a templom felszentelésének évfordulója",
+            "readingsBreviarId": "10.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "főünnep",
+            "title": "Rózsadomb: a templom felszentelésének évfordulója (főünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "23",
+                    "#text": "templomszentelés"
+                }
+            ],
+            "local": {
+                "scope": "templom",
+                "id": "ofm",
+                "who": [
+                    "Rózsadomb"
+                ],
+                "note": "ferencesek temploma"
+            },
+            "celebrationKey": 2,
+            "readingsId": "07-10",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Rózsadomb: A templom felszentelésének évfordulója, ferencesek temploma; főünnep."
+                },
+                {
+                    "short_title": "info",
+                    "teaser": "Olvasmányok a templomszentelés évfordulójáról.",
+                    "text": "Választható olvasmányok megtalálhatóak: Szentek miseolvasmányai (2001), 555-568. o.",
+                    "title": null
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van"
         }
     ],
     "notes": []

@@ -433,6 +433,92 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-10-31",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "30",
+            "dayofWeek": 6,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Rodríguez Szent Alfonz, szerzetes",
+            "readingsBreviarId": "31.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Rodríguez Szent Alfonz, szerzetes",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK306Szombat",
+            "readingsId": "10-31",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Rodríguez Szent Alfonz, szerzetes; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Fil 1,18b-26",
+                    "teaser": "A keresztény ember számára az élet Krisztus, a halál pedig nyereség. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a filippiekhez írt leveléből",
+                    "text": "Testvéreim! <br>\nMindig örülök, és ezután is örülni fogok, ha azt hallom, hogy valaki Krisztust hirdeti. Tudom ugyanis, hogy ez (az igehirdetés) a ti imádságtok által és Jézus Krisztus Lelkének segítségével üdvösségemre válik.<br>\nAbban bízom és remélek, hogy semmiben sem vallok szégyent. Sőt nyíltan megmondom, hogy Krisztus most is, mint mindig, megdicsőül testemben, akkor is, ha élek, akkor is, ha meghalok. Hiszen számomra az élet Krisztus, a halál pedig nyereség. Ha viszont tovább kell élnem, az gyümölcsöző munkát jelent.<br>\nNem tudom tehát, mit válasszak, mert mind a kettő vonz: Szeretnék elköltözni (e világból), hogy Krisztussal legyek, mert ez mindennél jobb volna. De hogy értetek életben maradjak, arra nagyobb szükség van. Ebben a meggyőződésben biztosra veszem, hogy életben maradok, sőt előrehaladástokra és hitből fakadó örömötökre maradok meg, mindnyájatok javára. Így még több okotok lesz arra, hogy Krisztusban örüljetek, ha majd elmegyek hozzátok.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 41,2.3.5bcd",
+                    "response": "Istent szomjazza lelkem: * az élő Istent.",
+                    "responseRef": "3a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Mint szarvasgím a források vizére, * úgy sóvárog utánad a lelkem, Istenem.",
+                        "Lelkem szomjazik az Isten után, † az élő Isten után, * mikor mehetek, hogy megjelenjek az Isten színe előtt?",
+                        "Arra gondolok, † hogyan mentem be a csodás hajlékba Isten házáig, * miközben ujjongott és énekelt az ünneplő sokaság."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Istent szomjazza lelkem: * az élő Istent.</b> (3a. vers.)<br>\nElőénekes: Mint szarvasgím a források vizére, * úgy sóvárog utánad a lelkem, Istenem.<br>\nHívek: <b>Istent szomjazza lelkem: * az élő Istent.</b><br>\nE: Lelkem szomjazik az Isten után, † az élő Isten után, * mikor mehetek, hogy megjelenjek az Isten színe előtt?<br>\nH: <b>Istent szomjazza lelkem: * az élő Istent.</b><br>\nE: Arra gondolok, † hogyan mentem be a csodás hajlékba Isten házáig, * miközben ujjongott és énekelt az ünneplő sokaság.<br>\nH: <b>Istent szomjazza lelkem: * az élő Istent.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 11,29ab",
+                    "text": "Vegyétek magatokra igámat, és tanuljatok tőlem, * mert szelíd vagyok és alázatos szívű! Mt 11,29ab – 2. tónus.",
+                    "tone": "2",
+                    "teaser": "Vegyétek magatokra igámat, és tanuljatok tőlem, * mert szelíd vagyok és alázatos szívű!",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 14,1.7-11",
+                    "teaser": "A kevélyt megalázzák, az alázatost dicsőségre emelik.<br>Szeretetből tegyük a jót, ne pedig a viszonzás reményében. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Az egyik szombaton Jézus betért egy vezető farizeus házába, hogy nála étkezzék. Amikor észrevette, hogy a meghívottak válogatják az első helyeket, egy példabeszédet mondott nekik.<br>\n„Amikor lakodalomra hívnak, ne ülj az első helyre, mert akadhat a hivatalosak közt nálad előkelőbb is. Ha ez megérkezik, odajön, aki meghívott titeket, és felszólít: »Add át a helyedet neki!« És akkor szégyenszemre az utolsó helyet kell elfoglalnod.<br>\nHa tehát hivatalos vagy valahova, menj el, és foglald el az utolsó helyet, hogy amikor a házigazda odajön, így szóljon hozzád: »Barátom, menj följebb!« Milyen kitüntetés lesz ez számodra a többi vendég előtt! Mert mindazt, aki magát felmagasztalja, megalázzák, aki pedig magát megalázza, azt felmagasztalják.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

@@ -261,6 +261,91 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-03-18",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "4",
+            "dayofWeek": 3,
+            "weekOfPsalter": "4",
+            "season": "6",
+            "seasonText": "nagyböjti idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Hortai Szent Szalvátor szerzetes",
+            "readingsBreviarId": "18.3.",
+            "volumeOfBreviary": "II",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Hortai Szent Szalvátor szerzetes",
+            "colorId": "2",
+            "comunia": [
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "NAB043Szerda",
+            "readingsId": "03-18",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Hortai Szent Szalvátor szerzetes; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Iz 49,8-15",
+                    "teaser": "A választott nép hivatása, hogy megmutassa:milyen az Istennel kötött szövetség. ",
+                    "title": "OLVASMÁNY Izajás próféta könyvéből",
+                    "text": "A szabadulásra váró népnek ezt mondja az Úr:\n„A kegyelem idején meghallgatlak,\na szabadulás napján segítségedre leszek. \nMegőriztelek, és szövetséges néppé tettelek,\nhogy helyreállítsd az országot,\nés birtokodba vedd az elpusztított örökséget;\nhogy azt mondd a foglyoknak: »Menjetek!«,\nés a sötétségben levőknek: »Jöjjetek a világosságra!«\nMinden út mentén legeltetnek majd,\nés minden kopár halmon legelőt találnak.\nNem éheznek és nem szomjaznak,\nforró szél nem éri, és a nap heve nem égeti őket.\nMert aki megkönyörült rajtuk,\naz vezeti, és vizek forrásaihoz tereli őket.\nÚttá teszem nekik a hegyeket, és járhatóvá az ösvényeket.\nÍme, ezek messze távolról jönnek,\nazok északról és a tenger felől,\namazok pedig a déli országokból.\nZengjetek dicséretet, egek, és ujjongj te, föld!\nHegyek, daloljatok örömötökben,\nmert az Úr megvigasztalja népét,\nés megkönyörül szegényein.\nÍgy panaszkodott Sion:\n»Elhagyott az Úr! Megfeledkezett rólam!«\nDe megfeledkezhet-e kisgyermekéről az asszony,\nés megtagadhatja-e szeretetét méhe szülöttétől?\nDe még ha az megfeledkeznék is,\nén akkor sem feledkezem meg rólad.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 144,8-9.13cd-14.17-18",
+                    "response": "Irgalmas a mi Urunk, Istenünk: * könyörületre hajlik szíve.",
+                    "responseRef": "Vö. 8a. vers",
+                    "tone": "5",
+                    "verses": [
+                        "Irgalmas az Úr és kegyelmes, * nagy irgalmú és hosszan tűrő.<br>\nAz Úr mindenkihez jóságos, * és irgalmas minden művéhez.",
+                        "Hűséges az Úr minden szavában, * és tettei szentnek hirdetik.<br>\nAz Úr a botladozót fenntartja, * és fölemeli, akit megaláztak.",
+                        "Igazságos az Úr minden útján, * és szent minden művében.<br>\nKözel az Úr mindazokhoz, akik őt hívják, * akik hozzá kiáltanak igaz szívvel."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Irgalmas a mi Urunk, Istenünk: * könyörületre hajlik szíve.</b> (Vö. 8a. vers. - 5. tónus.)<br>\nElőénekes: Irgalmas az Úr és kegyelmes, * nagy irgalmú és hosszan tűrő.<br>\nAz Úr mindenkihez jóságos, * és irgalmas minden művéhez.<br>\nHívek: <b>Irgalmas a mi Urunk, Istenünk: * könyörületre hajlik szíve.</b><br>\nE: Hűséges az Úr minden szavában, * és tettei szentnek hirdetik.<br>\nAz Úr a botladozót fenntartja, * és fölemeli, akit megaláztak.<br>\nH: <b>Irgalmas a mi Urunk, Istenünk: * könyörületre hajlik szíve.</b><br>\nE: Igazságos az Úr minden útján, * és szent minden művében.<br>\nKözel az Úr mindazokhoz, akik őt hívják, * akik hozzá kiáltanak igaz szívvel.<br>\nH: <b>Irgalmas a mi Urunk, Istenünk: * könyörületre hajlik szíve.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium előtti vers",
+                    "ref": "Jn 11,25a és 26",
+                    "text": "Jézus mondja: † „Én vagyok a feltámadás és az élet, * aki hisz énbennem, nem hal meg örökre.” Jn 11,25a és 26 – 4 g. tónus.",
+                    "tone": "4 g",
+                    "teaser": "Jézus mondja: † „Én vagyok a feltámadás és az élet, * aki hisz énbennem, nem hal meg örökre.”",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 5,17-30",
+                    "teaser": "Úgy kell tisztelnünk a Fiút, ahogyan a mennyei Atyát tiszteljük. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből",
+                    "text": "Egy alkalommal Jézus ezt mondta a zsidóknak: „Az én Atyám szüntelenül munkálkodik, ugyanúgy munkálkodom én is.”<br>\nE szavak hallatára a zsidók még inkább az életére törtek, mert nemcsak a szombati nyugalmat szegte meg, hanem Istent Atyjának mondta, és így egyenlővé tette magát Istennel.<br>\nJézus azonban tovább hirdette: „Bizony, bizony, mondom nektek: a Fiú semmit sem tehet önmagától. Csak azt teheti, amit az Atyánál lát. Amit ugyanis az Atya cselekszik, azt cselekszi a Fiú is. Az Atya szereti a Fiút, és mindent megmutat neki, amit cselekszik. Sőt még nagyobb dolgokat is mutat majd neki, hogy csodálkozzatok rajta. Amint ugyanis az Atya halottakat támaszt föl és kelt életre, úgy a Fiú is életre kelti azokat, akiket akar.<br>\nAz Atya nem ítél meg senkit sem, hanem az ítéletet egészen a Fiúra bízta, hogy mindenki úgy tisztelje a Fiút, ahogyan az Atyát tiszteli. Aki a Fiút nem tiszteli, az nem tiszteli az Atyát sem, aki a Fiút küldte. Bizony, bizony, mondom nektek: aki hallgat az én tanításomra, és hisz abban, aki engem küldött, annak örök élete van, és nem sújtja őt az ítélet, mert már átment a halálból az életre.<br>\nBizony, bizony, mondom nektek: eljön az óra – sőt már itt is van –, amikor a halottak meghallják az Isten Fiának szavát. Meghallják, és életre támadnak. Amint ugyanis az Atyának élete van önmagában, a Fiúnak is megadta, hogy élete legyen önmagában.<br>\nA Fiúnak hatalmat adott arra is, hogy ítéletet tartson, mert ő az Emberfia. Ne csodálkozzatok ezen! Eljön az óra, amikor a halottak meghallják az Isten Fiának szavát, és előjönnek sírjukból. Akik jót cselekedtek, feltámadnak az életre; akik rosszat tettek, feltámadnak a kárhozatra.<br>\nÉn önmagamtól semmit sem tehetek. Amint (Atyámtól) hallom, úgy ítélek; és az én ítéletem igazságos, mert nem a magam akaratát keresem, hanem annak akaratát, aki küldött engem.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

@@ -515,6 +515,182 @@
             "dayOfPenance": 0,
             "gloria": "Dicsőség",
             "credo": "(Hitvallás a székesegyházban van, azon kívül nincs)"
+        },
+        {
+            "dateISO": "2026-10-24",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "29",
+            "dayofWeek": 6,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Szent Annáról nevezett Szent Galvão Antal áldozópap",
+            "readingsBreviarId": "24.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Szent Annáról nevezett Szent Galvão Antal áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 4,
+            "ferialReadingsId": "EVK296Szombat",
+            "readingsId": "10-24",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Szent Annáról nevezett Szent Galvão Antal áldozópap; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Ef 4,7-16",
+                    "teaser": "Krisztus az Egyházfeje; általa növekszik szeretetben az Egyház. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak az efezusiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nMindegyikünk Krisztus ajándékozásának mértéke szerint részesült kegyelemben. Ezért mondja az írás:<br>\nFölment a magasba, magával vitte a foglyokat, s osztott az embereknek ajándékokat.<br>\nAz pedig, hogy fölment, mi mást jelent, mint hogy előbb le is szállt a lenti földi tájakra? Aki leszállt, az emelkedett minden ég fölé, hogy betöltse a mindenséget. Ő némelyeket apostollá, másokat prófétává, ismét másokat evangélistává, pásztorrá és tanítóvá tett, hogy szolgálatuk betöltésére neveljék a szenteket, és fölépítsék Krisztus testét, amíg mindnyájan el nem jutunk a hitben és az Isten Fia megismerésében az egységre, és meglett emberré nem leszünk, elérve Krisztus teljes életkorának mértékére.<br>\nAkkor majd nem leszünk többé kiskorú gyermekek, akiket mindenféle megtévesztő emberi tanítás és tévedésbe ejtő álnokság megingat és magával sodor. Az igazság útján járva szeretetben fogunk élni, hogy egyre inkább összeforrjunk a Fővel: Krisztussal. Ő az, aki az egész testet, (az Egyházat) egybekapcsolja és összetartja a különböző ízületek segítségével és minden tag arányos együttműködésével. Így növekszik Krisztus teste, (az Egyház), és építi fel magát a szeretetben.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 121,1-2.3-4a.4b-5",
+                    "response": "Isten házába indulunk, * örömtől dobban a szívünk.",
+                    "responseRef": "Vö. 1. vers",
+                    "tone": null,
+                    "verses": [
+                        "Örvendeztem, amikor azt mondták nekem, * az Úr házába megyünk.<br>\nÍme, itt állunk már kapuid előtt, * kapuid előtt, ó, Jeruzsálem.",
+                        "Jeruzsálem városa jól megépült, * részei egymáshoz illenek.<br>\nOda járulnak föl a törzsek, * az Úr népének törzsei.",
+                        "Az Úr Izraelnek törvénybe adta, * hogy ott nevére áldást mondjanak,<br>\nmert ott állnak az ítélőszékek, * Dávid házának székei."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Isten házába indulunk, * örömtől dobban a szívünk.</b> (Vö. 1. vers.)<br>\nElőénekes: Örvendeztem, amikor azt mondták nekem, * az Úr házába megyünk.<br>\nÍme, itt állunk már kapuid előtt, * kapuid előtt, ó, Jeruzsálem.<br>\nHívek: <b>Isten házába indulunk, * örömtől dobban a szívünk.</b><br>\nE: Jeruzsálem városa jól megépült, * részei egymáshoz illenek.<br>\nOda járulnak föl a törzsek, * az Úr népének törzsei.<br>\nH: <b>Isten házába indulunk, * örömtől dobban a szívünk.</b><br>\nE: Az Úr Izraelnek törvénybe adta, * hogy ott nevére áldást mondjanak,<br>\nmert ott állnak az ítélőszékek, * Dávid házának székei.<br>\nH: <b>Isten házába indulunk, * örömtől dobban a szívünk.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Ez 33,11",
+                    "text": "Én nem kívánom a bűnös halálát, † mondja a mi Urunk, Istenünk, * hanem hogy a bűnös éljen, és hozzám térjen. Ez 33,11 – 3 a. tónus.",
+                    "tone": "3 a",
+                    "teaser": "Én nem kívánom a bűnös halálát, † mondja a mi Urunk, Istenünk, * hanem hogy a bűnös éljen, és hozzám térjen.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 13,1-9",
+                    "teaser": "Tartsunk mindnyájan bűnbánatot, mert így mentjük meg lelkünket! ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben odajött Jézushoz néhány ember, s azokról a galileaiakról hozott hírt, akiknek vérét Pilátus az áldozat vérével vegyítette.<br>\nErre Jézus megjegyezte: „Azt hiszitek, hogy ezek a galileaiak bűnösebbek voltak, mint a többi galileai, mivel így jártak? Mondom nektek: nem! De ha nem tartotok bűnbánatot, éppúgy elvesztek ti is mindnyájan. Vagy azt gondoljátok, hogy az a tizennyolc ember, akire rádőlt Siloámban a torony és megölte őket, bűnösebbek voltak a Jeruzsálemben élő többi embernél? Mondom nektek: nem! De ha nem tartotok bűnbánatot, éppúgy elvesztek ti is mindnyájan.”<br>\nAztán egy példabeszédet mondott. „Egy embernek fügefa volt a szőlőjében. Kiment, gyümölcsöt keresett rajta, de nem talált. Erre így szólt vincellérjéhez: »Idejárok három év óta, hogy gyümölcsöt keressek ezen a fügefán, de nem találok. Vágd ki! Miért foglalja itt a helyet?« De az így válaszolt: »Uram, hagyd meg még az idén. Körülásom és megtrágyázom, hátha terem majd jövőre. Ha mégsem, akkor kivághatod.«”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2026-10-24",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "29",
+            "dayofWeek": 6,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Guanalla Szent Alajos áldozópap",
+            "readingsBreviarId": "24.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Guanalla Szent Alajos áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "19",
+                    "#text": "jótékonykodó férfiak"
+                },
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": null
+            },
+            "celebrationKey": 5,
+            "ferialReadingsId": "EVK296Szombat",
+            "readingsId": "10-24",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Guanalla Szent Alajos áldozópap; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Ef 4,7-16",
+                    "teaser": "Krisztus az Egyházfeje; általa növekszik szeretetben az Egyház. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak az efezusiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nMindegyikünk Krisztus ajándékozásának mértéke szerint részesült kegyelemben. Ezért mondja az írás:<br>\nFölment a magasba, magával vitte a foglyokat, s osztott az embereknek ajándékokat.<br>\nAz pedig, hogy fölment, mi mást jelent, mint hogy előbb le is szállt a lenti földi tájakra? Aki leszállt, az emelkedett minden ég fölé, hogy betöltse a mindenséget. Ő némelyeket apostollá, másokat prófétává, ismét másokat evangélistává, pásztorrá és tanítóvá tett, hogy szolgálatuk betöltésére neveljék a szenteket, és fölépítsék Krisztus testét, amíg mindnyájan el nem jutunk a hitben és az Isten Fia megismerésében az egységre, és meglett emberré nem leszünk, elérve Krisztus teljes életkorának mértékére.<br>\nAkkor majd nem leszünk többé kiskorú gyermekek, akiket mindenféle megtévesztő emberi tanítás és tévedésbe ejtő álnokság megingat és magával sodor. Az igazság útján járva szeretetben fogunk élni, hogy egyre inkább összeforrjunk a Fővel: Krisztussal. Ő az, aki az egész testet, (az Egyházat) egybekapcsolja és összetartja a különböző ízületek segítségével és minden tag arányos együttműködésével. Így növekszik Krisztus teste, (az Egyház), és építi fel magát a szeretetben.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 121,1-2.3-4a.4b-5",
+                    "response": "Isten házába indulunk, * örömtől dobban a szívünk.",
+                    "responseRef": "Vö. 1. vers",
+                    "tone": null,
+                    "verses": [
+                        "Örvendeztem, amikor azt mondták nekem, * az Úr házába megyünk.<br>\nÍme, itt állunk már kapuid előtt, * kapuid előtt, ó, Jeruzsálem.",
+                        "Jeruzsálem városa jól megépült, * részei egymáshoz illenek.<br>\nOda járulnak föl a törzsek, * az Úr népének törzsei.",
+                        "Az Úr Izraelnek törvénybe adta, * hogy ott nevére áldást mondjanak,<br>\nmert ott állnak az ítélőszékek, * Dávid házának székei."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Isten házába indulunk, * örömtől dobban a szívünk.</b> (Vö. 1. vers.)<br>\nElőénekes: Örvendeztem, amikor azt mondták nekem, * az Úr házába megyünk.<br>\nÍme, itt állunk már kapuid előtt, * kapuid előtt, ó, Jeruzsálem.<br>\nHívek: <b>Isten házába indulunk, * örömtől dobban a szívünk.</b><br>\nE: Jeruzsálem városa jól megépült, * részei egymáshoz illenek.<br>\nOda járulnak föl a törzsek, * az Úr népének törzsei.<br>\nH: <b>Isten házába indulunk, * örömtől dobban a szívünk.</b><br>\nE: Az Úr Izraelnek törvénybe adta, * hogy ott nevére áldást mondjanak,<br>\nmert ott állnak az ítélőszékek, * Dávid házának székei.<br>\nH: <b>Isten házába indulunk, * örömtől dobban a szívünk.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Ez 33,11",
+                    "text": "Én nem kívánom a bűnös halálát, † mondja a mi Urunk, Istenünk, * hanem hogy a bűnös éljen, és hozzám térjen. Ez 33,11 – 3 a. tónus.",
+                    "tone": "3 a",
+                    "teaser": "Én nem kívánom a bűnös halálát, † mondja a mi Urunk, Istenünk, * hanem hogy a bűnös éljen, és hozzám térjen.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 13,1-9",
+                    "teaser": "Tartsunk mindnyájan bűnbánatot, mert így mentjük meg lelkünket! ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben odajött Jézushoz néhány ember, s azokról a galileaiakról hozott hírt, akiknek vérét Pilátus az áldozat vérével vegyítette.<br>\nErre Jézus megjegyezte: „Azt hiszitek, hogy ezek a galileaiak bűnösebbek voltak, mint a többi galileai, mivel így jártak? Mondom nektek: nem! De ha nem tartotok bűnbánatot, éppúgy elvesztek ti is mindnyájan. Vagy azt gondoljátok, hogy az a tizennyolc ember, akire rádőlt Siloámban a torony és megölte őket, bűnösebbek voltak a Jeruzsálemben élő többi embernél? Mondom nektek: nem! De ha nem tartotok bűnbánatot, éppúgy elvesztek ti is mindnyájan.”<br>\nAztán egy példabeszédet mondott. „Egy embernek fügefa volt a szőlőjében. Kiment, gyümölcsöt keresett rajta, de nem talált. Erre így szólt vincellérjéhez: »Idejárok három év óta, hogy gyümölcsöt keressek ezen a fügefán, de nem találok. Vágd ki! Miért foglalja itt a helyet?« De az így válaszolt: »Uram, hagyd meg még az idén. Körülásom és megtrágyázom, hátha terem majd jövőre. Ha mégsem, akkor kivághatod.«”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

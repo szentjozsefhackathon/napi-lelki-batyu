@@ -140,6 +140,264 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-08-26",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "21",
+            "dayofWeek": 4,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Szent Juniper Serra áldozópap és misszionárius",
+            "readingsBreviarId": "26.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Szent Juniper Serra áldozópap és misszionárius",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK214Csutortok",
+            "readingsId": "08-26",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Szent Juniper Serra áldozópap és misszionárius; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Tessz 3,7-13",
+                    "teaser": "Az Úr mindnyájunkat gyarapítson és gazdagítson szeretetben, egymás és mindenki iránt! ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a tesszaloniki hívekhez írt első leveléből",
+                    "text": "Testvéreim! <br>\nMinden bajban és szenvedésben megvigasztal minket a ti hitetek. Most is erőt ad az a tudat, hogy hűségesek vagytok az Úrhoz. Hogyan is róhatnánk le hálánkat Istennek azért a nagy örömért, amellyel örvendezünk miattatok Isten előtt? Éjjel-nappal buzgón imádkozunk, hogy szemtől szembe láthassunk titeket, és megerősíthessünk benneteket a hitben.<br>\nIsten, a mi Atyánk, és Urunk Jézus Krisztus vezesse hozzátok utunkat! Titeket pedig gyarapítson és gazdagítson az Úr a szeretetben egymás és mindenki iránt, mint ahogy mi is szeretünk titeket. Tegye állhatatossá szíveteket, hogy feddhetetlen szentségben állhassatok Istenünk és Atyánk elé, amikor Urunk, Jézus majd eljön, összes szentjének kíséretében.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 89,3-4.12-13.14 és 17",
+                    "response": "Uram, menedékünk lettél * nemzedékről nemzedékre.",
+                    "responseRef": "1. vers",
+                    "tone": null,
+                    "verses": [
+                        "Te a halandót ismét porrá teszed, * így szólsz: „Térjetek vissza, emberek fiai!”<br>\nA te szemedben ezer év, akár a tegnap, * úgy tűnik tova, mint egy őrállás éjszaka.",
+                        "Taníts meg számot vetni napjaink sorával, * hogy bölcsességre neveljük szívünket.<br>\nTérj hozzánk, Urunk, meddig vársz még? * Légy könyörületes szolgáidhoz!",
+                        "Áraszd ránk irgalmadat, * hogy mindenkor örvendjünk és ujjongjunk!<br>\nRagyogjon fölöttünk Urunknak, Istenünknek jósága, † áldott legyen kezünk minden műve, * kísérje áldásod kezünk munkáját!"
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Uram, menedékünk lettél * nemzedékről nemzedékre.</b> (1. vers.)<br>\nElőénekes: Te a halandót ismét porrá teszed, * így szólsz: „Térjetek vissza, emberek fiai!”<br>\nA te szemedben ezer év, akár a tegnap, * úgy tűnik tova, mint egy őrállás éjszaka.<br>\nHívek: <b>Uram, menedékünk lettél * nemzedékről nemzedékre.</b><br>\nE: Taníts meg számot vetni napjaink sorával, * hogy bölcsességre neveljük szívünket.<br>\nTérj hozzánk, Urunk, meddig vársz még? * Légy könyörületes szolgáidhoz!<br>\nH: <b>Uram, menedékünk lettél * nemzedékről nemzedékre.</b><br>\nE: Áraszd ránk irgalmadat, * hogy mindenkor örvendjünk és ujjongjunk!<br>\nRagyogjon fölöttünk Urunknak, Istenünknek jósága, † áldott legyen kezünk minden műve, * kísérje áldásod kezünk munkáját!<br>\nH: <b>Uram, menedékünk lettél * nemzedékről nemzedékre.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 24,42a és 44",
+                    "text": "Virrasszatok és álljatok készen, * mert nem tudjátok, hogy az Emberfia mikor érkezik! Mt 24,42a és 44 – 2. tónus.",
+                    "tone": "2",
+                    "teaser": "Virrasszatok és álljatok készen, * mert nem tudjátok, hogy az Emberfia mikor érkezik!",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 24,42-51",
+                    "teaser": "Krisztus váratlanul jön el az ítéletre.<br>Vigyázzunk, hogy készen találjon minket! ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Amikor Jézus a világ végéről beszélt, így szólt tanítványaihoz:<br>\nVirrasszatok, mert nem tudhatjátok, mely napon jön el a ti Uratok! Mert nyilvánvaló, hogy ha a ház gazdája tudná, hogy melyik órában jön a tolvaj, fenn virrasztana, és nem hagyná, hogy betörjenek a házba. Legyetek tehát ti is készen, mert az Emberfia abban az órában jön el, amikor nem is gondoljátok.<br>\nMit gondoltok? Ki a hű és okos szolga, akit gazdája háza népe fölé rendelt, hogy kellő időben élelmet adjon nekik? Boldog az a szolga, akit hazatérő ura ebben a munkában talál. Bizony, mondom nektek: rábízza egész vagyonát.<br>\nHa azonban az a szolga gonosz, és azt mondja magában: „Késik a gazdám!”, aztán verni kezdi szolgatársait, és együtt eszik-iszik a részegeskedőkkel; s megjön ennek a szolgának ura azon a napon, amikor nem várja, és abban az órában, amikor nem is sejti, – ura kegyetlenül megbünteti, és a képmutatók sorsára juttatja. Ott aztán sírás és fogcsikorgatás lesz.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2027-08-26",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "21",
+            "dayofWeek": 4,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Namuncurá Ceferino ifjú",
+            "readingsBreviarId": "26.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Namuncurá Ceferino ifjú",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "10",
+                    "#text": "szent férfiak"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK214Csutortok",
+            "readingsId": "08-26",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Boldog Namuncurá Ceferino ifjú; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Tessz 3,7-13",
+                    "teaser": "Az Úr mindnyájunkat gyarapítson és gazdagítson szeretetben, egymás és mindenki iránt! ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a tesszaloniki hívekhez írt első leveléből",
+                    "text": "Testvéreim! <br>\nMinden bajban és szenvedésben megvigasztal minket a ti hitetek. Most is erőt ad az a tudat, hogy hűségesek vagytok az Úrhoz. Hogyan is róhatnánk le hálánkat Istennek azért a nagy örömért, amellyel örvendezünk miattatok Isten előtt? Éjjel-nappal buzgón imádkozunk, hogy szemtől szembe láthassunk titeket, és megerősíthessünk benneteket a hitben.<br>\nIsten, a mi Atyánk, és Urunk Jézus Krisztus vezesse hozzátok utunkat! Titeket pedig gyarapítson és gazdagítson az Úr a szeretetben egymás és mindenki iránt, mint ahogy mi is szeretünk titeket. Tegye állhatatossá szíveteket, hogy feddhetetlen szentségben állhassatok Istenünk és Atyánk elé, amikor Urunk, Jézus majd eljön, összes szentjének kíséretében.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 89,3-4.12-13.14 és 17",
+                    "response": "Uram, menedékünk lettél * nemzedékről nemzedékre.",
+                    "responseRef": "1. vers",
+                    "tone": null,
+                    "verses": [
+                        "Te a halandót ismét porrá teszed, * így szólsz: „Térjetek vissza, emberek fiai!”<br>\nA te szemedben ezer év, akár a tegnap, * úgy tűnik tova, mint egy őrállás éjszaka.",
+                        "Taníts meg számot vetni napjaink sorával, * hogy bölcsességre neveljük szívünket.<br>\nTérj hozzánk, Urunk, meddig vársz még? * Légy könyörületes szolgáidhoz!",
+                        "Áraszd ránk irgalmadat, * hogy mindenkor örvendjünk és ujjongjunk!<br>\nRagyogjon fölöttünk Urunknak, Istenünknek jósága, † áldott legyen kezünk minden műve, * kísérje áldásod kezünk munkáját!"
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Uram, menedékünk lettél * nemzedékről nemzedékre.</b> (1. vers.)<br>\nElőénekes: Te a halandót ismét porrá teszed, * így szólsz: „Térjetek vissza, emberek fiai!”<br>\nA te szemedben ezer év, akár a tegnap, * úgy tűnik tova, mint egy őrállás éjszaka.<br>\nHívek: <b>Uram, menedékünk lettél * nemzedékről nemzedékre.</b><br>\nE: Taníts meg számot vetni napjaink sorával, * hogy bölcsességre neveljük szívünket.<br>\nTérj hozzánk, Urunk, meddig vársz még? * Légy könyörületes szolgáidhoz!<br>\nH: <b>Uram, menedékünk lettél * nemzedékről nemzedékre.</b><br>\nE: Áraszd ránk irgalmadat, * hogy mindenkor örvendjünk és ujjongjunk!<br>\nRagyogjon fölöttünk Urunknak, Istenünknek jósága, † áldott legyen kezünk minden műve, * kísérje áldásod kezünk munkáját!<br>\nH: <b>Uram, menedékünk lettél * nemzedékről nemzedékre.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 24,42a és 44",
+                    "text": "Virrasszatok és álljatok készen, * mert nem tudjátok, hogy az Emberfia mikor érkezik! Mt 24,42a és 44 – 2. tónus.",
+                    "tone": "2",
+                    "teaser": "Virrasszatok és álljatok készen, * mert nem tudjátok, hogy az Emberfia mikor érkezik!",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 24,42-51",
+                    "teaser": "Krisztus váratlanul jön el az ítéletre.<br>Vigyázzunk, hogy készen találjon minket! ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Amikor Jézus a világ végéről beszélt, így szólt tanítványaihoz:<br>\nVirrasszatok, mert nem tudhatjátok, mely napon jön el a ti Uratok! Mert nyilvánvaló, hogy ha a ház gazdája tudná, hogy melyik órában jön a tolvaj, fenn virrasztana, és nem hagyná, hogy betörjenek a házba. Legyetek tehát ti is készen, mert az Emberfia abban az órában jön el, amikor nem is gondoljátok.<br>\nMit gondoltok? Ki a hű és okos szolga, akit gazdája háza népe fölé rendelt, hogy kellő időben élelmet adjon nekik? Boldog az a szolga, akit hazatérő ura ebben a munkában talál. Bizony, mondom nektek: rábízza egész vagyonát.<br>\nHa azonban az a szolga gonosz, és azt mondja magában: „Késik a gazdám!”, aztán verni kezdi szolgatársait, és együtt eszik-iszik a részegeskedőkkel; s megjön ennek a szolgának ura azon a napon, amikor nem várja, és abban az órában, amikor nem is sejti, – ura kegyetlenül megbünteti, és a képmutatók sorsára juttatja. Ott aztán sírás és fogcsikorgatás lesz.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2027-08-26",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "21",
+            "dayofWeek": 4,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Szent Lajos király",
+            "readingsBreviarId": "26.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Szent Lajos király",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "26",
+                    "#text": "házas szent férfiak"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "schp",
+                "who": [
+                    "Piaristák"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK214Csutortok",
+            "readingsId": "08-26",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Piaristák: Szent Lajos király; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Tessz 3,7-13",
+                    "teaser": "Az Úr mindnyájunkat gyarapítson és gazdagítson szeretetben, egymás és mindenki iránt! ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a tesszaloniki hívekhez írt első leveléből",
+                    "text": "Testvéreim! <br>\nMinden bajban és szenvedésben megvigasztal minket a ti hitetek. Most is erőt ad az a tudat, hogy hűségesek vagytok az Úrhoz. Hogyan is róhatnánk le hálánkat Istennek azért a nagy örömért, amellyel örvendezünk miattatok Isten előtt? Éjjel-nappal buzgón imádkozunk, hogy szemtől szembe láthassunk titeket, és megerősíthessünk benneteket a hitben.<br>\nIsten, a mi Atyánk, és Urunk Jézus Krisztus vezesse hozzátok utunkat! Titeket pedig gyarapítson és gazdagítson az Úr a szeretetben egymás és mindenki iránt, mint ahogy mi is szeretünk titeket. Tegye állhatatossá szíveteket, hogy feddhetetlen szentségben állhassatok Istenünk és Atyánk elé, amikor Urunk, Jézus majd eljön, összes szentjének kíséretében.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 89,3-4.12-13.14 és 17",
+                    "response": "Uram, menedékünk lettél * nemzedékről nemzedékre.",
+                    "responseRef": "1. vers",
+                    "tone": null,
+                    "verses": [
+                        "Te a halandót ismét porrá teszed, * így szólsz: „Térjetek vissza, emberek fiai!”<br>\nA te szemedben ezer év, akár a tegnap, * úgy tűnik tova, mint egy őrállás éjszaka.",
+                        "Taníts meg számot vetni napjaink sorával, * hogy bölcsességre neveljük szívünket.<br>\nTérj hozzánk, Urunk, meddig vársz még? * Légy könyörületes szolgáidhoz!",
+                        "Áraszd ránk irgalmadat, * hogy mindenkor örvendjünk és ujjongjunk!<br>\nRagyogjon fölöttünk Urunknak, Istenünknek jósága, † áldott legyen kezünk minden műve, * kísérje áldásod kezünk munkáját!"
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Uram, menedékünk lettél * nemzedékről nemzedékre.</b> (1. vers.)<br>\nElőénekes: Te a halandót ismét porrá teszed, * így szólsz: „Térjetek vissza, emberek fiai!”<br>\nA te szemedben ezer év, akár a tegnap, * úgy tűnik tova, mint egy őrállás éjszaka.<br>\nHívek: <b>Uram, menedékünk lettél * nemzedékről nemzedékre.</b><br>\nE: Taníts meg számot vetni napjaink sorával, * hogy bölcsességre neveljük szívünket.<br>\nTérj hozzánk, Urunk, meddig vársz még? * Légy könyörületes szolgáidhoz!<br>\nH: <b>Uram, menedékünk lettél * nemzedékről nemzedékre.</b><br>\nE: Áraszd ránk irgalmadat, * hogy mindenkor örvendjünk és ujjongjunk!<br>\nRagyogjon fölöttünk Urunknak, Istenünknek jósága, † áldott legyen kezünk minden műve, * kísérje áldásod kezünk munkáját!<br>\nH: <b>Uram, menedékünk lettél * nemzedékről nemzedékre.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 24,42a és 44",
+                    "text": "Virrasszatok és álljatok készen, * mert nem tudjátok, hogy az Emberfia mikor érkezik! Mt 24,42a és 44 – 2. tónus.",
+                    "tone": "2",
+                    "teaser": "Virrasszatok és álljatok készen, * mert nem tudjátok, hogy az Emberfia mikor érkezik!",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 24,42-51",
+                    "teaser": "Krisztus váratlanul jön el az ítéletre.<br>Vigyázzunk, hogy készen találjon minket! ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Amikor Jézus a világ végéről beszélt, így szólt tanítványaihoz:<br>\nVirrasszatok, mert nem tudhatjátok, mely napon jön el a ti Uratok! Mert nyilvánvaló, hogy ha a ház gazdája tudná, hogy melyik órában jön a tolvaj, fenn virrasztana, és nem hagyná, hogy betörjenek a házba. Legyetek tehát ti is készen, mert az Emberfia abban az órában jön el, amikor nem is gondoljátok.<br>\nMit gondoltok? Ki a hű és okos szolga, akit gazdája háza népe fölé rendelt, hogy kellő időben élelmet adjon nekik? Boldog az a szolga, akit hazatérő ura ebben a munkában talál. Bizony, mondom nektek: rábízza egész vagyonát.<br>\nHa azonban az a szolga gonosz, és azt mondja magában: „Késik a gazdám!”, aztán verni kezdi szolgatársait, és együtt eszik-iszik a részegeskedőkkel; s megjön ennek a szolgának ura azon a napon, amikor nem várja, és abban az órában, amikor nem is sejti, – ura kegyetlenül megbünteti, és a képmutatók sorsára juttatja. Ott aztán sírás és fogcsikorgatás lesz.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

@@ -138,29 +138,33 @@
             "weekOfPsalter": "3",
             "season": "5",
             "seasonText": "évközi idő",
-            "typeLocal": "A ferences templomokban: a rendalapító ünnepe; főünnep",
+            "typeLocal": null,
             "level": "4",
             "required": "1",
-            "name": "Assisi Szent Ferenc",
+            "name": "Szent Ferenc atyánk, diakónus, a három rend alapítója",
             "readingsBreviarId": "4.10.",
             "volumeOfBreviary": "IV",
             "celebrationType": "főünnep",
-            "title": "Assisi Szent Ferenc (főünnep)",
+            "title": "Szent Ferenc atyánk, diakónus, a három rend alapítója (főünnep)",
             "colorId": "2",
             "colorText": "fehér",
             "comunia": [
                 {
-                    "#text": "szerzetes",
-                    "@Id": "9"
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                },
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
                 }
             ],
             "local": {
                 "scope": "közösség",
                 "id": "ofm",
                 "who": [
-                    "ferences templomok"
+                    "Ferencesek"
                 ],
-                "note": "a rendalapító ünnepe"
+                "note": null
             },
             "celebrationKey": 1,
             "readingsId": "10-04",
@@ -168,7 +172,7 @@
                 {
                     "short_title": "info",
                     "title": "Helyi ünneplés",
-                    "text": "Ferences templomok: Assisi Szent Ferenc, a rendalapító ünnepe; főünnep."
+                    "text": "Ferencesek: Szent Ferenc atyánk, diakónus, a három rend alapítója; főünnep."
                 },
                 {
                     "short_title": "szentlecke",

@@ -422,6 +422,93 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2025-01-22",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "2",
+            "dayofWeek": 3,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Vicuña Laura leány",
+            "readingsBreviarId": "22.1.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Vicuña Laura leány",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "13",
+                    "#text": "szent asszonyok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": "az FMA számára emléknap"
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK023Szerda",
+            "readingsId": "01-22",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Boldog Vicuña Laura leány, az FMA számára emléknap; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Zsid 7,1-3.15-17",
+                    "teaser": null,
+                    "title": "SZENTLECKE a Zsidókhoz írt levélből",
+                    "text": "Testvéreim! Melkizedek, Szálem királya és a fölséges Isten papja volt. Amikor Ábrahám a királyok legyőzése után visszatért, Melkizedek eléje ment, és megáldotta. Ábrahám ezért tizedet adott neki mindenből.<br>\nMelkizedek neve azt jelenti: az igazságosság királya. Mivel pedig Szálem városának királya, ezért a békesség királya is. Nem ismerjük atyját, anyját, családfáját, sem napjainak kezdetét, sem életének végét. Így Isten Fiához hasonlóan pap marad mindörökké.<br>\nMég világosabb ez akkor, ha Melkizedekhez hasonlóan egy másik pap lép föl – (azaz Jézus) –, aki nem a testi származás törvénye szerint lett pappá, hanem a halhatatlan élet erejéből. Így tanúskodik erről a zsoltár:<br>\n„Te pap vagy mindörökké, Melkizedek rendje szerint.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 109,1.2.3.4",
+                    "response": "Pap vagy te mindörökké * Melkizedek rendje szerint.",
+                    "responseRef": "Vö. 4bc. vers",
+                    "tone": "6",
+                    "verses": [
+                        "Így szólt az Úr az én Uramhoz: † „Jobbom felől foglalj helyet, * míg minden ellenségedet lábad alá vetem zsámolyul.”<br>\nHívek. Pap vagy te mindörökké * Melkizedek rendje szerint.",
+                        "Kinyújtja az Úr Sionból hatalmad vesszejét: * „Ellenségeid között uralkodjál.”",
+                        "„Születésed napjától tied a királyság, * Szentséges fényességében a hajnalcsillag előtt szültelek téged.”",
+                        "Megesküdött az Úr, és meg nem bánja: * „Pap vagy te mindörökké Melkizedek rendje szerint.”"
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Pap vagy te mindörökké * Melkizedek rendje szerint.</b> (Vö. 4bc. vers. - 6. tónus.)<br>\nElőénekes: Így szólt az Úr az én Uramhoz: † „Jobbom felől foglalj helyet, * míg minden ellenségedet lábad alá vetem zsámolyul.”<br>\nHívek. Pap vagy te mindörökké * Melkizedek rendje szerint.<br>\nHívek: <b>Pap vagy te mindörökké * Melkizedek rendje szerint.</b><br>\nE: Kinyújtja az Úr Sionból hatalmad vesszejét: * „Ellenségeid között uralkodjál.”<br>\nH: <b>Pap vagy te mindörökké * Melkizedek rendje szerint.</b><br>\nE: „Születésed napjától tied a királyság, * Szentséges fényességében a hajnalcsillag előtt szültelek téged.”<br>\nH: <b>Pap vagy te mindörökké * Melkizedek rendje szerint.</b><br>\nE: Megesküdött az Úr, és meg nem bánja: * „Pap vagy te mindörökké Melkizedek rendje szerint.”<br>\nH: <b>Pap vagy te mindörökké * Melkizedek rendje szerint.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 4,23",
+                    "text": "Jézus hirdette országának örömhírét, * és minden betegséget meggyógyított a nép körében. Mt 4,23 – 2. tónus.",
+                    "tone": "2",
+                    "teaser": "Jézus hirdette országának örömhírét, * és minden betegséget meggyógyított a nép körében.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 3,1-6",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Egy szombati napon Jézus betért a kafarnaumi zsinagógába. Volt ott egy fél kezére béna ember. A farizeusok figyelték Jézust, vajon meggyógyítja-e szombaton. Vádaskodni akartak ugyanis ellene.<br>\nJézus felszólította a béna kezű embert: „Állj ide középre!” Aztán megkérdezte a körülállókat: „Szabad-e szombaton jót vagy rosszat tenni, életet menteni vagy veszni hagyni?” Ők azonban hallgattak.<br>\nErre Jézus szívük keménységén elszomorodva haragosan végignézett rajtuk, aztán így szólt az emberhez: „Nyújtsd ki a kezedet!” A beteg kinyújtotta kezét, és meggyógyult.<br>\nErre a farizeusok kimentek, és tanakodni kezdtek a Heródes-pártiakkal, hogy miként okozhatnák Jézus vesztét.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

@@ -422,6 +422,93 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-05-29",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "8",
+            "dayofWeek": 6,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Boldog Kowalski József áldozópap",
+            "readingsBreviarId": "29.5.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Boldog Kowalski József áldozópap",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "@Id": "6",
+                    "#text": "vértanú férfi"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK086Szombat",
+            "readingsId": "05-29",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Boldog Kowalski József áldozópap; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Sir 51,17-27",
+                    "teaser": "Dicsőítem Istent, aki bölcsességet adott nekem. ",
+                    "title": "OLVASMÁNY Sirák fiának könyvéből",
+                    "text": "Magasztalom, dicsőítem és áldom az Úr nevét.<br>\nIfjúkoromban, mielőtt utakra indultam, nyíltan bölcsességet kértem imáimban.<br>\nA templom kapujában könyörögtem érte, és mindmáig törekszem utána.<br>\nAmikor kivirágzott, mint a korán érő szőlő, örömét lelte benne a szívem.<br>\nA helyes úton mentem, amikor ifjúkoromtól a nyomában jártam.<br>\nHa egy kissé feléje fordítottam fülemet és befogadtam, nagy bölcsességet szereztem, és nagy előmenetelt tettem benne.<br>\nDicsőítem Istenemet, aki nekem bölcsességet adott.<br>\nElhatároztam, hogy be is gyakorlom.<br>\nBuzgón törekedtem a jóra, és nem vallok szégyent.<br>\nKeményen küzdött érte a lelkem, és buzgólkodtam a törvény megtartásában.<br>\nMagasba emeltem kezemet, és ráébredtem tudatlanságomra.<br>\nLelkemet a bölcsességre irányítottam, és amikor szívem megtisztult, rátaláltam.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 18,8.9.10.11",
+                    "response": "Amit az Úr megszabott, * öröm a szívnek.",
+                    "responseRef": "9a. vers",
+                    "tone": "2",
+                    "verses": [
+                        "Tökéletes az Úr törvénye: * megújítja a lelket.<br>\nAz Úr rendelése megbízható: * bölcsességet ad a kicsinyeknek.",
+                        "Az Úr végzése igaz: * megvidámítja a szívet.<br>\nAz Úr parancsa világos: * fényt gyújt a szemnek.",
+                        "Az Úr félelme tiszta: * örökké megmarad.<br>\nAz Úr ítéletei igazak, * és egytől egyig igazságosak.",
+                        "Értékesebb az aranynál, * és a legdrágább drágakőnél.<br>\nÉdesebb a méznél, * a csorduló lépes méznél."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Amit az Úr megszabott, * öröm a szívnek.</b> (9a. vers. - 2. tónus.)<br>\nElőénekes: Tökéletes az Úr törvénye: * megújítja a lelket.<br>\nAz Úr rendelése megbízható: * bölcsességet ad a kicsinyeknek.<br>\nHívek: <b>Amit az Úr megszabott, * öröm a szívnek.</b><br>\nE: Az Úr végzése igaz: * megvidámítja a szívet.<br>\nAz Úr parancsa világos: * fényt gyújt a szemnek.<br>\nH: <b>Amit az Úr megszabott, * öröm a szívnek.</b><br>\nE: Az Úr félelme tiszta: * örökké megmarad.<br>\nAz Úr ítéletei igazak, * és egytől egyig igazságosak.<br>\nH: <b>Amit az Úr megszabott, * öröm a szívnek.</b><br>\nE: Értékesebb az aranynál, * és a legdrágább drágakőnél.<br>\nÉdesebb a méznél, * a csorduló lépes méznél.<br>\nH: <b>Amit az Úr megszabott, * öröm a szívnek.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Vö. Kol 3,16a és 17c",
+                    "text": "Krisztus igéje éljen bennetek gazdagon, * Krisztus által adjatok hálát Istennek, az Atyának! Vö. Kol 3,16a és 17c – 10. tónus.",
+                    "tone": "10",
+                    "teaser": "Krisztus igéje éljen bennetek gazdagon, * Krisztus által adjatok hálát Istennek, az Atyának!",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 11,27-33",
+                    "teaser": "Amit Jézus cselekszik, isteni hatalommal teszi. ",
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Abban az időben Jézus ismét Jeruzsálembe ment tanítványaival.<br>\nAmikor a templomban járt, odaléptek hozzá a főpapok, az írástudók meg a nép elöljárói, és megkérdezték tőle: „Miféle hatalommal teszed ezeket? Ki adta neked a hatalmat, hogy ilyeneket tegyél?” Jézus így válaszolt: „Én is kérdezek tőletek valamit. Feleljetek rá, és akkor majd én is megmondom nektek, hogy milyen hatalommal cselekszem. János keresztsége a mennyből volt-e vagy az emberektől? Válaszoljatok nekem!”<br>\nErre tanakodni kezdtek egymás között. Így okoskodtak: „Ha azt mondjuk: »A mennyből volt«, azt fogja felelni: »Hát akkor miért nem hittetek neki?« Mondjuk talán azt, hogy »Az emberektől?” Féltek azonban a néptől, mert mindenki azt tartotta, hogy János valóban próféta volt.<br>\nVégül is ezt válaszolták: „Nem tudjuk.” Jézus erre azt felelte: „Akkor én sem mondom meg, milyen hatalommal cselekszem ezeket.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

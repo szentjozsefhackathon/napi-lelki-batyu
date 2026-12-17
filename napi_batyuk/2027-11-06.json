@@ -280,6 +280,138 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-11-06",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "31",
+            "dayofWeek": 6,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Megemlékezés a három ferences rend elhunytjairól",
+            "readingsBreviarId": "6.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Megemlékezés a három ferences rend elhunytjairól",
+            "colorId": "7",
+            "colorText": "lila|fekete",
+            "comunia": [
+                {
+                    "@Id": "24",
+                    "#text": "halottakért"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK316Szombat",
+            "readingsId": "11-06",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Megemlékezés a három ferences rend elhunytjairól; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm l6,3-9.16.22-27",
+                    "teaser": "Az apostol nagy szeretettel köszönti a római híveket.",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nKöszöntsétek Priszcillát és Akvilászt, munkatársaimat Jézus Krisztusban! Ők az életüket kockáztatták értem. Ezért nemcsak én vagyok hálás nekik, hanem a pogányságból megtért összes egyházközség is. Köszöntsétek a házukban gyülekező közösséget! Köszöntsétek kedves Epénetuszomat, aki elsőként csatlakozott Kis-Ázsiában Krisztushoz! Köszöntsétek Máriát, aki sokat fáradt értetek! Köszöntsétek rokonaimat és fogolytársaimat: Andronikuszt és Júniászt, akiket az apostolok körében nagyra becsülnek, és akik előttem lettek keresztényekké. Köszöntsétek az Úrban szeretett Ampliátuszomat! Köszöntsétek Urbánuszt, munkatársunkat Krisztusban, és az én kedves Sztakiszomat! Köszöntsétek szent csókkal egymást! Krisztus minden egyháza köszönt titeket.<br>\nÜdvözöllek titeket az Úrban én, Terciusz, aki Pál hozzátok intézett szavait ebben a levélben leírtam. Üdvözöl titeket Gájusz, aki nekem és az egész közösségnek házigazdája. Üdvözöl titeket Erásztusz is, aki a város vagyonkezelője; és Kvártusz testvér.<br>\nIstennek hatalmában áll megerősíteni benneteket evangéliumomban, a Jézus Krisztusról szóló tanításban, annak a titoknak kinyilvánításában, amelyre ősidők óta csend borult, de amelyet most az örök Isten parancsára a próféták írásai kinyilatkoztattak, és minden nemzet előtt ismertté tettek, hogy így a hit befogadására eljussanak.<br>\nNeki, az egyedül bölcs Istennek legyen dicsőség Jézus Krisztus által örökkön örökké! Ámen.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 144,2-3.4-5.10-11",
+                    "response": "Áldom a te nevedet, Uram, * örökkön örökké!",
+                    "responseRef": "1b. vers",
+                    "tone": null,
+                    "verses": [
+                        "Mindennap áldalak téged, * és dicsőítem nevedet örökkön örökké.<br>\nNagy az Úr, és minden dicséretre méltó, * nagyságát felfogni nem lehet.",
+                        "Nemzedékről nemzedékre dicsérjék művedet, * és hatalmadat hangosan hirdessék.<br>\nMagasztos fölséged nagyságáról szóljanak, * és beszéljék el minden csodás tettedet.",
+                        "Magasztaljon téged, Uram, minden műved, * szentjeid áldást mondjanak.<br>\nOrszágod dicsőségéről szóljanak, * és hatalmadat mindenek hirdessék."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Áldom a te nevedet, Uram, * örökkön örökké!</b> (1b. vers.)<br>\nElőénekes: Mindennap áldalak téged, * és dicsőítem nevedet örökkön örökké.<br>\nNagy az Úr, és minden dicséretre méltó, * nagyságát felfogni nem lehet.<br>\nHívek: <b>Áldom a te nevedet, Uram, * örökkön örökké!</b><br>\nE: Nemzedékről nemzedékre dicsérjék művedet, * és hatalmadat hangosan hirdessék.<br>\nMagasztos fölséged nagyságáról szóljanak, * és beszéljék el minden csodás tettedet.<br>\nH: <b>Áldom a te nevedet, Uram, * örökkön örökké!</b><br>\nE: Magasztaljon téged, Uram, minden műved, * szentjeid áldást mondjanak.<br>\nOrszágod dicsőségéről szóljanak, * és hatalmadat mindenek hirdessék.<br>\nH: <b>Áldom a te nevedet, Uram, * örökkön örökké!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "2Kor 8,9",
+                    "text": "Jézus Krisztus vállalta a szegénységet, ámbár gazdag volt, * hogy gazdaggá tegyen titeket szegénysége által. 2Kor 8,9 – 2. tónus.",
+                    "tone": "2",
+                    "teaser": "Jézus Krisztus vállalta a szegénységet, ámbár gazdag volt, * hogy gazdaggá tegyen titeket szegénysége által.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 16,9-15",
+                    "teaser": "Jézus a földi javak helyes használatára tanít minket. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből ",
+                    "text": "Jézus egyszer így beszélt tanítványaihoz:<br>\n„Mondom nektek: Szerezzetek magatoknak barátokat a hamis mammonból, hogy amikor meghaltok, befogadjanak titeket az örök hajlékokba. Aki a kicsiben hű, az a nagyban is hű. Aki pedig hűtlen a kicsiben, az a nagyban is hűtlen. Ha tehát a hamis mammonban nem voltatok hűségesek, ki bízza rátok az igazi értéket? És ha a máséban nem voltatok hűek, ki adja oda nektek a tiéteket?<br>\nEgy szolga sem szolgálhat két úrnak. Mert vagy az egyiket gyűlöli, és a másikat szereti, vagy: ragaszkodik az egyikhez, és a másikat megveti. Nem szolgálhattok Istennek és a mammonnak.”<br>\nHallották mindezt a kapzsi farizeusok, és kigúnyolták őt. De Jézus kijelentette: „Ti igazaknak mutatjátok magatokat az emberek előtt, de Isten ismeri szíveteket. Ami ugyanis az emberek szemében nagy, Isten előtt semmiség.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2027-11-06",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "31",
+            "dayofWeek": 6,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "8",
+            "required": "1",
+            "name": "Jézus Társasága minden szentje és boldogja",
+            "readingsBreviarId": "6.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "ünnep",
+            "title": "Jézus Társasága minden szentje és boldogja",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "8",
+                    "#text": "Szűz Mária"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "readingsId": "11-06",
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Jézus Társasága minden szentje és boldogja; ünnep."
+                }
+            ]
         }
     ],
     "notes": []

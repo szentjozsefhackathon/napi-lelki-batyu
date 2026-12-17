@@ -462,6 +462,58 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2025-10-25",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "29",
+            "dayofWeek": 6,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "4",
+            "required": "1",
+            "name": "A saját templom feleszentelése",
+            "readingsBreviarId": "25.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "főünnep",
+            "title": "A saját templom feleszentelése (főünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "23",
+                    "#text": "templomszentelés"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "readingsId": "10-25",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: A saját templom feleszentelése; főünnep."
+                },
+                {
+                    "short_title": "info",
+                    "teaser": "Olvasmányok a templomszentelés évfordulójáról.",
+                    "text": "Választható olvasmányok megtalálhatóak: Szentek miseolvasmányai (2001), 555-568. o.",
+                    "title": null
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van"
         }
     ],
     "notes": []

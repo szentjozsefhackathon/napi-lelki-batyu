@@ -140,6 +140,96 @@
             "dayOfPenance": 1,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-09-18",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "24",
+            "dayofWeek": 5,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Copertinói Szent József, pap az I. Rendből",
+            "readingsBreviarId": "18.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Copertinói Szent József, pap az I. Rendből",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                },
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK245Pentek",
+            "readingsId": "09-18",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Copertinói Szent József, pap az I. Rendből; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Kor 15,12-20",
+                    "teaser": "Krisztus feltámadása a mi hitünk alapja. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből",
+                    "text": "Testvéreim! <br>\nHa mi azt hirdetjük, hogy Krisztus feltámadt a halálból, hogyan állíthatják némelyek közületek, hogy nincs feltámadás? Ha nincs feltámadás, akkor Krisztus sem támadt fel. Ha pedig Krisztus nem támadt fel, hiábavaló a mi igehirdetésünk, és hiábavaló a ti hitetek. Sőt még hamis tanúknak is bizonyulunk Istennel szemben, mert azt állítjuk Istenről, hogy ő feltámasztotta Krisztust; holott nem támasztotta fel, ha a halottak egyáltalán nem támadnak fel.<br>\nHa ugyanis a halottak nem támadnak fel, akkor Krisztus sem támadt fel. Ha pedig Krisztus nem támadt fel, semmit sem ér a hitetek, mert még mindig bűneitekben vagytok. Sőt azok is elvesztek, akik Krisztusban haltak meg. Ha csak ebben az életben reménykedünk Krisztusban, minden embernél szánalomra méltóbbak vagyunk.<br>\nDe Krisztus feltámadt a halálból, elsőként a halottak közül.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 16,1.6-7.8b és 15",
+                    "response": "Betölt engem színed látása, * midőn felébredek, Uram.",
+                    "responseRef": "15b. vers",
+                    "tone": null,
+                    "verses": [
+                        "Hallgasd meg, Uram, igaz ügyemet, * figyelj könyörgő szavamra.<br>\nFogadd el imámat, * ajkam nem mond hamisságot.",
+                        "Istenem, hozzád kiáltok, mert te meghallgatsz engem, * fordítsd felém füledet, és hallgasd meg ajkam igéit.<br>\nCsodálatos irgalmadat mutasd meg, * mentsd meg az ellenségtől azokat, akik jobbodban bíznak.",
+                        "Szárnyad árnyékában oltalmazz * a gonoszoktól, akik szorongatnak.<br>\nÉn azonban igazságban látom meg arcodat; * midőn felébredek, betölt engem színed látása."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Betölt engem színed látása, * midőn felébredek, Uram.</b> (15b. vers.)<br>\nElőénekes: Hallgasd meg, Uram, igaz ügyemet, * figyelj könyörgő szavamra.<br>\nFogadd el imámat, * ajkam nem mond hamisságot.<br>\nHívek: <b>Betölt engem színed látása, * midőn felébredek, Uram.</b><br>\nE: Istenem, hozzád kiáltok, mert te meghallgatsz engem, * fordítsd felém füledet, és hallgasd meg ajkam igéit.<br>\nCsodálatos irgalmadat mutasd meg, * mentsd meg az ellenségtől azokat, akik jobbodban bíznak.<br>\nH: <b>Betölt engem színed látása, * midőn felébredek, Uram.</b><br>\nE: Szárnyad árnyékában oltalmazz * a gonoszoktól, akik szorongatnak.<br>\nÉn azonban igazságban látom meg arcodat; * midőn felébredek, betölt engem színed látása.<br>\nH: <b>Betölt engem színed látása, * midőn felébredek, Uram.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Vö. Mt 11,25",
+                    "text": "Áldalak téged, Atyám, mennynek és földnek Istene, * mert feltártad a kicsinyeknek országod titkait. Vö. Mt 11,25 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Áldalak téged, Atyám, mennynek és földnek Istene, * mert feltártad a kicsinyeknek országod titkait.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 8,1-3",
+                    "teaser": "Szolgáló szeretetükkel Jézus kíséretében ott vannak a jólelkű asszonyok is.",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben Jézus bejárta a városokat és a falvakat, tanított és hirdette az Isten országát. Vele volt a tizenkettő és néhány asszony, akiket a gonosz lelkektől és a különféle betegségektől megszabadított: Mária, melléknevén Magdalai, akiből hét ördög ment ki; Johanna, Heródes intézőjének, Kuzának a felesége; Zsuzsanna és még sokan mások, akik vagyonukból gondoskodtak róla.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

@@ -280,6 +280,92 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-10-10",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "27",
+            "dayofWeek": 6,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Szent Dániel és vértanú társai az I. Rendből",
+            "readingsBreviarId": "10.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Szent Dániel és vértanú társai az I. Rendből",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "@Id": "7",
+                    "#text": "több vértanú"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK276Szombat",
+            "readingsId": "10-10",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Szent Dániel és vértanú társai az I. Rendből; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Gal 3,22-29",
+                    "teaser": "A Jézus Krisztusba vetett hit által mindnyájan Isten gyermekei vagyunk. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a galatákhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nA Szentírás az ószövetségi törvény minden megszegőjét bűnösnek nyilvánította.\nA hívek a Jézus Krisztusba vetett hitük által részesülnek az Isten ígéretében. Amíg azonban a Jézus Krisztusban való hit ideje el nem érkezett, addig az ószövetségi törvény óvott és őrzött bennünket a hit számára, amelyet Isten a jövőben akart kinyilatkoztatni. Az ószövetségi törvény tehát mintegy a nevelő szerepét töltötte be: Krisztushoz vezetett, hogy a Jézusban való hit által megigazuljunk. Mivel pedig most már hiszünk Krisztusban, nincs szükségünk tovább a nevelőre (vagyis az ószövetségi törvényre).<br>\nA Jézus Krisztusba vetett hit által ugyanis mindnyájan Isten fiai vagytok, hiszen mindannyian, akik megkeresztelkedtetek Krisztusra, Krisztust öltöttétek magatokra. Nincs többé zsidó vagy görög, rabszolga vagy szabad, férfi vagy nő, mert mindannyian egyek vagytok Krisztus Jézusban.\nHa azonban Krisztuséi vagytok, akkor Ábrahám utódai is, s az ígéret szerint örökösök.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 104,2-7",
+                    "response": "Sohasem felejti az Isten * az ő szövetségét.",
+                    "responseRef": "8a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Énekeljetek és zengjetek zsoltárt neki, * emlegessétek minden csodáját.<br>\nDicsekedjetek szent nevével, * az Urat kereső szívek örvendezzenek.",
+                        "Keressétek az Urat és hatalmas erejét, * keressétek arcát szüntelen.<br>\nEmlékezzetek a csodatettekre, melyeket végbevitt, * csodáira és az ajkáról elhangzó döntésekre.",
+                        "Ti vagytok Ábrahámnak, az ő szolgájának ivadékai, * választottjának, Jákobnak fiai.<br>\nŐ a mi Urunk és Istenünk, * ő ítélkezik az egész földön."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Sohasem felejti az Isten * az ő szövetségét.</b> (8a. vers.)<br>\nVagy: <b>Alleluja.</b><br>\nElőénekes: Énekeljetek és zengjetek zsoltárt neki, * emlegessétek minden csodáját.<br>\nDicsekedjetek szent nevével, * az Urat kereső szívek örvendezzenek.<br>\nHívek: <b>Sohasem felejti az Isten * az ő szövetségét.</b><br>\nVagy: Alleluja.<br>\nE: Keressétek az Urat és hatalmas erejét, * keressétek arcát szüntelen.<br>\nEmlékezzetek a csodatettekre, melyeket végbevitt, * csodáira és az ajkáról elhangzó döntésekre.<br>\nH: <b>Sohasem felejti az Isten * az ő szövetségét.</b><br>\nVagy: Alleluja.<br>\nE: Ti vagytok Ábrahámnak, az ő szolgájának ivadékai, * választottjának, Jákobnak fiai.<br>\nŐ a mi Urunk és Istenünk, * ő ítélkezik az egész földön.<br>\nH: <b>Sohasem felejti az Isten * az ő szövetségét.</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Lk 11,28",
+                    "text": "Boldogok, akik Isten szavát hallgatják, * és hűségesek maradnak hozzá. Lk 11,28 – 4 g. tónus.",
+                    "tone": "4 g",
+                    "teaser": "Boldogok, akik Isten szavát hallgatják, * és hűségesek maradnak hozzá.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 11,27-28",
+                    "teaser": "Jézus arról tanít, hogy ki lehet igazán boldog. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Egy alkalommal, amikor Jézus tanított, felkiáltott egy asszony a tömegből: „Boldog a méh, mely hordozott téged, és az emlő, amely táplált!”<br>\nErre ő így válaszolt: „És még milyen boldogok azok, akik Isten szavát hallgatják és meg is tartják!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

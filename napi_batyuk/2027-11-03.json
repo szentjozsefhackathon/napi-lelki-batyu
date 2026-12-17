@@ -272,6 +272,182 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-11-03",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "31",
+            "dayofWeek": 3,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Mayer Rupert, áldozópap",
+            "readingsBreviarId": "3.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Mayer Rupert, áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                },
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK313Szerda",
+            "readingsId": "11-03",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Boldog Mayer Rupert, áldozópap; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 13,8-10",
+                    "teaser": "A törvény tökéletes teljesítése a szeretet. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből ",
+                    "text": "Testvéreim! <br>\nNe tartozzatok senkinek semmivel, csak kölcsönös szeretettel! Mert aki a másikat szereti, teljesíti a többi parancsot is. Hiszen a parancsok: „Ne ölj, ne törj házasságot, ne lopj, a másét ne kívánd”, és ami egyéb parancs még van, ebben az egyben foglalhatók össze: „Szeresd felebarátodat, mint önmagadat!”<br>\nA szeretet nem tesz rosszat felebarátjának. A törvény teljessége tehát a szeretet.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 111,1-2.4-5.9",
+                    "response": "Boldog az az ember, * aki irgalmas szívvel segíti társait.",
+                    "responseRef": "5a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Boldog ember, aki féli az Urat, * aki az Úr törvényében örömét leli.<br>\nHatalmas lesz ivadéka a földön, * áldott lesz az igazak nemzetsége.",
+                        "Az igaz világít, mint fény a sötétségben, * igazságos, jóságos és irgalmas.<br>\nBoldog ember, aki irgalmas, † és szívesen ad kölcsön, * aki a törvény szerint intézi minden dolgát.",
+                        "Bőséges adományt oszt a szegényeknek, † igazsága megmarad örökre, * feje dicsőségesen felemelkedik."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Boldog az az ember, * aki irgalmas szívvel segíti társait.</b> (5a. vers.)<br>\nElőénekes: Boldog ember, aki féli az Urat, * aki az Úr törvényében örömét leli.<br>\nHatalmas lesz ivadéka a földön, * áldott lesz az igazak nemzetsége.<br>\nHívek: <b>Boldog az az ember, * aki irgalmas szívvel segíti társait.</b><br>\nE: Az igaz világít, mint fény a sötétségben, * igazságos, jóságos és irgalmas.<br>\nBoldog ember, aki irgalmas, † és szívesen ad kölcsön, * aki a törvény szerint intézi minden dolgát.<br>\nH: <b>Boldog az az ember, * aki irgalmas szívvel segíti társait.</b><br>\nE: Bőséges adományt oszt a szegényeknek, † igazsága megmarad örökre, * feje dicsőségesen felemelkedik.<br>\nH: <b>Boldog az az ember, * aki irgalmas szívvel segíti társait.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "1Pét 4,14",
+                    "text": "Boldogok vagytok, ha gyalázatot szenvedtek Krisztusért, * mert Isten Lelke nyugszik rajtatok. 1Pét 4,14 – 10. tónus.",
+                    "tone": "10",
+                    "teaser": "Boldogok vagytok, ha gyalázatot szenvedtek Krisztusért, * mert Isten Lelke nyugszik rajtatok.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 14,25-33",
+                    "teaser": "Csak az lehet Jézus tanítványa, aki vele együtt vállalja a keresztet is.",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben amikor Jézust nagy népsokaság követte, ő hozzájuk fordult, és így szólt: „Aki hozzám jön, de nem gyűlöli apját, anyját, feleségét, gyermekeit, fivérét és nővéreit, sőt még saját magát is, nem lehet az én tanítványom.<br>\nAki tehát nem hordozza keresztjét, és nem így követ engem, nem lehet az én tanítványom. Ha valaki közületek tornyot akar építeni, vajon nem ül le előbb, hogy kiszámítsa a költségeket, hogy van-e miből befejeznie? Mert ha az alapokat lerakta, de (az építkezést) befejezni nem tudta, mindenki, aki csak látja, gúnyolni kezdi: »Ez az ember építkezésbe fogott, de nem tudta befejezni.«<br>\nVagy, ha egy király hadba vonul egy másik király ellen, előbb leül és számot vet, vajon a maga tízezer katonájával szembe tud-e szállni azzal, aki húszezerrel jön ellene? Mert ha nem, követséget küld hozzá, amikor még messze van, és békét kér tőle.<br>\nTehát mindaz, aki közületek nem mond le mindarról, amije van, nem lehet az én tanítványom.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2027-11-03",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "31",
+            "dayofWeek": 3,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Megemlékezés rend testvérek, rokonok és jótevők elhunytjairól",
+            "readingsBreviarId": "3.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Megemlékezés rend testvérek, rokonok és jótevők elhunytjairól",
+            "colorId": "7",
+            "colorText": "lila|fekete",
+            "comunia": [
+                {
+                    "@Id": "24",
+                    "#text": "halottakért"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "schp",
+                "who": [
+                    "Piaristák"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK313Szerda",
+            "readingsId": "11-03",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Piaristák: Megemlékezés rend testvérek, rokonok és jótevők elhunytjairól; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 13,8-10",
+                    "teaser": "A törvény tökéletes teljesítése a szeretet. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből ",
+                    "text": "Testvéreim! <br>\nNe tartozzatok senkinek semmivel, csak kölcsönös szeretettel! Mert aki a másikat szereti, teljesíti a többi parancsot is. Hiszen a parancsok: „Ne ölj, ne törj házasságot, ne lopj, a másét ne kívánd”, és ami egyéb parancs még van, ebben az egyben foglalhatók össze: „Szeresd felebarátodat, mint önmagadat!”<br>\nA szeretet nem tesz rosszat felebarátjának. A törvény teljessége tehát a szeretet.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 111,1-2.4-5.9",
+                    "response": "Boldog az az ember, * aki irgalmas szívvel segíti társait.",
+                    "responseRef": "5a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Boldog ember, aki féli az Urat, * aki az Úr törvényében örömét leli.<br>\nHatalmas lesz ivadéka a földön, * áldott lesz az igazak nemzetsége.",
+                        "Az igaz világít, mint fény a sötétségben, * igazságos, jóságos és irgalmas.<br>\nBoldog ember, aki irgalmas, † és szívesen ad kölcsön, * aki a törvény szerint intézi minden dolgát.",
+                        "Bőséges adományt oszt a szegényeknek, † igazsága megmarad örökre, * feje dicsőségesen felemelkedik."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Boldog az az ember, * aki irgalmas szívvel segíti társait.</b> (5a. vers.)<br>\nElőénekes: Boldog ember, aki féli az Urat, * aki az Úr törvényében örömét leli.<br>\nHatalmas lesz ivadéka a földön, * áldott lesz az igazak nemzetsége.<br>\nHívek: <b>Boldog az az ember, * aki irgalmas szívvel segíti társait.</b><br>\nE: Az igaz világít, mint fény a sötétségben, * igazságos, jóságos és irgalmas.<br>\nBoldog ember, aki irgalmas, † és szívesen ad kölcsön, * aki a törvény szerint intézi minden dolgát.<br>\nH: <b>Boldog az az ember, * aki irgalmas szívvel segíti társait.</b><br>\nE: Bőséges adományt oszt a szegényeknek, † igazsága megmarad örökre, * feje dicsőségesen felemelkedik.<br>\nH: <b>Boldog az az ember, * aki irgalmas szívvel segíti társait.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "1Pét 4,14",
+                    "text": "Boldogok vagytok, ha gyalázatot szenvedtek Krisztusért, * mert Isten Lelke nyugszik rajtatok. 1Pét 4,14 – 10. tónus.",
+                    "tone": "10",
+                    "teaser": "Boldogok vagytok, ha gyalázatot szenvedtek Krisztusért, * mert Isten Lelke nyugszik rajtatok.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 14,25-33",
+                    "teaser": "Csak az lehet Jézus tanítványa, aki vele együtt vállalja a keresztet is.",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben amikor Jézust nagy népsokaság követte, ő hozzájuk fordult, és így szólt: „Aki hozzám jön, de nem gyűlöli apját, anyját, feleségét, gyermekeit, fivérét és nővéreit, sőt még saját magát is, nem lehet az én tanítványom.<br>\nAki tehát nem hordozza keresztjét, és nem így követ engem, nem lehet az én tanítványom. Ha valaki közületek tornyot akar építeni, vajon nem ül le előbb, hogy kiszámítsa a költségeket, hogy van-e miből befejeznie? Mert ha az alapokat lerakta, de (az építkezést) befejezni nem tudta, mindenki, aki csak látja, gúnyolni kezdi: »Ez az ember építkezésbe fogott, de nem tudta befejezni.«<br>\nVagy, ha egy király hadba vonul egy másik király ellen, előbb leül és számot vet, vajon a maga tízezer katonájával szembe tud-e szállni azzal, aki húszezerrel jön ellene? Mert ha nem, követséget küld hozzá, amikor még messze van, és békét kér tőle.<br>\nTehát mindaz, aki közületek nem mond le mindarról, amije van, nem lehet az én tanítványom.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

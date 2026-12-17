@@ -279,6 +279,93 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2025-06-30",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "13",
+            "dayofWeek": 1,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Rajmund (Raymundus Lullus) vértanú",
+            "readingsBreviarId": "30.6.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Rajmund (Raymundus Lullus) vértanú",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "@Id": "6",
+                    "#text": "vértanú férfi"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK131Hetfo",
+            "readingsId": "06-30",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Boldog Rajmund (Raymundus Lullus) vértanú; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Ter 18,16-33",
+                    "teaser": "Isten igazságos: nem bünteti az igazat a bűnössel együtt. ",
+                    "title": "OLVASMÁNY Mózes első könyvéből",
+                    "text": "Amikor a férfiak, akiket Ábrahám vendégül látott, fölkeltek, és elindultak Szodoma felé, Ábrahám is velük tartott, hogy elkísérje őket. Ekkor az Úr így szólt: „Eltitkoljam-e Ábrahám elől, amit tenni akarok? Hiszen ő nagy és hatalmas néppé lesz, és benne nyer áldást a föld minden nemzete. Mert azzal a szándékkal választottam ki őt, hogy megparancsolja fiainak és háza népe utódainak, hogy járjanak az Úr útján, cselekedjenek a jog és igazság szerint, hogy az Úr teljesítse Ábrahámnak mindazt, amit neki ígért.”<br>\nEzért azt mondta az Úr: „Igen sok a panasz Szodoma és Gomorra miatt, és vétkük igen súlyossá vált. Lemegyek, és megnézem, valóban cselekedtek-e vagy sem, ahogyan az ellenük szóló panasz szava hozzám felhatolt? Tudni akarom.”<br>\nAmikor a férfiak eltávoztak onnan, és Szodomába mentek, Ábrahám még mindig ott állt az Úr színe előtt.<br>\nAzután Ábrahám közelebb lépett, és megkérdezte: „Vajon az igazat is elpusztítod a bűnössel együtt? Hogyha van ötven igaz a városban? Akkor is elpusztítod, és nem bocsátasz meg ennek a helynek az ötven igazért, akik ott laknak? Távol legyen tőled, hogy ilyen dolgokat cselekedjél, és megöld az igazat a gonosszal együtt, és úgy járjon az igaz is, mint a bűnös! Távol legyen tőled! Vajon a mindenség bírája ne járna el igazságosan?”<br>\nAz Úr ezt válaszolta neki: „Ha találok Szodoma városában ötven igazat, akkor érettük megkegyelmezek az egész helynek.”<br>\nÁbrahám erre így felelt: „Ha már egyszer elkezdtem, hadd szóljak Uramhoz, noha por és hamu vagyok. Hogyha öt híja lesz az ötven igaznak? Vajon elpusztítod-e az öt miatt az egész várost?” Erre ő kijelentette: „Nem pusztítom el, ha találok ott negyvenötöt.”<br>\nErre ismét szólott Ábrahám az Úrhoz: „Hátha csak negyvenet lehet ott találni?” Ő azt felelte: „Nem sújtom a negyven igaz miatt sem.”<br>\nAztán azt mondta: „Kérlek, Uram, ne haragudjál, hogy beszélek. Hátha harminc akad ott?” Azt felelte: „Nem teszem meg, ha találok ott harmincat.”<br>\nÁbrahám erre azt mondta: „Ha már egyszer bátorkodtam szólni Uramhoz, hátha csak húsz akad ott.” Ő azt felelte: „Nem pusztítom el a húsz igaz miatt sem.”<br>\nMegint szólt Ábrahám: „Kérlek, Uram, ne haragudjál, hogy még egyszer szólok: Hátha tíz akad ott?” Erre ő azt mondta: „Nem pusztítom el a tíz igaz miatt sem.”<br>\nMiután az Úr befejezte beszélgetését Ábrahámmal, eltávozott, Ábrahám pedig visszatért lakóhelyére.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 102,1-2.3-4.8-9.10-11",
+                    "response": "Irgalmas a mi Urunk, Istenünk, * könyörületre hajlik szíve.",
+                    "responseRef": "Vö. 8a. vers",
+                    "tone": "11",
+                    "verses": [
+                        "Áldjad, lelkem, az Urat, * egész bensőm az ő szent nevét áldja.<br>\nÁldjad, lelkem, az Urat, * és ne feledd, hogy hozzád milyen jó volt.",
+                        "Megbocsátja minden vétked, * meggyógyítja minden gyengeséged.<br>\nA pusztulástól megmenti életed, * kegyelmében és irgalmában meg is koronázza.",
+                        "Irgalmas és kegyes a mi Istenünk, * nagy irgalmú és hosszan tűrő.<br>\nNem pöröl velünk szüntelen, * és haragja nem tart örökké.",
+                        "Nem bűneink szerint bánik velünk, * és nem gonoszságunk szerint fizet vissza nekünk.<br>\nAmilyen messze van az ég a földtől, * oly nagy a szeretete az őt félők iránt."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Irgalmas a mi Urunk, Istenünk, * könyörületre hajlik szíve.</b> (Vö. 8a. vers. - 11. tónus.)<br>\nElőénekes: Áldjad, lelkem, az Urat, * egész bensőm az ő szent nevét áldja.<br>\nÁldjad, lelkem, az Urat, * és ne feledd, hogy hozzád milyen jó volt.<br>\nHívek: <b>Irgalmas a mi Urunk, Istenünk, * könyörületre hajlik szíve.</b><br>\nE: Megbocsátja minden vétked, * meggyógyítja minden gyengeséged.<br>\nA pusztulástól megmenti életed, * kegyelmében és irgalmában meg is koronázza.<br>\nH: <b>Irgalmas a mi Urunk, Istenünk, * könyörületre hajlik szíve.</b><br>\nE: Irgalmas és kegyes a mi Istenünk, * nagy irgalmú és hosszan tűrő.<br>\nNem pöröl velünk szüntelen, * és haragja nem tart örökké.<br>\nH: <b>Irgalmas a mi Urunk, Istenünk, * könyörületre hajlik szíve.</b><br>\nE: Nem bűneink szerint bánik velünk, * és nem gonoszságunk szerint fizet vissza nekünk.<br>\nAmilyen messze van az ég a földtől, * oly nagy a szeretete az őt félők iránt.<br>\nH: <b>Irgalmas a mi Urunk, Istenünk, * könyörületre hajlik szíve.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Zsolt 94,8ab",
+                    "text": "Bár hallgatnátok ma Isten szavára! * Ne legyetek többé keményszívűek! Zsolt 94,8ab – 12. tónus.",
+                    "tone": "12",
+                    "teaser": "Bár hallgatnátok ma Isten szavára! * Ne legyetek többé keményszívűek!",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 8,18-22",
+                    "teaser": "Aki Krisztust akarja követni, annak vállalnia kell az önmegtagadó életet. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Amikor Jézus látta, hogy nagy tömeg veszi körül, meghagyta tanítványainak, hogy hajózzanak át a Genezáreti-tó túlsó partjára.<br>\nEkkor egy írástudó lépett hozzá, és így szólította meg: „Mester, követlek téged, bárhová mégy.” Jézus figyelmeztette: „A rókáknak odújuk van, az ég madarainak fészkük, de az Emberfiának nincs hová lehajtania fejét.”<br>\nEgy másik tanítványa pedig ezt kérte tőle: „Uram, engedd meg, hogy előbb elmenjek, és eltemessem apámat.” Jézus azonban így válaszolt: „Kövess engem, és hagyd a holtakra, hogy eltemessék halottaikat!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

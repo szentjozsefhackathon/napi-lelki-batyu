@@ -373,6 +373,304 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-09-17",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "24",
+            "dayofWeek": 4,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "8",
+            "required": "1",
+            "name": "Szent Ferenc atyánk stigmatizációja",
+            "readingsBreviarId": "17.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "ünnep",
+            "title": "Szent Ferenc atyánk stigmatizációja",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                },
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "readingsId": "09-17",
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Szent Ferenc atyánk stigmatizációja; ünnep."
+                }
+            ]
+        },
+        {
+            "dateISO": "2026-09-17",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "24",
+            "dayofWeek": 4,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Bellarmino Szent Róbert, püspök és egyháztanító",
+            "readingsBreviarId": "17.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Bellarmino Szent Róbert, püspök és egyháztanító (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "2",
+                    "#text": "lelkipásztorok – püspökök"
+                },
+                {
+                    "@Id": "4",
+                    "#text": "egyháztanítók"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 4,
+            "ferialReadingsId": "EVK244Csutortok",
+            "readingsId": "09-17",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Bellarmino Szent Róbert, püspök és egyháztanító; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Kor 15,1-11",
+                    "teaser": "Az apostolok ugyanazt az evangéliumot hirdetik, hogy ugyanabban a Krisztusban higgyünk. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből",
+                    "text": "Testvéreim! <br>\nFigyelmetekbe ajánlom az evangéliumot, amelyet hirdettem nektek. Elfogadtátok, és szilárdan kitartotok benne. Általa elnyeritek az üdvösséget, ha megtartjátok úgy, ahogy hirdettem nektek. Különben hiába lettetek volna hívőkké.<br>\nElsősorban azt hagytam rátok, amit magam is kaptam: Krisztus meghalt bűneinkért, az írás szerint; eltemették és harmadnap feltámadt, ismét az írás szerint. Megjelent Péternek, majd a tizenkettőnek. Később egyszerre több mint ötszáz testvérnek is megjelent. Ezek közül a legtöbben még élnek, néhányan azonban már meghaltak. Azután megjelent Jakabnak, majd az összes apostolnak. Utánuk pedig, mint egy elvetéltnek, megjelent nekem is.<br>\nÉn ugyanis az utolsó vagyok az apostolok között, s arra sem méltó, hogy apostolnak hívjanak, hiszen üldöztem az Isten egyházát. De Isten kegyelméből vagyok az, ami vagyok, s rám árasztott kegyelme nem maradt bennem hatástalan. Többet dolgoztam mindegyiküknél, igaz ugyan, hogy nem én, hanem az Isten kegyelme, amely velem van.<br>\nMindegy tehát, hogy én vagy ők: ugyanazt hirdetjük, s így lettetek hívőkké.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 117,1-2.16ab-17.28",
+                    "response": "Adjatok hálát <u>az</u> Úrnak, * mert <u>jó</u>ságos hozzánk!",
+                    "responseRef": "1a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Adjatok hálát az Úrnak, mert jó, * mivel irgalma örökké megmarad.<br>\nMondja Izrael háza, hogy jó az Isten, * mivel irgalma örökké megmarad.",
+                        "Az Úr jobb keze erősnek bizonyult: * az Úrnak jobbja fölemelt engem.<br>\nNem halok meg, hanem élek, * és hirdetem az Úr nagy tetteit.",
+                        "Hálát adok néked, te vagy Istenem, * magasztallak, Istenem, téged."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Adjatok hálát <u>az</u> Úrnak, * mert <u>jó</u>ságos hozzánk!</b> (1a. vers.)<br>\nVagy: <b>Alleluja.</b><br>\nElőénekes: Adjatok hálát az Úrnak, mert jó, * mivel irgalma örökké megmarad.<br>\nMondja Izrael háza, hogy jó az Isten, * mivel irgalma örökké megmarad.<br>\nHívek: <b>Adjatok hálát <u>az</u> Úrnak, * mert <u>jó</u>ságos hozzánk!</b><br>\nVagy: Alleluja.<br>\nE: Az Úr jobb keze erősnek bizonyult: * az Úrnak jobbja fölemelt engem.<br>\nNem halok meg, hanem élek, * és hirdetem az Úr nagy tetteit.<br>\nH: <b>Adjatok hálát <u>az</u> Úrnak, * mert <u>jó</u>ságos hozzánk!</b><br>\nVagy: Alleluja.<br>\nE: Hálát adok néked, te vagy Istenem, * magasztallak, Istenem, téged.<br>\nH: <b>Adjatok hálát <u>az</u> Úrnak, * mert <u>jó</u>ságos hozzánk!</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 11,2",
+                    "text": "Jöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: * Én felüdítlek titeket – mondja a mi Urunk. Mt 11,2 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Jöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: * Én felüdítlek titeket – mondja a mi Urunk.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 7,36-50",
+                    "teaser": "Jézus a legnagyobb bűnösnek is megbocsát őszinte bűnbánatáért. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben:<br>\nEgy farizeus meghívta Jézust, hogy étkezzék nála. Betért hát a farizeus házába, és ott asztalhoz ült. Élt a városban egy bűnös nő. Amikor megtudta, hogy Jézus a farizeus házában van vendégségben, alabástrom edényben illatos olajat hozott. Megállt hátul Jézus lábánál. Sírt, könnyeivel öntözte Jézus lábát, majd hajával megtörölte, és csókolgatta. Végül pedig megkente illatos olajjal.<br>\nEnnek láttára a vendéglátó farizeus így szólt magában: „Ha ez próféta volna, tudná, hogy ki és miféle, aki érinti őt: hogy ez egy bűnös nő.” Jézus akkor hozzáfordult: „Simon, mondanék neked valamit.” Az így válaszolt: „Mester, beszélj!”<br>\n„Egy hitelezőnek két adósa volt. Az egyik ötszáz dénárral tartozott neki, a másik ötvennel. Nem volt miből fizetniük, hát elengedte tartozását mindkettőnek. Melyikük szereti most jobban?”<br>\n„Úgy gondolom az, akinek többet engedett el – felelte Simon. „Helyesen ítéltél” – válaszolta Jézus.<br>\nMajd az asszony felé fordulva így szólt Simonhoz: „Látod ezt az asszonyt? Betértem házadba, s te nem adtál vizet a lábamra. Ez viszont könnyeivel öntözte a lábamat, és hajával törölgette. Csókot sem adtál nekem, ez meg szüntelenül csókolgatja lábamat, amióta csak bejött. Aztán te nem kented meg fejemet olajjal. Ez meg kenetet öntött a lábamra.<br>\nAzt mondom hát neked, sok bűne bocsánatot nyert, mert nagyon szeretett. Akinek keveset bocsátanak meg, az kevésbé szeret.” Aztán így szólt az asszonyhoz: „Bocsánatot nyertek bűneid. Menj békével!” ",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Bellarmino Szent Róbert, püspök és egyháztanító; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bölcs 7,7-10.15-16",
+                    "teaser": "Egészségnél és szépségnél jobban szerettem a bölcsességet. ",
+                    "title": "OLVASMÁNY a Bölcsesség könyvéből\t",
+                    "text": "Könyörögtem, és megkaptam az okosságot; esdekeltem, és leszállt rám a bölcsesség lelke.\nTöbbre becsültem a jogarnál és a trónnál, és hozzá mérten semminek tartottam a gazdagságot.\nA fölbecsülhetetlen drágakövet sem állítottam vele egy sorba, mert mellette minden arany csak egy marék homok, és vele összemérve az ezüst csak sárnak számít.<br>\nJobban szerettem az egészségnél és a szépségnél, és birtoklását a világosságnál is többre tartottam; mert a fény, amely belőle árad, nem alszik ki soha.<br>\nNekem pedig adja meg Isten, hogy bölcsen beszéljek, és ahhoz méltóan gondolkodjam, aminek részese lettem. Mert ő a bölcsesség vezére és a bölcsek irányítója. Hiszen a kezében vagyunk mi magunk, a szavaink is, egész bölcsességünk és minden ügyességünk.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 18,8.9.10.11",
+                    "response": "Az Úr ítéletei igazak, * és mind egyaránt jogosak.",
+                    "responseRef": "10b. vers",
+                    "tone": null,
+                    "verses": [
+                        "Tökéletes az Úr törvénye, * megújítja a lelket.<br>\nAz Úr tanúságában bízhatunk, * bölcsességet ad a kicsinyeknek.",
+                        "Az Úr végzése igaz, * megvidámítja a szívet.<br>\nAz Úr parancsa világos, * fényt gyújt a szemnek.",
+                        "Az Úr félelme tiszta, * örökké megmarad.<br>\nAz Úr ítéletei igazak, * és mind egyaránt jogosak.",
+                        "Értékesebb az aranynál, * a legdrágább drágakőnél.<br>\nÉdesebb a méznél, * a csorduló lépes méznél."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Az Úr ítéletei igazak, * és mind egyaránt jogosak.</b> (10b. vers.)<br>\nVagy: <b>Alleluja.</b><br>\nElőénekes: Tökéletes az Úr törvénye, * megújítja a lelket.<br>\nAz Úr tanúságában bízhatunk, * bölcsességet ad a kicsinyeknek.<br>\nHívek: <b>Az Úr ítéletei igazak, * és mind egyaránt jogosak.</b><br>\nVagy: Alleluja.<br>\nE: Az Úr végzése igaz, * megvidámítja a szívet.<br>\nAz Úr parancsa világos, * fényt gyújt a szemnek.<br>\nH: <b>Az Úr ítéletei igazak, * és mind egyaránt jogosak.</b><br>\nVagy: Alleluja.<br>\nE: Az Úr félelme tiszta, * örökké megmarad.<br>\nAz Úr ítéletei igazak, * és mind egyaránt jogosak.<br>\nH: <b>Az Úr ítéletei igazak, * és mind egyaránt jogosak.</b><br>\nVagy: Alleluja.<br>\nE: Értékesebb az aranynál, * a legdrágább drágakőnél.<br>\nÉdesebb a méznél, * a csorduló lépes méznél.<br>\nH: <b>Az Úr ítéletei igazak, * és mind egyaránt jogosak.</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Vö. Jn 6,63c és 68c",
+                    "text": "Uram, a te tanításod lélek és élet: * örök életet adó Igéid vannak. Vö. Jn 6,63c és 68c – 5. tónus.",
+                    "tone": "5",
+                    "teaser": "Uram, a te tanításod lélek és élet: * örök életet adó Igéid vannak.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 7,21-29",
+                    "teaser": "Jézus úgy tanított, mint akinek hatalma van. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben Jézus így szólt tanítványaihoz:<br>\nA mennyek országába nem jut be mindenki, aki azt mondja nekem: „Uram! Uram!” Csak az, aki mennyei Atyám akaratát cselekszi. Azon a napon sokan mondják majd nekem: „Uram, Uram! Hát nem a te nevedben prófétáltunk? Nem a te nevedben űztük ki az ördögöket? Nem a te nevedben tettünk annyi csodát?” Én akkor kijelentem majd nekik, hogy nem ismertelek soha benneteket. Távozzatok színem elől, ti, gonosztevők!<br>\nMert mindaz, aki meghallgatja szavaimat és szerintük cselekszik, ahhoz az okos emberhez hasonlít, aki a házát sziklára építette. Szakadt a zápor, ömlött az ár, süvített a szél, és nekizúdult a háznak, de az nem dőlt össze, mert sziklára épült Aki viszont hallgatja szavaimat, de nem követi azokat, ahhoz az ostoba emberhez hasonlít, aki a házát homokra építette. Szakadt a zápor, ömlött az ár, süvített a szél, nekizúdult a háznak; az összedőlt, és nagy romhalmaz lett belőle.<br>\nEzzel Jézus befejezte a hegyi beszédet. A népsokaság elragadtatással hallgatta tanítását, mert úgy tanította őket, mint akinek hatalma van, nem pedig úgy, mint az ő írástudóik.",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "egyetemes könyörgések",
+                    "title": "33. AZ EGYHÁZTANÍTÓKRÓL",
+                    "text": "Pap: Kérjük, testvéreim, a mindenható Istent, minden világosság Atyját, hogy teljesítse igazságra éhező és szomjazó hívei kéréseit!<br>\n<br>\nLektor: 1. Adj, Urunk, Egyházadnak bölcs tanítókat és apostoli lelkületű hithirdetőket, hogy a világ egyre jobban megismerje szent Fiad evangéliumát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, hogy megszűnjék az írástudatlanság a földön, és a Szentírás ismeretében is gyarapodjanak a népek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Támassz hívő szakembereket az emberi tudás minden ágában neved dicsőségére és a lelkek javára!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, hogy a szülők meg ne feledkezzenek ígéretükről, amelyet megkeresztelt gyermekeik vallásos nevelésére tettek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Ne engedd, hogy világi tanulmányainkban előre haladva elhanyagoljuk a szentek tudományát: az imádságos lelkületet és az emberszeretet gyakorlását!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Nyisd meg az igazság kapuit N. testvérünknek és minden megholt hívednek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Istenünk, te kiapadhatatlan fényességben lakozol. Gyarapítsd híveidet minden ismeretben, és add meg nekik Szentlelked segítségét, hogy életükkel tanúskodjanak a te igazságodról! Krisztus, a mi Urunk által.<br>\nHívek: Ámen.",
+                    "intro": "Kérjük, testvéreim, a mindenható Istent, minden világosság Atyját, hogy teljesítse igazságra éhező és szomjazó hívei kéréseit!",
+                    "prayers": [
+                        "Adj, Urunk, Egyházadnak bölcs tanítókat és apostoli lelkületű hithirdetőket, hogy a világ egyre jobban megismerje szent Fiad evangéliumát!",
+                        "Add, hogy megszűnjék az írástudatlanság a földön, és a Szentírás ismeretében is gyarapodjanak a népek!",
+                        "Támassz hívő szakembereket az emberi tudás minden ágában neved dicsőségére és a lelkek javára!",
+                        "Add, hogy a szülők meg ne feledkezzenek ígéretükről, amelyet megkeresztelt gyermekeik vallásos nevelésére tettek!",
+                        "Ne engedd, hogy világi tanulmányainkban előre haladva elhanyagoljuk a szentek tudományát: az imádságos lelkületet és az emberszeretet gyakorlását!",
+                        "Nyisd meg az igazság kapuit N. testvérünknek és minden megholt hívednek!"
+                    ],
+                    "outro": "Istenünk, te kiapadhatatlan fényességben lakozol. Gyarapítsd híveidet minden ismeretben, és add meg nekik Szentlelked segítségét, hogy életükkel tanúskodjanak a te igazságodról! Krisztus, a mi Urunk által.",
+                    "propria": "szentek könyörgéseiből"
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2026-09-17",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "24",
+            "dayofWeek": 4,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Boldog Anton Maria Schwartz, áldozópap",
+            "readingsBreviarId": "17.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Boldog Anton Maria Schwartz, áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                },
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                },
+                {
+                    "@Id": "17",
+                    "#text": "nevelő férfiak"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "schp",
+                "who": [
+                    "Piaristák"
+                ],
+                "note": null
+            },
+            "celebrationKey": 5,
+            "ferialReadingsId": "EVK244Csutortok",
+            "readingsId": "09-17",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Piaristák: Boldog Anton Maria Schwartz, áldozópap; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Kor 15,1-11",
+                    "teaser": "Az apostolok ugyanazt az evangéliumot hirdetik, hogy ugyanabban a Krisztusban higgyünk. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből",
+                    "text": "Testvéreim! <br>\nFigyelmetekbe ajánlom az evangéliumot, amelyet hirdettem nektek. Elfogadtátok, és szilárdan kitartotok benne. Általa elnyeritek az üdvösséget, ha megtartjátok úgy, ahogy hirdettem nektek. Különben hiába lettetek volna hívőkké.<br>\nElsősorban azt hagytam rátok, amit magam is kaptam: Krisztus meghalt bűneinkért, az írás szerint; eltemették és harmadnap feltámadt, ismét az írás szerint. Megjelent Péternek, majd a tizenkettőnek. Később egyszerre több mint ötszáz testvérnek is megjelent. Ezek közül a legtöbben még élnek, néhányan azonban már meghaltak. Azután megjelent Jakabnak, majd az összes apostolnak. Utánuk pedig, mint egy elvetéltnek, megjelent nekem is.<br>\nÉn ugyanis az utolsó vagyok az apostolok között, s arra sem méltó, hogy apostolnak hívjanak, hiszen üldöztem az Isten egyházát. De Isten kegyelméből vagyok az, ami vagyok, s rám árasztott kegyelme nem maradt bennem hatástalan. Többet dolgoztam mindegyiküknél, igaz ugyan, hogy nem én, hanem az Isten kegyelme, amely velem van.<br>\nMindegy tehát, hogy én vagy ők: ugyanazt hirdetjük, s így lettetek hívőkké.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 117,1-2.16ab-17.28",
+                    "response": "Adjatok hálát <u>az</u> Úrnak, * mert <u>jó</u>ságos hozzánk!",
+                    "responseRef": "1a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Adjatok hálát az Úrnak, mert jó, * mivel irgalma örökké megmarad.<br>\nMondja Izrael háza, hogy jó az Isten, * mivel irgalma örökké megmarad.",
+                        "Az Úr jobb keze erősnek bizonyult: * az Úrnak jobbja fölemelt engem.<br>\nNem halok meg, hanem élek, * és hirdetem az Úr nagy tetteit.",
+                        "Hálát adok néked, te vagy Istenem, * magasztallak, Istenem, téged."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Adjatok hálát <u>az</u> Úrnak, * mert <u>jó</u>ságos hozzánk!</b> (1a. vers.)<br>\nVagy: <b>Alleluja.</b><br>\nElőénekes: Adjatok hálát az Úrnak, mert jó, * mivel irgalma örökké megmarad.<br>\nMondja Izrael háza, hogy jó az Isten, * mivel irgalma örökké megmarad.<br>\nHívek: <b>Adjatok hálát <u>az</u> Úrnak, * mert <u>jó</u>ságos hozzánk!</b><br>\nVagy: Alleluja.<br>\nE: Az Úr jobb keze erősnek bizonyult: * az Úrnak jobbja fölemelt engem.<br>\nNem halok meg, hanem élek, * és hirdetem az Úr nagy tetteit.<br>\nH: <b>Adjatok hálát <u>az</u> Úrnak, * mert <u>jó</u>ságos hozzánk!</b><br>\nVagy: Alleluja.<br>\nE: Hálát adok néked, te vagy Istenem, * magasztallak, Istenem, téged.<br>\nH: <b>Adjatok hálát <u>az</u> Úrnak, * mert <u>jó</u>ságos hozzánk!</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 11,2",
+                    "text": "Jöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: * Én felüdítlek titeket – mondja a mi Urunk. Mt 11,2 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Jöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: * Én felüdítlek titeket – mondja a mi Urunk.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 7,36-50",
+                    "teaser": "Jézus a legnagyobb bűnösnek is megbocsát őszinte bűnbánatáért. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben:<br>\nEgy farizeus meghívta Jézust, hogy étkezzék nála. Betért hát a farizeus házába, és ott asztalhoz ült. Élt a városban egy bűnös nő. Amikor megtudta, hogy Jézus a farizeus házában van vendégségben, alabástrom edényben illatos olajat hozott. Megállt hátul Jézus lábánál. Sírt, könnyeivel öntözte Jézus lábát, majd hajával megtörölte, és csókolgatta. Végül pedig megkente illatos olajjal.<br>\nEnnek láttára a vendéglátó farizeus így szólt magában: „Ha ez próféta volna, tudná, hogy ki és miféle, aki érinti őt: hogy ez egy bűnös nő.” Jézus akkor hozzáfordult: „Simon, mondanék neked valamit.” Az így válaszolt: „Mester, beszélj!”<br>\n„Egy hitelezőnek két adósa volt. Az egyik ötszáz dénárral tartozott neki, a másik ötvennel. Nem volt miből fizetniük, hát elengedte tartozását mindkettőnek. Melyikük szereti most jobban?”<br>\n„Úgy gondolom az, akinek többet engedett el – felelte Simon. „Helyesen ítéltél” – válaszolta Jézus.<br>\nMajd az asszony felé fordulva így szólt Simonhoz: „Látod ezt az asszonyt? Betértem házadba, s te nem adtál vizet a lábamra. Ez viszont könnyeivel öntözte a lábamat, és hajával törölgette. Csókot sem adtál nekem, ez meg szüntelenül csókolgatja lábamat, amióta csak bejött. Aztán te nem kented meg fejemet olajjal. Ez meg kenetet öntött a lábamra.<br>\nAzt mondom hát neked, sok bűne bocsánatot nyert, mert nagyon szeretett. Akinek keveset bocsátanak meg, az kevésbé szeret.” Aztán így szólt az asszonyhoz: „Bocsánatot nyertek bűneid. Menj békével!” ",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

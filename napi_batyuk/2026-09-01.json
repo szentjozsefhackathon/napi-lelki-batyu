@@ -141,6 +141,93 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-09-01",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "22",
+            "dayofWeek": 2,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Szent Beatrix de Silva, szűz",
+            "readingsBreviarId": "1.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Szent Beatrix de Silva, szűz",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "11",
+                    "#text": "szüzek"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": "a Conceptionistáknál ünnep"
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK222Kedd",
+            "readingsId": "09-01",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Szent Beatrix de Silva, szűz, a Conceptionistáknál ünnep; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Kor 2,10b-16",
+                    "teaser": "A földi gondolkodású ember nem érti meg Isten bölcsességét, míg a lelki ember mindent Isten bölcsessége szerint ítél. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből",
+                    "text": "Testvéreim! <br>\nA Szentlélek mindent megismer, még Isten mélységeit is. Ki ismeri az ember belső dolgait, ha nem az ember lelke, amely benne van? Hasonlóképpen Isten titkait sem ismeri senki, csak Isten Lelke. Mi nem a világ lelkét kaptuk, hanem az Istentől származó Szentlelket, hogy megismerjük, amit Isten kegyelemből nekünk ajándékozott.<br>\nEzeket hirdetjük, de nem az emberi bölcsesség tudós szavaival, hanem ahogy a Szentlélek tanítja – lelki embereknek lelkieket nyújtva. Az érzéki ember nem fogja fel, ami Isten Lelkéből ered. Oktalanságnak tűnik előtte, és nem képes megérteni, mert lelkileg kellene azt elbírálnia. A lelki ember mindent el tud bírálni, de őt nem tudják helyesen megítélni. „Vajon ki látta át az Úr gondolatait, hogy oktathatná őt?” Mi azonban megkaptuk Krisztus gondolatainak ismeretét.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 144,8-9.10-11.12-13ab.13cd-14",
+                    "response": "Igazságos az Isten * minden végzésében.",
+                    "responseRef": "17a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Irgalmas az Úr és kegyelmes, * nagy irgalmú és hosszan tűrő.<br>\nAz Úr mindenkihez jóságos, * és irgalmas minden művéhez.",
+                        "Magasztaljon téged, Uram, minden műved, * szentjeid áldást mondjanak.<br>\nOrszágod dicsőségéről szóljanak, * és hatalmadat mindenek hirdessék.",
+                        "Hirdessék az emberek hatalmas tetteid, * királyságod fölséges dicsőségét.<br>\nA te országod örökkévaló ország, * uralmad megmarad nemzedékről nemzedékre.",
+                        "Hűséges az Úr minden szavában, * és tettei szentnek hirdetik.<br>\nAz Úr a botladozót fenntartja, * és fölemeli, akit megaláztak."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Igazságos az Isten * minden végzésében.</b> (17a. vers.)<br>\nElőénekes: Irgalmas az Úr és kegyelmes, * nagy irgalmú és hosszan tűrő.<br>\nAz Úr mindenkihez jóságos, * és irgalmas minden művéhez.<br>\nHívek: <b>Igazságos az Isten * minden végzésében.</b><br>\nE: Magasztaljon téged, Uram, minden műved, * szentjeid áldást mondjanak.<br>\nOrszágod dicsőségéről szóljanak, * és hatalmadat mindenek hirdessék.<br>\nH: <b>Igazságos az Isten * minden végzésében.</b><br>\nE: Hirdessék az emberek hatalmas tetteid, * királyságod fölséges dicsőségét.<br>\nA te országod örökkévaló ország, * uralmad megmarad nemzedékről nemzedékre.<br>\nH: <b>Igazságos az Isten * minden végzésében.</b><br>\nE: Hűséges az Úr minden szavában, * és tettei szentnek hirdetik.<br>\nAz Úr a botladozót fenntartja, * és fölemeli, akit megaláztak.<br>\nH: <b>Igazságos az Isten * minden végzésében.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Lk 7,16",
+                    "text": "Nagy próféta támadt köztünk: * Isten meglátogatta az ő népét. Lk 7,16 – 2. tónus.",
+                    "tone": "2",
+                    "teaser": "Nagy próféta támadt köztünk: * Isten meglátogatta az ő népét.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 4,31-37",
+                    "teaser": "Jézus Kafarnaumban tanít, és meggyógyít egy megszállottat. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus egyszer lement Kafarnaumba, Galilea egyik városába, és szombaton ott tanított. Tanítása ámulatba ejtett mindenkit, mert szavának hatalma volt.<br>\nVolt ott a zsinagógában egy tisztátalan lélektől megszállt ember, aki így kiáltozott: „El innen! Mi dolgunk veled, názáreti Jézus? Azért jöttél, hogy elveszíts minket? Tudom, ki vagy: az Isten Szentje.” Jézus ráparancsolt: „Némulj el, és menj ki belőle!” Erre az ördög a földre sújtotta az embert, és kiment belőle, anélkül hogy bajt okozott volna neki.<br>\nCsodálkozás fogta el valamennyiüket, és egymás közt ezt mondogatták: „Mi ez? Akkora hatalommal és erővel parancsol a tisztátalan lelkeknek, hogy kimennek a megszállottakból.”<br>\nEnnek híre elterjedt az egész környéken.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": [

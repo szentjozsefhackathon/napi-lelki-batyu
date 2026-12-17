@@ -566,6 +566,232 @@
             "dayOfPenance": 0,
             "gloria": "Dicsőség",
             "credo": "Hitvallás van"
+        },
+        {
+            "dateISO": "2026-05-16",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "6",
+            "dayofWeek": 6,
+            "weekOfPsalter": "2",
+            "season": "10",
+            "seasonText": "húsvéti idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Cortonai Szent Margit bűnbánó",
+            "readingsBreviarId": "16.5.",
+            "volumeOfBreviary": "II",
+            "celebrationType": "emléknap",
+            "title": "Cortonai Szent Margit bűnbánó",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "13",
+                    "#text": "szent asszonyok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 4,
+            "ferialReadingsId": "HUS066Szombat",
+            "readingsId": "05-16",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Cortonai Szent Margit bűnbánó; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "ApCsel 18,23-28",
+                    "teaser": "A zsidó származású Apolló ékesszólóan hirdeti a Szentírás nyomán, hogy Jézus a Megváltó. ",
+                    "title": "SZENTLECKE az Apostolok Cselekedeteiből",
+                    "text": "Pál apostol egy ideig a szíriai Antióchiában tartózkodott, majd sorra bejárta a galaták földjét és Frígiát, lelket öntve valamennyi tanítványba.<br>\nEközben egy Apolló nevű alexandriai származású zsidó érkezett Efezusba. Ékesszóló és az írásokban igen jártas ember volt. Már kapott valami oktatást az Úr tanításáról. Buzgón és helyesen beszélt és tanított Jézusról, de még csak a János által hirdetett bűnbánati keresztségről tudott. Bátor bizalommal kezdett beszélni a zsinagógában.<br>\nAmikor ezt Priszcilla és Akvilász meghallották, magukhoz hívták, és még behatóbban elmagyarázták neki Isten igéjét. Mivel Ahájába akart menni, a testvérek buzdították, és írtak a tanítványoknak, hogy fogadják őt szívesen.<br>\nOdaérkezve nagy segítségére volt a híveknek. A nyilvánosság előtt eredményesen cáfolta a zsidókat: a Szentírásból bizonyította ugyanis, hogy Jézus a Messiás.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 46,2-3.8-9.10",
+                    "response": "Az egész világnak * az Úr a királya és Istene.",
+                    "responseRef": "8a. vers",
+                    "tone": "5",
+                    "verses": [
+                        "Tapsoljatok, nemzetek, mindnyájan, * ujjongjatok Istennek dicsérő szóval,<br>\nmert félelmetes az Úr, a fölséges Isten; * nagy király az egész földön.",
+                        "Mivel Isten az egész föld királya, * bölcsességgel neki éneket zengjetek.<br>\nIsten országol a nemzetek fölött, * szent trónusán ül az Isten.",
+                        "A népek fejedelmei egybegyűlnek * Ábrahám Istenének népével,<br>\nmert Istené a földön minden hatalom, * fölségesebb senki sincs nála."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Az egész világnak * az Úr a királya és Istene.</b> (8a. vers. - 5. tónus.)<br>\nVagy: <b>Alleluja.</b> 5. szám.<br>\nElőénekes: Tapsoljatok, nemzetek, mindnyájan, * ujjongjatok Istennek dicsérő szóval,<br>\nmert félelmetes az Úr, a fölséges Isten; * nagy király az egész földön.<br>\nHívek: <b>Az egész világnak * az Úr a királya és Istene.</b><br>\nVagy: Alleluja.<br>\nE: Mivel Isten az egész föld királya, * bölcsességgel neki éneket zengjetek.<br>\nIsten országol a nemzetek fölött, * szent trónusán ül az Isten.<br>\nH: <b>Az egész világnak * az Úr a királya és Istene.</b><br>\nVagy: Alleluja.<br>\nE: A népek fejedelmei egybegyűlnek * Ábrahám Istenének népével,<br>\nmert Istené a földön minden hatalom, * fölségesebb senki sincs nála.<br>\nH: <b>Az egész világnak * az Úr a királya és Istene.</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jn 16,28",
+                    "text": "Az Atyától jöttem a világba: † de most itt hagyom a világot, * és visszatérek az Atyához. Jn 16,28 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Az Atyától jöttem a világba: † de most itt hagyom a világot, * és visszatérek az Atyához.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 16,23b-28",
+                    "teaser": "A Jézusban hívőket az Atya is szereti. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből",
+                    "text": "Búcsúbeszédében Jézus így szólt tanítványaihoz:<br>\nBizony, bizony, mondom nektek: Bármit kértek majd az én nevemben az Atyától, megadja nektek. Mindeddig semmit sem kértetek az én nevemben. Kérjetek, és kaptok, hogy örömötök teljes legyen!<br>\nEzeket hasonlatokban mondtam nektek. Eljön az óra, amikor már nem hasonlatokban szólok, hanem nyíltan beszélek az Atyáról.<br>\nAzon a napon majd az én nevemben kértek, és nem mondom azt nektek, hogy én kérem értetek az Atyát. Hiszen az Atya szeret titeket, mivel ti is szerettetek engem, és hittétek, hogy az Istentől jöttem.<br>\nEljöttem az Atyától és a világba jöttem. Most elhagyom a világot, és visszatérek az Atyához.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2026-05-16",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "6",
+            "dayofWeek": 6,
+            "weekOfPsalter": "2",
+            "season": "10",
+            "seasonText": "húsvéti idő",
+            "typeLocal": null,
+            "level": "8",
+            "required": "1",
+            "name": "Bobola Szent András, áldozópap és vértanú, a Közép- és Keleteurópai asszisztencia társvédőszentje",
+            "readingsBreviarId": "16.5.",
+            "volumeOfBreviary": "II",
+            "celebrationType": "ünnep",
+            "title": "Bobola Szent András, áldozópap és vértanú, a Közép- és Keleteurópai asszisztencia társvédőszentje",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "@Id": "6",
+                    "#text": "vértanú férfi"
+                },
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 5,
+            "readingsId": "05-16",
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Bobola Szent András, áldozópap és vértanú, a Közép- és Keleteurópai asszisztencia társvédőszentje; ünnep."
+                }
+            ]
+        },
+        {
+            "dateISO": "2026-05-16",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "6",
+            "dayofWeek": 6,
+            "weekOfPsalter": "2",
+            "season": "10",
+            "seasonText": "húsvéti idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Orione Szent Alajos áldozópap",
+            "readingsBreviarId": "16.5.",
+            "volumeOfBreviary": "II",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Orione Szent Alajos áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                },
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": null
+            },
+            "celebrationKey": 6,
+            "ferialReadingsId": "HUS066Szombat",
+            "readingsId": "05-16",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Orione Szent Alajos áldozópap; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "ApCsel 18,23-28",
+                    "teaser": "A zsidó származású Apolló ékesszólóan hirdeti a Szentírás nyomán, hogy Jézus a Megváltó. ",
+                    "title": "SZENTLECKE az Apostolok Cselekedeteiből",
+                    "text": "Pál apostol egy ideig a szíriai Antióchiában tartózkodott, majd sorra bejárta a galaták földjét és Frígiát, lelket öntve valamennyi tanítványba.<br>\nEközben egy Apolló nevű alexandriai származású zsidó érkezett Efezusba. Ékesszóló és az írásokban igen jártas ember volt. Már kapott valami oktatást az Úr tanításáról. Buzgón és helyesen beszélt és tanított Jézusról, de még csak a János által hirdetett bűnbánati keresztségről tudott. Bátor bizalommal kezdett beszélni a zsinagógában.<br>\nAmikor ezt Priszcilla és Akvilász meghallották, magukhoz hívták, és még behatóbban elmagyarázták neki Isten igéjét. Mivel Ahájába akart menni, a testvérek buzdították, és írtak a tanítványoknak, hogy fogadják őt szívesen.<br>\nOdaérkezve nagy segítségére volt a híveknek. A nyilvánosság előtt eredményesen cáfolta a zsidókat: a Szentírásból bizonyította ugyanis, hogy Jézus a Messiás.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 46,2-3.8-9.10",
+                    "response": "Az egész világnak * az Úr a királya és Istene.",
+                    "responseRef": "8a. vers",
+                    "tone": "5",
+                    "verses": [
+                        "Tapsoljatok, nemzetek, mindnyájan, * ujjongjatok Istennek dicsérő szóval,<br>\nmert félelmetes az Úr, a fölséges Isten; * nagy király az egész földön.",
+                        "Mivel Isten az egész föld királya, * bölcsességgel neki éneket zengjetek.<br>\nIsten országol a nemzetek fölött, * szent trónusán ül az Isten.",
+                        "A népek fejedelmei egybegyűlnek * Ábrahám Istenének népével,<br>\nmert Istené a földön minden hatalom, * fölségesebb senki sincs nála."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Az egész világnak * az Úr a királya és Istene.</b> (8a. vers. - 5. tónus.)<br>\nVagy: <b>Alleluja.</b> 5. szám.<br>\nElőénekes: Tapsoljatok, nemzetek, mindnyájan, * ujjongjatok Istennek dicsérő szóval,<br>\nmert félelmetes az Úr, a fölséges Isten; * nagy király az egész földön.<br>\nHívek: <b>Az egész világnak * az Úr a királya és Istene.</b><br>\nVagy: Alleluja.<br>\nE: Mivel Isten az egész föld királya, * bölcsességgel neki éneket zengjetek.<br>\nIsten országol a nemzetek fölött, * szent trónusán ül az Isten.<br>\nH: <b>Az egész világnak * az Úr a királya és Istene.</b><br>\nVagy: Alleluja.<br>\nE: A népek fejedelmei egybegyűlnek * Ábrahám Istenének népével,<br>\nmert Istené a földön minden hatalom, * fölségesebb senki sincs nála.<br>\nH: <b>Az egész világnak * az Úr a királya és Istene.</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jn 16,28",
+                    "text": "Az Atyától jöttem a világba: † de most itt hagyom a világot, * és visszatérek az Atyához. Jn 16,28 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Az Atyától jöttem a világba: † de most itt hagyom a világot, * és visszatérek az Atyához.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 16,23b-28",
+                    "teaser": "A Jézusban hívőket az Atya is szereti. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből",
+                    "text": "Búcsúbeszédében Jézus így szólt tanítványaihoz:<br>\nBizony, bizony, mondom nektek: Bármit kértek majd az én nevemben az Atyától, megadja nektek. Mindeddig semmit sem kértetek az én nevemben. Kérjetek, és kaptok, hogy örömötök teljes legyen!<br>\nEzeket hasonlatokban mondtam nektek. Eljön az óra, amikor már nem hasonlatokban szólok, hanem nyíltan beszélek az Atyáról.<br>\nAzon a napon majd az én nevemben kértek, és nem mondom azt nektek, hogy én kérem értetek az Atyát. Hiszen az Atya szeret titeket, mivel ti is szerettetek engem, és hittétek, hogy az Istentől jöttem.<br>\nEljöttem az Atyától és a világba jöttem. Most elhagyom a világot, és visszatérek az Atyához.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

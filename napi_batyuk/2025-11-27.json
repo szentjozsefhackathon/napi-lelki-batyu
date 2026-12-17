@@ -150,6 +150,154 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2025-11-27",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "34",
+            "dayofWeek": 4,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Fasani Szent Ferenc Antal áldozópap az I. Rendből",
+            "readingsBreviarId": "27.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Fasani Szent Ferenc Antal áldozópap az I. Rendből",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                },
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK344Csutortok",
+            "readingsId": "11-27",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Fasani Szent Ferenc Antal áldozópap az I. Rendből; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Dán 6,12-28",
+                    "teaser": "Dánielt az oroszlánok vermében is megvédi az Úr: elküldi angyalát Dánielt dicsőségre emelik, ellenségeit megszégyenítik. ",
+                    "title": "OLVASMÁNY Dániel próféta könyvéből",
+                    "text": "Babilonban néhány ember rosszindulatúan megfigyelte Dánielt, és megtudta, hogy a szigorú királyi parancs ellenére is Istenéhez fordult, és imádkozott. E férfiak Dárius király elé járultak, és megkérdezték a parancs felől: „Vajon nem úgy rendelkeztél-e, nagy király, hogy aki harminc napon belül máshoz esdekel, istenhez, emberhez, de nem hozzád imádkozik, azt vessék az oroszlánok vermébe?”<br>\nA király erre így felelt: „Való igaz ez, s a médek és a perzsák törvénye szerint visszavonhatatlan!”<br>\nA feljelentők így folytatták azután: „A júdeai foglyok közül való Dániel mit sem törődik az általad kiadott rendeletekkel. Ő végzi a maga imáját, naponta háromszor.”<br>\nA király ennek hallatára nagyon elszomorodott. Kedvelte Dánielt, és napestig fáradozott, hogy őt megmentse. Ám azok a férfiak megsejtették a király szándékát, és azt mondták neki: „Tudd meg, királyunk, hogy a méd és perzsa törvények szerint a király által kiadott határozat megváltoztathatatlan, ahhoz nyúlni nem szabad!”<br>\nA király erre meghozta a halálos ítéletet. Elővezették Dánielt, és bedobták az oroszlánok vermébe. A király még csak ennyit mondott Dánielnek: „A te Istened, akit te mindenkor tisztelsz, szabadítson meg téged!” Egy jó nagy követ hoztak elő, és elzárták a mély verem bejáratát. A király aztán gyűrűs pecsétjével látta el, és ugyanezt tették a főemberek is, hogy ne nyúljon Dánielhez senki sem. A király végül hazament, és étel nélkül nyugovóra tért. Semmit sem szolgáltak fel már neki. S az álom is elkerülte őt.<br>\nAlig hasadt a hajnal, felkelt a király, és az oroszlánok verméhez sietett. A verem közelében sírva szólította Dánielt: „Dániel, az élő Isten szolgája! Az oroszlánoktól vajon megszabadított-e Istened? Akit mindig hűségesen szolgáltál, meg tudott-e menteni az oroszlánoktól?” A király hívására Dániel így válaszolt: „Királyom, örökké élj! Az én Istenem elküldötte angyalát, hogy bezárja az oroszlánok száját, mert igaznak talált engem. De, királyom, én ellened sem vétettem.”<br>\nÖrvendezett is erre a király: kihozatta a veremből Dánielt. Amikor kihozták, nem találtak rajta semmi sérülést, mert bízott Istenében. A király most előhozatta azokat, akik bevádolták Dánielt. Fiaikkal, feleségeikkel a verembe dobatta be ezeket. De még talán a verem mélyére sem értek le, az oroszlánok rájuk rontottak, és összetörték minden csontjukat. Dárius király ekkor a következő írást küldte minden nyelvű és fajú népének szerte az egész földön: „Békesség nektek, sokszorosan békesség! Országomban s egész birodalmamban törvénnyé teszem, hogy mindenki félve tisztelje Dániel Istenét. Mert ő az élő Isten, és ő mindörökké megmarad, s országának nem lesz vége, és uralma örökké tart. Ő megment és megszabadít. Égen-földön csodákat és jeleket művelt:\nő az, aki megmentette az oroszlánok verméből Dánielt.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Dán 3,68-74",
+                    "response": "* Dicsérjétek és magasztaljátok mindörökké!",
+                    "responseRef": "59b. vers",
+                    "tone": null,
+                    "verses": [
+                        "Áldjátok az Urat, dér és harmat, *",
+                        "Áldjátok az Urat, fagy és nagy hideg, *",
+                        "Áldjátok az Urat, jég és hóesés, *",
+                        "Áldjátok az Urat, éjek és nappalok, *",
+                        "Áldjátok az Urat, világosság és sötétség, *",
+                        "Áldjátok az Urat villámok és fellegek, *",
+                        "Áldja az Urat az egész szárazföld, *"
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>* Dicsérjétek és magasztaljátok mindörökké!</b> (59b. vers.)<br>\nElőénekes: Áldjátok az Urat, dér és harmat, *<br>\nHívek: <b>* Dicsérjétek és magasztaljátok mindörökké!</b><br>\nE: Áldjátok az Urat, fagy és nagy hideg, *<br>\nH: <b>* Dicsérjétek és magasztaljátok mindörökké!</b><br>\nE: Áldjátok az Urat, jég és hóesés, *<br>\nH: <b>* Dicsérjétek és magasztaljátok mindörökké!</b><br>\nE: Áldjátok az Urat, éjek és nappalok, *<br>\nH: <b>* Dicsérjétek és magasztaljátok mindörökké!</b><br>\nE: Áldjátok az Urat, világosság és sötétség, *<br>\nH: <b>* Dicsérjétek és magasztaljátok mindörökké!</b><br>\nE: Áldjátok az Urat villámok és fellegek, *<br>\nH: <b>* Dicsérjétek és magasztaljátok mindörökké!</b><br>\nE: Áldja az Urat az egész szárazföld, *<br>\nH: <b>* Dicsérjétek és magasztaljátok mindörökké!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Lk 21,28",
+                    "text": "Nézzetek föl, és emeljétek föl fejeteket * mert elérkezett megváltástok ideje. Lk 21,28 – 10. tónus.",
+                    "tone": "10",
+                    "teaser": "Nézzetek föl, és emeljétek föl fejeteket * mert elérkezett megváltástok ideje.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 21,20-28",
+                    "teaser": "Jeruzsálem végzete: pogányok tiporják el. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus így jövendölt Jeruzsálem pusztulásáról és a saját második eljöveteléről:<br>\nAmikor látjátok, hogy Jeruzsálemet hadsereg veszi körül, tudjátok meg, hogy elérkezett a pusztulása! Akkor, akik Júdeában vannak, fussanak a hegyekbe; akik a városban, meneküljenek el; és akik vidéken vannak, vissza ne térjenek! A bosszúállás napjai ezek, hogy beteljesedjék mindaz, amit az írás mond. Jaj, a várandós és szoptatós anyáknak azokban a napokban! Nagy gyötrelem lesz a földön, és az ítélet haragja sújtja ezt a népet. Lesznek, akiket kardélre hánynak. Sokakat fogságba hurcolnak pogány népek közé. Jeruzsálemet pogányok tiporják, amíg idejük be nem telik.<br>\nJelek lesznek a Napban, a Holdban és a csillagokban, a Földön pedig kétségbeesett rettegés támad a népek között a tenger zúgása és a hullámok háborgása miatt. Az emberek megdermednek a rémülettől, miközben várják, hogy mi történik a világgal. A mindenség összetartó erői megrendülnek. Akkor majd meglátják az Emberfiát, amint eljön a felhőkben nagy hatalommal és dicsőséggel.<br>\nAmikor mindez beteljesedik, nézzetek fel, és emeljétek föl fejeteket, mert elérkezett megváltásotok.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2025-11-27",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "34",
+            "dayofWeek": 4,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "4",
+            "required": "1",
+            "name": "Kalazanci Szent József, áldozópap, rendünk alapítója",
+            "readingsBreviarId": "27.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "főünnep",
+            "title": "Kalazanci Szent József, áldozópap, rendünk alapítója",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "17",
+                    "#text": "nevelő férfiak"
+                },
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                },
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "schp",
+                "who": [
+                    "Piaristák"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "readingsId": "11-27",
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Piaristák: Kalazanci Szent József, áldozópap, rendünk alapítója; főünnep."
+                }
+            ]
         }
     ],
     "notes": []

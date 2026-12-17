@@ -245,6 +245,143 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2025-01-15",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "1",
+            "dayofWeek": 3,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "4",
+            "required": "1",
+            "name": "Janssen Szent Arnold áldozópap",
+            "readingsBreviarId": "15.1.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "főünnep",
+            "title": "Janssen Szent Arnold áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                },
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "svd",
+                "who": [
+                    "Verbiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "readingsId": "01-15",
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Verbiták: Janssen Szent Arnold áldozópap; főünnep."
+                }
+            ]
+        },
+        {
+            "dateISO": "2025-01-15",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "1",
+            "dayofWeek": 3,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Boldog Variara Alajos áldozópap",
+            "readingsBreviarId": "15.1.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Boldog Variara Alajos áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": "az FMA és VDB számára tetszés szerinti emléknap"
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK013Szerda",
+            "readingsId": "01-15",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Boldog Variara Alajos áldozópap, az FMA és VDB számára tetszés szerinti emléknap; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Zsid 2,14-18",
+                    "teaser": "A Megváltó mindenben hasonlóvá lett embertestvéreihez, hogy irgalmas lehessen hozzánk. ",
+                    "title": "SZENTLECKE a Zsidókhoz írt levélből",
+                    "text": "Testvéreim! <br>\nAkik egy és ugyanazon atya gyermekei, azoknak közös a testük és a vérük. Ebből Jézus is részt vállalt. Így akarta legyőzni halála által azt, aki a halálon uralkodott, tudniillik a sátánt; és így akarta felszabadítani azokat, akiket egész életükre rabszolgává tett a haláltól való félelem.<br>\nHiszen Jézus nem az angyalokat karolta fel, hanem Ábrahám leszármazottak. Ezért minden tekintetben hasonlóvá kellett válnia testvéreihez, hogy irgalmas lehessen és Istenhez hűséges főpap, és így kiengesztelje a nép bűneit.<br>\nTud tehát segíteni azokon, akik kísértéssel küzdenek, mivel maga is kísértést szenvedett.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 104,1-4.6-9",
+                    "response": "Sohasem felejti az Isten * az ő szövetségét.",
+                    "responseRef": "8a. vers",
+                    "tone": "8 G",
+                    "verses": [
+                        "Adjatok hálát az Úrnak, és hívjátok segítségül nevét, * hirdessétek műveit a nemzetek között.<br>\nÉnekeljetek és zengjetek zsoltárt neki, * emlegessétek minden csodáját.",
+                        "Dicsekedjetek szent nevével, * az Urat kereső szívek örvendezzenek.<br>\nKeressétek az Urat és hatalmas erejét, * keressétek arcát szüntelen.",
+                        "Ti vagytok Ábrahámnak, az ő szolgájának ivadékai, * választottjának, Jákobnak fiai.<br>\nŐ a mi Urunk és Istenünk, * ő ítélkezik az egész földön.",
+                        "Örökké emlékezik szövetségére, * ezernyi nemzedéknek adott igéjére,<br>\nmelyet Ábrahámnak adott, * és az esküre, melyet Izsáknak esküdött."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Sohasem felejti az Isten * az ő szövetségét.</b> (8a. vers. - 8 G. tónus.)<br>\nElőénekes: Adjatok hálát az Úrnak, és hívjátok segítségül nevét, * hirdessétek műveit a nemzetek között.<br>\nÉnekeljetek és zengjetek zsoltárt neki, * emlegessétek minden csodáját.<br>\nHívek: <b>Sohasem felejti az Isten * az ő szövetségét.</b><br>\nE: Dicsekedjetek szent nevével, * az Urat kereső szívek örvendezzenek.<br>\nKeressétek az Urat és hatalmas erejét, * keressétek arcát szüntelen.<br>\nH: <b>Sohasem felejti az Isten * az ő szövetségét.</b><br>\nE: Ti vagytok Ábrahámnak, az ő szolgájának ivadékai, * választottjának, Jákobnak fiai.<br>\nŐ a mi Urunk és Istenünk, * ő ítélkezik az egész földön.<br>\nH: <b>Sohasem felejti az Isten * az ő szövetségét.</b><br>\nE: Örökké emlékezik szövetségére, * ezernyi nemzedéknek adott igéjére,<br>\nmelyet Ábrahámnak adott, * és az esküre, melyet Izsáknak esküdött.<br>\nH: <b>Sohasem felejti az Isten * az ő szövetségét.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jn 10,27",
+                    "text": "Jézus mondja: † „Juhaim hallgatnak szavamra, * ismerem őket, és ők a nyomomban járnak.” Jn 10,27 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Jézus mondja: † „Juhaim hallgatnak szavamra, * ismerem őket, és ők a nyomomban járnak.”",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 1,29-39",
+                    "teaser": "Jézus sokakat meggyógyított, akik különböző bajokban szenvedtek.Abban az időben: ",
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Abban az időben Jézus kijött a kafarnaumi zsinagógából, és elment Simon és András házába. Simon anyósa lázas betegen feküdt. Mindjárt szóltak is Jézusnak. Jézus odament hozzá, megfogta a kezét, és fölsegítette. Erre megszűnt a láza, és szolgált nekik.<br>\nAmikor lement a nap és beesteledett, odavitték hozzá a betegeket és a gonosz lélektől megszállottakat. Az egész város ott szorongott az ajtó előtt. Jézus pedig sokakat meggyógyított, akik különböző bajokban szenvedtek; és sok ördögöt kiűzött. De nem engedte megszólalni őket, mert tudták, hogy ő kicsoda.\n<br>\n(Másnap) Jézus kora hajnalban felkelt, kiment (a házból), elment egy elhagyatott helyre, és ott imádkozott. Simon és a vele lévők utána mentek. Amikor megtalálták, azt mondták neki: „Mindenki téged keresi”<br>\nDe ő azt felelte: „Menjünk el máshová, a szomszédos helységekbe, hogy ott is hirdessem az evangéliumot, – hiszen ezért jöttem.” És elment, hirdette az evangéliumot a zsinagógákban Galilea egész területén, és kiűzte az ördögöket.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

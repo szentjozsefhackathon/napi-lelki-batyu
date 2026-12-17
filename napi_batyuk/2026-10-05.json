@@ -361,6 +361,92 @@
             "dayOfPenance": 0,
             "gloria": "Dicsőség",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-10-05",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "27",
+            "dayofWeek": 1,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Maravelli Albert laikus",
+            "readingsBreviarId": "5.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Maravelli Albert laikus",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "19",
+                    "#text": "jótékonykodó férfiak"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK271Hetfo",
+            "readingsId": "10-05",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Boldog Maravelli Albert laikus; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Gal 1,6-12",
+                    "teaser": "Szent Pál ünnepélyesen kijelenti: tanítása nem embertől való, hanem Jézus Krisztus kinyilatkoztatása. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a galatákhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nCsodálkozom, hogy attól, aki meghívott titeket Krisztus kegyelmére, ilyen hamar átpártoltatok egy más evangéliumhoz, jóllehet más evangélium nincs. Legföljebb néhány ember akad, aki megzavar titeket, és igyekszik elferdíteni Krisztus evangéliumát.<br>\nDe még ha mi, vagy egy mennyei angyal más evangéliumot hirdetne nektek, mint amit mi hirdettünk: átkozott legyen! Amint már kijelentettük, most újra megismételjük: „Ha valaki más evangéliumot hirdetne nektek, mint amit tőlünk hallottatok, átkozott legyen!” Az emberek kedvét keresem ezzel vagy az Istenét?<br>\nTalán embereknek akarok tetszeni? Ha az emberek tetszését keresném, nem volnék Krisztus szolgája.\nBiztosítalak benneteket, hogy az általam hirdetett evangélium nem embertől való. Hiszen nem embertől kaptam vagy tanultam, hanem Jézus Krisztus kinyilatkoztatásából.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 110,1-2.7-9 és 10c",
+                    "response": "Az Úr megemlékezik szövetségéről * örökkön örökké.",
+                    "responseRef": "5b. vers",
+                    "tone": null,
+                    "verses": [
+                        "Teljes szívemből áldom az Urat * a szentek tanácsában és közösségében.<br>\nNagyszerűek az Úr művei * mindazok szemében, akik szeretik azokat.",
+                        "Kezének műve igazság és igaz ítélet, * parancsai mind szilárdak.<br>\nMegmaradnak örökre, * hűségre és igazságra épülnek.",
+                        "Szabadulást hozott népének, * szövetséget kötött vele örökre.<br>\nAkik így cselekszenek, bölcsekké válnak; * az Úr dicsősége megmarad örökké."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Az Úr megemlékezik szövetségéről * örökkön örökké.</b> (5b. vers.)<br>\nVagy: <b>Alleluja.</b><br>\nElőénekes: Teljes szívemből áldom az Urat * a szentek tanácsában és közösségében.<br>\nNagyszerűek az Úr művei * mindazok szemében, akik szeretik azokat.<br>\nHívek: <b>Az Úr megemlékezik szövetségéről * örökkön örökké.</b><br>\nVagy: Alleluja.<br>\nE: Kezének műve igazság és igaz ítélet, * parancsai mind szilárdak.<br>\nMegmaradnak örökre, * hűségre és igazságra épülnek.<br>\nH: <b>Az Úr megemlékezik szövetségéről * örökkön örökké.</b><br>\nVagy: Alleluja.<br>\nE: Szabadulást hozott népének, * szövetséget kötött vele örökre.<br>\nAkik így cselekszenek, bölcsekké válnak; * az Úr dicsősége megmarad örökké.<br>\nH: <b>Az Úr megemlékezik szövetségéről * örökkön örökké.</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jn 13,34",
+                    "text": "Jézus mondja: † „Új parancsot adok nektek. * Szeressétek egymást, ahogyan én szeretlek titeket!” Jn 13,34 – 11. tónus.",
+                    "tone": "11",
+                    "teaser": "Jézus mondja: † „Új parancsot adok nektek. * Szeressétek egymást, ahogyan én szeretlek titeket!”",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 10,25-37",
+                    "teaser": "Jézus példabeszédet mond az irgalmas szamaritánusról, és ezzel világítja meg, hogy az idegen ember is felebarátunk. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben egy törvénytudó odalépett Jézushoz, hogy próbára tegye őt: „Mester – szólította meg –, mit tegyek, hogy elnyerjem az örök életet?” Jézus így felelt: „Mit mond erről a törvény? Mit olvasol benne?” A törvénytudó így válaszolt: „Szeresd Uradat, Istenedet, teljes szívedből, teljes lelkedből, teljes erődből és teljes elmédből, felebarátodat pedig, mint saját magadat.” Jézus ezt mondta neki: „Helyesen feleltél. Tedd ezt, és élni fogsz.”\nA törvénytudó igazolni akarta magát, ezért megkérdezte Jézustól: „De hát ki az én felebarátom?”<br>\nVálaszul Jézus ezt mondta neki: „Történt, hogy egy ember Jeruzsálemből lement Jerikóba. Rablók kezébe került. Ezek kifosztották, véresre verték, és félholtan otthagyták.\nEgyszer csak egy pap jött lefelé az úton. Észrevette, de elment mellette. Azután egy levita jött arra. Ő is meglátta, de elment mellette. Végül egy szamaritánusnak is arra vitt az útja. Amikor megpillantotta, megesett rajta a szíve. Odament hozzá, olajat és bort öntött sebeire, és bekötözte, majd pedig felültette teherhordó állatára, elvitte egy vendégfogadóba és gondoskodott róla. Másnap elővett két dénárt, odaadta a fogadósnak ezzel a kéréssel: »Viseld gondját, és ha többet költenél rá, visszatérve megadom neked.«<br>\nMit gondolsz, e három közül ki volt a felebarátja annak, aki a rablók kezébe került?” A törvénytudó így válaszolt: „Aki irgalmasságot cselekedett vele.”<br>\nJézus így folytatta: „Menj, és te is hasonlóképpen cselekedjél!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

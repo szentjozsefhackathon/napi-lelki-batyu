@@ -304,6 +304,96 @@
             "dayOfPenance": 0,
             "gloria": "Dicsőség",
             "credo": "Hitvallás van"
+        },
+        {
+            "dateISO": "2027-04-23",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "4",
+            "dayofWeek": 5,
+            "weekOfPsalter": "4",
+            "season": "10",
+            "seasonText": "húsvéti idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Assisi Boldog Egyed, szerzetes az I. Rendből",
+            "readingsBreviarId": "23.4.",
+            "volumeOfBreviary": "II",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Assisi Boldog Egyed, szerzetes az I. Rendből",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "10",
+                    "#text": "szent férfiak"
+                },
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "HUS045Pentek",
+            "readingsId": "04-23",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Assisi Boldog Egyed, szerzetes az I. Rendből; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "ApCsel 13,26-33",
+                    "teaser": "Isten a választott népnek tett ígéretét akkor teljesítette, amikor feltámasztotta Jézust. ",
+                    "title": "SZENTLECKE az Apostolok Cselekedeteiből",
+                    "text": "A pizídiai Antióchiában Pál apostol ezeket mondotta: „Férfiak, testvéreim! Ábrahám nemzetségének fiai és a köztetek levő istenfélők! Az üdvösség híre nekünk szól. Jeruzsálem lakói és vezetői azonban nem ismerték el Jézust. Azáltal pedig, hogy elítélték, beteljesítették a próféták szavát, amelyet minden szombaton olvasnak. Bár semmi halálbüntetésre méltót nem találtak benne, Pilátustól mégis kivégzését követelték. Miután minden beteljesedett, amit róla írtak, levették a keresztfáról, és sírba fektették. Isten azonban feltámasztotta Jézust a halálból, és ő több napon át megjelent azoknak, akik vele együtt jöttek föl Galileából Jeruzsálembe. Ezek most is tanúságot tesznek róla a nép előtt.<br>\nMi is ezt az örömhírt hirdetjük nektek: Isten, atyáinknak tett ígéretét nekünk, az ő utódaiknak azáltal teljesítette, hogy feltámasztotta Jézust, amint a második zsoltárban is meg van írva: Fiam vagy nékem, ma adtam neked életet.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 2,6-7.8-9.10-11",
+                    "response": "Fiam vagy nékem, * ma adtam neked életet.",
+                    "responseRef": "Vö. 7. vers",
+                    "tone": "2",
+                    "verses": [
+                        "„Királyommá őt én magam tettem, * szent hegyemen, Sion hegyén.”<br>\nAz Úr szólt hozzám: † „Fiam vagy nékem, * ma adtam neked életet.”",
+                        "„Kérd tőlem, és örökségül adom neked a népeket, * az egész földkerekség lesz a birtokod.<br>\nVasvesszővel kormányzod őket, * és mint cserépedényt törheted össze őket.”",
+                        "Királyok, tehát bölcsek legyetek, * föld bírái, értsétek intésemet.<br>\nSzolgáljatok az Úrnak félelemmel, * hódoljatok előtte rettegéssel!"
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Fiam vagy nékem, * ma adtam neked életet.</b> (Vö. 7. vers. - 2. tónus.)<br>\nVagy: <b>Alleluja.</b> 2. szám.<br>\nElőénekes: „Királyommá őt én magam tettem, * szent hegyemen, Sion hegyén.”<br>\nAz Úr szólt hozzám: † „Fiam vagy nékem, * ma adtam neked életet.”<br>\nHívek: <b>Fiam vagy nékem, * ma adtam neked életet.</b><br>\nVagy: Alleluja.<br>\nE: „Kérd tőlem, és örökségül adom neked a népeket, * az egész földkerekség lesz a birtokod.<br>\nVasvesszővel kormányzod őket, * és mint cserépedényt törheted össze őket.”<br>\nH: <b>Fiam vagy nékem, * ma adtam neked életet.</b><br>\nVagy: Alleluja.<br>\nE: Királyok, tehát bölcsek legyetek, * föld bírái, értsétek intésemet.<br>\nSzolgáljatok az Úrnak félelemmel, * hódoljatok előtte rettegéssel!<br>\nH: <b>Fiam vagy nékem, * ma adtam neked életet.</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jn 14,6",
+                    "text": "Jézus mondja: † „Én vagyok az út, az igazság és az élet. * Senki sem jut Atyámhoz, csak általam.” Jn 14,6 – 4 g. tónus.",
+                    "tone": "4 g",
+                    "teaser": "Jézus mondja: † „Én vagyok az út, az igazság és az élet. * Senki sem jut Atyámhoz, csak általam.”",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 14,1-6",
+                    "teaser": "Jézus az út, az igazság és az élet. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből",
+                    "text": "Búcsúbeszédében Jézus így szólt tanítványaihoz:<br>\n„Ne nyugtalankodjék a szívetek! Higgyetek az Istenben, és bennem is higgyetek! Atyám házában sok hely van. Ha nem így lenne, mondtam volna-e: »Elmegyek, és helyet készítek nektek?« Ha majd elmegyek, és helyet készítek nektek, ismét eljövök, és magammal viszlek titeket, hogy ti is ott legyetek, ahol én vagyok. Hiszen ismeritek az utat oda, ahová én megyek!”<br>\nEkkor Tamás így szólt: „Uram, mi nem tudjuk, hová mégy; hogyan ismerhetnénk hát az utat?”<br>\nJézus ezt felelte: „Én vagyok az út, az igazság és az élet. Senki sem juthat el az Atyához, csak általam.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

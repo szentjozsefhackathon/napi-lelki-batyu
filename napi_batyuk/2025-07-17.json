@@ -377,6 +377,97 @@
             "dayOfPenance": 0,
             "gloria": "Dicsőség",
             "credo": "Hitvallás van"
+        },
+        {
+            "dateISO": "2025-07-17",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "15",
+            "dayofWeek": 4,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Szent Bonaventura püspök és egyháztanító",
+            "readingsBreviarId": "17.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Szent Bonaventura püspök és egyháztanító",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "2",
+                    "#text": "lelkipásztorok – püspökök"
+                },
+                {
+                    "@Id": "4",
+                    "#text": "egyháztanítók"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "schp",
+                "who": [
+                    "Piaristák"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK154Csutortok",
+            "readingsId": "07-17",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Piaristák: Szent Bonaventura püspök és egyháztanító; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Kiv 3,13-20",
+                    "teaser": "Isten a csipkebokornál kinyilatkoztatja nevét Mózesnek: „Én vagyok Jahve”, azaz: „Aki Van.” ",
+                    "title": "OLVASMÁNY Mózes második könyvéből",
+                    "text": "Mózes ezt mondta Istennek, aki megjelent neki az égő csipkebokorban: „Ha megérkezem Izrael fiaihoz, és elmondom nekik: »Atyáitok Istene küldött«, akkor majd megkérdezik: »Mi a neve?« – mit feleljek erre?”<br>\nIsten ezt válaszolta: „Én vagyok, aki vagyok.” Azután folytatta: „Így beszélj Izrael fiaihoz: »Aki Van«, az küldött engem hozzátok.”<br>\nVégül ezt mondta Isten Mózesnek: „Így beszélj Izrael fiaihoz: Az Úr, atyáitok Istene, Ábrahám Istene, Izsák Istene és Jákob Istene küldött hozzátok. Ez az én nevem minden időkre, s így kell neveznetek nemzedékről nemzedékre.<br>\nMenj, gyűjtsd egybe Izrael véneit, és mondd nekik: »Az Úr, atyáitok Istene, Ábrahám, Izsák és Jákob Istene megjelent nekem, és kijelentette: Letekintettem rátok, és láttam a bánásmódot, amelyben az egyiptomiak részesítenek titeket. Elhatároztam, hogy kivezetlek benneteket az egyiptomi rabságból a kananeusok, heteusok, amoreusok, ferezeusok, heveusok meg a jebuzeusok földjére, a tejjel és mézzel folyó országba. Ők hallgatni fognak szavadra.«<br>\nAzután Izrael véneivel együtt menj el Egyiptom királyához, és közöld vele: »Az Úr, a héberek Istene meglátogatott bennünket. Hadd menjünk háromnapi útra a pusztába, hogy áldozzunk az Úrnak, a mi Istenünknek.« De tudom, Egyiptom királya nem engedi meg, hogy elmenjetek, ha erős kéz rá nem kényszeríti. Kinyújtom hát kezemet, és megverem Egyiptomot mindenféle csodajellel, amelyeket köztük véghezvinni szándékozom. Azokra majd elbocsát titeket.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 104,1 és 5.8-9.24-25.26-27",
+                    "response": "Sohasem felejti az Isten * az ő szövetségét.",
+                    "responseRef": "8a. vers",
+                    "tone": "8 G",
+                    "verses": [
+                        "Adjatok hálát az Úrnak, és hívjátok segítségül nevét, * hirdessétek nagy tetteit a nemzetek között.<br>\nEmlékezzetek csodatetteire, melyeket végbevitt, * és ajkáról elhangzó csodás döntésekre.",
+                        "Örökké emlékezik szövetségére, * ezernyi nemzedéknek adott igéjére,<br>\nmelyet Ábrahámnak adott, * és az esküre, melyet Izsáknak esküdött.",
+                        "Az Úr megsokasította népét, * ellenségeinél erősebbé tette.<br>\nDe megfordította azok szívét, † így népét meggyűlölték, * és álnokul bántak szolgáival.",
+                        "Akkor elküldte szolgáját, Mózest, * és Áront, akit kiválasztott.<br>\nSzavuk által csodás jeleket vitt végbe, * csodákat művelt Kám földjén."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Sohasem felejti az Isten * az ő szövetségét.</b> (8a. vers. - 8 G. tónus.)<br>\nVagy: <b>Alleluja.</b> 8. szám.<br>\nElőénekes: Adjatok hálát az Úrnak, és hívjátok segítségül nevét, * hirdessétek nagy tetteit a nemzetek között.<br>\nEmlékezzetek csodatetteire, melyeket végbevitt, * és ajkáról elhangzó csodás döntésekre.<br>\nHívek: <b>Sohasem felejti az Isten * az ő szövetségét.</b><br>\nVagy: Alleluja.<br>\nE: Örökké emlékezik szövetségére, * ezernyi nemzedéknek adott igéjére,<br>\nmelyet Ábrahámnak adott, * és az esküre, melyet Izsáknak esküdött.<br>\nH: <b>Sohasem felejti az Isten * az ő szövetségét.</b><br>\nVagy: Alleluja.<br>\nE: Az Úr megsokasította népét, * ellenségeinél erősebbé tette.<br>\nDe megfordította azok szívét, † így népét meggyűlölték, * és álnokul bántak szolgáival.<br>\nH: <b>Sohasem felejti az Isten * az ő szövetségét.</b><br>\nVagy: Alleluja.<br>\nE: Akkor elküldte szolgáját, Mózest, * és Áront, akit kiválasztott.<br>\nSzavuk által csodás jeleket vitt végbe, * csodákat művelt Kám földjén.<br>\nH: <b>Sohasem felejti az Isten * az ő szövetségét.</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 11,28",
+                    "text": "Jöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: * Én felüdítlek titeket – mondja a mi Urunk. Mt 11,28 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Jöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: * Én felüdítlek titeket – mondja a mi Urunk.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 11,28-30",
+                    "teaser": "Bizalommal menjünk Jézushoz, a kegyelem forrásához! ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Jézus egy alkalommal így fejezte be tanítását:<br>\nJöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: én felüdítlek titeket! Vegyétek magatokra igámat, és tanuljatok tőlem, mert én szelíd vagyok és alázatos szívű – és nyugalmat talál lelketek. Mert az én igám édes, s az én terhem könnyű.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

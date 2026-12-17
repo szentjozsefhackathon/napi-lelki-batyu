@@ -278,6 +278,182 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-11-16",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "33",
+            "dayofWeek": 2,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Assisi Szent Ágnes, szűz A II. Rendből",
+            "readingsBreviarId": "16.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Assisi Szent Ágnes, szűz A II. Rendből",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "11",
+                    "#text": "szüzek"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK332Kedd",
+            "readingsId": "11-16",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Assisi Szent Ágnes, szűz A II. Rendből; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "2Mak 6,18-31",
+                    "teaser": "Az agg Eleázár bátran vállalta a halált az Úr törvényének védelmében, hogy nemes példát adjon az ifjúságnak. ",
+                    "title": "OLVASMÁNY a Makkabeusok második könyvéből",
+                    "text": "Az istentelen Antiokusz Epifánész uralkodása alatt történt. Eleázárnak, a legkiválóbb írástudók egyikének, aki tiszteletre méltó aggastyán volt, erőszakkal nyitották szét a száját, hogy (az Isten törvényében tiltott) sertéshús evésére kényszerítsék. Ő azonban a dicső halált többre becsülte a gyalázatos életnél. Ezért önként ment a vesztőhelyre. Jól tudta ugyanis, hogy miként kell viselkednie. Elhatározta, és e mellett ki is tartott hűségesen, hogy tiltott dolgokat az élethez való ragaszkodásból sem enged meg magának.<br>\nKörnyezete és barátai, hamis szánakozástól indíttatva, titokban és nagy bizalmasan arra kérték, hogy olyan húst hozasson, amelyből neki is szabad ennie. Tegyen úgy, mintha a király rendelete szerinti húsból enne. Így megszabadulhat a haláltól. A tisztes férfiú iránti baráti érzés is sugallhatta nekik ezt az emberséges bánásmódot. Ő azonban arra a tiszteletre gondolt, amely öreg korát méltán megillette; meg arra a veleszületett nemesszívűségre is, amelyben megőszült. Eszébe jutottak erényes cselekedetei, amelyeket gyermekkorától fogva mindig gyakorolt. Ezért az Isten által adott szent törvény értelmében azonnal kijelentette:<br>\n„Engedjetek csak inkább meghalni; a mi korunkhoz nem illik a színlelés. Sok ifjú ugyanis azt hihetné, hogy pogánnyá lett a kilencvenéves Eleázár. Így tévútra vezetné őket képmutatásom és röpke percnyi életemhez való ragaszkodásom. Vén fejemre szégyent és gyalázatot hozna az ilyen magatartás. Az emberi büntetéstől megszabadulnék ugyan – egyelőre; ámde a Mindenható kezét élve-halva elkerülnöm nem lehet, így most nyugodtan válhatok meg életemtől, mert tudom, hogy legalább öreg koromhoz méltó módon cselekszem. A dicső, szent törvényekért kész vagyok bátran meghalni, hogy ezzel is megmutassam: az ifjaknak jó példát adok.”<br>\nE szavak után azonnal a vesztőhelyre hurcolták. Akik elvezették, és kevéssel előbb még jó szívvel voltak hozzá, haragra gerjedtek szavain. Azt gondolták ugyanis, hogy kevélységből beszélt így velük. Midőn az ütések súlya alatt már-már haldokolt, így sóhajtott fel: „Uram, te mindent tudsz! Így azt is tudod, hogy megmenekülhettem volna a haláltól. Most mégis kínos fájdalmakat szenvedek el testemben, de hűséges lélekkel elviselem, irántad való szeretetből.” Így halt meg. Halálában hősies bátorsága példaképét hagyta ránk: az ifjaknak elsősorban, de egész népünknek is.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 3,2-7",
+                    "response": "Fölkarolt és megvédett engem * az én Uram, Istenem!",
+                    "responseRef": "6b. vers",
+                    "tone": null,
+                    "verses": [
+                        "Uram, mily sokan vannak, akik szorongatnak engem, * mily sokan támadnak ellenem.<br>\nSokan mondják rólam: * „Nincs menedéke Istennél.”",
+                        "De te, Uram, védelmező pajzsom vagy, * és fölemeled fejem, én dicsőségem.<br>\nHangos szóval az Úrhoz kiáltok, * szent hegyéről meghallgat engem.",
+                        "Nyugovóra térek és elalszom, * de fölkelek újra, mert az Úr a gyámolítóm.<br>\nKörülvehet ezernyi nép, nem félek, * kelj fel, Uram, ments meg engem, Istenem."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Fölkarolt és megvédett engem * az én Uram, Istenem!</b> (6b. vers.)<br>\nElőénekes: Uram, mily sokan vannak, akik szorongatnak engem, * mily sokan támadnak ellenem.<br>\nSokan mondják rólam: * „Nincs menedéke Istennél.”<br>\nHívek: <b>Fölkarolt és megvédett engem * az én Uram, Istenem!</b><br>\nE: De te, Uram, védelmező pajzsom vagy, * és fölemeled fejem, én dicsőségem.<br>\nHangos szóval az Úrhoz kiáltok, * szent hegyéről meghallgat engem.<br>\nH: <b>Fölkarolt és megvédett engem * az én Uram, Istenem!</b><br>\nE: Nyugovóra térek és elalszom, * de fölkelek újra, mert az Úr a gyámolítóm.<br>\nKörülvehet ezernyi nép, nem félek, * kelj fel, Uram, ments meg engem, Istenem.<br>\nH: <b>Fölkarolt és megvédett engem * az én Uram, Istenem!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "1Jn 4,10b",
+                    "text": "Isten előbb szeretett minket, * és elküldte Fiát engesztelésül bűneinkért. 1Jn 4,10b – 10. tónus.",
+                    "tone": "10",
+                    "teaser": "Isten előbb szeretett minket, * és elküldte Fiát engesztelésül bűneinkért.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 19,1-10",
+                    "teaser": "Az Emberfia azért jött, hogy megkeresse és üdvözítse, ami elveszett. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben: Jézus Jerikó városán haladt át. Élt ott egy Zakeus nevű gazdag ember, aki a vámosok feje volt. Szerette volna látni és megismerni Jézust, de a tömeg miatt nem láthatta, mert alacsony termetű volt. Így hát előrefutott, felmászott egy vadfügefára, hogy láthassa, mert Jézusnak arra kellett elhaladnia.<br>\nAmikor Jézus odaért, felnézett és megszólította: „Zakeus, gyere le gyorsan, mert ma a te házadban kell megszállnom.”<br>\nErre ő sietve lejött, és örömmel fogadta Jézust. Akik ezt látták, méltatlankodva megjegyezték: „Bűnös embernél száll meg.”<br>\nZakeus azonban odaállt az Úr elé, és így szólt: „Nézd, Uram, vagyonom felét a szegényeknek adom, és ha valakit valamiben megkárosítottam, négy annyit adok helyette.”<br>\nJézus kijelentette: „Ma üdvösség köszöntött erre a házra, hiszen ő is Ábrahám fia. Az Emberfia azért jött, hogy megkeresse és üdvözítse, ami elveszett.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2027-11-16",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "33",
+            "dayofWeek": 2,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "González Szent Rókus, Rodríguez Szent Alfonz, del Castillo Szent János, áldozópapok és vértanúk",
+            "readingsBreviarId": "16.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "González Szent Rókus, Rodríguez Szent Alfonz, del Castillo Szent János, áldozópapok és vértanúk",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "@Id": "7",
+                    "#text": "több vértanú"
+                },
+                {
+                    "@Id": "14",
+                    "#text": "több lelkipásztor"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK332Kedd",
+            "readingsId": "11-16",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: González Szent Rókus, Rodríguez Szent Alfonz, del Castillo Szent János, áldozópapok és vértanúk; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "2Mak 6,18-31",
+                    "teaser": "Az agg Eleázár bátran vállalta a halált az Úr törvényének védelmében, hogy nemes példát adjon az ifjúságnak. ",
+                    "title": "OLVASMÁNY a Makkabeusok második könyvéből",
+                    "text": "Az istentelen Antiokusz Epifánész uralkodása alatt történt. Eleázárnak, a legkiválóbb írástudók egyikének, aki tiszteletre méltó aggastyán volt, erőszakkal nyitották szét a száját, hogy (az Isten törvényében tiltott) sertéshús evésére kényszerítsék. Ő azonban a dicső halált többre becsülte a gyalázatos életnél. Ezért önként ment a vesztőhelyre. Jól tudta ugyanis, hogy miként kell viselkednie. Elhatározta, és e mellett ki is tartott hűségesen, hogy tiltott dolgokat az élethez való ragaszkodásból sem enged meg magának.<br>\nKörnyezete és barátai, hamis szánakozástól indíttatva, titokban és nagy bizalmasan arra kérték, hogy olyan húst hozasson, amelyből neki is szabad ennie. Tegyen úgy, mintha a király rendelete szerinti húsból enne. Így megszabadulhat a haláltól. A tisztes férfiú iránti baráti érzés is sugallhatta nekik ezt az emberséges bánásmódot. Ő azonban arra a tiszteletre gondolt, amely öreg korát méltán megillette; meg arra a veleszületett nemesszívűségre is, amelyben megőszült. Eszébe jutottak erényes cselekedetei, amelyeket gyermekkorától fogva mindig gyakorolt. Ezért az Isten által adott szent törvény értelmében azonnal kijelentette:<br>\n„Engedjetek csak inkább meghalni; a mi korunkhoz nem illik a színlelés. Sok ifjú ugyanis azt hihetné, hogy pogánnyá lett a kilencvenéves Eleázár. Így tévútra vezetné őket képmutatásom és röpke percnyi életemhez való ragaszkodásom. Vén fejemre szégyent és gyalázatot hozna az ilyen magatartás. Az emberi büntetéstől megszabadulnék ugyan – egyelőre; ámde a Mindenható kezét élve-halva elkerülnöm nem lehet, így most nyugodtan válhatok meg életemtől, mert tudom, hogy legalább öreg koromhoz méltó módon cselekszem. A dicső, szent törvényekért kész vagyok bátran meghalni, hogy ezzel is megmutassam: az ifjaknak jó példát adok.”<br>\nE szavak után azonnal a vesztőhelyre hurcolták. Akik elvezették, és kevéssel előbb még jó szívvel voltak hozzá, haragra gerjedtek szavain. Azt gondolták ugyanis, hogy kevélységből beszélt így velük. Midőn az ütések súlya alatt már-már haldokolt, így sóhajtott fel: „Uram, te mindent tudsz! Így azt is tudod, hogy megmenekülhettem volna a haláltól. Most mégis kínos fájdalmakat szenvedek el testemben, de hűséges lélekkel elviselem, irántad való szeretetből.” Így halt meg. Halálában hősies bátorsága példaképét hagyta ránk: az ifjaknak elsősorban, de egész népünknek is.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 3,2-7",
+                    "response": "Fölkarolt és megvédett engem * az én Uram, Istenem!",
+                    "responseRef": "6b. vers",
+                    "tone": null,
+                    "verses": [
+                        "Uram, mily sokan vannak, akik szorongatnak engem, * mily sokan támadnak ellenem.<br>\nSokan mondják rólam: * „Nincs menedéke Istennél.”",
+                        "De te, Uram, védelmező pajzsom vagy, * és fölemeled fejem, én dicsőségem.<br>\nHangos szóval az Úrhoz kiáltok, * szent hegyéről meghallgat engem.",
+                        "Nyugovóra térek és elalszom, * de fölkelek újra, mert az Úr a gyámolítóm.<br>\nKörülvehet ezernyi nép, nem félek, * kelj fel, Uram, ments meg engem, Istenem."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Fölkarolt és megvédett engem * az én Uram, Istenem!</b> (6b. vers.)<br>\nElőénekes: Uram, mily sokan vannak, akik szorongatnak engem, * mily sokan támadnak ellenem.<br>\nSokan mondják rólam: * „Nincs menedéke Istennél.”<br>\nHívek: <b>Fölkarolt és megvédett engem * az én Uram, Istenem!</b><br>\nE: De te, Uram, védelmező pajzsom vagy, * és fölemeled fejem, én dicsőségem.<br>\nHangos szóval az Úrhoz kiáltok, * szent hegyéről meghallgat engem.<br>\nH: <b>Fölkarolt és megvédett engem * az én Uram, Istenem!</b><br>\nE: Nyugovóra térek és elalszom, * de fölkelek újra, mert az Úr a gyámolítóm.<br>\nKörülvehet ezernyi nép, nem félek, * kelj fel, Uram, ments meg engem, Istenem.<br>\nH: <b>Fölkarolt és megvédett engem * az én Uram, Istenem!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "1Jn 4,10b",
+                    "text": "Isten előbb szeretett minket, * és elküldte Fiát engesztelésül bűneinkért. 1Jn 4,10b – 10. tónus.",
+                    "tone": "10",
+                    "teaser": "Isten előbb szeretett minket, * és elküldte Fiát engesztelésül bűneinkért.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 19,1-10",
+                    "teaser": "Az Emberfia azért jött, hogy megkeresse és üdvözítse, ami elveszett. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben: Jézus Jerikó városán haladt át. Élt ott egy Zakeus nevű gazdag ember, aki a vámosok feje volt. Szerette volna látni és megismerni Jézust, de a tömeg miatt nem láthatta, mert alacsony termetű volt. Így hát előrefutott, felmászott egy vadfügefára, hogy láthassa, mert Jézusnak arra kellett elhaladnia.<br>\nAmikor Jézus odaért, felnézett és megszólította: „Zakeus, gyere le gyorsan, mert ma a te házadban kell megszállnom.”<br>\nErre ő sietve lejött, és örömmel fogadta Jézust. Akik ezt látták, méltatlankodva megjegyezték: „Bűnös embernél száll meg.”<br>\nZakeus azonban odaállt az Úr elé, és így szólt: „Nézd, Uram, vagyonom felét a szegényeknek adom, és ha valakit valamiben megkárosítottam, négy annyit adok helyette.”<br>\nJézus kijelentette: „Ma üdvösség köszöntött erre a házra, hiszen ő is Ábrahám fia. Az Emberfia azért jött, hogy megkeresse és üdvözítse, ami elveszett.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

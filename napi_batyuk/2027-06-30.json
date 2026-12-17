@@ -277,6 +277,92 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-06-30",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "13",
+            "dayofWeek": 3,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Rajmund (Raymundus Lullus) vértanú",
+            "readingsBreviarId": "30.6.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Rajmund (Raymundus Lullus) vértanú",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "@Id": "6",
+                    "#text": "vértanú férfi"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK133Szerda",
+            "readingsId": "06-30",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Boldog Rajmund (Raymundus Lullus) vértanú; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Ter 21,5.8-20",
+                    "teaser": "Nem a szolgáló fia, hanem az „ígéret gyermeke” lesz az Ábrahámnak tett ígéretek örököse. ",
+                    "title": "OLVASMÁNY Mózes első könyvéből",
+                    "text": "Százesztendős volt Ábrahám, midőn fia, Izsák megszületett. Amint a gyermek megnőtt, elválasztották, és elválasztása napján Ábrahám nagy lakomát rendezett.<br>\nAmikor azonban Sára látta, hogy az egyiptomi Hágár fia ingerkedik Izsákkal, az ő fiával, azt követelte Ábrahámtól: „Kergesd el ezt a szolgálót a fiával együtt, mert nem fog örökölni egy szolgáló fia az én fiammal, Izsákkal!”<br>\nNagyon nehezére esett a dolog Ábrahámnak, hiszen a fiáról volt szó. De az Isten bátorította: „Ne bánkódj a fiad és a szolgálód miatt, hanem amit Sára mond, hallgass a szavára, mert azokat fogják a te utódaidnak nevezni, akik Izsáktól származnak. De azért a szolgáló fiát is nagy néppé teszem, mivel ő is a te utódod.”<br>\nÁbrahám tehát jókor reggel fölkelt, vett egy kenyeret meg egy tömlő vizet, föltette Hágár vállára; odaadta neki a gyermeket is, aztán elbocsátotta. Az pedig elment, és mindenfelé bolyongott Bersábé pusztájában.<br>\nAmikor a tömlőből kifogyott a víz, odatette a gyermeket az egyik bokor alá, maga pedig leült vele szemben egy nyíllövésnyi távolságban. Azt gondolta ugyanis: „Ne lássam, amikor meghal a gyermek!” Ott ült vele szemben, és hangosan sírt.<br>\nDe az Isten meghallotta a gyermek hangját, az Úr angyala pedig szólította Hágárt az égből: „Mi van veled, Hágár? Ne félj, mert meghallotta az Isten a gyermek hangját arról a helyről, ahol van! Kelj föl, vedd a gyermeket, és vigyázz rá, mert nagy néppé teszem!” Majd az Isten megnyitotta Hágár szemét, mire az meglátott egy vízforrást. Odament, megtöltötte a tömlőt, és megitatta a gyermeket.<br>\nIsten pedig vele volt a fiúval, az felnövekedett, a pusztában lakott, és íjász lett belőle.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 33,7-8.10-11.12-13",
+                    "response": "A szegény felkiáltott az Istenhez, * és Isten meghallgatta őt.",
+                    "responseRef": "7a. vers",
+                    "tone": "4 g",
+                    "verses": [
+                        "Az Úr meghallgatta a szegényt, aki hozzá kiáltott, * és minden szorongatásából kiszabadította.<br>\nAz Úr angyala minden istenfélőt körülsáncol, * és megszabadítja őt.",
+                        "Féljétek az Urat, ti, szentjei, * mert semmit sem nélkülöznek az istenfélők.<br>\nA gazdagok nyomorognak és éheznek, * de akik az Urat keresik nem szűkölködnek.",
+                        "Jertek, fiaim, és hallgassatok engem, * az Úr félelmére tanítlak titeket.<br>\nKi az az ember, aki élni vágyik, * és szeretne jó napokat látni?"
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>A szegény felkiáltott az Istenhez, * és Isten meghallgatta őt.</b> (7a. vers. - 4 g. tónus.)<br>\nElőénekes: Az Úr meghallgatta a szegényt, aki hozzá kiáltott, * és minden szorongatásából kiszabadította.<br>\nAz Úr angyala minden istenfélőt körülsáncol, * és megszabadítja őt.<br>\nHívek: <b>A szegény felkiáltott az Istenhez, * és Isten meghallgatta őt.</b><br>\nE: Féljétek az Urat, ti, szentjei, * mert semmit sem nélkülöznek az istenfélők.<br>\nA gazdagok nyomorognak és éheznek, * de akik az Urat keresik nem szűkölködnek.<br>\nH: <b>A szegény felkiáltott az Istenhez, * és Isten meghallgatta őt.</b><br>\nE: Jertek, fiaim, és hallgassatok engem, * az Úr félelmére tanítlak titeket.<br>\nKi az az ember, aki élni vágyik, * és szeretne jó napokat látni?<br>\nH: <b>A szegény felkiáltott az Istenhez, * és Isten meghallgatta őt.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jak 1,18",
+                    "text": "Mennyei Atyánk életre hívott minket az igazság igéje által, * hogy a teremtmények első zsengéje legyünk. Jak 1,18 – 4 g. tónus.",
+                    "tone": "4 g",
+                    "teaser": "Mennyei Atyánk életre hívott minket az igazság igéje által, * hogy a teremtmények első zsengéje legyünk.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 8,28-34",
+                    "teaser": "Jézus kiűzi a gonosz lelket két megszállottból. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Amikor Jézus a Genezáreti-tó keleti partján Gadara vidékére ért, két ördögtől megszállott ember jött vele szemben. A sírboltokból bújtak elő. Már annyira elvadultak, hogy senki se mert arra járni.<br>\nA megszállottak kiáltozni kezdtek: „Mi közünk hozzád, Isten Fia? Azért jöttél ide, hogy idő előtt gyötörj minket?”<br>\nTőlük távol nagy sertéskonda legelészett. Az ördögök arra kérték Jézust: „Ha kiűzöl minket, küldj a sertéskondába.” Erre ezt mondta nekik: „Menjetek!” Azok ki is mentek, és megszállták a sertéseket, mire az egész konda a meredek partról a tóba rohant, és odaveszett.<br>\nA kanászok elfutottak, és a városba érve mindent jelentettek, azt is, ami a megszállottakkal történt. Akkor az egész város kiment Jézus elé, és amint meglátták, kérték, hogy távozzék határukból.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

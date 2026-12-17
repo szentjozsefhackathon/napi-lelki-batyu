@@ -140,6 +140,96 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-10-12",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "28",
+            "dayofWeek": 1,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Beyzym János, áldozópap",
+            "readingsBreviarId": "12.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Beyzym János, áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                },
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK281Hetfo",
+            "readingsId": "10-12",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Boldog Beyzym János, áldozópap; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Gal 4,22-24.26-27.31-5,1",
+                    "teaser": "A krisztusi szabadságra születtünk, és nem a bűn rabságára. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a galatákhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nA Szentírás szerint Ábrahámnak két fia volt. Az egyiknek anyja szolgáló volt, a másiké szabad asszony. A szolgáló fia pusztán a természet rendje szerint született, a szabad asszony fia azonban Isten ígérete alapján.<br>\nElőkép volt ez, amelynek ez az értelme: A két asszony a két szövetséget jelenti (az Ószövetséget és az Újszövetséget). Az Ószövetség a Sínai-hegynél jött létre: gyermekei szolgaságra születtek. Ezt jelképezi Ágár, a szolgáló. Ezzel szemben (Sára), a szabad asszony a mennyei Jeruzsálemet (az Egyházat) jelképezi. Ez a mi anyánk. Róla áll, amit a Szentírás mond:<br>\nÖrvendj, ha nincs is fiad, ujjongj és kiálts, ha nem is adtál életet!<br>\nMert több a gyermeke a magányosnak, mint akinek férje van.<br>\nMi tehát, testvéreim, szabadságra születtünk, és nem szolgaságra, A szabadságot Krisztus szerezte meg nekünk. Álljatok tehát szilárdan, és ne hagyjátok magatokat újra a szolgaság igájába hajtani!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 112,1-7",
+                    "response": "Legyen áldott örökkön örökké * Urunk, Istenünk szent neve!",
+                    "responseRef": "Vö. 2. vers",
+                    "tone": null,
+                    "verses": [
+                        "Dicsérjétek az Urat, ti, szolgái, * dicsérjétek az Úr nevét!<br>\nLegyen áldott az Úr neve * most és mindörökké!",
+                        "Dicsértessék az Úr neve, * napkelettől napnyugatig.<br>\nFölséges az Úr minden nép fölött, * dicsősége magasabb az egeknél.",
+                        "Ki hasonlítható Istenünkhöz, az Úrhoz, * aki trónjáról tekint alá égre és földre?<br>\nAz elhagyottat a porból magához vonja, * fölemeli a szegényt a sárból."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Legyen áldott örökkön örökké * Urunk, Istenünk szent neve!</b> (Vö. 2. vers.)<br>\nVagy: <b>Alleluja.</b><br>\nElőénekes: Dicsérjétek az Urat, ti, szolgái, * dicsérjétek az Úr nevét!<br>\nLegyen áldott az Úr neve * most és mindörökké!<br>\nHívek: <b>Legyen áldott örökkön örökké * Urunk, Istenünk szent neve!</b><br>\nVagy: Alleluja.<br>\nE: Dicsértessék az Úr neve, * napkelettől napnyugatig.<br>\nFölséges az Úr minden nép fölött, * dicsősége magasabb az egeknél.<br>\nH: <b>Legyen áldott örökkön örökké * Urunk, Istenünk szent neve!</b><br>\nVagy: Alleluja.<br>\nE: Ki hasonlítható Istenünkhöz, az Úrhoz, * aki trónjáról tekint alá égre és földre?<br>\nAz elhagyottat a porból magához vonja, * fölemeli a szegényt a sárból.<br>\nH: <b>Legyen áldott örökkön örökké * Urunk, Istenünk szent neve!</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Zsolt 94,8ab",
+                    "text": "Bár hallgatnátok ma Isten szavára! * Ne legyetek többé keményszívűek! Zsolt 94,8ab – 12. tónus.",
+                    "tone": "12",
+                    "teaser": "Bár hallgatnátok ma Isten szavára! * Ne legyetek többé keményszívűek!",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 11,29-32",
+                    "teaser": "A legnagyobb csoda az, hogy Jézus jelen van köztünk. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Egyszer Jézus köré sereglett a csodaváró tömeg, de ő így szólt hozzájuk:<br>\n„Ez a nemzedék gonosz nemzedék. Csodajelet követel, de nem kap más jelet, mint Jónás próféta jelét. Ahogy Jónás jel volt a niniveieknek, úgy lesz az Emberfia is jel ennek a nemzedéknek.\nAz ítéleten majd ezzel a nemzedékkel együtt megjelenik Dél királynője is, és helyeselni fogja elítélésüket, hiszen ő a föld végéről is eljött, hogy hallgathassa Salamon bölcsességét; itt pedig nagyobb valaki van, mint Salamon.<br>\nNinive lakói is ott lesznek az ítéleten ezzel a nemzedékkel együtt, és helyeselni fogják a megbüntetését, mert ők Jónás szavára bűnbánatot tartottak; itt pedig nagyobb valaki van, mint Jónás.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

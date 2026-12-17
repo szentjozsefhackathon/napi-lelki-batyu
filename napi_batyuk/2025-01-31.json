@@ -168,6 +168,131 @@
             "dayOfPenance": 1,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2025-01-31",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "3",
+            "dayofWeek": 5,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "4",
+            "required": "1",
+            "name": "Bosco Szent János áldozópap, a Szalézi Szent Ferenc Társaság, a Segítő Szűz Mária Leányai Intézménye, a Szalézi Munkatársak Egyesülete és a Szűz Mária, a Keresztények Segítsége Egyesülete alapítója",
+            "readingsBreviarId": "31.1.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "főünnep",
+            "title": "Bosco Szent János áldozópap, a Szalézi Szent Ferenc Társaság, a Segítő Szűz Mária Leányai Intézménye, a Szalézi Munkatársak Egyesülete és a Szűz Mária, a Keresztények Segítsége Egyesülete alapítója (főünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                },
+                {
+                    "@Id": "17",
+                    "#text": "nevelő férfiak"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "readingsId": "01-31",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Bosco Szent János áldozópap, a Szalézi Szent Ferenc Társaság, a Segítő Szűz Mária Leányai Intézménye, a Szalézi Munkatársak Egyesülete és a Szűz Mária, a Keresztények Segítsége Egyesülete alapítója; főünnep."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Fil 4,4-9",
+                    "teaser": "Arra irányuljanak gondolataitok, ami szent! ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a filippiekhez írt leveléből",
+                    "text": "Testvéreim! <br>\nÖrüljetek az Úrban szüntelenül! Újra csak azt mondom, örüljetek. Emberszerető jóságotokat ismerje meg mindenki! Az Úr közel van. Ne aggódjatok semmiért, hanem minden imádságotokban és könyörgésetekben terjesszétek kéréseteket hálaadással az Úr elé.<br>\nAkkor Isten békéje, amely minden értelmet meghalad, megőrzi szíveteket és értelmeteket Krisztus Jézusban.<br>\nEgyébként, testvéreim, arra irányuljanak gondolataitok, ami igaz, tisztességes és igazságos; arra, ami ártatlan, kedves, dicséretre méltó, ami erényes és magasztos. Amit tanultatok és elfogadtatok, amit hallottatok és példámon láttatok, azt váltsátok is tettekre, és veletek lesz a béke Istene!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 102,1-2.3-4.8-9.13-14.17-18a",
+                    "response": "Áldjad, én lelkem, * Urunkat, Istenünket!",
+                    "responseRef": "Vö. 1a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Áldjad, lelkem, az Urat, * egész bensőm az ő szent nevét áldja.<br>\nÁldjad, lelkem, az Urat, * és ne feledd, hogy hozzád milyen jó volt.",
+                        "Megbocsátja minden vétked, * meggyógyítja minden gyengeséged.<br>\nA pusztulástól megmenti életed, * kegyelmében és irgalmában meg is koronázza.",
+                        "Irgalmas és kegyes a mi Istenünk, * nagy irgalmú és hosszan tűrő.<br>\nNem pöröl velünk szüntelen, * és haragja nem tart mindörökké.",
+                        "Ahogyan az atya megkönyörül fiain, * úgy könyörül meg az Úr az istenfélőn.<br>\nŐ jól tudja, hogy miből formált, * nem felejti, hogy porból lettünk.",
+                        "Örökkévaló az Úr irgalma mindazokon, kik őt félik, * és a fiak fiaival az ő igazsága,<br>\nazokkal, akik szövetségét híven őrzik, * és hűségesen teljesítik parancsait."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Áldjad, én lelkem, * Urunkat, Istenünket!</b> (Vö. 1a. vers.)<br>\nElőénekes: Áldjad, lelkem, az Urat, * egész bensőm az ő szent nevét áldja.<br>\nÁldjad, lelkem, az Urat, * és ne feledd, hogy hozzád milyen jó volt.<br>\nHívek: <b>Áldjad, én lelkem, * Urunkat, Istenünket!</b><br>\nE: Megbocsátja minden vétked, * meggyógyítja minden gyengeséged.<br>\nA pusztulástól megmenti életed, * kegyelmében és irgalmában meg is koronázza.<br>\nH: <b>Áldjad, én lelkem, * Urunkat, Istenünket!</b><br>\nE: Irgalmas és kegyes a mi Istenünk, * nagy irgalmú és hosszan tűrő.<br>\nNem pöröl velünk szüntelen, * és haragja nem tart mindörökké.<br>\nH: <b>Áldjad, én lelkem, * Urunkat, Istenünket!</b><br>\nE: Ahogyan az atya megkönyörül fiain, * úgy könyörül meg az Úr az istenfélőn.<br>\nŐ jól tudja, hogy miből formált, * nem felejti, hogy porból lettünk.<br>\nH: <b>Áldjad, én lelkem, * Urunkat, Istenünket!</b><br>\nE: Örökkévaló az Úr irgalma mindazokon, kik őt félik, * és a fiak fiaival az ő igazsága,<br>\nazokkal, akik szövetségét híven őrzik, * és hűségesen teljesítik parancsait.<br>\nH: <b>Áldjad, én lelkem, * Urunkat, Istenünket!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "t 23,11.12b",
+                    "text": "Jézus mondja: † „Aki nagyobb köztetek, az lesz a szolgátok! * Mert aki megalázza magát, azt felmagasztalják!” t 23,11.12b – 7 b. tónus.",
+                    "tone": "7 b",
+                    "teaser": "Jézus mondja: † „Aki nagyobb köztetek, az lesz a szolgátok! * Mert aki megalázza magát, azt felmagasztalják!”",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 18,1-5",
+                    "teaser": "Aki befogad egy gyermeket Jézus nevében, az Jézust fogadja be. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "A tanítványok egyszer ezzel a kérdéssel fordultak Jézushoz: „Mit gondolsz, ki a legnagyobb a mennyek országában?”<br>\nErre Jézus odahívott egy gyermeket, közéjük állította, és így szólt: „Bizony, mondom nektek: ha meg nem változtok, és nem lesztek olyanok, mint a gyermekek, nem mentek be a mennyek országába. Aki tehát olyan kicsinnyé lesz, mint ez a gyermek, az a legnagyobb a mennyek országában. Aki pedig befogad egy ilyen gyermeket az én nevemben, az engem fogad be.”",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                [
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "33. AZ EGYHÁZTANÍTÓKRÓL",
+                        "text": "Pap: Kérjük, testvéreim, a mindenható Istent, minden világosság Atyját, hogy teljesítse igazságra éhező és szomjazó hívei kéréseit!<br>\n<br>\nLektor: 1. Adj, Urunk, Egyházadnak bölcs tanítókat és apostoli lelkületű hithirdetőket, hogy a világ egyre jobban megismerje szent Fiad evangéliumát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, hogy megszűnjék az írástudatlanság a földön, és a Szentírás ismeretében is gyarapodjanak a népek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Támassz hívő szakembereket az emberi tudás minden ágában neved dicsőségére és a lelkek javára!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, hogy a szülők meg ne feledkezzenek ígéretükről, amelyet megkeresztelt gyermekeik vallásos nevelésére tettek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Ne engedd, hogy világi tanulmányainkban előre haladva elhanyagoljuk a szentek tudományát: az imádságos lelkületet és az emberszeretet gyakorlását!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Nyisd meg az igazság kapuit N. testvérünknek és minden megholt hívednek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Istenünk, te kiapadhatatlan fényességben lakozol. Gyarapítsd híveidet minden ismeretben, és add meg nekik Szentlelked segítségét, hogy életükkel tanúskodjanak a te igazságodról! Krisztus, a mi Urunk által.<br>\nHívek: Ámen.",
+                        "intro": "Kérjük, testvéreim, a mindenható Istent, minden világosság Atyját, hogy teljesítse igazságra éhező és szomjazó hívei kéréseit!",
+                        "prayers": [
+                            "Adj, Urunk, Egyházadnak bölcs tanítókat és apostoli lelkületű hithirdetőket, hogy a világ egyre jobban megismerje szent Fiad evangéliumát!",
+                            "Add, hogy megszűnjék az írástudatlanság a földön, és a Szentírás ismeretében is gyarapodjanak a népek!",
+                            "Támassz hívő szakembereket az emberi tudás minden ágában neved dicsőségére és a lelkek javára!",
+                            "Add, hogy a szülők meg ne feledkezzenek ígéretükről, amelyet megkeresztelt gyermekeik vallásos nevelésére tettek!",
+                            "Ne engedd, hogy világi tanulmányainkban előre haladva elhanyagoljuk a szentek tudományát: az imádságos lelkületet és az emberszeretet gyakorlását!",
+                            "Nyisd meg az igazság kapuit N. testvérünknek és minden megholt hívednek!"
+                        ],
+                        "outro": "Istenünk, te kiapadhatatlan fényességben lakozol. Gyarapítsd híveidet minden ismeretben, és add meg nekik Szentlelked segítségét, hogy életükkel tanúskodjanak a te igazságodról! Krisztus, a mi Urunk által.",
+                        "propria": "szentek könyörgéseiből"
+                    },
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "36. A SZENT FÉRFIAKRÓL",
+                        "text": "Pap: Kérjük, testvéreim, gondviselő mennyei Atyánkat, hogy a szent hitvallók példája nyomán szentségben és igazságban járjuk a földi élet útjait!<br>\n<br>\nLektor: 1. Segítsd kegyelmeddel Egyházad minden tagját, hogy valóban a föld sója és a világ világossága legyünk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Adj egyetértést a népeknek, és támassz önzetlen békességszerzőket az egész világ javára!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, hogy úgy fáradozzunk családunk és embertársaink jólétéért, hogy mentek maradjunk a világ bűneitől!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Adj nekünk irgalmas szívet, hogy bajbajutott embertársaink segítségével rójuk le az irántad való szeretet adóját!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, hogy a betegek és a szenvedők a szentek példájára krisztusi lélekkel viseljék keresztjüket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Add, hogy N. testvérünkkel [nővérünkkel] és minden kedves halottunkkal szentjeid társaságában jobbod felől állhassunk az ítélet napján!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mennyei Atyánk, nyisd meg lelki szemünket, hogy nagy testvéreinkben, a szentekben megcsodáljuk, mire képes kegyelmeddel az ember! Erősítsd akaratunkat, hogy földi hivatásunknak hűséges betöltésével méltónak bizonyuljunk szent példaképeinkhez! Krisztus, a mi Urunk által.<br>\nHívek: Ámen.",
+                        "intro": "Kérjük, testvéreim, gondviselő mennyei Atyánkat, hogy a szent hitvallók példája nyomán szentségben és igazságban járjuk a földi élet útjait!",
+                        "prayers": [
+                            "Segítsd kegyelmeddel Egyházad minden tagját, hogy valóban a föld sója és a világ világossága legyünk!",
+                            "Adj egyetértést a népeknek, és támassz önzetlen békességszerzőket az egész világ javára!",
+                            "Add, hogy úgy fáradozzunk családunk és embertársaink jólétéért, hogy mentek maradjunk a világ bűneitől!",
+                            "Adj nekünk irgalmas szívet, hogy bajbajutott embertársaink segítségével rójuk le az irántad való szeretet adóját!",
+                            "Add, hogy a betegek és a szenvedők a szentek példájára krisztusi lélekkel viseljék keresztjüket!",
+                            "Add, hogy N. testvérünkkel [nővérünkkel] és minden kedves halottunkkal szentjeid társaságában jobbod felől állhassunk az ítélet napján!"
+                        ],
+                        "outro": "Mennyei Atyánk, nyisd meg lelki szemünket, hogy nagy testvéreinkben, a szentekben megcsodáljuk, mire képes kegyelmeddel az ember! Erősítsd akaratunkat, hogy földi hivatásunknak hűséges betöltésével méltónak bizonyuljunk szent példaképeinkhez! Krisztus, a mi Urunk által.",
+                        "propria": "szentek könyörgéseiből"
+                    }
+                ]
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van"
         }
     ],
     "notes": []

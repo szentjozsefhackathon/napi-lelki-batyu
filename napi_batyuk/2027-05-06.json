@@ -121,6 +121,52 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-05-06",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "6",
+            "dayofWeek": 4,
+            "weekOfPsalter": "2",
+            "season": "10",
+            "seasonText": "húsvéti idő",
+            "typeLocal": null,
+            "level": "8",
+            "required": "1",
+            "name": "Savio Szent Domonkos ifjú",
+            "readingsBreviarId": "6.5.",
+            "volumeOfBreviary": "II",
+            "celebrationType": "ünnep",
+            "title": "Savio Szent Domonkos ifjú",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "10",
+                    "#text": "szent férfiak"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "readingsId": "05-06",
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Savio Szent Domonkos ifjú; ünnep."
+                }
+            ]
         }
     ],
     "notes": []

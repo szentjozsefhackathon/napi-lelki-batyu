@@ -375,6 +375,182 @@
             "dayOfPenance": 0,
             "gloria": "Dicsőség",
             "credo": "(Hitvallás a székesegyházban van, azon kívül nincs)"
+        },
+        {
+            "dateISO": "2025-10-24",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "29",
+            "dayofWeek": 5,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Szent Annáról nevezett Szent Galvão Antal áldozópap",
+            "readingsBreviarId": "24.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Szent Annáról nevezett Szent Galvão Antal áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK295Pentek",
+            "readingsId": "10-24",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Szent Annáról nevezett Szent Galvão Antal áldozópap; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 7,18-25a",
+                    "teaser": "Jézus Krisztus kegyelme ad erőt, hogy a rossz helyett a jó győzedelmeskedjék bennünk. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nTudom, hogy a jó nem lakik bennem, vagyis a testemben. Mert a jót akarni ugyan kész volnék, de arra, hogy a jót meg is tegyem, nem vagyok képes. Hiszen nem azt teszem, amit szeretnék, a jót; hanem a rosszat teszem, amit nem akarok. Ha pedig azt teszem, amit nem akarok, akkor már nem is én cselekszem azt, hanem a bennem lakó bűn.<br>\nÍgy tehát erre a törvényre találok: Bár a jót szeretném tenni, a rosszra vagyok kész. A belső ember szerint örömömet találom Isten törvényében, de más törvényt tapasztalok tagjaimban: ez küzd értelmem törvénye ellen, és a bűn törvényének rabjává tesz, amely tagjaimban van.<br>\nÉn szerencsétlen ember! Ki szabadít meg ettől a halálra szánt testtől? Istennek adjunk hálát, aki megszabadít minket Urunk, Jézus Krisztus által!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,66.68.76.77.93.94",
+                    "response": "Igazságodra oktass engem, * én Uram, Istenem!",
+                    "responseRef": "68b. vers",
+                    "tone": null,
+                    "verses": [
+                        "Igazi jóságra, okosságra és bölcsességre oktass engem * mert én hiszek parancsolataidban.<br>\nIgazán jó vagy, és csak a jót teszed, * rendelkezéseidre oktass engem.",
+                        "Jóságos irgalmad vigasztaljon engem, * ahogy szolgádnak megígérted.<br>\nJöjjön el hozzám irgalmad, hogy éljek, * mert törvényed a gyönyörűségem.",
+                        "Lelkem sohasem felejti el parancsaidat, * mert azok által éltetsz engem.<br>\nLégy szabadítóm, én a tied vagyok, * mivel parancsaidat keresem."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Igazságodra oktass engem, * én Uram, Istenem!</b> (68b. vers.)<br>\nElőénekes: Igazi jóságra, okosságra és bölcsességre oktass engem * mert én hiszek parancsolataidban.<br>\nIgazán jó vagy, és csak a jót teszed, * rendelkezéseidre oktass engem.<br>\nHívek: <b>Igazságodra oktass engem, * én Uram, Istenem!</b><br>\nE: Jóságos irgalmad vigasztaljon engem, * ahogy szolgádnak megígérted.<br>\nJöjjön el hozzám irgalmad, hogy éljek, * mert törvényed a gyönyörűségem.<br>\nH: <b>Igazságodra oktass engem, * én Uram, Istenem!</b><br>\nE: Lelkem sohasem felejti el parancsaidat, * mert azok által éltetsz engem.<br>\nLégy szabadítóm, én a tied vagyok, * mivel parancsaidat keresem.<br>\nH: <b>Igazságodra oktass engem, * én Uram, Istenem!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Vö. Mt 11,25",
+                    "text": "Áldalak téged, Atyám, mennynek és földnek Istene, * mert feltártad a kicsinyeknek országod titkait. Vö. Mt 11,25 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Áldalak téged, Atyám, mennynek és földnek Istene, * mert feltártad a kicsinyeknek országod titkait.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 12,54-59",
+                    "teaser": "Ismerjük fel az idők jeleiben az Isten üzenetét! ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben Jézus így szólt a sokasághoz:<br>\nHa látjátok, hogy nyugaton felhő támad, mindjárt mondjátok: „Eső jön!”, és úgy is történik. Ha déli szél fúj, azt mondjátok: „Hőség lesz!”, és megjön az is. Képmutatók! Az ég és föld jeleiből tudtok következtetni; a mai idők jeleit miért nem ismeritek fel? Miért nem ítélitek meg magatok, hogy mi az igazság?<br>\nAmikor ellenfeleddel a hatóságokhoz mégy, igyekezzél még az úton kibékülni vele, hogy a bíróhoz ne hurcoljon. Mert ha a bíró elé visz, akkor a bíró átad a börtönőrnek, a börtönőr pedig börtönbe vet téged. Mondom neked, ki nem szabadulsz onnan, amíg tartozásodat az utolsó fillérig le nem fizeted.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2025-10-24",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "29",
+            "dayofWeek": 5,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Guanalla Szent Alajos áldozópap",
+            "readingsBreviarId": "24.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Guanalla Szent Alajos áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "19",
+                    "#text": "jótékonykodó férfiak"
+                },
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": null
+            },
+            "celebrationKey": 4,
+            "ferialReadingsId": "EVK295Pentek",
+            "readingsId": "10-24",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Guanalla Szent Alajos áldozópap; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 7,18-25a",
+                    "teaser": "Jézus Krisztus kegyelme ad erőt, hogy a rossz helyett a jó győzedelmeskedjék bennünk. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nTudom, hogy a jó nem lakik bennem, vagyis a testemben. Mert a jót akarni ugyan kész volnék, de arra, hogy a jót meg is tegyem, nem vagyok képes. Hiszen nem azt teszem, amit szeretnék, a jót; hanem a rosszat teszem, amit nem akarok. Ha pedig azt teszem, amit nem akarok, akkor már nem is én cselekszem azt, hanem a bennem lakó bűn.<br>\nÍgy tehát erre a törvényre találok: Bár a jót szeretném tenni, a rosszra vagyok kész. A belső ember szerint örömömet találom Isten törvényében, de más törvényt tapasztalok tagjaimban: ez küzd értelmem törvénye ellen, és a bűn törvényének rabjává tesz, amely tagjaimban van.<br>\nÉn szerencsétlen ember! Ki szabadít meg ettől a halálra szánt testtől? Istennek adjunk hálát, aki megszabadít minket Urunk, Jézus Krisztus által!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,66.68.76.77.93.94",
+                    "response": "Igazságodra oktass engem, * én Uram, Istenem!",
+                    "responseRef": "68b. vers",
+                    "tone": null,
+                    "verses": [
+                        "Igazi jóságra, okosságra és bölcsességre oktass engem * mert én hiszek parancsolataidban.<br>\nIgazán jó vagy, és csak a jót teszed, * rendelkezéseidre oktass engem.",
+                        "Jóságos irgalmad vigasztaljon engem, * ahogy szolgádnak megígérted.<br>\nJöjjön el hozzám irgalmad, hogy éljek, * mert törvényed a gyönyörűségem.",
+                        "Lelkem sohasem felejti el parancsaidat, * mert azok által éltetsz engem.<br>\nLégy szabadítóm, én a tied vagyok, * mivel parancsaidat keresem."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Igazságodra oktass engem, * én Uram, Istenem!</b> (68b. vers.)<br>\nElőénekes: Igazi jóságra, okosságra és bölcsességre oktass engem * mert én hiszek parancsolataidban.<br>\nIgazán jó vagy, és csak a jót teszed, * rendelkezéseidre oktass engem.<br>\nHívek: <b>Igazságodra oktass engem, * én Uram, Istenem!</b><br>\nE: Jóságos irgalmad vigasztaljon engem, * ahogy szolgádnak megígérted.<br>\nJöjjön el hozzám irgalmad, hogy éljek, * mert törvényed a gyönyörűségem.<br>\nH: <b>Igazságodra oktass engem, * én Uram, Istenem!</b><br>\nE: Lelkem sohasem felejti el parancsaidat, * mert azok által éltetsz engem.<br>\nLégy szabadítóm, én a tied vagyok, * mivel parancsaidat keresem.<br>\nH: <b>Igazságodra oktass engem, * én Uram, Istenem!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Vö. Mt 11,25",
+                    "text": "Áldalak téged, Atyám, mennynek és földnek Istene, * mert feltártad a kicsinyeknek országod titkait. Vö. Mt 11,25 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Áldalak téged, Atyám, mennynek és földnek Istene, * mert feltártad a kicsinyeknek országod titkait.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 12,54-59",
+                    "teaser": "Ismerjük fel az idők jeleiben az Isten üzenetét! ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben Jézus így szólt a sokasághoz:<br>\nHa látjátok, hogy nyugaton felhő támad, mindjárt mondjátok: „Eső jön!”, és úgy is történik. Ha déli szél fúj, azt mondjátok: „Hőség lesz!”, és megjön az is. Képmutatók! Az ég és föld jeleiből tudtok következtetni; a mai idők jeleit miért nem ismeritek fel? Miért nem ítélitek meg magatok, hogy mi az igazság?<br>\nAmikor ellenfeleddel a hatóságokhoz mégy, igyekezzél még az úton kibékülni vele, hogy a bíróhoz ne hurcoljon. Mert ha a bíró elé visz, akkor a bíró átad a börtönőrnek, a börtönőr pedig börtönbe vet téged. Mondom neked, ki nem szabadulsz onnan, amíg tartozásodat az utolsó fillérig le nem fizeted.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

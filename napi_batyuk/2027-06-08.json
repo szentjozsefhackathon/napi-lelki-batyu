@@ -379,6 +379,190 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-06-08",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "10",
+            "dayofWeek": 2,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Berthieu Szent Jakab, áldozópap és vértanú",
+            "readingsBreviarId": "8.6.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Berthieu Szent Jakab, áldozópap és vértanú",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "@Id": "6",
+                    "#text": "vértanú férfi"
+                },
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK102Kedd",
+            "readingsId": "06-08",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Berthieu Szent Jakab, áldozópap és vértanú; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "2Kor 1,18-22",
+                    "teaser": "Isten ígérete Jézus Krisztusban valósult meg. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt második leveléből",
+                    "text": "Testvéreim! <br>\nIsten a tanúnk, hogy szavainkban, amelyeket hozzátok intézünk, nem mindegy az „Igen” és a „Nem”. Az Isten Fia, Jézus Krisztus ugyanis, akit mi – én, Szilvánusz és Timóteus – köztetek hirdettünk, nem volt „Igen” is, meg „Nem” is, hanem az „Igen” valósult meg benne.<br>\nIsten valamennyi ígérete „Igen”-né vált őbenne. Ezért hangzik fel általa ajkunkon az „Ámen” Isten dicsőségére.<br>\nIsten az, aki minket veletek együtt megerősít és fölken Krisztusban. Pecsétjével megjelölt minket, és foglalóul szívünkbe árasztotta a (Szent)lelket.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,129.130.131.132.133.135",
+                    "response": "Ragyogtasd fel arcodat * szolgád felett, Uram!",
+                    "responseRef": "Vö. 135a. vers",
+                    "tone": "4 g",
+                    "verses": [
+                        "Rendelkezéseid oly csodásak, * ezért figyel azokra lelkem.<br>\nRagyogva világít szavad fénye, * értelmessé teszi a kicsinyeket.",
+                        "Reménykedve nyitom fel ajkamat, * parancsaid után sóvárgok.<br>\nRészvéttel hajolj felém, és könyörülj rajtam, * ahogy szoktál azokon, akik nevedet tisztelik.",
+                        "Rendezd lépteimet törvényed szerint, * a gonosz ne uralkodjék rajtam.<br>\nRagyogtasd szolgád fölé arcodat, * taníts meg rendelkezéseidre."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Ragyogtasd fel arcodat * szolgád felett, Uram!</b> (Vö. 135a. vers. - 4 g. tónus.)<br>\nElőénekes: Rendelkezéseid oly csodásak, * ezért figyel azokra lelkem.<br>\nRagyogva világít szavad fénye, * értelmessé teszi a kicsinyeket.<br>\nHívek: <b>Ragyogtasd fel arcodat * szolgád felett, Uram!</b><br>\nE: Reménykedve nyitom fel ajkamat, * parancsaid után sóvárgok.<br>\nRészvéttel hajolj felém, és könyörülj rajtam, * ahogy szoktál azokon, akik nevedet tisztelik.<br>\nH: <b>Ragyogtasd fel arcodat * szolgád felett, Uram!</b><br>\nE: Rendezd lépteimet törvényed szerint, * a gonosz ne uralkodjék rajtam.<br>\nRagyogtasd szolgád fölé arcodat, * taníts meg rendelkezéseidre.<br>\nH: <b>Ragyogtasd fel arcodat * szolgád felett, Uram!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 5,16",
+                    "text": "Úgy világítson a ti világosságotok az emberek előtt, * hogy lássák jótetteiteket, és mennyei Atyátokat dicsőítsék érte! Mt 5,16 – 1 D<sup><small>2</small></sup>. tónus.",
+                    "tone": "1 D<sup><small>2</small></sup>",
+                    "teaser": "Úgy világítson a ti világosságotok az emberek előtt, * hogy lássák jótetteiteket, és mennyei Atyátokat dicsőítsék érte!",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 5,13-16",
+                    "teaser": "Krisztus híveinek példás élete tanítás az egész világnak. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből ",
+                    "text": "Jézus így tanított a hegyi beszédben:<br>\n„Ti vagytok a föld sója. De ha a só ízét veszti, mivel sózzák meg? Nem való az egyébre, mint hogy kidobják, s eltapossák az emberek.<br>\nTi vagytok a világ világossága. A hegyen épült várost nem lehet elrejteni. Lámpát sem azért gyújtanak, hogy a véka alá rejtsék, hanem a lámpatartóra teszik, hogy világítson mindenkinek a házban. Úgy világítson a ti világosságtok az emberek előtt, hogy látva jótetteiteket, magasztalják mennyei Atyátokat!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2027-06-08",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "10",
+            "dayofWeek": 2,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Boldog Sándor István szalézi szerzetes testvér",
+            "readingsBreviarId": "8.6.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Boldog Sándor István szalézi szerzetes testvér (emléknap)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "@Id": "6",
+                    "#text": "vértanú férfi"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": null
+            },
+            "celebrationKey": 4,
+            "ferialReadingsId": "EVK102Kedd",
+            "readingsId": "06-08",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Boldog Sándor István szalézi szerzetes testvér; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "2Kor 1,18-22",
+                    "teaser": "Isten ígérete Jézus Krisztusban valósult meg. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt második leveléből",
+                    "text": "Testvéreim! <br>\nIsten a tanúnk, hogy szavainkban, amelyeket hozzátok intézünk, nem mindegy az „Igen” és a „Nem”. Az Isten Fia, Jézus Krisztus ugyanis, akit mi – én, Szilvánusz és Timóteus – köztetek hirdettünk, nem volt „Igen” is, meg „Nem” is, hanem az „Igen” valósult meg benne.<br>\nIsten valamennyi ígérete „Igen”-né vált őbenne. Ezért hangzik fel általa ajkunkon az „Ámen” Isten dicsőségére.<br>\nIsten az, aki minket veletek együtt megerősít és fölken Krisztusban. Pecsétjével megjelölt minket, és foglalóul szívünkbe árasztotta a (Szent)lelket.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,129.130.131.132.133.135",
+                    "response": "Ragyogtasd fel arcodat * szolgád felett, Uram!",
+                    "responseRef": "Vö. 135a. vers",
+                    "tone": "4 g",
+                    "verses": [
+                        "Rendelkezéseid oly csodásak, * ezért figyel azokra lelkem.<br>\nRagyogva világít szavad fénye, * értelmessé teszi a kicsinyeket.",
+                        "Reménykedve nyitom fel ajkamat, * parancsaid után sóvárgok.<br>\nRészvéttel hajolj felém, és könyörülj rajtam, * ahogy szoktál azokon, akik nevedet tisztelik.",
+                        "Rendezd lépteimet törvényed szerint, * a gonosz ne uralkodjék rajtam.<br>\nRagyogtasd szolgád fölé arcodat, * taníts meg rendelkezéseidre."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Ragyogtasd fel arcodat * szolgád felett, Uram!</b> (Vö. 135a. vers. - 4 g. tónus.)<br>\nElőénekes: Rendelkezéseid oly csodásak, * ezért figyel azokra lelkem.<br>\nRagyogva világít szavad fénye, * értelmessé teszi a kicsinyeket.<br>\nHívek: <b>Ragyogtasd fel arcodat * szolgád felett, Uram!</b><br>\nE: Reménykedve nyitom fel ajkamat, * parancsaid után sóvárgok.<br>\nRészvéttel hajolj felém, és könyörülj rajtam, * ahogy szoktál azokon, akik nevedet tisztelik.<br>\nH: <b>Ragyogtasd fel arcodat * szolgád felett, Uram!</b><br>\nE: Rendezd lépteimet törvényed szerint, * a gonosz ne uralkodjék rajtam.<br>\nRagyogtasd szolgád fölé arcodat, * taníts meg rendelkezéseidre.<br>\nH: <b>Ragyogtasd fel arcodat * szolgád felett, Uram!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 5,16",
+                    "text": "Úgy világítson a ti világosságotok az emberek előtt, * hogy lássák jótetteiteket, és mennyei Atyátokat dicsőítsék érte! Mt 5,16 – 1 D<sup><small>2</small></sup>. tónus.",
+                    "tone": "1 D<sup><small>2</small></sup>",
+                    "teaser": "Úgy világítson a ti világosságotok az emberek előtt, * hogy lássák jótetteiteket, és mennyei Atyátokat dicsőítsék érte!",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 5,13-16",
+                    "teaser": "Krisztus híveinek példás élete tanítás az egész világnak. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből ",
+                    "text": "Jézus így tanított a hegyi beszédben:<br>\n„Ti vagytok a föld sója. De ha a só ízét veszti, mivel sózzák meg? Nem való az egyébre, mint hogy kidobják, s eltapossák az emberek.<br>\nTi vagytok a világ világossága. A hegyen épült várost nem lehet elrejteni. Lámpát sem azért gyújtanak, hogy a véka alá rejtsék, hanem a lámpatartóra teszik, hogy világítson mindenkinek a házban. Úgy világítson a ti világosságtok az emberek előtt, hogy látva jótetteiteket, magasztalják mennyei Atyátokat!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Boldog Sándor István szalézi szerzetes testvér; emléknap."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

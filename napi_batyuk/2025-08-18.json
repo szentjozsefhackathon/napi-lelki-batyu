@@ -529,6 +529,93 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2025-08-18",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "20",
+            "dayofWeek": 1,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Hurtado Cruchaga Szent Albert, áldozópap",
+            "readingsBreviarId": "18.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Hurtado Cruchaga Szent Albert, áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 4,
+            "ferialReadingsId": "EVK201Hetfo",
+            "readingsId": "08-18",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Hurtado Cruchaga Szent Albert, áldozópap; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bír 2,11-19",
+                    "teaser": "Az Úr gondoskodik választott népéről.Erőskezű vezetőket is küld; de, sajnos, a népet mindig kísérti a bálványimádás bűne. ",
+                    "title": "OLVASMÁNY a Bírák könyvéből",
+                    "text": "Józsue halála után a választott nép fiai vétkeztek az Úr ellen: bálványok szolgálatára adták magukat.<br>\nElhagyták az Urat, atyáik Istenét, aki megszabadította őket az egyiptomi rabságból. A körülöttük élő népek bálványisteneit imádták. Ezért az Úr haragját vonták magukra, mert őhelyette a Napot és a Holdat tisztelték istenek gyanánt. Haragjában fosztogatók kezére adta népét az Úr: kiszolgáltatta őket a körülöttük élő ellenségeiknek, akiknek nem tudtak ellenállni. Bárhová mentek is, rájuk nehezedett az Úr keze, amint megmondta nekik, és amint megesküdött erre az Úr. Így aztán igen nagy nyomorúságba jutottak.<br>\nEkkor az Úr bírákat (népvezéreket) támasztott közöttük, hogy azok szabadítsák ki őket elnyomóik hatalmából, de azokra sem hallgattak. Idegen istenekkel adták össze magukat, és azokat imádták. Elhagyták az igaz utat, amelyen atyáik az Úr parancsai szerint jártak; gonosz útra tértek.<br>\nValahányszor azonban az Úr bírákat küldött nekik, az Úr a bírákkal volt, és kiszabadította népét az ellenség kezéből, amíg csak a bírák éltek. Az elnyomottak segélykiáltását ugyanis meghallgatta, és megkönyörült rajtuk az Úr. Mihelyt azonban meghaltak a bírák, ismét gonoszságra adták magukat. Gonoszabbul éltek, mint atyáik. Bálványaik után mentek, saját elképzeléseik rabjaivá lettek, és konokul járták a maguk útját.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 105,34-35.36-37.39-40.43ab és 44",
+                    "response": "Emlékezzél meg, Uram, rólunk, * hiszen népedhez te jóságos vagy.",
+                    "responseRef": "4a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Nem irtották ki a pogány népeket, * amint az Úr meghagyta nékik.<br>\nAtyáink a pogányok közé vegyültek, * és cselekedeteiket eltanulták.",
+                        "Bálványaiknak szolgáltak, * ez lett a vesztük.<br>\nSaját fiaikat áldozatul adták, * és lányaikat a démonoknak.",
+                        "Cselekedeteikkel bemocskolták magukat, * hitszegőkké váltak tetteik által.<br>\nEzért az Úr haragra lobbant népe ellen, * és megutálta örökségét.",
+                        "Újra és újra megmentette őket, * ők azonban szándékukkal tovább ingerelték.<br>\nÁm ismét rátekintett nyomorúságukra, * és meghallgatta könyörgésüket."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Emlékezzél meg, Uram, rólunk, * hiszen népedhez te jóságos vagy.</b> (4a. vers.)<br>\nElőénekes: Nem irtották ki a pogány népeket, * amint az Úr meghagyta nékik.<br>\nAtyáink a pogányok közé vegyültek, * és cselekedeteiket eltanulták.<br>\nHívek: <b>Emlékezzél meg, Uram, rólunk, * hiszen népedhez te jóságos vagy.</b><br>\nE: Bálványaiknak szolgáltak, * ez lett a vesztük.<br>\nSaját fiaikat áldozatul adták, * és lányaikat a démonoknak.<br>\nH: <b>Emlékezzél meg, Uram, rólunk, * hiszen népedhez te jóságos vagy.</b><br>\nE: Cselekedeteikkel bemocskolták magukat, * hitszegőkké váltak tetteik által.<br>\nEzért az Úr haragra lobbant népe ellen, * és megutálta örökségét.<br>\nH: <b>Emlékezzél meg, Uram, rólunk, * hiszen népedhez te jóságos vagy.</b><br>\nE: Újra és újra megmentette őket, * ők azonban szándékukkal tovább ingerelték.<br>\nÁm ismét rátekintett nyomorúságukra, * és meghallgatta könyörgésüket.<br>\nH: <b>Emlékezzél meg, Uram, rólunk, * hiszen népedhez te jóságos vagy.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 5,3",
+                    "text": "Boldogok, akik lélekben szegények, * övék a mennyek országa. Mt 5,3 – 7 b. tónus.",
+                    "tone": "7 b",
+                    "teaser": "Boldogok, akik lélekben szegények, * övék a mennyek országa.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 19,16-22",
+                    "teaser": "Aki tökéletes akar lenni a Krisztus-követésben, annak áldozatot is kell vállalnia. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Egy alkalommal Jézushoz járult egy gazdag ifjú, és megkérdezte: „Mester, mi jót kell tennem, hogy eljussak az örök életre?”<br>\nJézus így válaszolt neki: „Miért kérdezel engem a jóról? Csak egyedül Isten a jó. Ha pedig el akarsz jutni az életre, tartsd meg a parancsokat!” Az ifjú tovább kérdezte: „Melyeket?” Jézus felsorolta: „Ne ölj, ne paráználkodjál, ne lopj, hamisan ne tanúskodjál, atyádat és anyádat tiszteld, és szeresd felebarátodat úgy, mint önmagadat!” Az ifjú erre kijelentette: „Ezt mind megtartottam. Mit kell még tennem?” Jézus így felelt: „Ha tökéletes akarsz lenni, menj, add el mindenedet, és árát oszd szét a szegények között, így kincsed lesz a mennyben. Azután jöjj, és kövess engem!” Ennek hallatára az ifjú szomorúan eltávozott, mert nagy vagyona volt.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

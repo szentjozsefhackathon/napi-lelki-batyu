@@ -140,6 +140,92 @@
             "dayOfPenance": 1,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-09-10",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "23",
+            "dayofWeek": 5,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Gárate Ferenc, szerzetes",
+            "readingsBreviarId": "10.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Gárate Ferenc, szerzetes",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK235Pentek",
+            "readingsId": "09-10",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Boldog Gárate Ferenc, szerzetes; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Tim 1,1-2.12-14",
+                    "teaser": "Pál megvallja, hogy valamikor üldözte Jézus egyházát, de Isten megkönyörült rajta. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak Timóteushoz írt első leveléből",
+                    "text": "Szeretett Fiam!<br>\nPál, üdvözítő Istenünknek és reménységünknek, Jézus Krisztusnak rendelkezéséből Jézus Krisztus apostola (üdvözletét küldi) Timóteusnak, szeretett fiának a hitben.<br>\nKegyelem, irgalom és békesség Istentől az Atyától és Jézus Krisztustól, a mi Urunktól.<br>\nHálát adok Urunknak, Jézus Krisztusnak, aki erőt adott nekem, megbízhatónak tartott és meghívott a szolgálatára – engem, aki azelőtt káromoltam, üldöztem őt, és erőszakos ember voltam. De megkönyörült rajtam, mivel hitetlenségemben tudatlanul cselekedtem. Sőt valósággal elárasztott az Úr kegyelme a Krisztus Jézusban való hittel és az iránta való szeretettel.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 15,1-2a és 5.7-8.11",
+                    "response": "Istenem, te vagy, nékem * az én örökségem.",
+                    "responseRef": "Vö. 5a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Istenem, oltalmazz engem, mert benned bízom! * Azt mondom Uramnak: „Istenem te vagy nékem.”<br>\nIsten az én osztályrészem és sorsom kelyhe: * örökségemet tőle várom.",
+                        "Áldom az Urat, mert tanácsot adott nekem, * éjjel-nappal erre tanít szívem mélye.<br>\nMindenkor Istent tartom szemem előtt; * jobbomon ő áll, semmitől sem félek.",
+                        "Megmutatod nekem az élet útját, * és a végtelen boldogságot, midőn szent orcád látom.<br>\nGyönyörűségre hívtál engem * jobbod mellett szünet nélkül."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Istenem, te vagy, nékem * az én örökségem.</b> (Vö. 5a. vers.)<br>\nElőénekes: Istenem, oltalmazz engem, mert benned bízom! * Azt mondom Uramnak: „Istenem te vagy nékem.”<br>\nIsten az én osztályrészem és sorsom kelyhe: * örökségemet tőle várom.<br>\nHívek: <b>Istenem, te vagy, nékem * az én örökségem.</b><br>\nE: Áldom az Urat, mert tanácsot adott nekem, * éjjel-nappal erre tanít szívem mélye.<br>\nMindenkor Istent tartom szemem előtt; * jobbomon ő áll, semmitől sem félek.<br>\nH: <b>Istenem, te vagy, nékem * az én örökségem.</b><br>\nE: Megmutatod nekem az élet útját, * és a végtelen boldogságot, midőn szent orcád látom.<br>\nGyönyörűségre hívtál engem * jobbod mellett szünet nélkül.<br>\nH: <b>Istenem, te vagy, nékem * az én örökségem.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "text": "Uram, a te szavad igazság, * tégy szentté minket igazságod által! Vö. Jn 17,17b és a – 4 g. tónus.",
+                    "tone": "4 g",
+                    "teaser": "Uram, a te szavad igazság, * tégy szentté minket igazságod által! Vö. Jn 17,17b és a",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 6,39-42",
+                    "teaser": "Jézus figyelmezteti tanítványait:<br>Csak akkor tudnak megjavítani másokat, ha előbb a maguk hibáit szüntetik meg. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus a hegyi beszédben ezeket a hasonlatokat mondta tanítványainak:<br>\n„Vajon vezethet-e vak világtalant? Nem esnek-e bele mind a ketten a gödörbe?\nNem nagyobb a tanítvány mesterénél: Akkor tökéletes az ember, amikor már olyan, mint a mestere.<br>\nMiért látod meg a szálkát embertársad szemében, amikor a magad szemében a gerendát sem veszed észre? Hogyan mondhatod embertársadnak: »Barátom, hadd vegyem ki szemedből a szálkát«, holott saját szemedben nem látod meg a gerendát? Képmutató! Vedd ki előbb a magad szeméből a gerendát, s aztán törődj azzal, hogy kivedd a szálkát embertársad szeméből.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

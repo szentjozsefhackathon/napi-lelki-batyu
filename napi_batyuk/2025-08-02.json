@@ -550,6 +550,228 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2025-08-02",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "17",
+            "dayofWeek": 6,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "8",
+            "required": "1",
+            "name": "Angyalos Boldogasszony (Porciunkula)",
+            "readingsBreviarId": "2.8.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "ünnep",
+            "title": "Angyalos Boldogasszony (Porciunkula)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "8",
+                    "#text": "Szűz Mária"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 4,
+            "readingsId": "08-02",
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Angyalos Boldogasszony (Porciunkula); ünnep."
+                }
+            ]
+        },
+        {
+            "dateISO": "2025-08-02",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "17",
+            "dayofWeek": 6,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Favre Szent Péter, áldozópap",
+            "readingsBreviarId": "2.8.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Favre Szent Péter, áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 5,
+            "ferialReadingsId": "EVK176Szombat",
+            "readingsId": "08-02",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Favre Szent Péter, áldozópap; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Lev 25,1.8-17",
+                    "teaser": null,
+                    "title": "OLVASMÁNY Mózes harmadik könyvéből",
+                    "text": "mindenki visszakapja eredeti birtokát. </i><br>\n A Sínai-hegyen így szólt Mózeshez az Úr:<br>\n„Számlálj hét évhetet, azaz hétszer hét esztendőt, tehát negyvenkilenc évet. Ennek az évnek hetedik hónapjában a tizedik napon, az engesztelés napján, fúvasd meg a harsonákat az egész országban! Szenteljétek meg az ötvenedik esztendőt! Hirdessetek szabadulást lakóhelyetek minden lakójának, mert örvendetes esztendő ez. Kapja vissza mindenki a birtokát, és térjen vissza ki-ki saját családjához! Ez az ötvenedik esztendő legyen számotokra jubileumi év!<br>\nEbben az évben ne vessetek! Ami a szántóföldeteken magától terem, le ne arassátok; a meg nem metszett szőlőtőkék termését be ne takarítsátok! Így szenteljétek meg az örvendetes esztendőt, és azt egyétek, amit a mezőn találtok!<br>\nAz örvendetes esztendőben kapja vissza mindenki a maga birtokát! Ha eladsz valamit honfitársadnak, vagy veszel valamit tőle, egymást be ne csapjátok! Az örvendetes esztendőt követő évek száma szerint vásárolj felebarátodtól, ő pedig a termés éveinek száma szerint adjon el neked! Minél több esztendő van még hátra a következő örvendetes esztendőig, annál nagyobb legyen az ár; és minél kevesebb van hátra, annál olcsóbb legyen a vételár, mert csak a termésidőt adja el neked.<br>\nMeg ne csaljátok honfitársaitokat! Mindenki félje az Urat; mert én, az Úr vagyok a ti Istenetek!”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 66,2-3.5.7-8",
+                    "response": "Magasztaljanak téged a népek, Istenünk, * magasztaljanak téged az összes nemzetek!",
+                    "responseRef": "4. vers",
+                    "tone": "5",
+                    "verses": [
+                        "Könyörüljön rajtunk az Isten és áldjon meg minket, * ragyogtassa fel arcát fölöttünk,<br>\nhogy megismerjék a földön utadat, * és üdvösségedet az összes nemzetek.",
+                        "Örvendjenek és ujjongjanak a nemzetek, † mert igazságosan ítéled a népeket, * és te vezérled őket a földön.",
+                        "Földünk megadta gyümölcsét, * a mi Istenünk megáldott minket.<br>\nÁldjon meg minket az Isten, * félve tisztelje őt a föld minden határa."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Magasztaljanak téged a népek, Istenünk, * magasztaljanak téged az összes nemzetek!</b> (4. vers. - 5. tónus.)<br>\nElőénekes: Könyörüljön rajtunk az Isten és áldjon meg minket, * ragyogtassa fel arcát fölöttünk,<br>\nhogy megismerjék a földön utadat, * és üdvösségedet az összes nemzetek.<br>\nHívek: <b>Magasztaljanak téged a népek, Istenünk, * magasztaljanak téged az összes nemzetek!</b><br>\nE: Örvendjenek és ujjongjanak a nemzetek, † mert igazságosan ítéled a népeket, * és te vezérled őket a földön.<br>\nH: <b>Magasztaljanak téged a népek, Istenünk, * magasztaljanak téged az összes nemzetek!</b><br>\nE: Földünk megadta gyümölcsét, * a mi Istenünk megáldott minket.<br>\nÁldjon meg minket az Isten, * félve tisztelje őt a föld minden határa.<br>\nH: <b>Magasztaljanak téged a népek, Istenünk, * magasztaljanak téged az összes nemzetek!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 5,10",
+                    "text": "Boldogok, akik üldözést szenvednek az igazságért, * mert övék a mennyek országa. Mt 5,10 – 7 b. tónus.",
+                    "tone": "7 b",
+                    "teaser": "Boldogok, akik üldözést szenvednek az igazságért, * mert övék a mennyek országa.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 14,1-12",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Amikor Heródes Antipász, a negyedes fejedelem meghallotta a Jézusról szóló híreket, azt mondta szolgáinak: „Ez Keresztelő János: ő támadt fel a halálból, azért van ilyen csodatevő ereje.”<br>\nHeródes ugyanis annak idején elfogatta Jánost, bilincsbe verette és börtönbe vetette Heródiás miatt, aki fivérének, Fülöpnek a felesége volt. János ugyanis figyelmeztette: „Nem szabad őt feleségül venned!” Heródes emiatt ki akarta végeztetni Jánost, de félt a néptől, mert prófétának tartották őt.<br>\nAmikor Heródesnek születésnapja volt, Heródiás leánya a vendégek előtt táncolt. Ez nagyon megtetszett Heródesnek, ezért esküvel ígérte, hogy bármit is kér, megadja neki. A leány, mivel anyja már előre kioktatta, így szólt: „Add nekem egy tálon Keresztelő János fejét!” Erre a király elszomorodott, de esküje és a jelenlevő vendégek miatt megparancsolta, hogy adják oda neki (Keresztelő János fejét).<br>\nErre elküldvén lefejeztette Jánost a börtönben. Fejét elhozták egy tálon, és odaadták a leánynak; ő meg elvitte anyjának.<br>\nAkkor János tanítványai eljöttek, elvitték a holttestet, és eltemették. Majd felkeresték Jézust, és mindezt hírül adták neki.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2025-08-02",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "17",
+            "dayofWeek": 6,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Czartoryski Ágoston áldozópap",
+            "readingsBreviarId": "2.8.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Czartoryski Ágoston áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "19",
+                    "#text": "jótékonykodó férfiak"
+                },
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": null
+            },
+            "celebrationKey": 6,
+            "ferialReadingsId": "EVK176Szombat",
+            "readingsId": "08-02",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Boldog Czartoryski Ágoston áldozópap; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Lev 25,1.8-17",
+                    "teaser": null,
+                    "title": "OLVASMÁNY Mózes harmadik könyvéből",
+                    "text": "mindenki visszakapja eredeti birtokát. </i><br>\n A Sínai-hegyen így szólt Mózeshez az Úr:<br>\n„Számlálj hét évhetet, azaz hétszer hét esztendőt, tehát negyvenkilenc évet. Ennek az évnek hetedik hónapjában a tizedik napon, az engesztelés napján, fúvasd meg a harsonákat az egész országban! Szenteljétek meg az ötvenedik esztendőt! Hirdessetek szabadulást lakóhelyetek minden lakójának, mert örvendetes esztendő ez. Kapja vissza mindenki a birtokát, és térjen vissza ki-ki saját családjához! Ez az ötvenedik esztendő legyen számotokra jubileumi év!<br>\nEbben az évben ne vessetek! Ami a szántóföldeteken magától terem, le ne arassátok; a meg nem metszett szőlőtőkék termését be ne takarítsátok! Így szenteljétek meg az örvendetes esztendőt, és azt egyétek, amit a mezőn találtok!<br>\nAz örvendetes esztendőben kapja vissza mindenki a maga birtokát! Ha eladsz valamit honfitársadnak, vagy veszel valamit tőle, egymást be ne csapjátok! Az örvendetes esztendőt követő évek száma szerint vásárolj felebarátodtól, ő pedig a termés éveinek száma szerint adjon el neked! Minél több esztendő van még hátra a következő örvendetes esztendőig, annál nagyobb legyen az ár; és minél kevesebb van hátra, annál olcsóbb legyen a vételár, mert csak a termésidőt adja el neked.<br>\nMeg ne csaljátok honfitársaitokat! Mindenki félje az Urat; mert én, az Úr vagyok a ti Istenetek!”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 66,2-3.5.7-8",
+                    "response": "Magasztaljanak téged a népek, Istenünk, * magasztaljanak téged az összes nemzetek!",
+                    "responseRef": "4. vers",
+                    "tone": "5",
+                    "verses": [
+                        "Könyörüljön rajtunk az Isten és áldjon meg minket, * ragyogtassa fel arcát fölöttünk,<br>\nhogy megismerjék a földön utadat, * és üdvösségedet az összes nemzetek.",
+                        "Örvendjenek és ujjongjanak a nemzetek, † mert igazságosan ítéled a népeket, * és te vezérled őket a földön.",
+                        "Földünk megadta gyümölcsét, * a mi Istenünk megáldott minket.<br>\nÁldjon meg minket az Isten, * félve tisztelje őt a föld minden határa."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Magasztaljanak téged a népek, Istenünk, * magasztaljanak téged az összes nemzetek!</b> (4. vers. - 5. tónus.)<br>\nElőénekes: Könyörüljön rajtunk az Isten és áldjon meg minket, * ragyogtassa fel arcát fölöttünk,<br>\nhogy megismerjék a földön utadat, * és üdvösségedet az összes nemzetek.<br>\nHívek: <b>Magasztaljanak téged a népek, Istenünk, * magasztaljanak téged az összes nemzetek!</b><br>\nE: Örvendjenek és ujjongjanak a nemzetek, † mert igazságosan ítéled a népeket, * és te vezérled őket a földön.<br>\nH: <b>Magasztaljanak téged a népek, Istenünk, * magasztaljanak téged az összes nemzetek!</b><br>\nE: Földünk megadta gyümölcsét, * a mi Istenünk megáldott minket.<br>\nÁldjon meg minket az Isten, * félve tisztelje őt a föld minden határa.<br>\nH: <b>Magasztaljanak téged a népek, Istenünk, * magasztaljanak téged az összes nemzetek!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 5,10",
+                    "text": "Boldogok, akik üldözést szenvednek az igazságért, * mert övék a mennyek országa. Mt 5,10 – 7 b. tónus.",
+                    "tone": "7 b",
+                    "teaser": "Boldogok, akik üldözést szenvednek az igazságért, * mert övék a mennyek országa.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 14,1-12",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Amikor Heródes Antipász, a negyedes fejedelem meghallotta a Jézusról szóló híreket, azt mondta szolgáinak: „Ez Keresztelő János: ő támadt fel a halálból, azért van ilyen csodatevő ereje.”<br>\nHeródes ugyanis annak idején elfogatta Jánost, bilincsbe verette és börtönbe vetette Heródiás miatt, aki fivérének, Fülöpnek a felesége volt. János ugyanis figyelmeztette: „Nem szabad őt feleségül venned!” Heródes emiatt ki akarta végeztetni Jánost, de félt a néptől, mert prófétának tartották őt.<br>\nAmikor Heródesnek születésnapja volt, Heródiás leánya a vendégek előtt táncolt. Ez nagyon megtetszett Heródesnek, ezért esküvel ígérte, hogy bármit is kér, megadja neki. A leány, mivel anyja már előre kioktatta, így szólt: „Add nekem egy tálon Keresztelő János fejét!” Erre a király elszomorodott, de esküje és a jelenlevő vendégek miatt megparancsolta, hogy adják oda neki (Keresztelő János fejét).<br>\nErre elküldvén lefejeztette Jánost a börtönben. Fejét elhozták egy tálon, és odaadták a leánynak; ő meg elvitte anyjának.<br>\nAkkor János tanítványai eljöttek, elvitték a holttestet, és eltemették. Majd felkeresték Jézust, és mindezt hírül adták neki.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

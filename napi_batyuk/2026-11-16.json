@@ -278,6 +278,182 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-11-16",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "33",
+            "dayofWeek": 1,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Assisi Szent Ágnes, szűz A II. Rendből",
+            "readingsBreviarId": "16.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Assisi Szent Ágnes, szűz A II. Rendből",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "11",
+                    "#text": "szüzek"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK331Hetfo",
+            "readingsId": "11-16",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Assisi Szent Ágnes, szűz A II. Rendből; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Jel 1,1-4;2,l-5a",
+                    "teaser": "Isten számon kéri az első szeretet megfogyatkozását. ",
+                    "title": "SZENTLECKE a Jelenések könyvéből",
+                    "text": "Íme, Jézus Krisztus kinyilatkoztatást ad, amelyet Isten azért bízott rá, hogy megmutassa szolgáinak mindazt, aminek csakhamar meg kell történnie. Ezért elküldte angyalát, és így jelentette ki szolgájának, Jánosnak, aki tanúskodik arról, amit Isten mondott, és amiről Jézus Krisztus tanúságot tett: mindenről, amit látott. Boldog, aki olvassa, és boldogok, akik hallgatják ennek a jövendölésnek szavait, megtartva mindazt, ami fel van jegyezve benne, mert a beteljesülés ideje közel van.<br>\nJános (üdvözletét küldi) a hét kis-ázsiai egyházközségnek: Kegyelem nektek és békesség Istentől, aki van, aki volt, és aki eljövendő; valamint a hét (ajándékú Szentlélektől, aki Isten trónja előtt áll, és Jézus Krisztustól!<br>\nLátomásom volt, és hallottam, amint az Úr ezt mondta nekem: „Az efezusi egyház elöljárójának írd meg! Így szól az, aki jobbjában a hét csillagot tartja, aki a hét arany gyertyatartó között jár: Ismerem tetteidet, fáradozásodat és állhatatosságodat. Tudom, hogy nem tűröd a gonoszokat. Próbára tetted azokat, akik apostolnak mondják magukat, pedig nem azok; és hazugnak találtad őket. Állhatatos is vagy: szenvedtél értem, és nem fáradtál bele.\nDe van egy kifogásom ellened. Elhagytad első szeretetedet. Gondold meg, honnan süllyedtél ide! Tarts bűnbánatot, és tégy úgy, mint azelőtti”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 1,1-4 és 6",
+                    "response": "Jutalmul adom a győztesnek, * hogy egyék az élet fájáról.",
+                    "responseRef": "Jel 2,7b",
+                    "tone": null,
+                    "verses": [
+                        "Boldog ember, aki nem követi a gonoszok tanácsát, † nem lép a bűnösök útjára, * a gúnyolódok körében nem foglal helyet,<br>\nhanem az Úr törvényében leli örömét, * az ő parancsairól elmélkedik éjjel és nappal.",
+                        "Olyan, mint a fa, melyet folyóvíz mellé ültettek, * mely idejében gyümölcsöt érlel.<br>\nNem fonnyad el a lombja, * siker koronázza minden tettét.",
+                        "Nem így járnak a gonoszok, nem így, * hanem mint a polyva, melyet szétszór a szél.<br>\nMert az Úr őrzi az igazak útját, * a gonoszok útja pusztulás."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Jutalmul adom a győztesnek, * hogy egyék az élet fájáról.</b> (Jel 2,7b.)<br>\nElőénekes: Boldog ember, aki nem követi a gonoszok tanácsát, † nem lép a bűnösök útjára, * a gúnyolódok körében nem foglal helyet,<br>\nhanem az Úr törvényében leli örömét, * az ő parancsairól elmélkedik éjjel és nappal.<br>\nHívek: <b>Jutalmul adom a győztesnek, * hogy egyék az élet fájáról.</b><br>\nE: Olyan, mint a fa, melyet folyóvíz mellé ültettek, * mely idejében gyümölcsöt érlel.<br>\nNem fonnyad el a lombja, * siker koronázza minden tettét.<br>\nH: <b>Jutalmul adom a győztesnek, * hogy egyék az élet fájáról.</b><br>\nE: Nem így járnak a gonoszok, nem így, * hanem mint a polyva, melyet szétszór a szél.<br>\nMert az Úr őrzi az igazak útját, * a gonoszok útja pusztulás.<br>\nH: <b>Jutalmul adom a győztesnek, * hogy egyék az élet fájáról.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jn 8,12",
+                    "text": "Én vagyok a világ világossága - mondja az Úr, * aki engem követ, övé lesz az élet világossága. Jn 8,12 – 4 g. tónus.",
+                    "tone": "4 g",
+                    "teaser": "Én vagyok a világ világossága - mondja az Úr, * aki engem követ, övé lesz az élet világossága.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 18,35-43",
+                    "teaser": "A jerikói vak azt kívánta, hogy lásson. Lássuk meg mi is a helyes utat! ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Amikor Jeruzsálembe menet Jézus Jerikó városához közeledett, egy vak koldus ült az út szélén. Amint ez meghallotta, hogy sokan vonulnak arra, megkérdezte, mi történik. Mondták neki, hogy a názáreti Jézus jön errefelé. Erre kiáltozni kezdett: „Jézus, Dávid fia könyörülj rajtam!” Akik elöl mentek, csitították, hogy hallgasson. De ő annál jobban kiáltotta: „Dávid fia, könyörülj rajtam!”<br>\nJézus ekkor megállt, és szólt, hogy vezessék hozzá. Amikor odaért, megkérdezte: „Mit akarsz, mit tegyek veled?” A vak könyörgött: „Uram, hogy lássak!” Jézus így szólt hozzá: „Láss! Hited meggyógyított téged.” Azonnal visszanyerte látását. Dicsőítette Istent, és követte őt. Ennek láttára az egész nép áldotta Istent.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2026-11-16",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "33",
+            "dayofWeek": 1,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "González Szent Rókus, Rodríguez Szent Alfonz, del Castillo Szent János, áldozópapok és vértanúk",
+            "readingsBreviarId": "16.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "González Szent Rókus, Rodríguez Szent Alfonz, del Castillo Szent János, áldozópapok és vértanúk",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "@Id": "7",
+                    "#text": "több vértanú"
+                },
+                {
+                    "@Id": "14",
+                    "#text": "több lelkipásztor"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK331Hetfo",
+            "readingsId": "11-16",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: González Szent Rókus, Rodríguez Szent Alfonz, del Castillo Szent János, áldozópapok és vértanúk; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Jel 1,1-4;2,l-5a",
+                    "teaser": "Isten számon kéri az első szeretet megfogyatkozását. ",
+                    "title": "SZENTLECKE a Jelenések könyvéből",
+                    "text": "Íme, Jézus Krisztus kinyilatkoztatást ad, amelyet Isten azért bízott rá, hogy megmutassa szolgáinak mindazt, aminek csakhamar meg kell történnie. Ezért elküldte angyalát, és így jelentette ki szolgájának, Jánosnak, aki tanúskodik arról, amit Isten mondott, és amiről Jézus Krisztus tanúságot tett: mindenről, amit látott. Boldog, aki olvassa, és boldogok, akik hallgatják ennek a jövendölésnek szavait, megtartva mindazt, ami fel van jegyezve benne, mert a beteljesülés ideje közel van.<br>\nJános (üdvözletét küldi) a hét kis-ázsiai egyházközségnek: Kegyelem nektek és békesség Istentől, aki van, aki volt, és aki eljövendő; valamint a hét (ajándékú Szentlélektől, aki Isten trónja előtt áll, és Jézus Krisztustól!<br>\nLátomásom volt, és hallottam, amint az Úr ezt mondta nekem: „Az efezusi egyház elöljárójának írd meg! Így szól az, aki jobbjában a hét csillagot tartja, aki a hét arany gyertyatartó között jár: Ismerem tetteidet, fáradozásodat és állhatatosságodat. Tudom, hogy nem tűröd a gonoszokat. Próbára tetted azokat, akik apostolnak mondják magukat, pedig nem azok; és hazugnak találtad őket. Állhatatos is vagy: szenvedtél értem, és nem fáradtál bele.\nDe van egy kifogásom ellened. Elhagytad első szeretetedet. Gondold meg, honnan süllyedtél ide! Tarts bűnbánatot, és tégy úgy, mint azelőtti”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 1,1-4 és 6",
+                    "response": "Jutalmul adom a győztesnek, * hogy egyék az élet fájáról.",
+                    "responseRef": "Jel 2,7b",
+                    "tone": null,
+                    "verses": [
+                        "Boldog ember, aki nem követi a gonoszok tanácsát, † nem lép a bűnösök útjára, * a gúnyolódok körében nem foglal helyet,<br>\nhanem az Úr törvényében leli örömét, * az ő parancsairól elmélkedik éjjel és nappal.",
+                        "Olyan, mint a fa, melyet folyóvíz mellé ültettek, * mely idejében gyümölcsöt érlel.<br>\nNem fonnyad el a lombja, * siker koronázza minden tettét.",
+                        "Nem így járnak a gonoszok, nem így, * hanem mint a polyva, melyet szétszór a szél.<br>\nMert az Úr őrzi az igazak útját, * a gonoszok útja pusztulás."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Jutalmul adom a győztesnek, * hogy egyék az élet fájáról.</b> (Jel 2,7b.)<br>\nElőénekes: Boldog ember, aki nem követi a gonoszok tanácsát, † nem lép a bűnösök útjára, * a gúnyolódok körében nem foglal helyet,<br>\nhanem az Úr törvényében leli örömét, * az ő parancsairól elmélkedik éjjel és nappal.<br>\nHívek: <b>Jutalmul adom a győztesnek, * hogy egyék az élet fájáról.</b><br>\nE: Olyan, mint a fa, melyet folyóvíz mellé ültettek, * mely idejében gyümölcsöt érlel.<br>\nNem fonnyad el a lombja, * siker koronázza minden tettét.<br>\nH: <b>Jutalmul adom a győztesnek, * hogy egyék az élet fájáról.</b><br>\nE: Nem így járnak a gonoszok, nem így, * hanem mint a polyva, melyet szétszór a szél.<br>\nMert az Úr őrzi az igazak útját, * a gonoszok útja pusztulás.<br>\nH: <b>Jutalmul adom a győztesnek, * hogy egyék az élet fájáról.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jn 8,12",
+                    "text": "Én vagyok a világ világossága - mondja az Úr, * aki engem követ, övé lesz az élet világossága. Jn 8,12 – 4 g. tónus.",
+                    "tone": "4 g",
+                    "teaser": "Én vagyok a világ világossága - mondja az Úr, * aki engem követ, övé lesz az élet világossága.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 18,35-43",
+                    "teaser": "A jerikói vak azt kívánta, hogy lásson. Lássuk meg mi is a helyes utat! ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Amikor Jeruzsálembe menet Jézus Jerikó városához közeledett, egy vak koldus ült az út szélén. Amint ez meghallotta, hogy sokan vonulnak arra, megkérdezte, mi történik. Mondták neki, hogy a názáreti Jézus jön errefelé. Erre kiáltozni kezdett: „Jézus, Dávid fia könyörülj rajtam!” Akik elöl mentek, csitították, hogy hallgasson. De ő annál jobban kiáltotta: „Dávid fia, könyörülj rajtam!”<br>\nJézus ekkor megállt, és szólt, hogy vezessék hozzá. Amikor odaért, megkérdezte: „Mit akarsz, mit tegyek veled?” A vak könyörgött: „Uram, hogy lássak!” Jézus így szólt hozzá: „Láss! Hited meggyógyított téged.” Azonnal visszanyerte látását. Dicsőítette Istent, és követte őt. Ennek láttára az egész nép áldotta Istent.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

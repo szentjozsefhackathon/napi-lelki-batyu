@@ -271,6 +271,192 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-08-05",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "18",
+            "dayofWeek": 4,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Frederik (Frigyes) Jansoone áldozópap",
+            "readingsBreviarId": "5.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Frederik (Frigyes) Jansoone áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK184Csutortok",
+            "readingsId": "08-05",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Boldog Frederik (Frigyes) Jansoone áldozópap; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Szám 20,1-13",
+                    "teaser": "Mózes a lázongó népnek vizet fakaszt a sziklából. ",
+                    "title": "OLVASMÁNY Mózes negyedik könyvéből",
+                    "text": "A pusztai tartózkodás utolsó esztendejének első hónapjában Izrael fiainak egész sokasága eljutott a Szin-pusztába, és letelepedett Kádesben. Itt meghalt Mirjám, és itt is temették el.<br>\nMivel pedig nem volt ivóvize a népnek, fellázadtak Mózes és Áron ellen, és így pöröltek velük: „Bárcsak mi is odavesztünk volna az Úr színe előtt, amikor testvéreink elpusztultak! Miért hoztátok ki az Úr népét a pusztába, hogy meghaljunk mi is, meg az állataink is? Miért hoztatok ki minket Egyiptomból, miért vezettetek bennünket erre a kietlen vidékre, melyet bevetni nem lehet, nem terem se fügét, se szőlőt, se gránátalmát, de még ivóvíz sincs?”\nErre Mózes és Áron ott hagyták a sokaságot, bementek a Szövetség sátrába, és földre borultak.\nEkkor megjelent előttük az Úr dicsősége, és az Úr így szólt Mózeshez: „Vedd a botodat, és Áronnal, a testvéreddel gyújtsd egybe a népet, és szemük láttára parancsoljatok a sziklának, és az vizet fog adni. Ha aztán így vizet fakasztottál a sziklából, ihatik belőle az egész nép és állataik is.”<br>\nMózes tehát az Úr színe előtt kezébe vette a botot, ahogy a parancs szólt, egy begyűjtötte a népet a szikla előtt, és így szólt hozzájuk: „Halljátok, ti, lázadók és hitetlenkedők! (Kételkedtek abban, hogy) tudunk vizet fakasztani nektek ebből a sziklából?” Azzal Mózes felemelte a kezét, és kétszer ráütött botjával a sziklára, és abból bőséges víz fakadt, úgyhogy ihatott belőle a nép és a jószága.<br>\nEzután így szólt az Úr Mózeshez és Áronhoz: „Mivel nem hittetek nekem, és nem dicsőítettetek meg a választott nép előtt, nem ti fogjátok bevezetni ezt a népet arra a földre, amelyet nekik szántam.”<br>\nA helyet Meribának, azaz a Pörölés vizének nevezték el, ott pörlekedett ugyanis a nép az Úrral. Ő pedig ott bizonyította be előttük szentségét.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 94,1-2.6-7.8-9",
+                    "response": "Bár hallgatnátok ma Isten szavára: * „Népem, ne légy kemény szívű!”",
+                    "responseRef": "Vö. 8. vers",
+                    "tone": "2",
+                    "verses": [
+                        "Jöjjetek, örvendezzünk az Úrnak, * és ujjongjunk üdvünk sziklája előtt.<br>\nDicsőítő énekkel lépjünk színe elé, * magasztaljuk őt zsoltárt zengve.",
+                        "Jöjjetek, boruljunk le, hódoljunk előtte, * hulljunk térdre Urunk, Alkotónk előtt, mert ő a mi Istenünk, * mi pedig az ő népe, és kezére bízott nyáj vagyunk.",
+                        "Bárcsak hallgatnátok ma az ő szavára: * „Ne keményítsétek meg szíveteket,<br>\nmint egykor Meribánál, Massza napján a pusztában, † ahol atyáitok megkísértettek engem, * próbára tettek, bár látták számos csodámat.”"
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Bár hallgatnátok ma Isten szavára: * „Népem, ne légy kemény szívű!”</b> (Vö. 8. vers. - 2. tónus.)<br>\nElőénekes: Jöjjetek, örvendezzünk az Úrnak, * és ujjongjunk üdvünk sziklája előtt.<br>\nDicsőítő énekkel lépjünk színe elé, * magasztaljuk őt zsoltárt zengve.<br>\nHívek: <b>Bár hallgatnátok ma Isten szavára: * „Népem, ne légy kemény szívű!”</b><br>\nE: Jöjjetek, boruljunk le, hódoljunk előtte, * hulljunk térdre Urunk, Alkotónk előtt, mert ő a mi Istenünk, * mi pedig az ő népe, és kezére bízott nyáj vagyunk.<br>\nH: <b>Bár hallgatnátok ma Isten szavára: * „Népem, ne légy kemény szívű!”</b><br>\nE: Bárcsak hallgatnátok ma az ő szavára: * „Ne keményítsétek meg szíveteket,<br>\nmint egykor Meribánál, Massza napján a pusztában, † ahol atyáitok megkísértettek engem, * próbára tettek, bár látták számos csodámat.”<br>\nH: <b>Bár hallgatnátok ma Isten szavára: * „Népem, ne légy kemény szívű!”</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 16,18",
+                    "text": "Te Péter vagy, azaz kőszikla, † és e sziklára építem Egyházam, * és a pokol kapui nem vesznek erőt rajta. Mt 16,18 – 7 b. tónus.",
+                    "tone": "7 b",
+                    "teaser": "Te Péter vagy, azaz kőszikla, † és e sziklára építem Egyházam, * és a pokol kapui nem vesznek erőt rajta.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 16,13-23",
+                    "teaser": "Hitvallásáért Péter ígéretet kap arra, hogy ő lesz az Egyház sziklaalapja. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Abban az időben amikor Jézus Fülöp Cezáreájának vidékére ért, megkérdezte tanítványaitól: „Kinek tartják az emberek az Emberfiát?” Ezt válaszolták: „Van, aki Keresztelő Jánosnak, van, aki Illésnek, mások Jeremiásnak vagy valamelyik prófétának.” Ő tovább kérdezte őket: „Hát ti, kinek tartotok engem?” Simon Péter válaszolt: „Te vagy a Krisztus, az élő Isten Fia.” Erre Jézus azt mondta neki: „Boldog vagy, Simon, Jónás fia, mert nem a test és a vér nyilatkoztatta ki ezt neked, hanem az én mennyei Atyám. Ezért mondom neked, hogy te Péter vagy, és én erre a sziklára építem Egyházamat, s a pokol kapui nem vesznek erőt rajta. Neked adom a mennyek országának kulcsait: Amit megkötsz a földön, meg lesz kötve a mennyben is, és amit feloldasz a földön, fel lesz oldva a mennyben is.”<br>\nAkkor lelkére kötötte a tanítványoknak, el ne mondják senkinek, hogy ő a Messiás.<br>\nEttől kezdve Jézus többször felhívta tanítványai figyelmét arra, hogy neki Jeruzsálembe kell mennie, sokat kell szenvednie a vénektől, a főpapoktól és az írástudóktól; megölik, de a harmadik napon feltámad a halálból. Erre Péter félrevonta őt, és óva intette: „Isten ments, Uram! Ez nem történhet veled!” Mire ő Péterhez fordult: „Távozz tőlem, sátán! Botránkoztatsz, mert nem az Isten ügyére van gondod, hanem az emberekére!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2027-08-05",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "18",
+            "dayofWeek": 4,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "4",
+            "required": "1",
+            "name": "Szeged: Havas Boldogasszony, a templom búcsúünnepe",
+            "readingsBreviarId": "5.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "főünnep",
+            "title": "Szeged: Havas Boldogasszony, a templom búcsúünnepe (főünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "23",
+                    "#text": "templomszentelés"
+                }
+            ],
+            "local": {
+                "scope": "templom",
+                "id": "ofm",
+                "who": [
+                    "Szeged"
+                ],
+                "note": "ferencesek temploma"
+            },
+            "celebrationKey": 3,
+            "readingsId": "08-05",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szeged: Havas Boldogasszony, a templom búcsúünnepe, ferencesek temploma; főünnep."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Jel 21,1-5a",
+                    "teaser": "Szűz Mária – Isten szent temploma. ",
+                    "title": "SZENTLECKE a Jelenések könyvéből\t",
+                    "text": "Én, János, új eget és új földet láttam. Az első ég és az első föld ugyanis elmúlt, és a tenger sem volt többé.<br>\nAkkor láttam, hogy a szent Város, az új Jeruzsálem alászáll az égből, az Istentől. Szép volt, mint a vőlegénynek fölékesített menyasszony.<br>\nAkkor hallottam, hogy a trón felől megszólal egy harsány hang: „Nézd, ez az Isten hajléka az emberek között! Velük fog lakni, és ők az ő népe lesznek, és maga az Isten lesz velük. Letöröl szemükről minden könnyet. Nem lesz többé halál, sem gyász, sem jajgatás, sem vesződség, mert a régi világ elmúlt.”<br>\nAkkor a trónon ülő megszólalt: „Íme, újjáalkotok mindent!”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Judit 13,18.19",
+                    "response": "Te vagy a mi büszkeségünk: * néped magasztal téged.",
+                    "responseRef": "15,9d. vers",
+                    "tone": null,
+                    "verses": [
+                        "Az Úr, a fölséges Isten, * a föld minden asszonyánál jobban megáldott, leányom, téged.<br>\nÁldott legyen Isten, az ég és föld alkotója, * aki ellenségeink színe előtt dicsőségessé tett ma téged!",
+                        "Mert nem szűnik meg dicséreted az emberek ajkán, * akik megemlékeznek az Úr hatalmáról.<br>\nFordítsa ezt Isten örök dicsőségedre és áldjon meg minden jóval mindörökké, * mivel nem kímélted életedet, amikor megaláztatásban volt részünk.",
+                        "Megakadályoztad néped pusztulását, * mikor Isten színe előtt az igaz úton jártál."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Te vagy a mi büszkeségünk: * néped magasztal téged.</b> (15,9d. vers.)<br>\nElőénekes: Az Úr, a fölséges Isten, * a föld minden asszonyánál jobban megáldott, leányom, téged.<br>\nÁldott legyen Isten, az ég és föld alkotója, * aki ellenségeink színe előtt dicsőségessé tett ma téged!<br>\nHívek: <b>Te vagy a mi büszkeségünk: * néped magasztal téged.</b><br>\nE: Mert nem szűnik meg dicséreted az emberek ajkán, * akik megemlékeznek az Úr hatalmáról.<br>\nFordítsa ezt Isten örök dicsőségedre és áldjon meg minden jóval mindörökké, * mivel nem kímélted életedet, amikor megaláztatásban volt részünk.<br>\nH: <b>Te vagy a mi büszkeségünk: * néped magasztal téged.</b><br>\nE: Megakadályoztad néped pusztulását, * mikor Isten színe előtt az igaz úton jártál.<br>\nH: <b>Te vagy a mi büszkeségünk: * néped magasztal téged.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Lk 11,28",
+                    "text": "Boldogok, akik Isten szavát hallgatják, * és hűségesek maradnak hozzá. Lk 11,28 – 6. tónus.",
+                    "tone": "6",
+                    "teaser": "Boldogok, akik Isten szavát hallgatják, * és hűségesek maradnak hozzá.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 11,27-28",
+                    "teaser": "Boldog a méh, amely téged hordozott. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Egy alkalommal, amikor Jézus tanított, felkiáltott egy asszony a tömegből: „Boldog a méh, mely hordozott téged, és az emlő, amely táplált!” Erre ő így válaszolt: „És még milyen boldogok azok, akik Isten szavát hallgatják és meg is tartják!”",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "egyetemes könyörgések",
+                    "title": "28. A BOLDOGSÁGOS SZŰZ MÁRIÁRÓL",
+                    "text": "Pap: Imádkozzunk, testvéreim, a Boldogságos Szűzanyával együtt, mert ha ő velünk imádkozik, szent Fia bizonnyal meghallgatja kéréseinket!<br>\n<br>\nLektor: 1. Urunk, te Szűz Anyádat rendelted Egyházad anyjává. Az ő közbenjárására tartsd meg a szent hitben N. pápánkat, N. főpásztorunkat, a püspökök testületét, papjainkat és az egész hívő népet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Urunk, Szűz Anyád a világ királynője. Az ő közbenjárására add meg, hogy az emberek békében és boldogságban éljenek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Urunk, Szűz Anyád a mi nagyasszonyunk és patrónánk. Az ő közbenjárására add meg, hogy nemzetünk békében és egyetértésben gyarapodjék és boldoguljon!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Urunk, Szűz Anyád a mi édes reménységünk. Az ő közbenjárására nyerjen védelmet az erőtlen és az elhagyott, találjon rá az igazságra a tévelygő, és térjen hozzád a bűnös!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Urunk, Szűz Anyád a mennyország ajtaja. Az ő közbenjárására engedd el (N. testvérünk és összes) elhunyt testvéreink hátralevő büntetését, és vezesd be őket az örök életre!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, szálljon fel imádságunk dicsőséges trónusodhoz, és ne engedd, hogy csalódottan, üres kézzel távozzunk! Szűz Anyádnak, mennyei édesanyánknak közbenjárására hallgasd meg kéréseinket! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                    "intro": "Imádkozzunk, testvéreim, a Boldogságos Szűzanyával együtt, mert ha ő velünk imádkozik, szent Fia bizonnyal meghallgatja kéréseinket!",
+                    "prayers": [
+                        "Urunk, te Szűz Anyádat rendelted Egyházad anyjává. Az ő közbenjárására tartsd meg a szent hitben N. pápánkat, N. főpásztorunkat, a püspökök testületét, papjainkat és az egész hívő népet!",
+                        "Urunk, Szűz Anyád a világ királynője. Az ő közbenjárására add meg, hogy az emberek békében és boldogságban éljenek!",
+                        "Urunk, Szűz Anyád a mi nagyasszonyunk és patrónánk. Az ő közbenjárására add meg, hogy nemzetünk békében és egyetértésben gyarapodjék és boldoguljon!",
+                        "Urunk, Szűz Anyád a mi édes reménységünk. Az ő közbenjárására nyerjen védelmet az erőtlen és az elhagyott, találjon rá az igazságra a tévelygő, és térjen hozzád a bűnös!",
+                        "Urunk, Szűz Anyád a mennyország ajtaja. Az ő közbenjárására engedd el (N. testvérünk és összes) elhunyt testvéreink hátralevő büntetését, és vezesd be őket az örök életre!"
+                    ],
+                    "outro": "Urunk, szálljon fel imádságunk dicsőséges trónusodhoz, és ne engedd, hogy csalódottan, üres kézzel távozzunk! Szűz Anyádnak, mennyei édesanyánknak közbenjárására hallgasd meg kéréseinket! Aki élsz és uralkodol mindörökkön örökké.",
+                    "propria": "szentek könyörgéseiből"
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van"
         }
     ],
     "notes": []

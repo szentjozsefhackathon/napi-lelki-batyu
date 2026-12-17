@@ -532,6 +532,92 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-08-18",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "20",
+            "dayofWeek": 3,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Hurtado Cruchaga Szent Albert, áldozópap",
+            "readingsBreviarId": "18.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Hurtado Cruchaga Szent Albert, áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 4,
+            "ferialReadingsId": "EVK203Szerda",
+            "readingsId": "08-18",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Hurtado Cruchaga Szent Albert, áldozópap; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bír 9,6-15",
+                    "teaser": "A választott népnek Isten a királya.<br>A testvérgyilkos Abimelek az Úr akarata ellenére lett királlyá.<br>Őt személyesíti meg a tanító példázatban szereplő galagonyabokor. ",
+                    "title": "OLVASMÁNY a Bírák könyvéből",
+                    "text": "A bírák korában történt. Szichem városának lakói összegyűltek a nevezetes szichemi tölgyfánál, és királlyá tették Abimeleket, aki Joatám kivételével minden testvérét megölette. Amikor ezt hírül vitték Joatámnak, ez felment Garizim hegyére, és onnan harsány hangon ezt kiáltotta a szichemieknek: „Hallgassátok meg tanító példázatomat, hogy Isten is meghallgassa a ti szavatokat!<br>\nElmentek egyszer a fák, hogy királyt válasszanak maguknak.<br>\nElőször is az olajfának szóltak: »Te légy a királyunk!«<br> \nAz olajfa ezt felelte: »Csak nem hagyom el bőven csorduló olajomat, melyért istenek és emberek tisztelnek, pusztán azért, hogy királyként tetszelegjek a fák között!«<br>\nAzután a fügefához fordultak: »Jöjj, és te légy a király közöttünk!«<br>\nAz meg így utasította vissza: »Csak nem hagyom el édes termésemet és pompás gyümölcsömet azért, hogy a többi fa fölött uralkodjam!«<br>\nA fák erre a szőlőtőkét kérték fel királyuknak.<br>\nÁmde az meg ekként válaszolt: »Csak nem hagyom el<br> boromat, amely Istent és embereket megvidámít, hogy fáknak parancsoljak!«<br>\nVégül a fák fölkeresték a galagonyát: »Gyere, te légy a királyunk!«<br>\nAz így felelt: »Ha valóban királlyá akartok tenni, gyertek ide, árnyékomba, és békén pihenjetek. De ha nem igazán akarjátok, tűz jön majd ki a galagonyából, és megemészti még a Libanon cédrusait is.«”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 20,2-3.4-5.6-7",
+                    "response": "Hatalmadnak, Uram, * örvend a király.",
+                    "responseRef": "2a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Hatalmadnak, Uram, örvend a király, * és ujjongva ujjong segítséged miatt.<br>\nBetöltötted szíve vágyát, * nem tagadtad meg ajkának kérését.",
+                        "Boldogító áldásoddal elébe siettél, * színarany koronát tettél a fejére.<br>\nÉletet kért tőled, és te megadtad néki; * a napok hosszú sorát mindörökre.",
+                        "Jóvoltodból körülveszi őt a dicsőség, * fönséggel és dicsőséggel övezted.<br>\nÁldássá tetted őt minden időkre, * örömmel töltötted el színed előtt."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Hatalmadnak, Uram, * örvend a király.</b> (2a. vers.)<br>\nElőénekes: Hatalmadnak, Uram, örvend a király, * és ujjongva ujjong segítséged miatt.<br>\nBetöltötted szíve vágyát, * nem tagadtad meg ajkának kérését.<br>\nHívek: <b>Hatalmadnak, Uram, * örvend a király.</b><br>\nE: Boldogító áldásoddal elébe siettél, * színarany koronát tettél a fejére.<br>\nÉletet kért tőled, és te megadtad néki; * a napok hosszú sorát mindörökre.<br>\nH: <b>Hatalmadnak, Uram, * örvend a király.</b><br>\nE: Jóvoltodból körülveszi őt a dicsőség, * fönséggel és dicsőséggel övezted.<br>\nÁldássá tetted őt minden időkre, * örömmel töltötted el színed előtt.<br>\nH: <b>Hatalmadnak, Uram, * örvend a király.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Zsid 4,12",
+                    "text": "Isten szava élő és átható, * megítéli a gondolatot és szándékot szívünk mélyén. Zsid 4,12 – 9. tónus.",
+                    "tone": "9",
+                    "teaser": "Isten szava élő és átható, * megítéli a gondolatot és szándékot szívünk mélyén.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 20,1-16a",
+                    "teaser": "Isten ingyen kínálja fel kegyelmét mindnyájunknak. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Abban az időben Jézus ezt a példabeszédet mondta tanítványainak:<br>\nA mennyek országa olyan, mint amikor egy gazda kora reggel kiment, hogy szőlőjébe munkásokat fogadjon. Miután napi egy dénárban megegyezett a munkásokkal, elküldte őket a szőlőjébe. A harmadik óra körül megint kiment, s látta, hogy mások is ácsorognak ott tétlenül a piactéren. Ezt mondta nekik: „Menjetek ti is a szőlőmbe, és ami jár, megadom majd nektek.” Azok el is mentek. Majd a hatodik és a kilencedik órában újra kiment és ugyanígy cselekedett. Kiment végül a tizenegyedik óra körül is, és újabb ácsorgókat talált. Megkérdezte tőlük: „Miért álldogáltok itt egész nap tétlenül?” Azok ezt válaszolták: „Mert senki sem fogadott fel minket.” Erre azt mondta nekik: „Menjetek ti is a szőlőmbe!”<br>\nAmikor beesteledett, a szőlősgazda így szólt intézőjéhez: „Hívd össze a munkásokat, és add ki a bérüket, az utolsókon kezdve az elsőkig!” Először azok jöttek tehát, akik a tizenegyedik óra körül kezdtek, és egy-egy dénárt kaptak. Amikor az elsők jöttek, azt hitték, hogy nekik többet fognak adni, de ők is csak egy-egy dénárt kaptak. Amikor átvették, zúgolódni kezdtek a gazda ellen: „Ezek az utolsók csak egy órát dolgoztak, és ugyanúgy bántál velük, mint velünk, akik a nap terhét és hevét viseltük!” Ő azonban ezt felelte az egyiküknek: „Barátom, nem vagyok igazságtalan veled. Nemde egy dénárban egyeztél meg velem? Ami a tied, fogd és menj! Én ennek az utolsónak is annyit szánok, mint neked. Talán azzal, ami az enyém, nem tehetem azt, amit akarok? Vagy rossz szemmel nézed, hogy én jó vagyok?”<br>\nÍgy lesznek az utolsókból elsők, és az elsőkből utolsók!",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

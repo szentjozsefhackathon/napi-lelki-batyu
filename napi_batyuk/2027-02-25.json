@@ -107,6 +107,52 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-02-25",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "2",
+            "dayofWeek": 4,
+            "weekOfPsalter": "2",
+            "season": "6",
+            "seasonText": "nagyböjti idő",
+            "typeLocal": null,
+            "level": "8",
+            "required": "1",
+            "name": "Versiglia Szent Alajos, püspök és Caravario Szent Kallixtusz, áldozópap, szalézi vértanúk",
+            "readingsBreviarId": "25.2.",
+            "volumeOfBreviary": "II",
+            "celebrationType": "ünnep",
+            "title": "Versiglia Szent Alajos, püspök és Caravario Szent Kallixtusz, áldozópap, szalézi vértanúk",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "@Id": "7",
+                    "#text": "több vértanú"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "readingsId": "02-25",
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Versiglia Szent Alajos, püspök és Caravario Szent Kallixtusz, áldozópap, szalézi vértanúk; ünnep."
+                }
+            ]
         }
     ],
     "notes": []

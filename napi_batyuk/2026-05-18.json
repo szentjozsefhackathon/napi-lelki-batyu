@@ -275,6 +275,182 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-05-18",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "7",
+            "dayofWeek": 1,
+            "weekOfPsalter": "3",
+            "season": "11",
+            "seasonText": "húsvéti idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Cantalicei Szent Félix szerzetes",
+            "readingsBreviarId": "18.5.",
+            "volumeOfBreviary": "II",
+            "celebrationType": "emléknap",
+            "title": "Cantalicei Szent Félix szerzetes",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "HUS071Hetfo",
+            "readingsId": "05-18",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Cantalicei Szent Félix szerzetes; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "ApCsel 19,1-8",
+                    "teaser": "A keresztények, amikor megkeresztelkednek és megbérmálkoznak, megkapják a Szentlelket. ",
+                    "title": "SZENTLECKE az Apostolok Cselekedeteiből",
+                    "text": "Amíg Apolló Korintusban tartózkodott, Pál a felső tartományokon át Efezusba érkezett.<br>\nItt Pál apostol néhány tanítványt talált, és megkérdezte őket: „Megkaptátok-e a Szentlelket, amikor hívők lettetek?” Erre ők azt válaszolták: „Még csak azt sem hallottuk hogy van Szentlélek.”<br>\nPál tovább kérdezte őket: „Hát milyen keresztségben részesültetek?” „János keresztségében” – felelték.<br>\nEkkor Pál megmagyarázta nekik: „János a bűnbánat keresztségével keresztelt. A népet pedig arra biztatta, hogy higgyenek abban, aki őutána jön, vagyis Jézusban.”<br>\nEnnek hallatára megkeresztelkedtek az Úr Jézus nevében. Pál azután rájuk tette a kezét, és leszállt rájuk a Szentlélek. Ismeretlen nyelveken kezdték dicsérni Istent, és jövendöltek. Összesen vagy tizenketten lehettek.\nPál pedig bejárt a zsinagógába, és bátran tanított. Három hónapon át vitatkozott velük, és igyekezett meggyőzni őket Isten országáról.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 67,2-3.4-5ac.6-7ab",
+                    "response": "A föld minden országa * énekszóval áldja az Istent.",
+                    "responseRef": "33a. vers",
+                    "tone": "2",
+                    "verses": [
+                        "Fölkel az Isten és szétszóródnak ellenségei, † színe elől gyűlölői szertefutnak, * szétszórod őket, amint a füst eloszlik.<br>\nAmint elolvad a tűztől a viasz, * úgy pusztulnak el a gonoszok az Isten színe előtt.",
+                        "Örvendjenek az igazak és ujjongjanak Isten színe előtt, * és örömükben ujjongjanak.<br>\nÉnekeljetek az Istennek, † nevének zsoltárt zengjetek, * valóban Úr az ő neve.",
+                        "Árváknak atyja és özvegyek gyámola * Isten az ő Szentséges templomában.<br>\nIsten a hontalannak otthont készít, * a rabnak visszaadja szabadságát."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>A föld minden országa * énekszóval áldja az Istent.</b> (33a. vers. - 2. tónus.)<br>\nVagy: <b>Alleluja.</b> 2. szám.<br>\nElőénekes: Fölkel az Isten és szétszóródnak ellenségei, † színe elől gyűlölői szertefutnak, * szétszórod őket, amint a füst eloszlik.<br>\nAmint elolvad a tűztől a viasz, * úgy pusztulnak el a gonoszok az Isten színe előtt.<br>\nHívek: <b>A föld minden országa * énekszóval áldja az Istent.</b><br>\nVagy: Alleluja.<br>\nE: Örvendjenek az igazak és ujjongjanak Isten színe előtt, * és örömükben ujjongjanak.<br>\nÉnekeljetek az Istennek, † nevének zsoltárt zengjetek, * valóban Úr az ő neve.<br>\nH: <b>A föld minden országa * énekszóval áldja az Istent.</b><br>\nVagy: Alleluja.<br>\nE: Árváknak atyja és özvegyek gyámola * Isten az ő Szentséges templomában.<br>\nIsten a hontalannak otthont készít, * a rabnak visszaadja szabadságát.<br>\nH: <b>A föld minden országa * énekszóval áldja az Istent.</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Kol 3,1",
+                    "text": "Ha Krisztussal együtt feltámadtatok, * keressétek, ami fönt van, ahol Krisztus ül az Isten jobbján! Kol 3,1 – 5. tónus.",
+                    "tone": "5",
+                    "teaser": "Ha Krisztussal együtt feltámadtatok, * keressétek, ami fönt van, ahol Krisztus ül az Isten jobbján!",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 16,29-33",
+                    "teaser": "A búcsúzó Jézus bizalmat kér övéitől. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből",
+                    "text": "Amikor az utolsó vacsorán Jézus elmondotta búcsúbeszédét, tanítványai megjegyezték:<br>\n„Most nyíltan beszélsz, nem hasonlatokban. Most elismerjük, hogy mindent tudsz, és nincs szükség rá, hogy valaki is kérdezzen. Ezért hisszük, hogy Istentől jöttél.”<br>\nJézus így felelt: „Most hisztek? Eljön az óra – már el is jött –, amikor szétszéledtek, ki-ki a maga útján, és engem magamra hagytok. De én nem vagyok egyedül, mert az Atya velem van.<br>\nMindezt azért mondtam nektek, hogy békességet találjatok bennem. A világban üldözést szenvedtek; de bízzatok! Én legyőztem a világot.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2026-05-18",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "7",
+            "dayofWeek": 1,
+            "weekOfPsalter": "3",
+            "season": "11",
+            "seasonText": "húsvéti idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Murialdo Szent Leonardo áldozópap",
+            "readingsBreviarId": "18.5.",
+            "volumeOfBreviary": "II",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Murialdo Szent Leonardo áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                },
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "HUS071Hetfo",
+            "readingsId": "05-18",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Murialdo Szent Leonardo áldozópap; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "ApCsel 19,1-8",
+                    "teaser": "A keresztények, amikor megkeresztelkednek és megbérmálkoznak, megkapják a Szentlelket. ",
+                    "title": "SZENTLECKE az Apostolok Cselekedeteiből",
+                    "text": "Amíg Apolló Korintusban tartózkodott, Pál a felső tartományokon át Efezusba érkezett.<br>\nItt Pál apostol néhány tanítványt talált, és megkérdezte őket: „Megkaptátok-e a Szentlelket, amikor hívők lettetek?” Erre ők azt válaszolták: „Még csak azt sem hallottuk hogy van Szentlélek.”<br>\nPál tovább kérdezte őket: „Hát milyen keresztségben részesültetek?” „János keresztségében” – felelték.<br>\nEkkor Pál megmagyarázta nekik: „János a bűnbánat keresztségével keresztelt. A népet pedig arra biztatta, hogy higgyenek abban, aki őutána jön, vagyis Jézusban.”<br>\nEnnek hallatára megkeresztelkedtek az Úr Jézus nevében. Pál azután rájuk tette a kezét, és leszállt rájuk a Szentlélek. Ismeretlen nyelveken kezdték dicsérni Istent, és jövendöltek. Összesen vagy tizenketten lehettek.\nPál pedig bejárt a zsinagógába, és bátran tanított. Három hónapon át vitatkozott velük, és igyekezett meggyőzni őket Isten országáról.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 67,2-3.4-5ac.6-7ab",
+                    "response": "A föld minden országa * énekszóval áldja az Istent.",
+                    "responseRef": "33a. vers",
+                    "tone": "2",
+                    "verses": [
+                        "Fölkel az Isten és szétszóródnak ellenségei, † színe elől gyűlölői szertefutnak, * szétszórod őket, amint a füst eloszlik.<br>\nAmint elolvad a tűztől a viasz, * úgy pusztulnak el a gonoszok az Isten színe előtt.",
+                        "Örvendjenek az igazak és ujjongjanak Isten színe előtt, * és örömükben ujjongjanak.<br>\nÉnekeljetek az Istennek, † nevének zsoltárt zengjetek, * valóban Úr az ő neve.",
+                        "Árváknak atyja és özvegyek gyámola * Isten az ő Szentséges templomában.<br>\nIsten a hontalannak otthont készít, * a rabnak visszaadja szabadságát."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>A föld minden országa * énekszóval áldja az Istent.</b> (33a. vers. - 2. tónus.)<br>\nVagy: <b>Alleluja.</b> 2. szám.<br>\nElőénekes: Fölkel az Isten és szétszóródnak ellenségei, † színe elől gyűlölői szertefutnak, * szétszórod őket, amint a füst eloszlik.<br>\nAmint elolvad a tűztől a viasz, * úgy pusztulnak el a gonoszok az Isten színe előtt.<br>\nHívek: <b>A föld minden országa * énekszóval áldja az Istent.</b><br>\nVagy: Alleluja.<br>\nE: Örvendjenek az igazak és ujjongjanak Isten színe előtt, * és örömükben ujjongjanak.<br>\nÉnekeljetek az Istennek, † nevének zsoltárt zengjetek, * valóban Úr az ő neve.<br>\nH: <b>A föld minden országa * énekszóval áldja az Istent.</b><br>\nVagy: Alleluja.<br>\nE: Árváknak atyja és özvegyek gyámola * Isten az ő Szentséges templomában.<br>\nIsten a hontalannak otthont készít, * a rabnak visszaadja szabadságát.<br>\nH: <b>A föld minden országa * énekszóval áldja az Istent.</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Kol 3,1",
+                    "text": "Ha Krisztussal együtt feltámadtatok, * keressétek, ami fönt van, ahol Krisztus ül az Isten jobbján! Kol 3,1 – 5. tónus.",
+                    "tone": "5",
+                    "teaser": "Ha Krisztussal együtt feltámadtatok, * keressétek, ami fönt van, ahol Krisztus ül az Isten jobbján!",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 16,29-33",
+                    "teaser": "A búcsúzó Jézus bizalmat kér övéitől. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből",
+                    "text": "Amikor az utolsó vacsorán Jézus elmondotta búcsúbeszédét, tanítványai megjegyezték:<br>\n„Most nyíltan beszélsz, nem hasonlatokban. Most elismerjük, hogy mindent tudsz, és nincs szükség rá, hogy valaki is kérdezzen. Ezért hisszük, hogy Istentől jöttél.”<br>\nJézus így felelt: „Most hisztek? Eljön az óra – már el is jött –, amikor szétszéledtek, ki-ki a maga útján, és engem magamra hagytok. De én nem vagyok egyedül, mert az Atya velem van.<br>\nMindezt azért mondtam nektek, hogy békességet találjatok bennem. A világban üldözést szenvedtek; de bízzatok! Én legyőztem a világot.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

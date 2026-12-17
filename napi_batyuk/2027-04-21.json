@@ -277,6 +277,92 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-04-21",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "4",
+            "dayofWeek": 3,
+            "weekOfPsalter": "4",
+            "season": "10",
+            "seasonText": "húsvéti idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Parzhami Szent Konrád, szerzetes az I. Rendből",
+            "readingsBreviarId": "21.4.",
+            "volumeOfBreviary": "II",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Parzhami Szent Konrád, szerzetes az I. Rendből",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "HUS043Szerda",
+            "readingsId": "04-21",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Parzhami Szent Konrád, szerzetes az I. Rendből; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "ApCsel 12,24–13,5a",
+                    "teaser": "A Szentlélek Pált és Barnabást apostoli munkára küldi. ",
+                    "title": "SZENTLECKE az Apostolok Cselekedeteiből",
+                    "text": "Az Úr igéje egyre szélesebb körben terjedt. Barnabás és Saul feladatuk végeztével visszatértek Jeruzsálemből (ahová az antióchiai testvérek adományait vitték). A Márknak nevezett Jánost is magukkal hozták.<br>\nAz antióchiai egyházban több próféta és tanító volt, például Barnabás, a Nigernek nevezett Simon, a cirenei Lúciusz, továbbá Manaén, aki együtt nevelkedett Heródes fejedelemmel és Saul.<br>\nEgy alkalommal, amikor istentiszteletet tartottak és böjtöltek, így szólt hozzájuk a Szentlélek: „Válasszátok ki Barnabást és Sault arra a munkára, amelyre meghívtam őket!” Erre böjtöltek és imádkoztak, majd rájuk tették kezüket, és útnak indították őket.\nŐk tehát a Szentlélektől küldetve Szeleukiába mentek, és onnan áthajóztak Ciprusba. Szalamiszba érve a zsinagógában hirdetni kezdték a Jézusról szóló tanítást.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 66,2-3.5.6 és 8",
+                    "response": "Magasztaljanak téged a népek, Istenünk, * magasztaljanak az összes nemzetek!",
+                    "responseRef": "4. vers",
+                    "tone": "5",
+                    "verses": [
+                        "Könyörüljön rajtunk az Isten, és áldjon meg minket, * ragyogtassa fel arcát fölöttünk,<br>\nhogy megismerjék a földön utadat, * és üdvösségedet az összes nemzetek.",
+                        "Örvendjenek és ujjongjanak a nemzetek, † mert igazságosan ítéled a népeket, * és te vezérled őket a földön.",
+                        "Magasztaljanak téged a népek, Istenünk, * dicsőítsenek az összes nemzetek.<br>\nÁldjon meg minket az Isten, * félve tisztelje őt a föld minden határa."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Magasztaljanak téged a népek, Istenünk, * magasztaljanak az összes nemzetek!</b> (4. vers. - 5. tónus.)<br>\nVagy: <b>Alleluja.</b> 5. szám.<br>\nElőénekes: Könyörüljön rajtunk az Isten, és áldjon meg minket, * ragyogtassa fel arcát fölöttünk,<br>\nhogy megismerjék a földön utadat, * és üdvösségedet az összes nemzetek.<br>\nHívek: <b>Magasztaljanak téged a népek, Istenünk, * magasztaljanak az összes nemzetek!</b><br>\nVagy: Alleluja.<br>\nE: Örvendjenek és ujjongjanak a nemzetek, † mert igazságosan ítéled a népeket, * és te vezérled őket a földön.<br>\nH: <b>Magasztaljanak téged a népek, Istenünk, * magasztaljanak az összes nemzetek!</b><br>\nVagy: Alleluja.<br>\nE: Magasztaljanak téged a népek, Istenünk, * dicsőítsenek az összes nemzetek.<br>\nÁldjon meg minket az Isten, * félve tisztelje őt a föld minden határa.<br>\nH: <b>Magasztaljanak téged a népek, Istenünk, * magasztaljanak az összes nemzetek!</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Vö. Jn 8,12",
+                    "text": "Én a világ világossága vagyok – mondja a mi Urunk. * Aki engem követ, övé lesz az élet világossága. Vö. Jn 8,12 – 4 g. tónus.",
+                    "tone": "4 g",
+                    "teaser": "Én a világ világossága vagyok – mondja a mi Urunk. * Aki engem követ, övé lesz az élet világossága.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 12,44-50",
+                    "teaser": "Jézus világosságul jött e világra. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből",
+                    "text": "Abban az időben Jézus hangos szóval hirdette:<br>\nAki bennem hisz, nem énbennem hisz, hanem abban, aki küldött engem. Aki engem lát, azt látja, aki küldött engem.<br>\nÉn világosságul jöttem e világra, hogy aki bennem hisz, ne maradjon sötétségben. Aki hallgatja ugyan tanításomat, de nem tartja meg, azt nem én ítélem el, mert hiszen nem azért jöttem, hogy elítéljem a világot, hanem hogy megváltsam a világot. Van bírája annak, aki megvet, és nem fogadja el tanításomat. A tőlem hirdetett ige ítéli el őt az utolsó napon. Mert én nem magamtól beszéltem, hanem az Atya, aki küldött engem, hagyta meg nekem, hogy mit mondjak és mit hirdessek.<br>\nTudom, hogy az ő parancsa örök élet. Amit tehát hirdetek, úgy hirdetem, amint az Atya mondta nekem.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

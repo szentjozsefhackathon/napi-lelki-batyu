@@ -273,6 +273,268 @@
             "dayOfPenance": 1,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-11-13",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "32",
+            "dayofWeek": 5,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Alcalai Szent Didák, szerzetes az I. Rendből",
+            "readingsBreviarId": "13.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Alcalai Szent Didák, szerzetes az I. Rendből",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "10",
+                    "#text": "szent férfiak"
+                },
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK325Pentek",
+            "readingsId": "11-13",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Alcalai Szent Didák, szerzetes az I. Rendből; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "2Jn 4-9",
+                    "teaser": "Aki hűségesen kitart Krisztus tanítása mellett az kegyelmi kapcsolatban él Istennel. ",
+                    "title": "SZENTLECKE Szent János apostol második leveléből",
+                    "text": "Testvéreim! <br>\nIgen örültem, hogy olyanokat találtam köztetek, akik az igazság útján járnak, amint az Atya parancsolta nekünk. Most arra kérlek titeket, a közösség tagjait, hogy szeressük egymást. Ezzel nem új parancsot írok nektek, hanem azt, amit már kezdetben kaptunk. A szeretet abban áll, hogy az Úr parancsai szerint cselekedjünk. Parancsa pedig az, amit kezdettől fogva hallottatok: szeretetben éljetek! Sok hamis tanító lépett fel a világban. Ezek nem vallják, hogy Jézus Krisztus emberi testben jött el közénk. Az ilyen ember: hamis tanító és antikrisztus. Vigyázzatok magatokra, hogy amit már elértetek, el ne veszítsétek, hogy teljes jutalmat kapjatok! Aki eltér Krisztus tanításától, és nem tart ki mellette, az nem mondhatja magáénak Istent. Aki viszont kitart a tanítás mellett, abban él az Atya is, meg a Fiú is.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,1.2.10.11.17.18",
+                    "response": "Boldogok, akik Isten útján járnak, * és törvényét követik.",
+                    "responseRef": "Vö. 1b. vers",
+                    "tone": null,
+                    "verses": [
+                        "Azok a boldogok, akiknek tökéletes az útjuk, * akik az Úr törvénye szerint élnek.<br>\nAzok a boldogok, akik intelmeit megfogadják, * és, akik őt keresik teljes szívvel.",
+                        "Buzgó szívvel csak téged kereslek, * ne engedd, hogy parancsaidtól eltérjek.<br>\nBeírtam szívem rejtekébe intéseidet, * hogy ne vétkezzem ellened.",
+                        "Csak légy jó szolgádhoz, és élni fogok, * és én igédet megtartom.<br>\nCsodáidra nyisd föl szememet, * hogy csodálhassam törvényeidet."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Boldogok, akik Isten útján járnak, * és törvényét követik.</b> (Vö. 1b. vers.)<br>\nElőénekes: Azok a boldogok, akiknek tökéletes az útjuk, * akik az Úr törvénye szerint élnek.<br>\nAzok a boldogok, akik intelmeit megfogadják, * és, akik őt keresik teljes szívvel.<br>\nHívek: <b>Boldogok, akik Isten útján járnak, * és törvényét követik.</b><br>\nE: Buzgó szívvel csak téged kereslek, * ne engedd, hogy parancsaidtól eltérjek.<br>\nBeírtam szívem rejtekébe intéseidet, * hogy ne vétkezzem ellened.<br>\nH: <b>Boldogok, akik Isten útján járnak, * és törvényét követik.</b><br>\nE: Csak légy jó szolgádhoz, és élni fogok, * és én igédet megtartom.<br>\nCsodáidra nyisd föl szememet, * hogy csodálhassam törvényeidet.<br>\nH: <b>Boldogok, akik Isten útján járnak, * és törvényét követik.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Lk 21,28",
+                    "text": "Nézzetek föl, és emeljétek föl fejeteket * mert elérkezett megváltástok ideje. Lk 21,28 – 10. tónus.",
+                    "tone": "10",
+                    "teaser": "Nézzetek föl, és emeljétek föl fejeteket * mert elérkezett megváltástok ideje.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 17,26-37",
+                    "teaser": "Jézus második eljövetele mindenkit személyesen érint. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus így beszélt tanítványaihoz második eljöveteléről: „Mint ahogy Noé korában történt, úgy lesz az Emberfia napjaiban is. Ettek, ittak, házasodtak, férjhez mentek addig a napig, amíg Noé be nem szállt a bárkába. Akkor jött a vízözön, és elpusztította valamennyit. Ugyanígy történt Lót napjaiban is. Ettek és ittak, adtak és vettek, ültettek és építettek. De amelyik napon Lót elhagyta Szodomát, kénköves tűzeső hullott az égből, és elpusztította valamennyit. Ugyanígy lesz azon a napon is, amikor az Emberfia megjelenik. Aki abban az órában a háztetőn tartózkodik, és holmija van lenn a házban, le ne jöjjön érte, hogy elvigye! Aki a mezőn lesz, haza ne jöjjön! Emlékezzetek Lót feleségére! Aki meg akarja menteni életét, elveszíti azt; aki pedig elveszíti, megmenti azt az (örök) életre. Mondom nektek; azon az éjszakán ketten lesznek egy fekvőhelyen; az egyiket felveszik, a másikat otthagyják. Két asszony együtt őröl; az egyiket felveszik, a másikat otthagyják. Ketten lesznek a mezőn; az egyiket felveszik, a másikat otthagyják.” A tanítványok megkérdezték: „Hol lesz ez, Uram?” Azt felelte: „Ahol a holttest van, odagyűlnek a sasok.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2026-11-13",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "32",
+            "dayofWeek": 5,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Kosztka Szent Szaniszló, szerzetes",
+            "readingsBreviarId": "13.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Kosztka Szent Szaniszló, szerzetes",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK325Pentek",
+            "readingsId": "11-13",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Kosztka Szent Szaniszló, szerzetes; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "2Jn 4-9",
+                    "teaser": "Aki hűségesen kitart Krisztus tanítása mellett az kegyelmi kapcsolatban él Istennel. ",
+                    "title": "SZENTLECKE Szent János apostol második leveléből",
+                    "text": "Testvéreim! <br>\nIgen örültem, hogy olyanokat találtam köztetek, akik az igazság útján járnak, amint az Atya parancsolta nekünk. Most arra kérlek titeket, a közösség tagjait, hogy szeressük egymást. Ezzel nem új parancsot írok nektek, hanem azt, amit már kezdetben kaptunk. A szeretet abban áll, hogy az Úr parancsai szerint cselekedjünk. Parancsa pedig az, amit kezdettől fogva hallottatok: szeretetben éljetek! Sok hamis tanító lépett fel a világban. Ezek nem vallják, hogy Jézus Krisztus emberi testben jött el közénk. Az ilyen ember: hamis tanító és antikrisztus. Vigyázzatok magatokra, hogy amit már elértetek, el ne veszítsétek, hogy teljes jutalmat kapjatok! Aki eltér Krisztus tanításától, és nem tart ki mellette, az nem mondhatja magáénak Istent. Aki viszont kitart a tanítás mellett, abban él az Atya is, meg a Fiú is.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,1.2.10.11.17.18",
+                    "response": "Boldogok, akik Isten útján járnak, * és törvényét követik.",
+                    "responseRef": "Vö. 1b. vers",
+                    "tone": null,
+                    "verses": [
+                        "Azok a boldogok, akiknek tökéletes az útjuk, * akik az Úr törvénye szerint élnek.<br>\nAzok a boldogok, akik intelmeit megfogadják, * és, akik őt keresik teljes szívvel.",
+                        "Buzgó szívvel csak téged kereslek, * ne engedd, hogy parancsaidtól eltérjek.<br>\nBeírtam szívem rejtekébe intéseidet, * hogy ne vétkezzem ellened.",
+                        "Csak légy jó szolgádhoz, és élni fogok, * és én igédet megtartom.<br>\nCsodáidra nyisd föl szememet, * hogy csodálhassam törvényeidet."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Boldogok, akik Isten útján járnak, * és törvényét követik.</b> (Vö. 1b. vers.)<br>\nElőénekes: Azok a boldogok, akiknek tökéletes az útjuk, * akik az Úr törvénye szerint élnek.<br>\nAzok a boldogok, akik intelmeit megfogadják, * és, akik őt keresik teljes szívvel.<br>\nHívek: <b>Boldogok, akik Isten útján járnak, * és törvényét követik.</b><br>\nE: Buzgó szívvel csak téged kereslek, * ne engedd, hogy parancsaidtól eltérjek.<br>\nBeírtam szívem rejtekébe intéseidet, * hogy ne vétkezzem ellened.<br>\nH: <b>Boldogok, akik Isten útján járnak, * és törvényét követik.</b><br>\nE: Csak légy jó szolgádhoz, és élni fogok, * és én igédet megtartom.<br>\nCsodáidra nyisd föl szememet, * hogy csodálhassam törvényeidet.<br>\nH: <b>Boldogok, akik Isten útján járnak, * és törvényét követik.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Lk 21,28",
+                    "text": "Nézzetek föl, és emeljétek föl fejeteket * mert elérkezett megváltástok ideje. Lk 21,28 – 10. tónus.",
+                    "tone": "10",
+                    "teaser": "Nézzetek föl, és emeljétek föl fejeteket * mert elérkezett megváltástok ideje.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 17,26-37",
+                    "teaser": "Jézus második eljövetele mindenkit személyesen érint. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus így beszélt tanítványaihoz második eljöveteléről: „Mint ahogy Noé korában történt, úgy lesz az Emberfia napjaiban is. Ettek, ittak, házasodtak, férjhez mentek addig a napig, amíg Noé be nem szállt a bárkába. Akkor jött a vízözön, és elpusztította valamennyit. Ugyanígy történt Lót napjaiban is. Ettek és ittak, adtak és vettek, ültettek és építettek. De amelyik napon Lót elhagyta Szodomát, kénköves tűzeső hullott az égből, és elpusztította valamennyit. Ugyanígy lesz azon a napon is, amikor az Emberfia megjelenik. Aki abban az órában a háztetőn tartózkodik, és holmija van lenn a házban, le ne jöjjön érte, hogy elvigye! Aki a mezőn lesz, haza ne jöjjön! Emlékezzetek Lót feleségére! Aki meg akarja menteni életét, elveszíti azt; aki pedig elveszíti, megmenti azt az (örök) életre. Mondom nektek; azon az éjszakán ketten lesznek egy fekvőhelyen; az egyiket felveszik, a másikat otthagyják. Két asszony együtt őröl; az egyiket felveszik, a másikat otthagyják. Ketten lesznek a mezőn; az egyiket felveszik, a másikat otthagyják.” A tanítványok megkérdezték: „Hol lesz ez, Uram?” Azt felelte: „Ahol a holttest van, odagyűlnek a sasok.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2026-11-13",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "32",
+            "dayofWeek": 5,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Szent Zatti Artemide szerzetes testvér",
+            "readingsBreviarId": "13.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Szent Zatti Artemide szerzetes testvér",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": null
+            },
+            "celebrationKey": 4,
+            "ferialReadingsId": "EVK325Pentek",
+            "readingsId": "11-13",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Szent Zatti Artemide szerzetes testvér; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "2Jn 4-9",
+                    "teaser": "Aki hűségesen kitart Krisztus tanítása mellett az kegyelmi kapcsolatban él Istennel. ",
+                    "title": "SZENTLECKE Szent János apostol második leveléből",
+                    "text": "Testvéreim! <br>\nIgen örültem, hogy olyanokat találtam köztetek, akik az igazság útján járnak, amint az Atya parancsolta nekünk. Most arra kérlek titeket, a közösség tagjait, hogy szeressük egymást. Ezzel nem új parancsot írok nektek, hanem azt, amit már kezdetben kaptunk. A szeretet abban áll, hogy az Úr parancsai szerint cselekedjünk. Parancsa pedig az, amit kezdettől fogva hallottatok: szeretetben éljetek! Sok hamis tanító lépett fel a világban. Ezek nem vallják, hogy Jézus Krisztus emberi testben jött el közénk. Az ilyen ember: hamis tanító és antikrisztus. Vigyázzatok magatokra, hogy amit már elértetek, el ne veszítsétek, hogy teljes jutalmat kapjatok! Aki eltér Krisztus tanításától, és nem tart ki mellette, az nem mondhatja magáénak Istent. Aki viszont kitart a tanítás mellett, abban él az Atya is, meg a Fiú is.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,1.2.10.11.17.18",
+                    "response": "Boldogok, akik Isten útján járnak, * és törvényét követik.",
+                    "responseRef": "Vö. 1b. vers",
+                    "tone": null,
+                    "verses": [
+                        "Azok a boldogok, akiknek tökéletes az útjuk, * akik az Úr törvénye szerint élnek.<br>\nAzok a boldogok, akik intelmeit megfogadják, * és, akik őt keresik teljes szívvel.",
+                        "Buzgó szívvel csak téged kereslek, * ne engedd, hogy parancsaidtól eltérjek.<br>\nBeírtam szívem rejtekébe intéseidet, * hogy ne vétkezzem ellened.",
+                        "Csak légy jó szolgádhoz, és élni fogok, * és én igédet megtartom.<br>\nCsodáidra nyisd föl szememet, * hogy csodálhassam törvényeidet."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Boldogok, akik Isten útján járnak, * és törvényét követik.</b> (Vö. 1b. vers.)<br>\nElőénekes: Azok a boldogok, akiknek tökéletes az útjuk, * akik az Úr törvénye szerint élnek.<br>\nAzok a boldogok, akik intelmeit megfogadják, * és, akik őt keresik teljes szívvel.<br>\nHívek: <b>Boldogok, akik Isten útján járnak, * és törvényét követik.</b><br>\nE: Buzgó szívvel csak téged kereslek, * ne engedd, hogy parancsaidtól eltérjek.<br>\nBeírtam szívem rejtekébe intéseidet, * hogy ne vétkezzem ellened.<br>\nH: <b>Boldogok, akik Isten útján járnak, * és törvényét követik.</b><br>\nE: Csak légy jó szolgádhoz, és élni fogok, * és én igédet megtartom.<br>\nCsodáidra nyisd föl szememet, * hogy csodálhassam törvényeidet.<br>\nH: <b>Boldogok, akik Isten útján járnak, * és törvényét követik.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Lk 21,28",
+                    "text": "Nézzetek föl, és emeljétek föl fejeteket * mert elérkezett megváltástok ideje. Lk 21,28 – 10. tónus.",
+                    "tone": "10",
+                    "teaser": "Nézzetek föl, és emeljétek föl fejeteket * mert elérkezett megváltástok ideje.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 17,26-37",
+                    "teaser": "Jézus második eljövetele mindenkit személyesen érint. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus így beszélt tanítványaihoz második eljöveteléről: „Mint ahogy Noé korában történt, úgy lesz az Emberfia napjaiban is. Ettek, ittak, házasodtak, férjhez mentek addig a napig, amíg Noé be nem szállt a bárkába. Akkor jött a vízözön, és elpusztította valamennyit. Ugyanígy történt Lót napjaiban is. Ettek és ittak, adtak és vettek, ültettek és építettek. De amelyik napon Lót elhagyta Szodomát, kénköves tűzeső hullott az égből, és elpusztította valamennyit. Ugyanígy lesz azon a napon is, amikor az Emberfia megjelenik. Aki abban az órában a háztetőn tartózkodik, és holmija van lenn a házban, le ne jöjjön érte, hogy elvigye! Aki a mezőn lesz, haza ne jöjjön! Emlékezzetek Lót feleségére! Aki meg akarja menteni életét, elveszíti azt; aki pedig elveszíti, megmenti azt az (örök) életre. Mondom nektek; azon az éjszakán ketten lesznek egy fekvőhelyen; az egyiket felveszik, a másikat otthagyják. Két asszony együtt őröl; az egyiket felveszik, a másikat otthagyják. Ketten lesznek a mezőn; az egyiket felveszik, a másikat otthagyják.” A tanítványok megkérdezték: „Hol lesz ez, Uram?” Azt felelte: „Ahol a holttest van, odagyűlnek a sasok.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

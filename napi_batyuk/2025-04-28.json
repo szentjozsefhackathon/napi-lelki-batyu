@@ -402,6 +402,92 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2025-04-28",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "2",
+            "dayofWeek": 1,
+            "weekOfPsalter": "2",
+            "season": "10",
+            "seasonText": "húsvéti idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Luchesius a III. Rendből",
+            "readingsBreviarId": "28.4.",
+            "volumeOfBreviary": "II",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Luchesius a III. Rendből",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "HUS021Hetfo",
+            "readingsId": "04-28",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Boldog Luchesius a III. Rendből; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "ApCsel 4,23-31",
+                    "teaser": "Az apostolok, a Szentlélek erejében, bizalommal hirdetik Isten igéjét. ",
+                    "title": "SZENTLECKE az Apostolok Cselekedeteiből",
+                    "text": "Péter és János apostolok – kiszabadulásuk után – visszamentek övéikhez. Elbeszélték, hogy mit mondtak nekik a főpapok és a vének. Ennek hallatára egy szívvel-lélekkel felfohászkodtak Istenhez ezekkel a szavakkal:<br>\n„Urunk! Te alkottad az eget, a földet, a tengert és mindent, ami benne van. Így szóltál a Szentlélek által Dávid király, a te szolgád szájával:<br>\nMiért háborognak a nemzetek, és töprengenek hiábavalóságokon a népek? A föld királyai felkeltek, és a fejedelmek összefogtak az Úr ellen és az ő Fölkentje ellen.<br>\nMert valóban, ebben a városban összefogott Heródes és Poncius Pilátus a pogányokkal és a választott néppel, szent Fiad, Jézus, a te felkent szolgád ellen, hogy végrehajtsák azt, amit hatalmad és akaratod előre elhatározott. Most tehát, Urunk, tekints fenyegetőzésükre, és add meg nekünk, hogy teljes bizalommal hirdessük igédet! Nyújtsd ki kezedet, hogy gyógyulások, jelek és csodák történjenek szent Fiad, Jézus nevében!”<br>\nAmint így imádkoztak, megrendült a hely, ahol egybegyűltek. Mindnyájan elteltek Szentlélekkel, és bátor bizalommal hirdették az Isten igéjét.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 2,1-3.4-6.7-9",
+                    "response": "Boldogok mindazok, * akik benned bíznak, Uram!",
+                    "responseRef": "Vö. 12d. vers",
+                    "tone": "2",
+                    "verses": [
+                        "Miért zúgolódnak a nemzetek, * miért szőnek hiú terveket a népek.<br>\nA föld királyai fölkelnek, † Összeesküdnek nagyjai * az Úr ellen és fölkentje ellen.<br>\nBilincsüket törjük össze, * rázzuk le magunkról igájukat.",
+                        "A mennyben lakó csak mosolyog rajtuk, * az Úr kineveti őket.<br>\nHaragjában akkor így szól hozzájuk, * dörgő szava rémületbe ejti őket:<br>\n„Királyommá őt én magam tettem, * szent hegyemen, Sion hegyén.”",
+                        "Az Úr szólt hozzám: † Fiam vagy nékem, * ma adtam neked életet.<br>\nKérd tőlem, és örökségül adom neked a népeket, * az egész földkerekség lesz a birtokod.<br>\nVasvesszővel kormányzod őket, * és mint cserépedényt törheted össze őket."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Boldogok mindazok, * akik benned bíznak, Uram!</b> (Vö. 12d. vers. - 2. tónus.)<br>\nVagy: <b>Alleluja.</b> 2. szám.<br>\nElőénekes: Miért zúgolódnak a nemzetek, * miért szőnek hiú terveket a népek.<br>\nA föld királyai fölkelnek, † Összeesküdnek nagyjai * az Úr ellen és fölkentje ellen.<br>\nBilincsüket törjük össze, * rázzuk le magunkról igájukat.<br>\nHívek: <b>Boldogok mindazok, * akik benned bíznak, Uram!</b><br>\nVagy: Alleluja.<br>\nE: A mennyben lakó csak mosolyog rajtuk, * az Úr kineveti őket.<br>\nHaragjában akkor így szól hozzájuk, * dörgő szava rémületbe ejti őket:<br>\n„Királyommá őt én magam tettem, * szent hegyemen, Sion hegyén.”<br>\nH: <b>Boldogok mindazok, * akik benned bíznak, Uram!</b><br>\nVagy: Alleluja.<br>\nE: Az Úr szólt hozzám: † Fiam vagy nékem, * ma adtam neked életet.<br>\nKérd tőlem, és örökségül adom neked a népeket, * az egész földkerekség lesz a birtokod.<br>\nVasvesszővel kormányzod őket, * és mint cserépedényt törheted össze őket.<br>\nH: <b>Boldogok mindazok, * akik benned bíznak, Uram!</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Kol 3,1",
+                    "text": "Ha Krisztussal együtt feltámadtatok, * keressétek, ami fönt van, ahol Krisztus ül az Isten jobbján. Kol 3,1 – 6. tónus.",
+                    "tone": "6",
+                    "teaser": "Ha Krisztussal együtt feltámadtatok, * keressétek, ami fönt van, ahol Krisztus ül az Isten jobbján.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 3,1-8",
+                    "teaser": "Csak az láthatja meg Isten országát, aki újjászületik. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből",
+                    "text": "Volt a farizeusok között egy Nikodémus nevű férfi, aki a zsidók egyik főembere volt. Éjnek idején fölkereste Jézust, és ezt mondta neki:<br>\n„Mester, tudjuk, hogy te Istentől jött tanító vagy. Senki sem tud ugyanis ilyen csodajeleket tenni, amilyeneket te művelsz, ha az Isten nincs vele.”<br>\nJézus így felelt neki: „Bizony, bizony, mondom neked, ha valaki újra nem születik, nem láthatja meg az Isten országát.”<br>\nErre Nikodémus megkérdezte: „Hogyan születhetik valaki újra, amikor már Öreg? Csak nem térhet vissza anyja méhébe, hogy újra szülessék?”<br>\nJézus így felelt: „Bizony, bizony, mondom neked: aki újjá nem születik vízből és Szentlélekből, nem mehet be az Isten országába. Ami testből születik, az test, – ami viszont Lélekből születik, az lélek. Ne csodálkozz azon, hogy ezt mondtam neked: újjá kell születnetek!<br>\nA szél ott fúj, ahol akar; hallod ugyan a zúgását, de nem tudod, honnan jön, és hová megy. Így van ez mindenkivel, aki a Lélekből született.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

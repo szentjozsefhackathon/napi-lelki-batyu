@@ -382,6 +382,192 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-06-08",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "10",
+            "dayofWeek": 1,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Berthieu Szent Jakab, áldozópap és vértanú",
+            "readingsBreviarId": "8.6.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Berthieu Szent Jakab, áldozópap és vértanú",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "@Id": "6",
+                    "#text": "vértanú férfi"
+                },
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK101Hetfo",
+            "readingsId": "06-08",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Berthieu Szent Jakab, áldozópap és vértanú; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "1Kir 17,1-6",
+                    "teaser": "Illés próféta fellép Ácháb király bűnei ellen. ",
+                    "title": "OLVASMÁNY a Királyok első könyvéből ",
+                    "text": "A Gileád lakói közül való tesbi Illés próféta így szólt Áchábhoz, Izrael királyához:\n„Az Úrnak, Izrael Istenének életére mondom, akinek színe előtt szolgálok, hogy nem lesz ezekben az esztendőkben sem harmat, sem eső, csak majd az én szavamra.”<br>\nEkkor az Úr szózatot intézett Illéshez ezekkel a szavakkal: „Távozz innét, és eredj napkeletre! Rejtőzzél el a Kárit-pataknál, amely a Jordán felé tart. A patakból lesz italod, és a hollóknak meghagytam, hogy ott tápláljanak téged.<br>\n„Illés elment tehát, és az Úr szava szerint cselekedett; amikor odaért, megtelepedett a Kárit-pataknál, amely a Jordán felé tart. A hollók hoztak is neki kenyeret és húst reggel, valamint kenyeret és húst este. Vizet pedig a patakból ivott.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 120,1-2.3-4.5-6.7-8",
+                    "response": "Segítségünk az Úr nevében van, * aki a mennynek és a földnek alkotója.",
+                    "responseRef": "2. vers",
+                    "tone": "3 a",
+                    "verses": [
+                        "Szememet a hegyekre emelem, * honnét is jöhetne segítségem.<br>\nSegítséget csak az Úrtól kaphatok, * aki a mennynek és a földnek alkotója.",
+                        "Nem engedi inogni lábadat, * nem alszik el, aki őriz téged.<br>\nBizony nem szunnyad, nem is alszik el, * aki őre Izraelnek.",
+                        "Az Úr a te őrződ, ő a te védelmed, * jobbod felől megóv tégedet.<br>\nNem éget délben a Nap tüze, * és nem dermeszt a holdas éjjel.",
+                        "Az Úr megvédi lelkedet, * az Úr megőriz minden bajtól.<br>\nAz Úr vigyáz rád jártadban-keltedben, * mostantól fogva mindörökké."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Segítségünk az Úr nevében van, * aki a mennynek és a földnek alkotója.</b> (2. vers. - 3 a. tónus.)<br>\nElőénekes: Szememet a hegyekre emelem, * honnét is jöhetne segítségem.<br>\nSegítséget csak az Úrtól kaphatok, * aki a mennynek és a földnek alkotója.<br>\nHívek: <b>Segítségünk az Úr nevében van, * aki a mennynek és a földnek alkotója.</b><br>\nE: Nem engedi inogni lábadat, * nem alszik el, aki őriz téged.<br>\nBizony nem szunnyad, nem is alszik el, * aki őre Izraelnek.<br>\nH: <b>Segítségünk az Úr nevében van, * aki a mennynek és a földnek alkotója.</b><br>\nE: Az Úr a te őrződ, ő a te védelmed, * jobbod felől megóv tégedet.<br>\nNem éget délben a Nap tüze, * és nem dermeszt a holdas éjjel.<br>\nH: <b>Segítségünk az Úr nevében van, * aki a mennynek és a földnek alkotója.</b><br>\nE: Az Úr megvédi lelkedet, * az Úr megőriz minden bajtól.<br>\nAz Úr vigyáz rád jártadban-keltedben, * mostantól fogva mindörökké.<br>\nH: <b>Segítségünk az Úr nevében van, * aki a mennynek és a földnek alkotója.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 5,12a",
+                    "text": "Örüljetek és ujjongjatok, * mert jutalmatok nagy lesz a mennyben. Mt 5,12a – 7 b. tónus.",
+                    "tone": "7 b",
+                    "teaser": "Örüljetek és ujjongjatok, * mert jutalmatok nagy lesz a mennyben.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 5,1-12",
+                    "teaser": "Boldogok, akik lelkükben szegények. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből ",
+                    "text": "Abban az időben Jézus látva a tömeget, fölment a hegyre, leült, tanítványai pedig köréje gyűltek. Akkor szólásra nyitotta ajkát, és így tanította őket:<br>\n„Boldogok a lélekben szegények, mert övék a mennyek országa.<br>\nBoldogok, akik sírnak, mert ők vigasztalást nyernek.<br>\nBoldogok a szelídek, mert ők öröklik a földet.<br>\nBoldogok, akik éhezik és szomjazzák az igazságot, mert ők kielégítést nyernek.<br>\nBoldogok az irgalmasok, mert nekik is irgalmaznak.<br>\nBoldogok a tiszta szívűek, mert ők meglátják Istent.<br>\nBoldogok a békességszerzők, mert őket Isten fiainak fogják hívni.<br>\nBoldogok, akiket üldöznek az igazságért, mert övék a mennyek országa.<br>\nBoldogok vagytok, ha miattam gyaláznak titeket és üldöznek, ha hazudozva mindenféle gonoszsággal vádolnak titeket. Örüljetek és ujjongjatok, mert nagy lesz a ti jutalmatok az égben.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2026-06-08",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "10",
+            "dayofWeek": 1,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Boldog Sándor István szalézi szerzetes testvér",
+            "readingsBreviarId": "8.6.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Boldog Sándor István szalézi szerzetes testvér (emléknap)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "@Id": "6",
+                    "#text": "vértanú férfi"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": null
+            },
+            "celebrationKey": 4,
+            "ferialReadingsId": "EVK101Hetfo",
+            "readingsId": "06-08",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Boldog Sándor István szalézi szerzetes testvér; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "1Kir 17,1-6",
+                    "teaser": "Illés próféta fellép Ácháb király bűnei ellen. ",
+                    "title": "OLVASMÁNY a Királyok első könyvéből ",
+                    "text": "A Gileád lakói közül való tesbi Illés próféta így szólt Áchábhoz, Izrael királyához:\n„Az Úrnak, Izrael Istenének életére mondom, akinek színe előtt szolgálok, hogy nem lesz ezekben az esztendőkben sem harmat, sem eső, csak majd az én szavamra.”<br>\nEkkor az Úr szózatot intézett Illéshez ezekkel a szavakkal: „Távozz innét, és eredj napkeletre! Rejtőzzél el a Kárit-pataknál, amely a Jordán felé tart. A patakból lesz italod, és a hollóknak meghagytam, hogy ott tápláljanak téged.<br>\n„Illés elment tehát, és az Úr szava szerint cselekedett; amikor odaért, megtelepedett a Kárit-pataknál, amely a Jordán felé tart. A hollók hoztak is neki kenyeret és húst reggel, valamint kenyeret és húst este. Vizet pedig a patakból ivott.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 120,1-2.3-4.5-6.7-8",
+                    "response": "Segítségünk az Úr nevében van, * aki a mennynek és a földnek alkotója.",
+                    "responseRef": "2. vers",
+                    "tone": "3 a",
+                    "verses": [
+                        "Szememet a hegyekre emelem, * honnét is jöhetne segítségem.<br>\nSegítséget csak az Úrtól kaphatok, * aki a mennynek és a földnek alkotója.",
+                        "Nem engedi inogni lábadat, * nem alszik el, aki őriz téged.<br>\nBizony nem szunnyad, nem is alszik el, * aki őre Izraelnek.",
+                        "Az Úr a te őrződ, ő a te védelmed, * jobbod felől megóv tégedet.<br>\nNem éget délben a Nap tüze, * és nem dermeszt a holdas éjjel.",
+                        "Az Úr megvédi lelkedet, * az Úr megőriz minden bajtól.<br>\nAz Úr vigyáz rád jártadban-keltedben, * mostantól fogva mindörökké."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Segítségünk az Úr nevében van, * aki a mennynek és a földnek alkotója.</b> (2. vers. - 3 a. tónus.)<br>\nElőénekes: Szememet a hegyekre emelem, * honnét is jöhetne segítségem.<br>\nSegítséget csak az Úrtól kaphatok, * aki a mennynek és a földnek alkotója.<br>\nHívek: <b>Segítségünk az Úr nevében van, * aki a mennynek és a földnek alkotója.</b><br>\nE: Nem engedi inogni lábadat, * nem alszik el, aki őriz téged.<br>\nBizony nem szunnyad, nem is alszik el, * aki őre Izraelnek.<br>\nH: <b>Segítségünk az Úr nevében van, * aki a mennynek és a földnek alkotója.</b><br>\nE: Az Úr a te őrződ, ő a te védelmed, * jobbod felől megóv tégedet.<br>\nNem éget délben a Nap tüze, * és nem dermeszt a holdas éjjel.<br>\nH: <b>Segítségünk az Úr nevében van, * aki a mennynek és a földnek alkotója.</b><br>\nE: Az Úr megvédi lelkedet, * az Úr megőriz minden bajtól.<br>\nAz Úr vigyáz rád jártadban-keltedben, * mostantól fogva mindörökké.<br>\nH: <b>Segítségünk az Úr nevében van, * aki a mennynek és a földnek alkotója.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 5,12a",
+                    "text": "Örüljetek és ujjongjatok, * mert jutalmatok nagy lesz a mennyben. Mt 5,12a – 7 b. tónus.",
+                    "tone": "7 b",
+                    "teaser": "Örüljetek és ujjongjatok, * mert jutalmatok nagy lesz a mennyben.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 5,1-12",
+                    "teaser": "Boldogok, akik lelkükben szegények. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből ",
+                    "text": "Abban az időben Jézus látva a tömeget, fölment a hegyre, leült, tanítványai pedig köréje gyűltek. Akkor szólásra nyitotta ajkát, és így tanította őket:<br>\n„Boldogok a lélekben szegények, mert övék a mennyek országa.<br>\nBoldogok, akik sírnak, mert ők vigasztalást nyernek.<br>\nBoldogok a szelídek, mert ők öröklik a földet.<br>\nBoldogok, akik éhezik és szomjazzák az igazságot, mert ők kielégítést nyernek.<br>\nBoldogok az irgalmasok, mert nekik is irgalmaznak.<br>\nBoldogok a tiszta szívűek, mert ők meglátják Istent.<br>\nBoldogok a békességszerzők, mert őket Isten fiainak fogják hívni.<br>\nBoldogok, akiket üldöznek az igazságért, mert övék a mennyek országa.<br>\nBoldogok vagytok, ha miattam gyaláznak titeket és üldöznek, ha hazudozva mindenféle gonoszsággal vádolnak titeket. Örüljetek és ujjongjatok, mert nagy lesz a ti jutalmatok az égben.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Boldog Sándor István szalézi szerzetes testvér; emléknap."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

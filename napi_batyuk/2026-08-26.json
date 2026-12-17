@@ -139,6 +139,261 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-08-26",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "21",
+            "dayofWeek": 3,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Szent Juniper Serra áldozópap és misszionárius",
+            "readingsBreviarId": "26.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Szent Juniper Serra áldozópap és misszionárius",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK213Szerda",
+            "readingsId": "08-26",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Szent Juniper Serra áldozópap és misszionárius; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "2Tessz 3,6-10.16-18",
+                    "teaser": "Az apostol tanítja: „Aki nem akar dolgozni, ne is egyék!” ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a tesszaloniki hívekhez írt második leveléből",
+                    "text": "Testvéreim! <br>\nUrunk Jézus Krisztus nevében meghagyjuk nektek, hogy kerüljetek minden olyan testvért, aki kifogásolható módon él, és nem ragaszkodik a tőlünk kapott hagyományokhoz. Magatok is tudjátok, hogyan kell minket követni. Nem éltünk tétlenül közöttetek.<br>\nSenki kenyerét ingyen nem ettük, hanem keserves fáradsággal, éjjel-nappal megdolgoztunk érte, hogy senkinek ne legyünk terhére. Nem mintha nem lett volna rá jogunk, hanem mert példát akartunk nektek adni, hogy kövessetek minket. Már amikor nálatok voltunk, meghagytuk nektek, hogy aki nem akar dolgozni, ne is egyék.<br>\nA békesség Ura adjon nektek mindig, minden körülmények között békét!<br>\nAz Úr legyen mindnyájatokkal!<br>\nÉn, Pál saját kezemmel írom az üdvözlést. Minden levelemben ez az ismertető jel, így írok.\nA mi Urunk Jézus Krisztus kegyelme legyen mindnyájatokkal!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 127,1-2.4-5",
+                    "response": "Boldog az az ember, * aki féli az Istent.",
+                    "responseRef": "Vö. 1a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Boldog mindaz, aki féli az Urat, * aki az ő útjain jár.<br>\nKezed munkájából élhetsz, * boldog leszel, és jól megy sorod.",
+                        "Íme, ilyen áldásban részesül az az ember, * aki féli az Urat.<br>\nÁldjon meg az Úr Sionból, * hogy lásd Jeruzsálem jólétét életed minden napján."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Boldog az az ember, * aki féli az Istent.</b> (Vö. 1a. vers.)<br>\nElőénekes: Boldog mindaz, aki féli az Urat, * aki az ő útjain jár.<br>\nKezed munkájából élhetsz, * boldog leszel, és jól megy sorod.<br>\nHívek: <b>Boldog az az ember, * aki féli az Istent.</b><br>\nE: Íme, ilyen áldásban részesül az az ember, * aki féli az Urat.<br>\nÁldjon meg az Úr Sionból, * hogy lásd Jeruzsálem jólétét életed minden napján.<br>\nH: <b>Boldog az az ember, * aki féli az Istent.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "1Jn 2,5",
+                    "text": "Aki megtartja Krisztus igéjét, * abban Isten szeretete valóban tökéletes. 1Jn 2,5 – 4 g. tónus.",
+                    "tone": "4 g",
+                    "teaser": "Aki megtartja Krisztus igéjét, * abban Isten szeretete valóban tökéletes.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 23,27-32",
+                    "teaser": "A képmutatást leleplezi majd Isten ítélete. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Jézus egyszer így korholta a farizeusokat:<br>\nJaj, nektek, képmutató írástudók és farizeusok! Olyanok vagytok, mint a fehérre meszelt sírok, amelyek kívülről szépnek látszanak, belül azonban holtak csontjaival és mindenféle undoksággal vannak tele. Így ti is kívülről igaznak látszotok az emberek előtt, de belül tele vagytok képmutatással és gonoszsággal.<br>\nJaj, nektek, képmutató írástudók és farizeusok! Sírboltokat emeltek a prófétáknak, feldíszítitek az igazak síremlékeit, és kijelentitek: „Ha atyáink napjaiban éltünk volna, nem lettünk volna bűnrészesek a próféták vérében.” Ezzel ti magatok tanúsítjátok, hogy a próféták gyilkosainak fiai vagytok. Nos, fejezzétek hát be, amit atyáitok elkezdtek!",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2026-08-26",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "21",
+            "dayofWeek": 3,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Namuncurá Ceferino ifjú",
+            "readingsBreviarId": "26.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Namuncurá Ceferino ifjú",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "10",
+                    "#text": "szent férfiak"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK213Szerda",
+            "readingsId": "08-26",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Boldog Namuncurá Ceferino ifjú; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "2Tessz 3,6-10.16-18",
+                    "teaser": "Az apostol tanítja: „Aki nem akar dolgozni, ne is egyék!” ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a tesszaloniki hívekhez írt második leveléből",
+                    "text": "Testvéreim! <br>\nUrunk Jézus Krisztus nevében meghagyjuk nektek, hogy kerüljetek minden olyan testvért, aki kifogásolható módon él, és nem ragaszkodik a tőlünk kapott hagyományokhoz. Magatok is tudjátok, hogyan kell minket követni. Nem éltünk tétlenül közöttetek.<br>\nSenki kenyerét ingyen nem ettük, hanem keserves fáradsággal, éjjel-nappal megdolgoztunk érte, hogy senkinek ne legyünk terhére. Nem mintha nem lett volna rá jogunk, hanem mert példát akartunk nektek adni, hogy kövessetek minket. Már amikor nálatok voltunk, meghagytuk nektek, hogy aki nem akar dolgozni, ne is egyék.<br>\nA békesség Ura adjon nektek mindig, minden körülmények között békét!<br>\nAz Úr legyen mindnyájatokkal!<br>\nÉn, Pál saját kezemmel írom az üdvözlést. Minden levelemben ez az ismertető jel, így írok.\nA mi Urunk Jézus Krisztus kegyelme legyen mindnyájatokkal!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 127,1-2.4-5",
+                    "response": "Boldog az az ember, * aki féli az Istent.",
+                    "responseRef": "Vö. 1a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Boldog mindaz, aki féli az Urat, * aki az ő útjain jár.<br>\nKezed munkájából élhetsz, * boldog leszel, és jól megy sorod.",
+                        "Íme, ilyen áldásban részesül az az ember, * aki féli az Urat.<br>\nÁldjon meg az Úr Sionból, * hogy lásd Jeruzsálem jólétét életed minden napján."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Boldog az az ember, * aki féli az Istent.</b> (Vö. 1a. vers.)<br>\nElőénekes: Boldog mindaz, aki féli az Urat, * aki az ő útjain jár.<br>\nKezed munkájából élhetsz, * boldog leszel, és jól megy sorod.<br>\nHívek: <b>Boldog az az ember, * aki féli az Istent.</b><br>\nE: Íme, ilyen áldásban részesül az az ember, * aki féli az Urat.<br>\nÁldjon meg az Úr Sionból, * hogy lásd Jeruzsálem jólétét életed minden napján.<br>\nH: <b>Boldog az az ember, * aki féli az Istent.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "1Jn 2,5",
+                    "text": "Aki megtartja Krisztus igéjét, * abban Isten szeretete valóban tökéletes. 1Jn 2,5 – 4 g. tónus.",
+                    "tone": "4 g",
+                    "teaser": "Aki megtartja Krisztus igéjét, * abban Isten szeretete valóban tökéletes.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 23,27-32",
+                    "teaser": "A képmutatást leleplezi majd Isten ítélete. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Jézus egyszer így korholta a farizeusokat:<br>\nJaj, nektek, képmutató írástudók és farizeusok! Olyanok vagytok, mint a fehérre meszelt sírok, amelyek kívülről szépnek látszanak, belül azonban holtak csontjaival és mindenféle undoksággal vannak tele. Így ti is kívülről igaznak látszotok az emberek előtt, de belül tele vagytok képmutatással és gonoszsággal.<br>\nJaj, nektek, képmutató írástudók és farizeusok! Sírboltokat emeltek a prófétáknak, feldíszítitek az igazak síremlékeit, és kijelentitek: „Ha atyáink napjaiban éltünk volna, nem lettünk volna bűnrészesek a próféták vérében.” Ezzel ti magatok tanúsítjátok, hogy a próféták gyilkosainak fiai vagytok. Nos, fejezzétek hát be, amit atyáitok elkezdtek!",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2026-08-26",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "21",
+            "dayofWeek": 3,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Szent Lajos király",
+            "readingsBreviarId": "26.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Szent Lajos király",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "26",
+                    "#text": "házas szent férfiak"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "schp",
+                "who": [
+                    "Piaristák"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK213Szerda",
+            "readingsId": "08-26",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Piaristák: Szent Lajos király; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "2Tessz 3,6-10.16-18",
+                    "teaser": "Az apostol tanítja: „Aki nem akar dolgozni, ne is egyék!” ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a tesszaloniki hívekhez írt második leveléből",
+                    "text": "Testvéreim! <br>\nUrunk Jézus Krisztus nevében meghagyjuk nektek, hogy kerüljetek minden olyan testvért, aki kifogásolható módon él, és nem ragaszkodik a tőlünk kapott hagyományokhoz. Magatok is tudjátok, hogyan kell minket követni. Nem éltünk tétlenül közöttetek.<br>\nSenki kenyerét ingyen nem ettük, hanem keserves fáradsággal, éjjel-nappal megdolgoztunk érte, hogy senkinek ne legyünk terhére. Nem mintha nem lett volna rá jogunk, hanem mert példát akartunk nektek adni, hogy kövessetek minket. Már amikor nálatok voltunk, meghagytuk nektek, hogy aki nem akar dolgozni, ne is egyék.<br>\nA békesség Ura adjon nektek mindig, minden körülmények között békét!<br>\nAz Úr legyen mindnyájatokkal!<br>\nÉn, Pál saját kezemmel írom az üdvözlést. Minden levelemben ez az ismertető jel, így írok.\nA mi Urunk Jézus Krisztus kegyelme legyen mindnyájatokkal!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 127,1-2.4-5",
+                    "response": "Boldog az az ember, * aki féli az Istent.",
+                    "responseRef": "Vö. 1a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Boldog mindaz, aki féli az Urat, * aki az ő útjain jár.<br>\nKezed munkájából élhetsz, * boldog leszel, és jól megy sorod.",
+                        "Íme, ilyen áldásban részesül az az ember, * aki féli az Urat.<br>\nÁldjon meg az Úr Sionból, * hogy lásd Jeruzsálem jólétét életed minden napján."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Boldog az az ember, * aki féli az Istent.</b> (Vö. 1a. vers.)<br>\nElőénekes: Boldog mindaz, aki féli az Urat, * aki az ő útjain jár.<br>\nKezed munkájából élhetsz, * boldog leszel, és jól megy sorod.<br>\nHívek: <b>Boldog az az ember, * aki féli az Istent.</b><br>\nE: Íme, ilyen áldásban részesül az az ember, * aki féli az Urat.<br>\nÁldjon meg az Úr Sionból, * hogy lásd Jeruzsálem jólétét életed minden napján.<br>\nH: <b>Boldog az az ember, * aki féli az Istent.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "1Jn 2,5",
+                    "text": "Aki megtartja Krisztus igéjét, * abban Isten szeretete valóban tökéletes. 1Jn 2,5 – 4 g. tónus.",
+                    "tone": "4 g",
+                    "teaser": "Aki megtartja Krisztus igéjét, * abban Isten szeretete valóban tökéletes.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 23,27-32",
+                    "teaser": "A képmutatást leleplezi majd Isten ítélete. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Jézus egyszer így korholta a farizeusokat:<br>\nJaj, nektek, képmutató írástudók és farizeusok! Olyanok vagytok, mint a fehérre meszelt sírok, amelyek kívülről szépnek látszanak, belül azonban holtak csontjaival és mindenféle undoksággal vannak tele. Így ti is kívülről igaznak látszotok az emberek előtt, de belül tele vagytok képmutatással és gonoszsággal.<br>\nJaj, nektek, képmutató írástudók és farizeusok! Sírboltokat emeltek a prófétáknak, feldíszítitek az igazak síremlékeit, és kijelentitek: „Ha atyáink napjaiban éltünk volna, nem lettünk volna bűnrészesek a próféták vérében.” Ezzel ti magatok tanúsítjátok, hogy a próféták gyilkosainak fiai vagytok. Nos, fejezzétek hát be, amit atyáitok elkezdtek!",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

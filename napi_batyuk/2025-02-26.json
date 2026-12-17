@@ -149,6 +149,99 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2025-02-26",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "7",
+            "dayofWeek": 3,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Szent Paula Montal, szűz, rendalapító",
+            "readingsBreviarId": "26.2.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Szent Paula Montal, szűz, rendalapító",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "11",
+                    "#text": "szüzek"
+                },
+                {
+                    "@Id": "12",
+                    "#text": "apáca"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "schp",
+                "who": [
+                    "Piaristák"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK073Szerda",
+            "readingsId": "02-26",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Piaristák: Szent Paula Montal, szűz, rendalapító; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Sir 4,12-22",
+                    "teaser": "Akik szeretik a bölcsességet, azokat Isten is szereti. ",
+                    "title": "OLVASMÁNY Sirák fiának könyvéből",
+                    "text": "A bölcsesség életet lehel fiaiba, és oltalmába fogadja azokat, akik keresik.<br>\nAki szereti (a bölcsességet), az az életet szereti, aki virradatkor keresi, tetszést talál az Úrnál.\nAki birtokba veszi, dicsőséget örököl, és megáldja az Úr, bárhová visz útja.\nAkik szolgálnak neki, a szent Istennek szolgálnak: akik szeretik őt, azokat Isten is szereti.\nAki hallgat reá, helyesen ítél,\naki figyelmez rá, biztonságban lakik.<br>\nAki bízik abban, hogy elnyeri, meg is kapja: még utódai is öröklik.\n(A bölcsesség) rejtve jár vele, előbb próbára teszi őt: félelembe, rettegésbe ejti, szorongással sújtja, míg csak ki nem próbálja gondolkodását, és meg nem bízik benne.<br>\nAztán ismét egyenes úton vezeti, szilárddá teszi, eltölti örömmel, és felfedi előtte titkait.\nTárházba gyűjti számára a tudás és az erény ismeretét.\nDe ha tévútra tér, elhagyja őt, és ellenségei kezére adja.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,165.168.171.172.174.175",
+                    "response": "Békességben élnek, Uram, * akik szeretik törvényedet.",
+                    "responseRef": "165a. vers",
+                    "tone": "4 g",
+                    "verses": [
+                        "Békességben élnek, akik törvényedet szeretik, * nem botlanak meg semmiben.",
+                        "Végzéseidet és parancsaidat megtartom, * útjaim színed előtt vannak.",
+                        "Himnusz zendül ajkamon, * amikor igazságaidra tanítasz engem.",
+                        "Nyelvem szavadat hirdeti, * mert igazság minden ítéleted.",
+                        "Szabadításodra vágyódom, Uram, * és törvényeidben gyönyörködöm.",
+                        "Éltesd a lelkemet, és dicsérni foglak téged, * ítéleteid segítenek engem."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Békességben élnek, Uram, * akik szeretik törvényedet.</b> (165a. vers. - 4 g. tónus.)<br>\nElőénekes: Békességben élnek, akik törvényedet szeretik, * nem botlanak meg semmiben.<br>\nHívek: <b>Békességben élnek, Uram, * akik szeretik törvényedet.</b><br>\nE: Végzéseidet és parancsaidat megtartom, * útjaim színed előtt vannak.<br>\nH: <b>Békességben élnek, Uram, * akik szeretik törvényedet.</b><br>\nE: Himnusz zendül ajkamon, * amikor igazságaidra tanítasz engem.<br>\nH: <b>Békességben élnek, Uram, * akik szeretik törvényedet.</b><br>\nE: Nyelvem szavadat hirdeti, * mert igazság minden ítéleted.<br>\nH: <b>Békességben élnek, Uram, * akik szeretik törvényedet.</b><br>\nE: Szabadításodra vágyódom, Uram, * és törvényeidben gyönyörködöm.<br>\nH: <b>Békességben élnek, Uram, * akik szeretik törvényedet.</b><br>\nE: Éltesd a lelkemet, és dicsérni foglak téged, * ítéleteid segítenek engem.<br>\nH: <b>Békességben élnek, Uram, * akik szeretik törvényedet.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jn 14,6",
+                    "text": "Jézus mondja: † „Én vagyok az út, az igazság és az élet. * Senki sem jut Atyámhoz, csak általam.” Jn 14,6 – 4 g. tónus.",
+                    "tone": "4 g",
+                    "teaser": "Jézus mondja: † „Én vagyok az út, az igazság és az élet. * Senki sem jut Atyámhoz, csak általam.”",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 9,38-40",
+                    "teaser": "Jézus azt tanítja: Aki nincs ellene, az vele van. ",
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Egyszer János apostol ezekkel a szavakkal fordult Jézushoz: „Mester! Láttunk valakit, aki a nevedben ördögöt űzött ki, de nem tart velünk. Megtiltottuk neki, mert nem csatlakozott hozzánk.”<br>\nJézus azonban így válaszolt: „Ne tiltsátok meg neki! Aki az én nevemben csodát tesz, az egyhamar nem fog szidalmazni engem. Aki nincsen ellenünk, az velünk van.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

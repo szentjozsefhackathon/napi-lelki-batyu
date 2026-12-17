@@ -271,6 +271,92 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-06-30",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "13",
+            "dayofWeek": 2,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Rajmund (Raymundus Lullus) vértanú",
+            "readingsBreviarId": "30.6.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Rajmund (Raymundus Lullus) vértanú",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "@Id": "6",
+                    "#text": "vértanú férfi"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK132Kedd",
+            "readingsId": "06-30",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Boldog Rajmund (Raymundus Lullus) vértanú; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Ám 3,1-8;4,11-12",
+                    "teaser": "A próféta nem hallgathatja el az Úr szavát: a büntető ítéletet isteni parancsra hirdeti. ",
+                    "title": "OLVASMÁNY Ámosz próféta könyvéből",
+                    "text": "A kiválasztottságát nem becsülő népét prófétája által vádolja az Úr:<br>\nIzrael fiai, halljátok az ítéletet, amelyet az Úr kimondott ellenetek\nés minden nemzetség ellen, amelyet Egyiptom földjéről kivezetett: „Egyedül csak titeket vettelek figyelembe a föld összes nemzetsége közül; éppen ezért meg is torolom rajtatok minden gonoszságtokat! Vajon járnak-e együtt ketten, ha meg nem egyeznek?<br>\nVajon nem akkor ordít-e az oroszlán az erdőben, amikor nem talál prédát?<br>\nVajon nem akkor hallatja-e hangját búvóhelyéről az oroszlánkölyök, ha semmit sem fogott?<br>\nVajon beleesik-e a madár a tőrbe a földön, hogyha nincsen csapda?<br>\nVajon felszedik-e a csapdát a földről, ha semmit sem fogott?<br>\nVajon, ha megszólal a harsona a városban, nem remeg-e meg a nép?<br>\nJön-e a városra veszedelem, amelyet nem az Úr hoz rá?<br>\nBizony, semmit sem tesz az Úristen anélkül, hogy titkát ki ne nyilatkoztassa szolgáinak, a prófétáknak!<br>\nOrdít az oroszlán: ki ne remegne?<br>\nSzól az Úr Isten: ki ne prófétálna?<br>\nFelforgat az Úr titeket, amint felforgatta Szodomát és Gomorrát, és olyanok lettetek, mint a tűzvészből kiragadott üszők; és ti mégsem tértetek vissza hozzám – mondja az Úr.\nEzért cselekszem így veled, Izrael!<br>\nÉs mivel így bánok majd veled, készülj fel, Izrael, hogy találkozzál a te Isteneddel.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 5,5-6.7.8",
+                    "response": "Istenem, vezess engem * igazságod útján!",
+                    "responseRef": "9a. vers",
+                    "tone": "4 g",
+                    "verses": [
+                        "Istenem, te a rosszat nem akarhatod, † a gonosz nem lakhat közeledben, * színed előtt álnok meg nem állhat.",
+                        "Minden gonosztevőt megvetsz, † és megsemmisíted a képmutatót, * utálod, Uram, a vérszomjas és álnok embert.",
+                        "De én nagy szeretetedben bízva, † hajlékodba most így lépek, * és téged tisztelve borulok le szentélyedben."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Istenem, vezess engem * igazságod útján!</b> (9a. vers. - 4 g. tónus.)<br>\nElőénekes: Istenem, te a rosszat nem akarhatod, † a gonosz nem lakhat közeledben, * színed előtt álnok meg nem állhat.<br>\nHívek: <b>Istenem, vezess engem * igazságod útján!</b><br>\nE: Minden gonosztevőt megvetsz, † és megsemmisíted a képmutatót, * utálod, Uram, a vérszomjas és álnok embert.<br>\nH: <b>Istenem, vezess engem * igazságod útján!</b><br>\nE: De én nagy szeretetedben bízva, † hajlékodba most így lépek, * és téged tisztelve borulok le szentélyedben.<br>\nH: <b>Istenem, vezess engem * igazságod útján!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Zsolt 129,5",
+                    "text": "Az Úrban remélek, * az ő igéjében reménykedem. Zsolt 129,5 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Az Úrban remélek, * az ő igéjében reménykedem.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 8,23-27",
+                    "teaser": "Jézus lecsendesíti a háborgó tengert. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Jézus egy alkalommal hajóba szállt, és tanítványai követték őt. Egyszerre csak heves vihar tört ki a tavon, úgyhogy a hullámok elborították a hajót, Jézus pedig aludt.<br>\nTanítványai odamentek hozzá, és fölkeltették: „Uram, ments meg minket! Elveszünk!” Jézus így szólt hozzájuk: „Mit féltek, kicsinyhitűek?” Aztán fölkelt, és parancsolt a szélnek meg a tengernek. Erre nagy csendesség lett.<br>\nAz emberek csodálkozva kérdezték: „Kicsoda ez, hogy még a szél és a tenger is engedelmeskedik neki?”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

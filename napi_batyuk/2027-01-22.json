@@ -419,6 +419,92 @@
             "dayOfPenance": 1,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-01-22",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "2",
+            "dayofWeek": 5,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Vicuña Laura leány",
+            "readingsBreviarId": "22.1.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Vicuña Laura leány",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "13",
+                    "#text": "szent asszonyok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": "az FMA számára emléknap"
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK025Pentek",
+            "readingsId": "01-22",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Boldog Vicuña Laura leány, az FMA számára emléknap; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Zsid 8,6-13",
+                    "teaser": null,
+                    "title": "SZENTLECKE a Zsidókhoz írt levélből ",
+                    "text": "Testvéreim!<br>\nA mi Főpapunk, Jézus Krisztus, annyival kiválóbb papi szolgálatot kapott, amennyivel magasabb rendű és tökéletesebb ígéreten alapul az a szövetség, amelynek ő a közvetítője.<br>\nHa ugyanis az első szövetség kifogástalan lett volna, nem lett volna szükség a másodikra. Ám Isten megfeddte az első szövetség népét, amikor (Jeremiás próféta által) így szólt:<br>\n„Íme, eljön az idő és új szövetségre lépek a választott néppel. Nem olyan szövetségre, mint amilyent atyáitokkal kötöttem, azon a napon, amikor kézen fogtam, hogy kivezessem őket Egyiptom földjéről. Mivel pedig ők nem tartottak ki szövetségemben, én is magukra hagytam őket. A szövetség, amelyet ama napok után népemmel kötök, ilyen lesz: Elméjükbe vésem, és szívükbe írom törvényemet. Istenük leszek, és ők népemmé lesznek. Akkor majd senkinek sem kell társát vagy testvérét így tanítania: »Ismerd meg az Urat!« Hiszen a kicsinytől a legnagyobbig mindenki ismer majd engem. Irgalmas leszek bűneik iránt, és vétkükre többé nem emlékezem.”<br>\nHa tehát Isten itt új szövetségről beszél, a régit elévültnek tekinti. Ami pedig elévült és idejét múlta, az közel van a megszűnéshez.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 84,8 és 10.11-12.13-14",
+                    "response": "A hűség és az irgalmasság * egymásra lelnek.",
+                    "responseRef": "11a. vers",
+                    "tone": "1 D<sup><small>2</small></sup>",
+                    "verses": [
+                        "Irgalmasságodat mutasd meg, Uram, * és üdvösségedet add meg nékünk.<br>\nAz istenfélőkhöz valóban közel az üdvösség, * hogy országukba dicsőség költözzék.",
+                        "Irgalom és hűség majd egymásra lelnek, * csókot vált az igazság és a béke.<br>\nA földből a hűség kisarjad, * és az igazságosság tekint le az égből.",
+                        "Az Úr megmutatja jóságát, * földünk is meghozza termését.<br>\nIgazság jár az Úr előtt, * és béke a lába nyomában."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>A hűség és az irgalmasság * egymásra lelnek.</b> (11a. vers. - 1 D<sup><small>2</small></sup>. tónus.)<br>\nElőénekes: Irgalmasságodat mutasd meg, Uram, * és üdvösségedet add meg nékünk.<br>\nAz istenfélőkhöz valóban közel az üdvösség, * hogy országukba dicsőség költözzék.<br>\nHívek: <b>A hűség és az irgalmasság * egymásra lelnek.</b><br>\nE: Irgalom és hűség majd egymásra lelnek, * csókot vált az igazság és a béke.<br>\nA földből a hűség kisarjad, * és az igazságosság tekint le az égből.<br>\nH: <b>A hűség és az irgalmasság * egymásra lelnek.</b><br>\nE: Az Úr megmutatja jóságát, * földünk is meghozza termését.<br>\nIgazság jár az Úr előtt, * és béke a lába nyomában.<br>\nH: <b>A hűség és az irgalmasság * egymásra lelnek.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "2Kor 5,19",
+                    "text": "Isten kiengesztelődött Krisztusban a bűnös világgal, * és ránk bízta a kiengesztelődés hirdetését. 2Kor 5,19 – 9. tónus.",
+                    "tone": "9",
+                    "teaser": "Isten kiengesztelődött Krisztusban a bűnös világgal, * és ránk bízta a kiengesztelődés hirdetését.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 3,13-19",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Abban az időben Jézus fölment egy hegyre, és magához hívta, akiket kiválasztott. És ők csatlakoztak hozzá.<br>\nTizenkettőt választott ki, hogy vele tartsanak, és hirdessék az igét. Hatalmat is adott nekik a betegek gyógyítására és az ördögűzésre.<br>\nA következő tizenkettőt választotta ki: Simont, akinek a Péter nevet adta; Jakabot, Zebedeus fiát és Jánost, Jakab testvérét – akiket Boanergesznek, vagyis „mennydörgés fiainak” hívott. Továbbá kiválasztotta Andrást, Fülöpöt, Bertalant, Mátét, Tamást, Jakabot Alfeus fiát, Tádét, a kánaáni Simont és a karióti Júdást, aki később elárulta őt.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

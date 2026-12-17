@@ -180,6 +180,13 @@ A helyi ünneplés `parts` listájának első eleme mindig egy `info` rész, íg
 megtudja, kié az ünneplés, aki a `local` mezőt nem olvassa. Több azonos
 tartalmú helyet (pl. több egyházmegye) egyetlen ünneplés sorol fel a `who`-ban.
 
+Szerzetesrendeknél a `local.id` a rend jele: `ofm` (ferencesek), `svd`
+(verbiták), `sj` (jezsuiták), `sdb` (szaléziak), `schp` (piaristák). Minden rend
+külön elem, és csak az szerepel, ami az általános naptártól eltér. Ha egy
+emléknap a rendnél elmarad, az ottani köznap is bekerül helyi ünneplésként
+(`level` 13). Rendi ünnepnél előfordul, hogy a `parts` csak az `info` részből
+áll, mert a saját olvasmányok még hiányoznak.
+
 ### 📖 Parts Array (olvasmányok)
 
 Az ünnephez tartozó olvasmányrészek (evangélium, szentlecke, zsoltár, stb.):

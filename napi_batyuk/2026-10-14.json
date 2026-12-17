@@ -413,6 +413,96 @@
             "dayOfPenance": 0,
             "gloria": "Dicsőség",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-10-14",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "28",
+            "dayofWeek": 3,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Ogilvie Szent János áldozópap és vértanú",
+            "readingsBreviarId": "14.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Ogilvie Szent János áldozópap és vértanú",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "@Id": "6",
+                    "#text": "vértanú férfi"
+                },
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK283Szerda",
+            "readingsId": "10-14",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Ogilvie Szent János áldozópap és vértanú; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Gal 5,18-25",
+                    "teaser": "Akik Krisztushoz tartoznak, a Szentlélek indításai szerint élnek: megtagadják érte magukat.",
+                    "title": "SZENTLECKE Szent Pál apostolnak a galatákhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nVezessen benneteket a (Szent)lélek, akkor nem vagytok alávetve a (mózesi) törvénynek.<br>\nA test cselekedetei nyilvánvalóak: kicsapongás, tisztátalanság, fajtalanság, bálványimádás, babonaság, ellenségeskedés, viszálykodás, vetélkedés, harag, veszekedés, szakadás, pártoskodás, irigykedés, gyilkosság, részegeskedés, tobzódás és ezekhez hasonlók. Mint már előbb mondtam, most ismét kijelentem: Akik ilyeneket művelnek, nem öröklik Isten országát.<br>\nA Lélek gyümölcsei viszont: szeretet, öröm, békesség, türelem, kedvesség, jóság, hűség, szelídség, önmegtartóztatás. Ezek ellen nincs törvény. Akik Krisztus Jézushoz tartoznak, keresztre feszítették testüket szenvedélyeikkel és kívánságaikkal együtt. Ha a Lélek szerint élünk, viselkedjünk is a Léleknek megfelelően.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 1,1-4.6",
+                    "response": "Aki téged követ, Uram, * azé lesz az élet világossága.",
+                    "responseRef": "Vö. Jn 8,12",
+                    "tone": null,
+                    "verses": [
+                        "Boldog ember, aki nem követi a gonoszok tanácsát, † nem lép a bűnösök útjára, * a gúnyolódok körében nem foglal helyet,<br>\nhanem az Úr törvényében leli örömét, * az ő parancsairól elmélkedik éjjel és nappal.",
+                        "Olyan, mint a fa, melyet folyóvíz mellé ültettek, * mely idejében gyümölcsöt érlel.<br>\nNem fonnyad el a lombja, * siker koronázza minden tettét.",
+                        "Nem így járnak a gonoszok, nem így, * hanem mint a polyva, melyet szétszór a szél.<br>\nMert az Úr őrzi az igazak útját, * a gonoszok útja pusztulás."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Aki téged követ, Uram, * azé lesz az élet világossága.</b> (Vö. Jn 8,12.)<br>\nElőénekes: Boldog ember, aki nem követi a gonoszok tanácsát, † nem lép a bűnösök útjára, * a gúnyolódok körében nem foglal helyet,<br>\nhanem az Úr törvényében leli örömét, * az ő parancsairól elmélkedik éjjel és nappal.<br>\nHívek: <b>Aki téged követ, Uram, * azé lesz az élet világossága.</b><br>\nE: Olyan, mint a fa, melyet folyóvíz mellé ültettek, * mely idejében gyümölcsöt érlel.<br>\nNem fonnyad el a lombja, * siker koronázza minden tettét.<br>\nH: <b>Aki téged követ, Uram, * azé lesz az élet világossága.</b><br>\nE: Nem így járnak a gonoszok, nem így, * hanem mint a polyva, melyet szétszór a szél.<br>\nMert az Úr őrzi az igazak útját, * a gonoszok útja pusztulás.<br>\nH: <b>Aki téged követ, Uram, * azé lesz az élet világossága.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jn 10,27",
+                    "text": "Jézus mondja: † „Juhaim hallgatnak szavamra; * ismerem őket, és ők a nyomomban járnak.” Jn 10,27 – 1 D<sup><small>2</small></sup>. tónus.",
+                    "tone": "1 D<sup><small>2</small></sup>",
+                    "teaser": "Jézus mondja: † „Juhaim hallgatnak szavamra; * ismerem őket, és ők a nyomomban járnak.”",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 11,42-46",
+                    "teaser": "Jézus elítéli a hamis, farizeusi lelkületet. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből ",
+                    "text": "Egy farizeus lakomáján így beszélt Jézus az asztalnál ülőkhöz:<br>\n„Jaj, nektek, farizeusok! Tizedet adtok mentából, rutából és minden apró veteményből, de elhanyagoljátok az igazságosságot és az Isten szeretetét. Ezt meg kell tenni, azt meg nem szabad elhagyni!<br>\nJaj, nektek, farizeusok! Szeretitek a fő helyeket a zsinagógában, és a köszöntéseket a nyilvános tereken.<br>\nJaj, nektek! Olyanok vagytok, mint azok a sírok, amelyeket kívülről nem lehet észrevenni. Az emberek fölöttük járnak – anélkül, hogy tudnák.”<br>\nErre egy törvénytudó méltatlankodni kezdett: „Mester, ha ilyeneket mondasz, minket is gyalázol.” Ő azonban így folytatta: „Jaj, nektek is, törvénytudók! Elviselhetetlen terheket raktok az emberekre, ti magatok azonban még egy ujjal sem segítetek azokat a terheket hordozni.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

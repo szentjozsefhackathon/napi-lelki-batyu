@@ -46,6 +46,36 @@ from lib import (
 )
 
 
+# A futás alatt gyűlő, a végén kiírt rendi teendők (RR-24)
+ORDER_NAME_ONLY = {}  # (rend, hh-nn, rendi név, alapnév) -> első előfordulás dátuma
+ORDER_MISSING_READINGS = {}  # rend -> {(hh-nn, név): típus}
+
+
+def reportNameOnly() -> None:
+    """A csak névben eltérő, döntésre váró rendi ünneplések a hibanaplóba kerülnek."""
+    for (order_id, _, name, base_name), iso in sorted(ORDER_NAME_ONLY.items()):
+        error_handler.set_context(iso)
+        error_handler.error(
+            f"Csak névben eltérő rendi ünneplés, döntésre vár ({order_id}): '{name}' - alap: '{base_name}'")
+    error_handler.set_context(None)
+
+
+def printOrderSummary(years) -> None:
+    """A hiányzó rendi naptárfájlok és saját olvasmányok összesítése (egyik sem hiba)."""
+    for order in data_loader.ORDERS:
+        missing = [str(m['year']) for m in data_loader.missingOrderFiles(sorted(years))
+                   if m['calendar'] == order['calendar']]
+        if missing:
+            print(f"{order['who']}: nincs letöltve ({', '.join(missing)}), kimaradt. "
+                  "Letöltés: breviar_letoltes.html")
+    for order_id, items in ORDER_MISSING_READINGS.items():
+        own = sorted(f"{day} {name}" for (day, name), kind in items.items() if kind in ("ünnep", "főünnep"))
+        print(f"{order_id}: {len(items)} ünneplésnek nincs saját olvasmánya (readings/{order_id}.json), "
+              f"ebből ünnep vagy főünnep, tehát üres: {len(own)}")
+        for line in own:
+            print(f"      {line}")
+
+
 def cleanOldBatyukJsonFiles() -> None:
     """
     A static/ és a napi_batyuk/ mappa korábbi generált JSON kimenetének
@@ -132,6 +162,19 @@ def generateLelkiBatyuk(year: int) -> dict:
     # itt, a feldolgozás elején állítják le a futást
     notes = note_processor.loadNotes()
 
+    # Szerzetesrendi naptárak (RR-24): nem kötelezők, ami nincs letöltve, kimarad
+    order_readings = data_loader.loadOrderReadings()
+    order_calendars = []
+    for order in data_loader.ORDERS:
+        calendar = data_loader.loadOrderCalendar(year, order['calendar'])
+        if calendar is not None:
+            neighbours = [
+                c for c in (data_loader.loadOrderCalendar(y, order['calendar']) for y in (year - 1, year + 1))
+                if c is not None
+            ]
+            order_calendars.append((order, calendar, neighbours))
+    order_counts = {order['id']: 0 for order, _, _ in order_calendars}
+
     # 3. Adatstruktúrák inicializálása
     lelki_batyuk = {}  # Összes nap
     index_dayofweek = {}  # Nap/hét/szezon szerinti index
@@ -180,6 +223,7 @@ def generateLelkiBatyuk(year: int) -> dict:
             if isinstance(calendar_day['Celebration'], list)
             else [calendar_day['Celebration']]
         )
+        base_celebrations = celebrations  # a rendi naptárak ehhez mérődnek (C3)
         celebrations = data_transformer.addLocalSolemnities(calendar_day, celebrations, local_solemnities)
 
         for celebration in celebrations:
@@ -198,6 +242,30 @@ def generateLelkiBatyuk(year: int) -> dict:
         for problem in local_problems:
             error_handler.error(problem)
 
+        # C3. Szerzetesrendi naptárak (RR-24): ami a rendnél más, mint az alap
+        # naptárban, az helyi ünneplésként a lista végére kerül
+        for order, order_calendar, neighbours in order_calendars:
+            # A rend teljes naptára kiváltja a helyi_unnepek.json-ból jövő bejegyzést
+            lelki_batyu['celebration'] = [
+                c for c in lelki_batyu['celebration'] if (c['local'] or {}).get('id') != order['id']
+            ]
+            order_day = order_calendar.get(date_iso, [])
+            new_items, name_only, only_missing = data_transformer.compareOrderDay(
+                base_celebrations, order_day, order['id'], local_mapping['csak_nevben']
+            )
+            for name, base_name in name_only:
+                ORDER_NAME_ONLY.setdefault((order['id'], date_iso[5:], name, base_name), date_iso)
+            if only_missing:
+                error_handler.error(f"Rendi naptárból hiányzó ünneplés, helyette nincs semmi ({order['id']})")
+            new_items = new_items + data_transformer.displacedChurchFeasts(
+                calendar_day, base_celebrations, order_day, neighbours
+            )
+            order_counts[order['id']] += len(new_items)
+            lelki_batyu['celebration'] += [
+                data_transformer.makeOrderCelebration(raw, calendar_day, order, local_mapping['helyi'])
+                for raw in new_items
+            ]
+
         # D. Minden ünnep feldolgozása
         for key in range(len(lelki_batyu['celebration'])):
             celebration = lelki_batyu['celebration'][key]
@@ -207,7 +275,12 @@ def generateLelkiBatyuk(year: int) -> dict:
             reading_processor.createReadingIds(celebration, calendar_day)
 
             # 2. Olvasmányok keresése
-            reading_processor.findReadings(celebration, katolikus_data, lelki_batyu)
+            found = reading_processor.findReadings(
+                celebration, katolikus_data, lelki_batyu, order_readings
+            )
+            if not found and reading_processor.isOrderCelebration(celebration):
+                ORDER_MISSING_READINGS.setdefault(celebration['local']['id'], {})[
+                    (date_iso[5:], celebration['name'])] = celebration['celebrationType']
 
             # 3. Köznapi olvasmányok hozzáadása (level 10, 11, 12)
             reading_processor.addreadingstolevel10(celebration, katolikus_data)
@@ -288,6 +361,12 @@ def generateLelkiBatyuk(year: int) -> dict:
 
     # A napi kontextus már nem releváns az évi összesítők írásánál
     error_handler.set_context(None)
+
+    for order_id, count in order_counts.items():
+        print(f"Rendi eltérések ({order_id}, {year}): {count} ünneplés")
+        if count == 0:
+            error_handler.error(
+                f"A rendi naptár azonos az alap naptárral, jó fájl lett elmentve? ({order_id}, {year})")
 
     # F. Előeste-jelző (date.anticipatedMass, T-14) - lásd a terv
     # "A szabály" és "Generátor-mező" szakaszát
@@ -534,7 +613,9 @@ def main():
         ensure_ascii=False
     )
 
+    reportNameOnly()
     printErrorSummary()
+    printOrderSummary(years)
 
     print("\nDone!")
 

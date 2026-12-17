@@ -286,6 +286,92 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-11-07",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "31",
+            "dayofWeek": 6,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Megemlékezés Jézus Társasága minden halottjáról",
+            "readingsBreviarId": "7.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Megemlékezés Jézus Társasága minden halottjáról",
+            "colorId": "7",
+            "colorText": "lila|fekete",
+            "comunia": [
+                {
+                    "@Id": "24",
+                    "#text": "halottakért"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK316Szombat",
+            "readingsId": "11-07",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Megemlékezés Jézus Társasága minden halottjáról; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Fil 4,10-19",
+                    "teaser": "Isten erejével mindent elviselhetünk és megtehetünk. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a filippiekhez írt leveléből",
+                    "text": "Testvéreim! <br>\nNagyon örültem az Úrban, hogy ismét lehetőségtek nyílt a rólam való gondoskodásra. Azelőtt is gondoskodtatok rólam, de mostanában nem volt rá alkalmatok. Nem a nélkülözés mondatja ezt velem, hiszen megtanultam, hogy beérjem azzal, amim van.<br>\nTudok nélkülözni, de tudok bőségben is élni. Megszoktam mindig mindent: a jóllakást és az éhezést, a bővelkedést és a nélkülözést. Mindenre képes vagyok abban, aki nekem erőt ad.\nMégis jól tettétek, hogy szükségemben segítségemre voltatok. Ti is tudjátok, filippiek, hogy az evangélium hirdetésének kezdetén, amikor Macedóniából elindultam, egyetlen egyházközség sem állt velem az adás és viszonzás kapcsolatában, csak ti. Már Tesszalonikába is küldtetek egyszer-másszor, amire szükségem volt. Nem az adomány volt fontos nekem, hanem a gyümölcse, amelyet majd bőségesen a javatokra írnak.<br>\nMegvan mindenem, mégpedig bőségesen. Bőven el vagyok látva, amióta Epafroditusztól átvettem küldeményeteket, mint kellemes illatú, Istennek tetsző áldozatot. Az én Istenem, gazdagságának mértéke szerint, a ti szükségeteket is bőségesen kielégíti majd a Jézus Krisztus által elnyert dicsőségben.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 111,1-2.5-6.8a és 9",
+                    "response": "Boldog az az ember, * aki az Urat féli. 1a. vers.",
+                    "responseRef": null,
+                    "tone": null,
+                    "verses": [
+                        "Boldog ember, aki féli az Urat, * aki az Úr törvényében örömét leli.<br>\nHatalmas lesz ivadéka a földön, * áldott lesz az igazak nemzetsége.",
+                        "Boldog ember, aki irgalmas, † és szívesen ad kölcsön, * aki a törvény szerint intézi minden dolgát.<br>\nNem tántorodik meg soha, * az igaz emléke örökké megmarad.",
+                        "Szíve erős, nem ismer félelmet, * bőséges adományt oszt a szegényeknek.<br>\nIgazsága megmarad örökre, * feje dicsőségesen felemelkedik."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Boldog az az ember, * aki az Urat féli. 1a. vers.</b><br>\nVagy: <b>Alleluja.</b><br>\nElőénekes: Boldog ember, aki féli az Urat, * aki az Úr törvényében örömét leli.<br>\nHatalmas lesz ivadéka a földön, * áldott lesz az igazak nemzetsége.<br>\nHívek: <b>Boldog az az ember, * aki az Urat féli. 1a. vers.</b><br>\nVagy: Alleluja.<br>\nE: Boldog ember, aki irgalmas, † és szívesen ad kölcsön, * aki a törvény szerint intézi minden dolgát.<br>\nNem tántorodik meg soha, * az igaz emléke örökké megmarad.<br>\nH: <b>Boldog az az ember, * aki az Urat féli. 1a. vers.</b><br>\nVagy: Alleluja.<br>\nE: Szíve erős, nem ismer félelmet, * bőséges adományt oszt a szegényeknek.<br>\nIgazsága megmarad örökre, * feje dicsőségesen felemelkedik.<br>\nH: <b>Boldog az az ember, * aki az Urat féli. 1a. vers.</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "2Kor 8,9",
+                    "text": "Jézus Krisztus vállalta a szegénységet, ámbár gazdag volt, * hogy gazdaggá tegyen titeket szegénysége által. 2Kor 8,9 – 2. tónus.",
+                    "tone": "2",
+                    "teaser": "Jézus Krisztus vállalta a szegénységet, ámbár gazdag volt, * hogy gazdaggá tegyen titeket szegénysége által.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 16,9-15",
+                    "teaser": "Jézus a földi javak helyes használatára tanít minket. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből ",
+                    "text": "Jézus egyszer így beszélt tanítványaihoz:<br>\n„Mondom nektek: Szerezzetek magatoknak barátokat a hamis mammonból, hogy amikor meghaltok, befogadjanak titeket az örök hajlékokba. Aki a kicsiben hű, az a nagyban is hű. Aki pedig hűtlen a kicsiben, az a nagyban is hűtlen. Ha tehát a hamis mammonban nem voltatok hűségesek, ki bízza rátok az igazi értéket? És ha a máséban nem voltatok hűek, ki adja oda nektek a tiéteket?<br>\nEgy szolga sem szolgálhat két úrnak. Mert vagy az egyiket gyűlöli, és a másikat szereti, vagy: ragaszkodik az egyikhez, és a másikat megveti. Nem szolgálhattok Istennek és a mammonnak.”<br>\nHallották mindezt a kapzsi farizeusok, és kigúnyolták őt. De Jézus kijelentette: „Ti igazaknak mutatjátok magatokat az emberek előtt, de Isten ismeri szíveteket. Ami ugyanis az emberek szemében nagy, Isten előtt semmiség.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

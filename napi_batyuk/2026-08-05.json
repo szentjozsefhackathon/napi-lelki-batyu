@@ -271,6 +271,192 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-08-05",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "18",
+            "dayofWeek": 3,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Frederik (Frigyes) Jansoone áldozópap",
+            "readingsBreviarId": "5.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Frederik (Frigyes) Jansoone áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK183Szerda",
+            "readingsId": "08-05",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Boldog Frederik (Frigyes) Jansoone áldozópap; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Jer 31,1-7",
+                    "teaser": "Isten örök szeretettel szereti népét, és annak maradékát megszabadítja. ",
+                    "title": "OLVASMÁNY Jeremiás próféta könyvéből",
+                    "text": "Prófétája által a messiási idők jó hírével vigasztal az Úr: „Abban az időben majd népem összes törzseinek Istene leszek, ők pedig népemmé lesznek” – ezt ígéri most az Úr. Így szól az Úr: „A pusztában vándorló nép, amely a kardtól megmenekült, kegyelmet talált;\nIzrael nyugalma felé tart.”<br>\nA távolból megjelent neki az Úr, és így szólt: „Örök szeretettel szerettelek téged, magamhoz vontalak, és megkönyörülök rajtad.<br>\nEzért ismét felépítelek, népem, és te felépülsz majd, Izrael szűzi leánya; virulsz majd és ékeskedel, ha dobjaiddal és ünnepi karaiddal kivonulsz.<br>\nÚjra szőlőt ültetsz Szamaria hegyein, és akik elültetik a szőlőt, azok fogják szüretelni is.<br>\nMert eljön majd a nap, amikor így kiáltanak Efraim hegyén az őrök: »Jöjjetek, menjünk föl Sionba az Úrhoz, a mi Istenünkhöz!«”<br>\nIgen, így szól az Úr: „Vigadjatok, örvendjetek Jákob miatt!<br>\nCsendüljön énekszó, ujjongjatok e dicső nemzeten!<br>\nHarsogva hirdessétek, hogy mit tett az Úr: megszabadította népét, Izrael maradékát!”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Jer 31,10.11-12ab.13",
+                    "response": "Az Úr úgy őriz minket, * miként nyáját a pásztor.",
+                    "responseRef": "Vö. 10d. vers",
+                    "tone": "1 D<sup><small>2</small></sup>",
+                    "verses": [
+                        "Halljátok az Úr szavát, nemzetek, * a távoli szigeteken is hirdessétek:<br>\n„Aki szétszórta Izraelt, össze is gyűjti, * és őrzi, miként nyáját a pásztor.”",
+                        "Mert az Úr Jákobot megváltotta, * és kiszabadította a zsarnok kezéből.<br>\nEljönnek és örömükben ujjonganak Sion hegyén, * az Úr javaiért hálát adni jönnek.",
+                        "A leányok akkor örömükben körtáncot lejtenek, * az ifjak és öregek velük vigadnak.<br>\nGyászukat örömre fordítom, * fájdalmukban megvigasztalom és felvidítom őket."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Az Úr úgy őriz minket, * miként nyáját a pásztor.</b> (Vö. 10d. vers. - 1 D<sup><small>2</small></sup>. tónus.)<br>\nElőénekes: Halljátok az Úr szavát, nemzetek, * a távoli szigeteken is hirdessétek:<br>\n„Aki szétszórta Izraelt, össze is gyűjti, * és őrzi, miként nyáját a pásztor.”<br>\nHívek: <b>Az Úr úgy őriz minket, * miként nyáját a pásztor.</b><br>\nE: Mert az Úr Jákobot megváltotta, * és kiszabadította a zsarnok kezéből.<br>\nEljönnek és örömükben ujjonganak Sion hegyén, * az Úr javaiért hálát adni jönnek.<br>\nH: <b>Az Úr úgy őriz minket, * miként nyáját a pásztor.</b><br>\nE: A leányok akkor örömükben körtáncot lejtenek, * az ifjak és öregek velük vigadnak.<br>\nGyászukat örömre fordítom, * fájdalmukban megvigasztalom és felvidítom őket.<br>\nH: <b>Az Úr úgy őriz minket, * miként nyáját a pásztor.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Lk 7,16",
+                    "text": "Nagy próféta támadt köztünk: * Isten meglátogatta az ő népét. Lk 7,16 – 2. tónus.",
+                    "tone": "2",
+                    "teaser": "Nagy próféta támadt köztünk: * Isten meglátogatta az ő népét.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 15,21-28",
+                    "teaser": "Jézus meggyógyítja egy kánaáni pogány asszony leányát. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Abban az időben Jézus továbbhaladt. Tirusz és Szidon vidékére vonult vissza. És íme, jött egy arra lakó kánaáni asszony, és kiáltozva kérte: „Könyörülj rajtam, Uram, Dávid fia! A lányomat kegyetlenül gyötri a gonosz szellem!” Ő azonban szóra sem méltatta. Végül odamentek hozzá tanítványai, és arra kérték: „Küldd el őt, ne kiáltozzon utánunk!”<br>\nJézus kijelentette: „Az én küldetésem csak Izrael házának elveszett juhaihoz szól.” Ám az asszony odajött, és leborult előtte e szavakkal: „Uram, segíts rajtam!” Ő így válaszolt: „Nem való elvenni a gyerekek kenyerét és odadobni a kutyáknak!” Mire az asszony: „Igen, Uram, de a kutyák is esznek abból, ami lehull gazdájuk asztaláról!” Erre Jézus így szólt hozzá: „Asszony! Nagy a te hited! Legyen úgy, amint szeretnéd!” És a lánya meggyógyult még abban az órában.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2026-08-05",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "18",
+            "dayofWeek": 3,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "4",
+            "required": "1",
+            "name": "Szeged: Havas Boldogasszony, a templom búcsúünnepe",
+            "readingsBreviarId": "5.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "főünnep",
+            "title": "Szeged: Havas Boldogasszony, a templom búcsúünnepe (főünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "23",
+                    "#text": "templomszentelés"
+                }
+            ],
+            "local": {
+                "scope": "templom",
+                "id": "ofm",
+                "who": [
+                    "Szeged"
+                ],
+                "note": "ferencesek temploma"
+            },
+            "celebrationKey": 3,
+            "readingsId": "08-05",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szeged: Havas Boldogasszony, a templom búcsúünnepe, ferencesek temploma; főünnep."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Jel 21,1-5a",
+                    "teaser": "Szűz Mária – Isten szent temploma. ",
+                    "title": "SZENTLECKE a Jelenések könyvéből\t",
+                    "text": "Én, János, új eget és új földet láttam. Az első ég és az első föld ugyanis elmúlt, és a tenger sem volt többé.<br>\nAkkor láttam, hogy a szent Város, az új Jeruzsálem alászáll az égből, az Istentől. Szép volt, mint a vőlegénynek fölékesített menyasszony.<br>\nAkkor hallottam, hogy a trón felől megszólal egy harsány hang: „Nézd, ez az Isten hajléka az emberek között! Velük fog lakni, és ők az ő népe lesznek, és maga az Isten lesz velük. Letöröl szemükről minden könnyet. Nem lesz többé halál, sem gyász, sem jajgatás, sem vesződség, mert a régi világ elmúlt.”<br>\nAkkor a trónon ülő megszólalt: „Íme, újjáalkotok mindent!”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Judit 13,18.19",
+                    "response": "Te vagy a mi büszkeségünk: * néped magasztal téged.",
+                    "responseRef": "15,9d. vers",
+                    "tone": null,
+                    "verses": [
+                        "Az Úr, a fölséges Isten, * a föld minden asszonyánál jobban megáldott, leányom, téged.<br>\nÁldott legyen Isten, az ég és föld alkotója, * aki ellenségeink színe előtt dicsőségessé tett ma téged!",
+                        "Mert nem szűnik meg dicséreted az emberek ajkán, * akik megemlékeznek az Úr hatalmáról.<br>\nFordítsa ezt Isten örök dicsőségedre és áldjon meg minden jóval mindörökké, * mivel nem kímélted életedet, amikor megaláztatásban volt részünk.",
+                        "Megakadályoztad néped pusztulását, * mikor Isten színe előtt az igaz úton jártál."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Te vagy a mi büszkeségünk: * néped magasztal téged.</b> (15,9d. vers.)<br>\nElőénekes: Az Úr, a fölséges Isten, * a föld minden asszonyánál jobban megáldott, leányom, téged.<br>\nÁldott legyen Isten, az ég és föld alkotója, * aki ellenségeink színe előtt dicsőségessé tett ma téged!<br>\nHívek: <b>Te vagy a mi büszkeségünk: * néped magasztal téged.</b><br>\nE: Mert nem szűnik meg dicséreted az emberek ajkán, * akik megemlékeznek az Úr hatalmáról.<br>\nFordítsa ezt Isten örök dicsőségedre és áldjon meg minden jóval mindörökké, * mivel nem kímélted életedet, amikor megaláztatásban volt részünk.<br>\nH: <b>Te vagy a mi büszkeségünk: * néped magasztal téged.</b><br>\nE: Megakadályoztad néped pusztulását, * mikor Isten színe előtt az igaz úton jártál.<br>\nH: <b>Te vagy a mi büszkeségünk: * néped magasztal téged.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Lk 11,28",
+                    "text": "Boldogok, akik Isten szavát hallgatják, * és hűségesek maradnak hozzá. Lk 11,28 – 6. tónus.",
+                    "tone": "6",
+                    "teaser": "Boldogok, akik Isten szavát hallgatják, * és hűségesek maradnak hozzá.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 11,27-28",
+                    "teaser": "Boldog a méh, amely téged hordozott. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Egy alkalommal, amikor Jézus tanított, felkiáltott egy asszony a tömegből: „Boldog a méh, mely hordozott téged, és az emlő, amely táplált!” Erre ő így válaszolt: „És még milyen boldogok azok, akik Isten szavát hallgatják és meg is tartják!”",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "egyetemes könyörgések",
+                    "title": "28. A BOLDOGSÁGOS SZŰZ MÁRIÁRÓL",
+                    "text": "Pap: Imádkozzunk, testvéreim, a Boldogságos Szűzanyával együtt, mert ha ő velünk imádkozik, szent Fia bizonnyal meghallgatja kéréseinket!<br>\n<br>\nLektor: 1. Urunk, te Szűz Anyádat rendelted Egyházad anyjává. Az ő közbenjárására tartsd meg a szent hitben N. pápánkat, N. főpásztorunkat, a püspökök testületét, papjainkat és az egész hívő népet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Urunk, Szűz Anyád a világ királynője. Az ő közbenjárására add meg, hogy az emberek békében és boldogságban éljenek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Urunk, Szűz Anyád a mi nagyasszonyunk és patrónánk. Az ő közbenjárására add meg, hogy nemzetünk békében és egyetértésben gyarapodjék és boldoguljon!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Urunk, Szűz Anyád a mi édes reménységünk. Az ő közbenjárására nyerjen védelmet az erőtlen és az elhagyott, találjon rá az igazságra a tévelygő, és térjen hozzád a bűnös!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Urunk, Szűz Anyád a mennyország ajtaja. Az ő közbenjárására engedd el (N. testvérünk és összes) elhunyt testvéreink hátralevő büntetését, és vezesd be őket az örök életre!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, szálljon fel imádságunk dicsőséges trónusodhoz, és ne engedd, hogy csalódottan, üres kézzel távozzunk! Szűz Anyádnak, mennyei édesanyánknak közbenjárására hallgasd meg kéréseinket! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                    "intro": "Imádkozzunk, testvéreim, a Boldogságos Szűzanyával együtt, mert ha ő velünk imádkozik, szent Fia bizonnyal meghallgatja kéréseinket!",
+                    "prayers": [
+                        "Urunk, te Szűz Anyádat rendelted Egyházad anyjává. Az ő közbenjárására tartsd meg a szent hitben N. pápánkat, N. főpásztorunkat, a püspökök testületét, papjainkat és az egész hívő népet!",
+                        "Urunk, Szűz Anyád a világ királynője. Az ő közbenjárására add meg, hogy az emberek békében és boldogságban éljenek!",
+                        "Urunk, Szűz Anyád a mi nagyasszonyunk és patrónánk. Az ő közbenjárására add meg, hogy nemzetünk békében és egyetértésben gyarapodjék és boldoguljon!",
+                        "Urunk, Szűz Anyád a mi édes reménységünk. Az ő közbenjárására nyerjen védelmet az erőtlen és az elhagyott, találjon rá az igazságra a tévelygő, és térjen hozzád a bűnös!",
+                        "Urunk, Szűz Anyád a mennyország ajtaja. Az ő közbenjárására engedd el (N. testvérünk és összes) elhunyt testvéreink hátralevő büntetését, és vezesd be őket az örök életre!"
+                    ],
+                    "outro": "Urunk, szálljon fel imádságunk dicsőséges trónusodhoz, és ne engedd, hogy csalódottan, üres kézzel távozzunk! Szűz Anyádnak, mennyei édesanyánknak közbenjárására hallgasd meg kéréseinket! Aki élsz és uralkodol mindörökkön örökké.",
+                    "propria": "szentek könyörgéseiből"
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van"
         }
     ],
     "notes": []

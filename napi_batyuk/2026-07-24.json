@@ -142,6 +142,96 @@
             "dayOfPenance": 1,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-07-24",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "16",
+            "dayofWeek": 5,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Savoiai Boldog Ludovica, szerzetesnő a II. Rendből",
+            "readingsBreviarId": "24.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Savoiai Boldog Ludovica, szerzetesnő a II. Rendből",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "11",
+                    "#text": "szüzek"
+                },
+                {
+                    "@Id": "12",
+                    "#text": "apáca"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK165Pentek",
+            "readingsId": "07-24",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Savoiai Boldog Ludovica, szerzetesnő a II. Rendből; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Jer 3,14-17",
+                    "teaser": "Saját szíve szerint való pásztorokat ígér népének az Úr. ",
+                    "title": "OLVASMÁNY Jeremiás próféta könyvéből",
+                    "text": "Távolba szakadt népéhez prófétája által így szól az Úr:<br>\nTérjetek vissza hozzám, elpártolt gyermekeim, mert én vagyok a ti Uratok! Magamhoz veszlek titeket, egyet egy városból és kettőt egy nemzetségből, és elvezetlek titeket szent hegyemre, Sionra.<br>\nSzívem szerint való pásztorokat adok majd nektek, akik tudással és belátással legeltetnek titeket.<br>\nEz történik majd, amikor megsokasodtok és megszaporodtok az országban: Azokban a napokban – mondja az Úr – nem beszélnek többé „az Úr szövetségének ládájáról”, nem jut eszébe senkinek, nem is emlékeznek rá, és nem is készítik el többé.<br>\nHa majd eljön az idő, Jeruzsálemet így fogják nevezni: „Az Úr királyi széke.” Odagyűlnek mind a nemzetek az Úr nevében, és nem követik többé elvetemült szívük gonoszságát.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Jer 31,10.11-12ab.13",
+                    "response": "Az Úr úgy őriz minket, * miként nyáját a pásztor.",
+                    "responseRef": "Vö. 10d. vers",
+                    "tone": "1 D<sup><small>2</small></sup>",
+                    "verses": [
+                        "Halljátok az Úr szavát, nemzetek, * a távoli szigeteken is hirdessétek:<br>\n„Aki szétszórta Izraelt, össze is gyűjti, * és őrzi, miként nyáját a pásztor.”",
+                        "Mert az Úr Jákobot megváltotta, * és kiszabadította a zsarnok kezéből.<br>\nEljönnek és örömükben ujjonganak Sion hegyén, * az Úr javaiért hálát adni jönnek.",
+                        "A leányok akkor örömükben körtáncot lejtenek, * az ifjak és öregek velük vigadnak.<br>\nGyászukat örömre fordítom, * fájdalmukban megvigasztalom és felvidítom őket."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Az Úr úgy őriz minket, * miként nyáját a pásztor.</b> (Vö. 10d. vers. - 1 D<sup><small>2</small></sup>. tónus.)<br>\nElőénekes: Halljátok az Úr szavát, nemzetek, * a távoli szigeteken is hirdessétek:<br>\n„Aki szétszórta Izraelt, össze is gyűjti, * és őrzi, miként nyáját a pásztor.”<br>\nHívek: <b>Az Úr úgy őriz minket, * miként nyáját a pásztor.</b><br>\nE: Mert az Úr Jákobot megváltotta, * és kiszabadította a zsarnok kezéből.<br>\nEljönnek és örömükben ujjonganak Sion hegyén, * az Úr javaiért hálát adni jönnek.<br>\nH: <b>Az Úr úgy őriz minket, * miként nyáját a pásztor.</b><br>\nE: A leányok akkor örömükben körtáncot lejtenek, * az ifjak és öregek velük vigadnak.<br>\nGyászukat örömre fordítom, * fájdalmukban megvigasztalom és felvidítom őket.<br>\nH: <b>Az Úr úgy őriz minket, * miként nyáját a pásztor.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Vö. Lk 8,15",
+                    "text": "Boldogok, akik jó szívvel fogadják Isten igéjét, * és állhatatosságukkal gyümölcsöt hoznak. Vö. Lk 8,15 – 6. tónus.",
+                    "tone": "6",
+                    "teaser": "Boldogok, akik jó szívvel fogadják Isten igéjét, * és állhatatosságukkal gyümölcsöt hoznak.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 13,18-23",
+                    "teaser": "Jézus megmagyarázza tanítványainak a magvetőről szóló példabeszédet. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Miután Jézus megmagyarázta tanítványainak, hogy miért mond példabeszédeket, így folytatta: „Értsétek meg hát a magvetőről szóló példabeszédet!<br>\nAkik hallgatják a mennyek országáról szóló tanítást, és nem értik meg, azokhoz eljön a gonosz, és elragadja mindazt, amit a szívükbe vetettek. Ez az a mag, amelyik az útszélre esett. A kövek közé hullott mag pedig az, aki meghallgatja ugyan a tanítást, és szívesen be is fogadja, de az nem ver benne gyökeret, csak ideig-óráig él. Amikor a tanítás miatt szorongatás, üldözés éri, csakhamar eltántorodik. A tövisek közé esett mag az, aki meghallgatja a tanítást, de a világi gondok s a csalóka vagyon elfojtja azt benne, és gyümölcs nélkül marad. Végül a jó földbe hullott mag az, aki meghallgatja, megszívleli a tanítást, és jó termést is hoz: az egyik százszorosat, a másik hatvanszorosat, a harmadik harmincszorosat.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

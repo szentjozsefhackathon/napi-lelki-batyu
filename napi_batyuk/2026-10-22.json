@@ -274,6 +274,97 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-10-22",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "29",
+            "dayofWeek": 4,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Josephina, szűz és vértanú A II. Rendből",
+            "readingsBreviarId": "22.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Josephina, szűz és vértanú A II. Rendből",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "@Id": "11",
+                    "#text": "szüzek"
+                },
+                {
+                    "@Id": "15",
+                    "#text": "vértanú nő"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK294Csutortok",
+            "readingsId": "10-22",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Boldog Josephina, szűz és vértanú A II. Rendből; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Ef 3,14-21",
+                    "teaser": "Életünk alapja legyen a szeretet; hogy így Krisztusban megkapjuk a megváltás kegyelmének kincseit. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak az efezusiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nMeghajtom térdemet az Atya előtt: tőle származik ugyanis minden közösség az égben és a földön. Adja meg nektek dicsőségének gazdagsága szerint, hogy Lelke által megerősödjetek benső emberré, hogy a hittel Krisztus lakjék szívetekben, s gyökeret verjetek és alapot vessetek a szeretetben. Akkor majd fel tudjátok fogni az összes szenttel együtt, mi a szélesség és a hosszúság, a magasság és a mélység; megismeritek Krisztusnak minden értelmet meghaladó szeretetét, és beteltek az Isten egész teljességével.<br>\nA végtelenül hatalmas Istennek pedig, aki hatalmával bennünk működik, és mindent megtehet azon felül is, amit kérünk vagy megértünk, legyen dicsőség az Egyházban és Jézus Krisztusban minden nemzedéken át mindörökké. Ámen.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 32,1-2.4-5.11-12.18-19",
+                    "response": "Kegyes az Isten hozzánk: * jóságával eltölt mindent.",
+                    "responseRef": "5b. vers",
+                    "tone": null,
+                    "verses": [
+                        "Örvendezzetek, igazak, az Úrban, * a szentekhez dicséret illik.<br>\nDicsérjétek az Urat citerával, * tízhúrú hárfán zengjetek néki.",
+                        "Sziklaszilárd az Úr Igéje, * minden tettét hűség vezeti.<br>\nAz igazlelkűséget és a törvényt szereti, * telve van a föld az Úr irgalmával.",
+                        "Az Úr szándéka megmarad örökre, * szívének gondolata nemzedékről nemzedékre.<br>\nBoldog az a nemzet, amelynek az Úr az Istene, * a nép, amelyet örökségül választott magának.",
+                        "Az istenfélőkre ügyel az Úr szeme, * akik bíznak az ő Irgalmában.<br>\nMegmenti lelküket a haláltól, * és táplálja őket éhínség idején."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Kegyes az Isten hozzánk: * jóságával eltölt mindent.</b> (5b. vers.)<br>\nElőénekes: Örvendezzetek, igazak, az Úrban, * a szentekhez dicséret illik.<br>\nDicsérjétek az Urat citerával, * tízhúrú hárfán zengjetek néki.<br>\nHívek: <b>Kegyes az Isten hozzánk: * jóságával eltölt mindent.</b><br>\nE: Sziklaszilárd az Úr Igéje, * minden tettét hűség vezeti.<br>\nAz igazlelkűséget és a törvényt szereti, * telve van a föld az Úr irgalmával.<br>\nH: <b>Kegyes az Isten hozzánk: * jóságával eltölt mindent.</b><br>\nE: Az Úr szándéka megmarad örökre, * szívének gondolata nemzedékről nemzedékre.<br>\nBoldog az a nemzet, amelynek az Úr az Istene, * a nép, amelyet örökségül választott magának.<br>\nH: <b>Kegyes az Isten hozzánk: * jóságával eltölt mindent.</b><br>\nE: Az istenfélőkre ügyel az Úr szeme, * akik bíznak az ő Irgalmában.<br>\nMegmenti lelküket a haláltól, * és táplálja őket éhínség idején.<br>\nH: <b>Kegyes az Isten hozzánk: * jóságával eltölt mindent.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Fil 3,8-9",
+                    "text": "Mindent elvetettem, sőt szemétnek tekintek, * csakhogy Krisztust elnyerjem, és őhozzá tartozzam. Fil 3,8-9 – 6. tónus.",
+                    "tone": "6",
+                    "teaser": "Mindent elvetettem, sőt szemétnek tekintek, * csakhogy Krisztust elnyerjem, és őhozzá tartozzam.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 12,49-53",
+                    "teaser": "Krisztus evangéliumának sokan ellene mondanak.<br>Innen támad a sok szakadás és békétlenség a világon. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben Jézus így szólt tanítványaihoz:<br>\n„Azért jöttem, hogy tüzet gyújtsak a földön. Mi mást akarnék, mint hogy lángra lobbanjon. Keresztséggel kell megkereszteltetnem. Mennyire várom, hogy ez beteljesedjék!<br>\nAzt gondoljátok, azért jöttem, hogy békét hozzak a földre? Mondom nektek, nem azt, hanem szakadást. Ezentúl, ha öten lesznek egy házban, megoszlanak egymás között: három kettő ellen, és kettő három ellen. Szembekerül apa a fiával és fiú az apjával, anya a lányával és lány az anyjával, anyós a menyével és meny az anyósával.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

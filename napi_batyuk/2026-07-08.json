@@ -140,6 +140,92 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-07-08",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "14",
+            "dayofWeek": 3,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Szent Grassi Gergely püspök, jézusról nevezett Mária Hermina szűz és társai, kínai vértanúk",
+            "readingsBreviarId": "8.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Szent Grassi Gergely püspök, jézusról nevezett Mária Hermina szűz és társai, kínai vértanúk",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "@Id": "7",
+                    "#text": "több vértanú"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK143Szerda",
+            "readingsId": "07-08",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Szent Grassi Gergely püspök, jézusról nevezett Mária Hermina szűz és társai, kínai vértanúk; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Oz 10,1-3.7-8.12",
+                    "teaser": "A földi jólét növekedésével csökkent a nép hűsége Istenhez,ő azonban mindig hű maradt hozzájuk. ",
+                    "title": "OLVASMÁNY Ozeás próféta könyvéből",
+                    "text": "A nép hibáit ostorozza prófétája által az Úr: Lombos szőlőtő Izrael, gyümölcse méltó hozzá.\nAmilyen sok volt a gyümölcse, olyan sok oltárt emelt; amilyen bőségesen termett a földje, olyan bőségesen állított fel bálványoszlopokat.<br>\nSzívük megoszlott, de most majd megbűnhődnek!<br>\nAz Úr maga töri majd össze bálványoszlopaikat, pusztítja el oltáraikat.<br>\nHiszen máris mondják: „Nincs nekünk királyunk, az Urat sem féljük!<br>\nA király pedig mit tehet velünk?”<br>\nElveszett Szamaria, királya olyan, mint a letört ág a víz színén.<br>\nElpusztulnak a bálványmagaslatok, ahol Izrael vétkezett; lapu és tövis nő majd oltáraikon, és ők majd így szólnak a hegyekhez: „Borítsatok el minket!”; s a halmokhoz: „Omoljatok ránk!”<br>\nVessetek magatoknak igazságot, és akkor szeretetet arathattok!<br>\nSzántsátok fel a töretlen földet!<br>\nItt az ideje, hogy az Urat keressétek!<br>\nAkkor majd eljön, hogy igazságra tanítson titeket.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 104,2-3.4-5.6-7",
+                    "response": "Keressétek az Urat, * keressétek arcát szüntelen!",
+                    "responseRef": "4b. vers",
+                    "tone": "8 G",
+                    "verses": [
+                        "Énekeljetek és zengjetek zsoltárt neki, * emlegessétek minden csodáját.<br>\nDicsekedjetek szent nevével, * az Urat kereső szívek örvendezzenek.",
+                        "Keressétek az Urat és hatalmas erejét, * keressétek arcát szüntelen.<br>\nEmlékezzetek a csodatettekre, melyeket végbevitt, * csodáira és az ajkáról elhangzó döntésekre.",
+                        "Ti vagytok Ábrahámnak, az ő szolgájának ivadékai, * választottjának, Jákobnak fiai.<br>\nŐ a mi Urunk és Istenünk, * ő ítélkezik az egész földön."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Keressétek az Urat, * keressétek arcát szüntelen!</b> (4b. vers. - 8 G. tónus.)<br>\nVagy: <b>Alleluja.</b> 8. szám.<br>\nElőénekes: Énekeljetek és zengjetek zsoltárt neki, * emlegessétek minden csodáját.<br>\nDicsekedjetek szent nevével, * az Urat kereső szívek örvendezzenek.<br>\nHívek: <b>Keressétek az Urat, * keressétek arcát szüntelen!</b><br>\nVagy: Alleluja.<br>\nE: Keressétek az Urat és hatalmas erejét, * keressétek arcát szüntelen.<br>\nEmlékezzetek a csodatettekre, melyeket végbevitt, * csodáira és az ajkáról elhangzó döntésekre.<br>\nH: <b>Keressétek az Urat, * keressétek arcát szüntelen!</b><br>\nVagy: Alleluja.<br>\nE: Ti vagytok Ábrahámnak, az ő szolgájának ivadékai, * választottjának, Jákobnak fiai.<br>\nŐ a mi Urunk és Istenünk, * ő ítélkezik az egész földön.<br>\nH: <b>Keressétek az Urat, * keressétek arcát szüntelen!</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mk 1,15",
+                    "text": "Közel van az Isten országa, * tartsatok bűnbánatot, és higgyetek az evangéliumban. Mk 1,15 – 2. tónus.",
+                    "tone": "2",
+                    "teaser": "Közel van az Isten országa, * tartsatok bűnbánatot, és higgyetek az evangéliumban.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 10,1-7",
+                    "teaser": "Jézus a tizenkét apostolt a választott nép fiaihoz küldi. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Jézus odahívta magához tizenkét tanítványát, és megadta nekik a hatalmat, hogy kiűzzék a tisztátalan szellemeket, és meggyógyítsanak minden bajt és minden betegséget.<br>\nA tizenkét apostol neve a következő: Az első Simon, más néven Péter, azután a testvére, András; Zebedeus fiai: Jakab és testvére, János, továbbá Fülöp és Bertalan, Tamás és Máté, a vámos; Alfeus fia Jakab, Tádé, a kánaáni Simon, és végül karióti Júdás, aki később elárulta őt.<br>\nEzt a tizenkettőt küldte Jézus, és megparancsolta nekik: „Ne lépjetek a pogányokhoz vezető útra, s a szamaritánusok városába be ne térjetek. Menjetek inkább Izrael házának elveszett juhaihoz. Menjetek, és hirdessétek, hogy elközelgett a mennyek országa.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

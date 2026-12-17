@@ -274,6 +274,93 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-07-13",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "15",
+            "dayofWeek": 2,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Marscianói Boldog Angelina, szerzetesnő a III. Rendből",
+            "readingsBreviarId": "13.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Marscianói Boldog Angelina, szerzetesnő a III. Rendből",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "13",
+                    "#text": "szent asszonyok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK152Kedd",
+            "readingsId": "07-13",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Marscianói Boldog Angelina, szerzetesnő a III. Rendből; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Kiv 2,1-15a",
+                    "teaser": "Mózes a fáraó udvarában nevelkedett, de megőrizte szeretetét népe iránt. ",
+                    "title": "OLVASMÁNY Mózes második könyvéből",
+                    "text": "Abban az időben, amikor a fáraó megparancsolta Izrael fiainak, hogy ha fiúgyermekük születik, vessék a folyóba, elment egy Lévi törzséből való férfiú, és feleséget vett a saját törzséből. Az asszony fogant, és fiúgyermeket hozott a világra. Mivel látta, hogy szép, három hónapig rejtegette. Amikor aztán már tovább nem titkolhatta, vett egy gyékénykosárkát, bekente aszfalttal és szurokkal, beletette a gyermeket, és kitette a folyó partjára a sás közé. Távolabbra odaállt a gyermek nővére, hogy megfigyelje, mi fog történni.<br>\nAkkor lejött a fáraó leánya, hogy fürödjék a folyóban. Szolgálóleányai ezalatt a folyó partján sétáltak. Amikor megpillantotta a sás között a kosárkát, odaküldte az egyik szolgálóját, és kihozatta. Kinyitotta, és amikor meglátta, hogy egy síró gyermek van benne, megsajnálta, és azt mondta: „Ez a héberek gyermekei közül való.”<br>\nEkkor a gyermek nővére megszólította a fáraó leányát: „Akarod-e, hogy elmenjek, és hívjak egy héber asszonyt, aki táplálni tudja a gyermeket?” Azt felelte neki a fáraó leánya: „Menj!” A kislány elment, és elhívta a gyermek anyját. A fáraó leánya így szólt hozzá: „Vidd magaddal ezt a gyermeket, neveld fel nekem! Megjutalmazlak érte.” Az asszony fogta a gyermeket, és szoptatta. Amikor aztán a gyermek felnőtt, elvezette a fáraó leányához. Az fiává fogadta, és Mózesnek nevezte el azzal a magyarázattal: „Mivel a folyóból húztam ki.”<br>\nAzokban a napokban, amikor Mózes már felnőtt lett, kiment testvéreihez, és látta sanyargatásukat. Észrevette, hogy az egyik egyiptomi egy héber férfiút ütlegel az ő testvérei közül. Körültekintett erre is, arra is; és amikor látta, hogy nincs ott senki, leütötte az egyiptomit, és elrejtette a homokban.<br>\nMásnap ismét kiment, és látta, hogy két héber ember civakodik. Megkérdezte azt, amelyik igazságtalanul cselekedett: „Miért ütöd felebarátodat?” Ő azt felelte: „Ki tett téged felügyelővé vagy bíróvá fölénk? Talán engem is meg akarsz ölni, ahogyan megölted az egyiptomit?” Megijedt erre Mózes, mert azt gondolta: „Mégis kiderült a dolog.”<br>\nA fáraó is értesült az esetről, és halálra kerestette Mózest. Mózes azonban elmenekült a fáraó színe elől, és Mádián földjén telepedett le.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 68,3.14.30-31.33-34",
+                    "response": "Keressétek az Urat, alázatos lelkek, * és szívetek újra éled.",
+                    "responseRef": "Vö. 33. vers",
+                    "tone": "2",
+                    "verses": [
+                        "Feneketlen iszapba süllyedtem, † és nincs hol megállnom, * a vizek mélyére kerültem, és eltemet az áradat.",
+                        "Hozzád imádkozom, Uram, * hallgass meg kegyelmed idején, Istenem.<br>\nMérhetetlen jóságodban hallgass meg, * hűséged szerint segíts rajtam.",
+                        "Én azonban szegény vagyok, és szenvedek, * de szabadításod, Istenem, fölemel engem.<br>\nÉnekszóval áldom Isten nevét, * dicsérettel magasztalom őt.",
+                        "Az alázatosak látják ezt, és örülnek. * Keressétek Istent, és szívetek újra éled,<br>\nmert az Úr meghallgat minden szegényt, * és foglyait nem hagyja magukra."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Keressétek az Urat, alázatos lelkek, * és szívetek újra éled.</b> (Vö. 33. vers. - 2. tónus.)<br>\nElőénekes: Feneketlen iszapba süllyedtem, † és nincs hol megállnom, * a vizek mélyére kerültem, és eltemet az áradat.<br>\nHívek: <b>Keressétek az Urat, alázatos lelkek, * és szívetek újra éled.</b><br>\nE: Hozzád imádkozom, Uram, * hallgass meg kegyelmed idején, Istenem.<br>\nMérhetetlen jóságodban hallgass meg, * hűséged szerint segíts rajtam.<br>\nH: <b>Keressétek az Urat, alázatos lelkek, * és szívetek újra éled.</b><br>\nE: Én azonban szegény vagyok, és szenvedek, * de szabadításod, Istenem, fölemel engem.<br>\nÉnekszóval áldom Isten nevét, * dicsérettel magasztalom őt.<br>\nH: <b>Keressétek az Urat, alázatos lelkek, * és szívetek újra éled.</b><br>\nE: Az alázatosak látják ezt, és örülnek. * Keressétek Istent, és szívetek újra éled,<br>\nmert az Úr meghallgat minden szegényt, * és foglyait nem hagyja magukra.<br>\nH: <b>Keressétek az Urat, alázatos lelkek, * és szívetek újra éled.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Zsolt 94,8ab",
+                    "text": "Bár hallgatnátok ma Isten szavára! * Ne legyetek többé keményszívűek! Zsolt 94,8ab – 2. tónus.",
+                    "tone": "2",
+                    "teaser": "Bár hallgatnátok ma Isten szavára! * Ne legyetek többé keményszívűek!",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 11,20-24",
+                    "teaser": "Jézus súlyos ítéletet mond azokra, akik visszautasítják Isten kegyelmét. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Jézus egyszer így korholta azokat a városokat, amelyekben a legtöbb csodát tette, és mégsem tartottak bűnbánatot:<br>\nJaj, neked, Korozain! Jaj, neked, Betszaida! Ha Tiruszban és Szidonban történtek volna azok a csodák, amelyek nálatok történtek, már régen bűnbánatot tartottak volna, szőrzsákba öltözve és hamuba ülve. Mondom nektek: Tirusz és Szidon városának tűrhetőbb sorsa lesz az ítélet napján, mint nektek.<br>\nÉs te, Kafarnaum! Azt hiszed, az égig emelkedel? A pokolba süllyedsz. Ha Szodomában történtek volna a nálatok történt csodák, mind a mai napig fennállna.<br>\nAzt mondom nektek: Szodoma földjének tűrhetőbb sorsa lesz az utolsó ítélet napján, mint neked, Kafarnaum.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

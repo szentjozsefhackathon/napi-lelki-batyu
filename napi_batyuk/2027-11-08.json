@@ -142,6 +142,98 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-11-08",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "32",
+            "dayofWeek": 1,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Boldog Duns Scotus János áldozópap",
+            "readingsBreviarId": "8.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Boldog Duns Scotus János áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                },
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK321Hetfo",
+            "readingsId": "11-08",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Boldog Duns Scotus János áldozópap; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bölcs 1,1-7",
+                    "teaser": "Az isteni Bölcsesség ad értelmet életünknek, tehát ezt kell keresnünk; Isten Lelke betölti a mindenséget, tehát mindenki megtalálhatja, aki tiszta szívből keresi. ",
+                    "title": "OLVASMÁNY a Bölcsesség könyvéből",
+                    "text": "Így szól az örök Bölcsesség: Szeressétek az igazságot, ti, föld kormányzói! Gondoljatok az Úrra jó lélekkel, keressétek őt szívetek egyszerűségében, mert azok találnak rá, akik nem kísértik, és azoknak nyilvánítja ki magát, akik bíznak benne! Az aljas gondolatok ugyanis eltávolítanak Istentől; aki pedig Isten hatalmával balgán szembeszáll, elnyeri büntetését. Mert nem tér be a Bölcsesség gonosz szándékú lélekbe, és nem vesz lakást olyan testben, amely a bűnnek szolgál. Hisz a fegyelem szent lelke menekül a hamisságtól, távol tartja magát az esztelen gondolatoktól, és visszariad, ha igaztalanság közelít. A Bölcsesség emberbarát lélek ugyan, de nem hagyja büntetlenül a káromló ember ajkának vétkét, mert Isten belelát a veséjébe, ismeri szívét, és hallja szavait. Az Úr Lelke ugyanis betölti a földkerekséget, és aki egybefogja a mindenséget, az tud is minden szóról!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 138,1-10",
+                    "response": "Vezess engem, Uram, * az örök élet biztos útján!",
+                    "responseRef": "24b. vers",
+                    "tone": null,
+                    "verses": [
+                        "Uram, te megvizsgálsz, és jól ismersz engem, * tudod, ha leülök, vagy ha fölkelek.<br>\nGondolataimat messziről is ismered, † szemmel tartod jártomat-keltemet, * jól látod minden utamat.",
+                        "Szavam még el sem éri nyelvemet, * íme, te már ismered, Uram.<br>\nMinden oldalról körülfogtál, * és kezedet rajtam nyugtatod.<br>\nCsodálatos ezt tudnom, * oly magasztos, hogy fel sem foghatom.",
+                        "Lelked elől ugyan hová mehetnék? * Színed elől hová futhatnék?<br>\nHa fölszállnék az égbe, te ott vagy, * ha a holtak hazájában pihennék, ott is jelen vagy.",
+                        "Ha felölteném a hajnal szárnyait, * és a tenger túlsó végén laknék,<br>\noda is a te kezed vezetne, * és jobbod tartana engem.",
+                        "Egész bensőmet te alkottad, * anyám méhében te szőttél egybe engem.<br>\nMagasztallak, hogy oly csodásán alkottál, † csodálatos minden műved, * lelkem jól tudja mindezt."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Vezess engem, Uram, * az örök élet biztos útján!</b> (24b. vers.)<br>\nElőénekes: Uram, te megvizsgálsz, és jól ismersz engem, * tudod, ha leülök, vagy ha fölkelek.<br>\nGondolataimat messziről is ismered, † szemmel tartod jártomat-keltemet, * jól látod minden utamat.<br>\nHívek: <b>Vezess engem, Uram, * az örök élet biztos útján!</b><br>\nE: Szavam még el sem éri nyelvemet, * íme, te már ismered, Uram.<br>\nMinden oldalról körülfogtál, * és kezedet rajtam nyugtatod.<br>\nCsodálatos ezt tudnom, * oly magasztos, hogy fel sem foghatom.<br>\nH: <b>Vezess engem, Uram, * az örök élet biztos útján!</b><br>\nE: Lelked elől ugyan hová mehetnék? * Színed elől hová futhatnék?<br>\nHa fölszállnék az égbe, te ott vagy, * ha a holtak hazájában pihennék, ott is jelen vagy.<br>\nH: <b>Vezess engem, Uram, * az örök élet biztos útján!</b><br>\nE: Ha felölteném a hajnal szárnyait, * és a tenger túlsó végén laknék,<br>\noda is a te kezed vezetne, * és jobbod tartana engem.<br>\nH: <b>Vezess engem, Uram, * az örök élet biztos útján!</b><br>\nE: Egész bensőmet te alkottad, * anyám méhében te szőttél egybe engem.<br>\nMagasztallak, hogy oly csodásán alkottál, † csodálatos minden műved, * lelkem jól tudja mindezt.<br>\nH: <b>Vezess engem, Uram, * az örök élet biztos útján!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Fil 2,15d-16a",
+                    "text": "Úgy ragyogtok, mint csillagok az égen, * ha megtartjátok az élet igéit. Fil 2,15d-16a – 6. tónus.",
+                    "tone": "6",
+                    "teaser": "Úgy ragyogtok, mint csillagok az égen, * ha megtartjátok az élet igéit.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 17,1-6",
+                    "teaser": "A megtérőnek mindig meg kell bocsátanunk. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Egy alkalommal Jézus így beszélt tanítványaihoz:<br>\n„Lehetetlen, hogy botrányok ne forduljanak elő; de jaj annak, aki azokat okozza! Jobb lenne, ha malomkövet kötnének a nyakára, és a tengerbe dobnák, mint hogy egyet is megbotránkoztasson ezek közül a kicsinyek közül. Vigyázzatok magatokra!<br>\nHa vét ellened testvéred, fedd meg! De ha megbánja, bocsáss meg neki! Még ha napjában hétszer vét is ellened, de hétszer fordul hozzád, és azt mondja: Megbántam, – bocsáss meg neki!”<br>\nAz apostolok kérték az Urat: „Növeld bennünk a hitet!”<br>\nAz Úr így válaszolt: „Ha csak akkora hitetek lesz is, mint a mustármag, és azt mondjátok ennek a szederfának: Szakadj ki tövestől, és verj gyökeret a tengerben! – engedelmeskedik nektek.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

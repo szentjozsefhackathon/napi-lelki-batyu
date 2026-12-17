@@ -147,6 +147,111 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-08-11",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "19",
+            "dayofWeek": 3,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "8",
+            "required": "1",
+            "name": "Assisi Szent Klára, szűz a II. Rendből",
+            "readingsBreviarId": "11.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "ünnep",
+            "title": "Assisi Szent Klára, szűz a II. Rendből (ünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "11",
+                    "#text": "szüzek"
+                },
+                {
+                    "@Id": "12",
+                    "#text": "apáca"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": "a Klarisszáknál főünnep"
+            },
+            "celebrationKey": 1,
+            "readingsId": "08-11",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Assisi Szent Klára, szűz a II. Rendből, a Klarisszáknál főünnep; ünnep."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Fil 3,8-14",
+                    "teaser": "Törekszem a cél felé, annak a hivatásnak jutalmáért, amelyet Isten onnan felülről adott Jézus Krisztusban. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a filippiekhez írt leveléből ",
+                    "text": "Testvéreim! <br>\nKrisztus Jézusnak fönséges ismeretéhez mérten mindent hátránynak tartok. Érte mindent elvetettem, sőt szemétnek tekintek, csakhogy Krisztust elnyerhessem és hozzá tartozzam. Hiszen nem a törvény útján váltam igazzá, hanem a Jézus Krisztusba vetett hit révén. Isten ugyanis a hit által tett igazzá, hogy megismerjem őt és feltámadásának erejét, de a szenvedésben is vállaljam vele a közösséget. Így hasonló akarok lenni hozzá halálában, hogy ezáltal eljussak a halálból a feltámadásra is.<br>\nNem mintha már elértem volna, vagy már a célban lennék, de futok utána, hogy magamhoz ragadjam, ahogy Krisztus is megragadott engem.<br>\nTestvéreim, nem gondolom, hogy máris magamhoz ragadtam, de azt igen, hogy elfelejtem, ami mögöttem van, és nekilendülök annak, ami előttem van. Futok a kitűzött cél felé, az égi hivatás jutalmáért, amelyre Isten meghívott Krisztusban.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 15,1-2a és 5.7-8.11",
+                    "response": "Istenem, te vagy nékem * az én örökségem!",
+                    "responseRef": "Vö. 5a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Istenem, oltalmazz engem, mert benned bízom! * Azt mondom Uramnak: „Istenem te vagy nékem.”<br>\nIsten az én osztályrészem és sorsom kelyhe: * örökségemet tőle várom.",
+                        "Áldom az Urat, mert tanácsot adott nekem, * éjjel-nappal erre tanít szívem mélye.<br>\nMindenkor Istent tartom szemem előtt; * jobbomon ő áll, semmitől sem félek.",
+                        "Megmutatod nekem az élet útját, * és a végtelen boldogságot, midőn szent orcád látom.<br>\nGyönyörűségre hívtál engem, * jobbod mellett szünet nélkül."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Istenem, te vagy nékem * az én örökségem!</b> (Vö. 5a. vers.)<br>\nElőénekes: Istenem, oltalmazz engem, mert benned bízom! * Azt mondom Uramnak: „Istenem te vagy nékem.”<br>\nIsten az én osztályrészem és sorsom kelyhe: * örökségemet tőle várom.<br>\nHívek: <b>Istenem, te vagy nékem * az én örökségem!</b><br>\nE: Áldom az Urat, mert tanácsot adott nekem, * éjjel-nappal erre tanít szívem mélye.<br>\nMindenkor Istent tartom szemem előtt; * jobbomon ő áll, semmitől sem félek.<br>\nH: <b>Istenem, te vagy nékem * az én örökségem!</b><br>\nE: Megmutatod nekem az élet útját, * és a végtelen boldogságot, midőn szent orcád látom.<br>\nGyönyörűségre hívtál engem, * jobbod mellett szünet nélkül.<br>\nH: <b>Istenem, te vagy nékem * az én örökségem!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 5,3",
+                    "text": "Boldogok a lélekben szegények, * mert övék a mennyek országa. Mt 5,3 – 1 D<sup><small>2</small></sup>. tónus.",
+                    "tone": "1 D<sup><small>2</small></sup>",
+                    "teaser": "Boldogok a lélekben szegények, * mert övék a mennyek országa.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 19,27-29",
+                    "teaser": "Ti, akik elhagytatok mindent és követtetek engem, százannyit kaptok. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Egy alkalommal Péter megkérdezte: „Nézd, mi mindenünket elhagytuk, és követtünk téged. Mi lesz a jutalmunk?” Jézus így válaszolt: „Bizony, mondom nektek: ti, akik követtetek engem: a világ megújulásakor, amikor az Emberfia dicsőséges trónjára ül, együtt ültök majd vele tizenkét trónon, hogy ítélkezzetek Izrael tizenkét törzse felett. Sőt mindaz, aki elhagyja értem otthonát, testvéreit, nővéreit, atyját, anyját, gyermekeit vagy földjét, százannyit kap, és elnyeri majd az örök életet.”",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "egyetemes könyörgések",
+                    "title": "35. A SZÜZEKRŐL",
+                    "text": "Pap: Kedves testvéreim! Terjesszük kéréseinket a mi Urunk, Jézus Krisztus elé, aki szavával és példájával felmagasztalta az Isten országáért vállalt szüzességet!<br>\n<br>\nLektor: 1. Aki Egyházadat, mint tiszta szüzet jegyezted el önmagaddal, őrizd meg azt mindörökké szentségben és ártatlanságban!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Aki Szűzanyától születtél, és szűzi életet éltél, add, hogy a világ ifjúsága egyre jobban megbecsülje a házasságig megőrzött szűzi tisztaság értékét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Aki nekünk Szent N. szüzet a lángoló szeretet példaképéül adtad, engedd, hogy az ő imádságos pártfogását boldogan tapasztaljuk életünkben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Aki gondját viseled hívő népednek, támassz közöttünk sok nagylelkű férfit és nőt, akik osztatlan szívvel szolgálnak téged, és fáradoznak embertársaik javáért!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Aki nem sejtett órában érkezel, add, hogy okos szüzek módjára virrasszunk, és lelkünk kegyelmi állapotának égő mécsesével várjunk téged!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Aki megadtad híveidnek a megszentelő kegyelem menyegzős köntösét, ne zárd ki N. testvérünket [nővérünket] és többi halottunkat mennyei lakomádról!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, te kedveled a szüzességet, de megszenteled a hitvesek szeretetét is. Teljesítsd kéréseinket, és adj Egyházadnak hívásodat követő szüzeket és törvényed szerint élő házastársakat! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                    "intro": "Kedves testvéreim! Terjesszük kéréseinket a mi Urunk, Jézus Krisztus elé, aki szavával és példájával felmagasztalta az Isten országáért vállalt szüzességet!",
+                    "prayers": [
+                        "Aki Egyházadat, mint tiszta szüzet jegyezted el önmagaddal, őrizd meg azt mindörökké szentségben és ártatlanságban!",
+                        "Aki Szűzanyától születtél, és szűzi életet éltél, add, hogy a világ ifjúsága egyre jobban megbecsülje a házasságig megőrzött szűzi tisztaság értékét!",
+                        "Aki nekünk Szent N. szüzet a lángoló szeretet példaképéül adtad, engedd, hogy az ő imádságos pártfogását boldogan tapasztaljuk életünkben!",
+                        "Aki gondját viseled hívő népednek, támassz közöttünk sok nagylelkű férfit és nőt, akik osztatlan szívvel szolgálnak téged, és fáradoznak embertársaik javáért!",
+                        "Aki nem sejtett órában érkezel, add, hogy okos szüzek módjára virrasszunk, és lelkünk kegyelmi állapotának égő mécsesével várjunk téged!",
+                        "Aki megadtad híveidnek a megszentelő kegyelem menyegzős köntösét, ne zárd ki N. testvérünket [nővérünket] és többi halottunkat mennyei lakomádról!"
+                    ],
+                    "outro": "Urunk, te kedveled a szüzességet, de megszenteled a hitvesek szeretetét is. Teljesítsd kéréseinket, és adj Egyházadnak hívásodat követő szüzeket és törvényed szerint élő házastársakat! Aki élsz és uralkodol mindörökkön örökké.",
+                    "propria": "szentek könyörgéseiből"
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": ""
         }
     ],
     "notes": []

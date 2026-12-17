@@ -121,6 +121,52 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-04-22",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "3",
+            "dayofWeek": 3,
+            "weekOfPsalter": "3",
+            "season": "10",
+            "seasonText": "húsvéti idő",
+            "typeLocal": null,
+            "level": "8",
+            "required": "1",
+            "name": "Boldogságos Szűz Mária, Jézus Társasága Édesanyja",
+            "readingsBreviarId": "22.4.",
+            "volumeOfBreviary": "II",
+            "celebrationType": "ünnep",
+            "title": "Boldogságos Szűz Mária, Jézus Társasága Édesanyja",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "8",
+                    "#text": "Szűz Mária"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "readingsId": "04-22",
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Boldogságos Szűz Mária, Jézus Társasága Édesanyja; ünnep."
+                }
+            ]
         }
     ],
     "notes": []

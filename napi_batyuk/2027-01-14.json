@@ -110,6 +110,96 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-01-14",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "1",
+            "dayofWeek": 4,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Pordenonei Boldog Odorik áldozópap, misszionárius",
+            "readingsBreviarId": "14.1.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Pordenonei Boldog Odorik áldozópap, misszionárius",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                },
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK014Csutortok",
+            "readingsId": "01-14",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Pordenonei Boldog Odorik áldozópap, misszionárius; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Zsid 3,7-14",
+                    "teaser": null,
+                    "title": "SZENTLECKE a Zsidókhoz írt levélből",
+                    "text": "Testvéreim! <br>Ezt mondja a Szentlélek:<br>\nBárcsak hallgatnátok ma az Úr szavára:\n„Ne legyetek kemény szívűek, mint Meribánál, Massza napján a pusztában, ahol atyáitok megkísértettek engem, és próbára tettek, bár látták számos csodámat.<br>\nNegyven évig terhemre volt ez a nemzedék,\nazt mondtam: Ez a nép tévelygő szívű.\n<br>\nNem ismerték meg utaimat,\nezért haragomban kimondtam eskümet:\nNyugalmam helyére nem juthatnak el!”<br>\nVigyázzatok, testvéreim, hogy ne legyen hitetlenségre hajló, gonosz a szívetek! Senki közületek el ne szakadjon az élő Istentől! Inkább buzdítsátok egymást mindennap, amíg az a „ma” tart, hogy senkit meg ne keményítsen a csalárd bűn! Mert Krisztus életében részesedtünk; de csak úgy maradhatunk meg őbenne, ha hitünkben kezdettől fogva mindvégig állhatatosan kitartunk.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 94,6-11",
+                    "response": "Bár hallgatnátok ma Isten szavára: * „Népem, ne légy kemény szívű.”",
+                    "responseRef": "Vö. 8. vers",
+                    "tone": "2",
+                    "verses": [
+                        "Jöjjetek, boruljunk le, hódoljunk előtte, * hulljunk térdre Urunk, Alkotónk előtt,<br>\nmert ő a mi Istenünk, * mi pedig az ő népe és kezére bízott nyáj vagyunk.",
+                        "Bárcsak hallgatnátok ma az ő szavára: * „Ne keményítsétek meg szíveteket,<br>\nmint egykor Meribánál, Massza napján a pusztában, † ahol atyáitok megkísértettek engem, * próbára tettek, bár látták számos csodámat.”",
+                        "Negyven évig terhemre volt ez a nemzedék, * azt mondtam: „Ez a nép tévelygő szívű.<br>\nNem ismerték meg utaimat, † ezért haragomban kimondtam eskümet: * nyugalmam helyére nem juthatnak el.”"
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Bár hallgatnátok ma Isten szavára: * „Népem, ne légy kemény szívű.”</b> (Vö. 8. vers. - 2. tónus.)<br>\nElőénekes: Jöjjetek, boruljunk le, hódoljunk előtte, * hulljunk térdre Urunk, Alkotónk előtt,<br>\nmert ő a mi Istenünk, * mi pedig az ő népe és kezére bízott nyáj vagyunk.<br>\nHívek: <b>Bár hallgatnátok ma Isten szavára: * „Népem, ne légy kemény szívű.”</b><br>\nE: Bárcsak hallgatnátok ma az ő szavára: * „Ne keményítsétek meg szíveteket,<br>\nmint egykor Meribánál, Massza napján a pusztában, † ahol atyáitok megkísértettek engem, * próbára tettek, bár látták számos csodámat.”<br>\nH: <b>Bár hallgatnátok ma Isten szavára: * „Népem, ne légy kemény szívű.”</b><br>\nE: Negyven évig terhemre volt ez a nemzedék, * azt mondtam: „Ez a nép tévelygő szívű.<br>\nNem ismerték meg utaimat, † ezért haragomban kimondtam eskümet: * nyugalmam helyére nem juthatnak el.”<br>\nH: <b>Bár hallgatnátok ma Isten szavára: * „Népem, ne légy kemény szívű.”</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 4,23",
+                    "text": "Jézus hirdette országának örömhírét, * és minden betegséget meggyógyított a nép körében. Mt 4,23 – 2. tónus.",
+                    "tone": "2",
+                    "teaser": "Jézus hirdette országának örömhírét, * és minden betegséget meggyógyított a nép körében.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 1,40-45",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Abban az időben egy leprás jött Jézushoz. Térdre borult előtte, és így kérlelte: „Ha akarod, te megtisztíthatsz engem!” Jézusnak megesett rajta a szíve. Kinyújtotta kezét, megérintette, és azt mondta neki: „Akarom! Tisztulj meg!” Erre rögtön elmúlt a leprája, és megtisztult.\nJézus szigorúan ráparancsolt, azonnal elküldte, és így szólt hozzá: „Nézd, senkinek se szólj erről, hanem menj, mutasd meg magadat a papnak, és tisztulásodért ajánld fel a Mózes által rendelt áldozatot, bizonyságul nekik.”<br>\nŐ azonban, alighogy elment, mindenfelé hirdetni és híresztelni kezdte a dolgot. Emiatt Jézus nem mehetett többé nyilvánosan a városba, inkább távolabbi, elhagyatott helyeken tartózkodott. Mégis, mindenünnen özönlöttek hozzá az emberek.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

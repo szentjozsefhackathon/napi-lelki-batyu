@@ -282,6 +282,94 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-06-09",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "10",
+            "dayofWeek": 3,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "De Anchieta SzentJózsef, áldozópap",
+            "readingsBreviarId": "9.6.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "De Anchieta SzentJózsef, áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK103Szerda",
+            "readingsId": "06-09",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: De Anchieta SzentJózsef, áldozópap; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "2Kor 3,4-11",
+                    "teaser": "Isten tett minket alkalmassá, hogy az Újszövetség szolgái legyünk, nem a betűé, hanem a Léleké. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt második leveléből",
+                    "text": "Testvéreim!<br>\nKrisztus által nagy a bizalmunk Istenben. Nem abban bizakodunk, mintha a saját erőnkből képesek volnánk valamit is kigondolni, hiszen az apostoli küldetésre való alkalmasságunk Istentől való.<br>\nŐ tett minket alkalmassá arra, hogy az Újszövetség szolgái legyünk: nem a betű, hanem a Lélek szolgái. Mert a betű öl, a Lélek pedig éltet. A kőtáblára vésett betűk halált jelentettek mindenki számára, aki áthágni merészelte a parancsokat. De ha már ennek a szolgálata is oly dicsőséges volt, hogy Izrael fiai nem tekinthettek Mózes arcába annak múló ragyogása miatt, mennyivel inkább dicsőséges a Szentlélek szolgálata.<br>\nHa ugyanis már a mózesi törvény szolgálata, amely az ember bűnösségét bizonyította, dicsőséges volt, mennyivel inkább dicsőséges az (Isten) igazságosságának szolgálata. Sőt, ami ott dicsőséges volt, ennek túláradó dicsőségéhez képest valójában nem is dicsőséges. Ha ugyanis a mulandó oly dicsőséges volt, akkor az örökké megmaradó még sokkal dicsőségesebb.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 98,5.6.7.8.9",
+                    "response": "Szent vagy, Urunk, * szent vagy, Istenünk!",
+                    "responseRef": "9c. vers",
+                    "tone": "2",
+                    "verses": [
+                        "Magasztaljátok az Urat, Istenünket, † boruljatok le lábának zsámolya előtt, * mert ő valóban Szent.",
+                        "Ott van Mózes és Áron is papjai között, † és Sámuel azok között, akik nevét segítségül hívják; * az Úrhoz kiáltottak, és ő meghallgatta őket.",
+                        "A felhőoszlopból beszélt hozzájuk. * Végzéseit és parancsait megtartották, amelyeket rájuk bízott.",
+                        "Urunk, Istenünk, te meghallgattad őket, † türelmes Istenük voltál, * bár bűneiket megtoroltad.",
+                        "Magasztaljátok az Urat, Istenünket, † és boruljatok le szent hegyén, * mert szent az Úr, a mi Istenünk."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Szent vagy, Urunk, * szent vagy, Istenünk!</b> (9c. vers. - 2. tónus.)<br>\nElőénekes: Magasztaljátok az Urat, Istenünket, † boruljatok le lábának zsámolya előtt, * mert ő valóban Szent.<br>\nHívek: <b>Szent vagy, Urunk, * szent vagy, Istenünk!</b><br>\nE: Ott van Mózes és Áron is papjai között, † és Sámuel azok között, akik nevét segítségül hívják; * az Úrhoz kiáltottak, és ő meghallgatta őket.<br>\nH: <b>Szent vagy, Urunk, * szent vagy, Istenünk!</b><br>\nE: A felhőoszlopból beszélt hozzájuk. * Végzéseit és parancsait megtartották, amelyeket rájuk bízott.<br>\nH: <b>Szent vagy, Urunk, * szent vagy, Istenünk!</b><br>\nE: Urunk, Istenünk, te meghallgattad őket, † türelmes Istenük voltál, * bár bűneiket megtoroltad.<br>\nH: <b>Szent vagy, Urunk, * szent vagy, Istenünk!</b><br>\nE: Magasztaljátok az Urat, Istenünket, † és boruljatok le szent hegyén, * mert szent az Úr, a mi Istenünk.<br>\nH: <b>Szent vagy, Urunk, * szent vagy, Istenünk!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Zsolt 24,4b.5a",
+                    "text": "Taníts meg ösvényeidre, Uram, * igazságod szerint vezess engem! Zsolt 24,4b.5a – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Taníts meg ösvényeidre, Uram, * igazságod szerint vezess engem!",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 5,17-19",
+                    "teaser": "Jézus beteljesíti az Ószövetség tanításait és parancsait. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Jézus a hegyi beszédben ezt mondta tanítványainak:<br>\nNe gondoljátok, hogy azért jöttem, hogy megszüntessem a törvényt vagy a prófétákat. Nem megszüntetni jöttem, hanem tökéletessé tenni. Bizony, mondom nektek, amíg az ég és föld el nem múlik, nem vész el a törvényből egy í betű sem, sőt egy vessző sem, amíg minden be nem teljesedik. Aki tehát csak egyet is eltöröl akár a legkisebb parancsok közül is, és úgy tanítja az embereket, azt nagyon kicsinek fogják hívni a mennyek országában. És mindaz, aki megtartja és tanítja őket, igen nagy lesz a mennyek országában.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

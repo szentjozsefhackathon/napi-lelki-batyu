@@ -166,6 +166,358 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-07-15",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "15",
+            "dayofWeek": 3,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "8",
+            "required": "1",
+            "name": "Szent Bonaventura, püspök és egyháztanító az I. Rendből",
+            "readingsBreviarId": "15.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "ünnep",
+            "title": "Szent Bonaventura, püspök és egyháztanító az I. Rendből (ünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "2",
+                    "#text": "lelkipásztorok – püspökök"
+                },
+                {
+                    "@Id": "4",
+                    "#text": "egyháztanítók"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "readingsId": "07-15",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Szent Bonaventura, püspök és egyháztanító az I. Rendből; ünnep."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Ef 3,14-19",
+                    "teaser": "Adja meg az Atyaisten, hogy megismerhessétek Krisztusnak minden értelmet meghaladó szeretetét. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak az efezusiakhoz írt leveléből ",
+                    "text": "Testvéreim!<br>\nMeghajtom térdemet az Atya előtt: tőle származik minden közösség az égben és a földön. Adja meg nektek dicsőségének gazdagsága szerint, hogy Lelke által megerősödjetek benső emberré, hogy a hittel Krisztus lakjék szívetekben, s gyökeret verjetek és alapot vessetek a szeretetben. Akkor majd fel tudjátok fogni az összes szenttel együtt, mi a szélesség és a hosszúság, a magasság és a mélység; megismeritek Krisztusnak minden értelmet meghaladó szeretetét, és beteltek az Isten egész teljességével.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,9.10.11.12.13.14",
+                    "response": "Én Uram, Istenem, * taníts meg igazságaidra engem!",
+                    "responseRef": "12b. vers",
+                    "tone": null,
+                    "verses": [
+                        "Hogyan tisztíthatja meg útját az ifjú? * Úgy, hogy megtartja tanításodat.<br>\nEgész szívemből téged kereslek, * ne engedd, hogy parancsaidtól eltérjek.",
+                        "Szívem mélyére rejtem szavadat, * nehogy vétkezzem ellened.<br>\nÁldott vagy, Uram, Istenem, * taníts meg igazságaidra engem!",
+                        "Elsorolom ajkammal * szádnak minden rendelését.<br>\nVégzéseid útján nagyobb örömre találok, * mint bármilyen gazdagságban."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b> (12b. vers.)<br>\nElőénekes: Hogyan tisztíthatja meg útját az ifjú? * Úgy, hogy megtartja tanításodat.<br>\nEgész szívemből téged kereslek, * ne engedd, hogy parancsaidtól eltérjek.<br>\nHívek: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b><br>\nE: Szívem mélyére rejtem szavadat, * nehogy vétkezzem ellened.<br>\nÁldott vagy, Uram, Istenem, * taníts meg igazságaidra engem!<br>\nH: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b><br>\nE: Elsorolom ajkammal * szádnak minden rendelését.<br>\nVégzéseid útján nagyobb örömre találok, * mint bármilyen gazdagságban.<br>\nH: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 23,9b.10b",
+                    "text": "Egy a ti Atyátok, a mennyei, * és egy a ti tanítótok, a Krisztus. Mt 23,9b.10b – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Egy a ti Atyátok, a mennyei, * és egy a ti tanítótok, a Krisztus.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 23,8-12",
+                    "teaser": "Aki legnagyobb köztetek, legyen a szolgátok. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben Jézus így beszélt a tanítványokhoz:<br>\n„Ti ne hívassátok magatokat mesternek, mert egy a ti Mesteretek, ti pedig mindnyájan testvérek vagytok. De atyának se hívjatok senkit a földön, mert egy a ti Atyátok, a mennyei. És tanítónak se hívassátok magatokat, hisz egy a ti tanítótok: Krisztus. Aki a legnagyobb köztetek, az legyen a többi szolgája. Aki önmagát felmagasztalja, azt megalázzák, és aki önmagát megalázza, azt felmagasztalják.”",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                [
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "32. A PÁPÁKRÓL VAGY LELKIPÁSZTOROKRÓL",
+                        "text": "Pap: Kérjük, testvéreim, Krisztus Urunkat, a jó Pásztort, hogy mutassa meg szeretetét irántunk, és hallgassa meg kéréseinket!<br>\n<br>\nLektor: 1. Urunk, te vagy a pásztorok fejedelme: ne hagyd Egyházadat szent és kiváló lelkipásztorok nélkül!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Aki nyájadat Péterre és utódaira bíztad, add, hogy N. pápánk az apostoli lelkű szent főpapok nyomdokait kövesse!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Aki jóságosan tanítod és neveled a népeket, ne engedd, hogy a világ elveszítse érzékét a lelki táplálék iránt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Aki ismered tieidet, ne engedd, hogy egy is elvesszen azok közül, akikért véredet ontottad!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                        "intro": "Kérjük, testvéreim, Krisztus Urunkat, a jó Pásztort, hogy mutassa meg szeretetét irántunk, és hallgassa meg kéréseinket!",
+                        "prayers": [
+                            "Urunk, te vagy a pásztorok fejedelme: ne hagyd Egyházadat szent és kiváló lelkipásztorok nélkül!",
+                            "Aki nyájadat Péterre és utódaira bíztad, add, hogy N. pápánk az apostoli lelkű szent főpapok nyomdokait kövesse!",
+                            "Aki jóságosan tanítod és neveled a népeket, ne engedd, hogy a világ elveszítse érzékét a lelki táplálék iránt!",
+                            "Aki ismered tieidet, ne engedd, hogy egy is elvesszen azok közül, akikért véredet ontottad!",
+                            "Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!",
+                            "Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!"
+                        ],
+                        "outro": "Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.",
+                        "propria": "szentek könyörgéseiből"
+                    },
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "33. AZ EGYHÁZTANÍTÓKRÓL",
+                        "text": "Pap: Kérjük, testvéreim, a mindenható Istent, minden világosság Atyját, hogy teljesítse igazságra éhező és szomjazó hívei kéréseit!<br>\n<br>\nLektor: 1. Adj, Urunk, Egyházadnak bölcs tanítókat és apostoli lelkületű hithirdetőket, hogy a világ egyre jobban megismerje szent Fiad evangéliumát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, hogy megszűnjék az írástudatlanság a földön, és a Szentírás ismeretében is gyarapodjanak a népek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Támassz hívő szakembereket az emberi tudás minden ágában neved dicsőségére és a lelkek javára!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, hogy a szülők meg ne feledkezzenek ígéretükről, amelyet megkeresztelt gyermekeik vallásos nevelésére tettek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Ne engedd, hogy világi tanulmányainkban előre haladva elhanyagoljuk a szentek tudományát: az imádságos lelkületet és az emberszeretet gyakorlását!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Nyisd meg az igazság kapuit N. testvérünknek és minden megholt hívednek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Istenünk, te kiapadhatatlan fényességben lakozol. Gyarapítsd híveidet minden ismeretben, és add meg nekik Szentlelked segítségét, hogy életükkel tanúskodjanak a te igazságodról! Krisztus, a mi Urunk által.<br>\nHívek: Ámen.",
+                        "intro": "Kérjük, testvéreim, a mindenható Istent, minden világosság Atyját, hogy teljesítse igazságra éhező és szomjazó hívei kéréseit!",
+                        "prayers": [
+                            "Adj, Urunk, Egyházadnak bölcs tanítókat és apostoli lelkületű hithirdetőket, hogy a világ egyre jobban megismerje szent Fiad evangéliumát!",
+                            "Add, hogy megszűnjék az írástudatlanság a földön, és a Szentírás ismeretében is gyarapodjanak a népek!",
+                            "Támassz hívő szakembereket az emberi tudás minden ágában neved dicsőségére és a lelkek javára!",
+                            "Add, hogy a szülők meg ne feledkezzenek ígéretükről, amelyet megkeresztelt gyermekeik vallásos nevelésére tettek!",
+                            "Ne engedd, hogy világi tanulmányainkban előre haladva elhanyagoljuk a szentek tudományát: az imádságos lelkületet és az emberszeretet gyakorlását!",
+                            "Nyisd meg az igazság kapuit N. testvérünknek és minden megholt hívednek!"
+                        ],
+                        "outro": "Istenünk, te kiapadhatatlan fényességben lakozol. Gyarapítsd híveidet minden ismeretben, és add meg nekik Szentlelked segítségét, hogy életükkel tanúskodjanak a te igazságodról! Krisztus, a mi Urunk által.",
+                        "propria": "szentek könyörgéseiből"
+                    }
+                ]
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": ""
+        },
+        {
+            "dateISO": "2026-07-15",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "15",
+            "dayofWeek": 3,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "13",
+            "required": "1",
+            "name": "évközi idő 15. hét, szerda",
+            "readingsBreviarId": "15C3",
+            "volumeOfBreviary": "III",
+            "celebrationType": "köznap",
+            "title": "évközi idő 15. hét, szerda",
+            "colorId": "3",
+            "colorText": "zöld",
+            "comunia": null,
+            "local": {
+                "scope": "közösség",
+                "id": "schp",
+                "who": [
+                    "Piaristák"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK153Szerda",
+            "readingsId": "EVK153Szerda",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Piaristák: évközi idő 15. hét, szerda; köznap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Iz 10,5-7.13-16",
+                    "teaser": "Isten a pogányokat is eszközül használja, hogy nevelje választott népét. ",
+                    "title": "OLVASMÁNY Izajás próféta könyvéből",
+                    "text": "Ezt mondja az Úr: Jaj, Asszíriának, haragom vesszejének; az ő kezére bíztam fenyítő parancsomat.<br>\nElküldtem őt a hűtlen nemzet ellen, parancsot adtam neki a nép ellen, amelyre haragszom,\nhogy zsákmányoljon, fosztogasson, és eltapossa, mint az út sarát.<br>\nDe Asszíria téved, hogyha elbizakodik, és szíve egyre csak azon gondolkodik, hogy eltiporjon és kiirtson nem kevés nemzetet.<br>\nNagy gőgjében ugyanis így gondolkodott: „Mindezt saját erőmből vittem végbe, és mindez bölcsességem műve volt, hogy országok határait tüntettem el, nagy fejedelmek kincseit raboltam el, és trónjaikról letaszítottam királyokat.<br>\nA népek kincseire, mint valami madárfészekre, nyújtottam kezem, és amint összeszednek elhagyott tojásokat, úgy szedtem össze én a földnek kincseit.<br>\nNem volt, aki mozdítani merte volna szárnyait, vagy csipogásra merte volna nyitni száját.” Így szólt akkor az Úr: „A fejsze vajon kérkedik-e azzal szemben, aki vág vele?\nVagy nagyzol-e a fűrész azzal szemben, aki húzza azt?<br>\nTalán bizony a vessző suhogtatja-e azt, aki fölvette, és a bot emeli-e az ember karját?”\nEzért az Úr, a Seregek Ura sorvadással sújtja majd Asszíria hőseit, és emésztő tűzzel hamvasztja el gőgös dicsőségüket.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 93,5-6.7-8.9-10.14-15",
+                    "response": "Urunk, Istenünk * nem hagyja el az ő népét.",
+                    "responseRef": "14a. vers",
+                    "tone": "2",
+                    "verses": [
+                        "Uram, megalázzák népedet, * sanyargatják örökségedet.<br>\nÖzvegyet és jövevényt megölnek, * és árvákat legyilkolnak.",
+                        "Azt mondják: „Ezt nem látja az Úr, * ezt nem veszi észre Jákob Istene.”<br>\nÉrtsétek meg végre, ti, balgák a nép között; * ti, esztelenek, mikor tértek észre?",
+                        "Aki fület teremt, az nem hallana, * aki formálta szemünket, az ne látna?<br>\nAki népeket fenyít, az ne büntetne, * ő, aki bölcsességre oktatja az embert?",
+                        "Az Úr nem taszítja el népét, * és nem hagyja el örökségét,<br>\nmert igazságos lesz az ítélet, * és azt követi minden igaz szívű."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Urunk, Istenünk * nem hagyja el az ő népét.</b> (14a. vers. - 2. tónus.)<br>\nElőénekes: Uram, megalázzák népedet, * sanyargatják örökségedet.<br>\nÖzvegyet és jövevényt megölnek, * és árvákat legyilkolnak.<br>\nHívek: <b>Urunk, Istenünk * nem hagyja el az ő népét.</b><br>\nE: Azt mondják: „Ezt nem látja az Úr, * ezt nem veszi észre Jákob Istene.”<br>\nÉrtsétek meg végre, ti, balgák a nép között; * ti, esztelenek, mikor tértek észre?<br>\nH: <b>Urunk, Istenünk * nem hagyja el az ő népét.</b><br>\nE: Aki fület teremt, az nem hallana, * aki formálta szemünket, az ne látna?<br>\nAki népeket fenyít, az ne büntetne, * ő, aki bölcsességre oktatja az embert?<br>\nH: <b>Urunk, Istenünk * nem hagyja el az ő népét.</b><br>\nE: Az Úr nem taszítja el népét, * és nem hagyja el örökségét,<br>\nmert igazságos lesz az ítélet, * és azt követi minden igaz szívű.<br>\nH: <b>Urunk, Istenünk * nem hagyja el az ő népét.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Vö. Mt 11,25",
+                    "text": "Áldalak téged, Atyám, mennynek és földnek Istene, * mert feltártad a kicsinyeknek országod titkait. Vö. Mt 11,25 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Áldalak téged, Atyám, mennynek és földnek Istene, * mert feltártad a kicsinyeknek országod titkait.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 11,25-27",
+                    "teaser": "Istent és az ő igazságait csak jóakaratú, alázatos emberek ismerhetik meg. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Abban az időben Jézus így fejezte be tanítását:<br>\nMagasztallak téged, Atyám, ég és föld Ura, mert elrejtetted mindezt a bölcsek és okosak elől, és kinyilatkoztattad a kicsinyeknek! Igen, Atyám, így tetszett ez neked! Az én Atyám mindent átadott nekem, és nem ismeri a Fiút senki más, csak az Atya, s az Atyát sem ismeri más, csak a Fiú, és akinek a Fiú ki akarja nyilatkoztatni.",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "kezdőének",
+                    "text": "Igazságban jelenek meg színed előtt,\nbetölt engem a te dicsőséged. (Vö. Zsolt 16,15)",
+                    "title": null,
+                    "propria": "évközi 15. vasárnap"
+                },
+                {
+                    "short_title": "könyörgés",
+                    "text": "Istenünk, te megmutatod igazságod fényét a tévelygőknek,\nhogy visszataláljanak a helyes útra.\nAdd meg mindazoknak,\nakik a keresztény hitet vallják,\nhogy elutasítsák, ami ellenkezik ezzel a névvel,\nés törekedjenek arra, ami méltó hozzá.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké.",
+                    "title": null,
+                    "propria": "évközi 15. vasárnap"
+                },
+                {
+                    "short_title": "felajánló könyörgés",
+                    "text": "Urunk, Istenünk, fogadd szívesen\nkönyörgő Egyházad áldozati adományait,\nés add,\nhogy életünk megszentelésére részesedjünk belőlük.\nKrisztus, a mi Urunk által.",
+                    "title": null,
+                    "propria": "évközi 15. vasárnap"
+                },
+                {
+                    "short_title": "áldozási ének",
+                    "text": "A veréb is otthont talál magának,\nés fészket a gerle, ahová fiait helyezze:\na te oltárodnál, Seregek Ura, én Királyom és Istenem!\nBoldogok, akik házadban laknak,\nés téged örökké magasztalnak. (Vö. Zsolt 83,4-5)\n<br><i>Vagy</i><br>\nAki eszi az én testemet és issza az én véremet,\naz bennem marad, és én őbenne – mondja az Úr. (Jn 6,56)",
+                    "title": null,
+                    "propria": "évközi 15. vasárnap"
+                },
+                {
+                    "short_title": "áldozás utáni könyörgés",
+                    "text": "Részesültünk ajándékaidban, Urunk, Istenünk.\nKérve kérünk,\nhogy valahányszor megünnepeljük ezt a misztériumot,\nnövekedjék bennünk üdvösségszerző kegyelmed.\nKrisztus, a mi Urunk által.",
+                    "title": null,
+                    "propria": "évközi 15. vasárnap"
+                },
+                [
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "Köznapokra évközi időre I. (szerda)",
+                        "intro": "Kérjük, testvéreim, teljes szívünkből a mindenható Atyaistent, aki azt akarja, hogy minden ember üdvözüljön, és az igazság ismeretére jusson!",
+                        "prayers": [
+                            "Hogy kegyelmével gazdagítsa és állandóan vezesse az Anyaszentegyházat, kérjük Urunkat!",
+                            "Hogy Egyházában kegyelmi ajándékaival elárassza a püspököket, a papokat és a szerzeteseket, kérjük Urunkat!",
+                            "Hogy elvezesse az Anyaszentegyházba mindazokat, akik még nem hisznek Krisztusban, kérjük Urunkat!",
+                            "Hogy vezérelje az államférfiakat a népek jogainak védelmében és boldogulásuk munkálásában, kérjük Urunkat!",
+                            "Hogy minket szeretetének igaz tanúivá tegyen az emberek előtt, kérjük Urunkat!",
+                            "(Hogy N. testvérünknek [nővérünknek], akiért a szentmisét bemutatjuk, adja meg az örök világosságot és boldogító istenlátást, kérjük Urunkat!)"
+                        ],
+                        "outro": "Urunk, Istenünk! Jusson el könyörgésünk felséges trónod elé! Ne legyen eredménytelen, hanem nyerjen meghallgatást! Krisztus, a mi Urunk által."
+                    },
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "Köznapokra évközi időre II. (szerda)",
+                        "intro": "Imádkozzunk Urunkhoz, Istenünkhöz, hogy segítse és oltalmazza Egyházát, amelyért szent Fia életét áldozta!",
+                        "prayers": [
+                            "Krisztus Egyházának egységéért, békéjéért és szüntelen növekedéséért, kérjük Urunkat!",
+                            "Az Egyház pásztoraiért: a Szentatyáért, a püspökökért és papokért, kérjük Urunkat!",
+                            "A hívek közösségéért: a családokért, a szülőkért és a gyermekekért, az öregekért és a betegekért, kérjük Urunkat!",
+                            "A hűségesekért, hogy a jó úton maradjanak, kérjük Urunkat!",
+                            "A bűnösökért, hogy bűnbánatot tartsanak és megtérjenek, kérjük Urunkat!",
+                            "(Elhunyt N. testvérünkért [nővérünkért], hogy Jézus kegyelméből a földi élet után Isten örök országába eljusson, kérjük Urunkat!)"
+                        ],
+                        "outro": "Üdvözítő Istenünk, add, hogy a föld sója és a világ világossága legyünk és így hiteles tanúságot tegyünk rólad az emberek előtt. Krisztus, a mi Urunk által."
+                    }
+                ]
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2026-07-15",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "15",
+            "dayofWeek": 3,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Pirrotti Szent Pompilius, áldozópap",
+            "readingsBreviarId": "15.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Pirrotti Szent Pompilius, áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "schp",
+                "who": [
+                    "Piaristák"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK153Szerda",
+            "readingsId": "07-15",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Piaristák: Pirrotti Szent Pompilius, áldozópap; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Iz 10,5-7.13-16",
+                    "teaser": "Isten a pogányokat is eszközül használja, hogy nevelje választott népét. ",
+                    "title": "OLVASMÁNY Izajás próféta könyvéből",
+                    "text": "Ezt mondja az Úr: Jaj, Asszíriának, haragom vesszejének; az ő kezére bíztam fenyítő parancsomat.<br>\nElküldtem őt a hűtlen nemzet ellen, parancsot adtam neki a nép ellen, amelyre haragszom,\nhogy zsákmányoljon, fosztogasson, és eltapossa, mint az út sarát.<br>\nDe Asszíria téved, hogyha elbizakodik, és szíve egyre csak azon gondolkodik, hogy eltiporjon és kiirtson nem kevés nemzetet.<br>\nNagy gőgjében ugyanis így gondolkodott: „Mindezt saját erőmből vittem végbe, és mindez bölcsességem műve volt, hogy országok határait tüntettem el, nagy fejedelmek kincseit raboltam el, és trónjaikról letaszítottam királyokat.<br>\nA népek kincseire, mint valami madárfészekre, nyújtottam kezem, és amint összeszednek elhagyott tojásokat, úgy szedtem össze én a földnek kincseit.<br>\nNem volt, aki mozdítani merte volna szárnyait, vagy csipogásra merte volna nyitni száját.” Így szólt akkor az Úr: „A fejsze vajon kérkedik-e azzal szemben, aki vág vele?\nVagy nagyzol-e a fűrész azzal szemben, aki húzza azt?<br>\nTalán bizony a vessző suhogtatja-e azt, aki fölvette, és a bot emeli-e az ember karját?”\nEzért az Úr, a Seregek Ura sorvadással sújtja majd Asszíria hőseit, és emésztő tűzzel hamvasztja el gőgös dicsőségüket.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 93,5-6.7-8.9-10.14-15",
+                    "response": "Urunk, Istenünk * nem hagyja el az ő népét.",
+                    "responseRef": "14a. vers",
+                    "tone": "2",
+                    "verses": [
+                        "Uram, megalázzák népedet, * sanyargatják örökségedet.<br>\nÖzvegyet és jövevényt megölnek, * és árvákat legyilkolnak.",
+                        "Azt mondják: „Ezt nem látja az Úr, * ezt nem veszi észre Jákob Istene.”<br>\nÉrtsétek meg végre, ti, balgák a nép között; * ti, esztelenek, mikor tértek észre?",
+                        "Aki fület teremt, az nem hallana, * aki formálta szemünket, az ne látna?<br>\nAki népeket fenyít, az ne büntetne, * ő, aki bölcsességre oktatja az embert?",
+                        "Az Úr nem taszítja el népét, * és nem hagyja el örökségét,<br>\nmert igazságos lesz az ítélet, * és azt követi minden igaz szívű."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Urunk, Istenünk * nem hagyja el az ő népét.</b> (14a. vers. - 2. tónus.)<br>\nElőénekes: Uram, megalázzák népedet, * sanyargatják örökségedet.<br>\nÖzvegyet és jövevényt megölnek, * és árvákat legyilkolnak.<br>\nHívek: <b>Urunk, Istenünk * nem hagyja el az ő népét.</b><br>\nE: Azt mondják: „Ezt nem látja az Úr, * ezt nem veszi észre Jákob Istene.”<br>\nÉrtsétek meg végre, ti, balgák a nép között; * ti, esztelenek, mikor tértek észre?<br>\nH: <b>Urunk, Istenünk * nem hagyja el az ő népét.</b><br>\nE: Aki fület teremt, az nem hallana, * aki formálta szemünket, az ne látna?<br>\nAki népeket fenyít, az ne büntetne, * ő, aki bölcsességre oktatja az embert?<br>\nH: <b>Urunk, Istenünk * nem hagyja el az ő népét.</b><br>\nE: Az Úr nem taszítja el népét, * és nem hagyja el örökségét,<br>\nmert igazságos lesz az ítélet, * és azt követi minden igaz szívű.<br>\nH: <b>Urunk, Istenünk * nem hagyja el az ő népét.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Vö. Mt 11,25",
+                    "text": "Áldalak téged, Atyám, mennynek és földnek Istene, * mert feltártad a kicsinyeknek országod titkait. Vö. Mt 11,25 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Áldalak téged, Atyám, mennynek és földnek Istene, * mert feltártad a kicsinyeknek országod titkait.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 11,25-27",
+                    "teaser": "Istent és az ő igazságait csak jóakaratú, alázatos emberek ismerhetik meg. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Abban az időben Jézus így fejezte be tanítását:<br>\nMagasztallak téged, Atyám, ég és föld Ura, mert elrejtetted mindezt a bölcsek és okosak elől, és kinyilatkoztattad a kicsinyeknek! Igen, Atyám, így tetszett ez neked! Az én Atyám mindent átadott nekem, és nem ismeri a Fiút senki más, csak az Atya, s az Atyát sem ismeri más, csak a Fiú, és akinek a Fiú ki akarja nyilatkoztatni.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

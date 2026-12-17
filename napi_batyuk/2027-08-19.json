@@ -148,6 +148,93 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-08-19",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "20",
+            "dayofWeek": 4,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Szent Lajos, püspök az I. Rendből",
+            "readingsBreviarId": "19.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Szent Lajos, püspök az I. Rendből",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "2",
+                    "#text": "lelkipásztorok – püspökök"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK204Csutortok",
+            "readingsId": "08-19",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Szent Lajos, püspök az I. Rendből; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bír 11,29-39a",
+                    "teaser": "Isten feltétlen Ura minden életnek.<br>A neki tett fogadalom halálosan komoly következményekkel jár.<br>Ez a szinte könyörtelen ősi hit nyilvánul meg Jefte fogadalmában. ",
+                    "title": "OLVASMÁNY a Bírák könyvéből",
+                    "text": "A bírák korában történt. – Az Úr lelke meghívta Jeftét, hogy népének vezére legyen. Ő harcosokat toborzott honfitársai közül, akikkel a pogány ammoniták ellen vonult, és fogadalmat tett az Úrnak: Ha az ammoniták népét most legyőzöm, és harcaimból békességgel hazaérkezem, aki házamból először szembejön velem, azt hálaáldozatul az Úrnak szentelem!<br>\nJefte kivonult a pogány ammoniták ellen, és az Úr győzelemre is segítette őt. Súlyos vereséget mért rájuk, úgyhogy mintegy húsz városon keresztül űzte őket, egészen a szőlőhegyeken túl fekvő Abal városáig. A választott nép fiai ekkor ennyire megalázták az ammonitákat.<br>\nAmikor azután Jefte hazatért, eléje jött egyetlen leánya, hogy zeneszó mellett tánccal köszöntse őt. Más gyermeke nem is volt. Ennek láttán Jefte megszaggatta ruháit, és így siránkozott: Jaj, nekem, leányom!<br>\nJöttöddel balszerencsét hozol rám, a porba taszítottál.<br>\nMert amit megfogadtam s az Úrnak adtam: megmásíthatatlan!<br>\nA leány erre így válaszolt: Ha fogadalmat tettél, atyám, állnod kell szavad!<br>\nTedd velem, amit fogadtál, hiszen megadta az Úr, hogy legyőzd elnyomóidat, az ammonitákat!<br>\nEzután így folytatta: Csak egyetlen kérésemet teljesítsd, atyám: Két hónapra hadd vonuljak a hegyek közé társnőimmel, hogy elsirassam hajadon sorsomat: (férj és gyermek nélküli halálomat!)\nApja el is bocsátotta őt két hónapra. Az pedig leánytársaival kivonult a hegyekbe, hogy elsirassa szomorú hajadon sorsát. Két hónap múlva visszatért atyjához, aki teljesítette fogadalmát.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 39,5.7-8a.8b-9.10",
+                    "response": "Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.",
+                    "responseRef": "Vö. 8a. és 9a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Boldog, aki bizalmát az Úrba veti, * és mit sem vár az álnok embertől.",
+                        "Sem véres, sem ételáldozat nem kellett neked, * fülemet azonban megnyitottad.<br>\nNem követeltél égő- és engesztelő áldozatot, * így szóltam akkor: „Íme, eljövök.”",
+                        "A könyvtekercsben rólam írva áll, * hogy akaratodat teljesítsem.<br>\nErre vágyom, Istenem, * törvényed szívemet örömmel tölti el.",
+                        "Igazságodat hirdetem a nagy közösségben, * ajkam el nem hallgat, Uram, jól tudod."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.</b> (Vö. 8a. és 9a. vers.)<br>\nElőénekes: Boldog, aki bizalmát az Úrba veti, * és mit sem vár az álnok embertől.<br>\nHívek: <b>Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.</b><br>\nE: Sem véres, sem ételáldozat nem kellett neked, * fülemet azonban megnyitottad.<br>\nNem követeltél égő- és engesztelő áldozatot, * így szóltam akkor: „Íme, eljövök.”<br>\nH: <b>Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.</b><br>\nE: A könyvtekercsben rólam írva áll, * hogy akaratodat teljesítsem.<br>\nErre vágyom, Istenem, * törvényed szívemet örömmel tölti el.<br>\nH: <b>Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.</b><br>\nE: Igazságodat hirdetem a nagy közösségben, * ajkam el nem hallgat, Uram, jól tudod.<br>\nH: <b>Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Zsolt 94,8ab",
+                    "text": "Bár hallgatnátok ma Isten szavára! * Ne legyetek többé keményszívűek! Zsolt 94,8ab – 12. tónus.",
+                    "tone": "12",
+                    "teaser": "Bár hallgatnátok ma Isten szavára! * Ne legyetek többé keményszívűek!",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 22,1-14",
+                    "teaser": "Isten mindenkit meghív az Egyházba és az örök üdvösségre. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Abban az időben Jézus ismét példabeszédekben szólt a főpapokhoz és a nép véneihez: A mennyek országa olyan, mint amikor egy király menyegzőt rendezett a fiának. Elküldte szolgáit, hogy szóljanak a meghívottaknak, jöjjenek a menyegzőre. Ők azonban nem akartak jönni. Erre más szolgákat küldött: „Mondjátok meg a meghívottaknak: Íme, a lakomát elkészítettem. Ökreim és hizlalt állataim leöltem. Minden készen áll, jöjjetek a menyegzőre!” De azok mindezzel mit sem törődve szétszéledtek: az egyik a földjére ment, a másik az üzlete után nézett. A többiek pedig a szolgáknak estek: összeverték, sőt meg is ölték őket. A király nagy haragra lobbant. Elküldte seregeit, és felkoncoltatta a gyilkosokat, városukat pedig felégette. Azután így szólt a szolgákhoz: „A menyegző kész, de a meghívottak nem voltak rá méltók. Menjetek hát ki az útkereszteződésekre, és akit csak találtok, hívjátok el a menyegzőre!” A szolgák kimentek az utakra és összeszedtek mindenkit, akit csak találtak, gonoszokat és jókat egyaránt. A lakodalmas ház megtelt vendégekkel.<br>\nAmikor a király bejött, hogy megszemlélje a vendégeket, meglátott köztük egy embert, aki nem volt menyegzős ruhába öltözve. Megszólította: „Barátom, hogy jöhettél be ide, ha nincs menyegzős ruhád?” De az csak hallgatott. Erre a király megparancsolta a szolgáknak: „Kezét-lábát kötözzétek meg, és dobjátok ki a külső sötétségre! Ott sírás lesz és fogcsikorgatás!”<br>\nSokan vannak a meghívottak, de kevesen a választottak!",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

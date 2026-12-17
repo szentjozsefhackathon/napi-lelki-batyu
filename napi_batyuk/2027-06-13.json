@@ -127,6 +127,178 @@
             "dayOfPenance": 0,
             "gloria": "Dicsőség",
             "credo": "Hitvallás van"
+        },
+        {
+            "dateISO": "2027-06-13",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "11",
+            "dayofWeek": 0,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "4",
+            "required": "1",
+            "name": "Pasarét: a templom búcsúünnepe (Páduaui Szent Antal)",
+            "readingsBreviarId": "13.6.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "főünnep",
+            "title": "Pasarét: a templom búcsúünnepe (Páduaui Szent Antal) (főünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "23",
+                    "#text": "templomszentelés"
+                }
+            ],
+            "local": {
+                "scope": "templom",
+                "id": "ofm",
+                "who": [
+                    "Pasarét"
+                ],
+                "note": "ferencesek temploma"
+            },
+            "celebrationKey": 1,
+            "readingsId": "06-13",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Pasarét: A templom búcsúünnepe (Páduaui Szent Antal), ferencesek temploma; főünnep."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Iz 61,1-3a",
+                    "teaser": "Az Úr kent föl engem, hogy örömhírt vigyek a szegényeknek. ",
+                    "title": "OLVASMÁNY Izajás próféta könyvéből\t",
+                    "text": "A próféta így beszél: Az Úr Lelke nyugszik rajtam, mert az Úr kent föl engem. Elküldött, hogy örömhírt vigyek a szegényeknek, és meggyógyítsam a megtört szívűeket; hogy hirdessem az Úr kegyelmének esztendejét, és Istenünk bosszújának napját; hogy megvigasztaljam mind a gyászolókat, és koszorút adjak Sion gyászolóinak a hamu helyébe, örömnek olaját a gyászruha helyett, a szomorúság lelke helyett meg ünnepi öröméneket. ",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 88,2-3.4-5.21-22.25 és 27",
+                    "response": "Hadd énekeljem örökké * Urunknak irgalmas jóságát.",
+                    "responseRef": "Vö. 2. vers",
+                    "tone": null,
+                    "verses": [
+                        "A Úr irgalmáról éneklek örökkön-örökké, * hűségedet nemzedékről nemzedékre hirdeti ajkam.<br>\nÍgy szóltál: † „Irgalmam szilárdan áll mindörökké.” * Valóban, a te hűséged erős, miként a mennybolt.",
+                        "Választottammal szövetséget kötöttem, * megesküdtem szolgámnak, Dávidnak.<br>\nMegerősítem ivadékodat örökre, * és megszilárdítom trónodat nemzedékről nemzedékre.",
+                        "Kiválasztottam szolgámat, Dávidot, * szent olajommal felkentem.<br>\nBiztos támasza kezem lesz, * karom teszi őt erőssé.",
+                        "Vele lesz hűségem és kegyelmem, * magasra emelkedik feje az én nevemben.<br>\nÍgy szólít majd engem: † „Atyám vagy nékem, * Istenem és üdvöm sziklája.”"
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Hadd énekeljem örökké * Urunknak irgalmas jóságát.</b> (Vö. 2. vers.)<br>\nElőénekes: A Úr irgalmáról éneklek örökkön-örökké, * hűségedet nemzedékről nemzedékre hirdeti ajkam.<br>\nÍgy szóltál: † „Irgalmam szilárdan áll mindörökké.” * Valóban, a te hűséged erős, miként a mennybolt.<br>\nHívek: <b>Hadd énekeljem örökké * Urunknak irgalmas jóságát.</b><br>\nE: Választottammal szövetséget kötöttem, * megesküdtem szolgámnak, Dávidnak.<br>\nMegerősítem ivadékodat örökre, * és megszilárdítom trónodat nemzedékről nemzedékre.<br>\nH: <b>Hadd énekeljem örökké * Urunknak irgalmas jóságát.</b><br>\nE: Kiválasztottam szolgámat, Dávidot, * szent olajommal felkentem.<br>\nBiztos támasza kezem lesz, * karom teszi őt erőssé.<br>\nH: <b>Hadd énekeljem örökké * Urunknak irgalmas jóságát.</b><br>\nE: Vele lesz hűségem és kegyelmem, * magasra emelkedik feje az én nevemben.<br>\nÍgy szólít majd engem: † „Atyám vagy nékem, * Istenem és üdvöm sziklája.”<br>\nH: <b>Hadd énekeljem örökké * Urunknak irgalmas jóságát.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Lk 4,18",
+                    "text": "Az Úr elküldött engem, hogy a szegényeknek örömhírt vigyek, * és a bűn rabjainak szabad életet hirdessek. Lk 4,18 – 7 b. tónus.",
+                    "tone": "7 b",
+                    "teaser": "Az Úr elküldött engem, hogy a szegényeknek örömhírt vigyek, * és a bűn rabjainak szabad életet hirdessek.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 10,1-9",
+                    "teaser": "Az aratnivaló sok, a munkás pedig kevés. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Az apostolok kiválasztása után Jézus kiválasztott más hetvenkét tanítványt, és elküldte őket kettesével maga előtt minden városba és helységbe, ahová menni szándékozott.\nÍgy szólt hozzájuk: „Az aratnivaló sok, de a munkás kevés. Kérjétek hát az aratás Urát, küldjön munkásokat aratásába.<br>\nMenjetek! Úgy küldelek titeket, mint bárányokat a farkasok közé. Ne vigyetek magatokkal se erszényt, se tarisznyát, se sarut. Az úton senkit se köszöntsetek.<br>\nHa betértek egy házba, először is ezt mondjátok: »Békesség e háznak!« Ha békesség fia lakik ott, rászáll a ti békességtek, ha nem, visszaszáll rátok. Maradjatok ugyanabban a házban, és azt egyétek és igyátok, amijük van. Mert méltó a munkás a maga bérére. Ne járjatok házról házra.<br>\nHa egy városba érkeztek, és szívesen látnak titeket, egyétek, amit elétek adnak. Gyógyítsátok meg ott a betegeket, és hirdessétek: »Elérkezett hozzátok az Isten országa!«”",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                [
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "33. AZ EGYHÁZTANÍTÓKRÓL",
+                        "text": "Pap: Kérjük, testvéreim, a mindenható Istent, minden világosság Atyját, hogy teljesítse igazságra éhező és szomjazó hívei kéréseit!<br>\n<br>\nLektor: 1. Adj, Urunk, Egyházadnak bölcs tanítókat és apostoli lelkületű hithirdetőket, hogy a világ egyre jobban megismerje szent Fiad evangéliumát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, hogy megszűnjék az írástudatlanság a földön, és a Szentírás ismeretében is gyarapodjanak a népek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Támassz hívő szakembereket az emberi tudás minden ágában neved dicsőségére és a lelkek javára!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, hogy a szülők meg ne feledkezzenek ígéretükről, amelyet megkeresztelt gyermekeik vallásos nevelésére tettek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Ne engedd, hogy világi tanulmányainkban előre haladva elhanyagoljuk a szentek tudományát: az imádságos lelkületet és az emberszeretet gyakorlását!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Nyisd meg az igazság kapuit N. testvérünknek és minden megholt hívednek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Istenünk, te kiapadhatatlan fényességben lakozol. Gyarapítsd híveidet minden ismeretben, és add meg nekik Szentlelked segítségét, hogy életükkel tanúskodjanak a te igazságodról! Krisztus, a mi Urunk által.<br>\nHívek: Ámen.",
+                        "intro": "Kérjük, testvéreim, a mindenható Istent, minden világosság Atyját, hogy teljesítse igazságra éhező és szomjazó hívei kéréseit!",
+                        "prayers": [
+                            "Adj, Urunk, Egyházadnak bölcs tanítókat és apostoli lelkületű hithirdetőket, hogy a világ egyre jobban megismerje szent Fiad evangéliumát!",
+                            "Add, hogy megszűnjék az írástudatlanság a földön, és a Szentírás ismeretében is gyarapodjanak a népek!",
+                            "Támassz hívő szakembereket az emberi tudás minden ágában neved dicsőségére és a lelkek javára!",
+                            "Add, hogy a szülők meg ne feledkezzenek ígéretükről, amelyet megkeresztelt gyermekeik vallásos nevelésére tettek!",
+                            "Ne engedd, hogy világi tanulmányainkban előre haladva elhanyagoljuk a szentek tudományát: az imádságos lelkületet és az emberszeretet gyakorlását!",
+                            "Nyisd meg az igazság kapuit N. testvérünknek és minden megholt hívednek!"
+                        ],
+                        "outro": "Istenünk, te kiapadhatatlan fényességben lakozol. Gyarapítsd híveidet minden ismeretben, és add meg nekik Szentlelked segítségét, hogy életükkel tanúskodjanak a te igazságodról! Krisztus, a mi Urunk által.",
+                        "propria": "szentek könyörgéseiből"
+                    },
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "32. A PÁPÁKRÓL VAGY LELKIPÁSZTOROKRÓL",
+                        "text": "Pap: Kérjük, testvéreim, Krisztus Urunkat, a jó Pásztort, hogy mutassa meg szeretetét irántunk, és hallgassa meg kéréseinket!<br>\n<br>\nLektor: 1. Urunk, te vagy a pásztorok fejedelme: ne hagyd Egyházadat szent és kiváló lelkipásztorok nélkül!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Aki nyájadat Péterre és utódaira bíztad, add, hogy N. pápánk az apostoli lelkű szent főpapok nyomdokait kövesse!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Aki jóságosan tanítod és neveled a népeket, ne engedd, hogy a világ elveszítse érzékét a lelki táplálék iránt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Aki ismered tieidet, ne engedd, hogy egy is elvesszen azok közül, akikért véredet ontottad!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                        "intro": "Kérjük, testvéreim, Krisztus Urunkat, a jó Pásztort, hogy mutassa meg szeretetét irántunk, és hallgassa meg kéréseinket!",
+                        "prayers": [
+                            "Urunk, te vagy a pásztorok fejedelme: ne hagyd Egyházadat szent és kiváló lelkipásztorok nélkül!",
+                            "Aki nyájadat Péterre és utódaira bíztad, add, hogy N. pápánk az apostoli lelkű szent főpapok nyomdokait kövesse!",
+                            "Aki jóságosan tanítod és neveled a népeket, ne engedd, hogy a világ elveszítse érzékét a lelki táplálék iránt!",
+                            "Aki ismered tieidet, ne engedd, hogy egy is elvesszen azok közül, akikért véredet ontottad!",
+                            "Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!",
+                            "Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!"
+                        ],
+                        "outro": "Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.",
+                        "propria": "szentek könyörgéseiből"
+                    }
+                ]
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van"
+        },
+        {
+            "dateISO": "2027-06-13",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "11",
+            "dayofWeek": 0,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "4",
+            "required": "1",
+            "name": "Esztergom: a templom felszentelésének évfordulója",
+            "readingsBreviarId": "13.6.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "főünnep",
+            "title": "Esztergom: a templom felszentelésének évfordulója (főünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "23",
+                    "#text": "templomszentelés"
+                }
+            ],
+            "local": {
+                "scope": "templom",
+                "id": "ofm",
+                "who": [
+                    "Esztergom"
+                ],
+                "note": "ferencesek temploma"
+            },
+            "celebrationKey": 2,
+            "readingsId": "06-13",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Esztergom: A templom felszentelésének évfordulója, ferencesek temploma; főünnep."
+                },
+                {
+                    "short_title": "info",
+                    "teaser": "Olvasmányok a templomszentelés évfordulójáról.",
+                    "text": "Választható olvasmányok megtalálhatóak: Szentek miseolvasmányai (2001), 555-568. o.",
+                    "title": null
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van"
         }
     ],
     "notes": []

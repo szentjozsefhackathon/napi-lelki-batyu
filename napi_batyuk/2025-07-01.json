@@ -146,6 +146,96 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2025-07-01",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "13",
+            "dayofWeek": 2,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Realino Szent Benardin, Régis Szent János Ferenc és de Geronimo Szent Ferenc; Boldog Maunoir Julián és Boldog Baldinucci Antal, áldozópapok",
+            "readingsBreviarId": "1.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Realino Szent Benardin, Régis Szent János Ferenc és de Geronimo Szent Ferenc; Boldog Maunoir Julián és Boldog Baldinucci Antal, áldozópapok",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "14",
+                    "#text": "több lelkipásztor"
+                },
+                {
+                    "@Id": "19",
+                    "#text": "jótékonykodó férfiak"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK132Kedd",
+            "readingsId": "07-01",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Realino Szent Benardin, Régis Szent János Ferenc és de Geronimo Szent Ferenc; Boldog Maunoir Julián és Boldog Baldinucci Antal, áldozópapok; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Ter 19,15-29",
+                    "teaser": "Isten igazságos ítélete sújtja a bűnös városokat: Szodomát és Gomorrát. ",
+                    "title": "OLVASMÁNY Mózes első könyvéből",
+                    "text": "Szodoma lakóinak gonoszsága miatt virradatkor az angyalok így sürgették Lótot: „Kelj föl, vedd a feleségedet meg két lányodat, hogy el ne pusztulj te is a város gonoszsága miatt!” Amikor pedig Lót tétovázott, megragadták a kezét, meg a feleségének és a két leányának kezét is, mivel az Úr megkegyelmezett nekik.<br>\nKivezették, és a városon kívül útra bocsátották őket. Közben így szóltak Lóthoz: „Mentsd az életedet! Hátra ne tekints, és meg ne állj az egész környéken; a hegyre menekülj, hogy el ne pusztulj!”<br>\nDe Lót könyörgött: „Kérlek, Uram, ne küldj oda! Hiszen szolgád kegyelmet talált előtted, és nagy a te irgalmasságod, amelyet irántam tanúsítottál, hogy megmentsd életemet. Én nem tudok a hegyre menekülni, hátha utolér a veszedelem, és meghalok. Íme, itt ez a város a közelben, hadd fussak oda! Kicsi is, hadd meneküljek oda! Ugye valóban kicsi? És akkor életben maradok.”\nAz Úr így válaszolt neki: „Íme, ebben a dologban is meghallgatom kérésedet, és nem pusztítom el azt a várost, amelyért szólottál. Sietve menekülj oda, mert semmit se tehetek, amíg oda nem érsz.” Ezért nevezték azt a várost Szegornak, (azaz „Kicsi”-nek).<br>\nA nap éppen akkor kelt föl, amikor Lót Szegorba ért. Ekkor az Úr kénkövet és tüzet hullatott az égből Szodomára és Gomorrára. Így pusztította el ezeket a városokat és az egész környéket a városok egész lakosságával, sőt a föld növényzetével együtt. Lót felesége azonban hátratekintett, azért sóoszloppá változott.<br>\nÁbrahám kora reggel fölkelt, és arra a helyre ment, ahol korábban az Úr színe előtt állott. Odatekintett Szodoma és Gomorra felé, meg a környék egész földje felé, és látta, hogy olyan füst száll föl a földről, mint az olvasztókemence füstje.<br>\nAmikor tehát az Isten elpusztította a környék városait, megemlékezett Ábrahámról, és megmentette Lótot a pusztulástól, amikor elpusztította azokat a városokat, amelyekben Lót lakott.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 25,2-3.9-10.11-12",
+                    "response": "Jóságodat, Uram, * szüntelenül szemem előtt tartom.",
+                    "responseRef": "3a. vers",
+                    "tone": "8 G",
+                    "verses": [
+                        "Tégy próbára, Uram, vizsgálj meg engem, * tisztítsd meg szívemet-lelkemet.<br>\nSzemem előtt tartom jóságodat szüntelen, * igazságod szerint járok-kelek.",
+                        "A gonoszokkal ne ragadd el lelkem, * se életem a vérengzőkkel.<br>\nTeli az ő markuk gonoszsággal, * s vesztegető ajándékot rejt jobb kezük.",
+                        "Én azonban feddhetetlenül élek, * szabadíts meg, és könyörülj rajtam!<br>\nLábam megmarad az egyenes úton, * s a gyülekezetben áldalak, Uram!"
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Jóságodat, Uram, * szüntelenül szemem előtt tartom.</b> (3a. vers. - 8 G. tónus.)<br>\nElőénekes: Tégy próbára, Uram, vizsgálj meg engem, * tisztítsd meg szívemet-lelkemet.<br>\nSzemem előtt tartom jóságodat szüntelen, * igazságod szerint járok-kelek.<br>\nHívek: <b>Jóságodat, Uram, * szüntelenül szemem előtt tartom.</b><br>\nE: A gonoszokkal ne ragadd el lelkem, * se életem a vérengzőkkel.<br>\nTeli az ő markuk gonoszsággal, * s vesztegető ajándékot rejt jobb kezük.<br>\nH: <b>Jóságodat, Uram, * szüntelenül szemem előtt tartom.</b><br>\nE: Én azonban feddhetetlenül élek, * szabadíts meg, és könyörülj rajtam!<br>\nLábam megmarad az egyenes úton, * s a gyülekezetben áldalak, Uram!<br>\nH: <b>Jóságodat, Uram, * szüntelenül szemem előtt tartom.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Zsolt 129,5",
+                    "text": "Az Úrban remélek, * az ő igéjében reménykedem. Zsolt 129,5 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Az Úrban remélek, * az ő igéjében reménykedem.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 8,23-27",
+                    "teaser": "Jézus lecsendesíti a háborgó tengert. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Jézus egy alkalommal hajóba szállt, és tanítványai követték őt. Egyszerre csak heves vihar tört ki a tavon, úgyhogy a hullámok elborították a hajót, Jézus pedig aludt.<br>\nTanítványai odamentek hozzá, és fölkeltették: „Uram, ments meg minket! Elveszünk!” Jézus így szólt hozzájuk: „Mit féltek, kicsinyhitűek?” Aztán fölkelt, és parancsolt a szélnek meg a tengernek. Erre nagy csendesség lett.<br>\nAz emberek csodálkozva kérdezték: „Kicsoda ez, hogy még a szél és a tenger is engedelmeskedik neki?”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

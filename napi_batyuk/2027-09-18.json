@@ -283,6 +283,97 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-09-18",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "24",
+            "dayofWeek": 6,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Copertinói Szent József, pap az I. Rendből",
+            "readingsBreviarId": "18.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Copertinói Szent József, pap az I. Rendből",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                },
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK246Szombat",
+            "readingsId": "09-18",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Copertinói Szent József, pap az I. Rendből; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Tim 6,13-16",
+                    "teaser": "Őrizzük meg feddhetetlenül keresztény hivatásunkat: tegyünk tanúságot Krisztusról! ",
+                    "title": "SZENTLECKE Szent Pál apostolnak Timóteushoz írt első leveléből",
+                    "text": "Szeretett Fiam!<br>\nFelszólítalak az Isten nevében, aki mindeneket éltet, és Krisztus Jézus nevében, aki Poncius Pilátus előtt tanúságot tett az igazság mellett, hogy teljesítsd megbízatásodat bűntelenül és feddhetetlenül Urunk, Jézus Krisztus eljöveteléig.<br>\nEzt a kellő időben megmutatja majd a boldog és egyedül Uralkodó, a Királyok Királya és Urak Ura, aki egyedül halhatatlan, aki megközelíthetetlen fényességben lakik, akit senki nem látott, és nem is láthat: övé a dicsőség és az örök hatalom! Ámen.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 99,2-5",
+                    "response": "Járuljatok az Úr színe elé * vidám énekszóval!",
+                    "responseRef": "2c. vers",
+                    "tone": null,
+                    "verses": [
+                        "Ujjongjatok az Úrnak, minden földek, * szolgáljatok az Úrnak vidámsággal!<br>\nJáruljatok színe elé * vidám énekszóval!",
+                        "Tudjátok meg, hogy az Úr az Isten, * övé vagyunk, ő alkotott minket.<br>\nAz ő népe vagyunk, * legelőjének nyája.",
+                        "Őt magasztalva lépjetek be kapuján, † énekelve vonuljatok hajlékába, * áldjátok nevét, és adjatok hálát néki.",
+                        "Valóban jó az Úr, † irgalma örökké megmarad, * és hűsége nemzedékről nemzedékre."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Járuljatok az Úr színe elé * vidám énekszóval!</b> (2c. vers.)<br>\nElőénekes: Ujjongjatok az Úrnak, minden földek, * szolgáljatok az Úrnak vidámsággal!<br>\nJáruljatok színe elé * vidám énekszóval!<br>\nHívek: <b>Járuljatok az Úr színe elé * vidám énekszóval!</b><br>\nE: Tudjátok meg, hogy az Úr az Isten, * övé vagyunk, ő alkotott minket.<br>\nAz ő népe vagyunk, * legelőjének nyája.<br>\nH: <b>Járuljatok az Úr színe elé * vidám énekszóval!</b><br>\nE: Őt magasztalva lépjetek be kapuján, † énekelve vonuljatok hajlékába, * áldjátok nevét, és adjatok hálát néki.<br>\nH: <b>Járuljatok az Úr színe elé * vidám énekszóval!</b><br>\nE: Valóban jó az Úr, † irgalma örökké megmarad, * és hűsége nemzedékről nemzedékre.<br>\nH: <b>Járuljatok az Úr színe elé * vidám énekszóval!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Vö. Lk 8,15",
+                    "text": "Boldogok, akik jó szívvel fogadják Isten igéjét, * és állhatatosságukkal gyümölcsöt hoznak. Vö. Lk 8,15 – 12. tónus.",
+                    "tone": "12",
+                    "teaser": "Boldogok, akik jó szívvel fogadják Isten igéjét, * és állhatatosságukkal gyümölcsöt hoznak.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 8,4-15",
+                    "teaser": "Isten igéjét készséges szívvel kell befogadni és tettekre váltani! ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Amikor egyszer a városokból nagy tömeg gyűlt Jézus köré, ő ezt a példabeszédet mondta nekik:<br>\n„Kiment a magvető magot vetni. Amint vetett, némely szem az útfélre esett; ott eltaposták, és az égi madarak felcsipegették. Némely mag köves helyre esett. Alighogy kikelt, elszáradt, mert nem volt nedvessége. Némely pedig tövisek közé hullott. A tövisek felnőttek vele együtt, és elfojtották. A többi jó földbe hullott. Kikelt, és százszoros termést hozott.” E szavak után Jézus felkiáltott: „Akinek füle van, hallja meg!”<br>\nAkkor megkérdezték tanítványai, hogy mi a példabeszéd értelme. Így válaszolt: „Nektek megadatott, hogy megértsétek Isten országának titkait. A többieknek csak példabeszédekben, hogy nézzenek, de ne lássanak, halljanak, de ne értsenek.<br>\nA példabeszéd értelme ez: a mag Isten igéje. Az útfélre eső mag azokat jelenti, akik hallgatják az igét, de aztán jön az ördög, és kiveszi a szívükbe hullott igét, hogy ne higgyenek, és így ne is üdvözüljenek. A köves talajra hullott mag azokat jelenti, akik meghallgatják az igét, örömmel be is fogadják, de az nem ver bennük gyökeret. Egy ideig hisznek, de a kísértés idején elpártolnak. A tövisek közé eső mag azokat jelenti, akik meghallgatják az igét, de az élet gondjai, gazdagsága és élvezetei elfojtják bennük a növekedést, és termést nem hoznak. A jó földbe eső mag végül azokat jelenti, akik meghallgatják az igét, jó és erényes szívvel meg is tartják, és termést is hoznak állhatatosságban.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

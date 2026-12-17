@@ -305,6 +305,191 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-07-21",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "16",
+            "dayofWeek": 3,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Brindisi Szent Lőrinc, pap és Egyháztanító az I. Rendből",
+            "readingsBreviarId": "21.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Brindisi Szent Lőrinc, pap és Egyháztanító az I. Rendből (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                },
+                {
+                    "@Id": "4",
+                    "#text": "egyháztanítók"
+                },
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK163Szerda",
+            "readingsId": "07-21",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Brindisi Szent Lőrinc, pap és Egyháztanító az I. Rendből; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Kiv 16,1-5.9-15",
+                    "teaser": "Az Úr az éhező népnek kenyeret ad a mennyből. ",
+                    "title": "OLVASMÁNY Mózes második könyvéből",
+                    "text": "Izrael fiainak egész sokasága elindult Elimből, és az Egyiptomból való kivonulásuktól számított második hónap tizenötödik napján eljutottak a Sin pusztába, amely Elim és Sínai között van.<br>\nItt a pusztában Izrael egész közössége zúgolódni kezdett Mózes és Áron ellen. Izrael fiai ezt mondták nekik: „Inkább haltunk volna meg az Úr keze által Egyiptomban, amikor a húsos fazekak mellett ültünk és jóllaktunk kenyérrel. Miért hoztatok ki minket ide a pusztába? Hogy az egész közösség éhen vesszen?”<br>\nEkkor az Úr így szólt Mózeshez: „Íme, én kenyeret hullatok nektek az égből. A nép menjen ki és gyűjtsön magának egy napra valót belőle. Így akarom próbára tenni, hogy követi-e parancsomat. Ha a hatodik napon elkészítik azt, amit begyűjtöttek, kétszer annyi lesz, mint amennyit naponként gyűjtöttek.”<br>\nErre Mózes így szólt Áronhoz: „Mondd meg Izrael fiai egész sokaságának: »Járuljatok az Úr színe elé, mert meghallotta zúgolódástokat!«” Amikor Áron közölte ezt az izraeliták egész közösségével, és ők a puszta felé tekintettek, az Úr dicsősége megjelent felhő alakjában. Az Úr így szólt Mózeshez: „Hallottam a nép zúgolódását. Közöld velük: »Ma este húst fogtok enni, és holnap reggel jóllakhattok kenyérrel. Erről fogjátok megismerni, hogy én, az Úr vagyok a ti Istenetek.«”<br>\nÉs valóban: estére fürjcsapat jelent meg, és ellepte a tábort. Reggel pedig harmatozó felhő ereszkedett alá a táborra. Amikor a harmatozó felhő felszállt, a puszta talaján valami finom szemcsés dolog maradt, olyan, mint a dér a földön. Izrael fiai meglátták és kérdezgették egymást: „Mi ez?”<br>\nNem tudták ugyanis, hogy mi az. Mózes így szólt hozzájuk: „Ez az a kenyér, amelyet az Úr eledelül adott nektek.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 77,18-19.23-24.25-26.27-28",
+                    "response": "Mennyei kenyeret * adott nékik az Úr.",
+                    "responseRef": "24b. vers",
+                    "tone": "2",
+                    "verses": [
+                        "Istent kísértették szívük mélyén, * ételt követeltek kívánságuk szerint.<br>\nIsten ellen zúgolódtak, és így szóltak: * „Tud-e Isten a pusztában asztalt teríteni?”",
+                        "Parancsot adott a felhőknek odafönn, * és megnyitotta az ég kapuit.<br>\nEledelül mannát hullatott, * mennyei kenyeret adott nékik.",
+                        "Angyalok kenyerét ette az ember, * bőségesen jóltartotta őket.<br>\nKeleti szelet támasztott az égen, * és déli szelet hajtott erejével.",
+                        "Húst hullatott rájuk, annyit, mint a por, * s annyi madarat, mint a tenger fövenye,<br>\nlehullottak táboruk közepén, * sátraik közelében."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Mennyei kenyeret * adott nékik az Úr.</b> (24b. vers. - 2. tónus.)<br>\nElőénekes: Istent kísértették szívük mélyén, * ételt követeltek kívánságuk szerint.<br>\nIsten ellen zúgolódtak, és így szóltak: * „Tud-e Isten a pusztában asztalt teríteni?”<br>\nHívek: <b>Mennyei kenyeret * adott nékik az Úr.</b><br>\nE: Parancsot adott a felhőknek odafönn, * és megnyitotta az ég kapuit.<br>\nEledelül mannát hullatott, * mennyei kenyeret adott nékik.<br>\nH: <b>Mennyei kenyeret * adott nékik az Úr.</b><br>\nE: Angyalok kenyerét ette az ember, * bőségesen jóltartotta őket.<br>\nKeleti szelet támasztott az égen, * és déli szelet hajtott erejével.<br>\nH: <b>Mennyei kenyeret * adott nékik az Úr.</b><br>\nE: Húst hullatott rájuk, annyit, mint a por, * s annyi madarat, mint a tenger fövenye,<br>\nlehullottak táboruk közepén, * sátraik közelében.<br>\nH: <b>Mennyei kenyeret * adott nékik az Úr.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "text": "Jó mag az Isten igéje, † Krisztus a magvető; * aki reátalál, örökké élni fog. – 5. tónus.",
+                    "tone": "5",
+                    "teaser": "Jó mag az Isten igéje, † Krisztus a magvető; * aki reátalál, örökké élni fog.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 13,1-9",
+                    "teaser": "Isten igéje csak készséges lélekben hozza meg termését. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből ",
+                    "text": "Abban az időben Jézus elment hazulról és leült a Genezáreti-tó partján. Hatalmas tömeg gyűlt össze, ezért beült egy csónakba, a tömeg pedig ott állt a parton. Ekkor példabeszédekben sok mindenre oktatta őket:<br>\n„Íme, kiment a magvető vetni. Amint vetett, némely szem az útszélre esett. Jöttek az ég madarai, és ezeket mind megették. Némely szem kövek közé esett, ahol nem volt elég termőföld. Ezek hamar kikeltek, hisz nem volt mély a föld. Majd amikor a nap fölkelt és forrón tűzött, kiégtek, mert nem volt gyökerük. Voltak szemek, amelyek tövisek közé estek, és amikor nőni kezdtek, a tövisek elfojtották őket. De a többi szem jó földbe hullott, és termést hozott: az egyik százszorosat, a másik hatvanszorosat, a harmadik harmincszorosat.<br>\nAkinek füle van a hallásra, hallja meg!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Brindisi Szent Lőrinc, pap és Egyháztanító az I. Rendből; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "2Kor 4,1-2.5-7",
+                    "teaser": "Jézus Krisztust hirdetjük, magunkat pedig úgy, mint a ti szolgátokat. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt második leveléből\t",
+                    "text": "Testvéreim! <br>\nMivel Isten irgalmából kaptuk a szolgálatot, nem csüggedünk el. Elutasítjuk a gyalázatos alattomosságot, nem élünk álnokságban, és nem hamisítjuk meg az Isten igéjét, hanem az Isten színe előtt nyíltan hirdetjük az igazságot, és így ajánljuk magunkat a jóakaratú embereknek.<br>\nMi ugyanis nem magunkat hirdetjük, hanem Jézus Krisztust, az Urat, magunkat pedig mint a ti szolgátokat Jézusért. Isten ugyanis, aki azt mondta: „A sötétségből támadjon világosság”, a mi szívünkben is világosságot támasztott, hogy felragyogjon számunkra Isten dicsőségének ismerete Jézus Krisztus arcán.<br>\nEzt a kincset azonban törékeny cserépedényben őrizzük, hogy ezt a rendkívüli erőt ne magunknak, hanem Istennek tulajdonítsuk.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 39,2 és 4ab.7-8a.8b-9.10",
+                    "response": "Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.",
+                    "responseRef": "Vö. 8a és 9a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Várva vártam az Urat, * és ő lehajolt hozzám.<br>\nÚj éneket adott az ajkamra, * Istenünknek zengő éneket.",
+                        "Sem véres, sem ételáldozat nem kellett neked, * fülemet azonban megnyitottad.<br>\nNem követeltél égő- és engesztelő áldozatot, * így szóltam akkor: „Íme, eljövök.”",
+                        "A könyvtekercsben rólam írva áll, * hogy akaratodat teljesítsem.<br>\nErre vágyom, Istenem, * törvényed szívemet örömmel tölti el.",
+                        "Igazságodat hirdetem a nagy közösségben, * ajkam el nem hallgat, Uram, jól tudod."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.</b> (Vö. 8a és 9a. vers.)<br>\nElőénekes: Várva vártam az Urat, * és ő lehajolt hozzám.<br>\nÚj éneket adott az ajkamra, * Istenünknek zengő éneket.<br>\nHívek: <b>Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.</b><br>\nE: Sem véres, sem ételáldozat nem kellett neked, * fülemet azonban megnyitottad.<br>\nNem követeltél égő- és engesztelő áldozatot, * így szóltam akkor: „Íme, eljövök.”<br>\nH: <b>Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.</b><br>\nE: A könyvtekercsben rólam írva áll, * hogy akaratodat teljesítsem.<br>\nErre vágyom, Istenem, * törvényed szívemet örömmel tölti el.<br>\nH: <b>Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.</b><br>\nE: Igazságodat hirdetem a nagy közösségben, * ajkam el nem hallgat, Uram, jól tudod.<br>\nH: <b>Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "text": "Isten igéje a mag, Krisztus a magvető, * mindaz, ki reá talál, örökké élni fog. – 5. tónus.",
+                    "tone": "5",
+                    "teaser": "Isten igéje a mag, Krisztus a magvető, * mindaz, ki reá talál, örökké élni fog.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 4,1-10.13-20",
+                    "teaser": "Kiment a magvető vetni. ",
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből\t",
+                    "text": "Amikor Jézus a Genezáreti-tó partján tanított, nagy tömeg gyűlt köréje. Ezért hajóba szállt, és egy kissé beljebb ment a parttól, a tömeg pedig a tó partján maradt. Ekkor példabeszédekben sok mindenről beszélt nekik. Így kezdte tanítását:<br>\n„Halljátok csak! Kiment a magvető vetni. Amint vetett, némely szem az útfélre esett. Odaszálltak az égi madarak, és fölcsipegették. Némely mag köves helyre esett, ahol nem volt elég talaja. Itt hamar kikelt, mert nem jutott mélyen a földbe. Amikor azonban kisütött a nap, megperzselődött, és mivel nem volt elég erős gyökere, elszáradt. Némely mag pedig tövisek közé hullott. Amint a tövisek felnőttek, elfojtották, úgyhogy nem hozott termést. A többi mag jó földbe hullott, kikelt, felnőtt, és harmincszoros, hatvanszoros, sőt százszoros termést hozott.” Jézus így fejezte be szavait: „Akinek füle van, hallja meg!” *<br>\nAmikor egyedül maradt, tanítványai és a tizenkét apostol megkérdezték tőle, mi a példabeszéd értelme. Így válaszolt nekik:<br>\n„Nem értitek ezt a példabeszédet? Hogyan fogjátok a többi példabeszédet megérteni? A magvető az, aki az igét hirdeti. Azok, akikben útfélre hull a tanítás, meghallgatják ugyan, de rögtön jön a sátán, és kitépi szívükből az elvetett igét. Azok, akiknél köves talajra hullt a mag, amikor hallják a tanítást, szívesen hajlanak rá; de nem ver bennük gyökeret, mert (állhatatlanok), csak a pillanatnak élnek. Ezért, ha szorongatás vagy üldözés éri őket az Isten igéje miatt, hamarosan meginognak. Azok pedig, akikben tövisek közé esik (az Isten igéje), meghallgatják ugyan a tanítást, de a világi gondok, a csalóka gazdagság és a többi földi szenvedély rabul ejtik őket; és elfojtják az igét, úgyhogy nem hoz bennük gyümölcsöt.<br>\nVégül vannak olyanok, akikben az ige jó földbe hullott. Hallják a tanítást, magukévá is teszik, és harmincszoros, hatvanszoros, sőt százszoros termést hoznak.”",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                [
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "32. A PÁPÁKRÓL VAGY LELKIPÁSZTOROKRÓL",
+                        "text": "Pap: Kérjük, testvéreim, Krisztus Urunkat, a jó Pásztort, hogy mutassa meg szeretetét irántunk, és hallgassa meg kéréseinket!<br>\n<br>\nLektor: 1. Urunk, te vagy a pásztorok fejedelme: ne hagyd Egyházadat szent és kiváló lelkipásztorok nélkül!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Aki nyájadat Péterre és utódaira bíztad, add, hogy N. pápánk az apostoli lelkű szent főpapok nyomdokait kövesse!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Aki jóságosan tanítod és neveled a népeket, ne engedd, hogy a világ elveszítse érzékét a lelki táplálék iránt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Aki ismered tieidet, ne engedd, hogy egy is elvesszen azok közül, akikért véredet ontottad!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                        "intro": "Kérjük, testvéreim, Krisztus Urunkat, a jó Pásztort, hogy mutassa meg szeretetét irántunk, és hallgassa meg kéréseinket!",
+                        "prayers": [
+                            "Urunk, te vagy a pásztorok fejedelme: ne hagyd Egyházadat szent és kiváló lelkipásztorok nélkül!",
+                            "Aki nyájadat Péterre és utódaira bíztad, add, hogy N. pápánk az apostoli lelkű szent főpapok nyomdokait kövesse!",
+                            "Aki jóságosan tanítod és neveled a népeket, ne engedd, hogy a világ elveszítse érzékét a lelki táplálék iránt!",
+                            "Aki ismered tieidet, ne engedd, hogy egy is elvesszen azok közül, akikért véredet ontottad!",
+                            "Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!",
+                            "Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!"
+                        ],
+                        "outro": "Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.",
+                        "propria": "szentek könyörgéseiből"
+                    },
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "33. AZ EGYHÁZTANÍTÓKRÓL",
+                        "text": "Pap: Kérjük, testvéreim, a mindenható Istent, minden világosság Atyját, hogy teljesítse igazságra éhező és szomjazó hívei kéréseit!<br>\n<br>\nLektor: 1. Adj, Urunk, Egyházadnak bölcs tanítókat és apostoli lelkületű hithirdetőket, hogy a világ egyre jobban megismerje szent Fiad evangéliumát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, hogy megszűnjék az írástudatlanság a földön, és a Szentírás ismeretében is gyarapodjanak a népek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Támassz hívő szakembereket az emberi tudás minden ágában neved dicsőségére és a lelkek javára!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, hogy a szülők meg ne feledkezzenek ígéretükről, amelyet megkeresztelt gyermekeik vallásos nevelésére tettek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Ne engedd, hogy világi tanulmányainkban előre haladva elhanyagoljuk a szentek tudományát: az imádságos lelkületet és az emberszeretet gyakorlását!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Nyisd meg az igazság kapuit N. testvérünknek és minden megholt hívednek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Istenünk, te kiapadhatatlan fényességben lakozol. Gyarapítsd híveidet minden ismeretben, és add meg nekik Szentlelked segítségét, hogy életükkel tanúskodjanak a te igazságodról! Krisztus, a mi Urunk által.<br>\nHívek: Ámen.",
+                        "intro": "Kérjük, testvéreim, a mindenható Istent, minden világosság Atyját, hogy teljesítse igazságra éhező és szomjazó hívei kéréseit!",
+                        "prayers": [
+                            "Adj, Urunk, Egyházadnak bölcs tanítókat és apostoli lelkületű hithirdetőket, hogy a világ egyre jobban megismerje szent Fiad evangéliumát!",
+                            "Add, hogy megszűnjék az írástudatlanság a földön, és a Szentírás ismeretében is gyarapodjanak a népek!",
+                            "Támassz hívő szakembereket az emberi tudás minden ágában neved dicsőségére és a lelkek javára!",
+                            "Add, hogy a szülők meg ne feledkezzenek ígéretükről, amelyet megkeresztelt gyermekeik vallásos nevelésére tettek!",
+                            "Ne engedd, hogy világi tanulmányainkban előre haladva elhanyagoljuk a szentek tudományát: az imádságos lelkületet és az emberszeretet gyakorlását!",
+                            "Nyisd meg az igazság kapuit N. testvérünknek és minden megholt hívednek!"
+                        ],
+                        "outro": "Istenünk, te kiapadhatatlan fényességben lakozol. Gyarapítsd híveidet minden ismeretben, és add meg nekik Szentlelked segítségét, hogy életükkel tanúskodjanak a te igazságodról! Krisztus, a mi Urunk által.",
+                        "propria": "szentek könyörgéseiből"
+                    }
+                ],
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 4,1-10.13-20",
+                    "teaser": "Kiment a magvető vetni. ",
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből\t",
+                    "text": "Amikor Jézus a Genezáreti-tó partján tanított, nagy tömeg gyűlt köréje. Ezért hajóba szállt, és egy kissé beljebb ment a parttól, a tömeg pedig a tó partján maradt. Ekkor példabeszédekben sok mindenről beszélt nekik. Így kezdte tanítását:<br>\n„Halljátok csak! Kiment a magvető vetni. Amint vetett, némely szem az útfélre esett. Odaszálltak az égi madarak, és fölcsipegették. Némely mag köves helyre esett, ahol nem volt elég talaja. Itt hamar kikelt, mert nem jutott mélyen a földbe. Amikor azonban kisütött a nap, megperzselődött, és mivel nem volt elég erős gyökere, elszáradt. Némely mag pedig tövisek közé hullott. Amint a tövisek felnőttek, elfojtották, úgyhogy nem hozott termést. A többi mag jó földbe hullott, kikelt, felnőtt, és harmincszoros, hatvanszoros, sőt százszoros termést hozott.” Jézus így fejezte be szavait: „Akinek füle van, hallja meg!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

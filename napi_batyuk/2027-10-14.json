@@ -413,6 +413,96 @@
             "dayOfPenance": 0,
             "gloria": "Dicsőség",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-10-14",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "28",
+            "dayofWeek": 4,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Ogilvie Szent János áldozópap és vértanú",
+            "readingsBreviarId": "14.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Ogilvie Szent János áldozópap és vértanú",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "@Id": "6",
+                    "#text": "vértanú férfi"
+                },
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK284Csutortok",
+            "readingsId": "10-14",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Ogilvie Szent János áldozópap és vértanú; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 3,21-30",
+                    "teaser": "Az ember nem a saját erejéből igazul meg, hanem Isten kegyelméből a Jézus Krisztusba vetett hit által.",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nIsten igaz volta a mózesi törvénytől függetlenül lett most nyilvánvalóvá, amint azt ugyanazon törvény és a próféták is tanúsítják. Isten igaz volta a Jézusba vetett hit által nyilvánvalóvá vált mindazok számára, akik hisznek. Mert nincsen különbség (akár pogány volt eddig valaki, akár a választott néphez tartozott): mindannyian vétkeztek, és mindannyian nélkülözik Isten dicsőségét. Ingyen válnak igazzá az ő kegyelméből, a megváltás által, amely Jézus Krisztusban valósult meg.<br>\nŐt Isten arra rendelte, hogy vére ontása árán engesztelő áldozat legyen, amely a hit által válik hatékonnyá. Isten – végtelen türelmében – elnézte ugyanis a korábban elkövetett vétkeket, hogy kimutassa igazságosságát a mostani időkben. Így bizonyul igazságosnak ő maga, és teszi megigazulttá azt, aki hisz Jézus Krisztusban.<br>\nHol van hát a dicsekvésed? Íme, semmivé lett! Kérkedhetsz-e azzal, hogy teljesítetted a törvényt? Kizárt dolog. Egyedül csak a Jézus Krisztusba vetett hit által dicsekedhetünk. Mi ugyanis meg vagyunk győződve arról, hogy az ember a hit által válik kedvessé (Isten előtt), nem a mózesi törvény teljesítése által. Vajon csak a zsidóké az Isten, nem pedig a pogányoké is? Bizony, a pogányoké is. Hiszen ugyanaz az Isten tesz megigazulttá minden embert.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 129,1-5",
+                    "response": "Ha számon tartod a vétkeket, Uram, * Uram, ki az, aki előtted megállhat?",
+                    "responseRef": "3. vers",
+                    "tone": null,
+                    "verses": [
+                        "A mélységből kiáltok, Uram, hozzád: * Istenem, hallgass a szómra!<br>\nFüled figyeljen fel * könyörgő szavamra.",
+                        "Ha számon tartod a vétkeket, Uram, * Uram, ki az, aki előtted megállhat?<br>\nDe nálad bocsánatot nyer a vétek, * ezért félve tisztelünk téged.",
+                        "Tebenned remélek, Uram, * és igédben reménykedik lelkem.<br>\nLelkem várja az Urat, * jobban, mint éji őr a hajnalt."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Ha számon tartod a vétkeket, Uram, * Uram, ki az, aki előtted megállhat?</b> (3. vers.)<br>\nElőénekes: A mélységből kiáltok, Uram, hozzád: * Istenem, hallgass a szómra!<br>\nFüled figyeljen fel * könyörgő szavamra.<br>\nHívek: <b>Ha számon tartod a vétkeket, Uram, * Uram, ki az, aki előtted megállhat?</b><br>\nE: Ha számon tartod a vétkeket, Uram, * Uram, ki az, aki előtted megállhat?<br>\nDe nálad bocsánatot nyer a vétek, * ezért félve tisztelünk téged.<br>\nH: <b>Ha számon tartod a vétkeket, Uram, * Uram, ki az, aki előtted megállhat?</b><br>\nE: Tebenned remélek, Uram, * és igédben reménykedik lelkem.<br>\nLelkem várja az Urat, * jobban, mint éji őr a hajnalt.<br>\nH: <b>Ha számon tartod a vétkeket, Uram, * Uram, ki az, aki előtted megállhat?</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jn 14,6",
+                    "text": "Jézus mondja: † „Én vagyok az út, az igazság és az élet. * Senki sem jut Atyámhoz, csak általam.” Jn 14,6 – 4 g. tónus.",
+                    "tone": "4 g",
+                    "teaser": "Jézus mondja: † „Én vagyok az út, az igazság és az élet. * Senki sem jut Atyámhoz, csak általam.”",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 11,47-54",
+                    "teaser": "A farizeusok ellenségesen szemben állnak Jézussal. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus egy lakomán így korholta a farizeusokat:<br>\n„Jaj, nektek, akik síremléket építetek azoknak a prófétáknak, akiket a ti atyáitok megöltek! Ezzel is csak azt igazoljátok, hogy helyeslitek atyáitok cselekedeteit, és egyetértetek velük: azok megölték őket, ti meg sírt készítetek nekik.<br>\nNem hiába mondja Isten bölcsessége: Prófétákat és apostolokat küldök hozzájuk. Némelyeket közülük megölnek, másokat üldözni fognak.<br>\nE nemzedéknek számot kell adnia minden próféta véréről, amelyet kiontottak a világ kezdetétől, Ábel vérétől egészen Zakariás véréig, akit az oltár és a templomépület között megöltek. Igenis, mondom nektek: felelősségre vonják mindezért ezt a nemzedéket. <br>\nJaj, nektek, törvénytudók! Lefoglaltátok a tudás kulcsát. Magatok nem mentetek be vele, az odaigyekvőket pedig megakadályozzátok.”<br>\nAmikor ezeket elmondta nekik, az írástudók és a farizeusok nagy felháborodásukban különféle kérdésekkel kezdték faggatni. Azon fondorkodtak, hogy rajtakapják valami olyan kijelentésén, amellyel vádolhatják.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

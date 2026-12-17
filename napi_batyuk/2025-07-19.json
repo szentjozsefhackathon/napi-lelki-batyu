@@ -299,6 +299,102 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2025-07-19",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "15",
+            "dayofWeek": 6,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Duklai Szent János áldozópap",
+            "readingsBreviarId": "19.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Duklai Szent János áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                },
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK156Szombat",
+            "readingsId": "07-19",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Duklai Szent János áldozópap; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Kiv 12,37-42",
+                    "teaser": "Húsvét éjszakáján Isten kivezette választott népétaz egyiptomi rabszolgaságból. ",
+                    "title": "OLVASMÁNY Mózes második könyvéből",
+                    "text": "A húsvéti bárány elköltése után Izrael népe elindult Ramesszeszből Szukkot felé: mintegy hatszázezer gyalogos férfi, a gyermekeket nem számítva. Igen sok összeverődött népség is távozott velük, valamint igen sok juh, szarvasmarha és mindenféle jószág.<br>\nAz Egyiptomból magukkal hozott tésztából kovásztalan kenyeret sütöttek. Mivel az egyiptomiak sürgették őket, hogy menjenek, és nem engedtek késedelmet, azért kovászt nem tettek bele. Így még útravalót sem készíthettek.<br>\nAz idő, amelyet Izrael fiai Egyiptomban töltöttek, négyszázharminc esztendő volt; négyszázharminc év elteltével ugyanazon a napon vonult ki az Úr egész serege Egyiptom földjéről.<br>\nEz az az éjszaka, amelyen az Úr virrasztóit, hogy kihozza őket Egyiptom földjéről. Legyen ez Izrael fiai számára is az Úr tiszteletére átvirrasztott éjszaka nemzedékről nemzedékre.",
+                    "ending": "Ez az Isten igéje"
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 135,1.23-24.10-12.13-15",
+                    "response": "* mivel szeretete örökké megmarad.",
+                    "responseRef": null,
+                    "tone": null,
+                    "verses": [
+                        "Adjatok hálát az Úrnak, mert jóságos hozzánk,",
+                        "aki megalázottságunkban megemlékezik rólunk, *",
+                        "és ellenségeinktől megmentett minket, *",
+                        "Aki Egyiptom elsőszülötteire lesújtott, *",
+                        "és kivezette közülük Izraelt, *",
+                        "erős kézzel és kinyújtott karral, *",
+                        "Aki kettéhasította a Vörös-tengert, *",
+                        "és átvezette közepén Izraelt, *",
+                        "aki a fáraót és seregét a Vörös-tengerbe vetette, *"
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>* mivel szeretete örökké megmarad.</b><br>\nVagy: <b>Alleluja.</b><br>\nElőénekes: Adjatok hálát az Úrnak, mert jóságos hozzánk,<br>\nHívek: <b>* mivel szeretete örökké megmarad.</b><br>\nVagy: Alleluja.<br>\nE: aki megalázottságunkban megemlékezik rólunk, *<br>\nH: <b>* mivel szeretete örökké megmarad.</b><br>\nVagy: Alleluja.<br>\nE: és ellenségeinktől megmentett minket, *<br>\nH: <b>* mivel szeretete örökké megmarad.</b><br>\nVagy: Alleluja.<br>\nE: Aki Egyiptom elsőszülötteire lesújtott, *<br>\nH: <b>* mivel szeretete örökké megmarad.</b><br>\nVagy: Alleluja.<br>\nE: és kivezette közülük Izraelt, *<br>\nH: <b>* mivel szeretete örökké megmarad.</b><br>\nVagy: Alleluja.<br>\nE: erős kézzel és kinyújtott karral, *<br>\nH: <b>* mivel szeretete örökké megmarad.</b><br>\nVagy: Alleluja.<br>\nE: Aki kettéhasította a Vörös-tengert, *<br>\nH: <b>* mivel szeretete örökké megmarad.</b><br>\nVagy: Alleluja.<br>\nE: és átvezette közepén Izraelt, *<br>\nH: <b>* mivel szeretete örökké megmarad.</b><br>\nVagy: Alleluja.<br>\nE: aki a fáraót és seregét a Vörös-tengerbe vetette, *<br>\nH: <b>* mivel szeretete örökké megmarad.</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "2Kor 5,19",
+                    "text": "Isten kiengesztelődött Krisztusban a bűnös világgal, * és ránk bízta a kiengesztelődés hirdetését. 2Kor 5,19 – 9. tónus.",
+                    "tone": "9",
+                    "teaser": "Isten kiengesztelődött Krisztusban a bűnös világgal, * és ránk bízta a kiengesztelődés hirdetését.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 12,14-21",
+                    "teaser": "Jézus meghagyta azoknak, akiket meggyógyított, hogy róla mint Messiásról még ne beszéljenek. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "A fél kezére béna ember szombat napon történt meggyógyítása után a farizeusok kivonultak a zsinagógából, és maguk között arról tanakodtak, hogyan okozhatnák Jézus vesztét. Jézus tudta ezt, ezért eltávozott onnét.<br>\nSokan azonban utána mentek, és ő valamennyiüket meggyógyította, de megtiltotta nekik, hogy nyíltan beszéljenek róla. Így beteljesedett Izajás próféta jövendölése:<br>\n„Ez az én szolgám, akit kiválasztottam, szeretett fiam, akiben kedvem telik.<br>\nKiárasztom rá lelkemet, és ítéletet hirdet a nemzeteknek.<br>\nNem vitatkozik, és nem kiabál; szavát sem hallják a tereken.<br>\nA megroppant nádszálat nem töri el, a pislákoló mécsbelet nem oltja ki, míg csak győzelemre nem viszi az igazságot. Az ő nevében bíznak a nemzetek.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

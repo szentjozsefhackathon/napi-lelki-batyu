@@ -146,6 +146,182 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2025-01-30",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "3",
+            "dayofWeek": 4,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Szent Jácinta, szűz a III. Rendből",
+            "readingsBreviarId": "30.1.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Szent Jácinta, szűz a III. Rendből",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "11",
+                    "#text": "szüzek"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK034Csutortok",
+            "readingsId": "01-30",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Szent Jácinta, szűz a III. Rendből; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Zsid 10,19-25",
+                    "teaser": "Tartsunk ki rendíthetetlenül reménységünk megvallásában, és buzdítsuk egymást szeretetre!",
+                    "title": "SZENTLECKE a Zsidókhoz írt levélből",
+                    "text": "Testvéreim! <br>Krisztus vérének erejében bízva megvan a reményünk, hogy beléphetünk a mennyei Szentélybe. Ezt az élethez vezető új utat Krisztus a szentély függönyén, vagyis saját testén keresztül nyitotta meg nekünk. Ő a mi Főpapunk, akit Isten az ő háza népe fölé rendelt.<br>\nJáruljunk hozzá őszinte szívvel, hitből fakadó bizalommal! Hiszen szívünk megtisztult a rossz lelkiismerettől, és testünket is tiszta víz mosta le.<br>\nTartsunk ki rendíthetetlenül reménységünk megvallásában, mert hűséges az Isten, aki az ígéretet tette! Legyen gondunk arra, hogy buzdítsuk egymást szeretetre és jótettekre!<br>\nÖsszejöveteleinkről ne maradjatok el, mint némelyek szoktak! Hanem annál inkább bátorítsátok egymást, minél inkább látjátok (Krisztus) napját közeledni!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 23,1-2.3-4ab.5-6",
+                    "response": "Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.",
+                    "responseRef": "Vö. 6. vers",
+                    "tone": "5",
+                    "verses": [
+                        "Az Úré a föld, és ami betölti, * a földkerekség, és minden lakója.<br>\nTengerek fölé ő rakta alapját, * s a vizek árján ő tartja szilárdan.",
+                        "Ki mehet föl az Úr hegyére, * ki állhat meg az ő szent helyén.<br>\nAki ártatlan kezű, tiszta szívű, * akinek az esze nem jár csaláson.",
+                        "Az nyer áldást az Úrtól, * és megigazulást üdvözítő Istenétől.<br>\nEz az istenkeresők népe, * amely arcát kutatja Jákob Istenének."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.</b> (Vö. 6. vers. - 5. tónus.)<br>\nElőénekes: Az Úré a föld, és ami betölti, * a földkerekség, és minden lakója.<br>\nTengerek fölé ő rakta alapját, * s a vizek árján ő tartja szilárdan.<br>\nHívek: <b>Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.</b><br>\nE: Ki mehet föl az Úr hegyére, * ki állhat meg az ő szent helyén.<br>\nAki ártatlan kezű, tiszta szívű, * akinek az esze nem jár csaláson.<br>\nH: <b>Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.</b><br>\nE: Az nyer áldást az Úrtól, * és megigazulást üdvözítő Istenétől.<br>\nEz az istenkeresők népe, * amely arcát kutatja Jákob Istenének.<br>\nH: <b>Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Zsolt 118,105",
+                    "text": "Lámpás a te igéd lábam előtt, * és ösvényem világossága. Zsolt 118,105 – 1 D<sup><small>2</small></sup>. tónus.",
+                    "tone": "1 D<sup><small>2</small></sup>",
+                    "teaser": "Lámpás a te igéd lábam előtt, * és ösvényem világossága.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 4,21-25",
+                    "teaser": "Keresztény életünk példájával világítanunk kell embertársainknak.",
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Egy alkalommal Jézus így beszélt hallgatóihoz: „Vajon azért gyújtanak-e lámpát, hogy a véka alá vagy az ágy alá rejtsék? Nem azért-e, hogy a lámpatartóra tegyék? Semmi sincs elrejtve, hacsak nem azért, hogy nyilvánosságra jusson; és semmi sem történik titokban, hacsak nem azért, hogy napfényre kerüljön. Akinek füle van a hallásra, hallja meg!”<br>\nMajd így folytatta: „Figyeljetek arra, amit hallotok! Amilyen mértékkel mértek, olyan mértékkel mérnek majd nektek is. Sőt ráadást is adnak hozzá. Mert akinek van, még kap; akinek pedig nincs, attól még azt is elveszik, amije van.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2025-01-30",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "3",
+            "dayofWeek": 4,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Markiewicz Bronisław áldozópap",
+            "readingsBreviarId": "30.1.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Markiewicz Bronisław áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                },
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK034Csutortok",
+            "readingsId": "01-30",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Boldog Markiewicz Bronisław áldozópap; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Zsid 10,19-25",
+                    "teaser": "Tartsunk ki rendíthetetlenül reménységünk megvallásában, és buzdítsuk egymást szeretetre!",
+                    "title": "SZENTLECKE a Zsidókhoz írt levélből",
+                    "text": "Testvéreim! <br>Krisztus vérének erejében bízva megvan a reményünk, hogy beléphetünk a mennyei Szentélybe. Ezt az élethez vezető új utat Krisztus a szentély függönyén, vagyis saját testén keresztül nyitotta meg nekünk. Ő a mi Főpapunk, akit Isten az ő háza népe fölé rendelt.<br>\nJáruljunk hozzá őszinte szívvel, hitből fakadó bizalommal! Hiszen szívünk megtisztult a rossz lelkiismerettől, és testünket is tiszta víz mosta le.<br>\nTartsunk ki rendíthetetlenül reménységünk megvallásában, mert hűséges az Isten, aki az ígéretet tette! Legyen gondunk arra, hogy buzdítsuk egymást szeretetre és jótettekre!<br>\nÖsszejöveteleinkről ne maradjatok el, mint némelyek szoktak! Hanem annál inkább bátorítsátok egymást, minél inkább látjátok (Krisztus) napját közeledni!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 23,1-2.3-4ab.5-6",
+                    "response": "Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.",
+                    "responseRef": "Vö. 6. vers",
+                    "tone": "5",
+                    "verses": [
+                        "Az Úré a föld, és ami betölti, * a földkerekség, és minden lakója.<br>\nTengerek fölé ő rakta alapját, * s a vizek árján ő tartja szilárdan.",
+                        "Ki mehet föl az Úr hegyére, * ki állhat meg az ő szent helyén.<br>\nAki ártatlan kezű, tiszta szívű, * akinek az esze nem jár csaláson.",
+                        "Az nyer áldást az Úrtól, * és megigazulást üdvözítő Istenétől.<br>\nEz az istenkeresők népe, * amely arcát kutatja Jákob Istenének."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.</b> (Vö. 6. vers. - 5. tónus.)<br>\nElőénekes: Az Úré a föld, és ami betölti, * a földkerekség, és minden lakója.<br>\nTengerek fölé ő rakta alapját, * s a vizek árján ő tartja szilárdan.<br>\nHívek: <b>Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.</b><br>\nE: Ki mehet föl az Úr hegyére, * ki állhat meg az ő szent helyén.<br>\nAki ártatlan kezű, tiszta szívű, * akinek az esze nem jár csaláson.<br>\nH: <b>Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.</b><br>\nE: Az nyer áldást az Úrtól, * és megigazulást üdvözítő Istenétől.<br>\nEz az istenkeresők népe, * amely arcát kutatja Jákob Istenének.<br>\nH: <b>Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Zsolt 118,105",
+                    "text": "Lámpás a te igéd lábam előtt, * és ösvényem világossága. Zsolt 118,105 – 1 D<sup><small>2</small></sup>. tónus.",
+                    "tone": "1 D<sup><small>2</small></sup>",
+                    "teaser": "Lámpás a te igéd lábam előtt, * és ösvényem világossága.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 4,21-25",
+                    "teaser": "Keresztény életünk példájával világítanunk kell embertársainknak.",
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Egy alkalommal Jézus így beszélt hallgatóihoz: „Vajon azért gyújtanak-e lámpát, hogy a véka alá vagy az ágy alá rejtsék? Nem azért-e, hogy a lámpatartóra tegyék? Semmi sincs elrejtve, hacsak nem azért, hogy nyilvánosságra jusson; és semmi sem történik titokban, hacsak nem azért, hogy napfényre kerüljön. Akinek füle van a hallásra, hallja meg!”<br>\nMajd így folytatta: „Figyeljetek arra, amit hallotok! Amilyen mértékkel mértek, olyan mértékkel mérnek majd nektek is. Sőt ráadást is adnak hozzá. Mert akinek van, még kap; akinek pedig nincs, attól még azt is elveszik, amije van.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

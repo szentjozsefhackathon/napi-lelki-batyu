@@ -166,6 +166,358 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-07-15",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "15",
+            "dayofWeek": 4,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "8",
+            "required": "1",
+            "name": "Szent Bonaventura, püspök és egyháztanító az I. Rendből",
+            "readingsBreviarId": "15.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "ünnep",
+            "title": "Szent Bonaventura, püspök és egyháztanító az I. Rendből (ünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "2",
+                    "#text": "lelkipásztorok – püspökök"
+                },
+                {
+                    "@Id": "4",
+                    "#text": "egyháztanítók"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "readingsId": "07-15",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Szent Bonaventura, püspök és egyháztanító az I. Rendből; ünnep."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Ef 3,14-19",
+                    "teaser": "Adja meg az Atyaisten, hogy megismerhessétek Krisztusnak minden értelmet meghaladó szeretetét. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak az efezusiakhoz írt leveléből ",
+                    "text": "Testvéreim!<br>\nMeghajtom térdemet az Atya előtt: tőle származik minden közösség az égben és a földön. Adja meg nektek dicsőségének gazdagsága szerint, hogy Lelke által megerősödjetek benső emberré, hogy a hittel Krisztus lakjék szívetekben, s gyökeret verjetek és alapot vessetek a szeretetben. Akkor majd fel tudjátok fogni az összes szenttel együtt, mi a szélesség és a hosszúság, a magasság és a mélység; megismeritek Krisztusnak minden értelmet meghaladó szeretetét, és beteltek az Isten egész teljességével.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,9.10.11.12.13.14",
+                    "response": "Én Uram, Istenem, * taníts meg igazságaidra engem!",
+                    "responseRef": "12b. vers",
+                    "tone": null,
+                    "verses": [
+                        "Hogyan tisztíthatja meg útját az ifjú? * Úgy, hogy megtartja tanításodat.<br>\nEgész szívemből téged kereslek, * ne engedd, hogy parancsaidtól eltérjek.",
+                        "Szívem mélyére rejtem szavadat, * nehogy vétkezzem ellened.<br>\nÁldott vagy, Uram, Istenem, * taníts meg igazságaidra engem!",
+                        "Elsorolom ajkammal * szádnak minden rendelését.<br>\nVégzéseid útján nagyobb örömre találok, * mint bármilyen gazdagságban."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b> (12b. vers.)<br>\nElőénekes: Hogyan tisztíthatja meg útját az ifjú? * Úgy, hogy megtartja tanításodat.<br>\nEgész szívemből téged kereslek, * ne engedd, hogy parancsaidtól eltérjek.<br>\nHívek: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b><br>\nE: Szívem mélyére rejtem szavadat, * nehogy vétkezzem ellened.<br>\nÁldott vagy, Uram, Istenem, * taníts meg igazságaidra engem!<br>\nH: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b><br>\nE: Elsorolom ajkammal * szádnak minden rendelését.<br>\nVégzéseid útján nagyobb örömre találok, * mint bármilyen gazdagságban.<br>\nH: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 23,9b.10b",
+                    "text": "Egy a ti Atyátok, a mennyei, * és egy a ti tanítótok, a Krisztus. Mt 23,9b.10b – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Egy a ti Atyátok, a mennyei, * és egy a ti tanítótok, a Krisztus.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 23,8-12",
+                    "teaser": "Aki legnagyobb köztetek, legyen a szolgátok. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben Jézus így beszélt a tanítványokhoz:<br>\n„Ti ne hívassátok magatokat mesternek, mert egy a ti Mesteretek, ti pedig mindnyájan testvérek vagytok. De atyának se hívjatok senkit a földön, mert egy a ti Atyátok, a mennyei. És tanítónak se hívassátok magatokat, hisz egy a ti tanítótok: Krisztus. Aki a legnagyobb köztetek, az legyen a többi szolgája. Aki önmagát felmagasztalja, azt megalázzák, és aki önmagát megalázza, azt felmagasztalják.”",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                [
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "32. A PÁPÁKRÓL VAGY LELKIPÁSZTOROKRÓL",
+                        "text": "Pap: Kérjük, testvéreim, Krisztus Urunkat, a jó Pásztort, hogy mutassa meg szeretetét irántunk, és hallgassa meg kéréseinket!<br>\n<br>\nLektor: 1. Urunk, te vagy a pásztorok fejedelme: ne hagyd Egyházadat szent és kiváló lelkipásztorok nélkül!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Aki nyájadat Péterre és utódaira bíztad, add, hogy N. pápánk az apostoli lelkű szent főpapok nyomdokait kövesse!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Aki jóságosan tanítod és neveled a népeket, ne engedd, hogy a világ elveszítse érzékét a lelki táplálék iránt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Aki ismered tieidet, ne engedd, hogy egy is elvesszen azok közül, akikért véredet ontottad!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                        "intro": "Kérjük, testvéreim, Krisztus Urunkat, a jó Pásztort, hogy mutassa meg szeretetét irántunk, és hallgassa meg kéréseinket!",
+                        "prayers": [
+                            "Urunk, te vagy a pásztorok fejedelme: ne hagyd Egyházadat szent és kiváló lelkipásztorok nélkül!",
+                            "Aki nyájadat Péterre és utódaira bíztad, add, hogy N. pápánk az apostoli lelkű szent főpapok nyomdokait kövesse!",
+                            "Aki jóságosan tanítod és neveled a népeket, ne engedd, hogy a világ elveszítse érzékét a lelki táplálék iránt!",
+                            "Aki ismered tieidet, ne engedd, hogy egy is elvesszen azok közül, akikért véredet ontottad!",
+                            "Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!",
+                            "Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!"
+                        ],
+                        "outro": "Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.",
+                        "propria": "szentek könyörgéseiből"
+                    },
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "33. AZ EGYHÁZTANÍTÓKRÓL",
+                        "text": "Pap: Kérjük, testvéreim, a mindenható Istent, minden világosság Atyját, hogy teljesítse igazságra éhező és szomjazó hívei kéréseit!<br>\n<br>\nLektor: 1. Adj, Urunk, Egyházadnak bölcs tanítókat és apostoli lelkületű hithirdetőket, hogy a világ egyre jobban megismerje szent Fiad evangéliumát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, hogy megszűnjék az írástudatlanság a földön, és a Szentírás ismeretében is gyarapodjanak a népek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Támassz hívő szakembereket az emberi tudás minden ágában neved dicsőségére és a lelkek javára!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, hogy a szülők meg ne feledkezzenek ígéretükről, amelyet megkeresztelt gyermekeik vallásos nevelésére tettek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Ne engedd, hogy világi tanulmányainkban előre haladva elhanyagoljuk a szentek tudományát: az imádságos lelkületet és az emberszeretet gyakorlását!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Nyisd meg az igazság kapuit N. testvérünknek és minden megholt hívednek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Istenünk, te kiapadhatatlan fényességben lakozol. Gyarapítsd híveidet minden ismeretben, és add meg nekik Szentlelked segítségét, hogy életükkel tanúskodjanak a te igazságodról! Krisztus, a mi Urunk által.<br>\nHívek: Ámen.",
+                        "intro": "Kérjük, testvéreim, a mindenható Istent, minden világosság Atyját, hogy teljesítse igazságra éhező és szomjazó hívei kéréseit!",
+                        "prayers": [
+                            "Adj, Urunk, Egyházadnak bölcs tanítókat és apostoli lelkületű hithirdetőket, hogy a világ egyre jobban megismerje szent Fiad evangéliumát!",
+                            "Add, hogy megszűnjék az írástudatlanság a földön, és a Szentírás ismeretében is gyarapodjanak a népek!",
+                            "Támassz hívő szakembereket az emberi tudás minden ágában neved dicsőségére és a lelkek javára!",
+                            "Add, hogy a szülők meg ne feledkezzenek ígéretükről, amelyet megkeresztelt gyermekeik vallásos nevelésére tettek!",
+                            "Ne engedd, hogy világi tanulmányainkban előre haladva elhanyagoljuk a szentek tudományát: az imádságos lelkületet és az emberszeretet gyakorlását!",
+                            "Nyisd meg az igazság kapuit N. testvérünknek és minden megholt hívednek!"
+                        ],
+                        "outro": "Istenünk, te kiapadhatatlan fényességben lakozol. Gyarapítsd híveidet minden ismeretben, és add meg nekik Szentlelked segítségét, hogy életükkel tanúskodjanak a te igazságodról! Krisztus, a mi Urunk által.",
+                        "propria": "szentek könyörgéseiből"
+                    }
+                ]
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": ""
+        },
+        {
+            "dateISO": "2027-07-15",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "15",
+            "dayofWeek": 4,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "13",
+            "required": "1",
+            "name": "évközi idő 15. hét, csütörtök",
+            "readingsBreviarId": "15C4",
+            "volumeOfBreviary": "III",
+            "celebrationType": "köznap",
+            "title": "évközi idő 15. hét, csütörtök",
+            "colorId": "3",
+            "colorText": "zöld",
+            "comunia": null,
+            "local": {
+                "scope": "közösség",
+                "id": "schp",
+                "who": [
+                    "Piaristák"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK154Csutortok",
+            "readingsId": "EVK154Csutortok",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Piaristák: évközi idő 15. hét, csütörtök; köznap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Kiv 3,13-20",
+                    "teaser": "Isten a csipkebokornál kinyilatkoztatja nevét Mózesnek: „Én vagyok Jahve”, azaz: „Aki Van.” ",
+                    "title": "OLVASMÁNY Mózes második könyvéből",
+                    "text": "Mózes ezt mondta Istennek, aki megjelent neki az égő csipkebokorban: „Ha megérkezem Izrael fiaihoz, és elmondom nekik: »Atyáitok Istene küldött«, akkor majd megkérdezik: »Mi a neve?« – mit feleljek erre?”<br>\nIsten ezt válaszolta: „Én vagyok, aki vagyok.” Azután folytatta: „Így beszélj Izrael fiaihoz: »Aki Van«, az küldött engem hozzátok.”<br>\nVégül ezt mondta Isten Mózesnek: „Így beszélj Izrael fiaihoz: Az Úr, atyáitok Istene, Ábrahám Istene, Izsák Istene és Jákob Istene küldött hozzátok. Ez az én nevem minden időkre, s így kell neveznetek nemzedékről nemzedékre.<br>\nMenj, gyűjtsd egybe Izrael véneit, és mondd nekik: »Az Úr, atyáitok Istene, Ábrahám, Izsák és Jákob Istene megjelent nekem, és kijelentette: Letekintettem rátok, és láttam a bánásmódot, amelyben az egyiptomiak részesítenek titeket. Elhatároztam, hogy kivezetlek benneteket az egyiptomi rabságból a kananeusok, heteusok, amoreusok, ferezeusok, heveusok meg a jebuzeusok földjére, a tejjel és mézzel folyó országba. Ők hallgatni fognak szavadra.«<br>\nAzután Izrael véneivel együtt menj el Egyiptom királyához, és közöld vele: »Az Úr, a héberek Istene meglátogatott bennünket. Hadd menjünk háromnapi útra a pusztába, hogy áldozzunk az Úrnak, a mi Istenünknek.« De tudom, Egyiptom királya nem engedi meg, hogy elmenjetek, ha erős kéz rá nem kényszeríti. Kinyújtom hát kezemet, és megverem Egyiptomot mindenféle csodajellel, amelyeket köztük véghezvinni szándékozom. Azokra majd elbocsát titeket.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 104,1 és 5.8-9.24-25.26-27",
+                    "response": "Sohasem felejti az Isten * az ő szövetségét.",
+                    "responseRef": "8a. vers",
+                    "tone": "8 G",
+                    "verses": [
+                        "Adjatok hálát az Úrnak, és hívjátok segítségül nevét, * hirdessétek nagy tetteit a nemzetek között.<br>\nEmlékezzetek csodatetteire, melyeket végbevitt, * és ajkáról elhangzó csodás döntésekre.",
+                        "Örökké emlékezik szövetségére, * ezernyi nemzedéknek adott igéjére,<br>\nmelyet Ábrahámnak adott, * és az esküre, melyet Izsáknak esküdött.",
+                        "Az Úr megsokasította népét, * ellenségeinél erősebbé tette.<br>\nDe megfordította azok szívét, † így népét meggyűlölték, * és álnokul bántak szolgáival.",
+                        "Akkor elküldte szolgáját, Mózest, * és Áront, akit kiválasztott.<br>\nSzavuk által csodás jeleket vitt végbe, * csodákat művelt Kám földjén."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Sohasem felejti az Isten * az ő szövetségét.</b> (8a. vers. - 8 G. tónus.)<br>\nVagy: <b>Alleluja.</b> 8. szám.<br>\nElőénekes: Adjatok hálát az Úrnak, és hívjátok segítségül nevét, * hirdessétek nagy tetteit a nemzetek között.<br>\nEmlékezzetek csodatetteire, melyeket végbevitt, * és ajkáról elhangzó csodás döntésekre.<br>\nHívek: <b>Sohasem felejti az Isten * az ő szövetségét.</b><br>\nVagy: Alleluja.<br>\nE: Örökké emlékezik szövetségére, * ezernyi nemzedéknek adott igéjére,<br>\nmelyet Ábrahámnak adott, * és az esküre, melyet Izsáknak esküdött.<br>\nH: <b>Sohasem felejti az Isten * az ő szövetségét.</b><br>\nVagy: Alleluja.<br>\nE: Az Úr megsokasította népét, * ellenségeinél erősebbé tette.<br>\nDe megfordította azok szívét, † így népét meggyűlölték, * és álnokul bántak szolgáival.<br>\nH: <b>Sohasem felejti az Isten * az ő szövetségét.</b><br>\nVagy: Alleluja.<br>\nE: Akkor elküldte szolgáját, Mózest, * és Áront, akit kiválasztott.<br>\nSzavuk által csodás jeleket vitt végbe, * csodákat művelt Kám földjén.<br>\nH: <b>Sohasem felejti az Isten * az ő szövetségét.</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 11,28",
+                    "text": "Jöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: * Én felüdítlek titeket – mondja a mi Urunk. Mt 11,28 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Jöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: * Én felüdítlek titeket – mondja a mi Urunk.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 11,28-30",
+                    "teaser": "Bizalommal menjünk Jézushoz, a kegyelem forrásához! ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Jézus egy alkalommal így fejezte be tanítását:<br>\nJöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: én felüdítlek titeket! Vegyétek magatokra igámat, és tanuljatok tőlem, mert én szelíd vagyok és alázatos szívű – és nyugalmat talál lelketek. Mert az én igám édes, s az én terhem könnyű.",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "kezdőének",
+                    "text": "Misekönyv 651. oldal<br>\nVolt egy tiszteletre méltó életű férfi:\nBenedek, áldott a kegyelem által és nevében.\nElhagyta atyai házát és örökségét,\negyedül Istennek akart kedvében járni,\naz imádság és a munka által.",
+                    "title": null,
+                    "propria": "Szent Benedek apát, Európa fővédőszentje"
+                },
+                {
+                    "short_title": "könyörgés",
+                    "text": "Istenünk, te Szent Benedek apátot\naz istenszolgálat iskolájában kiváló mesterré tetted.\nAdd, kérünk,\nhogy az irántad való szeretetet mindennél többre becsüljük,\nés szárnyaló szívvel járjunk parancsaid útján.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké.",
+                    "title": null,
+                    "propria": "Szent Benedek apát, Európa fővédőszentje"
+                },
+                {
+                    "short_title": "felajánló könyörgés",
+                    "text": "Urunk, Istenünk, tekints kegyesen erre az áldozatra,\namelyet Szent Benedek apát ünnepén bemutatunk neked.\nAdd, hogy példája szerint mi is téged keressünk,\nés a te szolgálatodban elnyerjük az egység és a béke ajándékát.\nKrisztus, a mi Urunk által.\n",
+                    "title": null,
+                    "propria": "Szent Benedek apát, Európa fővédőszentje"
+                },
+                {
+                    "short_title": "áldozási ének",
+                    "text": "Ez a hű és okos szolga,\nakit az Úr házanépe fölé rendelt,\nhogy idejében kiadja részüket az élelemből.\n(Lk 12,42)",
+                    "title": null,
+                    "propria": "Szent Benedek apát, Európa fővédőszentje"
+                },
+                {
+                    "short_title": "áldozás utáni könyörgés",
+                    "text": "Urunk, Istenünk, magunkhoz vettük az örök élet zálogát.\nKérve kérünk, hogy Szent Benedek apát tanítását követve\nszolgálatodban hűségesek legyünk,\nés testvéreinket buzgó szívvel szeressük.\nKrisztus, a mi Urunk által.",
+                    "title": null,
+                    "propria": "Szent Benedek apát, Európa fővédőszentje"
+                },
+                [
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "Köznapokra évközi időre I. (csütörtök)",
+                        "intro": "Kérjük, testvéreim, bízó lélekkel az Atyaisten irgalmát magunknak, valamint távol lévő és gondokkal küzdő testvéreinknek!",
+                        "prayers": [
+                            "Hogy a keresztényeket megerősítse hitük állhatatosságában és egységében, kérjük Urunkat!",
+                            "Hogy minden népnek megadja a szeretetben és az igazságban gyökerező békét és igaz egyetértést, kérjük Urunkat!",
+                            "Hogy ébresszen papi és szerzetesi hivatásokat a lelkekben, és küldjön sok munkást szőlőjébe, kérjük Urunkat!",
+                            "Hogy ifjúságunk megőrizze a tisztaság erényét, a családok pedig békében és egyetértésben éljenek, kérjük Urunkat!",
+                            "Hogy mindnyájunkat, akik ebben a közös áldozatbemutatásban részt veszünk, és távol lévő testvéreinket is elvezessen országába, kérjük Urunkat!",
+                            "(Hogy elhunyt N. testvérünket [nővérünket] viszontláthassuk a boldog feltámadás dicsőségében, kérjük Urunkat!)"
+                        ],
+                        "outro": "Urunk, tekints megengesztelődve hozzád könyörgő népedre, amely nélküled nem maradhat meg, és ezért irgalmadban bizakodik! Állj mellette bőkezű jóságoddal, és úgy engedd boldogulni itt a földön, hogy elnyerje az örök életet. Krisztus, a mi Urunk által."
+                    },
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "Köznapokra évközi időre II. (csütörtök)",
+                        "intro": "Testvéreim, áldjuk és magasztaljuk Istent, aki testi és lelki adományaival elhalmoz minket!",
+                        "prayers": [
+                            "Hogy mindig hálásak legyünk a teremtés és a megváltás gazdag ajándékaiért, kérjük Urunkat!",
+                            "Hogy készséges lélekkel fogadjuk a Gondviselés minden rendelkezését, kérjük Urunkat!",
+                            "Hogy Isten és a felebarát szeretete irányítsa gondolatainkat, érzéseinket és cselekedeteinket, kérjük Urunkat!",
+                            "Hogy az irigységet és az önzést, a haragot és a gyűlölködést tartsa távol tőlünk, kérjük Urunkat!",
+                            "Hogy a munkásoknak munkát, az éhezőknek kenyeret, a szomorúaknak vigaszt, és minden embernek üdvösséget adjon, kérjük Urunkat!",
+                            "(Hogy elhunyt N. testvérünket [nővérünket], hozzátartozóinkat és jótevőinket fogadja be a szentek boldog társaságába, kérjük Urunkat!)"
+                        ],
+                        "outro": "Jóságos, mennyei Atyánk! Hittel valljuk, hogy örök szereteteddel te irányítod emberi sorsunkat. Add, hogy életünk minden napján hűségesen szolgáljunk neked. Aki élsz és uralkodol mindörökkön örökké."
+                    }
+                ]
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2027-07-15",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "15",
+            "dayofWeek": 4,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Pirrotti Szent Pompilius, áldozópap",
+            "readingsBreviarId": "15.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Pirrotti Szent Pompilius, áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "schp",
+                "who": [
+                    "Piaristák"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK154Csutortok",
+            "readingsId": "07-15",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Piaristák: Pirrotti Szent Pompilius, áldozópap; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Kiv 3,13-20",
+                    "teaser": "Isten a csipkebokornál kinyilatkoztatja nevét Mózesnek: „Én vagyok Jahve”, azaz: „Aki Van.” ",
+                    "title": "OLVASMÁNY Mózes második könyvéből",
+                    "text": "Mózes ezt mondta Istennek, aki megjelent neki az égő csipkebokorban: „Ha megérkezem Izrael fiaihoz, és elmondom nekik: »Atyáitok Istene küldött«, akkor majd megkérdezik: »Mi a neve?« – mit feleljek erre?”<br>\nIsten ezt válaszolta: „Én vagyok, aki vagyok.” Azután folytatta: „Így beszélj Izrael fiaihoz: »Aki Van«, az küldött engem hozzátok.”<br>\nVégül ezt mondta Isten Mózesnek: „Így beszélj Izrael fiaihoz: Az Úr, atyáitok Istene, Ábrahám Istene, Izsák Istene és Jákob Istene küldött hozzátok. Ez az én nevem minden időkre, s így kell neveznetek nemzedékről nemzedékre.<br>\nMenj, gyűjtsd egybe Izrael véneit, és mondd nekik: »Az Úr, atyáitok Istene, Ábrahám, Izsák és Jákob Istene megjelent nekem, és kijelentette: Letekintettem rátok, és láttam a bánásmódot, amelyben az egyiptomiak részesítenek titeket. Elhatároztam, hogy kivezetlek benneteket az egyiptomi rabságból a kananeusok, heteusok, amoreusok, ferezeusok, heveusok meg a jebuzeusok földjére, a tejjel és mézzel folyó országba. Ők hallgatni fognak szavadra.«<br>\nAzután Izrael véneivel együtt menj el Egyiptom királyához, és közöld vele: »Az Úr, a héberek Istene meglátogatott bennünket. Hadd menjünk háromnapi útra a pusztába, hogy áldozzunk az Úrnak, a mi Istenünknek.« De tudom, Egyiptom királya nem engedi meg, hogy elmenjetek, ha erős kéz rá nem kényszeríti. Kinyújtom hát kezemet, és megverem Egyiptomot mindenféle csodajellel, amelyeket köztük véghezvinni szándékozom. Azokra majd elbocsát titeket.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 104,1 és 5.8-9.24-25.26-27",
+                    "response": "Sohasem felejti az Isten * az ő szövetségét.",
+                    "responseRef": "8a. vers",
+                    "tone": "8 G",
+                    "verses": [
+                        "Adjatok hálát az Úrnak, és hívjátok segítségül nevét, * hirdessétek nagy tetteit a nemzetek között.<br>\nEmlékezzetek csodatetteire, melyeket végbevitt, * és ajkáról elhangzó csodás döntésekre.",
+                        "Örökké emlékezik szövetségére, * ezernyi nemzedéknek adott igéjére,<br>\nmelyet Ábrahámnak adott, * és az esküre, melyet Izsáknak esküdött.",
+                        "Az Úr megsokasította népét, * ellenségeinél erősebbé tette.<br>\nDe megfordította azok szívét, † így népét meggyűlölték, * és álnokul bántak szolgáival.",
+                        "Akkor elküldte szolgáját, Mózest, * és Áront, akit kiválasztott.<br>\nSzavuk által csodás jeleket vitt végbe, * csodákat művelt Kám földjén."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Sohasem felejti az Isten * az ő szövetségét.</b> (8a. vers. - 8 G. tónus.)<br>\nVagy: <b>Alleluja.</b> 8. szám.<br>\nElőénekes: Adjatok hálát az Úrnak, és hívjátok segítségül nevét, * hirdessétek nagy tetteit a nemzetek között.<br>\nEmlékezzetek csodatetteire, melyeket végbevitt, * és ajkáról elhangzó csodás döntésekre.<br>\nHívek: <b>Sohasem felejti az Isten * az ő szövetségét.</b><br>\nVagy: Alleluja.<br>\nE: Örökké emlékezik szövetségére, * ezernyi nemzedéknek adott igéjére,<br>\nmelyet Ábrahámnak adott, * és az esküre, melyet Izsáknak esküdött.<br>\nH: <b>Sohasem felejti az Isten * az ő szövetségét.</b><br>\nVagy: Alleluja.<br>\nE: Az Úr megsokasította népét, * ellenségeinél erősebbé tette.<br>\nDe megfordította azok szívét, † így népét meggyűlölték, * és álnokul bántak szolgáival.<br>\nH: <b>Sohasem felejti az Isten * az ő szövetségét.</b><br>\nVagy: Alleluja.<br>\nE: Akkor elküldte szolgáját, Mózest, * és Áront, akit kiválasztott.<br>\nSzavuk által csodás jeleket vitt végbe, * csodákat művelt Kám földjén.<br>\nH: <b>Sohasem felejti az Isten * az ő szövetségét.</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 11,28",
+                    "text": "Jöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: * Én felüdítlek titeket – mondja a mi Urunk. Mt 11,28 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Jöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: * Én felüdítlek titeket – mondja a mi Urunk.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 11,28-30",
+                    "teaser": "Bizalommal menjünk Jézushoz, a kegyelem forrásához! ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Jézus egy alkalommal így fejezte be tanítását:<br>\nJöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: én felüdítlek titeket! Vegyétek magatokra igámat, és tanuljatok tőlem, mert én szelíd vagyok és alázatos szívű – és nyugalmat talál lelketek. Mert az én igám édes, s az én terhem könnyű.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

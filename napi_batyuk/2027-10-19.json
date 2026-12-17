@@ -414,6 +414,251 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-10-19",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "29",
+            "dayofWeek": 2,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Alkantarai Szent Péter, pap az I. Rendből",
+            "readingsBreviarId": "19.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Alkantarai Szent Péter, pap az I. Rendből",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                },
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK292Kedd",
+            "readingsId": "10-19",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Alkantarai Szent Péter, pap az I. Rendből; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 5,12.15b.17-21",
+                    "teaser": "Ádám bűne miatt mindenki meghal; Jézus Krisztus érdemei miatt viszont minden emberre kiárad Isten kegyelme. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nEgy ember által lépett a világba a bűn, és a bűn következményeként a halál, így a halál minden ember osztályrésze lett, mert mindnyájan bűnbe estek.<br>\nA kegyelem azonban nem úgy hat, mint a bűnbeesés. Mert ha egynek bűnbeesése miatt sokan meghaltak, Isten kegyelme és az egy embernek, Jézus Krisztusnak irgalmából nyert ajándék még inkább kiárad sokakra. Ha ugyanis egynek bűnbeesése következtében, egy miatt uralomra jutott a halál, mennyivel inkább élnek és uralkodnak majd az egy Jézus Krisztus által azok, akik a kegyelem és a megigazulás bőséges ajándékát kapják!<br>\nMert miként egynek vétke minden emberre kárhozatot hozott, ugyanúgy egynek igaz volta minden ember életére megigazulást áraszt. Amint ugyanis egynek engedetlensége minden embert bűnössé tett, ugyanúgy egynek engedelmessége igazzá tett sokakat.<br>\nAmikor tehát elhatalmasodott a bűn, túláradt a kegyelem, hogy amint halált hozóan uralkodott a bűn, úgy uralkodjék az örök életre szóló megigazulás révén a kegyelem is, a mi Urunk Jézus Krisztus által.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 39,7-10.17",
+                    "response": "Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.",
+                    "responseRef": "Vö. 8a. és 9a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Sem véres, sem ételáldozat nem kellett neked, * fülemet azonban megnyitottad.<br>\nNem követeltél égő- és engesztelő áldozatot, * így szóltam akkor: „Íme, eljövök.”",
+                        "A könyvtekercsben rólam írva áll, * hogy akaratodat teljesítsem.<br>\nErre vágyom, Istenem, * törvényed szívemet örömmel tölti el.",
+                        "Igazságodat hirdetem a nagy közösségben, * ajkam el nem hallgat, Uram, jól tudod.",
+                        "Ujjongjanak és örvendjenek a téged keresők, † „Hatalmas az Úr!” kiáltsák szüntelen, * akik várják üdvösségedet."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.</b> (Vö. 8a. és 9a. vers.)<br>\nElőénekes: Sem véres, sem ételáldozat nem kellett neked, * fülemet azonban megnyitottad.<br>\nNem követeltél égő- és engesztelő áldozatot, * így szóltam akkor: „Íme, eljövök.”<br>\nHívek: <b>Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.</b><br>\nE: A könyvtekercsben rólam írva áll, * hogy akaratodat teljesítsem.<br>\nErre vágyom, Istenem, * törvényed szívemet örömmel tölti el.<br>\nH: <b>Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.</b><br>\nE: Igazságodat hirdetem a nagy közösségben, * ajkam el nem hallgat, Uram, jól tudod.<br>\nH: <b>Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.</b><br>\nE: Ujjongjanak és örvendjenek a téged keresők, † „Hatalmas az Úr!” kiáltsák szüntelen, * akik várják üdvösségedet.<br>\nH: <b>Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Lk 21,36",
+                    "text": "Imádkozva virrasszatok szüntelen, * hogy az Emberfia elé méltón álljatok. Lk 21,36 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Imádkozva virrasszatok szüntelen, * hogy az Emberfia elé méltón álljatok.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 12,35-38",
+                    "teaser": "Legyünk mindenkor készen az Isten előtti számadásra! ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben Jézus így szólt tanítványaihoz:<br>\nCsípőtök legyen felövezve, kezetekben pedig égő gyertya legyen. Hasonlítsatok az olyan emberekhez, akik urukra várnak, hogy mihelyt megérkezik a menyegzőről és zörget, rögtön ajtót nyissanak neki.<br>\nBoldogok azok a szolgák, akiket uruk megérkezésekor ébren talál. Bizony, mondom nektek, felövezi magát, asztalhoz ülteti őket, körüljár és felszolgál nekik. És ha a második vagy a harmadik őrváltáskor érkezve is így találja őket, boldogok azok a szolgák.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2027-10-19",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "29",
+            "dayofWeek": 2,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "De Brebeuf Szent János, Jogues Izsák, áldozópapok és társaik vértanúk",
+            "readingsBreviarId": "19.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "De Brebeuf Szent János, Jogues Izsák, áldozópapok és társaik vértanúk (emléknap)",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "@Id": "7",
+                    "#text": "több vértanú"
+                },
+                {
+                    "@Id": "14",
+                    "#text": "több lelkipásztor"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 4,
+            "ferialReadingsId": "EVK292Kedd",
+            "readingsId": "10-19",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: De Brebeuf Szent János, Jogues Izsák, áldozópapok és társaik vértanúk; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 5,12.15b.17-21",
+                    "teaser": "Ádám bűne miatt mindenki meghal; Jézus Krisztus érdemei miatt viszont minden emberre kiárad Isten kegyelme. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nEgy ember által lépett a világba a bűn, és a bűn következményeként a halál, így a halál minden ember osztályrésze lett, mert mindnyájan bűnbe estek.<br>\nA kegyelem azonban nem úgy hat, mint a bűnbeesés. Mert ha egynek bűnbeesése miatt sokan meghaltak, Isten kegyelme és az egy embernek, Jézus Krisztusnak irgalmából nyert ajándék még inkább kiárad sokakra. Ha ugyanis egynek bűnbeesése következtében, egy miatt uralomra jutott a halál, mennyivel inkább élnek és uralkodnak majd az egy Jézus Krisztus által azok, akik a kegyelem és a megigazulás bőséges ajándékát kapják!<br>\nMert miként egynek vétke minden emberre kárhozatot hozott, ugyanúgy egynek igaz volta minden ember életére megigazulást áraszt. Amint ugyanis egynek engedetlensége minden embert bűnössé tett, ugyanúgy egynek engedelmessége igazzá tett sokakat.<br>\nAmikor tehát elhatalmasodott a bűn, túláradt a kegyelem, hogy amint halált hozóan uralkodott a bűn, úgy uralkodjék az örök életre szóló megigazulás révén a kegyelem is, a mi Urunk Jézus Krisztus által.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 39,7-10.17",
+                    "response": "Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.",
+                    "responseRef": "Vö. 8a. és 9a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Sem véres, sem ételáldozat nem kellett neked, * fülemet azonban megnyitottad.<br>\nNem követeltél égő- és engesztelő áldozatot, * így szóltam akkor: „Íme, eljövök.”",
+                        "A könyvtekercsben rólam írva áll, * hogy akaratodat teljesítsem.<br>\nErre vágyom, Istenem, * törvényed szívemet örömmel tölti el.",
+                        "Igazságodat hirdetem a nagy közösségben, * ajkam el nem hallgat, Uram, jól tudod.",
+                        "Ujjongjanak és örvendjenek a téged keresők, † „Hatalmas az Úr!” kiáltsák szüntelen, * akik várják üdvösségedet."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.</b> (Vö. 8a. és 9a. vers.)<br>\nElőénekes: Sem véres, sem ételáldozat nem kellett neked, * fülemet azonban megnyitottad.<br>\nNem követeltél égő- és engesztelő áldozatot, * így szóltam akkor: „Íme, eljövök.”<br>\nHívek: <b>Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.</b><br>\nE: A könyvtekercsben rólam írva áll, * hogy akaratodat teljesítsem.<br>\nErre vágyom, Istenem, * törvényed szívemet örömmel tölti el.<br>\nH: <b>Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.</b><br>\nE: Igazságodat hirdetem a nagy közösségben, * ajkam el nem hallgat, Uram, jól tudod.<br>\nH: <b>Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.</b><br>\nE: Ujjongjanak és örvendjenek a téged keresők, † „Hatalmas az Úr!” kiáltsák szüntelen, * akik várják üdvösségedet.<br>\nH: <b>Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Lk 21,36",
+                    "text": "Imádkozva virrasszatok szüntelen, * hogy az Emberfia elé méltón álljatok. Lk 21,36 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Imádkozva virrasszatok szüntelen, * hogy az Emberfia elé méltón álljatok.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 12,35-38",
+                    "teaser": "Legyünk mindenkor készen az Isten előtti számadásra! ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben Jézus így szólt tanítványaihoz:<br>\nCsípőtök legyen felövezve, kezetekben pedig égő gyertya legyen. Hasonlítsatok az olyan emberekhez, akik urukra várnak, hogy mihelyt megérkezik a menyegzőről és zörget, rögtön ajtót nyissanak neki.<br>\nBoldogok azok a szolgák, akiket uruk megérkezésekor ébren talál. Bizony, mondom nektek, felövezi magát, asztalhoz ülteti őket, körüljár és felszolgál nekik. És ha a második vagy a harmadik őrváltáskor érkezve is így találja őket, boldogok azok a szolgák.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: De Brebeuf Szent János, Jogues Izsák, áldozópapok és társaik vértanúk; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "2Kor 4,7-15",
+                    "teaser": "Testünkben Jézus szenvedését hordozzuk szüntelen. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt második leveléből",
+                    "text": "Testvéreim! <br>\nA hit és a kegyelem kincsét törékeny cserépedényben őrizzük, hogy a rendkívüli erőt ne magunknak, hanem Istennek tulajdonítsuk. Mindenfelől szorongatnak minket, de agyon nem nyomnak; bizonytalanságban vagyunk, de nem esünk kétségbe; üldözést szenvedünk, de elhagyatottak nem vagyunk; földre terítenek, de el nem veszünk; állandóan hordozzuk testünkben Jézus halálát, hogy Jézus élete is nyilvánvaló legyen testünkben. Mert minket, akik élünk, szüntelenül halálra adnak Jézusért, hogy Jézus élete is nyilvánvaló legyen halandó testünkön. Bennünk tehát a halál munkálkodik, bennetek pedig az élet.<br>\nMivel azonban a hitnek ugyanaz a lelke van bennünk, mint amelyről írva van: „Hittem, azért szóltam”, mi is hiszünk, és ezért beszélünk. Hiszen tudjuk, hogy aki az Úr Jézust feltámasztotta, Jézussal együtt minket is feltámaszt majd, és veletek együtt elébe állít. Mert minden értetek van, hogy a kegyelem bőséges kiáradásáért egyre többen adjanak hálát Isten dicsőségére.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 125,1-2ab.2cd-3.4-5.6",
+                    "response": "Akik könnyek között vetnek, * majd ujjongva aratnak.",
+                    "responseRef": "5. vers",
+                    "tone": null,
+                    "verses": [
+                        "Midőn az Úr hazahívta Sionnak foglyait, * olyanok voltunk, mint akik álmodnak.<br>\nMegtelt akkor örömmel az ajkunk, * és a nyelvünk ujjongással.",
+                        "Akkor így beszéltek a nemzetek: * „Az Úr nagy dolgot művelt velük.”<br>\nHatalmas dolgot művelt az Úr vélünk, * azért szívből ujjongunk.",
+                        "Fordítsd, Uram, jóra sorsunkat, * amint megárasztod délen a folyókat.<br>\nAkik könnyek között vetnek, * majd ujjongva aratnak.",
+                        "Sírva viszik a magot, mikor vetni indulnak, * de ujjongva jönnek, jönnek és hozzák kévéiket."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b> (5. vers.)<br>\nElőénekes: Midőn az Úr hazahívta Sionnak foglyait, * olyanok voltunk, mint akik álmodnak.<br>\nMegtelt akkor örömmel az ajkunk, * és a nyelvünk ujjongással.<br>\nHívek: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b><br>\nE: Akkor így beszéltek a nemzetek: * „Az Úr nagy dolgot művelt velük.”<br>\nHatalmas dolgot művelt az Úr vélünk, * azért szívből ujjongunk.<br>\nH: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b><br>\nE: Fordítsd, Uram, jóra sorsunkat, * amint megárasztod délen a folyókat.<br>\nAkik könnyek között vetnek, * majd ujjongva aratnak.<br>\nH: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b><br>\nE: Sírva viszik a magot, mikor vetni indulnak, * de ujjongva jönnek, jönnek és hozzák kévéiket.<br>\nH: <b>Akik könnyek között vetnek, * majd ujjongva aratnak.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 28,19a.20b",
+                    "text": "Jézus mondja: † Menjetek, tegyetek tanítványommá minden népet! * Én veletek vagyok a világ végéig. Mt 28,19a.20b – 5. tónus.",
+                    "tone": "5",
+                    "teaser": "Jézus mondja: † Menjetek, tegyetek tanítványommá minden népet! * Én veletek vagyok a világ végéig.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 28,16-20",
+                    "teaser": "Menjetek, tegyétek tanítványommá mind a népeket! ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t\t\t",
+                    "text": "Az Úr feltámadása után a tizenegy tanítvány elment Galileába, fel arra a hegyre, ahova Jézus rendelte őket. Amikor meglátták őt, leborultak előtte a földre. Egyesek azonban még mindig kételkedtek. Jézus odament hozzájuk, és ezt mondta nekik: „Én kaptam meg minden hatalmat az égen és a földön. Ezért most menjetek el, és tegyetek tanítványommá minden nemzetet! Kereszteljétek meg őket az Atya, a Fiú és a Szentlélek nevében! Tanítsátok meg őket mindannak megtartására, amit parancsoltam nektek! És íme, én veletek vagyok mindennap a világ végéig!”",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "egyetemes könyörgések",
+                    "title": "31. A VÉRTANÚKRÓL",
+                    "text": "Pap: Imádkozzunk, testvéreim, a mi Urunkhoz, Jézus Krisztushoz, aki a vértanúk hősiessége által mutatja meg a világnak az igaz hit értékét és az áldozatvállalás magasztosságát!<br>\n<br>\nLektor: 1. Vértanúidért, akik mindhalálig hűségesek maradtak hozzád, őrizd meg népedet az igaz hitben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Vértanúidért, akik szabad lélekkel tettek tanúságot rólad, add meg az egész világnak a lelkiismereti szabadság ajándékát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Vértanúidért, akik téged követve keresztjüket vállalták, add, hogy az élet minden baját mi is erős lélekkel viseljük!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Vértanúidért, akik tisztára mosták lelkük köntösét szent véredben, add, hogy legyőzzük a test és a világ csábításait!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Vértanúidért, akik együtt uralkodnak veled, fogadd be (N. testvérünket és összes) halottainkat örök országodba!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Győzelmes királyunk, Jézus Krisztus! Látod, hogy nélküled mennyire gyengék vagyunk. Állj híveid mellett a megpróbáltatás idején, és add meg nekik erősítő kegyelmedet! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                    "intro": "Imádkozzunk, testvéreim, a mi Urunkhoz, Jézus Krisztushoz, aki a vértanúk hősiessége által mutatja meg a világnak az igaz hit értékét és az áldozatvállalás magasztosságát!",
+                    "prayers": [
+                        "Vértanúidért, akik mindhalálig hűségesek maradtak hozzád, őrizd meg népedet az igaz hitben!",
+                        "Vértanúidért, akik szabad lélekkel tettek tanúságot rólad, add meg az egész világnak a lelkiismereti szabadság ajándékát!",
+                        "Vértanúidért, akik téged követve keresztjüket vállalták, add, hogy az élet minden baját mi is erős lélekkel viseljük!",
+                        "Vértanúidért, akik tisztára mosták lelkük köntösét szent véredben, add, hogy legyőzzük a test és a világ csábításait!",
+                        "Vértanúidért, akik együtt uralkodnak veled, fogadd be (N. testvérünket és összes) halottainkat örök országodba!"
+                    ],
+                    "outro": "Győzelmes királyunk, Jézus Krisztus! Látod, hogy nélküled mennyire gyengék vagyunk. Állj híveid mellett a megpróbáltatás idején, és add meg nekik erősítő kegyelmedet! Aki élsz és uralkodol mindörökkön örökké.",
+                    "propria": "szentek könyörgéseiből"
+                }
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

@@ -422,6 +422,93 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-01-22",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "2",
+            "dayofWeek": 4,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Vicuña Laura leány",
+            "readingsBreviarId": "22.1.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Vicuña Laura leány",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "13",
+                    "#text": "szent asszonyok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": "az FMA számára emléknap"
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK024Csutortok",
+            "readingsId": "01-22",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Boldog Vicuña Laura leány, az FMA számára emléknap; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "1Sám 18,6-9;19,1-7",
+                    "teaser": null,
+                    "title": "OLVASMÁNY Sámuel első könyvéből",
+                    "text": "Amikor Dávid a filiszteus Góliát legyőzése után Saul királlyal együtt hazafelé tartott, az asszonyok Izrael valamennyi városából kivonultak Saul király elé, hogy körtáncot lejtve, dobokkal, csörgőkkel, örömujjongással köszöntsék őt.<br>\nEgymásnak felelgetve énekelték a táncoló asszonyok:<br>\n„Saul megvert ezret,<br>\nDávid pedig tízezret.”<br>\nSaulnak nem tetszett ez a beszéd, és nagyon megharagudott érte. Gyanakodni kezdett: „Dávidnak tízezret adtak, nekem meg csak ezret? Más se hiányzik neki, csak a királyság.” Ettől kezdve Saul féltékenykedni kezdett Dávidra. Elmondta fiának, Jonatánnak, meg összes szolgáinak, hogy meg akarja ölni Dávidot.<br>\nJonatán azonban nagyon szerette Dávidot, s ezért figyelmeztette őt: „Atyám, Saul, halálra keres téged. Holnap tehát vigyázz magadra, és rejtőzzél el! Én pedig majd kimegyek, és azon a mezőn, ahol rejtőzködöl, atyám elé állok. Beszélek vele az érdekedben, és amit megtudok, közlöm veled.”<br>\nJonatán valóban közben is járt Saulnál Dávid érdekében. Ezekkel a szavakkal kérlelte őt: „Ne vétkezzék a király, az ő szolgája, Dávid ellen! Hiszen ő nem vétett ellened. Sőt cselekedetei nagyon hasznosak neked. Kockára tette az életét, amikor megverte a filiszteust; és az Úr általa adott nagy győzelmet Izrael egész népének. Ezt magad is láttad, és te is örvendeztél. Akkor most miért ontanál ártatlan vért és ölnéd meg Dávidot minden ok nélkül?”<br>\nSaul hallgatott is Jonatán szavaira, és megesküdött: „Az Úr életére mondom, nem fogom Dávidot megöletni.”\nJonatán ekkor előhívta Dávidot, és mindent elmondott neki. Majd Saul elé vezette, és Dávid ismét kedves lett előtte, mint régebben volt.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 55,2-3.9-10ab.10c-11.12-13",
+                    "response": "Istenben remélek, * ezért nem kell félnem.",
+                    "responseRef": "5bc. vers",
+                    "tone": "2",
+                    "verses": [
+                        "Irgalmazz, Istenem, mert rajtam tapodnak az emberek, * naphosszat szorongatnak és el akarnak nyomni.<br>\nEllenségeim szüntelen tipornak, * sokan vannak, akik vesztemre törnek, fölséges Istenem.",
+                        "Bujdosásomat számon tartod, † gyűjtsd tömlődbe könnyeimet, * ugye, te mindent feljegyeztél?<br>\nEllenségeim meghátrálnak előttem, * valahányszor hívlak téged.",
+                        "Íme, tudom, Uram, * hogy te vagy az én Istenem.<br>\nIstenben remélek, akinek dicsérem szavát, * az Úrban remélek, akinek dicsőítem beszédét.",
+                        "Istenben bízom, nem félek, * ember mit árthat nékem?<br>\nTeljesítem, Istenem, amit fogadtam néked, * bemutatom a dicséret áldozatát."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Istenben remélek, * ezért nem kell félnem.</b> (5bc. vers. - 2. tónus.)<br>\nElőénekes: Irgalmazz, Istenem, mert rajtam tapodnak az emberek, * naphosszat szorongatnak és el akarnak nyomni.<br>\nEllenségeim szüntelen tipornak, * sokan vannak, akik vesztemre törnek, fölséges Istenem.<br>\nHívek: <b>Istenben remélek, * ezért nem kell félnem.</b><br>\nE: Bujdosásomat számon tartod, † gyűjtsd tömlődbe könnyeimet, * ugye, te mindent feljegyeztél?<br>\nEllenségeim meghátrálnak előttem, * valahányszor hívlak téged.<br>\nH: <b>Istenben remélek, * ezért nem kell félnem.</b><br>\nE: Íme, tudom, Uram, * hogy te vagy az én Istenem.<br>\nIstenben remélek, akinek dicsérem szavát, * az Úrban remélek, akinek dicsőítem beszédét.<br>\nH: <b>Istenben remélek, * ezért nem kell félnem.</b><br>\nE: Istenben bízom, nem félek, * ember mit árthat nékem?<br>\nTeljesítem, Istenem, amit fogadtam néked, * bemutatom a dicséret áldozatát.<br>\nH: <b>Istenben remélek, * ezért nem kell félnem.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Vö. 2Tim 1,10",
+                    "text": "Üdvözítőnk, Jézus Krisztus, győzött a halálon, * és az evangéliumban felragyogtatta az örök életet. Vö. 2Tim 1,10 – 2. tónus.",
+                    "tone": "2",
+                    "teaser": "Üdvözítőnk, Jézus Krisztus, győzött a halálon, * és az evangéliumban felragyogtatta az örök életet.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 3,7-12",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Meghagyja azonban: Ne híreszteljék, hogy ő a Messiás. </i><br>\nAbban az időben tanítványaival együtt Jézus visszavonult a Genezáreti-tóhoz. Nagy tömeg követte Galileából. Sőt Júdeából és Jeruzsálemből, Idumeából meg a Jordánon túlról, valamint Tírusz és Szidon környékéről is nagy sokaság csatlakozott hozzá, mert hallották, hogy milyen csodálatos dolgokat visz végbe.<br>\nJézus meghagyta tanítványainak, hogy tartsanak készenlétben egy bárkát a tömeg tolongása miatt. Sokakat meggyógyított ugyanis, és aki valami bajban szenvedett, mind ott tolongott körülötte, hogy legalább megérinthesse.<br>\nMég a tisztátalan lelkek is, amint meglátták Jézust, leborultak előtte, és így kiáltoztak: „Te vagy az Isten Fial” Ő azonban szigorúan meghagyta nekik, hogy ne híreszteljék, kicsoda ő.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

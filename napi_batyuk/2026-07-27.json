@@ -370,6 +370,96 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-07-27",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "17",
+            "dayofWeek": 1,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Martinengo Mária Magdolna, szűz a II. Rendből",
+            "readingsBreviarId": "27.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Martinengo Mária Magdolna, szűz a II. Rendből",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "11",
+                    "#text": "szüzek"
+                },
+                {
+                    "@Id": "12",
+                    "#text": "apáca"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK171Hetfo",
+            "readingsId": "07-27",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Boldog Martinengo Mária Magdolna, szűz a II. Rendből; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Jer 13,1-11",
+                    "teaser": "A hűtlen néppel már semmit sem lehet kezdeni; ezért nem kerülheti el a büntetést. ",
+                    "title": "OLVASMÁNY Jeremiás próféta könyvéből",
+                    "text": "A nép sorsáról kapott látomását így írja le Jeremiás, így szólt az Úr: „Vásárolj magadnak egy lenvászon övet!<br>\nKösd a derekadra, és óvd a nedvességtől!”<br>\nMeg is szereztem az övet az Úr szava szerint, és a derekamra kötöttem.<br>\nMajd másodszor is szólt hozzám az Úr: „Vedd az övet, amelyet vásároltál és a derekadra kötöttél; indulj az Eufrátesz folyóhoz, és rejtsd el ott egy sziklahasadékba!”<br>\nElmentem, és el is rejtettem, ahogy az Úr parancsolta nekem. <br>\nHosszú idő után így szólt hozzám az Úr: „Kelj föl, és az Eufrátesztől hozd el az övet, amelyről megparancsoltam, hogy rejtsd el ott!”<br>\nEl is mentem, és elhoztam a rejtekhelyről az övet.<br>\nAz öv már tönkrement, és nem volt használható semmire se.<br>\nAz Úr meg így szólt hozzám, s ezt mondta nekem: „Így teszem tönkre Júda és Jeruzsálem kevély derekát, a gonosz népet, amely igémre hallgatni már nem akar.<br>\nSzívük gonosz útján járnak, más istenekhez pártolnak, hogy azoknak szolgáljanak, és azokat imádják.<br>\nAzért lesznek olyanokká, mint ez az elrothadt öv, amelyet semmire sem lehet többé használni.<br>\nMert ahogy az öv az ember derekához simul, úgy csatoltam én is magamhoz Júda egész házát – mondja az Úr –, hogy népemmé, dicsőségemmé dicséretemmé és hírnevemmé legyenek!<br>\nDe ők nem hallgattak rám.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "MTörv 32,18-19.20.21",
+                    "response": "Elhagytad az Urat, * aki alkotott téged.",
+                    "responseRef": "Vö. 18a. vers",
+                    "tone": "5",
+                    "verses": [
+                        "Elhagytad Uradat, aki alkotott téged, * elfeledted Istenedet, aki életet adott néked.<br>\nLátta az Isten, és haragra gerjedt, * mert felingerelték őt népének fiai és leányai.",
+                        "Akkor az Úr így szólt: * „Elrejtem előlük arcomat;<br>\nhadd lássam, mi lesz velük, * mert csalárd és hűtlen ez a nemzedék.”",
+                        "„Féltékennyé tettek engem a nem létező istenre, * és kevélységükkel haragra indítottak,<br>\nde én is féltékennyé teszem őket idegen népekkel, * és pogány népekkel ingerlem őket.”"
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Elhagytad az Urat, * aki alkotott téged.</b> (Vö. 18a. vers. - 5. tónus.)<br>\nElőénekes: Elhagytad Uradat, aki alkotott téged, * elfeledted Istenedet, aki életet adott néked.<br>\nLátta az Isten, és haragra gerjedt, * mert felingerelték őt népének fiai és leányai.<br>\nHívek: <b>Elhagytad az Urat, * aki alkotott téged.</b><br>\nE: Akkor az Úr így szólt: * „Elrejtem előlük arcomat;<br>\nhadd lássam, mi lesz velük, * mert csalárd és hűtlen ez a nemzedék.”<br>\nH: <b>Elhagytad az Urat, * aki alkotott téged.</b><br>\nE: „Féltékennyé tettek engem a nem létező istenre, * és kevélységükkel haragra indítottak,<br>\nde én is féltékennyé teszem őket idegen népekkel, * és pogány népekkel ingerlem őket.”<br>\nH: <b>Elhagytad az Urat, * aki alkotott téged.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jak 1,18",
+                    "text": "Mennyei Atyánk életre hívott minket az igazság igéje által, * hogy a teremtmények első zsengéje legyünk. Jak 1,18 – 4 g. tónus.",
+                    "tone": "4 g",
+                    "teaser": "Mennyei Atyánk életre hívott minket az igazság igéje által, * hogy a teremtmények első zsengéje legyünk.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 13,31-35",
+                    "teaser": "Jézus példabeszédben tanítja: hogyan növekszik Isten országa. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Jézus egy alkalommal ezt a példabeszédet mondta a népnek:<br>\nA mennyek országa hasonló a mustármaghoz, amelyet a földműves elültet földjébe. Ez a mag kisebb ugyan mindenféle magnál, de amikor felnő, nagyobb, mint a kerti vetemények. Valóságos fa lesz belőle, úgyhogy az ég madarai eljönnek, és ágai között laknak.<br>\nJézus azután egy másik példabeszédet is mondott nekik: A mennyek országa hasonló a kovászhoz. A gazdasszony elvegyíti három véka lisztbe, és a kovász átjárja az egész tésztát.<br>\nMindezt példabeszédekben mondta Jézus a népnek. Példabeszéd nélkül nem szólt hozzájuk. Beteljesedett, amit így jövendölt meg a próféta: „Megnyitom ajkamat, és példabeszédekben hirdetem azt, ami titok volt a világ kezdete óta.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

@@ -437,6 +437,92 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-11-23",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "34",
+            "dayofWeek": 1,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Pro Mihály Ágoston, áldozópap és vértanú",
+            "readingsBreviarId": "23.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Pro Mihály Ágoston, áldozópap és vértanú",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "@Id": "7",
+                    "#text": "több vértanú"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK341Hetfo",
+            "readingsId": "11-23",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Boldog Pro Mihály Ágoston, áldozópap és vértanú; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Jel 14,1-3.4b-5",
+                    "teaser": "János a szentek seregét látja a mennyben, akik Krisztus nevét viselik homlokukon. ",
+                    "title": "SZENTLECKE a Jelenések könyvéből",
+                    "text": "Én, János, látomásomban láttam, hogy a Bárány a Sion hegyén állott. Vele volt (az üdvözültek serege), az a száznegyvennégyezer, aki homlokán viselte Jézus nevét és az ő Atyjának nevét.\nSzózatot hallottam az égből, mint nagy vizek zúgását és mint erős mennydörgés robaját. A szózat, amelyet hallottam, úgy hangzott, mint amikor a hárfások hárfáikat pengetik. Új éneket énekeltek Isten trónja, a négy élőlény és a vének előtt. Az éneket nem tudta megtanulni senki más, mint az a száznegyvennégyezer, akik meg vannak váltva a földről.<br>\nA Bárány nyomában járnak, bárhová megy. Ők a megváltottak az emberek közül, akiket Isten elsőknek választott ki magának és a Báránynak. Ajkukon nincsen hazugság: szeplőtlen tisztán állnak Isten trónja előtt.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 23,1-4ab.5-6",
+                    "response": "Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.",
+                    "responseRef": "Vö. 6. vers",
+                    "tone": null,
+                    "verses": [
+                        "Az Úré a föld, és ami betölti, * a földkerekség és minden lakója.<br>\nTengerek fölé ő rakta alapját, * s a vizek árján ő tartja szilárdan.",
+                        "Ki mehet föl az Úr hegyére, * ki állhat meg az ő szent helyén?<br>\nAki ártatlan kezű, tiszta szívű, * akinek az esze nem jár csaláson.",
+                        "Az nyer áldást az Úrtól, * és megigazulást üdvözítő Istenétől.<br>\nEz az istenkeresők népe, * amely arcát kutatja Jákob Istenének."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.</b> (Vö. 6. vers.)<br>\nElőénekes: Az Úré a föld, és ami betölti, * a földkerekség és minden lakója.<br>\nTengerek fölé ő rakta alapját, * s a vizek árján ő tartja szilárdan.<br>\nHívek: <b>Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.</b><br>\nE: Ki mehet föl az Úr hegyére, * ki állhat meg az ő szent helyén?<br>\nAki ártatlan kezű, tiszta szívű, * akinek az esze nem jár csaláson.<br>\nH: <b>Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.</b><br>\nE: Az nyer áldást az Úrtól, * és megigazulást üdvözítő Istenétől.<br>\nEz az istenkeresők népe, * amely arcát kutatja Jákob Istenének.<br>\nH: <b>Ez az istenkeresők népe, * mely látni kívánja arcodat, Urunk.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 24,42a és 44",
+                    "text": "Virrasszatok és álljatok készen, * mert nem tudjátok, hogy az Emberfia mikor érkezik! Mt 24,42a és 44 – 2. tónus.",
+                    "tone": "2",
+                    "teaser": "Virrasszatok és álljatok készen, * mert nem tudjátok, hogy az Emberfia mikor érkezik!",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 21,1-4",
+                    "teaser": "Isten nem az adomány nagyságát, hanem az adakozó lelkét nézi. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus egy alkalommal megfigyelte, hogyan dobják a gazdagok adományaikat a templom perselyébe. Közben észrevette, hogy egy szegény özvegyasszony két fillért dobott be. Erre megjegyezte: „Bizony, mondom nektek, ez a szegény özvegy többet dobott be, mint bárki más. A többiek ugyanis abból adakoztak, amiben bővelkednek, ez azonban mindent odaadott, ami szegénységéből telt: egész megélhetését.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

@@ -144,6 +144,151 @@
             "dayOfPenance": 0,
             "gloria": "Dicsőség",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-09-08",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "23",
+            "dayofWeek": 2,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "4",
+            "required": "1",
+            "name": "Szűz Mária születése (Kisboldogasszony)",
+            "readingsBreviarId": "8.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "főünnep",
+            "title": "Szűz Mária születése (Kisboldogasszony) (főünnep)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "8",
+                    "#text": "Szűz Mária"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "svd",
+                "who": [
+                    "Verbiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "readingsId": "09-08",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Verbiták: Szűz Mária születése (Kisboldogasszony); főünnep."
+                },
+                {
+                    "short_title": "kezdőének",
+                    "text": "Misekönyv 696. oldal<br>\nÜljük meg vigadozva\na Boldogságos Szűz Mária születésének ünnepét,\nmert belőle támadt üdvösségünk Napja,\nKrisztus, a mi Istenünk.",
+                    "title": null
+                },
+                {
+                    "short_title": "könyörgés",
+                    "text": "Kérünk, Istenünk, add meg nekünk, házad népének\nmennyei kegyelmed ajándékát,\nhogy akik számára a Boldogságos Szűz istenanyaságában\nfelvirradt az üdvösség hajnala,\nazokat békével áldja meg az ő születésének ünnepe.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké.",
+                    "title": null
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Mik 5,1-4a",
+                    "teaser": "Eljön az idő, amikor Betlehemben megszületik a Messiás. ",
+                    "title": "OLVASMÁNY Mikeás próféta könyvéből\t",
+                    "text": "Ezt mondja az Úr:<br>\nTe, efratai Betlehem, bár a legkisebb vagy Júda nemzetségei között, mégis belőled születik majd nekem, aki uralkodni fog Izrael felett.<br>\nSzármazása az ősidőkre, a régmúlt időkre nyúlik vissza.\nEzért elhagyja őket az Úr, míg nem szül, akinek szülnie kell, és testvéréhez, Izrael fiaihoz vissza nem tér a maradék.\nFöllép és legelteti nyáját az Úr erejében, az Úrnak, az ő Istenének, fenséges nevében.<br>\nAkkor biztonságban élnek, mert hatalmát kiterjeszti egészen a föld határáig: és ez lesz a béke.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 12,6ab.6cd",
+                    "response": "Vidáman dobban a szívem: * Örvendek az Úr színe előtt.",
+                    "responseRef": "Iz 61,10",
+                    "tone": "5",
+                    "verses": [
+                        "Ne örüljön ellenségem, hogy elestem, * mert irgalmadban bizakodtam.",
+                        "Szívem ujjong, hogy szabadítom leszel nékem, * éneket zeng az Úrnak, mert jót tesz vélem."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Vidáman dobban a szívem: * Örvendek az Úr színe előtt.</b> (Iz 61,10. - 5. tónus.)<br>\nElőénekes: Ne örüljön ellenségem, hogy elestem, * mert irgalmadban bizakodtam.<br>\nHívek: <b>Vidáman dobban a szívem: * Örvendek az Úr színe előtt.</b><br>\nE: Szívem ujjong, hogy szabadítom leszel nékem, * éneket zeng az Úrnak, mert jót tesz vélem.<br>\nH: <b>Vidáman dobban a szívem: * Örvendek az Úr színe előtt.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 8,28-30",
+                    "teaser": "Isten arra rendelt minket, hogy Fiának képmását öltsük magunkra. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből  \t",
+                    "text": "Testvéreim! <br>\nTudjuk, hogy az Istent szeretőknek minden a javukra válik, hiszen ő saját elhatározásából választotta ki őket. Akiket ugyanis előre ismert, azokat eleve arra rendelte, hogy Fiának képmását öltsék magukra. Így lesz ő elsőszülött a sok testvér között Akiket előre erre rendelt, azokat meg is hívta, akiket meghívott, azokat igazzá tette, akiket pedig igazzá tett, azokat meg is dicsőítette.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "text": "Boldog vagy, Szűz Mária, és minden dicséretre méltó, * mert tőled virradt ránk az igazság napja: Krisztus, a mi Istenünk. – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Boldog vagy, Szűz Mária, és minden dicséretre méltó, * mert tőled virradt ránk az igazság napja: Krisztus, a mi Istenünk.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 1,1-16.18-23 röv.: Mt 1,18-23",
+                    "teaser": "Mária gyermeket fogant a Szentlélektől.",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Jézus Krisztusnak, Dávid és Ábrahám fiának családfája:<br>\nÁbrahámnak Izsák volt a fia, Izsáknak Jákob, Jákobnak Júda és testvérei, Júdának Fáresz és Zára Támártól, Fáresznek Eszróm, Eszrómnak Árám, Árámnak Aminadáb, Aminadábnak Náásszón, Náásszónnak Szalmon, Szalmonnak Bóász Ráhábtól, Bóásznak Jóbéd Ruttól, Jóbédnek Izáj, Izájnak pedig Dávid király.<br>\nDávidnak Salamon volt a fia Uriás feleségétől, Salamonnak Roboám, Roboámnak Abija, Abijának Ászáf, Ászáfnak Jozafát, Jozafátnak Jórám, Jórámnak Ozijás, Ozijásnak Joatám, Joatámnak Acház, Acháznak Ezekiás, Ezekiásnak Manasszesz, Manasszesznek Ámósz, Ámósznak Joziás, Joziásnak pedig Jekoniás és testvérei a babiloni fogság idején.<br>\nA babiloni fogság után: Jekoniásnak Szálátiél volt a fia, Szálátiélnek Zorobábel, Zorobábelnek Ábiud, Ábiudnak Elijakim, Elijakimnak Ázór, Ázórnak Szádok, Szádoknak Áhim, Áhimnak Eliud, Eliudnak Eleazár, Eleazárnak Mattán, Mattánnak Jákob, Jákobnak pedig József. Ő volt a férje Máriának, akitől a Krisztusnak nevezett Jézus született. <br>\n*<br>\nJézus Krisztus születése pedig így történt: Anyja, Mária jegyese volt Józsefnek. Mielőtt azonban egybekeltek volna, kitűnt, hogy Mária gyermeket fogant méhében a Szentlélektől. A férje, József igaz ember volt, nem akarta őt megszégyeníteni, ezért úgy határozott, hogy titokban bocsátja el. Míg ezen töprengett, megjelent neki álmában az Úr angyala, és így szólt: „József, Dávid fia, ne félj attól, hogy feleségül vedd Máriát, mert a benne fogant élet a Szentlélektől van. Fia születik majd, akit Jézusnak nevezel, mert ő váltja meg a népét bűneitől.”<br>\nMindez pedig azért történt, hogy beteljesedjék, amit az Úr a próféta által mondott:<br>\nÍme, a szűz gyermeket fogan és fiút szül, és az Emmánuel nevet adják neki, ami azt jelenti: „Velünk az Isten.”<br>\n",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "egyetemes könyörgések",
+                    "title": "15. SZŰZ MÁRIA SZÜLETÉSÉNEK ÜNNEPÉRE (KISBOLDOGASSZONY) (Szeptember 8.)",
+                    "text": "Pap: Örvendezzünk, testvéreim, a mai ünnepen, mert hatalmas közbenjárónk született! A Kisboldogasszonnyal együtt könyörögjünk mennyei Atyánkhoz!<br>\n<br>\nLektor: 1. Add, Urunk, hogy Szűzanyánk születésében minden ember felismerje megváltásunk hajnalhasadását!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, Urunk, hogy Egyházad pásztorainak szolgálata által mindnyájan újjászülessünk az örök életre!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, Urunk, hogy égi Anyánk közbenjárására megszülessék a Földön a béke!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, Urunk, hogy a betegeket és a szomorúakat is örvendeztesse meg a „Szomorúak Vigasztalójának” születése!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, Urunk, hogy Kisboldogasszony mai ünnepe mennyei születésnap legyen elhunyt testvéreink számára!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Jóságos, mennyei Atyánk! Szent Fiad megtörte az ősi ellenség erejét. Az ő Szent Anyjában égi édesanyát adtál nekünk. Kérünk, hogy közbenjárására bennünk is törje meg a gonosz lélek hatalmát a mi Urunk, Jézus Krisztus. Aki él és uralkodik mindörökkön örökké.<br>\nHívek: Ámen.",
+                    "intro": "Örvendezzünk, testvéreim, a mai ünnepen, mert hatalmas közbenjárónk született! A Kisboldogasszonnyal együtt könyörögjünk mennyei Atyánkhoz!",
+                    "prayers": [
+                        "Add, Urunk, hogy Szűzanyánk születésében minden ember felismerje megváltásunk hajnalhasadását!",
+                        "Add, Urunk, hogy Egyházad pásztorainak szolgálata által mindnyájan újjászülessünk az örök életre!",
+                        "Add, Urunk, hogy égi Anyánk közbenjárására megszülessék a Földön a béke!",
+                        "Add, Urunk, hogy a betegeket és a szomorúakat is örvendeztesse meg a „Szomorúak Vigasztalójának” születése!",
+                        "Add, Urunk, hogy Kisboldogasszony mai ünnepe mennyei születésnap legyen elhunyt testvéreink számára!"
+                    ],
+                    "outro": "Jóságos, mennyei Atyánk! Szent Fiad megtörte az ősi ellenség erejét. Az ő Szent Anyjában égi édesanyát adtál nekünk. Kérünk, hogy közbenjárására bennünk is törje meg a gonosz lélek hatalmát a mi Urunk, Jézus Krisztus. Aki él és uralkodik mindörökkön örökké.",
+                    "propria": "szentek könyörgéseiből"
+                },
+                {
+                    "short_title": "felajánló könyörgés",
+                    "text": "Urunk és Istenünk, egyszülött Fiad embersége legyen segítségünkre,\nhogy aki Szűztől születvén\nanyjának érintetlenségét nem csorbította, hanem megszentelte,\naz emeljen ki minket vétkeinkből,\nés áldozatunkat tegye kedvessé előtted.\nAki él és uralkodik mindörökkön örökké.\n<br>\n<i>Vagy</i><br>\nÖrömmel üljük a Boldogságos Szűz Mária\nszületésének ünnepét,\nés áldozatunkat fölajánlva kérünk,\nhogy emberszeretetével\nsiessen segítségünkre a te Fiad,\naki a Szent Szűztől született erre a világra.\nAki veled él és uralkodik mindörökkön örökké.",
+                    "title": null
+                },
+                {
+                    "short_title": "prefáció",
+                    "text": "I. prefáció a Boldogságos Szűz Máriáról (és a Boldogságos, mindenkor\nSzűz Mária születésének ünnepén), Misekönyv 457. oldal, vagy II., 458. oldal",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozási ének",
+                    "text": "Íme, a Szűz Fiút szül,\naki megszabadítja népét bűneitől. \n(Iz 7,14; Mt 1,21)",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozás utáni könyörgés",
+                    "text": "Urunk, Istenünk, add, hogy Egyházad,\namelybe szent lakomáddal új erőt öntöttél,\nméltán örvendezzék a Boldogságos Szűz Mária születésének,\nmert ő lett az egész világ reménye és üdvösségünk hajnala.\nKrisztus, a mi Urunk által. ",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 1,1-16.18-23 röv.: Mt 1,18-23",
+                    "teaser": "Mária gyermeket fogant a Szentlélektől.",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Jézus Krisztusnak, Dávid és Ábrahám fiának családfája:<br>\nÁbrahámnak Izsák volt a fia, Izsáknak Jákob, Jákobnak Júda és testvérei, Júdának Fáresz és Zára Támártól, Fáresznek Eszróm, Eszrómnak Árám, Árámnak Aminadáb, Aminadábnak Náásszón, Náásszónnak Szalmon, Szalmonnak Bóász Ráhábtól, Bóásznak Jóbéd Ruttól, Jóbédnek Izáj, Izájnak pedig Dávid király.<br>\nDávidnak Salamon volt a fia Uriás feleségétől, Salamonnak Roboám, Roboámnak Abija, Abijának Ászáf, Ászáfnak Jozafát, Jozafátnak Jórám, Jórámnak Ozijás, Ozijásnak Joatám, Joatámnak Acház, Acháznak Ezekiás, Ezekiásnak Manasszesz, Manasszesznek Ámósz, Ámósznak Joziás, Joziásnak pedig Jekoniás és testvérei a babiloni fogság idején.<br>\nA babiloni fogság után: Jekoniásnak Szálátiél volt a fia, Szálátiélnek Zorobábel, Zorobábelnek Ábiud, Ábiudnak Elijakim, Elijakimnak Ázór, Ázórnak Szádok, Szádoknak Áhim, Áhimnak Eliud, Eliudnak Eleazár, Eleazárnak Mattán, Mattánnak Jákob, Jákobnak pedig József. Ő volt a férje Máriának, akitől a Krisztusnak nevezett Jézus született.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van"
         }
     ],
     "notes": []

@@ -141,6 +141,97 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-07-07",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "14",
+            "dayofWeek": 2,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Romero Mária szűz",
+            "readingsBreviarId": "7.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Romero Mária szűz",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "11",
+                    "#text": "szüzek"
+                },
+                {
+                    "@Id": "18",
+                    "#text": "jótékonykodó asszonyok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": "az FMA számára emléknap"
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK142Kedd",
+            "readingsId": "07-07",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Boldog Romero Mária szűz, az FMA számára emléknap; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Oz 8,4-7.11-13",
+                    "teaser": "Isten megtorolja népe hűtlenségét. ",
+                    "title": "OLVASMÁNY Ozeás próféta könyvéből",
+                    "text": "Prófétája által Szamariát megfenyegeti az Úr:<br>\nKirályokat választottak ők nélkülem; fejedelmeket választottak tudtomon kívül; ezüstjükből és aranyukból bálványokat csináltak, de csak romlásukra.<br>\nElvetem (arany)borjúdat, Szamaria! Haragom felgerjed ellenük;\nmég meddig nem tudnak bálványaiktól megszabadulni?<br>\nHiszen Izraelből való ez, mesterember készítette, nem isten az, és bizony szilánkokká lesz Szamaria (arany)borjúja.<br>\nSzelet vetnek ők, de majd vihart aratnak, s a búzaszál nem hoz kalászt, a kalász nem ad lisztet, és ha ad is, idegenek eszik meg azt.<br>\nMert sok oltárt épített Efraim, hogy vétkezzék, bűnné lettek számára az oltárok.<br>\nHa még oly sok törvényt is írok elő neki, ő csak idegeneknek tekinti azokat.<br>\nSzeretik a véres áldozatokat, húst áldoznak és esznek; de az Úr nem veszi ezt kegyesen; megemlékezik most gonoszságaikról, és megtorolja rajtuk bűneiket.<br>\nVisszatérnek ők majd Egyiptomba!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 113B,3-4.5-6.7-8.9-10",
+                    "response": "Az Úrban remél * Isten egész háza népe.",
+                    "responseRef": "9a. vers",
+                    "tone": "1 D<sup><small>2</small></sup>",
+                    "verses": [
+                        "A mi Istenünk a mennyben lakik, * amit csak akar, mindent végbevitt,<br>\nde az ő bálványaik csak arany és ezüst, * emberi kéz alkotása.",
+                        "Van szájuk, de nem beszélnek, * szemük is, de mégsem látnak.<br>\nVan fülük, de nem hallanak, * és orruk illatot nem érezhet.",
+                        "Van kezük, de nem tapintanak, † van lábuk, de nem járhatnak, * és torkuk nem adhat hangot.<br>\nEzekhez hasonlókká lesznek készítőik, * és mindazok, kik bennük bíznak.",
+                        "Isten népe, az Úrban remélj, * ő lesz segítőd és védőpajzsod.<br>\nÁron papi háza az Úrban remélj, * ő lesz segítőd és védőpajzsod."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Az Úrban remél * Isten egész háza népe.</b> (9a. vers. - 1 D<sup><small>2</small></sup>. tónus.)<br>\nVagy: <b>Alleluja.</b> 1. szám.<br>\nElőénekes: A mi Istenünk a mennyben lakik, * amit csak akar, mindent végbevitt,<br>\nde az ő bálványaik csak arany és ezüst, * emberi kéz alkotása.<br>\nHívek: <b>Az Úrban remél * Isten egész háza népe.</b><br>\nVagy: Alleluja.<br>\nE: Van szájuk, de nem beszélnek, * szemük is, de mégsem látnak.<br>\nVan fülük, de nem hallanak, * és orruk illatot nem érezhet.<br>\nH: <b>Az Úrban remél * Isten egész háza népe.</b><br>\nVagy: Alleluja.<br>\nE: Van kezük, de nem tapintanak, † van lábuk, de nem járhatnak, * és torkuk nem adhat hangot.<br>\nEzekhez hasonlókká lesznek készítőik, * és mindazok, kik bennük bíznak.<br>\nH: <b>Az Úrban remél * Isten egész háza népe.</b><br>\nVagy: Alleluja.<br>\nE: Isten népe, az Úrban remélj, * ő lesz segítőd és védőpajzsod.<br>\nÁron papi háza az Úrban remélj, * ő lesz segítőd és védőpajzsod.<br>\nH: <b>Az Úrban remél * Isten egész háza népe.</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jn 10,14",
+                    "text": "Jézus mondja: † „Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem.” Jn 10,14 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Jézus mondja: † „Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem.”",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 9,32-38",
+                    "teaser": "Jézus bejárja Galileát: tanít és gyógyít mindenütt. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Egyszer egy ördögtől megszállott néma embert hoztak Jézus elé. Mihelyt kiűzte belőle az ördögöt, megszólalt a néma. A nép elámult ezen, és azt mondogatta: „Ilyen még sohasem történt Izraelben.” A farizeusok azonban megjegyezték: „Az ördögök fejedelmének segítségével űzi ki az ördögöket.”<br>\nJézus ezután bejárta az összes várost és falut. Tanított a zsinagógákban, hirdette Isten országának örömhírét, és meggyógyított minden betegséget és minden bajt.<br>\nAmikor látta a népsokaságot, megesett rajtuk a szíve, mert olyan fáradtak és kimerültek voltak, mint a nyáj, amelynek nincsen pásztora. Akkor így szólt tanítványaihoz: „Az aratnivaló sok, de a munkás kevés. Kérjétek az aratás Urát, hogy küldjön munkásokat aratásába!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

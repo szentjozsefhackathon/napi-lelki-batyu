@@ -263,6 +263,92 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2025-05-22",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "5",
+            "dayofWeek": 4,
+            "weekOfPsalter": "1",
+            "season": "10",
+            "seasonText": "húsvéti idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Úti Boldogasszony",
+            "readingsBreviarId": "22.5.",
+            "volumeOfBreviary": "II",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Úti Boldogasszony",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "23",
+                    "#text": "templomszentelés"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "HUS054Csutortok",
+            "readingsId": "05-22",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Úti Boldogasszony; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "ApCsel 15,7-21",
+                    "teaser": "Az apostolok döntése szerint azok, akik a pogányok közül tértek meg, nem kötelesek teljes mértékben a mózesi törvény megtartására. ",
+                    "title": "SZENTLECKE az Apostolok Cselekedeteiből",
+                    "text": "Az apostoli zsinaton heves vita támadt a mózesi törvény megtartása körül. Péter akkor szólásra emelkedett:<br>\n„Férfiak, testvérek! Tudjátok, hogy Isten már hosszabb ideje kiválasztott engem közületek, hogy a pogányok az én számból hallják az evangélium szavát, és az igaz hitre térjenek. A szíveket vizsgáló Isten bizonyságot tett mellettük, amikor nekik éppen úgy megadta a Szentlelket, mint nekünk. Nem tett különbséget köztünk és köztük, amikor a hit által szívüket megtisztította. Most tehát miért ellenkeztek Istennel azáltal, hogy azt az igát akarjátok a tanítványok nyakára tenni, amelyet sem atyáink, sem mi nem bírtunk viselni? Ellenkezőleg: a mi hitünk az, hogy Urunk Jézus Krisztus kegyelme által üdvözülünk, és éppen úgy ők is.”<br>\nErre az egész gyülekezet lecsillapodott. Meghallgatta Barnabást és Pált, amint elbeszélték, milyen csodajeleket művelt általuk Isten a pogányok között. Amikor befejezték, Jakab apostol szólalt fel:<br>\n„Férfiak, testvérek, hallgassatok meg engem! Simon (Péter) elbeszélte, hogyan mutatta meg Isten, hogy a pogányok közül akar magának népet választani. Ezzel megegyeznek a próféták szavai. Azt mondja ugyanis a Szentírás:<br>\nEzek után visszatérek, és újjáépítem Dávid leomlott sátorát: omladékait újjáépítem és helyreállítom, hogy a többi ember is keresse az Urat, és minden nép, amely segítségül hívja nevemet.<br>\nAz Úr mondja ezt, és meg is teszi. Ez az ő örök határozata. Véleményem szerint tehát nem kell háborgatnunk azokat, akik a pogányok közül tértek meg Istenhez. Azt azonban írjuk meg nekik, hogy (a köztük élő zsidókra való tekintettel) tartózkodjanak a bálványoknak bemutatott áldozati állatok evésétől, a paráznaságtól, valamint a fojtott állat és a vér fogyasztásától! Mózesnek ugyanis minden városban régtől fogva van hirdetője, hiszen minden szombaton olvassák a zsinagógában.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 95,1-2a.2b-3.10",
+                    "response": "Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.",
+                    "responseRef": "Vö. 3. vers",
+                    "tone": "11",
+                    "verses": [
+                        "Énekeljetek az Úrnak új éneket, * minden föld az Úrnak énekeljen.<br>\nÉnekeljetek az Úrnak, áldjátok nevét, * napról napra hirdessétek üdvösségét.",
+                        "Hirdessétek dicsőségét a nemzetek között, * és csodatetteit minden népnek.",
+                        "Mondjátok a nemzeteknek: * „Az Úr uralkodik!”<br>\nŐ tette a földet szilárddá, és az meg nem inog, * ő ítélkezik a népek fölött igazságban."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.</b> (Vö. 3. vers. - 11. tónus.)<br>\nVagy: <b>Alleluja.</b> 11. szám.<br>\nElőénekes: Énekeljetek az Úrnak új éneket, * minden föld az Úrnak énekeljen.<br>\nÉnekeljetek az Úrnak, áldjátok nevét, * napról napra hirdessétek üdvösségét.<br>\nHívek: <b>Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.</b><br>\nVagy: Alleluja.<br>\nE: Hirdessétek dicsőségét a nemzetek között, * és csodatetteit minden népnek.<br>\nH: <b>Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.</b><br>\nVagy: Alleluja.<br>\nE: Mondjátok a nemzeteknek: * „Az Úr uralkodik!”<br>\nŐ tette a földet szilárddá, és az meg nem inog, * ő ítélkezik a népek fölött igazságban.<br>\nH: <b>Hirdessétek minden népnek, * mondjátok el az Úr csodás tetteit.</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jn 10,27",
+                    "text": "Jézus mondja: † „Juhaim hallgatnak szavamra, * ismerem őket, és ők a nyomomban járnak.” Jn 10,27 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Jézus mondja: † „Juhaim hallgatnak szavamra, * ismerem őket, és ők a nyomomban járnak.”",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 15,9-11",
+                    "teaser": "Aki megmarad Jézus szeretetében, annak öröme teljes lesz. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből",
+                    "text": "Jézus így tanított az utolsó vacsorán:<br>\n„Amint engem szeret az Atya, úgy szeretlek én is titeket. Maradjatok meg az én szeretetemben!<br>\nHa megtartjátok parancsaimat, megmaradtok szeretetemben, ahogy én is megtartottam Atyám parancsait, és megmaradok az ő szeretetében.<br>\nEzeket azért mondtam nektek, hogy az én örömöm legyen bennetek, és örömötök ezzel teljes legyen.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

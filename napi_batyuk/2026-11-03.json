@@ -278,6 +278,182 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-11-03",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "31",
+            "dayofWeek": 2,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Mayer Rupert, áldozópap",
+            "readingsBreviarId": "3.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Mayer Rupert, áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                },
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK312Kedd",
+            "readingsId": "11-03",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Boldog Mayer Rupert, áldozópap; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Fil 2,5-11",
+                    "teaser": "Krisztus engedelmességből vállalta értünk a kereszthalált; Isten ezért felmagasztalta. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a filippiekhez írt leveléből",
+                    "text": "Testvéreim! <br>\nUgyanazt a lelkületet ápoljátok magatokban, amely Krisztus Jézusban volt. Ő, mint Isten, az Istennel való egyenlőséget nem tartotta olyan dolognak, amelyhez feltétlenül ragaszkodnia kell, hanem szolgai alakot öltött, kiüresítette önmagát, és hasonló lett az emberekhez. Megalázta magát, és engedelmes lett a halálig, mégpedig a kereszthalálig.<br>\nEzért Isten felmagasztalta őt, és olyan nevet adott neki, amely felette áll minden névnek, hogy Jézus nevére hajoljon meg minden térd a mennyben, a földön és az alvilágban, s minden nyelv hirdesse az Atyaisten dicsőségére, hogy Jézus Krisztus az Úr.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 21,26b-27.28-30a.31-32",
+                    "response": "Dicsérlek téged, Istenem, * szent néped körében.",
+                    "responseRef": "26a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Az istenfélők előtt * teljesítem fogadalmamat.<br>\nEgyenek a szegények és lakjanak jól, † áldják az Urat mind, akik keresik: * „Szívük élni fog mindörökké”.",
+                        "A föld határai megemlékeznek erről és az Úrhoz térnek, * leborul előtte a nemzetek minden családja.<br>\nEgyedül őt imádják mind, akik a földben alszanak, * hódoljanak előtte mind, akik a porba visszatérnek.",
+                        "Neki él az én lelkem, * és neki fog szolgálni nemzetségem.<br>\nBeszéljenek az Úrról a jövendő nemzedéknek, † igazságát hirdessék a születendő népnek: * „Mindezt az Úr cselekedte!”"
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Dicsérlek téged, Istenem, * szent néped körében.</b> (26a. vers.)<br>\nElőénekes: Az istenfélők előtt * teljesítem fogadalmamat.<br>\nEgyenek a szegények és lakjanak jól, † áldják az Urat mind, akik keresik: * „Szívük élni fog mindörökké”.<br>\nHívek: <b>Dicsérlek téged, Istenem, * szent néped körében.</b><br>\nE: A föld határai megemlékeznek erről és az Úrhoz térnek, * leborul előtte a nemzetek minden családja.<br>\nEgyedül őt imádják mind, akik a földben alszanak, * hódoljanak előtte mind, akik a porba visszatérnek.<br>\nH: <b>Dicsérlek téged, Istenem, * szent néped körében.</b><br>\nE: Neki él az én lelkem, * és neki fog szolgálni nemzetségem.<br>\nBeszéljenek az Úrról a jövendő nemzedéknek, † igazságát hirdessék a születendő népnek: * „Mindezt az Úr cselekedte!”<br>\nH: <b>Dicsérlek téged, Istenem, * szent néped körében.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 11,28",
+                    "text": "Jöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: * Én felüdítlek titeket – mondja a mi Urunk. Mt 11,28 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Jöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: * Én felüdítlek titeket – mondja a mi Urunk.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 14,15-24",
+                    "teaser": "Isten országában mindenki asztalhoz ülhet, aki a meghívást készséggel elfogadja. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus egyszer egy előkelő farizeus házában ebédelt. A vendégek közül megszólalt valaki: „Boldog, aki asztalhoz ülhet Isten országában!”<br>\nJézus a következő példabeszéddel válaszolt: „Egy ember nagy lakomát rendezett. Sokakat meghívott. Amikor eljött a lakoma ideje, elküldte szolgáját, és ezt üzente a meghívottaknak: »Jöjjetek! Minden készen van!« De azok sorra mentegetőzni kezdtek. Az első azt üzente: »Földet vettem. El kell mennem, hogy megnézzem. Kérlek, ments ki engem!« A másik azt mondta: »Öt iga ökröt vettem, ki kell próbálnom. Kérlek, ments ki engem!« Egy további így szólt: »Most nősültem, nem mehetek.«<br>\nA szolga hazatért, jelentette mindezt urának. A házigazda haragra lobbant. Meghagyta szolgájának: »Menj ki azonnal a város tereire és utcáira, és vezesd be ide a szegényeket, bénákat, vakokat, sántákat!« A szolga jelentette: »Uram, parancsodat teljesítettem, de még mindig van hely.« Az úr akkor megparancsolta a szolgának: »Menj ki az országutakra és a sövények mentére, és kényszeríts be mindenkit, hogy megteljék a házam! Mondom nektek: Senki sem ízleli meg lakomámat azok közül, akik hivatalosak voltak.«”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2026-11-03",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "31",
+            "dayofWeek": 2,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Megemlékezés rend testvérek, rokonok és jótevők elhunytjairól",
+            "readingsBreviarId": "3.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Megemlékezés rend testvérek, rokonok és jótevők elhunytjairól",
+            "colorId": "7",
+            "colorText": "lila|fekete",
+            "comunia": [
+                {
+                    "@Id": "24",
+                    "#text": "halottakért"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "schp",
+                "who": [
+                    "Piaristák"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK312Kedd",
+            "readingsId": "11-03",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Piaristák: Megemlékezés rend testvérek, rokonok és jótevők elhunytjairól; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Fil 2,5-11",
+                    "teaser": "Krisztus engedelmességből vállalta értünk a kereszthalált; Isten ezért felmagasztalta. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a filippiekhez írt leveléből",
+                    "text": "Testvéreim! <br>\nUgyanazt a lelkületet ápoljátok magatokban, amely Krisztus Jézusban volt. Ő, mint Isten, az Istennel való egyenlőséget nem tartotta olyan dolognak, amelyhez feltétlenül ragaszkodnia kell, hanem szolgai alakot öltött, kiüresítette önmagát, és hasonló lett az emberekhez. Megalázta magát, és engedelmes lett a halálig, mégpedig a kereszthalálig.<br>\nEzért Isten felmagasztalta őt, és olyan nevet adott neki, amely felette áll minden névnek, hogy Jézus nevére hajoljon meg minden térd a mennyben, a földön és az alvilágban, s minden nyelv hirdesse az Atyaisten dicsőségére, hogy Jézus Krisztus az Úr.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 21,26b-27.28-30a.31-32",
+                    "response": "Dicsérlek téged, Istenem, * szent néped körében.",
+                    "responseRef": "26a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Az istenfélők előtt * teljesítem fogadalmamat.<br>\nEgyenek a szegények és lakjanak jól, † áldják az Urat mind, akik keresik: * „Szívük élni fog mindörökké”.",
+                        "A föld határai megemlékeznek erről és az Úrhoz térnek, * leborul előtte a nemzetek minden családja.<br>\nEgyedül őt imádják mind, akik a földben alszanak, * hódoljanak előtte mind, akik a porba visszatérnek.",
+                        "Neki él az én lelkem, * és neki fog szolgálni nemzetségem.<br>\nBeszéljenek az Úrról a jövendő nemzedéknek, † igazságát hirdessék a születendő népnek: * „Mindezt az Úr cselekedte!”"
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Dicsérlek téged, Istenem, * szent néped körében.</b> (26a. vers.)<br>\nElőénekes: Az istenfélők előtt * teljesítem fogadalmamat.<br>\nEgyenek a szegények és lakjanak jól, † áldják az Urat mind, akik keresik: * „Szívük élni fog mindörökké”.<br>\nHívek: <b>Dicsérlek téged, Istenem, * szent néped körében.</b><br>\nE: A föld határai megemlékeznek erről és az Úrhoz térnek, * leborul előtte a nemzetek minden családja.<br>\nEgyedül őt imádják mind, akik a földben alszanak, * hódoljanak előtte mind, akik a porba visszatérnek.<br>\nH: <b>Dicsérlek téged, Istenem, * szent néped körében.</b><br>\nE: Neki él az én lelkem, * és neki fog szolgálni nemzetségem.<br>\nBeszéljenek az Úrról a jövendő nemzedéknek, † igazságát hirdessék a születendő népnek: * „Mindezt az Úr cselekedte!”<br>\nH: <b>Dicsérlek téged, Istenem, * szent néped körében.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mt 11,28",
+                    "text": "Jöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: * Én felüdítlek titeket – mondja a mi Urunk. Mt 11,28 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Jöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: * Én felüdítlek titeket – mondja a mi Urunk.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 14,15-24",
+                    "teaser": "Isten országában mindenki asztalhoz ülhet, aki a meghívást készséggel elfogadja. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus egyszer egy előkelő farizeus házában ebédelt. A vendégek közül megszólalt valaki: „Boldog, aki asztalhoz ülhet Isten országában!”<br>\nJézus a következő példabeszéddel válaszolt: „Egy ember nagy lakomát rendezett. Sokakat meghívott. Amikor eljött a lakoma ideje, elküldte szolgáját, és ezt üzente a meghívottaknak: »Jöjjetek! Minden készen van!« De azok sorra mentegetőzni kezdtek. Az első azt üzente: »Földet vettem. El kell mennem, hogy megnézzem. Kérlek, ments ki engem!« A másik azt mondta: »Öt iga ökröt vettem, ki kell próbálnom. Kérlek, ments ki engem!« Egy további így szólt: »Most nősültem, nem mehetek.«<br>\nA szolga hazatért, jelentette mindezt urának. A házigazda haragra lobbant. Meghagyta szolgájának: »Menj ki azonnal a város tereire és utcáira, és vezesd be ide a szegényeket, bénákat, vakokat, sántákat!« A szolga jelentette: »Uram, parancsodat teljesítettem, de még mindig van hely.« Az úr akkor megparancsolta a szolgának: »Menj ki az országutakra és a sövények mentére, és kényszeríts be mindenkit, hogy megteljék a házam! Mondom nektek: Senki sem ízleli meg lakomámat azok közül, akik hivatalosak voltak.«”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

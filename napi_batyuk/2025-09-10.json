@@ -140,6 +140,92 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2025-09-10",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "23",
+            "dayofWeek": 3,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Gárate Ferenc, szerzetes",
+            "readingsBreviarId": "10.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Gárate Ferenc, szerzetes",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK233Szerda",
+            "readingsId": "09-10",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Boldog Gárate Ferenc, szerzetes; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Kol 3,1-11",
+                    "teaser": "Krisztussal meghaltunk a bűnös életnek, győzzük le tehát testünkben mindazt, ami bűnre vezet. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a kolosszeiekhez írt leveléből",
+                    "text": "Testvéreim! <br>\nKrisztussal együtt ti is feltámadtatok. Keressétek tehát azt, ami odafönt van, ahol Krisztus ül az Isten jobbján. Az égiekre irányuljon figyelmetek, ne a földiekre. Hiszen meghaltatok, és életetek Krisztussal az Istenben van elrejtve.<br>\nAmikor azonban Krisztus, a mi életünk, újra megjelenik, vele együtt ti is megjelentek a dicsőségben.<br>\nFojtsátok el tehát tagjaitokban, ami földies: a paráznaságot, a tisztátalanságot, az érzéki vágyakat, a bűnös kívánságokat és a kapzsiságot, ami nem más, mint bálványimádás.<br>\nNe hazudjatok egymásnak! Vessétek le a régi embert szokásaival együtt, és öltsétek föl az újat, aki állandóan megújul Teremtőjének képmására a teljes megismerésig. Itt már nincs többé görög vagy zsidó, körülmetélt vagy körülmetéletlen, barbár vagy szittya, szolga vagy szabad, hanem Krisztus a minden, és ő van mindenben.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 144,2-3.10-13ab",
+                    "response": "Jóságos az Isten: * kegyes az egész világhoz.",
+                    "responseRef": "9a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Mindennap áldalak téged, * és dicsőítem nevedet örökkön örökké.<br>\nNagy az Úr és minden dicséretre méltó, * nagyságát felfogni nem lehet.",
+                        "Magasztaljon téged, Uram, minden műved, * szentjeid áldást mondjanak.<br>\nOrszágod dicsőségéről szóljanak, * és hatalmadat mindenek hirdessék.",
+                        "Hirdessék az emberek hatalmas tetteid, * királyságod fölséges dicsőségét.<br>\nA te országod örökkévaló ország, * uralmad megmarad nemzedékről nemzedékre."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Jóságos az Isten: * kegyes az egész világhoz.</b> (9a. vers.)<br>\nElőénekes: Mindennap áldalak téged, * és dicsőítem nevedet örökkön örökké.<br>\nNagy az Úr és minden dicséretre méltó, * nagyságát felfogni nem lehet.<br>\nHívek: <b>Jóságos az Isten: * kegyes az egész világhoz.</b><br>\nE: Magasztaljon téged, Uram, minden műved, * szentjeid áldást mondjanak.<br>\nOrszágod dicsőségéről szóljanak, * és hatalmadat mindenek hirdessék.<br>\nH: <b>Jóságos az Isten: * kegyes az egész világhoz.</b><br>\nE: Hirdessék az emberek hatalmas tetteid, * királyságod fölséges dicsőségét.<br>\nA te országod örökkévaló ország, * uralmad megmarad nemzedékről nemzedékre.<br>\nH: <b>Jóságos az Isten: * kegyes az egész világhoz.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Lk 6,23ab",
+                    "text": "Örüljetek és vigadjatok, mondja a mi Urunk, * mert nagy lesz a mennyben jutalmatok! Lk 6,23ab – 7 b. tónus.",
+                    "tone": "7 b",
+                    "teaser": "Örüljetek és vigadjatok, mondja a mi Urunk, * mert nagy lesz a mennyben jutalmatok!",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 6,20-26",
+                    "teaser": "Boldogok, akik Istenre hagyatkoznak; de jaj, azoknak, akik csak a földi javakban bíznak! ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Az apostolok kiválasztása után Jézus lejött a hegyről, tanítványaira emelte tekintetét, és így szólt:<br>\n„Boldogok vagytok, ti, szegények, mert tiétek az Isten országa.<br>\nBoldogok vagytok, akik most éheztek, mert jutalmul bőségben lesz részetek.<br>\nBoldogok vagytok, akik most sírtok, mert sírástok nevetésre fordul.<br>\nBoldogok vagytok, ha gyűlölnek titeket az emberek, kizárnak körükből és megrágalmaznak, s neveteket, mint valami szégyenletes dolgot emlegetik az Emberfia miatt. Örüljetek, ha majd ez bekövetkezik, és ujjongjatok, mert nagy jutalomban részesültök a mennyben. Atyáik is így bántak a prófétákkal.<br>\nDe jaj, nektek, gazdagok, mert már megkaptátok vigasztalástokat.<br>\nJaj, nektek, akik most jóllaktatok, mert éhezni fogtok.<br>\nJaj, nektek, akik most nevettek, mert sírni és jajgatni fogtok!<br>\nJaj, nektek, ha az emberek hízelegnek nektek! Hisz atyáik is így tettek a hamis prófétákkal.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

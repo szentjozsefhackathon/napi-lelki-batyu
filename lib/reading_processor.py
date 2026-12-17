@@ -27,6 +27,7 @@ import Levenshtein
 from .error_handler import error
 from . import part_processor
 from . import data_loader
+from .data_transformer import sameSaint
 
 
 # A Mise nézeten megjelenő tételek short_title-jei - lásd a web/src/lib/
@@ -491,10 +492,21 @@ def createReadingIds(celebration: Dict[str, Any], day: Dict[str, Any]) -> bool:
     return readings_code != 'False'
 
 
+def isOrderCelebration(celebration: Dict[str, Any]) -> bool:
+    """
+    Szerzetesrendi ünneplés-e (a rendi köznap nem az: annak köznapi olvasmánya van).
+
+    >>> isOrderCelebration({"level": "11", "local": {"id": "ofm"}}), isOrderCelebration({"level": "11", "local": None})
+    (True, False)
+    """
+    return bool((celebration.get('local') or {}).get('id')) and celebration.get('level') != '13'
+
+
 def findReadings(
     celebration: Dict[str, Any],
     katolikus_data: Dict[str, Any],
-    lelki_batyu: Dict[str, Any]
+    lelki_batyu: Dict[str, Any],
+    order_readings: Optional[Dict[str, Dict[str, Any]]] = None
 ) -> bool:
     """
     Olvasmányok keresése a katholikusData szótárban.
@@ -525,7 +537,12 @@ def findReadings(
     readings_id = celebration.get('readingsId')
     if not readings_id:
         return False
-    
+
+    # 0. Szerzetesrendi ünneplés: csak névegyezéssel (a köznapja a szokásos úton megy)
+    if isOrderCelebration(celebration):
+        possibility = findOrderPossibility(celebration, katolikus_data, order_readings or {})
+        return _applyPossibility(celebration, possibility) if possibility else False
+
     # 1. Kód alapján keres
     if readings_id not in katolikus_data:
         # 2. Év-betűvel próbálkozik
@@ -626,7 +643,47 @@ def findReadings(
         
         # 9. Ünnep adatainak frissítése az olvasmánnyal
         possibility = best_match
-    
+
+    return _applyPossibility(celebration, possibility)
+
+
+def findOrderPossibility(
+    celebration: Dict[str, Any],
+    katolikus_data: Dict[str, Any],
+    order_readings: Dict[str, Dict[str, Any]]
+) -> Optional[Dict[str, Any]]:
+    """
+    Szerzetesrendi ünneplés (RR-24) olvasmánya: először a rend saját fájljából,
+    aztán az általánosból, de MINDIG csak névegyezéssel. A dátumkulcs önmagában
+    kevés: azon a napon máshol más szentet ünnepelnek.
+
+    >>> data = {"05-16": {"name": "Nepomuki Szent János"}, "06-13": {"name": "Páduai Szent Antal áldozópap"}}
+    >>> cel = lambda name, key: {"name": name, "readingsId": key, "local": {"id": "proba"}}
+    >>> findOrderPossibility(cel("Cortonai Szent Margit", "05-16"), data, {}) is None
+    True
+    >>> findOrderPossibility(cel("Páduai Szent Antal az I. Rendből", "06-13"), data, {})["name"]
+    'Páduai Szent Antal áldozópap'
+    >>> sajat = {"proba": {"06-13": {"name": "Páduai Szent Antal", "parts": []}}}
+    >>> findOrderPossibility(cel("Páduai Szent Antal", "06-13"), data, sajat)["name"]
+    'Páduai Szent Antal'
+    >>> findOrderPossibility(cel("Cortonai Szent Margit", "05-16"), data, sajat) is None
+    True
+    """
+    name = celebration.get('name', '')
+    key = celebration.get('readingsId')
+    for source in (order_readings.get(celebration['local']['id'], {}), katolikus_data):
+        entries = source.get(key, [])
+        for entry in [entries] if isinstance(entries, dict) else entries:
+            if sameSaint(name, entry.get('name') or ''):
+                return entry
+    # A forrásban elírva is előfordul ("feleszentelése")
+    if re.search(r"templom fele?szentelés", name):
+        return katolikus_data.get("SzekesegyhazFelszentelése")
+    return None
+
+
+def _applyPossibility(celebration: Dict[str, Any], possibility: Dict[str, Any]) -> bool:
+    """A megtalált olvasmány-bejegyzés adatainak átvétele az ünneplésbe (in-place)."""
     # Title frissítése - a rangot jelző zárójeles toldalék ("(főünnep)",
     # "(ünnep)", "(emléknap)", "(tetszés szerinti emléknap)") hasznos
     # infó, de a "köznap" és a "saját szöveg" (belső, technikai
@@ -810,8 +867,12 @@ def addreadingstolevel10(
         ferial_readings = ferial_data
     
     # Saját olvasmányok parts2-be mennek
+    own_readings = True
     if 'parts' in celebration:
         celebration['parts2'] = celebration['parts']
+    elif isOrderCelebration(celebration):
+        # Rendi emléknap saját szöveg nélkül: csak a köznapi olvasmány (nem hiba)
+        own_readings = False
     else:
         celebration['parts2'] = [{
             "teaser": "Saját olvasmányokat nem találtunk. Elnézést.",
@@ -819,8 +880,9 @@ def addreadingstolevel10(
         }]
         error("Kéne legyen saját olvasmánya is, de csak a közös olvasmányokat találtunk meg.")
     
-    celebration['parts2cause'] = "(Vagy) saját olvasmányok"
-    
+    if own_readings:
+        celebration['parts2cause'] = "(Vagy) saját olvasmányok"
+
     # Köznapok lesznek az alapértelmezés (parts)
     if 'parts' in ferial_readings:
         celebration['parts'] = ferial_readings["parts"]

@@ -281,6 +281,198 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-02-07",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "4",
+            "dayofWeek": 6,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Szent Koléta, szűz a II. Rendből",
+            "readingsBreviarId": "7.2.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Szent Koléta, szűz a II. Rendből",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "11",
+                    "#text": "szüzek"
+                },
+                {
+                    "@Id": "12",
+                    "#text": "apáca"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": "a Klarisszáknál emléknap"
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK046Szombat",
+            "readingsId": "02-07",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Szent Koléta, szűz a II. Rendből, a Klarisszáknál emléknap; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "1Kir 3,4-13",
+                    "teaser": null,
+                    "title": null,
+                    "text": null,
+                    "ending": "Ez az Isten igéje"
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118",
+                    "teaser": null,
+                    "text": null,
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jn 10,27",
+                    "text": "Jézus mondja: † „Juhaim hallgatnak szavamra, * ismerem őket és ők a nyomomban járnak.” Jn 10,27 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Jézus mondja: † „Juhaim hallgatnak szavamra, * ismerem őket és ők a nyomomban járnak.”",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 6,30-34",
+                    "teaser": "Jézus megértő szeretettel fordul az emberekhez, mert olyanok,\nmint a pásztor nélküli juhok.",
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Abban az időben az apostolok visszatértek Jézushoz, és beszámoltak mindarról, amit tettek és tanítottak. Ő így szólt hozzájuk: „Gyertek ti is, (menjünk) a pusztaságba egy magányos helyre, hogy pihenjetek egy kicsit!” Mert olyan nagy jövés-menés volt körülöttük, hogy még evésre sem maradt idejük.<br>\nBárkába szálltak tehát, és elmentek egy elhagyatott helyre, hogy magukban legyenek. De sokan látták, amikor elmentek, és sokan megtudták. Erre minden városból gyalog odasiettek, és megelőzték őket.<br>\nAmikor Jézus kiszállt és látta a nagy tömeget, megesett rajtuk a szíve. Olyanok voltak, mint a pásztor nélküli juhok. Ezért tanítani kezdte őket sok mindenre.",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Bizalommal forduljunk Istenhez, aki Máriát, Krisztus anyját fölébe helyezte minden égi és földi teremtménynek!<br>\n<br>\nLektor: 1. Irgalmasság Atyja, köszönjük, hogy a Boldogságos Szűz Máriában égi édesanyát adtál nekünk; add, hogy mindig gyermeki szeretettel ragaszkodjunk hozzá!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Szűz Mária tanulékony lélekkel figyelt Jézus szavára; add, hogy példája szerint mi is szívünkbe fogadjuk szent Fiad igéit!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. A kereszt alatt álló Máriát megerősítetted a fájdalmak elviselésére; az ő közbenjárására adj erőt nekünk is a kereszt hordozására!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Szent Fiad feltámadása által örömmel töltötted el Szűz Mária szívét; tölts el minket is a feltámadás reménységével!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Szűz Máriát testével-lelkével felvetted a mennyei dicsőségbe; földi életünk után add meg nekünk is az örök életet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. A Boldogságos Szűz Mária a mennyország királynője; az ő közbenjárására fogadd be elhunyt testvéreinket is az örök élet boldogságába!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Add meg, kérünk, mindenható Istenünk, hogy mi, a te híveid, akik a Boldogságos Szűz Mária oltalmában bízunk, anyai közbenjárására minden rossztól megszabaduljunk itt a földön, és az örök élet örömére eljussunk a mennyben. Krisztus, a mi Urunk által.<br>\nHívek: Ámen.",
+                    "intro": "Bizalommal forduljunk Istenhez, aki Máriát, Krisztus anyját fölébe helyezte minden égi és földi teremtménynek!",
+                    "prayers": [
+                        "Irgalmasság Atyja, köszönjük, hogy a Boldogságos Szűz Máriában égi édesanyát adtál nekünk; add, hogy mindig gyermeki szeretettel ragaszkodjunk hozzá!",
+                        "Szűz Mária tanulékony lélekkel figyelt Jézus szavára; add, hogy példája szerint mi is szívünkbe fogadjuk szent Fiad igéit!",
+                        "A kereszt alatt álló Máriát megerősítetted a fájdalmak elviselésére; az ő közbenjárására adj erőt nekünk is a kereszt hordozására!",
+                        "Szent Fiad feltámadása által örömmel töltötted el Szűz Mária szívét; tölts el minket is a feltámadás reménységével!",
+                        "Szűz Máriát testével-lelkével felvetted a mennyei dicsőségbe; földi életünk után add meg nekünk is az örök életet!",
+                        "A Boldogságos Szűz Mária a mennyország királynője; az ő közbenjárására fogadd be elhunyt testvéreinket is az örök élet boldogságába!"
+                    ],
+                    "outro": "Add meg, kérünk, mindenható Istenünk, hogy mi, a te híveid, akik a Boldogságos Szűz Mária oltalmában bízunk, anyai közbenjárására minden rossztól megszabaduljunk itt a földön, és az örök élet örömére eljussunk a mennyben. Krisztus, a mi Urunk által.",
+                    "propria": null
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2026-02-07",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "4",
+            "dayofWeek": 6,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog IX. Piusz pápa",
+            "readingsBreviarId": "7.2.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog IX. Piusz pápa",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "3",
+                    "#text": "lelkipásztorok – pápa"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK046Szombat",
+            "readingsId": "02-07",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Boldog IX. Piusz pápa; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "1Kir 3,4-13",
+                    "teaser": null,
+                    "title": null,
+                    "text": null,
+                    "ending": "Ez az Isten igéje"
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118",
+                    "teaser": null,
+                    "text": null,
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jn 10,27",
+                    "text": "Jézus mondja: † „Juhaim hallgatnak szavamra, * ismerem őket és ők a nyomomban járnak.” Jn 10,27 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Jézus mondja: † „Juhaim hallgatnak szavamra, * ismerem őket és ők a nyomomban járnak.”",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mk 6,30-34",
+                    "teaser": "Jézus megértő szeretettel fordul az emberekhez, mert olyanok,\nmint a pásztor nélküli juhok.",
+                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
+                    "text": "Abban az időben az apostolok visszatértek Jézushoz, és beszámoltak mindarról, amit tettek és tanítottak. Ő így szólt hozzájuk: „Gyertek ti is, (menjünk) a pusztaságba egy magányos helyre, hogy pihenjetek egy kicsit!” Mert olyan nagy jövés-menés volt körülöttük, hogy még evésre sem maradt idejük.<br>\nBárkába szálltak tehát, és elmentek egy elhagyatott helyre, hogy magukban legyenek. De sokan látták, amikor elmentek, és sokan megtudták. Erre minden városból gyalog odasiettek, és megelőzték őket.<br>\nAmikor Jézus kiszállt és látta a nagy tömeget, megesett rajtuk a szíve. Olyanok voltak, mint a pásztor nélküli juhok. Ezért tanítani kezdte őket sok mindenre.",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "egyetemes könyörgések",
+                    "title": null,
+                    "text": "Pap: Bizalommal forduljunk Istenhez, aki Máriát, Krisztus anyját fölébe helyezte minden égi és földi teremtménynek!<br>\n<br>\nLektor: 1. Irgalmasság Atyja, köszönjük, hogy a Boldogságos Szűz Máriában égi édesanyát adtál nekünk; add, hogy mindig gyermeki szeretettel ragaszkodjunk hozzá!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Szűz Mária tanulékony lélekkel figyelt Jézus szavára; add, hogy példája szerint mi is szívünkbe fogadjuk szent Fiad igéit!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. A kereszt alatt álló Máriát megerősítetted a fájdalmak elviselésére; az ő közbenjárására adj erőt nekünk is a kereszt hordozására!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Szent Fiad feltámadása által örömmel töltötted el Szűz Mária szívét; tölts el minket is a feltámadás reménységével!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Szűz Máriát testével-lelkével felvetted a mennyei dicsőségbe; földi életünk után add meg nekünk is az örök életet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. A Boldogságos Szűz Mária a mennyország királynője; az ő közbenjárására fogadd be elhunyt testvéreinket is az örök élet boldogságába!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Add meg, kérünk, mindenható Istenünk, hogy mi, a te híveid, akik a Boldogságos Szűz Mária oltalmában bízunk, anyai közbenjárására minden rossztól megszabaduljunk itt a földön, és az örök élet örömére eljussunk a mennyben. Krisztus, a mi Urunk által.<br>\nHívek: Ámen.",
+                    "intro": "Bizalommal forduljunk Istenhez, aki Máriát, Krisztus anyját fölébe helyezte minden égi és földi teremtménynek!",
+                    "prayers": [
+                        "Irgalmasság Atyja, köszönjük, hogy a Boldogságos Szűz Máriában égi édesanyát adtál nekünk; add, hogy mindig gyermeki szeretettel ragaszkodjunk hozzá!",
+                        "Szűz Mária tanulékony lélekkel figyelt Jézus szavára; add, hogy példája szerint mi is szívünkbe fogadjuk szent Fiad igéit!",
+                        "A kereszt alatt álló Máriát megerősítetted a fájdalmak elviselésére; az ő közbenjárására adj erőt nekünk is a kereszt hordozására!",
+                        "Szent Fiad feltámadása által örömmel töltötted el Szűz Mária szívét; tölts el minket is a feltámadás reménységével!",
+                        "Szűz Máriát testével-lelkével felvetted a mennyei dicsőségbe; földi életünk után add meg nekünk is az örök életet!",
+                        "A Boldogságos Szűz Mária a mennyország királynője; az ő közbenjárására fogadd be elhunyt testvéreinket is az örök élet boldogságába!"
+                    ],
+                    "outro": "Add meg, kérünk, mindenható Istenünk, hogy mi, a te híveid, akik a Boldogságos Szűz Mária oltalmában bízunk, anyai közbenjárására minden rossztól megszabaduljunk itt a földön, és az örök élet örömére eljussunk a mennyben. Krisztus, a mi Urunk által.",
+                    "propria": null
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

@@ -529,6 +529,93 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-08-18",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "20",
+            "dayofWeek": 2,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Hurtado Cruchaga Szent Albert, áldozópap",
+            "readingsBreviarId": "18.8.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Hurtado Cruchaga Szent Albert, áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 4,
+            "ferialReadingsId": "EVK202Kedd",
+            "readingsId": "08-18",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Hurtado Cruchaga Szent Albert, áldozópap; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Ez 28,1-10",
+                    "teaser": "Aki gőgjében magát istennek képzeli, azt az igaz Isten szégyenletes bukással sújtja. ",
+                    "title": "OLVASMÁNY Ezekiel próféta könyvéből",
+                    "text": "Ezekiel prófétának ezt parancsolta az Úr: „Emberfia, vidd hírül Tirusz királyának szavamat: Mivelhogy szíved gőgös és felfuvalkodott, s azt mondtad: »Isten vagyok, és isteni trónon ülök a tenger közepén,« holott ember vagy, nem isten, csak gőgös szíved tette istenné magát.<br>\nAzt hiszed, bölcsebb vagy, mint Dániel, s előtted nincs titok!<br>\nNagy bölcsességgel, okossággal vagyont szereztél magadnak, kincstáraidban sok ezüstöt, aranyat halmoztál fel, nagy bölcsességeddel és kereskedő ügyességeddel gyarapítottad gazdagságodat, és szíved felfuvalkodott, mivel meggazdagodtál.<br>\nEzért így szól most az Úr, az Isten: Mivelhogy nagy gőgödben istennek képzelted magadat, ezért a legerősebb pogány hadakat hozom reád.<br>\nEzeknek kardja megnyirbálja majd ékes bölcsességedet, és véget vet fényűzésednek.<br>\nA sírba döntenek, csúful lemészárolnak tégedet; így pusztulsz el trónodon, a tenger közepén.<br>\nVajon mondod-e akkor gyilkosaidnak: »Isten vagyok én!«<br>\nHolott bizony, ember vagy és nem isten a te gyilkosaid kezében. Úgy halsz meg, mint valami hitetlen pogány.<br>\nÉs mindez így lesz, – ezt én mondom, az Úr, az Isten.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "MTörv 32,26-27ab.27cd-28a.30.35cd-36ab",
+                    "response": "Én vagyok, aki lesújtok, * én vagyok, aki életre keltek.",
+                    "responseRef": "39c. vers",
+                    "tone": null,
+                    "verses": [
+                        "Így szól az Úr: † „Hűtlenségük miatt szétszórom népemet, * kitörlöm emlékezetüket az emberek közül.<br>\nDe az ellenség gőgje miatt nem teszem, * nehogy elbizakodjanak, akik rájuk támadnak.",
+                        "És azt mondanák: † »A mi hatalmas kezünk tette, * nem Isten művelte mindezt!«<br>\nUgyanis tévelygő nép ez, * és nincs benne okosság.”",
+                        "Ki üldözhetne ezret egymaga? * Mint futamíthat meg kettő tízezret?<br>\nCsak úgy, ha Isten eladja népét, * Urunk fogságba juttatta őket.",
+                        "Közel van a pusztulás napja, * sorsuk hamarosan utoléri őket.<br>\nAz Úr igazságot szolgáltat népének, * és könyörül szolgáin."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Én vagyok, aki lesújtok, * én vagyok, aki életre keltek.</b> (39c. vers.)<br>\nElőénekes: Így szól az Úr: † „Hűtlenségük miatt szétszórom népemet, * kitörlöm emlékezetüket az emberek közül.<br>\nDe az ellenség gőgje miatt nem teszem, * nehogy elbizakodjanak, akik rájuk támadnak.<br>\nHívek: <b>Én vagyok, aki lesújtok, * én vagyok, aki életre keltek.</b><br>\nE: És azt mondanák: † »A mi hatalmas kezünk tette, * nem Isten művelte mindezt!«<br>\nUgyanis tévelygő nép ez, * és nincs benne okosság.”<br>\nH: <b>Én vagyok, aki lesújtok, * én vagyok, aki életre keltek.</b><br>\nE: Ki üldözhetne ezret egymaga? * Mint futamíthat meg kettő tízezret?<br>\nCsak úgy, ha Isten eladja népét, * Urunk fogságba juttatta őket.<br>\nH: <b>Én vagyok, aki lesújtok, * én vagyok, aki életre keltek.</b><br>\nE: Közel van a pusztulás napja, * sorsuk hamarosan utoléri őket.<br>\nAz Úr igazságot szolgáltat népének, * és könyörül szolgáin.<br>\nH: <b>Én vagyok, aki lesújtok, * én vagyok, aki életre keltek.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "2Kor 8,9",
+                    "text": "Jézus Krisztus vállalta a szegénységet, ámbár gazdag volt, * hogy gazdaggá tegyen titeket szegénysége által. 2Kor 8,9 – 2. tónus.",
+                    "tone": "2",
+                    "teaser": "Jézus Krisztus vállalta a szegénységet, ámbár gazdag volt, * hogy gazdaggá tegyen titeket szegénysége által.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 19,23-30",
+                    "teaser": "A gazdag, aki szívében a földiekhez tapad, nagyon nehezen üdvözül. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "A gazdag ifjú távozása után Jézus így szólt tanítványaihoz: „Bizony, mondom nektek: A gazdag nehezen jut be a mennyek országába. Újra mondom nektek: Könnyebb a tevének átmenni a tű fokán, mint a gazdagnak bejutnia Isten országába.” Ennek hallatára a tanítványok igen megdöbbentek, és azt kérdezték: „Hát akkor ki üdvözülhet?” Jézus rájuk tekintett, és így szólt: „Embereknek ez lehetetlen, de Istennek minden lehetséges.”<br>\nEkkor Péter megkérdezte: „Nézd, mi mindenünket elhagytuk, és követtünk téged. Mi lesz a jutalmunk?” Jézus így válaszolt: „Bizony, mondom nektek: ti, akik követtetek engem: a világ megújulásakor, amikor az Emberfia dicsőséges trónjára ül, együtt ültök majd vele tizenkét trónon, hogy ítélkezzetek Izrael tizenkét törzse felett. Sőt mindaz, aki elhagyja értem otthonát, testvéreit, nővéreit, atyját, anyját, gyermekeit vagy földjét, százannyit kap, és elnyeri majd az örök életet.<br>\nSokan lesznek az elsőkből utolsók, és az utolsókból elsők.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

@@ -146,6 +146,138 @@
             "dayOfPenance": 1,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-11-06",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "31",
+            "dayofWeek": 5,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Megemlékezés a három ferences rend elhunytjairól",
+            "readingsBreviarId": "6.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Megemlékezés a három ferences rend elhunytjairól",
+            "colorId": "7",
+            "colorText": "lila|fekete",
+            "comunia": [
+                {
+                    "@Id": "24",
+                    "#text": "halottakért"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK315Pentek",
+            "readingsId": "11-06",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Megemlékezés a három ferences rend elhunytjairól; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Fil 3,17-4,1",
+                    "teaser": "A feltámadáskor Krisztus átalakítja gyarló testünket, és hasonlóvá teszi megdicsőült testéhez. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a filippiekhez írt leveléből",
+                    "text": "Testvéreim! <br>\nKövessétek a példámat mindnyájan! Figyeljetek azokra, akik úgy élnek, ahogy példámon látjátok. Hiszen – mint már többször mondtam, most meg könnyek közt mondom – sokan úgy élnek, mint Krisztus keresztjének ellenségei. Végük a pusztulás, istenük a hasuk, azzal dicsekszenek, ami gyalázatukra válik, és az eszüket földi dolgokon járatják.<br>\nA mi hazánk azonban a mennyben van. Onnan várjuk az Üdvözítőt is, Urunkat, Jézus Krisztust. Ő azzal az erővel, amellyel mindent hatalma alá vethet, átalakítja gyarló testünket, és hasonlóvá teszi megdicsőült testéhez.<br>\nEzért, szívből szeretett testvéreim, örömöm és koronám: Így álljatok helyt az Úrban, szeretteim!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 121,1-2.3-4a.4b-5",
+                    "response": "Isten házába indulunk, * örömtől dobban a szívünk.",
+                    "responseRef": "Vö. 1. vers",
+                    "tone": null,
+                    "verses": [
+                        "Örvendeztem, amikor azt mondták nekem, * az Úr házába megyünk.<br>\nÍme, itt állunk már kapuid előtt, * kapuid előtt, ő, Jeruzsálem.",
+                        "Jeruzsálem városa jól megépült, * részei egymáshoz illenek.<br>\nOda járulnak föl a törzsek, * az Úr népének törzsei.",
+                        "Az Úr Izraelnek törvénybe adta, * hogy ott nevére áldást mondjanak,<br>\nmert ott állnak az ítélőszékek, * Dávid házának székei."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Isten házába indulunk, * örömtől dobban a szívünk.</b> (Vö. 1. vers.)<br>\nElőénekes: Örvendeztem, amikor azt mondták nekem, * az Úr házába megyünk.<br>\nÍme, itt állunk már kapuid előtt, * kapuid előtt, ő, Jeruzsálem.<br>\nHívek: <b>Isten házába indulunk, * örömtől dobban a szívünk.</b><br>\nE: Jeruzsálem városa jól megépült, * részei egymáshoz illenek.<br>\nOda járulnak föl a törzsek, * az Úr népének törzsei.<br>\nH: <b>Isten házába indulunk, * örömtől dobban a szívünk.</b><br>\nE: Az Úr Izraelnek törvénybe adta, * hogy ott nevére áldást mondjanak,<br>\nmert ott állnak az ítélőszékek, * Dávid házának székei.<br>\nH: <b>Isten házába indulunk, * örömtől dobban a szívünk.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "1Jn 2,5",
+                    "text": "Aki megtartja Krisztus igéjét, * abban Isten szeretete valóban tökéletes. 1Jn 2,5 – 4 g. tónus.",
+                    "tone": "4 g",
+                    "teaser": "Aki megtartja Krisztus igéjét, * abban Isten szeretete valóban tökéletes.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 16,1-8",
+                    "teaser": "Okosan használjuk fel a ránk bízott javakat! ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben Jézus ezt a példabeszédet mondta tanítványainak:<br>\n„Egy gazdag ember előtt bevádolták intézőjét, hogy eltékozolja ura vagyonát. Erre ő magához hívatta és így szólt hozzá: »Mit hallok rólad? Adj számot gazdálkodásodról, mert nem maradhatsz tovább intézőm.«<br>\nAz intéző így gondolkodott magában: »Mitévő legyek, ha uram elveszi tőlem az intézőséget? Kapálni nem tudok, koldulni szégyellek. Tudom már, mit teszek, hogy befogadjanak az emberek házukba, ha gazdám elmozdít az intézőségből.« Egyenként magához hívatta tehát urának adósait. Megkérdezte az elsőt: »Mennyivel tartozol uramnak?« Azt felelte: »Száz korsó olajjal.« Erre azt mondta neki; »Vedd elő adósleveledet, ülj le hamar, és írj ötvenet.« Aztán megkérdezett egy másikat: »Te mennyivel tartozol?« »Száz véka búzával« – hangzott a válasz. »Fogd adósleveledet – mondta neki –, és írj nyolcvanat.«<br>\nAz úr megdicsérte a hűtlen intézőt, hogy okosan járt el.<br>\nBizony, a világ fiai a maguk módján okosabbak a világosság fiainál.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2026-11-06",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "31",
+            "dayofWeek": 5,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "8",
+            "required": "1",
+            "name": "Jézus Társasága minden szentje és boldogja",
+            "readingsBreviarId": "6.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "ünnep",
+            "title": "Jézus Társasága minden szentje és boldogja",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "8",
+                    "#text": "Szűz Mária"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "readingsId": "11-06",
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Jézus Társasága minden szentje és boldogja; ünnep."
+                }
+            ]
         }
     ],
     "notes": []

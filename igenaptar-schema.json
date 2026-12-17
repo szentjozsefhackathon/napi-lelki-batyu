@@ -193,7 +193,7 @@
         },
         "local": {
           "type": ["object", "null"],
-          "description": "Helyi ünneplés leírása (egyházmegye, templom, szerzetesrend); az általános ünneplésen null. A rang a level/celebrationType mezőben van (4 helyi főünnep, 8 helyi ünnep, 11 helyi emléknap, 12 tetszés szerinti emléknap).",
+          "description": "Helyi ünneplés leírása (egyházmegye, templom, szerzetesrend); az általános ünneplésen null. A rang a level/celebrationType mezőben van (4 helyi főünnep, 8 helyi ünnep, 11 helyi emléknap, 12 tetszés szerinti emléknap, 13 a rendnél elmaradó emléknap helyén köznap).",
           "properties": {
             "scope": {
               "type": "string",
@@ -202,7 +202,7 @@
             },
             "id": {
               "type": ["string", "null"],
-              "description": "Szerzetesrend azonosítója (pl. ofm, sj), egyébként null"
+              "description": "Szerzetesrend azonosítója (ofm, svd, sj, sdb, schp), egyébként null"
             },
             "who": {
               "type": "array",

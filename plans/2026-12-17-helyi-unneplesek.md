@@ -1,6 +1,6 @@
 # Helyi ünneplések (RR-8)
 
-> Állapot: 1. és 2. kör kész, átnézésre vár (nincs commitolva) · 2026-12-17
+> Állapot: 1. és 2. kör kész, commitolva, átnézésre vár · 2026-12-17
 
 ## Cél
 
@@ -299,10 +299,8 @@ A 46 soros megfeleltetés átolvasása: ezt a fenti tesztek nem fogják meg.
       helyivel (2027-06-27 Szent László).
 - [ ] **Todolist:** RR-8 a 4. szakaszba; külön tételként a helyi előeste
       („Este a váci székesegyházban már a másnapról") és a rendi naptárak.
-- [ ] **„Elmarad" eset** (helyi köznap, `level` 13): a rendi naptárak
-      letöltésekor, a rendi fájlokkal együtt.
-- [ ] **Rendi fájlok** (`readings/ofm.json`, `readings/sj.json`): ha egy
-      rendnek saját olvasmány kell (T3 a doctestben, ahogy a tervben áll).
+- [~] **„Elmarad" eset** és **rendi fájlok** — átkerült a
+      `plans/2026-12-17-szerzetesrendi-naptarak.md` tervbe.
 - [ ] **Azonos nevű és rangú, de eltérő helyi ünneplés:** a hely neve a
       sorszám helyett (ma `-2` a link végén).
 - [ ] **Hiányzó helyi `info` esetek a weblapon:** ha egy helyi ünnepléshez
@@ -311,7 +309,7 @@ A 46 soros megfeleltetés átolvasása: ezt a fenti tesztek nem fogják meg.
 - [ ] **Doctesten kívüli hibák:** a `data_transformer.py` korábbi hat hibás
       doctestje (`dayOfPenance`, `transformCelebration`, `yearIorII`) nem ennek
       a tervnek a része, de érdemes külön javítani.
-- [ ] **Commit:** két részben (adat és generátor, weblap), ha jóváhagytad.
+- [x] **Commit:** két részben (`88a57d7` adat és generátor, `45aa129` weblap).
 
 ## Teendők a felhasználónál
 

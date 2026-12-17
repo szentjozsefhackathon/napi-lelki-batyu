@@ -80,6 +80,96 @@
             "dayOfPenance": 1,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2025-12-05",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "1",
+            "dayofWeek": 5,
+            "weekOfPsalter": "1",
+            "season": "0",
+            "seasonText": "adventi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Boldog Rinaldi Fülöp áldozópap",
+            "readingsBreviarId": "5.12.",
+            "volumeOfBreviary": "I",
+            "celebrationType": "emléknap",
+            "title": "Boldog Rinaldi Fülöp áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                },
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": "a VDB számára ünnep"
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "ADV015Pentek",
+            "readingsId": "12-05",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Boldog Rinaldi Fülöp áldozópap, a VDB számára ünnep; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Iz 29,17-24",
+                    "teaser": "Hamarosan eljön a Megváltó, hogy megnyissa a vakok szemét, és megszabadítsa választott népét. ",
+                    "title": "OLVASMÁNY Izajás próféta könyvéből",
+                    "text": "Prófétája által szól az Úr: Még egy nagyon kis idő, és nemde gyümölcsöskert lesz a Libanon, a gyümölcsöskert meg erdővé terebélyesedik?<br>\nAzon a napon a siketek is meghallják az írás szavát, a vakok szeme pedig látásra nyílik a sötét homály után.<br>\nA szelídek ismét örvendeznek az Úrban, és a szegények ujjonganak Izrael Szentjében.<br>\nMert a zsarnok elvész, a gúnyolódó kipusztul, és kiirtatnak mindazok, akik gonoszat forralnak, akik gonoszul megrágalmaznak másokat, akik becsapják a bírót, ha pörre mennek, és az igazat alaptalanul megfosztják jogától.<br>\nEzért mondja az Úr, Jákob házának Istene, aki megváltotta Ábrahámot: „Nem szégyenül meg többé Jákob, és arca nem sápad el többé, mert látni fogja, amit kezem végbevitt körükben, és szentnek hirdeti nevemet.”\nValóban, szentnek magasztalják majd Jákob Szentjét, és félve tisztelik Izrael Istenét.<br>\nAkkor a tévelygő lelkűek bölcsességet tanulnak, és a zúgolódók elfogadják a fegyelmet.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 26,1.4.13-14",
+                    "response": "Világosságom az Isten, * ő az üdvösségem",
+                    "responseRef": ". (1a. vers",
+                    "tone": "2",
+                    "verses": [
+                        "Világosságom és üdvösségem az Úr, * kitől félnék?<br>\nÉletem oltalmazója az Úr, * kitől rettegnék?",
+                        "Egyet kérek az Úrtól, csak egy a vágyam, * hogy az Úr házában lakjam életem minden napján.<br>\nHogy élvezhessem az Úr örömét, * és szemlélhessem szent templomát.",
+                        "Hiszem, hogy meglátom az Úr javait, * az élők földjén.<br>\nRemélj az Úrban, bátran cselekedj, * szíved legyen erős, és bízzál az Úrban."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Világosságom az Isten, * ő az üdvösségem</b> (. (1a. vers. - 2. tónus.)<br>\nElőénekes: Világosságom és üdvösségem az Úr, * kitől félnék?<br>\nÉletem oltalmazója az Úr, * kitől rettegnék?<br>\nHívek: <b>Világosságom az Isten, * ő az üdvösségem</b><br>\nE: Egyet kérek az Úrtól, csak egy a vágyam, * hogy az Úr házában lakjam életem minden napján.<br>\nHogy élvezhessem az Úr örömét, * és szemlélhessem szent templomát.<br>\nH: <b>Világosságom az Isten, * ő az üdvösségem</b><br>\nE: Hiszem, hogy meglátom az Úr javait, * az élők földjén.<br>\nRemélj az Úrban, bátran cselekedj, * szíved legyen erős, és bízzál az Úrban.<br>\nH: <b>Világosságom az Isten, * ő az üdvösségem</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": null,
+                    "text": "Íme, Istenünk hatalommal érkezik, * és megadja szolgáinak a tisztánlátást. – 2. tónus.",
+                    "tone": "2",
+                    "teaser": "Íme, Istenünk hatalommal érkezik, * és megadja szolgáinak a tisztánlátást.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 9,27-31",
+                    "teaser": "A Jézusban hívő vakok visszanyerik látásukat. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Tanító útján egyik alkalommal két vak követte Jézust. Egyre ezt kiáltozták: „Könyörülj rajtunk, Dávid fia!”<br>\nAmint hazaérkezett, bementek hozzá a vakok. Jézus megkérdezte tőlük: „Hiszitek-e, hogy tudok segíteni rajtatok?”<br>\n„Hisszük, Uram!” – felelték azok.<br>\nAkkor megérintette szemüket, és így szólt: „Legyen a hitetek szerint!”\nErre megnyílt a szemük. Jézus pedig rájuk parancsolt: „Vigyázzatok, ezt senki meg ne tudja!”<br>\nÁm azok elmenvén, elhíresztelték a dolgot az egész vidéken.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

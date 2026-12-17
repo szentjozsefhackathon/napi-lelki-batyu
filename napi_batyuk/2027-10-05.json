@@ -361,6 +361,92 @@
             "dayOfPenance": 0,
             "gloria": "Dicsőség",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-10-05",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "27",
+            "dayofWeek": 2,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Maravelli Albert laikus",
+            "readingsBreviarId": "5.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Maravelli Albert laikus",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "19",
+                    "#text": "jótékonykodó férfiak"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK272Kedd",
+            "readingsId": "10-05",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Boldog Maravelli Albert laikus; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Jón 3,1-10",
+                    "teaser": "Ninive lakói megtérnek: szokatlan és kemény böjtöt tartanak; az Úr meg is bocsát nekik. ",
+                    "title": "OLVASMÁNY Jónás próféta könyvéből",
+                    "text": "Jónás prófétához másodízben szólt az Úr: „Kelj fel, és indulj Ninivébe, a hatalmas városba! Hirdesd ott az igét, amelyet ajkadra adok!”<br>\nJónás az Úr parancsára el is indult Ninivébe.<br>\nNinive nagy város volt Isten előtt. Három nap kellett a bejárásához. <br>\nJónás bement a városba egynapi járásnyira,  és hangos szóval hirdette az Úr szavát: „Még negyven nap, és elpusztul Ninive.”<br>\nA város lakói hittek Istennek, és böjtöt hirdettek. A város apraja-nagyja bűnbánati szőrruhába öltözött. Maga a király is, amikor meghallotta ezt a hírt, leszállt trónjáról, királyi palástját is letette, és ő is fölvette a bűnbánati szőrruhát. Sőt mélyen megalázkodva hamuba ült. A királynak és a város nagyjainak rendeletére kihirdették az egész városban: „Böjtöljön most minden ember, minden állat, marha és a juh: ne egyék és ne legeljen, sőt még vizet se igyék! Minden ember, minden állat öltsön szőrruhát, és harsány hangon könyörögjön az Úrhoz! A gonosz térjen jó útra, és hagyjon fel bűneivel! Így talán ránk tekint az Úr, és megbocsát: haragja lecsillapodik, s talán mégsem veszünk el.”<br>\nAmikor Isten látta bűnbánó cselekedeteiket, hogy megtértek gonosz útjaikról, megkönyörült rajtuk, és nem bocsátotta rájuk azt a csapást, amelyet megbüntetésükre tervezett.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 129,1-4.7-8",
+                    "response": "Ha számon tartod a vétkeket, Uram, * Uram, ki az, aki előtted megállhat?",
+                    "responseRef": "3. vers",
+                    "tone": null,
+                    "verses": [
+                        "A mélységből kiáltok, Uram, hozzád: * Istenem, hallgass a szómra!<br>\nFüled figyeljen fel * könyörgő szavamra.",
+                        "Ha számon tartod a vétkeket, Uram, * Uram, ki az, aki előtted megállhat?<br>\nDe nálad bocsánatot nyer a vétek, * ezért félve tisztelünk téged.",
+                        "Jobban, mint éji őr a hajnalt, * várja az Urat Izrael.<br>\nMert az Úrnál az irgalom, † és bőséges a megváltás nála, * ő váltja meg Izraelt minden bűnétől."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Ha számon tartod a vétkeket, Uram, * Uram, ki az, aki előtted megállhat?</b> (3. vers.)<br>\nElőénekes: A mélységből kiáltok, Uram, hozzád: * Istenem, hallgass a szómra!<br>\nFüled figyeljen fel * könyörgő szavamra.<br>\nHívek: <b>Ha számon tartod a vétkeket, Uram, * Uram, ki az, aki előtted megállhat?</b><br>\nE: Ha számon tartod a vétkeket, Uram, * Uram, ki az, aki előtted megállhat?<br>\nDe nálad bocsánatot nyer a vétek, * ezért félve tisztelünk téged.<br>\nH: <b>Ha számon tartod a vétkeket, Uram, * Uram, ki az, aki előtted megállhat?</b><br>\nE: Jobban, mint éji őr a hajnalt, * várja az Urat Izrael.<br>\nMert az Úrnál az irgalom, † és bőséges a megváltás nála, * ő váltja meg Izraelt minden bűnétől.<br>\nH: <b>Ha számon tartod a vétkeket, Uram, * Uram, ki az, aki előtted megállhat?</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Lk 11,28",
+                    "text": "Boldogok, akik Isten szavát hallgatják, * és hűségesek maradnak hozzá. Lk 11,28 – 4 g. tónus.",
+                    "tone": "4 g",
+                    "teaser": "Boldogok, akik Isten szavát hallgatják, * és hűségesek maradnak hozzá.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 10,38-42",
+                    "teaser": "Jézus Mária és Márta házában. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből ",
+                    "text": "Abban az időben Jézus és tanítványai miközben Jeruzsálem felé haladtak, betértek az egyik faluba. Egy Márta nevű asszony befogadta őt házába. Ennek nővére, Mária odaült az Úr lábához, és hallgatta szavait.<br>\nMárta meg sürgött-forgott a sok házi dologban. Egyszer csak megállt: „Uram – méltatlankodott –, nem törődöl vele, hogy nővérem egyedül hagy szolgálni? Szólj neki, hogy segítsen nekem.”<br>\nAz Úr azonban így válaszolt: „Márta, Márta, te sok mindennel törődöl, és téged sok minden nyugtalanít, pedig csak egy a szükséges. Mária a jobbik részt választotta. Nem is veszíti el soha.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

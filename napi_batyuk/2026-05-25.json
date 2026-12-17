@@ -225,6 +225,52 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-05-25",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "8",
+            "dayofWeek": 1,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "4",
+            "required": "1",
+            "name": "Szűz Mária, keresztények Segítsége, a Szalézi Szent Ferenc Társaság, a Segítő Szűz Mária Leányai Intézménye és a Don Bosco Voluntáriák Világi Intézménye főpatrónája",
+            "readingsBreviarId": "25.5.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "főünnep",
+            "title": "Szűz Mária, keresztények Segítsége, a Szalézi Szent Ferenc Társaság, a Segítő Szűz Mária Leányai Intézménye és a Don Bosco Voluntáriák Világi Intézménye főpatrónája",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "8",
+                    "#text": "Szűz Mária"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "readingsId": "05-25",
+            "dayOfPenance": 0,
+            "gloria": "Dicsőség",
+            "credo": "Hitvallás van",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Szűz Mária, keresztények Segítsége, a Szalézi Szent Ferenc Társaság, a Segítő Szűz Mária Leányai Intézménye és a Don Bosco Voluntáriák Világi Intézménye főpatrónája; főünnep."
+                }
+            ]
         }
     ],
     "notes": []

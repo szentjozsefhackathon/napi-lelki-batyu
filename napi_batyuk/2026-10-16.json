@@ -522,6 +522,92 @@
             "dayOfPenance": 1,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-10-16",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "28",
+            "dayofWeek": 5,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Pietro Casani, áldozópap",
+            "readingsBreviarId": "16.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Pietro Casani, áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "schp",
+                "who": [
+                    "Piaristák"
+                ],
+                "note": null
+            },
+            "celebrationKey": 4,
+            "ferialReadingsId": "EVK285Pentek",
+            "readingsId": "10-16",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Piaristák: Boldog Pietro Casani, áldozópap; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Ef 1,11-14",
+                    "teaser": "Krisztusban nyerjük el a mennyei örökséget a Szentlélek által. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak az efezusiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nKrisztusban nyertük el mi is az örökséget Isten rendelése szerint, aki mindent szabad elhatározásából tesz. Szolgáljunk hát fölsége dicsőségére, mi, akik már korábban is Krisztusba vetettük reményünket. Benne kaptátok meg ti is a megígért Szentlélek pecsétjét, miután hallottátok az igazságról szóló tanítást, üdvösségetek evangéliumát, és hittetek benne.\nŐ a foglalója örökségünknek, annak, hogy teljesen megváltva övéi legyünk az Isten fölségének dicsőségére.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 32,1-2.4-5.12-13",
+                    "response": "Boldog az a nemzet, * melyet az Úr örökségül választott magának.",
+                    "responseRef": "12b. vers",
+                    "tone": null,
+                    "verses": [
+                        "Örvendezzetek, igazak, az Úrban, * a szentekhez dicséret illik.<br>\nDicsérjétek az Urat citerával, * tízhúrú hárfán zengjetek néki.",
+                        "Sziklaszilárd az Úr igéje, * minden tettét hűség vezeti.<br>\nAz igazlelkűséget és a törvényt szereti, * tele van a föld az Úr irgalmával.",
+                        "Boldog az a nemzet, amelynek az Úr az Istene, * a nép, amelyet örökségül választott magának.<br>\nLetekint Isten a mennyből, * és látja mind az emberek fiait."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Boldog az a nemzet, * melyet az Úr örökségül választott magának.</b> (12b. vers.)<br>\nElőénekes: Örvendezzetek, igazak, az Úrban, * a szentekhez dicséret illik.<br>\nDicsérjétek az Urat citerával, * tízhúrú hárfán zengjetek néki.<br>\nHívek: <b>Boldog az a nemzet, * melyet az Úr örökségül választott magának.</b><br>\nE: Sziklaszilárd az Úr igéje, * minden tettét hűség vezeti.<br>\nAz igazlelkűséget és a törvényt szereti, * tele van a föld az Úr irgalmával.<br>\nH: <b>Boldog az a nemzet, * melyet az Úr örökségül választott magának.</b><br>\nE: Boldog az a nemzet, amelynek az Úr az Istene, * a nép, amelyet örökségül választott magának.<br>\nLetekint Isten a mennyből, * és látja mind az emberek fiait.<br>\nH: <b>Boldog az a nemzet, * melyet az Úr örökségül választott magának.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Zsolt 32,22",
+                    "text": "Kegyes szemed legyen rajtunk, Istenem, * amiképpen bízunk benned! Zsolt 32,22 – 5. tónus.",
+                    "tone": "5",
+                    "teaser": "Kegyes szemed legyen rajtunk, Istenem, * amiképpen bízunk benned!",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 12,1-7",
+                    "teaser": "Jézus buzdítja apostolait, hogy félelem nélkül hirdessék az evangéliumot, mert Isten nem feledkezik meg róluk. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Egyszer olyan nagy tömeg gyűlt Jézus köré, hogy csaknem agyontaposták egymást. Így beszélt akkor tanítványaihoz: „Óvakodjatok a farizeusok kovászától, vagyis a képmutatástól!<br>\nNincs olyan rejtett dolog, amely napfényre ne kerülne; sem olyan titok, amely ki ne tudódnék. Amit szűk körben bizalmasan mondtatok, nyilvánosan elbeszélik, és amit zárt ajtók mögött fülbe súgtatok, szájról szájra adják.<br>\nMint barátaimnak, azt mondom nektek: ne tartsatok azoktól, akik megölik a testet, de többre nincs hatalmuk. Megmondom nektek, kitől féljetek. Féljetek attól, akinek – azonfelül, hogy megöl – arra is hatalma van, hogy kárhozatra vessen. Újból mondom: ettől féljetek!<br>\nNemde öt veréb sem ér többet, mint két krajcár? Isten mégsem feledkezik meg egyetlen egyről sem. Sőt, számon tartja fejetek minden hajszálát is. Ne féljetek tehát! Sokkal többet értek ti, mint a verebek.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

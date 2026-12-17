@@ -24,6 +24,7 @@ import json
 import os
 import re
 import sys
+from functools import lru_cache
 from typing import Any, Dict, Iterable, List, Optional
 
 import xmltodict
@@ -34,9 +35,29 @@ from .error_handler import error, exit_with_error
 from .data_transformer import EXTRA_LOCAL_SOLEMNITIES
 
 
-def breviarUrl(year: int) -> str:
+# A szerzetesrendek saját naptárai a breviar.sk-n (RR-24, lásd
+# plans/2026-12-17-szerzetesrendi-naptarak.md). Új rend = egy új sor.
+#   calendar: a breviar.sk 'k' paramétere, a nyers fájl nevében is ez áll
+#   id: a 'local.id' értéke, a link végződése és a saját olvasmányok fájlneve
+#       (readings/{id}.json, ha van)
+#   who: a rend neve a lapon
+ORDERS = [
+    {"calendar": "huofm", "id": "ofm", "who": "Ferencesek"},
+    {"calendar": "husvd", "id": "svd", "who": "Verbiták"},
+    {"calendar": "husj", "id": "sj", "who": "Jezsuiták"},
+    {"calendar": "husdb", "id": "sdb", "who": "Szaléziak"},
+    {"calendar": "huschp", "id": "schp", "who": "Piaristák"},
+]
+
+
+def breviarUrl(year: int, calendar: Optional[str] = None) -> str:
     """
     A zsolozsma-naptár XML URL-je egy adott évre.
+
+    >>> breviarUrl(2026)
+    'https://breviar.sk/cgi-bin/l.cgi?qt=pxml&d=*&m=*&r=2026&j=hu'
+    >>> breviarUrl(2026, "huofm")
+    'https://breviar.sk/cgi-bin/l.cgi?qt=pxml&d=*&m=*&r=2026&j=hu&k=huofm'
 
     Paraméterek a cgi-bin hívásban:
       qt=pxml - XML formátum
@@ -44,13 +65,90 @@ def breviarUrl(year: int) -> str:
       m=* - minden hónapot
       r={year} - az adott év
       j=hu - magyar nyelv
+      k={calendar} - szerzetesrendi naptár (lásd ORDERS), ha meg van adva
     """
-    return f"https://breviar.sk/cgi-bin/l.cgi?qt=pxml&d=*&m=*&r={year}&j=hu"
+    url = f"https://breviar.sk/cgi-bin/l.cgi?qt=pxml&d=*&m=*&r={year}&j=hu"
+    return f"{url}&k={calendar}" if calendar else url
 
 
-def breviarRawXmlFilename(year: int) -> str:
-    """A kézzel letöltött, még nyers XML célfájlneve egy adott évre."""
-    return f"breviarRaw_{year}.xml"
+def breviarRawXmlFilename(year: int, calendar: Optional[str] = None) -> str:
+    """
+    A kézzel letöltött, még nyers XML célfájlneve egy adott évre.
+
+    >>> breviarRawXmlFilename(2026), breviarRawXmlFilename(2026, "huofm")
+    ('breviarRaw_2026.xml', 'breviarRaw_huofm_2026.xml')
+    """
+    return f"breviarRaw_{calendar}_{year}.xml" if calendar else f"breviarRaw_{year}.xml"
+
+
+def missingOrderFiles(years: Iterable[int], folder: str = ".") -> List[Dict[str, Any]]:
+    """
+    A hiányzó rendi naptárfájlok: [{"year", "calendar", "who"}]. A rendi fájl nem
+    kötelező, és a kora sem számít.
+
+    >>> import tempfile
+    >>> with tempfile.TemporaryDirectory() as d:
+    ...     _ = open(os.path.join(d, "breviarRaw_huofm_2026.xml"), "w").close()
+    ...     hianyzo = missingOrderFiles([2026], d)
+    >>> [h["calendar"] for h in hianyzo]
+    ['husvd', 'husj', 'husdb', 'huschp']
+    """
+    return [
+        {"year": year, "calendar": order["calendar"], "who": order["who"]}
+        for order in ORDERS
+        for year in years
+        if not os.path.exists(os.path.join(folder, breviarRawXmlFilename(year, order["calendar"])))
+    ]
+
+
+@lru_cache(maxsize=None)
+def loadOrderCalendar(year: int, calendar: str, folder: str = ".") -> Optional[Dict[str, List[Dict[str, Any]]]]:
+    """
+    Egy rend egy évi naptára a nyers XML-ből: ISO dátum -> nyers ünneplések.
+
+    Ha a fájl hiányzik: None. Ha sérült (pl. elmentett Cloudflare-oldal): None és
+    figyelmeztetés. Egyik sem állítja le a futást.
+
+    >>> import tempfile
+    >>> with tempfile.TemporaryDirectory() as d:
+    ...     loadOrderCalendar(2026, "huofm", d) is None
+    True
+    """
+    path = os.path.join(folder, breviarRawXmlFilename(year, calendar))
+    if not os.path.exists(path):
+        return None
+    try:
+        with open(path, 'rb') as f:
+            days = xmltodict.parse(f.read())['LHData']['CalendarDay']
+        return {
+            day['DateISO']: (
+                day['Celebration'] if isinstance(day['Celebration'], list) else [day['Celebration']]
+            )
+            for day in days
+        }
+    except Exception as e:
+        error(f"Olvashatatlan rendi naptár, kimarad: {path} ({type(e).__name__})")
+        return None
+
+
+def loadOrderReadings() -> Dict[str, Dict[str, Any]]:
+    """
+    A rendek saját olvasmányai: rend id -> readings/{id}.json tartalma (a
+    szentek.json szerkezetével). Amelyik rendnek nincs fájlja, az kimarad.
+    """
+    result: Dict[str, Dict[str, Any]] = {}
+    for order in ORDERS:
+        path = f"readings/{order['id']}.json"
+        if not os.path.exists(path):
+            continue
+        try:
+            with open(path, encoding="utf8") as f:
+                result[order["id"]] = json.load(f)
+        except json.JSONDecodeError as e:
+            exit_with_error(f"Hibás JSON a {path}-ben: {e}")
+    if result:
+        resolveSharedRefs(result, loadSharedCatalogs())
+    return result
 
 
 def breviarJsonFilename(year: int) -> str:
@@ -145,10 +243,14 @@ def ensureBreviarDataReady(years: Iterable[int], ignore_xml_age: bool = False) -
 
         missing_years.append(year)
 
+    # A hiányzó rendi fájlok nem állítják le a futást, de a letöltőlapra kikerülnek
+    missing_orders = missingOrderFiles(full_range)
+
+    if missing_years or missing_orders:
+        _writeBreviarDownloadHelperHtml(missing_years, missing_orders)
+
     if not missing_years:
         return
-
-    _writeBreviarDownloadHelperHtml(missing_years)
 
     lines = [
         "Hiányzó vagy elavult zsolozsma-adat.",
@@ -168,26 +270,36 @@ def ensureBreviarDataReady(years: Iterable[int], ignore_xml_age: bool = False) -
     exit_with_error("\n".join(lines))
 
 
-def _writeBreviarDownloadHelperHtml(missing_years: List[int]) -> None:
+def _writeBreviarDownloadHelperHtml(
+    missing_years: List[int], missing_orders: List[Dict[str, Any]]
+) -> None:
     """
-    Segédfájl generálása a hiányzó évek kézi letöltéséhez.
+    Segédfájl generálása a hiányzó évek (és a nem kötelező rendi naptárak)
+    kézi letöltéséhez.
 
     A fájl a repo gyökerébe kerül (nem a batyuk/ alá, így sosem megy a
     GitHub Pages deploy-ba), és sima, verziókövetett fájl - nincs
     gitignore-olva.
     """
-    rows = []
-    for year in missing_years:
-        url = breviarUrl(year)
-        filename = breviarRawXmlFilename(year)
-        rows.append(f"""
+    def row(heading: str, url: str, filename: str) -> str:
+        return f"""
     <section class="year">
-      <h2>{year}</h2>
+      <h2>{heading}</h2>
       <p>URL: <a href="{url}" target="_blank" rel="noopener">{url}</a></p>
       <p>Mentendő néven: <code>{filename}</code></p>
       <button type="button" onclick="downloadYear('{url}', '{filename}', this)">Letöltés</button>
       <span class="status"></span>
-    </section>""")
+    </section>"""
+
+    rows = [row(str(year), breviarUrl(year), breviarRawXmlFilename(year)) for year in missing_years]
+    if missing_orders:
+        rows.append("\n<h2>Szerzetesrendek (nem kötelező)</h2>\n<p>Ezek nélkül is lefut a generálás, "
+                    "csak a hiányzó rend ünneplései maradnak ki.</p>")
+        rows += [
+            row(f"{m['who']}, {m['year']}", breviarUrl(m["year"], m["calendar"]),
+                breviarRawXmlFilename(m["year"], m["calendar"]))
+            for m in missing_orders
+        ]
 
     html = f"""<!doctype html>
 <html lang="hu">
@@ -426,7 +538,16 @@ def loadLocalMapping() -> Dict[str, Any]:
                     f"readings/helyi_unnepek.json: ismeretlen rang ('{hely['rang']}') "
                     f"a '{bejegyzes['szoveg']}' szövegnél")
         helyi[bejegyzes["szoveg"]] = bejegyzes
-    return {"helyi": helyi, "nem_helyi": set(nyers["nem_helyi"])}
+
+    # A rendi naptárakban csak névben eltérő ünneplések kézi döntései (RR-24)
+    csak_nevben: Dict[Any, str] = {}
+    for bejegyzes in nyers.get("csak_nevben", []):
+        if bejegyzes["dontes"] not in ("azonos", "kulon"):
+            exit_with_error(
+                f"readings/helyi_unnepek.json: ismeretlen dontes ('{bejegyzes['dontes']}') "
+                f"a '{bejegyzes['nev']}' névnél")
+        csak_nevben[(bejegyzes["rend"], bejegyzes["nev"])] = bejegyzes["dontes"]
+    return {"helyi": helyi, "nem_helyi": set(nyers["nem_helyi"]), "csak_nevben": csak_nevben}
 
 
 def resolveSharedRefs(

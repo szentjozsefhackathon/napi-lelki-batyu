@@ -142,6 +142,96 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-07-24",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "16",
+            "dayofWeek": 6,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Savoiai Boldog Ludovica, szerzetesnő a II. Rendből",
+            "readingsBreviarId": "24.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Savoiai Boldog Ludovica, szerzetesnő a II. Rendből",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "11",
+                    "#text": "szüzek"
+                },
+                {
+                    "@Id": "12",
+                    "#text": "apáca"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK166Szombat",
+            "readingsId": "07-24",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Savoiai Boldog Ludovica, szerzetesnő a II. Rendből; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Kiv 24,3-8",
+                    "teaser": "Mózes meghinti a népet az áldozati állat vérével, annak a szövetségnek megpecsételésére, amelyet az Úr kötött választott népével. ",
+                    "title": "OLVASMÁNY Mózes második könyvéből",
+                    "text": "Miután az Úr közölte a feltételeket, amelyek alapján szövetséget akart kötni népével, Mózes lejött a hegyről, s kihirdette a népnek az Úr minden szavát és parancsát. Az egész nép egy szívvel felelte: „Az Úr minden szavát megtartjuk.”<br>\nEzután Mózes leírta az Úr valamennyi törvényét. Másnap reggel a hegy lábánál felállított egy oltárt és tizenkét emlékoszlopot, Izrael tizenkét törzsének megfelelően. Azután megbízott néhány fiatalt Izrael népéből, hogy égőáldozatot mutassanak be, és bikákat ajánljanak fel az Úrnak békeáldozatul.<br>\nMózes vette a vér felét és áldozati csészékbe öntötte, a vér másik felét pedig az oltárra hintette. Majd fogta a szövetség könyvét, és felolvasta a népnek. Ők kijelentették: „Követjük és megtartjuk, amit az Úr parancsol.”<br>\nErre Mózes vette a vért, meghintette vele a népet, és így szólt: „Ez annak a szövetségnek vére, amelyet az Úr mindezen igék alapján kötött veletek.”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 49,1-2.5-6.14-15",
+                    "response": "A dicséret áldozatát * ajánld föl Istenednek!",
+                    "responseRef": "14a. vers",
+                    "tone": "9",
+                    "verses": [
+                        "Szólott az Úr, az istenek Istene, † hívta a földet napkelettől napnyugatig, * a szépséges Sionból felragyogott Isten dicsősége.",
+                        "„Gyűjtsétek körém szentjeimet, * akik szövetségre léptek velem az áldozatban.”<br>\nIsten igazságosságát az egek hirdetik, * Isten maga tart ítéletet.",
+                        "„Ajánld föl Istennek a dicséret áldozatát, * és teljesítsd a Fölséges előtt fogadalmad!<br>\nA gyötrelem napján engem hívjál, * megmentelek és áldasz engem.”"
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>A dicséret áldozatát * ajánld föl Istenednek!</b> (14a. vers. - 9. tónus.)<br>\nElőénekes: Szólott az Úr, az istenek Istene, † hívta a földet napkelettől napnyugatig, * a szépséges Sionból felragyogott Isten dicsősége.<br>\nHívek: <b>A dicséret áldozatát * ajánld föl Istenednek!</b><br>\nE: „Gyűjtsétek körém szentjeimet, * akik szövetségre léptek velem az áldozatban.”<br>\nIsten igazságosságát az egek hirdetik, * Isten maga tart ítéletet.<br>\nH: <b>A dicséret áldozatát * ajánld föl Istenednek!</b><br>\nE: „Ajánld föl Istennek a dicséret áldozatát, * és teljesítsd a Fölséges előtt fogadalmad!<br>\nA gyötrelem napján engem hívjál, * megmentelek és áldasz engem.”<br>\nH: <b>A dicséret áldozatát * ajánld föl Istenednek!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jak 1,21bc",
+                    "text": "Fogadjátok tanulékony lélekkel a belétek oltott tanítást, * amely megmentheti telketeket. Jak 1,21bc – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Fogadjátok tanulékony lélekkel a belétek oltott tanítást, * amely megmentheti telketeket.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 13,24-30",
+                    "teaser": "A jók és a rosszak szétválasztása az ítélet napján következik be. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Jézus egy alkalommal ezt a példabeszédet mondta a népnek: A mennyek országa hasonlít ahhoz az emberhez, aki jó magot vetett földjébe. Amíg azonban az emberek aludtak, eljött ellensége, konkolyt hintett a búza közé, aztán elment.<br>\nAmikor felnövekedett a vetés, és már kalászba szökkent, akkor előtűnt a konkoly is. Erre elmentek a szolgák a gazdához, és megkérdezték tőle: „Uram, nemde jó magot vetettél földedbe? Honnét van tehát a konkoly?” Mire a gazda így felelt: „Ellenséges ember cselekedte ezt.”<br>\nA szolgák tovább kérdezték: „Akarod-e, hogy elmenjünk és kiszedjük belőle?” Azt válaszolta nekik: „Nem! Nehogy a konkolyt gyomlálva kitépjétek vele együtt a búzát is. Hagyjátok, hadd nőjön fel mindkettő az aratásig! Aratáskor majd megmondom az aratóknak: Előbb a konkolyt szedjétek össze, és kössétek kévébe, hogy tűzre kerüljön. A búzát pedig gyűjtsétek csűrömbe!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

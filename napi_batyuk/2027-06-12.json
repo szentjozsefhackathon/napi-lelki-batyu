@@ -289,6 +289,180 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-06-12",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "10",
+            "dayofWeek": 6,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Mzyk Lajos áldozópap és társai vértanúk",
+            "readingsBreviarId": "12.6.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Mzyk Lajos áldozópap és társai vértanúk",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "@Id": "7",
+                    "#text": "több vértanú"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "svd",
+                "who": [
+                    "Verbiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK106Szombat",
+            "readingsId": "06-12",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Verbiták: Boldog Mzyk Lajos áldozópap és társai vértanúk; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "2Kor 5,14-21",
+                    "teaser": "Isten bűneinkért való áldozattá tette Krisztust, hogy általa megigazuljunk. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt második leveléből",
+                    "text": "Testvéreim!<br>\nKrisztus szeretete sürget minket, hiszen arra a meggyőződésre jutottunk, hogy ha egy meghalt mindenkiért, akkor mindenki meghalt. És ő azért halt meg mindenkiért, hogy akik élnek, ne maguknak éljenek, hanem annak, aki értük meghalt és feltámadt.<br>\nEzután tehát nem ismerünk senkit emberi szempontból. Ha Krisztust azelőtt emberi módon ismertük is, most már nem úgy ismerjük. Mindenki, aki Krisztusban van, új teremtmény. A régi megszűnt, valami új valósult meg. De ezt Isten viszi végbe, akit Krisztus kiengesztelt irántunk, és aki megbízott minket a kiengesztelődés szolgálatával. Isten ugyanis Krisztusban kiengesztelődött a világgal. Nem tartja számon vétkeinket. Sőt, ránk bízta a kiengesztelődés tanítását. Tehát Krisztus követségében járunk: Isten maga int benneteket általunk.<br>\nKrisztus nevében kérünk: engesztelődjetek ki Istennel. Ő azt, aki bűnt nem ismert, „bűnné” tette értünk, hogy általa Isten igazságának részesei legyünk.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 102,1-2.3-4.8-9.11-12",
+                    "response": "Irgalmas a mi Urunk, Istenünk, * könyörületre hajlik szíve.",
+                    "responseRef": "Vö. 8a. vers",
+                    "tone": "11",
+                    "verses": [
+                        "Áldjad, lelkem, az Urat, * egész bensőm az ő szent nevét áldja.<br>\nÁldjad, lelkem, az Urat, * és ne feledd, hogy hozzád milyen jó volt.",
+                        "Megbocsátja minden vétked, * meggyógyítja minden gyengeséged.<br>\nA pusztulástól megmenti életed, * kegyelmében és irgalmában meg is koronázza.",
+                        "Irgalmas és kegyes a mi Istenünk, * nagy irgalmú és hosszan tűrő.<br>\nNem pöröl velünk szüntelen, * és haragja nem tart mindörökké.",
+                        "Amilyen messze van az ég a földtől, * oly nagy a szeretete az őt félők iránt.<br>\nAmilyen messze van napkelettől a napnyugat, * bűneinket olyan messze dobja tőlünk."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Irgalmas a mi Urunk, Istenünk, * könyörületre hajlik szíve.</b> (Vö. 8a. vers. - 11. tónus.)<br>\nElőénekes: Áldjad, lelkem, az Urat, * egész bensőm az ő szent nevét áldja.<br>\nÁldjad, lelkem, az Urat, * és ne feledd, hogy hozzád milyen jó volt.<br>\nHívek: <b>Irgalmas a mi Urunk, Istenünk, * könyörületre hajlik szíve.</b><br>\nE: Megbocsátja minden vétked, * meggyógyítja minden gyengeséged.<br>\nA pusztulástól megmenti életed, * kegyelmében és irgalmában meg is koronázza.<br>\nH: <b>Irgalmas a mi Urunk, Istenünk, * könyörületre hajlik szíve.</b><br>\nE: Irgalmas és kegyes a mi Istenünk, * nagy irgalmú és hosszan tűrő.<br>\nNem pöröl velünk szüntelen, * és haragja nem tart mindörökké.<br>\nH: <b>Irgalmas a mi Urunk, Istenünk, * könyörületre hajlik szíve.</b><br>\nE: Amilyen messze van az ég a földtől, * oly nagy a szeretete az őt félők iránt.<br>\nAmilyen messze van napkelettől a napnyugat, * bűneinket olyan messze dobja tőlünk.<br>\nH: <b>Irgalmas a mi Urunk, Istenünk, * könyörületre hajlik szíve.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Zsolt 118,36a és 29b",
+                    "text": "Hajlítsd szívemet döntéseidre, Istenem, * jóságosan add nekem törvényedet! Zsolt 118,36a és 29b – 4 g. tónus.",
+                    "tone": "4 g",
+                    "teaser": "Hajlítsd szívemet döntéseidre, Istenem, * jóságosan add nekem törvényedet!",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 5,33-37",
+                    "teaser": "Jézus megrója az égre-földre esküdöző embert. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Jézus a hegyi beszédben ezt mondta tanítványainak:<br>\nHallottátok, hogy ezt is mondták a régieknek: „Hamisan ne esküdj, és tartsd meg az Úrnak tett esküdet!” Én pedig azt mondom nektek: Egyáltalán ne esküdjetek! Sem az égre, mert az az Isten trónja, sem a Földre, mert az lábának zsámolya, se Jeruzsálemre, mert az a nagy Király városa! De még saját fejedre se esküdj, mert egyetlen hajszáladat sem tudod ősszé vagy feketévé tenni. Legyen a ti beszédetek „igen, igen, nem, nem”; ami ettől eltér, az a gonosztól van.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2027-06-12",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "10",
+            "dayofWeek": 6,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Kęsy Ferenc és négy oratorista társa vértanúk",
+            "readingsBreviarId": "12.6.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Kęsy Ferenc és négy oratorista társa vértanúk",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "@Id": "7",
+                    "#text": "több vértanú"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK106Szombat",
+            "readingsId": "06-12",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Boldog Kęsy Ferenc és négy oratorista társa vértanúk; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "2Kor 5,14-21",
+                    "teaser": "Isten bűneinkért való áldozattá tette Krisztust, hogy általa megigazuljunk. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt második leveléből",
+                    "text": "Testvéreim!<br>\nKrisztus szeretete sürget minket, hiszen arra a meggyőződésre jutottunk, hogy ha egy meghalt mindenkiért, akkor mindenki meghalt. És ő azért halt meg mindenkiért, hogy akik élnek, ne maguknak éljenek, hanem annak, aki értük meghalt és feltámadt.<br>\nEzután tehát nem ismerünk senkit emberi szempontból. Ha Krisztust azelőtt emberi módon ismertük is, most már nem úgy ismerjük. Mindenki, aki Krisztusban van, új teremtmény. A régi megszűnt, valami új valósult meg. De ezt Isten viszi végbe, akit Krisztus kiengesztelt irántunk, és aki megbízott minket a kiengesztelődés szolgálatával. Isten ugyanis Krisztusban kiengesztelődött a világgal. Nem tartja számon vétkeinket. Sőt, ránk bízta a kiengesztelődés tanítását. Tehát Krisztus követségében járunk: Isten maga int benneteket általunk.<br>\nKrisztus nevében kérünk: engesztelődjetek ki Istennel. Ő azt, aki bűnt nem ismert, „bűnné” tette értünk, hogy általa Isten igazságának részesei legyünk.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 102,1-2.3-4.8-9.11-12",
+                    "response": "Irgalmas a mi Urunk, Istenünk, * könyörületre hajlik szíve.",
+                    "responseRef": "Vö. 8a. vers",
+                    "tone": "11",
+                    "verses": [
+                        "Áldjad, lelkem, az Urat, * egész bensőm az ő szent nevét áldja.<br>\nÁldjad, lelkem, az Urat, * és ne feledd, hogy hozzád milyen jó volt.",
+                        "Megbocsátja minden vétked, * meggyógyítja minden gyengeséged.<br>\nA pusztulástól megmenti életed, * kegyelmében és irgalmában meg is koronázza.",
+                        "Irgalmas és kegyes a mi Istenünk, * nagy irgalmú és hosszan tűrő.<br>\nNem pöröl velünk szüntelen, * és haragja nem tart mindörökké.",
+                        "Amilyen messze van az ég a földtől, * oly nagy a szeretete az őt félők iránt.<br>\nAmilyen messze van napkelettől a napnyugat, * bűneinket olyan messze dobja tőlünk."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Irgalmas a mi Urunk, Istenünk, * könyörületre hajlik szíve.</b> (Vö. 8a. vers. - 11. tónus.)<br>\nElőénekes: Áldjad, lelkem, az Urat, * egész bensőm az ő szent nevét áldja.<br>\nÁldjad, lelkem, az Urat, * és ne feledd, hogy hozzád milyen jó volt.<br>\nHívek: <b>Irgalmas a mi Urunk, Istenünk, * könyörületre hajlik szíve.</b><br>\nE: Megbocsátja minden vétked, * meggyógyítja minden gyengeséged.<br>\nA pusztulástól megmenti életed, * kegyelmében és irgalmában meg is koronázza.<br>\nH: <b>Irgalmas a mi Urunk, Istenünk, * könyörületre hajlik szíve.</b><br>\nE: Irgalmas és kegyes a mi Istenünk, * nagy irgalmú és hosszan tűrő.<br>\nNem pöröl velünk szüntelen, * és haragja nem tart mindörökké.<br>\nH: <b>Irgalmas a mi Urunk, Istenünk, * könyörületre hajlik szíve.</b><br>\nE: Amilyen messze van az ég a földtől, * oly nagy a szeretete az őt félők iránt.<br>\nAmilyen messze van napkelettől a napnyugat, * bűneinket olyan messze dobja tőlünk.<br>\nH: <b>Irgalmas a mi Urunk, Istenünk, * könyörületre hajlik szíve.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Zsolt 118,36a és 29b",
+                    "text": "Hajlítsd szívemet döntéseidre, Istenem, * jóságosan add nekem törvényedet! Zsolt 118,36a és 29b – 4 g. tónus.",
+                    "tone": "4 g",
+                    "teaser": "Hajlítsd szívemet döntéseidre, Istenem, * jóságosan add nekem törvényedet!",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 5,33-37",
+                    "teaser": "Jézus megrója az égre-földre esküdöző embert. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Jézus a hegyi beszédben ezt mondta tanítványainak:<br>\nHallottátok, hogy ezt is mondták a régieknek: „Hamisan ne esküdj, és tartsd meg az Úrnak tett esküdet!” Én pedig azt mondom nektek: Egyáltalán ne esküdjetek! Sem az égre, mert az az Isten trónja, sem a Földre, mert az lábának zsámolya, se Jeruzsálemre, mert az a nagy Király városa! De még saját fejedre se esküdj, mert egyetlen hajszáladat sem tudod ősszé vagy feketévé tenni. Legyen a ti beszédetek „igen, igen, nem, nem”; ami ettől eltér, az a gonosztól van.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

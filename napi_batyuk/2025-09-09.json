@@ -294,6 +294,177 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2025-09-09",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "23",
+            "dayofWeek": 2,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Claver Szent Péter áldozópap",
+            "readingsBreviarId": "9.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Claver Szent Péter áldozópap (emléknap)",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                },
+                {
+                    "@Id": "19",
+                    "#text": "jótékonykodó férfiak"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK232Kedd",
+            "readingsId": "09-09",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Claver Szent Péter áldozópap; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Kol 2,6-15",
+                    "teaser": "A mennyei Atya megbocsátotta bűneinket, és a keresztségben új életre támasztott Krisztussal. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a kolosszeiekhez írt leveléből",
+                    "text": "Testvéreim! <br>\nMivel elismertétek Jézus Krisztust uratoknak, éljetek is őbenne! Verjetek benne gyökeret! Épüljetek rá, és erősödjetek meg a hitben, ahogy tanultátok; és legyen túláradó a hálaadástok!<br>\nVigyázzatok, hogy senki félre ne vezessen titeket bölcselkedéssel és hamis tanítással, amely emberi hagyományokhoz és a világot hatalmukban tartó szellemekhez igazodik, nem pedig Krisztushoz. Mert Krisztusban lakik testi formában az Istenség egész teljessége; és a vele való életközösség által lettetek ennek a teljességnek részesei. Ő az égi fejedelmek és hatalmasságok feje. Benne vagytok körülmetélve, nem kézzel végzett körülmetéléssel, hanem az érzékies test leverésével, mert ez a Krisztus szerint való körülmetélés.<br>\nEzáltal a keresztségben Jézus Krisztusba temetkeztetek el, és benne fel is támadtatok annak az Istennek az erejébe vetett hit által, aki őt a halálból feltámasztotta.<br>\nTiteket tehát, akik bűneitek és testi körülmetéletlenségetek következtében halottak voltatok, vele együtt életre keltett. Megbocsátotta minden bűnünket. A követelményeivel ellenünk szóló adóslevelet eltörölte, az útból eltávolította és a keresztre szegezte. Lefegyverezte a (bukott égi) fejedelemségeket és hatalmasságokat, nyilvánosan pellengérre állította őket, és Krisztusban diadalmaskodott rajtuk.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 144,1-2.8-9.10-11",
+                    "response": "Jóságos az Isten: * kegyes az egész világhoz.",
+                    "responseRef": "9a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Magasztallak téged, Istenem, Királyom, * áldom nevedet örökkön örökké.<br>\nMindennap áldalak téged, * és dicsőítem nevedet örökkön örökké.",
+                        "Irgalmas az Úr és kegyelmes, * nagy irgalmú és hosszan tűrő.<br>\nAz Úr mindenkihez jóságos, * és irgalmas minden művéhez.",
+                        "Magasztaljon téged, Uram, minden műved, * szentjeid áldást mondjanak.<br>\nOrszágod dicsőségéről szóljanak, * és hatalmad mindenek hirdessék."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Jóságos az Isten: * kegyes az egész világhoz.</b> (9a. vers.)<br>\nElőénekes: Magasztallak téged, Istenem, Királyom, * áldom nevedet örökkön örökké.<br>\nMindennap áldalak téged, * és dicsőítem nevedet örökkön örökké.<br>\nHívek: <b>Jóságos az Isten: * kegyes az egész világhoz.</b><br>\nE: Irgalmas az Úr és kegyelmes, * nagy irgalmú és hosszan tűrő.<br>\nAz Úr mindenkihez jóságos, * és irgalmas minden művéhez.<br>\nH: <b>Jóságos az Isten: * kegyes az egész világhoz.</b><br>\nE: Magasztaljon téged, Uram, minden műved, * szentjeid áldást mondjanak.<br>\nOrszágod dicsőségéről szóljanak, * és hatalmad mindenek hirdessék.<br>\nH: <b>Jóságos az Isten: * kegyes az egész világhoz.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jn 15,16",
+                    "text": "Jézus mondja: „Én kiválasztottalak titeket a világból, † hogy menjetek és termést hozzatok, * és termésetek meg is maradjon.” Jn 15,16 – 7 b. tónus.",
+                    "tone": "7 b",
+                    "teaser": "Jézus mondja: „Én kiválasztottalak titeket a világból, † hogy menjetek és termést hozzatok, * és termésetek meg is maradjon.”",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 6,12-19",
+                    "teaser": "Jézus egy imádságban töltött éjszaka után kiválasztja tizenkét apostolát. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus egyszer fölment egy hegyre imádkozni. Az egész éjszakát Isten imádásában töltötte.<br>\nMásnap magához hívta tanítványait, és kiválasztott közülük tizenkettőt, akiket apostoloknak nevezett: Simont, akit Péternek is hívott, és testvérét, Andrást; Jakabot és Jánost, Fülöpöt és Bertalant, Mátét és Tamást; Jakabot, Alfeus fiát és a buzgó Simont; Júdást, Jakab fiát, továbbá karióti Júdást, aki később elárulta őt.<br>\nAzután lement velük, és egy sík mezőn megállt. Ott nagy csoport tanítvány sereglett köréje, és hatalmas tömeg vette körül Júdeából, Jeruzsálemből, Tírusz és Szidon tengerparti vidékéről. Ezek azért gyűltek össze, hogy hallgassák őt, és gyógyulást nyerjenek betegségükből. Meggyógyultak azok is, akiket tisztátalan lelkek gyötörtek. Az egész tömeg érinteni akarta őt, mert erő áradt ki belőle, és mindenkit meggyógyított.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Claver Szent Péter áldozópap; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Iz 58,6-11",
+                    "teaser": "Törd meg az éhezőnek kenyeredet! ",
+                    "title": "OLVASMÁNY Izajás próféta könyvéből\t",
+                    "text": "Ezt mondja az Úr: Tudjátok-e, milyen az a böjt, amelyet én kedvelek?<br>\nTörd össze a jogtalan bilincseket, és oldd meg az iga kötelékeit.<br>\nBocsásd szabadon az elnyomottakat, törj össze minden igát!<br>\nOszd meg az éhezővel kenyeredet, és a hajléktalan szegényt fogadd be házadba.<br>\nHa mezítelent látsz, öltöztesd föl, és ne fordulj el embertársad elől!<br>\nAkkor majd felragyog világosságod, mint a hajnal, és a rajtad ejtett seb gyorsan beheged.<br>\nElőtted halad majd igazságod, és az Úr dicsősége gyűjt egybe téged.<br>\nAkkor, ha szólítod, az Úr válaszol, könyörgő szavadra így felel: „Íme, itt vagyok!”<br>\nHa eltávolítod körödből az igát, az ujjal mutogatást és a gonosz beszédet, ha odaadod az éhezőnek kenyeredet, és jóllakatod az elnyomottat, akkor felragyog a sötétségben világosságod, és homályod déli verőfényre változik.<br>\nAz Úr nyugalmat ad neked mindenkor, fényességgel tölti be lelkedet, erőt önt csontjaidba; olyan leszel, mint az öntözött kert, és mint a vízforrás, amelynek vize nem apad el soha.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 1,1-2.3.4 és 6",
+                    "response": "Boldog az a férfi, * aki az Úr törvényében leli örömét.",
+                    "responseRef": "2a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Boldog ember, aki nem követi a gonoszok tanácsát, † nem lép a bűnösök útjára, * a gúnyolódók körében nem foglal helyet,<br>\nhanem az Úr törvényében leli örömét, * az ő parancsairól elmélkedik éjjel és nappal.",
+                        "Olyan, mint a fa, melyet folyóvíz mellé ültettek, * mely idejében gyümölcsöt érlel.<br>\nNem fonnyad el a lombja, * siker koronázza minden tettét.",
+                        "Nem így járnak a gonoszok, nem így, * hanem mint a polyva, melyet szétszór a szél.<br>\nMert az Úr őrzi az igazak útját, * a gonoszok útja pusztulás."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Boldog az a férfi, * aki az Úr törvényében leli örömét.</b> (2a. vers.)<br>\nElőénekes: Boldog ember, aki nem követi a gonoszok tanácsát, † nem lép a bűnösök útjára, * a gúnyolódók körében nem foglal helyet,<br>\nhanem az Úr törvényében leli örömét, * az ő parancsairól elmélkedik éjjel és nappal.<br>\nHívek: <b>Boldog az a férfi, * aki az Úr törvényében leli örömét.</b><br>\nE: Olyan, mint a fa, melyet folyóvíz mellé ültettek, * mely idejében gyümölcsöt érlel.<br>\nNem fonnyad el a lombja, * siker koronázza minden tettét.<br>\nH: <b>Boldog az a férfi, * aki az Úr törvényében leli örömét.</b><br>\nE: Nem így járnak a gonoszok, nem így, * hanem mint a polyva, melyet szétszór a szél.<br>\nMert az Úr őrzi az igazak útját, * a gonoszok útja pusztulás.<br>\nH: <b>Boldog az a férfi, * aki az Úr törvényében leli örömét.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jn 13,34",
+                    "text": "Jézus mondja: † „Új parancsot adok nektek: * Szeressétek egymást, ahogy én szeretlek titeket.” Jn 13,34 – 8 G. tónus.",
+                    "tone": "8 G",
+                    "teaser": "Jézus mondja: † „Új parancsot adok nektek: * Szeressétek egymást, ahogy én szeretlek titeket.”",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 25,31-40",
+                    "teaser": "Amit legkisebb testvéreim közül eggyel is tettetek, velem tettétek! ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből\t",
+                    "text": "Abban az időben Jézus így szólt tanítványaihoz:<br>\nAmikor az Emberfia eljön az ő dicsőségében, összes angyalának kíséretében, és helyet foglal dicsőséges trónusán, akkor minden nemzet összesereglik előtte, ő pedig elválasztja őket egymástól, miként a pásztor elválasztja a juhokat a kosoktól; a juhokat a jobbjára állítja, a kosokat pedig a baljára.<br>\nAzután a király így szól a jobbján állókhoz: „Jöjjetek, Atyám áldottai, vegyétek birtokba a világ kezdetétől nektek készített országot! Mert éhes voltam és ti ennem adtatok; szomjas voltam, és ti innom adtatok; idegen voltam, s ti befogadtatok; ruhátlan voltam, és ti betakartatok; beteg voltam, és ti fölkerestetek; börtönben voltam, és ti meglátogattatok!”<br>\nErre megkérdezik tőle az igazak: „Uram, mikor láttunk téged éhezni, hogy enni adtunk volna neked, vagy szomjazni, hogy inni adtunk volna? Mikor láttunk idegenként, hogy befogadtunk volna, vagy ruhátlanul, hogy betakartunk volna téged? Mikor láttunk betegen vagy börtönben, hogy meglátogattunk volna?” Akkor a király így felel: „Bizony, mondom nektek: Amit e legkisebb testvéreim közül eggyel is tettetek, velem tettétek!”",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                [
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "32. A PÁPÁKRÓL VAGY LELKIPÁSZTOROKRÓL",
+                        "text": "Pap: Kérjük, testvéreim, Krisztus Urunkat, a jó Pásztort, hogy mutassa meg szeretetét irántunk, és hallgassa meg kéréseinket!<br>\n<br>\nLektor: 1. Urunk, te vagy a pásztorok fejedelme: ne hagyd Egyházadat szent és kiváló lelkipásztorok nélkül!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Aki nyájadat Péterre és utódaira bíztad, add, hogy N. pápánk az apostoli lelkű szent főpapok nyomdokait kövesse!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Aki jóságosan tanítod és neveled a népeket, ne engedd, hogy a világ elveszítse érzékét a lelki táplálék iránt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Aki ismered tieidet, ne engedd, hogy egy is elvesszen azok közül, akikért véredet ontottad!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                        "intro": "Kérjük, testvéreim, Krisztus Urunkat, a jó Pásztort, hogy mutassa meg szeretetét irántunk, és hallgassa meg kéréseinket!",
+                        "prayers": [
+                            "Urunk, te vagy a pásztorok fejedelme: ne hagyd Egyházadat szent és kiváló lelkipásztorok nélkül!",
+                            "Aki nyájadat Péterre és utódaira bíztad, add, hogy N. pápánk az apostoli lelkű szent főpapok nyomdokait kövesse!",
+                            "Aki jóságosan tanítod és neveled a népeket, ne engedd, hogy a világ elveszítse érzékét a lelki táplálék iránt!",
+                            "Aki ismered tieidet, ne engedd, hogy egy is elvesszen azok közül, akikért véredet ontottad!",
+                            "Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!",
+                            "Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!"
+                        ],
+                        "outro": "Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.",
+                        "propria": "szentek könyörgéseiből"
+                    },
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "34. A HITHIRDETŐKRŐL",
+                        "text": "Pap: Kérjük, testvéreim, a mindenható Atyaistent, hogy hallgassa meg könyörgésünket a hit terjedéséért!<br>\n<br>\nLektor: 1. Tedd láthatóvá Egyházadat minden ember előtt, mint a hegyen épült várost!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Szüntesd meg a népek között a káros megkülönböztetést és széthúzást az evangélium örömhíre által!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Úgy tölts el minket a hit örömével, hogy megoszthassuk azt embertársainkkal is!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Küldj munkásokat aratásodba: támassz hivatásokat az evangélium hirdetésére!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. (Szent N. érdemeiért és közbenjárására) adj erőt a hithirdetőknek, hogy lelkesedésük és jó példájuk állandó maradjon!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Add, hogy imádsággal és jótékonysággal valamennyien szívünkön viseljük a missziók ügyét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mindenható, örök Isten! Engedd, hogy minden ember megtapasztalja irgalmadat, és eljusson igazságod fényére! A tőled tanult szeretetben teremtsük meg a békét, és jussunk el mindnyájan az örök életre! Krisztus, a mi Urunk által.<br>\nHívek: Ámen.",
+                        "intro": "Kérjük, testvéreim, a mindenható Atyaistent, hogy hallgassa meg könyörgésünket a hit terjedéséért!",
+                        "prayers": [
+                            "Tedd láthatóvá Egyházadat minden ember előtt, mint a hegyen épült várost!",
+                            "Szüntesd meg a népek között a káros megkülönböztetést és széthúzást az evangélium örömhíre által!",
+                            "Úgy tölts el minket a hit örömével, hogy megoszthassuk azt embertársainkkal is!",
+                            "Küldj munkásokat aratásodba: támassz hivatásokat az evangélium hirdetésére!",
+                            "(Szent N. érdemeiért és közbenjárására) adj erőt a hithirdetőknek, hogy lelkesedésük és jó példájuk állandó maradjon!",
+                            "Add, hogy imádsággal és jótékonysággal valamennyien szívünkön viseljük a missziók ügyét!"
+                        ],
+                        "outro": "Mindenható, örök Isten! Engedd, hogy minden ember megtapasztalja irgalmadat, és eljusson igazságod fényére! A tőled tanult szeretetben teremtsük meg a békét, és jussunk el mindnyájan az örök életre! Krisztus, a mi Urunk által.",
+                        "propria": "szentek könyörgéseiből"
+                    }
+                ]
+            ],
+            "parts2cause": "(Vagy) saját olvasmányok",
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

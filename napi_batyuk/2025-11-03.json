@@ -272,6 +272,182 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2025-11-03",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "31",
+            "dayofWeek": 1,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Mayer Rupert, áldozópap",
+            "readingsBreviarId": "3.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Mayer Rupert, áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                },
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK311Hetfo",
+            "readingsId": "11-03",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Boldog Mayer Rupert, áldozópap; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 11,29-36",
+                    "teaser": "Isten megengedi a hitetlenséget, mert mindenkinek irgalmazni akar. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nIsten nem bánja meg kegyelmi adományait és meghívását. Amint egykor ti sem engedelmeskedtetek Istennek, de most, Izrael fiainak engedetlensége következtében irgalomra találtatok, úgy ők most hitetlenek lettek az irántatok tanúsított irgalmasság miatt, hogy egykor ők is irgalomra találjanak. Isten ugyanis kiszolgáltatott mindenkit az engedetlenségnek, hogy mindenkin megkönyörüljön.<br>\nMily mélységesen gazdag az Isten bölcsessége és tudása! <br>\nMilyen kifürkészhetetlenek szándékai, és milyen megfoghatatlanok útjai!<br>\nVajon ki látta az Úr gondolatait, és tanácsot ki adott neki?<br>\nKi kölcsönzött neki, hogy visszakövetelhetné tőle?<br>\n(Hiszen) őbelőle, őáltala és őérte van minden, övé a dicsőség mindörökké! Ámen.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 68,30-31.33-34.36-37",
+                    "response": "Uram, hallgass meg engem * nagy irgalmasságod szerint!",
+                    "responseRef": "14c. vers",
+                    "tone": null,
+                    "verses": [
+                        "Én szegény vagyok, és szenvedek, * de szabadításod, Istenem, fölemel engem.<br>\nÉnekszóval áldom Isten nevét, * dicsérettel magasztalom őt.",
+                        "Az alázatosak látják ezt, és örülnek. * Keressétek Istent, és szívetek újra éled,<br>\nmert az Úr meghallgat minden szegényt, * és foglyait nem hagyja magukra.",
+                        "Isten megszabadítja Siont, * Júda városait újra felépíti.<br>\nSzolgáinak fiai örökségül kapják, * és ott laknak majd, kik nevét szeretik."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Uram, hallgass meg engem * nagy irgalmasságod szerint!</b> (14c. vers.)<br>\nElőénekes: Én szegény vagyok, és szenvedek, * de szabadításod, Istenem, fölemel engem.<br>\nÉnekszóval áldom Isten nevét, * dicsérettel magasztalom őt.<br>\nHívek: <b>Uram, hallgass meg engem * nagy irgalmasságod szerint!</b><br>\nE: Az alázatosak látják ezt, és örülnek. * Keressétek Istent, és szívetek újra éled,<br>\nmert az Úr meghallgat minden szegényt, * és foglyait nem hagyja magukra.<br>\nH: <b>Uram, hallgass meg engem * nagy irgalmasságod szerint!</b><br>\nE: Isten megszabadítja Siont, * Júda városait újra felépíti.<br>\nSzolgáinak fiai örökségül kapják, * és ott laknak majd, kik nevét szeretik.<br>\nH: <b>Uram, hallgass meg engem * nagy irgalmasságod szerint!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jn 8,31b-32",
+                    "text": "Ha megmaradtok tanításomban, valóban az én tanítványaim lesztek, * és megismeritek az igazságot – mondja a mi Urunk. Jn 8,31b-32 – 5. tónus.",
+                    "tone": "5",
+                    "teaser": "Ha megmaradtok tanításomban, valóban az én tanítványaim lesztek, * és megismeritek az igazságot – mondja a mi Urunk.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 14,12-14",
+                    "teaser": "A jót ne emberi viszonzásért tegyük! ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből ",
+                    "text": "Az egyik szombaton Jézus betért egy vezető farizeus házába, hogy nála étkezzék. Étkezés közben a házigazdához fordult:<br>\n„Amikor ebédet vagy vacsorát adsz, ne hívd meg barátaidat, se testvéreidet, se rokonaidat, se gazdag szomszédaidat, mert azok is meghívnak és viszonozzák neked. Ha lakomát adsz, hívd meg a szegényeket, bénákat, sántákat, vakokat. Boldog leszel, mert ők nem tudják neked viszonozni. Te azonban az igazak feltámadásakor megkapod jutalmadat.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2025-11-03",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "31",
+            "dayofWeek": 1,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Megemlékezés rend testvérek, rokonok és jótevők elhunytjairól",
+            "readingsBreviarId": "3.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Megemlékezés rend testvérek, rokonok és jótevők elhunytjairól",
+            "colorId": "7",
+            "colorText": "lila|fekete",
+            "comunia": [
+                {
+                    "@Id": "24",
+                    "#text": "halottakért"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "schp",
+                "who": [
+                    "Piaristák"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK311Hetfo",
+            "readingsId": "11-03",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Piaristák: Megemlékezés rend testvérek, rokonok és jótevők elhunytjairól; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 11,29-36",
+                    "teaser": "Isten megengedi a hitetlenséget, mert mindenkinek irgalmazni akar. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nIsten nem bánja meg kegyelmi adományait és meghívását. Amint egykor ti sem engedelmeskedtetek Istennek, de most, Izrael fiainak engedetlensége következtében irgalomra találtatok, úgy ők most hitetlenek lettek az irántatok tanúsított irgalmasság miatt, hogy egykor ők is irgalomra találjanak. Isten ugyanis kiszolgáltatott mindenkit az engedetlenségnek, hogy mindenkin megkönyörüljön.<br>\nMily mélységesen gazdag az Isten bölcsessége és tudása! <br>\nMilyen kifürkészhetetlenek szándékai, és milyen megfoghatatlanok útjai!<br>\nVajon ki látta az Úr gondolatait, és tanácsot ki adott neki?<br>\nKi kölcsönzött neki, hogy visszakövetelhetné tőle?<br>\n(Hiszen) őbelőle, őáltala és őérte van minden, övé a dicsőség mindörökké! Ámen.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 68,30-31.33-34.36-37",
+                    "response": "Uram, hallgass meg engem * nagy irgalmasságod szerint!",
+                    "responseRef": "14c. vers",
+                    "tone": null,
+                    "verses": [
+                        "Én szegény vagyok, és szenvedek, * de szabadításod, Istenem, fölemel engem.<br>\nÉnekszóval áldom Isten nevét, * dicsérettel magasztalom őt.",
+                        "Az alázatosak látják ezt, és örülnek. * Keressétek Istent, és szívetek újra éled,<br>\nmert az Úr meghallgat minden szegényt, * és foglyait nem hagyja magukra.",
+                        "Isten megszabadítja Siont, * Júda városait újra felépíti.<br>\nSzolgáinak fiai örökségül kapják, * és ott laknak majd, kik nevét szeretik."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Uram, hallgass meg engem * nagy irgalmasságod szerint!</b> (14c. vers.)<br>\nElőénekes: Én szegény vagyok, és szenvedek, * de szabadításod, Istenem, fölemel engem.<br>\nÉnekszóval áldom Isten nevét, * dicsérettel magasztalom őt.<br>\nHívek: <b>Uram, hallgass meg engem * nagy irgalmasságod szerint!</b><br>\nE: Az alázatosak látják ezt, és örülnek. * Keressétek Istent, és szívetek újra éled,<br>\nmert az Úr meghallgat minden szegényt, * és foglyait nem hagyja magukra.<br>\nH: <b>Uram, hallgass meg engem * nagy irgalmasságod szerint!</b><br>\nE: Isten megszabadítja Siont, * Júda városait újra felépíti.<br>\nSzolgáinak fiai örökségül kapják, * és ott laknak majd, kik nevét szeretik.<br>\nH: <b>Uram, hallgass meg engem * nagy irgalmasságod szerint!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jn 8,31b-32",
+                    "text": "Ha megmaradtok tanításomban, valóban az én tanítványaim lesztek, * és megismeritek az igazságot – mondja a mi Urunk. Jn 8,31b-32 – 5. tónus.",
+                    "tone": "5",
+                    "teaser": "Ha megmaradtok tanításomban, valóban az én tanítványaim lesztek, * és megismeritek az igazságot – mondja a mi Urunk.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 14,12-14",
+                    "teaser": "A jót ne emberi viszonzásért tegyük! ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből ",
+                    "text": "Az egyik szombaton Jézus betért egy vezető farizeus házába, hogy nála étkezzék. Étkezés közben a házigazdához fordult:<br>\n„Amikor ebédet vagy vacsorát adsz, ne hívd meg barátaidat, se testvéreidet, se rokonaidat, se gazdag szomszédaidat, mert azok is meghívnak és viszonozzák neked. Ha lakomát adsz, hívd meg a szegényeket, bénákat, sántákat, vakokat. Boldog leszel, mert ők nem tudják neked viszonozni. Te azonban az igazak feltámadásakor megkapod jutalmadat.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

@@ -240,6 +240,180 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-09-22",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "25",
+            "dayofWeek": 3,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Boldog Calasanz Marqués József és Sáiz Aparicio Henrik áldozópapok és kilencvenhárom társa vértanúk",
+            "readingsBreviarId": "22.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Boldog Calasanz Marqués József és Sáiz Aparicio Henrik áldozópapok és kilencvenhárom társa vértanúk",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "@Id": "7",
+                    "#text": "több vértanú"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK253Szerda",
+            "readingsId": "09-22",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Boldog Calasanz Marqués József és Sáiz Aparicio Henrik áldozópapok és kilencvenhárom társa vértanúk; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Ezd 9,5-9",
+                    "teaser": "Ezdrás pap imája: Vétkeztünk, azért kerültünk a pogány népek rabságába; Isten azonban megkönyörült rajtunk. ",
+                    "title": "OLVASMÁNY Ezdrás könyvéből",
+                    "text": "Ezdrás pap, aki egy egész napon át kesergett népe bűnei miatt, így kezdte imáját:<br>\nAz esti áldozat idején abbahagytam kesergésemet, tépett palástomban és köntösömben térdre borultam, és karomat kitártam Uram, Istenem felé.<br>\nÍgy szóltam: Istenem, én nagyon szégyellem magam.<br>\nArcommal már feléd fordulni sem merek.<br>\nAmilyen magas fölöttünk az ég, mi éppen olyan mélyre süllyedtünk\ngonoszságaink tengerébe.<br>\nAtyáink napjaitól mind a mai napig folyvást csak vétkeztünk.<br>\nSaját gonoszságunk miatt lettünk száműzött szolgákká, királyaink és papjaink pedig pogányok kezére kerültek, így lett a sorsunk a kifosztás és a megszégyenülés, és így van ez ma is.<br>\nMost azonban egy szempillantásra megkönyörült rajtunk az Úr, a mi Istenünk: Meghagyott egy maradékot, és menedéket adott nekünk az ő szent helyén!<br>\nMegengedte Istenünk, hogy felcsillanjon a szemünk, és egy kis vigaszt adott nekünk szolgaságunkban.\nSzolgák vagyunk, ez igaz.<br>\nDe Istenünk e számkivetett sorsunkban sem hagyott el: a perzsa király szívét felénk fordította kegyével: hogy újra éljünk; hogy romjaiból fölépítsük Istenünk szent templomát; hogy védőfal erősítse országunkat, Júdát, és az Úr szent városát, Jeruzsálemet!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Tób 13,2-4a.5.8\t",
+                    "response": "Áldott legyen az élő Isten, * áldott legyen mindörökké!",
+                    "responseRef": "2a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Nagy vagy, Uram, örökké, * a te uralmad mindörökké fennmarad.<br>\nMegversz, de meg is gyógyítasz, † letaszítasz az alvilágba, de erőd onnan is kihozhat, * és nincs, aki elmenekülhet kezedből.",
+                        "Áldjátok az Urat, ti, Izrael fiai, * a nemzetek színe előtt dicsérjétek,<br>\nmert azért szórt titeket az őt nem ismerő nemzetek közé, * hogy csodálatos műveit hirdessétek.",
+                        "Megvert minket bűneink miatt, * de meg is gyógyít, mert jóságos.<br>\nNézzétek meg, hogy mit tett velünk, † félve és rettegve dicsérjétek őt, * és tetteitekkel magasztaljátok az örök Királyt.",
+                        "Térjetek meg tehát, bűnösök, † Isten előtt igazságban járjatok, * higgyétek, hogy jóságát megmutatja rajtatok!"
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Áldott legyen az élő Isten, * áldott legyen mindörökké!</b> (2a. vers.)<br>\nElőénekes: Nagy vagy, Uram, örökké, * a te uralmad mindörökké fennmarad.<br>\nMegversz, de meg is gyógyítasz, † letaszítasz az alvilágba, de erőd onnan is kihozhat, * és nincs, aki elmenekülhet kezedből.<br>\nHívek: <b>Áldott legyen az élő Isten, * áldott legyen mindörökké!</b><br>\nE: Áldjátok az Urat, ti, Izrael fiai, * a nemzetek színe előtt dicsérjétek,<br>\nmert azért szórt titeket az őt nem ismerő nemzetek közé, * hogy csodálatos műveit hirdessétek.<br>\nH: <b>Áldott legyen az élő Isten, * áldott legyen mindörökké!</b><br>\nE: Megvert minket bűneink miatt, * de meg is gyógyít, mert jóságos.<br>\nNézzétek meg, hogy mit tett velünk, † félve és rettegve dicsérjétek őt, * és tetteitekkel magasztaljátok az örök Királyt.<br>\nH: <b>Áldott legyen az élő Isten, * áldott legyen mindörökké!</b><br>\nE: Térjetek meg tehát, bűnösök, † Isten előtt igazságban járjatok, * higgyétek, hogy jóságát megmutatja rajtatok!<br>\nH: <b>Áldott legyen az élő Isten, * áldott legyen mindörökké!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mk 1,15",
+                    "text": "Közel van az Isten országa, * tartsatok bűnbánatot, és higgyetek az evangéliumban. Mk 1,15 – 2. tónus.",
+                    "tone": "2",
+                    "teaser": "Közel van az Isten országa, * tartsatok bűnbánatot, és higgyetek az evangéliumban.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 9,1-6",
+                    "teaser": "Jézus önálló apostoli munkára küldi tizenkét tanítványát. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus összehívta a tizenkét apostolt. Erőt és hatalmat adott nekik az ördögök felett és a betegségek gyógyítására.<br>\nAztán szétküldte őket, hogy hirdessék Isten országát, és gyógyítsák meg a betegeket. Meghagyta nekik: „Semmit se vigyetek az útra: se botot, se tarisznyát, se kenyeret, se pénzt! Két ruhátok se legyen!<br>\nHa valahol betértek egy házba, maradjatok ott, amíg tovább nem utaztok! De ha nem fogadnak be, hagyjátok el a várost, és a port is rázzátok le lábatokról vádképpen ellenük!”\nAzok útra keltek, bejárták a falvakat. Hirdették mindenütt az evangéliumot, és meggyógyították a betegeket.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2027-09-22",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "25",
+            "dayofWeek": 3,
+            "weekOfPsalter": "1",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Boldog Dionisio Pamplona és tizenkét társa, vértanúk",
+            "readingsBreviarId": "22.9.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Boldog Dionisio Pamplona és tizenkét társa, vértanúk",
+            "colorId": "1",
+            "colorText": "piros",
+            "comunia": [
+                {
+                    "@Id": "7",
+                    "#text": "több vértanú"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "schp",
+                "who": [
+                    "Piaristák"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK253Szerda",
+            "readingsId": "09-22",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Piaristák: Boldog Dionisio Pamplona és tizenkét társa, vértanúk; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Ezd 9,5-9",
+                    "teaser": "Ezdrás pap imája: Vétkeztünk, azért kerültünk a pogány népek rabságába; Isten azonban megkönyörült rajtunk. ",
+                    "title": "OLVASMÁNY Ezdrás könyvéből",
+                    "text": "Ezdrás pap, aki egy egész napon át kesergett népe bűnei miatt, így kezdte imáját:<br>\nAz esti áldozat idején abbahagytam kesergésemet, tépett palástomban és köntösömben térdre borultam, és karomat kitártam Uram, Istenem felé.<br>\nÍgy szóltam: Istenem, én nagyon szégyellem magam.<br>\nArcommal már feléd fordulni sem merek.<br>\nAmilyen magas fölöttünk az ég, mi éppen olyan mélyre süllyedtünk\ngonoszságaink tengerébe.<br>\nAtyáink napjaitól mind a mai napig folyvást csak vétkeztünk.<br>\nSaját gonoszságunk miatt lettünk száműzött szolgákká, királyaink és papjaink pedig pogányok kezére kerültek, így lett a sorsunk a kifosztás és a megszégyenülés, és így van ez ma is.<br>\nMost azonban egy szempillantásra megkönyörült rajtunk az Úr, a mi Istenünk: Meghagyott egy maradékot, és menedéket adott nekünk az ő szent helyén!<br>\nMegengedte Istenünk, hogy felcsillanjon a szemünk, és egy kis vigaszt adott nekünk szolgaságunkban.\nSzolgák vagyunk, ez igaz.<br>\nDe Istenünk e számkivetett sorsunkban sem hagyott el: a perzsa király szívét felénk fordította kegyével: hogy újra éljünk; hogy romjaiból fölépítsük Istenünk szent templomát; hogy védőfal erősítse országunkat, Júdát, és az Úr szent városát, Jeruzsálemet!",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Tób 13,2-4a.5.8\t",
+                    "response": "Áldott legyen az élő Isten, * áldott legyen mindörökké!",
+                    "responseRef": "2a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Nagy vagy, Uram, örökké, * a te uralmad mindörökké fennmarad.<br>\nMegversz, de meg is gyógyítasz, † letaszítasz az alvilágba, de erőd onnan is kihozhat, * és nincs, aki elmenekülhet kezedből.",
+                        "Áldjátok az Urat, ti, Izrael fiai, * a nemzetek színe előtt dicsérjétek,<br>\nmert azért szórt titeket az őt nem ismerő nemzetek közé, * hogy csodálatos műveit hirdessétek.",
+                        "Megvert minket bűneink miatt, * de meg is gyógyít, mert jóságos.<br>\nNézzétek meg, hogy mit tett velünk, † félve és rettegve dicsérjétek őt, * és tetteitekkel magasztaljátok az örök Királyt.",
+                        "Térjetek meg tehát, bűnösök, † Isten előtt igazságban járjatok, * higgyétek, hogy jóságát megmutatja rajtatok!"
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Áldott legyen az élő Isten, * áldott legyen mindörökké!</b> (2a. vers.)<br>\nElőénekes: Nagy vagy, Uram, örökké, * a te uralmad mindörökké fennmarad.<br>\nMegversz, de meg is gyógyítasz, † letaszítasz az alvilágba, de erőd onnan is kihozhat, * és nincs, aki elmenekülhet kezedből.<br>\nHívek: <b>Áldott legyen az élő Isten, * áldott legyen mindörökké!</b><br>\nE: Áldjátok az Urat, ti, Izrael fiai, * a nemzetek színe előtt dicsérjétek,<br>\nmert azért szórt titeket az őt nem ismerő nemzetek közé, * hogy csodálatos műveit hirdessétek.<br>\nH: <b>Áldott legyen az élő Isten, * áldott legyen mindörökké!</b><br>\nE: Megvert minket bűneink miatt, * de meg is gyógyít, mert jóságos.<br>\nNézzétek meg, hogy mit tett velünk, † félve és rettegve dicsérjétek őt, * és tetteitekkel magasztaljátok az örök Királyt.<br>\nH: <b>Áldott legyen az élő Isten, * áldott legyen mindörökké!</b><br>\nE: Térjetek meg tehát, bűnösök, † Isten előtt igazságban járjatok, * higgyétek, hogy jóságát megmutatja rajtatok!<br>\nH: <b>Áldott legyen az élő Isten, * áldott legyen mindörökké!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Mk 1,15",
+                    "text": "Közel van az Isten országa, * tartsatok bűnbánatot, és higgyetek az evangéliumban. Mk 1,15 – 2. tónus.",
+                    "tone": "2",
+                    "teaser": "Közel van az Isten országa, * tartsatok bűnbánatot, és higgyetek az evangéliumban.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 9,1-6",
+                    "teaser": "Jézus önálló apostoli munkára küldi tizenkét tanítványát. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus összehívta a tizenkét apostolt. Erőt és hatalmat adott nekik az ördögök felett és a betegségek gyógyítására.<br>\nAztán szétküldte őket, hogy hirdessék Isten országát, és gyógyítsák meg a betegeket. Meghagyta nekik: „Semmit se vigyetek az útra: se botot, se tarisznyát, se kenyeret, se pénzt! Két ruhátok se legyen!<br>\nHa valahol betértek egy házba, maradjatok ott, amíg tovább nem utaztok! De ha nem fogadnak be, hagyjátok el a várost, és a port is rázzátok le lábatokról vádképpen ellenük!”\nAzok útra keltek, bejárták a falvakat. Hirdették mindenütt az evangéliumot, és meggyógyították a betegeket.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

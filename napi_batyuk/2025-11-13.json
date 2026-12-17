@@ -279,6 +279,268 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2025-11-13",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "32",
+            "dayofWeek": 4,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Alcalai Szent Didák, szerzetes az I. Rendből",
+            "readingsBreviarId": "13.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Alcalai Szent Didák, szerzetes az I. Rendből",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "10",
+                    "#text": "szent férfiak"
+                },
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK324Csutortok",
+            "readingsId": "11-13",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Alcalai Szent Didák, szerzetes az I. Rendből; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bölcs 7,22–8,1",
+                    "teaser": "Az isteni Bölcsesség az örök világosság ragyogása, örök dicsőségének tiszta tükre. Valljuk, hogy a megtestesült örök Bölcsesség: Jézus Krisztus. ",
+                    "title": "OLVASMÁNY a Bölcsesség könyvéből",
+                    "text": "Önmagáról így tanít az örök Bölcsesség: A szent Bölcsesség lelke egy, és mégis sokszerű. Mert szent, értelmes, szépen szóló, gyors, szeplőtelen, és mindig kedves, biztos, éles, a jót kedvelő; emberbarát, szilárd, jóságos és megbízható. Mindenható, ki mindent lát, és bátran áthat mindenen. Mert minden gyors között is leggyorsabb a Bölcsesség, és tisztasága gyorsan átjuttatja mindenen. Nem más a Bölcsesség, mint Isten szent lehelete, a Mindenható dicsőségének tiszta csordulása, ezért nem érheti semmi szenny. Ő ugyanis az örök világosság sugára, Isten fölségének szeplőtelen tükre, és benne Isten jóságának képe tündököl. Csak egymagában van, de mindent megtehet. Mindent megújít, minden korban szenteket nevel. Isten barátja, prófétája lesz az, akit fölavat, mert Isten is a bölcsesség bizalmasait kedveli. A napnál ékesebb, minden csillagnál fényesebb. Az éj elől kitér a fény. – Nem így a Bölcsesség! Sötét gonoszság rajta erőt nem vehet soha. Hatalmas erejében átfog minden láthatárt, s a mindenséget üdvösen igazgatja.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,89-91.130.135.175",
+                    "response": "A te igéd örök igazság, * én Uram, Istenem.",
+                    "responseRef": "89a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Léted örökkévaló, Uram, * igéd is örökké szilárd, mint az ég.<br>\nLeghűségesebb vagy nemzedékről nemzedékre, * megszilárdítottad a földet, és az megmarad.",
+                        "Léteznek ezek ma is végzéseid szerint, * neked szolgál a mindenség.<br>\nRagyogva világít szavad fénye, * értelmessé teszi a kicsinyeket.",
+                        "Ragyogtasd szolgád fölé arcodat, * taníts meg rendelkezéseidre.<br>\nZengem dicsőséged, csak életem tartsd meg, * ítéleteid segítenek engem."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>A te igéd örök igazság, * én Uram, Istenem.</b> (89a. vers.)<br>\nElőénekes: Léted örökkévaló, Uram, * igéd is örökké szilárd, mint az ég.<br>\nLeghűségesebb vagy nemzedékről nemzedékre, * megszilárdítottad a földet, és az megmarad.<br>\nHívek: <b>A te igéd örök igazság, * én Uram, Istenem.</b><br>\nE: Léteznek ezek ma is végzéseid szerint, * neked szolgál a mindenség.<br>\nRagyogva világít szavad fénye, * értelmessé teszi a kicsinyeket.<br>\nH: <b>A te igéd örök igazság, * én Uram, Istenem.</b><br>\nE: Ragyogtasd szolgád fölé arcodat, * taníts meg rendelkezéseidre.<br>\nZengem dicsőséged, csak életem tartsd meg, * ítéleteid segítenek engem.<br>\nH: <b>A te igéd örök igazság, * én Uram, Istenem.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Vö. Jn 15,5",
+                    "text": "Jézus mondja: † „Én vagyok a szőlőtő, ti pedig a szőlővesszők. * Aki bennem marad, és én őbenne, az bő termést hoz.” Vö. Jn 15,5 – 9. tónus.",
+                    "tone": "9",
+                    "teaser": "Jézus mondja: † „Én vagyok a szőlőtő, ti pedig a szőlővesszők. * Aki bennem marad, és én őbenne, az bő termést hoz.”",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 17,20-25",
+                    "teaser": "Isten országa bennünk jön el. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "A farizeusok egyszer megkérdezték Jézustól, mikor jön el az Isten országa. Ő ezt válaszolta: „Isten országa nem jön el szembetűnő módon. Nem lehet azt mondani: »Nézd itt van, vagy amott!« Isten országa köztetek van.”<br>\nAzután tanítványaihoz fordult: „Jönnek napok, amikor az Emberfiának egyetlen napját is szívesen látnátok, de nem látjátok. Mondják majd nektek: »Nézzétek, itt van, vagy amott!« Oda ne menjetek, és ne higgyétek! Mert ahogy a cikázó villám az ég egyik felétől a másikig villan, úgy jön el azon a napon az Emberfia is. Előbb azonban sokat kell szenvednie, és megvetésben kell részesülnie ettől a nemzedéktől.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2025-11-13",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "32",
+            "dayofWeek": 4,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Kosztka Szent Szaniszló, szerzetes",
+            "readingsBreviarId": "13.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Kosztka Szent Szaniszló, szerzetes",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sj",
+                "who": [
+                    "Jezsuiták"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK324Csutortok",
+            "readingsId": "11-13",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Jezsuiták: Kosztka Szent Szaniszló, szerzetes; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bölcs 7,22–8,1",
+                    "teaser": "Az isteni Bölcsesség az örök világosság ragyogása, örök dicsőségének tiszta tükre. Valljuk, hogy a megtestesült örök Bölcsesség: Jézus Krisztus. ",
+                    "title": "OLVASMÁNY a Bölcsesség könyvéből",
+                    "text": "Önmagáról így tanít az örök Bölcsesség: A szent Bölcsesség lelke egy, és mégis sokszerű. Mert szent, értelmes, szépen szóló, gyors, szeplőtelen, és mindig kedves, biztos, éles, a jót kedvelő; emberbarát, szilárd, jóságos és megbízható. Mindenható, ki mindent lát, és bátran áthat mindenen. Mert minden gyors között is leggyorsabb a Bölcsesség, és tisztasága gyorsan átjuttatja mindenen. Nem más a Bölcsesség, mint Isten szent lehelete, a Mindenható dicsőségének tiszta csordulása, ezért nem érheti semmi szenny. Ő ugyanis az örök világosság sugára, Isten fölségének szeplőtelen tükre, és benne Isten jóságának képe tündököl. Csak egymagában van, de mindent megtehet. Mindent megújít, minden korban szenteket nevel. Isten barátja, prófétája lesz az, akit fölavat, mert Isten is a bölcsesség bizalmasait kedveli. A napnál ékesebb, minden csillagnál fényesebb. Az éj elől kitér a fény. – Nem így a Bölcsesség! Sötét gonoszság rajta erőt nem vehet soha. Hatalmas erejében átfog minden láthatárt, s a mindenséget üdvösen igazgatja.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,89-91.130.135.175",
+                    "response": "A te igéd örök igazság, * én Uram, Istenem.",
+                    "responseRef": "89a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Léted örökkévaló, Uram, * igéd is örökké szilárd, mint az ég.<br>\nLeghűségesebb vagy nemzedékről nemzedékre, * megszilárdítottad a földet, és az megmarad.",
+                        "Léteznek ezek ma is végzéseid szerint, * neked szolgál a mindenség.<br>\nRagyogva világít szavad fénye, * értelmessé teszi a kicsinyeket.",
+                        "Ragyogtasd szolgád fölé arcodat, * taníts meg rendelkezéseidre.<br>\nZengem dicsőséged, csak életem tartsd meg, * ítéleteid segítenek engem."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>A te igéd örök igazság, * én Uram, Istenem.</b> (89a. vers.)<br>\nElőénekes: Léted örökkévaló, Uram, * igéd is örökké szilárd, mint az ég.<br>\nLeghűségesebb vagy nemzedékről nemzedékre, * megszilárdítottad a földet, és az megmarad.<br>\nHívek: <b>A te igéd örök igazság, * én Uram, Istenem.</b><br>\nE: Léteznek ezek ma is végzéseid szerint, * neked szolgál a mindenség.<br>\nRagyogva világít szavad fénye, * értelmessé teszi a kicsinyeket.<br>\nH: <b>A te igéd örök igazság, * én Uram, Istenem.</b><br>\nE: Ragyogtasd szolgád fölé arcodat, * taníts meg rendelkezéseidre.<br>\nZengem dicsőséged, csak életem tartsd meg, * ítéleteid segítenek engem.<br>\nH: <b>A te igéd örök igazság, * én Uram, Istenem.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Vö. Jn 15,5",
+                    "text": "Jézus mondja: † „Én vagyok a szőlőtő, ti pedig a szőlővesszők. * Aki bennem marad, és én őbenne, az bő termést hoz.” Vö. Jn 15,5 – 9. tónus.",
+                    "tone": "9",
+                    "teaser": "Jézus mondja: † „Én vagyok a szőlőtő, ti pedig a szőlővesszők. * Aki bennem marad, és én őbenne, az bő termést hoz.”",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 17,20-25",
+                    "teaser": "Isten országa bennünk jön el. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "A farizeusok egyszer megkérdezték Jézustól, mikor jön el az Isten országa. Ő ezt válaszolta: „Isten országa nem jön el szembetűnő módon. Nem lehet azt mondani: »Nézd itt van, vagy amott!« Isten országa köztetek van.”<br>\nAzután tanítványaihoz fordult: „Jönnek napok, amikor az Emberfiának egyetlen napját is szívesen látnátok, de nem látjátok. Mondják majd nektek: »Nézzétek, itt van, vagy amott!« Oda ne menjetek, és ne higgyétek! Mert ahogy a cikázó villám az ég egyik felétől a másikig villan, úgy jön el azon a napon az Emberfia is. Előbb azonban sokat kell szenvednie, és megvetésben kell részesülnie ettől a nemzedéktől.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
+        },
+        {
+            "dateISO": "2025-11-13",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "32",
+            "dayofWeek": 4,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Szent Zatti Artemide szerzetes testvér",
+            "readingsBreviarId": "13.11.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Szent Zatti Artemide szerzetes testvér",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": null
+            },
+            "celebrationKey": 4,
+            "ferialReadingsId": "EVK324Csutortok",
+            "readingsId": "11-13",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Szent Zatti Artemide szerzetes testvér; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Bölcs 7,22–8,1",
+                    "teaser": "Az isteni Bölcsesség az örök világosság ragyogása, örök dicsőségének tiszta tükre. Valljuk, hogy a megtestesült örök Bölcsesség: Jézus Krisztus. ",
+                    "title": "OLVASMÁNY a Bölcsesség könyvéből",
+                    "text": "Önmagáról így tanít az örök Bölcsesség: A szent Bölcsesség lelke egy, és mégis sokszerű. Mert szent, értelmes, szépen szóló, gyors, szeplőtelen, és mindig kedves, biztos, éles, a jót kedvelő; emberbarát, szilárd, jóságos és megbízható. Mindenható, ki mindent lát, és bátran áthat mindenen. Mert minden gyors között is leggyorsabb a Bölcsesség, és tisztasága gyorsan átjuttatja mindenen. Nem más a Bölcsesség, mint Isten szent lehelete, a Mindenható dicsőségének tiszta csordulása, ezért nem érheti semmi szenny. Ő ugyanis az örök világosság sugára, Isten fölségének szeplőtelen tükre, és benne Isten jóságának képe tündököl. Csak egymagában van, de mindent megtehet. Mindent megújít, minden korban szenteket nevel. Isten barátja, prófétája lesz az, akit fölavat, mert Isten is a bölcsesség bizalmasait kedveli. A napnál ékesebb, minden csillagnál fényesebb. Az éj elől kitér a fény. – Nem így a Bölcsesség! Sötét gonoszság rajta erőt nem vehet soha. Hatalmas erejében átfog minden láthatárt, s a mindenséget üdvösen igazgatja.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 118,89-91.130.135.175",
+                    "response": "A te igéd örök igazság, * én Uram, Istenem.",
+                    "responseRef": "89a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Léted örökkévaló, Uram, * igéd is örökké szilárd, mint az ég.<br>\nLeghűségesebb vagy nemzedékről nemzedékre, * megszilárdítottad a földet, és az megmarad.",
+                        "Léteznek ezek ma is végzéseid szerint, * neked szolgál a mindenség.<br>\nRagyogva világít szavad fénye, * értelmessé teszi a kicsinyeket.",
+                        "Ragyogtasd szolgád fölé arcodat, * taníts meg rendelkezéseidre.<br>\nZengem dicsőséged, csak életem tartsd meg, * ítéleteid segítenek engem."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>A te igéd örök igazság, * én Uram, Istenem.</b> (89a. vers.)<br>\nElőénekes: Léted örökkévaló, Uram, * igéd is örökké szilárd, mint az ég.<br>\nLeghűségesebb vagy nemzedékről nemzedékre, * megszilárdítottad a földet, és az megmarad.<br>\nHívek: <b>A te igéd örök igazság, * én Uram, Istenem.</b><br>\nE: Léteznek ezek ma is végzéseid szerint, * neked szolgál a mindenség.<br>\nRagyogva világít szavad fénye, * értelmessé teszi a kicsinyeket.<br>\nH: <b>A te igéd örök igazság, * én Uram, Istenem.</b><br>\nE: Ragyogtasd szolgád fölé arcodat, * taníts meg rendelkezéseidre.<br>\nZengem dicsőséged, csak életem tartsd meg, * ítéleteid segítenek engem.<br>\nH: <b>A te igéd örök igazság, * én Uram, Istenem.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Vö. Jn 15,5",
+                    "text": "Jézus mondja: † „Én vagyok a szőlőtő, ti pedig a szőlővesszők. * Aki bennem marad, és én őbenne, az bő termést hoz.” Vö. Jn 15,5 – 9. tónus.",
+                    "tone": "9",
+                    "teaser": "Jézus mondja: † „Én vagyok a szőlőtő, ti pedig a szőlővesszők. * Aki bennem marad, és én őbenne, az bő termést hoz.”",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 17,20-25",
+                    "teaser": "Isten országa bennünk jön el. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "A farizeusok egyszer megkérdezték Jézustól, mikor jön el az Isten országa. Ő ezt válaszolta: „Isten országa nem jön el szembetűnő módon. Nem lehet azt mondani: »Nézd itt van, vagy amott!« Isten országa köztetek van.”<br>\nAzután tanítványaihoz fordult: „Jönnek napok, amikor az Emberfiának egyetlen napját is szívesen látnátok, de nem látjátok. Mondják majd nektek: »Nézzétek, itt van, vagy amott!« Oda ne menjetek, és ne higgyétek! Mert ahogy a cikázó villám az ég egyik felétől a másikig villan, úgy jön el azon a napon az Emberfia is. Előbb azonban sokat kell szenvednie, és megvetésben kell részesülnie ettől a nemzedéktől.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

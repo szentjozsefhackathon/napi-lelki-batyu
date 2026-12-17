@@ -276,6 +276,92 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2026-10-06",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "27",
+            "dayofWeek": 2,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Az Úr Jézus Öt Sebéről nevezett Szent Mária Franciska, szűz A III. Rendből",
+            "readingsBreviarId": "6.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Az Úr Jézus Öt Sebéről nevezett Szent Mária Franciska, szűz A III. Rendből",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "11",
+                    "#text": "szüzek"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "ofm",
+                "who": [
+                    "Ferencesek"
+                ],
+                "note": null
+            },
+            "celebrationKey": 2,
+            "ferialReadingsId": "EVK272Kedd",
+            "readingsId": "10-06",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Ferencesek: Az Úr Jézus Öt Sebéről nevezett Szent Mária Franciska, szűz A III. Rendből; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Gal 1,13-24",
+                    "teaser": "Pál nem emberektől, hanem Istentől nyerte apostoli küldetését. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a galatákhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nHallottátok már, hogy milyen volt az én egykori magatartásom a zsidóság körében: könyörtelenül üldöztem az Isten egyházát, és romlására törtem. A zsidó vallásosságban nemzetemből számos kortársamat felülmúltam, mert vakbuzgó követője voltam atyáim hagyományának.<br>\nDe amikor úgy tetszett annak, aki már születésemtől fogva kiválasztott és kegyelmével meghívott, hogy kinyilatkoztassa bennem Fiát, és hirdessem őt a pogányoknak: nem hallgattam a testre és a vérre, és Jeruzsálembe sem mentem föl apostolelődeimhez, hanem elmentem Arábiába, majd ismét visszatértem Damaszkuszba. Három év múltán azután fölmentem Jeruzsálembe, hogy megismerkedjem Péterrel, és nála maradtam tizenöt napig. Más apostolt nem is láttam, csak Jakabot, az Úr testvérét. Isten előtt vallom, hogy amit most írok: Nem hazugság.<br>\nAzután Szíria és Cilicia tartományába mentem. Júdea Krisztusban hívő egyházai előtt én még ismeretlen voltam. Csak ennyit tudtak rólam: „Aki nemrég üldözött minket, az most hirdeti azt a hitet, amelynek azelőtt romlására tört.” S magasztalták miattam az Istent.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 138,1-3.13-15",
+                    "response": "Vezess engem, Uram, * az örök élet biztos útján!",
+                    "responseRef": "24b. vers",
+                    "tone": null,
+                    "verses": [
+                        "Uram, te megvizsgálsz, és jól ismersz engem, * tudod, ha leülök, vagy ha fölkelek.<br>\nGondolataimat messziről is ismered, † szemmel tartod jártomat-keltemet, * jól látod minden utamat.",
+                        "Egész bensőmet te alkottad, * anyám méhében te szőttél egybe engem.<br>\nMagasztallak, hogy oly csodásán alkottál, † csodálatos minden műved, * lelkem jól tudja mindezt. H: Vezess engem, Uram, * az örök élet biztos útján!",
+                        "Csontjaim nem voltak rejtve előtted, † amikor létrejöttem a rejtek ölén, * és megformáltál az anyaföld mélyében."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Vezess engem, Uram, * az örök élet biztos útján!</b> (24b. vers.)<br>\nElőénekes: Uram, te megvizsgálsz, és jól ismersz engem, * tudod, ha leülök, vagy ha fölkelek.<br>\nGondolataimat messziről is ismered, † szemmel tartod jártomat-keltemet, * jól látod minden utamat.<br>\nHívek: <b>Vezess engem, Uram, * az örök élet biztos útján!</b><br>\nE: Egész bensőmet te alkottad, * anyám méhében te szőttél egybe engem.<br>\nMagasztallak, hogy oly csodásán alkottál, † csodálatos minden műved, * lelkem jól tudja mindezt. H: Vezess engem, Uram, * az örök élet biztos útján!<br>\nH: <b>Vezess engem, Uram, * az örök élet biztos útján!</b><br>\nE: Csontjaim nem voltak rejtve előtted, † amikor létrejöttem a rejtek ölén, * és megformáltál az anyaföld mélyében.<br>\nH: <b>Vezess engem, Uram, * az örök élet biztos útján!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Lk 11,28",
+                    "text": "Boldogok, akik Isten szavát hallgatják, * és hűségesek maradnak hozzá. Lk 11,28 – 4 g. tónus.",
+                    "tone": "4 g",
+                    "teaser": "Boldogok, akik Isten szavát hallgatják, * és hűségesek maradnak hozzá.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 10,38-42",
+                    "teaser": "Jézus Mária és Márta házában. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből ",
+                    "text": "Abban az időben Jézus és tanítványai miközben Jeruzsálem felé haladtak, betértek az egyik faluba. Egy Márta nevű asszony befogadta őt házába. Ennek nővére, Mária odaült az Úr lábához, és hallgatta szavait.<br>\nMárta meg sürgött-forgott a sok házi dologban. Egyszer csak megállt: „Uram – méltatlankodott –, nem törődöl vele, hogy nővérem egyedül hagy szolgálni? Szólj neki, hogy segítsen nekem.”<br>\nAz Úr azonban így válaszolt: „Márta, Márta, te sok mindennel törődöl, és téged sok minden nyugtalanít, pedig csak egy a szükséges. Mária a jobbik részt választotta. Nem is veszíti el soha.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

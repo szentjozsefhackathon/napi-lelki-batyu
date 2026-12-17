@@ -139,6 +139,95 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2025-10-29",
+            "yearLetter": "C",
+            "yearParity": "I",
+            "week": "30",
+            "dayofWeek": 3,
+            "weekOfPsalter": "2",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Boldog Rua Mihály áldozópap",
+            "readingsBreviarId": "29.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "emléknap",
+            "title": "Boldog Rua Mihály áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "9",
+                    "#text": "szerzetes"
+                },
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "sdb",
+                "who": [
+                    "Szaléziak"
+                ],
+                "note": null
+            },
+            "celebrationKey": 1,
+            "ferialReadingsId": "EVK303Szerda",
+            "readingsId": "10-29",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Szaléziak: Boldog Rua Mihály áldozópap; emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 8,26-30",
+                    "teaser": "Az istenszerető embernek minden a javára válik. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nGyöngeségünkben segítségünkre siet a Lélek, hisz mi még azt sem tudjuk, hogy hogyan kell helyesen imádkozni. A Lélek azonban maga könyörög bennünk, emberi szóval ki nem fejezhető fohászkodással. Isten pedig, aki a szíveket vizsgálja, tudja, hogy mit kíván bennünk a Lélek, mert ő Isten tetszése szerint jár közben a szentekért.<br>\nTudjuk, hogy az Istent szeretőknek minden javukra válik, hiszen ő saját elhatározásából választotta ki őket. Akiket ugyanis előre ismert, azokat eleve arra rendelte, hogy Fiának képmását öltsék magukra. Így lesz ő elsőszülött a sok testvér között.<br>\nAkiket előre erre rendelt, azokat meg is hívta, akiket meghívott, azokat igazzá tette, akiket pedig igazzá tett, azokat meg is dicsőítette.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 12,4-5.6",
+                    "response": "Irgalmadban bízom, * én Uram, Istenem!",
+                    "responseRef": "6a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Nézz rám, és hallgass meg, én Uram, Istenem! * Tartsd meg szemem ragyogását, ne jöjjön rám halálos álom.<br>\nNe mondhassa ellenségem: „Legyőztem!” * Sanyargatóim se ujjongjanak, hogy ingadozom.",
+                        "Én hűségedben bízom, * szabadíts meg engem, és örvend a szívem.<br>\nÉnekelek majd neked, Uram, * mert gondomat viseled."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Irgalmadban bízom, * én Uram, Istenem!</b> (6a. vers.)<br>\nElőénekes: Nézz rám, és hallgass meg, én Uram, Istenem! * Tartsd meg szemem ragyogását, ne jöjjön rám halálos álom.<br>\nNe mondhassa ellenségem: „Legyőztem!” * Sanyargatóim se ujjongjanak, hogy ingadozom.<br>\nHívek: <b>Irgalmadban bízom, * én Uram, Istenem!</b><br>\nE: Én hűségedben bízom, * szabadíts meg engem, és örvend a szívem.<br>\nÉnekelek majd neked, Uram, * mert gondomat viseled.<br>\nH: <b>Irgalmadban bízom, * én Uram, Istenem!</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "2Tessz 2,14",
+                    "text": "Isten meghívott minket az evangélium által, * hogy részesüljünk Urunk Jézus Krisztus dicsőségében. 2Tessz 2,14 – 2. tónus.",
+                    "tone": "2",
+                    "teaser": "Isten meghívott minket az evangélium által, * hogy részesüljünk Urunk Jézus Krisztus dicsőségében.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 13,22-30",
+                    "teaser": "Isten országában napkelettől napnyugatig mindenkinek helye van. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Abban az időben Jézus Jeruzsálem felé tartott. Útközben tanított a városokban és falvakban, melyeken áthaladt.<br>\nValaki megkérdezte tőle: „Uram, kevesen vannak, akik üdvözülnek?”<br>\nŐ így válaszolt: „Törekedjetek bemenni a szűk kapun, mert mondom nektek, sokan próbálnak majd bejutni, de nem tudnak.<br>\nA ház ura felkel és bezárja az ajtót, ti kint rekedtek, és zörgetni kezdtek az ajtón: »Uram, nyiss nekünk ajtót!« Erre ő azt feleli nektek: »Nem tudom, honnan vagytok.«<br>\nAkkor ti bizonygatni kezditek: »Veled ettünk és ittunk, a mi utcánkban tanítottál.« De ő megismétli: »Nem tudom, honnan vagytok. Távozzatok tőlem mind, ti, gonosztevők!«<br>\nOtt majd sírás és fogcsikorgatás lesz, amikor látjátok Ábrahámot, Izsákot, Jákobot és mind a prófétákat az Isten országában, magatokat meg kitaszítva onnan.<br>\nJönnek majd keletről és nyugatról, északról és délről, és helyet foglalnak az Isten országában, íme, így lesznek az utolsókból elsők, és az elsőkből utolsók!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

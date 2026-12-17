@@ -377,6 +377,97 @@
             "dayOfPenance": 0,
             "gloria": "Dicsőség",
             "credo": "Hitvallás van"
+        },
+        {
+            "dateISO": "2026-07-17",
+            "yearLetter": "A",
+            "yearParity": "II",
+            "week": "15",
+            "dayofWeek": 5,
+            "weekOfPsalter": "3",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "11",
+            "required": "1",
+            "name": "Szent Bonaventura püspök és egyháztanító",
+            "readingsBreviarId": "17.7.",
+            "volumeOfBreviary": "III",
+            "celebrationType": "emléknap",
+            "title": "Szent Bonaventura püspök és egyháztanító",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "2",
+                    "#text": "lelkipásztorok – püspökök"
+                },
+                {
+                    "@Id": "4",
+                    "#text": "egyháztanítók"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "schp",
+                "who": [
+                    "Piaristák"
+                ],
+                "note": null
+            },
+            "celebrationKey": 3,
+            "ferialReadingsId": "EVK155Pentek",
+            "readingsId": "07-17",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Piaristák: Szent Bonaventura püspök és egyháztanító; emléknap."
+                },
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Iz 38,1-6.21-22.7-8",
+                    "teaser": "Ezekiás király imádkozik, hogy életben maradhasson, és az Úr meghallgatja. ",
+                    "title": "OLVASMÁNY Izajás próféta könyvéből",
+                    "text": "Abban az időben Ezekiás halálosan megbetegedett.<br>\nElment hozzá Ámosz fia, Izajás próféta, és azt mondta neki: „Ezt üzeni az Úr: »Rendezd el ügyeidet, mert meghalsz; nem élhetsz tovább!«”<br>\nEzekiás a fal felé fordult, és így imádkozott: „Hűséges szívvel jártam színed előtt, emlékezzél, Uram! Azt cselekedtem, ami jó és tetszésed szerint való.”<br>\nEzek után Ezekiás keserves sírásra fakadt.<br>\nIzajásnak akkor ezt mondta az Úr: „Indulj Ezekiáshoz, és mondd meg neki, ezt üzeni az Úr, Dávidnak, ősatyádnak Istene: »Meghallgattam imádságodat, láttam könnyeidet; íme, megtoldom napjaidat tizenöt évvel.<br>\nAsszíria királyának kezéből megmentelek téged és ezt a várost, és megoltalmazom ezt a várost.«”<br>\nAkkor meghagyta Izajás, hogy hozzanak egy csomó préselt fügét, tegyék rá a daganatra, és akkor életben marad.<br>\nEzekiás király megkérdezte: „Mi lesz a jele, hogy az Úr házába fel tudok menni?”<br>\nIzajás próféta így válaszolt: „Ez lesz számodra a jel az Úrtól, hogy teljesíti az Úr az igét, amelyet mondott: Visszatérítem az árnyékot tíz fokkal Ákáz napóráján azokon a fokokon, amelyeken már áthaladt.«”<br>\nÉs visszatért a napórán az árnyék tíz fokkal azokon a fokokon, amelyeken már áthaladt.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Iz 38,10.11.12abcd.16",
+                    "response": "Te, Uram, lelkemet megmentetted, * hogy el ne vesszem.",
+                    "responseRef": "Vö. 7b. vers",
+                    "tone": "7 b",
+                    "verses": [
+                        "Így szóltam: † „Már életem napjai közepén * indulnom kell az alvilág kapui felé.”<br>\nÉs egyre azt kutattam, * mennyi van még hátra életemből.",
+                        "Azt mondtam: † „Nem látom meg az Urat az élők földjén, * és nem látok többé embert, a föld lakói közül.",
+                        "Sátramat lebontják, és elveszik tőlem, * mint ahogy a pásztorok lebontják sátrukat.<br>\nÉletem fonalát mintha takács vágta volna el, † alig kezdődött szövése, máris megszakadt, * reggeltől estig végzel velem.",
+                        "Uram, érted élek, * és a szívem benned bízik, gyógyítsd meg az én lelkemet, * és kegyelmeddel éltess engem."
+                    ],
+                    "alleluiaValasz": false,
+                    "text": "Válasz: <b>Te, Uram, lelkemet megmentetted, * hogy el ne vesszem.</b> (Vö. 7b. vers. - 7 b. tónus.)<br>\nElőénekes: Így szóltam: † „Már életem napjai közepén * indulnom kell az alvilág kapui felé.”<br>\nÉs egyre azt kutattam, * mennyi van még hátra életemből.<br>\nHívek: <b>Te, Uram, lelkemet megmentetted, * hogy el ne vesszem.</b><br>\nE: Azt mondtam: † „Nem látom meg az Urat az élők földjén, * és nem látok többé embert, a föld lakói közül.<br>\nH: <b>Te, Uram, lelkemet megmentetted, * hogy el ne vesszem.</b><br>\nE: Sátramat lebontják, és elveszik tőlem, * mint ahogy a pásztorok lebontják sátrukat.<br>\nÉletem fonalát mintha takács vágta volna el, † alig kezdődött szövése, máris megszakadt, * reggeltől estig végzel velem.<br>\nH: <b>Te, Uram, lelkemet megmentetted, * hogy el ne vesszem.</b><br>\nE: Uram, érted élek, * és a szívem benned bízik, gyógyítsd meg az én lelkemet, * és kegyelmeddel éltess engem.<br>\nH: <b>Te, Uram, lelkemet megmentetted, * hogy el ne vesszem.</b>",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jn 10,27",
+                    "text": "Jézus mondja: † „Juhaim hallgatnak szavamra; * ismerem őket, és ők a nyomomban járnak.” Jn 10,27 – 1 D<sup><small>2</small></sup>. tónus.",
+                    "tone": "1 D<sup><small>2</small></sup>",
+                    "teaser": "Jézus mondja: † „Juhaim hallgatnak szavamra; * ismerem őket, és ők a nyomomban járnak.”",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 12,1-8",
+                    "teaser": "Az Emberfia ura a szombatnak is. ",
+                    "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Húsvét táján az egyik szombaton Jézus vetések között járt tanítványaival együtt. Tanítványai megéheztek, tépdesni kezdték a kalászokat, és eszegették. Ennek láttára a farizeusok megjegyezték: „Nézd, tanítványaid olyant tesznek, amit szombaton tilos cselekedni!”<br>\nJézus erre megkérdezte: „Nem olvastátok, hogy mit tett Dávid, amikor társaival együtt megéhezett? Hogyan ment be Isten házába, és hogyan ette meg a kitett kenyereket, amelyeket sem neki, sem a kíséretének nem lett volna szabad megennie, csak a papoknak? Vagy nem olvastátok-e a törvényben, hogy a papok szombatonként a templomban megszegik a szombati nyugalmat, anélkül hogy vétkeznének? Mondom nektek: a templomnál is nagyobb van itt. Ha pedig értenétek, mit jelent a mondás: »Irgalmasságot akarok és nem áldozatot!«, akkor sohasem ítéltétek volna el az ártatlanokat. Mert az Emberfia ura a szombatnak is.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 1,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []

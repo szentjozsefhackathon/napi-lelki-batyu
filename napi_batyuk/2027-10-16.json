@@ -662,6 +662,92 @@
             "dayOfPenance": 0,
             "gloria": "",
             "credo": ""
+        },
+        {
+            "dateISO": "2027-10-16",
+            "yearLetter": "B",
+            "yearParity": "I",
+            "week": "28",
+            "dayofWeek": 6,
+            "weekOfPsalter": "4",
+            "season": "5",
+            "seasonText": "évközi idő",
+            "typeLocal": null,
+            "level": "12",
+            "required": "1",
+            "name": "Boldog Pietro Casani, áldozópap",
+            "readingsBreviarId": "16.10.",
+            "volumeOfBreviary": "IV",
+            "celebrationType": "tetszés szerinti emléknap",
+            "title": "Boldog Pietro Casani, áldozópap",
+            "colorId": "2",
+            "colorText": "fehér",
+            "comunia": [
+                {
+                    "@Id": "1",
+                    "#text": "lelkipásztorok – papok"
+                }
+            ],
+            "local": {
+                "scope": "közösség",
+                "id": "schp",
+                "who": [
+                    "Piaristák"
+                ],
+                "note": null
+            },
+            "celebrationKey": 5,
+            "ferialReadingsId": "EVK286Szombat",
+            "readingsId": "10-16",
+            "parts": [
+                {
+                    "short_title": "info",
+                    "title": "Helyi ünneplés",
+                    "text": "Piaristák: Boldog Pietro Casani, áldozópap; tetszés szerinti emléknap."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 4,13.16-18",
+                    "teaser": "Ábrahám példájára reméljünk és higgyünk teljes bizalommal Istenben akkor is, ha emberi reményeink nem teljesülnek! ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim! <br>\nAz az ígéret, hogy Ábrahám és utódai öröklik a világot, nem a mózesi törvénnyel, hanem a hitbeli megigazulással kapcsolatban hangzott el.<br>\nAzért hangzott el a hittel kapcsolatban, hogy a kegyelemből tett ígéret minden utód számára biztos legyen. Nemcsak azok számára, akik Mózes törvénye alatt élnek, hanem azok számára is, akik Ábrahám példájára hisznek.<br>\nA Szentírás ezen szavai szerint: „Sok nép atyjává rendeltelek” – Ábrahám mindnyájunknak atyja Isten előtt, mert hitt abban, aki életre kelti a holtakat, és létrehívja a nemlétezőket. A reménytelenségben is reménykedve hitte, hogy sok nép atyja lesz Isten ígérete szerint, aki megígérte neki: „Nagy lesz a te nemzetséged!”",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 104,6-9.42-43",
+                    "response": "Sohasem felejti az Isten * az ő szövetségét.",
+                    "responseRef": "Vö. 8a. vers",
+                    "tone": null,
+                    "verses": [
+                        "Ti vagytok Ábrahámnak, az ő szolgájának ivadékai, * választottjának, Jákobnak fiai.<br>\nŐ a mi Urunk és Istenünk, * ő ítélkezik az egész földön.",
+                        "Örökké emlékezik szövetségére, * ezernyi nemzedéknek adott igéjére,<br>\nmelyet Ábrahámnak adott, * és az esküre, melyet Izsáknak esküdött,",
+                        "mert emlékezett az ő szent szavára * amelyet szolgájának, Ábrahámnak adott.<br>\nÖrvendezés között vezette ki népét * és választottait ujjongás között."
+                    ],
+                    "alleluiaValasz": true,
+                    "text": "Válasz: <b>Sohasem felejti az Isten * az ő szövetségét.</b> (Vö. 8a. vers.)<br>\nVagy: <b>Alleluja.</b><br>\nElőénekes: Ti vagytok Ábrahámnak, az ő szolgájának ivadékai, * választottjának, Jákobnak fiai.<br>\nŐ a mi Urunk és Istenünk, * ő ítélkezik az egész földön.<br>\nHívek: <b>Sohasem felejti az Isten * az ő szövetségét.</b><br>\nVagy: Alleluja.<br>\nE: Örökké emlékezik szövetségére, * ezernyi nemzedéknek adott igéjére,<br>\nmelyet Ábrahámnak adott, * és az esküre, melyet Izsáknak esküdött,<br>\nH: <b>Sohasem felejti az Isten * az ő szövetségét.</b><br>\nVagy: Alleluja.<br>\nE: mert emlékezett az ő szent szavára * amelyet szolgájának, Ábrahámnak adott.<br>\nÖrvendezés között vezette ki népét * és választottait ujjongás között.<br>\nH: <b>Sohasem felejti az Isten * az ő szövetségét.</b><br>\nVagy: Alleluja.",
+                    "title": null
+                },
+                {
+                    "short_title": "alleluja",
+                    "ref": "Jn 15,26b és 27a",
+                    "text": "Az igazság Lelke majd tanúságot tesz rólam –, mondja az Úr, * – és ti is tanúságot tesztek rólam. Jn 15,26b és 27a – 10. tónus.",
+                    "tone": "10",
+                    "teaser": "Az igazság Lelke majd tanúságot tesz rólam –, mondja az Úr, * – és ti is tanúságot tesztek rólam.",
+                    "title": null
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 12,8-12",
+                    "teaser": "Jézus megígéri, hogy aki bátran megvallja őt a földön, azt ő is megvallja majd a mennyben. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből",
+                    "text": "Jézus egy alkalommal így beszélt tanítványaihoz:<br>\nMondom nektek, hogy mindazt, aki megvall engem az emberek előtt, az Emberfia is megvallja Isten angyalai előtt. Aki pedig megtagad engem az emberek előtt, azt én is megtagadom Isten angyalai előtt.<br>\nAki az Emberfia ellen szól, bocsánatot nyer, de aki a Szentlelket káromolja, az nem nyer bocsánatot.<br>\nAmikor a zsinagógák, elöljárók vagy hatóságok elé hurcolnak titeket, ne aggódjatok, hogy miképpen és mivel védekezzetek, vagy mit mondjatok! A Szentlélek abban az órában megtanít majd titeket, hogy mit kell mondanotok.",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
+            "dayOfPenance": 0,
+            "gloria": "",
+            "credo": ""
         }
     ],
     "notes": []
