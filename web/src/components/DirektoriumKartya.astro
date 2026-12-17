@@ -141,7 +141,7 @@ const holnapNev = holnapIso ? napAdat(holnapIso)?.celebration[0]?.name : undefin
                 <span class="vagy">vagy saját:</span> {sajatOlv}
               </small>
             ) : koznapiOlv ? (
-              <small>olv.: {koznapiOlv}</small>
+              <small><span class="vagy">olv.:</span> {koznapiOlv}</small>
             ) : null}
             {(cel.gloria || cel.credo) && (
               <>
