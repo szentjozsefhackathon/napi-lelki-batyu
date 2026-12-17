@@ -1,305 +1,4 @@
 {
-    "2026-11-16": {
-        "date": {
-            "ISO": "2026-11-16",
-            "dayOfYear": "320",
-            "dayofWeek": "1",
-            "dayofWeekText": "hétfő",
-            "proPopulo": false,
-            "anticipatedMass": null
-        },
-        "celebration": [
-            {
-                "dateISO": "2026-11-16",
-                "yearLetter": "A",
-                "yearParity": "II",
-                "week": "33",
-                "dayofWeek": 1,
-                "weekOfPsalter": "1",
-                "season": "5",
-                "seasonText": "évközi idő",
-                "typeLocal": null,
-                "level": "13",
-                "required": "1",
-                "name": "évközi idő 33. hét, hétfő",
-                "readingsBreviarId": "33C1",
-                "volumeOfBreviary": "IV",
-                "celebrationType": "köznap",
-                "title": "évközi idő 33. hét, hétfő",
-                "colorId": "3",
-                "colorText": "zöld",
-                "comunia": null,
-                "celebrationKey": 0,
-                "ferialReadingsId": "EVK331Hetfo",
-                "readingsId": "EVK331Hetfo",
-                "parts": [
-                    {
-                        "short_title": "szentlecke",
-                        "ref": "Jel 1,1-4;2,l-5a",
-                        "teaser": "Isten számon kéri az első szeretet megfogyatkozását. ",
-                        "title": "SZENTLECKE a Jelenések könyvéből",
-                        "text": "Íme, Jézus Krisztus kinyilatkoztatást ad, amelyet Isten azért bízott rá, hogy megmutassa szolgáinak mindazt, aminek csakhamar meg kell történnie. Ezért elküldte angyalát, és így jelentette ki szolgájának, Jánosnak, aki tanúskodik arról, amit Isten mondott, és amiről Jézus Krisztus tanúságot tett: mindenről, amit látott. Boldog, aki olvassa, és boldogok, akik hallgatják ennek a jövendölésnek szavait, megtartva mindazt, ami fel van jegyezve benne, mert a beteljesülés ideje közel van.<br>\nJános (üdvözletét küldi) a hét kis-ázsiai egyházközségnek: Kegyelem nektek és békesség Istentől, aki van, aki volt, és aki eljövendő; valamint a hét (ajándékú Szentlélektől, aki Isten trónja előtt áll, és Jézus Krisztustól!<br>\nLátomásom volt, és hallottam, amint az Úr ezt mondta nekem: „Az efezusi egyház elöljárójának írd meg! Így szól az, aki jobbjában a hét csillagot tartja, aki a hét arany gyertyatartó között jár: Ismerem tetteidet, fáradozásodat és állhatatosságodat. Tudom, hogy nem tűröd a gonoszokat. Próbára tetted azokat, akik apostolnak mondják magukat, pedig nem azok; és hazugnak találtad őket. Állhatatos is vagy: szenvedtél értem, és nem fáradtál bele.\nDe van egy kifogásom ellened. Elhagytad első szeretetedet. Gondold meg, honnan süllyedtél ide! Tarts bűnbánatot, és tégy úgy, mint azelőtti”",
-                        "ending": "Ez az Isten igéje.",
-                        "type": "object"
-                    },
-                    {
-                        "short_title": "zsoltár",
-                        "ref": "Zsolt 1,1-4 és 6",
-                        "response": "Jutalmul adom a győztesnek, * hogy egyék az élet fájáról.",
-                        "responseRef": "Jel 2,7b",
-                        "tone": null,
-                        "verses": [
-                            "Boldog ember, aki nem követi a gonoszok tanácsát, † nem lép a bűnösök útjára, * a gúnyolódok körében nem foglal helyet,<br>\nhanem az Úr törvényében leli örömét, * az ő parancsairól elmélkedik éjjel és nappal.",
-                            "Olyan, mint a fa, melyet folyóvíz mellé ültettek, * mely idejében gyümölcsöt érlel.<br>\nNem fonnyad el a lombja, * siker koronázza minden tettét.",
-                            "Nem így járnak a gonoszok, nem így, * hanem mint a polyva, melyet szétszór a szél.<br>\nMert az Úr őrzi az igazak útját, * a gonoszok útja pusztulás."
-                        ],
-                        "alleluiaValasz": false,
-                        "text": "Válasz: <b>Jutalmul adom a győztesnek, * hogy egyék az élet fájáról.</b> (Jel 2,7b.)<br>\nElőénekes: Boldog ember, aki nem követi a gonoszok tanácsát, † nem lép a bűnösök útjára, * a gúnyolódok körében nem foglal helyet,<br>\nhanem az Úr törvényében leli örömét, * az ő parancsairól elmélkedik éjjel és nappal.<br>\nHívek: <b>Jutalmul adom a győztesnek, * hogy egyék az élet fájáról.</b><br>\nE: Olyan, mint a fa, melyet folyóvíz mellé ültettek, * mely idejében gyümölcsöt érlel.<br>\nNem fonnyad el a lombja, * siker koronázza minden tettét.<br>\nH: <b>Jutalmul adom a győztesnek, * hogy egyék az élet fájáról.</b><br>\nE: Nem így járnak a gonoszok, nem így, * hanem mint a polyva, melyet szétszór a szél.<br>\nMert az Úr őrzi az igazak útját, * a gonoszok útja pusztulás.<br>\nH: <b>Jutalmul adom a győztesnek, * hogy egyék az élet fájáról.</b>",
-                        "title": null,
-                        "type": "object"
-                    },
-                    {
-                        "short_title": "alleluja",
-                        "ref": "Jn 8,12",
-                        "text": "Én vagyok a világ világossága - mondja az Úr, * aki engem követ, övé lesz az élet világossága. Jn 8,12 – 4 g. tónus.",
-                        "tone": "4 g",
-                        "teaser": "Én vagyok a világ világossága - mondja az Úr, * aki engem követ, övé lesz az élet világossága.",
-                        "title": null,
-                        "type": "object"
-                    },
-                    {
-                        "short_title": "evangélium",
-                        "ref": "Lk 18,35-43",
-                        "teaser": "A jerikói vak azt kívánta, hogy lásson. Lássuk meg mi is a helyes utat! ",
-                        "title": "† EVANGÉLIUM Szent Lukács könyvéből",
-                        "text": "Amikor Jeruzsálembe menet Jézus Jerikó városához közeledett, egy vak koldus ült az út szélén. Amint ez meghallotta, hogy sokan vonulnak arra, megkérdezte, mi történik. Mondták neki, hogy a názáreti Jézus jön errefelé. Erre kiáltozni kezdett: „Jézus, Dávid fia könyörülj rajtam!” Akik elöl mentek, csitították, hogy hallgasson. De ő annál jobban kiáltotta: „Dávid fia, könyörülj rajtam!”<br>\nJézus ekkor megállt, és szólt, hogy vezessék hozzá. Amikor odaért, megkérdezte: „Mit akarsz, mit tegyek veled?” A vak könyörgött: „Uram, hogy lássak!” Jézus így szólt hozzá: „Láss! Hited meggyógyított téged.” Azonnal visszanyerte látását. Dicsőítette Istent, és követte őt. Ennek láttára az egész nép áldotta Istent.",
-                        "ending": "Ezek az evangélium igéi.",
-                        "type": "object"
-                    },
-                    {
-                        "short_title": "kezdőének",
-                        "text": "így szól az Úr:\nAz én gondolatom a békesség gondolata\nés nem a nyomorúságé;\nhívjatok engem, és meghallgatlak titeket,\nés hazavezetlek fogságotokból, bárhol is éltek.\n(Jer 29,11.12.14)",
-                        "title": null,
-                        "propria": "évközi 33. vasárnap",
-                        "type": "object"
-                    },
-                    {
-                        "short_title": "könyörgés",
-                        "text": "Urunk, Istenünk,\nadd, hogy örvendezve mindig neked éljünk,\nmert soha meg nem fogyatkozó és teljes öröm az,\nha szüntelenül szolgálhatunk neked,\nminden javak szerzőjének.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké.",
-                        "title": null,
-                        "propria": "évközi 33. vasárnap",
-                        "type": "object"
-                    },
-                    {
-                        "short_title": "felajánló könyörgés",
-                        "text": "Kérünk, Urunk, Istenünk,\nhogy a Fölségednek bemutatott áldozati adomány\nszerezze meg nekünk a szívbéli odaadás kegyelmét,\nés vezessen el az örök életre.\nKrisztus, a mi Urunk által.",
-                        "title": null,
-                        "propria": "évközi 33. vasárnap",
-                        "type": "object"
-                    },
-                    {
-                        "short_title": "áldozási ének",
-                        "text": "Jó nekem az Istenhez ragaszkodnom:\naz Úristenbe helyezni reményemet.\n(Zsolt 72,28)\n<br><i>Vagy</i><br>\nBizony mondom nektek,\nhogy mindazt, amit imádkozva kértek,\nhiggyétek, hogy megkapjátok,\nés akkor valóban teljesül kérésetek - mondja az Úr.\n(Mk 11,23.24)\n",
-                        "title": null,
-                        "propria": "évközi 33. vasárnap",
-                        "type": "object"
-                    },
-                    {
-                        "short_title": "áldozás utáni könyörgés",
-                        "text": "Urunk, Istenünk, magunkhoz vettük a szent áldozat ajándékait.\nAlázattal kérünk, hogy amit szent Fiad\naz ő emlékezetére cselekednünk rendelt,\nnövelje szeretetünket.\nKrisztus, a mi Urunk által.",
-                        "title": null,
-                        "propria": "évközi 33. vasárnap",
-                        "type": "object"
-                    },
-                    {
-                        "type": "array",
-                        "content": [
-                            {
-                                "short_title": "egyetemes könyörgések",
-                                "title": "Köznapokra évközi időre I. (hétfő)",
-                                "intro": "Kérjük, testvéreim, a mindenható Atyaistent, hogy szent Fia által árassza kegyelmi ajándékait a hívekre és a főpásztorokra, akiket az Egyházban egyesít a Szentlélek!",
-                                "prayers": [
-                                    "Őrizd meg, egyesítsd és kormányozd szentegyházadat!",
-                                    "Tartsd meg Szentatyánkat, N. pápát épségben és biztonságban szent népednek kormányzására!",
-                                    "Áraszd Szentlelked világosságát az Egyház püspökeire és papjaira!",
-                                    "Adj az egész kereszténységnek békességet és egyetértést!",
-                                    "Mutasd meg jóságos arcodat a betegeknek és a szenvedőknek!",
-                                    "(Adj örök nyugalmat N. testvérünknek [nővérünknek], akiért ezt a szent áldozatot felajánljuk!)"
-                                ],
-                                "outro": "Úristen, oltalmunk és erősségünk! Hallgasd meg Egyházad buzgó könyörgését! Te adod lelkünkbe a vallásos buzgóságot. Engedd, hogy amit hittel kérünk, azt valóban elnyerhessük! Krisztus, a mi Urunk által.",
-                                "type": "object"
-                            },
-                            {
-                                "short_title": "egyetemes könyörgések",
-                                "title": "Köznapokra évközi időre II. (hétfő)",
-                                "intro": "Kérjük, testvéreim, mennyei Atyánkat, hogy minden munkánkat az ő dicsőségére végezzük!",
-                                "prayers": [
-                                    "Add, Urunk, hogy az anyagi világ javait a magunk és embertársaink földi boldogulására és örök üdvösségére használjuk!",
-                                    "Add, hogy mindennapi munkánkban felismerjük szent akaratodat, és azt készségesen teljesítsük!",
-                                    "Add, hogy munkatársainkkal jó együttműködésre törekedjünk, és így kölcsönösen elősegítsük a közösség javát!",
-                                    "Add meg nekünk a Szentlélek által a szelídséget, a jószívűséget és a türelmet!",
-                                    "Add, hogy a mai napot bűn nélkül töltsük el, hogy majd este örvendezve köszönhessük meg jóságodat!",
-                                    "(Add meg elhunyt N. testvérünknek [nővérünknek] bűnei bocsánatát, hogy irgalmadból a szentek közösségébe juthasson!)"
-                                ],
-                                "outro": "Kérünk, Istenünk, cselekedeteinket előzd meg sugallatoddal, és kísérd segítségeddel, hogy minden munkánkat mindig veled kezdjük, és amit elkezdtünk, segítségeddel be is fejezzük! Krisztus, a mi Urunk által.",
-                                "type": "object"
-                            }
-                        ]
-                    }
-                ],
-                "dayOfPenance": 0,
-                "gloria": "",
-                "credo": ""
-            },
-            {
-                "dateISO": "2026-11-16",
-                "yearLetter": "A",
-                "yearParity": "II",
-                "week": "33",
-                "dayofWeek": 1,
-                "weekOfPsalter": "1",
-                "season": "5",
-                "seasonText": "évközi idő",
-                "typeLocal": null,
-                "level": "12",
-                "required": "1",
-                "name": "Skóciai Szent Margit",
-                "readingsBreviarId": "16.11.",
-                "volumeOfBreviary": "IV",
-                "celebrationType": "tetszés szerinti emléknap",
-                "title": "Skóciai Szent Margit (tetszés szerinti emléknap)",
-                "colorId": "2",
-                "colorText": "fehér",
-                "comunia": [
-                    {
-                        "#text": "házas szent asszonyok",
-                        "@Id": "25"
-                    },
-                    {
-                        "#text": "jótékonykodó asszonyok",
-                        "@Id": "18"
-                    }
-                ],
-                "celebrationKey": 1,
-                "ferialReadingsId": "EVK331Hetfo",
-                "readingsId": "11-16",
-                "parts": [
-                    {
-                        "short_title": "szentlecke",
-                        "ref": "Jel 1,1-4;2,l-5a",
-                        "teaser": "Isten számon kéri az első szeretet megfogyatkozását. ",
-                        "title": "SZENTLECKE a Jelenések könyvéből",
-                        "text": "Íme, Jézus Krisztus kinyilatkoztatást ad, amelyet Isten azért bízott rá, hogy megmutassa szolgáinak mindazt, aminek csakhamar meg kell történnie. Ezért elküldte angyalát, és így jelentette ki szolgájának, Jánosnak, aki tanúskodik arról, amit Isten mondott, és amiről Jézus Krisztus tanúságot tett: mindenről, amit látott. Boldog, aki olvassa, és boldogok, akik hallgatják ennek a jövendölésnek szavait, megtartva mindazt, ami fel van jegyezve benne, mert a beteljesülés ideje közel van.<br>\nJános (üdvözletét küldi) a hét kis-ázsiai egyházközségnek: Kegyelem nektek és békesség Istentől, aki van, aki volt, és aki eljövendő; valamint a hét (ajándékú Szentlélektől, aki Isten trónja előtt áll, és Jézus Krisztustól!<br>\nLátomásom volt, és hallottam, amint az Úr ezt mondta nekem: „Az efezusi egyház elöljárójának írd meg! Így szól az, aki jobbjában a hét csillagot tartja, aki a hét arany gyertyatartó között jár: Ismerem tetteidet, fáradozásodat és állhatatosságodat. Tudom, hogy nem tűröd a gonoszokat. Próbára tetted azokat, akik apostolnak mondják magukat, pedig nem azok; és hazugnak találtad őket. Állhatatos is vagy: szenvedtél értem, és nem fáradtál bele.\nDe van egy kifogásom ellened. Elhagytad első szeretetedet. Gondold meg, honnan süllyedtél ide! Tarts bűnbánatot, és tégy úgy, mint azelőtti”",
-                        "ending": "Ez az Isten igéje.",
-                        "type": "object"
-                    },
-                    {
-                        "short_title": "zsoltár",
-                        "ref": "Zsolt 1,1-4 és 6",
-                        "response": "Jutalmul adom a győztesnek, * hogy egyék az élet fájáról.",
-                        "responseRef": "Jel 2,7b",
-                        "tone": null,
-                        "verses": [
-                            "Boldog ember, aki nem követi a gonoszok tanácsát, † nem lép a bűnösök útjára, * a gúnyolódok körében nem foglal helyet,<br>\nhanem az Úr törvényében leli örömét, * az ő parancsairól elmélkedik éjjel és nappal.",
-                            "Olyan, mint a fa, melyet folyóvíz mellé ültettek, * mely idejében gyümölcsöt érlel.<br>\nNem fonnyad el a lombja, * siker koronázza minden tettét.",
-                            "Nem így járnak a gonoszok, nem így, * hanem mint a polyva, melyet szétszór a szél.<br>\nMert az Úr őrzi az igazak útját, * a gonoszok útja pusztulás."
-                        ],
-                        "alleluiaValasz": false,
-                        "text": "Válasz: <b>Jutalmul adom a győztesnek, * hogy egyék az élet fájáról.</b> (Jel 2,7b.)<br>\nElőénekes: Boldog ember, aki nem követi a gonoszok tanácsát, † nem lép a bűnösök útjára, * a gúnyolódok körében nem foglal helyet,<br>\nhanem az Úr törvényében leli örömét, * az ő parancsairól elmélkedik éjjel és nappal.<br>\nHívek: <b>Jutalmul adom a győztesnek, * hogy egyék az élet fájáról.</b><br>\nE: Olyan, mint a fa, melyet folyóvíz mellé ültettek, * mely idejében gyümölcsöt érlel.<br>\nNem fonnyad el a lombja, * siker koronázza minden tettét.<br>\nH: <b>Jutalmul adom a győztesnek, * hogy egyék az élet fájáról.</b><br>\nE: Nem így járnak a gonoszok, nem így, * hanem mint a polyva, melyet szétszór a szél.<br>\nMert az Úr őrzi az igazak útját, * a gonoszok útja pusztulás.<br>\nH: <b>Jutalmul adom a győztesnek, * hogy egyék az élet fájáról.</b>",
-                        "title": null,
-                        "type": "object"
-                    },
-                    {
-                        "short_title": "alleluja",
-                        "ref": "Jn 8,12",
-                        "text": "Én vagyok a világ világossága - mondja az Úr, * aki engem követ, övé lesz az élet világossága. Jn 8,12 – 4 g. tónus.",
-                        "tone": "4 g",
-                        "teaser": "Én vagyok a világ világossága - mondja az Úr, * aki engem követ, övé lesz az élet világossága.",
-                        "title": null,
-                        "type": "object"
-                    },
-                    {
-                        "short_title": "evangélium",
-                        "ref": "Lk 18,35-43",
-                        "teaser": "A jerikói vak azt kívánta, hogy lásson. Lássuk meg mi is a helyes utat! ",
-                        "title": "† EVANGÉLIUM Szent Lukács könyvéből",
-                        "text": "Amikor Jeruzsálembe menet Jézus Jerikó városához közeledett, egy vak koldus ült az út szélén. Amint ez meghallotta, hogy sokan vonulnak arra, megkérdezte, mi történik. Mondták neki, hogy a názáreti Jézus jön errefelé. Erre kiáltozni kezdett: „Jézus, Dávid fia könyörülj rajtam!” Akik elöl mentek, csitították, hogy hallgasson. De ő annál jobban kiáltotta: „Dávid fia, könyörülj rajtam!”<br>\nJézus ekkor megállt, és szólt, hogy vezessék hozzá. Amikor odaért, megkérdezte: „Mit akarsz, mit tegyek veled?” A vak könyörgött: „Uram, hogy lássak!” Jézus így szólt hozzá: „Láss! Hited meggyógyított téged.” Azonnal visszanyerte látását. Dicsőítette Istent, és követte őt. Ennek láttára az egész nép áldotta Istent.",
-                        "ending": "Ezek az evangélium igéi.",
-                        "type": "object"
-                    }
-                ],
-                "parts2": [
-                    {
-                        "short_title": "olvasmány",
-                        "ref": "Iz 58,6-11",
-                        "teaser": "Törd meg az éhezőknek kenyeredet!  ",
-                        "title": "OLVASMÁNY Izajás próféta könyvéből\t",
-                        "text": "Ezt mondja az Úr: Tudjátok-e, milyen az a böjt, amelyet én kedvelek? Törd össze a jogtalan bilincseket, és oldd meg az iga köteleit. Bocsásd szabadon az elnyomottakat, törj össze minden igát! Oszd meg az éhezővel kenyeredet, és a hajléktalan szegényt fogadd be házadba. Ha mezítelent látsz, öltöztesd föl, és ne fordulj el embertársad elől! Akkor majd felragyog világosságod, mint a hajnal, és a rajtad ejtett seb gyorsan beheged. Előtted halad majd igazságod és az Úr dicsősége gyűjt egybe téged. <br>\nAkkor, ha szólítod, az Úr válaszol, könyörgő szavadra így felel: „Íme, itt vagyok!”<br>\nHa eltávolítod körödből az igát, az ujjal mutogatást és a gonosz beszédet, ha odaadod az éhezőnek kenyeredet, és jóllakatod az elnyomottat, akkor felragyog a sötétségben világosságod, és homályod déli verőfényre változik.<br>\nAz Úr nyugalmat ad neked mindenkor: fényességgel tölti be lelkedet, erőt önt csontjaidba; olyan leszel, mint az öntözött kert, mint a vízforrás, amelynek vize nem apad el soha.",
-                        "ending": "Ez az Isten igéje.",
-                        "type": "object"
-                    },
-                    {
-                        "short_title": "zsoltár",
-                        "ref": "Zsolt 111,1-2.3-4.5-7a.7b-8.9",
-                        "response": "Boldog az az ember, * aki az Urat féli.",
-                        "responseRef": "1a. vers",
-                        "tone": null,
-                        "verses": [
-                            "Boldog ember, aki féli az Urat, * aki az Úr törvényében örömét leli.<br>\nHatalmas lesz ivadéka a földön, * áldott lesz az igazak nemzetsége.",
-                            "Dicsőség és gazdagság tölti be házát, * igazsága örökre megmarad.<br>\nAz igaz világít, mint fény a sötétségben, * igazságos, jóságos és irgalmas.",
-                            "Boldog ember, aki irgalmas, † és szívesen ad kölcsön, * aki a törvény szerint intézi minden dolgát.<br>\nNem tántorodik meg soha, * az igaz emléke örökké megmarad.",
-                            "Rossz hírtől nem kell félnie, * szíve nyugodt, mert az Úrban bízik.<br>\nSzíve erős, nem ismer félelmet, * ellenségei szégyenben maradnak.",
-                            "Bőséges adományt oszt a szegényeknek, † igazsága megmarad örökre, * feje dicsőségesen felemelkedik."
-                        ],
-                        "alleluiaValasz": true,
-                        "text": "Válasz: <b>Boldog az az ember, * aki az Urat féli.</b> (1a. vers.)<br>\nVagy: <b>Alleluja.</b><br>\nElőénekes: Boldog ember, aki féli az Urat, * aki az Úr törvényében örömét leli.<br>\nHatalmas lesz ivadéka a földön, * áldott lesz az igazak nemzetsége.<br>\nHívek: <b>Boldog az az ember, * aki az Urat féli.</b><br>\nVagy: Alleluja.<br>\nE: Dicsőség és gazdagság tölti be házát, * igazsága örökre megmarad.<br>\nAz igaz világít, mint fény a sötétségben, * igazságos, jóságos és irgalmas.<br>\nH: <b>Boldog az az ember, * aki az Urat féli.</b><br>\nVagy: Alleluja.<br>\nE: Boldog ember, aki irgalmas, † és szívesen ad kölcsön, * aki a törvény szerint intézi minden dolgát.<br>\nNem tántorodik meg soha, * az igaz emléke örökké megmarad.<br>\nH: <b>Boldog az az ember, * aki az Urat féli.</b><br>\nVagy: Alleluja.<br>\nE: Rossz hírtől nem kell félnie, * szíve nyugodt, mert az Úrban bízik.<br>\nSzíve erős, nem ismer félelmet, * ellenségei szégyenben maradnak.<br>\nH: <b>Boldog az az ember, * aki az Urat féli.</b><br>\nVagy: Alleluja.<br>\nE: Bőséges adományt oszt a szegényeknek, † igazsága megmarad örökre, * feje dicsőségesen felemelkedik.<br>\nH: <b>Boldog az az ember, * aki az Urat féli.</b><br>\nVagy: Alleluja.",
-                        "title": null,
-                        "type": "object"
-                    },
-                    {
-                        "short_title": "alleluja",
-                        "ref": "Jn 13,34",
-                        "text": "Jézus mondja: † Új parancsot adok nektek. * Szeressétek egymást, ahogy én szeretlek titeket. Jn 13,34 – 8 G. tónus.",
-                        "tone": "8 G",
-                        "teaser": "Jézus mondja: † Új parancsot adok nektek. * Szeressétek egymást, ahogy én szeretlek titeket.",
-                        "title": null,
-                        "type": "object"
-                    },
-                    {
-                        "short_title": "evangélium",
-                        "ref": "Jn 15,9-17",
-                        "teaser": "Ti barátaim vagytok, ha megteszitek, amit parancsolok nektek. ",
-                        "title": "† EVANGÉLIUM Szent János könyvéből\t",
-                        "text": "Jézus így tanított az utolsó vacsorán:<br>\n„Amint engem szeret az Atya, úgy szeretlek én is titeket. Maradjatok meg az én szeretetemben!<br>\nHa megtartjátok parancsaimat, megmaradtok szeretetemben, ahogy én is megtartottam Atyám parancsait, és megmaradok az ő szeretetében.\nEzeket azért mondtam nektek, hogy az én örömöm legyen bennetek, és örömötök ezzel teljes legyen.<br>\nAz az én parancsom, hogy szeressétek egymást, amint én szerettelek titeket! Nagyobb szeretete senkinek sincs annál, mint annak, aki életét adja barátaiért. Ti barátaim vagytok, ha megteszitek, amit parancsolok nektek.<br>\nNem mondalak titeket többé szolgának, mert a szolga nem tudja, mit tesz az ura. Barátaimnak mondalak benneteket, mert mindazt, amit hallottam Atyámtól, tudtul adtam nektek.<br>\nNem ti választottatok engem, hanem én választottalak titeket; és arra rendeltelek, hogy elmenjetek és gyümölcsöt hozzatok: maradandó gyümölcsöt. Bármit kértek az Atyától az én nevemben, megadja nektek.\nAzt parancsolom nektek, hogy szeressétek egymást!”",
-                        "ending": "Ezek az evangélium igéi.",
-                        "type": "object"
-                    },
-                    {
-                        "short_title": "egyetemes könyörgések",
-                        "title": "37. A SZENT ASSZONYOKRÓL",
-                        "text": "Pap: Forduljunk bizalommal, testvéreim, mennyei Atyánkhoz, és kérjük segítségét a szent asszonyok lelki nagyságának követésére!<br>\n<br>\nLektor: 1. Add, Urunk, hogy Egyházad valóban a népek anyja és tanítómestere legyen!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, hogy megszűnjék a világban minden hátrányos megkülönböztetés férfiak és nők, fehérek és színes bőrűek, szabadok és rabszolgák, hívők és nem-hívők között!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, hogy mindenhol megbecsülés övezze és támogatás segítse a családanyák áldozatos szolgálatát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Adj kegyelmet a hitvestársaknak a kölcsönös hűségre és szeretetre, a szülőknek pedig gyermekeik gondos keresztény nevelésére!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Jutalmazd az édesanyák lankadatlan fáradozását egykor majd a boldog örök élet nyugalmával!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Engedd, hogy N. híved és minden kedves halottunk mielőbb élvezhesse a mennyei otthon boldogságát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Istenünk, te megadod az érdemszerző élet lehetőségét a férjes asszonyoknak családjuk körében, az özvegyeknek pedig a szeretet szolgálatában. Engedd, hogy a szent asszonyok hősi példáját követve mindnyájan kiérdemeljük az emberek megbecsülését itt a földön, és a dicsőség koronáját nálad a mennyben! Krisztus, a mi Urunk által.<br>\nHívek: Ámen.",
-                        "intro": "Forduljunk bizalommal, testvéreim, mennyei Atyánkhoz, és kérjük segítségét a szent asszonyok lelki nagyságának követésére!",
-                        "prayers": [
-                            "Add, Urunk, hogy Egyházad valóban a népek anyja és tanítómestere legyen!",
-                            "Add, hogy megszűnjék a világban minden hátrányos megkülönböztetés férfiak és nők, fehérek és színes bőrűek, szabadok és rabszolgák, hívők és nem-hívők között!",
-                            "Add, hogy mindenhol megbecsülés övezze és támogatás segítse a családanyák áldozatos szolgálatát!",
-                            "Adj kegyelmet a hitvestársaknak a kölcsönös hűségre és szeretetre, a szülőknek pedig gyermekeik gondos keresztény nevelésére!",
-                            "Jutalmazd az édesanyák lankadatlan fáradozását egykor majd a boldog örök élet nyugalmával!",
-                            "Engedd, hogy N. híved és minden kedves halottunk mielőbb élvezhesse a mennyei otthon boldogságát!"
-                        ],
-                        "outro": "Istenünk, te megadod az érdemszerző élet lehetőségét a férjes asszonyoknak családjuk körében, az özvegyeknek pedig a szeretet szolgálatában. Engedd, hogy a szent asszonyok hősi példáját követve mindnyájan kiérdemeljük az emberek megbecsülését itt a földön, és a dicsőség koronáját nálad a mennyben! Krisztus, a mi Urunk által.",
-                        "propria": "szentek könyörgéseiből",
-                        "type": "object"
-                    }
-                ],
-                "parts2cause": "(Vagy) saját olvasmányok",
-                "dayOfPenance": 0,
-                "gloria": "",
-                "credo": ""
-            }
-        ],
-        "notes": []
-    },
     "2026-11-17": {
         "date": {
             "ISO": "2026-11-17",
@@ -1613,9 +1312,9 @@
         "notes": [
             {
                 "id": "gyujtes-karitasz",
-                "title": "Gyűjtés: Karitász",
+                "title": "Gyűjtés: a Karitász javára",
                 "short": "Országos gyűjtés a Karitász javára.",
-                "text": "Ma a Katolikus Karitász országos gyűjtése. Árpád-házi Szent Erzsébet ünnepéhez kapcsolódik. Ő volt, aki a szegényeknek vitte a kenyeret, a legenda szerint a kenyér rózsává változott. A mai adomány a Karitász munkáját segíti, és rajta keresztül a rászoruló magyar családokat. Lehet, hogy a szomszédunkat. Lehet, hogy olyat, akiről nem is sejtjük. A szeretet ma sem elmélet. Pénz, idő, egy kosár étel."
+                "text": "Ma a Katolikus Karitász javára gyűjtünk az ország minden katolikus templomában. Árpád-házi Szent Erzsébet ünnepéhez kapcsolódik ez a gyűjtés. Ő volt, aki a szegényeknek vitte a kenyeret. Amikor ezért kérdőre vonták a hatalmasok, a legenda szerint, a kenyér rózsává változott. A mai adomány a Karitász munkáját segíti, és rajta keresztül a rászoruló családokat. Lehet, hogy a szomszédunkat. Lehet, hogy olyanokat, akikről nem is sejtjük hogy rászorulnak. A szeretet ma sem elmélet: Pénz, idő, egy szatyor élelmiszer."
             }
         ]
     },
@@ -17022,7 +16721,7 @@
                 "id": "balazs-aldas",
                 "title": "Balázs-áldás",
                 "short": "Február 3-án és az azt követő vasárnapon végezhető a Balázs-áldás szertartása, melyet csak püspök, pap vagy diakónus szolgáltathat ki. Rendje: Præorator, 147. old.",
-                "text": "Szent Balázs püspök és vértanú: a hagyomány szerint egy fuldokló gyereket mentett meg, amikor egy halszálka akadt a torkán. Ezért kérjük a közbenjárását a torokbajokban és minden más bajban. Az áldásnál egy kétágú gyertyát, vagy két keresztbe tett gyertyát tartanak arcunkhoz, és imádkoznak értünk. Ez nem varázslat. Bizalom. A felszentlt személy Isten gyógyító és védő jelenlétét kívánja és adja számunkra."
+                "text": "Szent Balázs püspök és vértanú: a hagyomány szerint egy fuldokló gyereket mentett meg, amikor egy halszálka akadt a torkán. Ezért kérjük a közbenjárását a torokbajokban és minden más bajban. Az áldásnál egy kétágú gyertyát, vagy két keresztbe tett gyertyát tartanak arcunkhoz, és imádkoznak értünk. Ez nem varázslat. Bizalom. A felszentelt személy Isten gyógyító és védő jelenlétét kívánja és adja számunkra."
             }
         ]
     },
@@ -17756,7 +17455,7 @@
                 "id": "balazs-aldas",
                 "title": "Balázs-áldás",
                 "short": "Február 3-án és az azt követő vasárnapon végezhető a Balázs-áldás szertartása, melyet csak püspök, pap vagy diakónus szolgáltathat ki. Rendje: Præorator, 147. old.",
-                "text": "Szent Balázs püspök és vértanú: a hagyomány szerint egy fuldokló gyereket mentett meg, amikor egy halszálka akadt a torkán. Ezért kérjük a közbenjárását a torokbajokban és minden más bajban. Az áldásnál egy kétágú gyertyát, vagy két keresztbe tett gyertyát tartanak arcunkhoz, és imádkoznak értünk. Ez nem varázslat. Bizalom. A felszentlt személy Isten gyógyító és védő jelenlétét kívánja és adja számunkra."
+                "text": "Szent Balázs püspök és vértanú: a hagyomány szerint egy fuldokló gyereket mentett meg, amikor egy halszálka akadt a torkán. Ezért kérjük a közbenjárását a torokbajokban és minden más bajban. Az áldásnál egy kétágú gyertyát, vagy két keresztbe tett gyertyát tartanak arcunkhoz, és imádkoznak értünk. Ez nem varázslat. Bizalom. A felszentelt személy Isten gyógyító és védő jelenlétét kívánja és adja számunkra."
             },
             {
                 "id": "vilag-ehezoi",
@@ -20168,7 +19867,7 @@
         "notes": [
             {
                 "id": "gyujtes-iskolak-elozetes",
-                "title": "Gyűjtés: katolikus iskolák",
+                "title": "Gyűjtés: katolikus iskolák javára",
                 "short": "Jövő vasárnap országos gyűjtés a katolikus iskolák javára.",
                 "text": null
             }
@@ -21428,9 +21127,9 @@
         "notes": [
             {
                 "id": "gyujtes-iskolak",
-                "title": "Gyűjtés: katolikus iskolák",
+                "title": "Gyűjtés: katolikus iskolák javára",
                 "short": "Országos gyűjtés a katolikus iskolák javára.",
-                "text": "Ma a katolikus iskolákért gyűjtünk. Az egyházi iskola nem csak tudást ad. Hitet, jó szokásokat, emberséget is. Sokan közülünk ilyen iskolában tanultak, sokan ide járatják a gyereküket. A mai perselyadomány a katolikus iskolák javára szól, országos gyűjtésként. Egy kis összeg is számít. És nem csak a pénz: imádkozzunk a tanárokért is, akik sokszor észrevétlenül hordozzák a gyerekeket. Köszönjük nekik."
+                "text": "Az egyházi iskola nem csak tudást ad: hitet, hagyományokat, emberséget is. Sokan közülünk ilyen iskolában tanultak, sokan ide járatják a gyereküket. A mai perselyadomány a katolikus iskolák javára szól, országos gyűjtésként. Egy kis összeg is számít. És nem csak a pénz: imádkozzunk a tanárokért is, akik sokszor észrevétlenül hordozzák a gyerekeket. Köszönjük nekik."
             }
         ]
     },
@@ -22669,7 +22368,7 @@
             },
             {
                 "id": "gyujtes-szentfold-elozetes",
-                "title": "Gyűjtés: Szentföld",
+                "title": "Gyűjtés a Szentföld javára",
                 "short": "Jövő vasárnap országos gyűjtés a Szentföld javára.",
                 "text": null
             }
@@ -23967,9 +23666,9 @@
         "notes": [
             {
                 "id": "gyujtes-szentfold",
-                "title": "Gyűjtés: Szentföld",
+                "title": "Gyűjtés: a Szentföld javára",
                 "short": "Országos gyűjtés a Szentföld javára.",
-                "text": "Ma a Szentföld keresztényeiért adakozunk. Ott járt Jézus. Ott élnek ma is keresztények, kevesen, nehéz körülmények között. A gyűjtést VI. Pál pápa rendelte el 1974-ben. A szent helyek gondozását a ferencesekre bízták, ők tartanak fenn iskolákat, árvaházakat, egészségügyi és szociális intézményeket is. A mai adomány hozzájuk jut el. Ez nem csak segély. Jel: nem felejtettük el őket. Hogy ott maradjanak, ahol a hitünk gyökere van."
+                "text": "A Szentföld élt Jézus. Ma is élnek ott keresztények, de kevesen és nehéz körülmények között. A szent helyek gondozását a Szentföldön szolgáló ferencesekre, a Szentföldi Kusztódiára bízták. Ők tartanak fenn ott iskolákat, árvaházakat, plébániákat, szociális és karitatív szolgálatokat is. Számukra gyűjtünk a VI. Pál pápa rendelte szerint 1974 óta. A mai adomány ténylegesen a Szentföldre megy, a helyi keresztényekhez. Ez nem csak segély. Jel: nem felejtettük el őket. Hogy életük legyen ott, ahol a hitünk gyökere van."
             }
         ]
     },
@@ -44109,8 +43808,8 @@
         "notes": [
             {
                 "id": "gyujtes-peter-filler-elozetes",
-                "title": "Gyűjtés: Péter-fillér",
-                "short": "Jövő vasárnap országos gyűjtés: Péter-fillér.",
+                "title": "Péter-fillérek gyűjtés lesz.",
+                "short": "Jövő vasárnap Péter-fillérek országos gyűjtése lesz.",
                 "text": null
             }
         ]
@@ -46026,9 +45725,9 @@
         "notes": [
             {
                 "id": "gyujtes-peter-filler",
-                "title": "Gyűjtés: Péter-fillér",
-                "short": "Országos gyűjtés: Péter-fillér.",
-                "text": "Ma Péter-fillér gyűjtés. Szent Péter és Szent Pál ünnepéhez, június 29-éhez kötődik. Az adomány a pápa karitatív céljaira szól: ő osztja tovább a rászorulóknak, azokon a helyeken, ahová mi nem érünk el. Vagyis igen: Rómába megy. De onnan tovább. A pápa nem magának kéri. Ez a szeretet láncolata: mi adunk, ő továbbadja, és valaki, akit sosem ismerünk meg, megkönnyebbül. Egy kis pénz. Egy nagy összefogás."
+                "title": "Gyűjtés: Péter-fillérek",
+                "short": "Péter-fillérek országos gyűjtése.",
+                "text": "Szent Péter és Szent Pál ünnepéhez, június 29-éhez kötődik a római pápa karitatív céljaira világraszóló gyűjtés. A pápa osztatja tovább a rászorulóknak, azokon a helyeken, ahová mi nem érünk el. Minden bedobott fillér a Vatikánba, Rómába megy. De onnan tovább, hiszen a pápa nem magának kéri. Ez a szeretet láncolata: mi adunk, ő továbbadja, és valakinek, akit sosem ismerünk meg, sokat jelent. Egy kis pénz. Egy nagy összefogás."
             }
         ]
     },
@@ -62385,7 +62084,7 @@
                 "id": "taskaaldas",
                 "title": "Táskaáldás",
                 "short": "Javaslat: a tanév kezdetén áldjuk meg a diákok táskáit (táskaáldás).",
-                "text": "Szeptember eleje: új tanév. Sok gyereknek nehéz a táska. A lélek néha még nehezebb. Ezért több helyen a tanévnyitó szentmisén, a Veni Sancte-n megáldják az iskolatáskákat is. Új, kedves szokás. Az iskolakezdést szeretné segíteni: azt üzeni, hogy nem indulunk egyedül a tanévnek. Bátran vidd el a gyerekedet. És saját magadat is. (A szülők is izgulnak. Ne tagadd.)"
+                "text": "Szeptember eleje: új tanév. Sok gyereknek nehéz a táskáka. A lélkük néha még nehezebb. Egy új hagyomány formálódik: több helyen a tanévnyitó szentmisén, a Veni Sancte-n megáldják az iskolatáskákat is. Az áldás azt üzeni, hogy nem indulunk egyedül a tanévnek, nem egyedül hordozzuk a terheket. Diáknak és szülőnek egyaránt szüksége van erre."
             }
         ]
     },
@@ -66852,7 +66551,7 @@
                 "id": "elvandorlok-vilagnapja",
                 "title": "Az elvándorlók és menekültek világnapja",
                 "short": "Az elvándorlók és menekültek világnapja.",
-                "text": "Ma az elvándorlókra és a menekültekre gondolunk. Mögöttük nem szám van, hanem történet. Valaki otthagyott egy házat, mert muszáj volt. Mi, magyarok tudjuk, milyen ez. 1956-ban sokan mentek el, és idegenek fogadták be őket. Jézus is menekült gyerek volt: Egyiptomba vitték. A pápa minden évben üzenetet ír erre a napra. Nem politikát kér tőlünk. Emberséget. Egy mosoly. Egy kis segítség. Egy ajtó, amit nem csukunk be rögtön."
+                "text": "Ma az elvándorlókra és a menekültekre gondolunk. Lássuk meg a hatalmas számok mögött a történeteket. Ahogy családok szétszakadva elhagynak házat, tulajdont, biztonságot, mert muszáj. Olyanok mint mi. Nem ez volt a tervük, nem erre készültek, de egy jobb élet reményében aztán útnak indultak az ismeretlenbe. Jézus is menekült gyerek volt: Egyiptomba vitték. Nem elvárás, hogy mi magunk oldjuk meg minden nehézségüket. De embernek kell maradnunk, emberségesnek kell maradnunk. Akkor is, ha ennek ára van."
             }
         ]
     },
@@ -68297,7 +67996,7 @@
                 "id": "termenybetakaritas",
                 "title": "Terménybetakarítási hálaadás",
                 "short": "Ma terménybetakarítási hálaadás tartható. Rendjét lásd: Præorator, 147. old.",
-                "text": "A direktórium szerint október első vasárnapján terménybetakarítási hálaadás tartható. Nem kötelező. De szép szokás. A kenyér és a bor, amit az oltárra teszünk, a föld termése és az emberi munka gyümölcse. A felajánláskor ezt ki is mondjuk. Sok helyen terményből díszítik az oltárt, és a mise végén megáldják a termést. Néhol új kenyér is van, körmenet, utána közös agapé. Hozhatsz egy marék lisztet, mézet, lekvárt, almát. Nem a mennyiség számít. Hanem hogy kimondjuk: ez nem csak a mi érdemünk. Köszönjük."
+                "text": "Október első vasárnapján terménybetakarítási hálaadás tartható. Nem kötelező, de szép szokás. A kenyér és a bor, amit az oltárra teszünk, a föld termése és az emberi munka gyümölcse, ahogy elhangzik a felajánláskor. Ezen a napon sok helyen terményből díszítik az oltárt, és a mise végén megáldják a termést. Néhol új kenyér is van, körmenet, utána közös agapé. Hozhatsz egy marék lisztet, mézet, lekvárt, almát. Nem a mennyiség számít. Hanem hogy kimondjuk: ez nem csak a mi érdemünk. Köszönjük."
             }
         ]
     },
@@ -72381,7 +72080,7 @@
         "notes": [
             {
                 "id": "gyujtes-misszio-elozetes",
-                "title": "Gyűjtés: missziók",
+                "title": "Missziók javára lesz gyűjtés.",
                 "short": "Jövő vasárnap missziós vasárnap, országos gyűjtés a missziók javára.",
                 "text": null
             }
@@ -74097,7 +73796,7 @@
                 "id": "misszios-vasarnap",
                 "title": "Missziós vasárnap",
                 "short": "Missziós vasárnap. Országos gyűjtés a missziók javára.",
-                "text": "Ma missziós vasárnap. Minden megkeresztelt ember küldött. Nem csak a távoli országokban dolgozó misszionáriusok. Mi is: a családban, a munkahelyen, a szomszédságban. Ma azokért imádkozunk, akik messze viszik az evangéliumot. A mai gyűjtés a Pápai Missziós Művekhez kerül. Onnan a pápa nevében osztják szét a világ missziós területeinek szükségei között, közös alapból. Nem kell sok. A kis adományok összeadódnak. És valahol egy templom, egy iskola, egy katekéta lesz belőle."
+                "text": "Ma missziós vasárnap. Minden megkeresztelt ember küldött. Nem csak a távoli országokban dolgozó misszionáriusok. Mi is: a családban, a munkahelyen, a szomszédságban. Ma azokért imádkozunk, akik messze viszik az evangéliumot. A mai gyűjtés a Pápai Missziós Művekhez kerül. Onnan a pápa nevében osztják szét a világ missziós területeinek szükségei között, közös alapból. A kis adományok összeadódnak és valahol egy templom, egy iskola, egy közösség lesz belőle."
             }
         ]
     },
@@ -78252,12 +77951,12 @@
                 "id": "szegenyek-vilagnapja",
                 "title": "A szegények világnapja",
                 "short": "A szegények világnapja.",
-                "text": "Ma a szegények világnapja. Ferenc pápa az Irgalmasság szentéve után hozta létre, az évközi 33. vasárnapra. Nem elsősorban adományról szól. Találkozásról. Ki ül a templom előtt? Tudjuk a nevét? Jézus azt mondta: amit a legkisebbeknek tettünk, azt neki tettük (Mt 25,40). Ez elég komoly mondat. Nem kell nagyot tenni. Egy tál meleg étel. Egy kézfogás. Egy perc idő. A szegény nem téma. Ember. Testvér."
+                "text": "Ma van a szegények világnapja, amelyet Ferenc pápa 2016-ban, az Irgalmasság szentéve végén rendelt el az évközi 33. vasárnapra. Nem elsősorban adományról szól, hanem találkozásról: arról, hogy észrevesszük azokat, akik ott ülnek a padokban közöttünk, és sosem szólnak, mert szégyellik, hogy nincs miből megélniük, és talán a nevüket is megtanuljuk. Jézus azt mondta, hogy amit a legkisebbeknek tettünk, azt neki tettük (Mt 25,40), és ez elég komoly mondat ahhoz, hogy ne halogassuk. Nem kell nagyot tenni: egy tál meleg étel, egy kézfogás vagy egy perc figyelem is elég, mert a szegény nem téma, hanem ember és testvér."
             },
             {
                 "id": "gyujtes-karitasz-elozetes",
-                "title": "Gyűjtés: Karitász",
-                "short": "Jövő vasárnap országos gyűjtés a Karitász javára.",
+                "title": "Karitász gyűjtés lesz.",
+                "short": "Jövő vasárnap országos gyűjtés lesz a Karitász javára.",
                 "text": null
             }
         ]
@@ -80175,9 +79874,9 @@
         "notes": [
             {
                 "id": "gyujtes-karitasz",
-                "title": "Gyűjtés: Karitász",
+                "title": "Gyűjtés: a Karitász javára",
                 "short": "Országos gyűjtés a Karitász javára.",
-                "text": "Ma a Katolikus Karitász országos gyűjtése. Árpád-házi Szent Erzsébet ünnepéhez kapcsolódik. Ő volt, aki a szegényeknek vitte a kenyeret, a legenda szerint a kenyér rózsává változott. A mai adomány a Karitász munkáját segíti, és rajta keresztül a rászoruló magyar családokat. Lehet, hogy a szomszédunkat. Lehet, hogy olyat, akiről nem is sejtjük. A szeretet ma sem elmélet. Pénz, idő, egy kosár étel."
+                "text": "Ma a Katolikus Karitász javára gyűjtünk az ország minden katolikus templomában. Árpád-házi Szent Erzsébet ünnepéhez kapcsolódik ez a gyűjtés. Ő volt, aki a szegényeknek vitte a kenyeret. Amikor ezért kérdőre vonták a hatalmasok, a legenda szerint, a kenyér rózsává változott. A mai adomány a Karitász munkáját segíti, és rajta keresztül a rászoruló családokat. Lehet, hogy a szomszédunkat. Lehet, hogy olyanokat, akikről nem is sejtjük hogy rászorulnak. A szeretet ma sem elmélet: Pénz, idő, egy szatyor élelmiszer."
             }
         ]
     },
@@ -85038,6 +84737,143 @@
                     }
                 ],
                 "dayOfPenance": 0,
+                "gloria": "",
+                "credo": ""
+            }
+        ],
+        "notes": []
+    },
+    "2027-12-17": {
+        "date": {
+            "ISO": "2027-12-17",
+            "dayOfYear": "351",
+            "dayofWeek": "5",
+            "dayofWeekText": "péntek",
+            "proPopulo": false,
+            "anticipatedMass": null
+        },
+        "celebration": [
+            {
+                "dateISO": "2027-12-17",
+                "yearLetter": "C",
+                "yearParity": "II",
+                "week": "3",
+                "dayofWeek": 5,
+                "weekOfPsalter": "3",
+                "season": "1",
+                "seasonText": "adventi idő",
+                "typeLocal": null,
+                "level": "9",
+                "required": "1",
+                "name": "adventi idő 3. hét, péntek",
+                "readingsBreviarId": "17.12.",
+                "volumeOfBreviary": "I",
+                "celebrationType": "köznap",
+                "title": "adventi idő 3. hét, péntek",
+                "colorId": "4",
+                "colorText": "lila",
+                "comunia": null,
+                "celebrationKey": 0,
+                "readingsId": "12-17",
+                "parts": [
+                    {
+                        "short_title": "kezdőének",
+                        "text": "Örvendjen az ég és ujjongjon a föld,\nmert Urunk érkezik,\nhogy megkönyörüljön szegényein. (Vö. Iz 49,13)",
+                        "title": null,
+                        "type": "object"
+                    },
+                    {
+                        "short_title": "könyörgés",
+                        "text": "Teremtő és megváltó Istenünk,\nakinek akaratából a Szűzanya méhében\ntestet öltött az örök Ige,\nméltasd figyelemre kérésünket.\nEngedd, hogy egyszülött Fiad,\naki emberi életünket vállalta,\nadjon részt nekünk isteni életéből.\nAki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké.",
+                        "title": null,
+                        "type": "object"
+                    },
+                    {
+                        "short_title": "olvasmány",
+                        "ref": "Ter 49,2.8-10",
+                        "teaser": "Jákob megjövendöli, hogy Júda törzséből fog születni a Megváltó, aki minden nép reménységét betölti. ",
+                        "title": "OLVASMÁNY Mózes első könyvéből",
+                        "text": "Halálos ágyán Jákob így szólt fiaihoz: Gyűljetek körém, fiaim, és halljátok; a választott népről jövendöl atyátok! Júda, téged dicsérnek majd testvéreid, kezed ellenségeid nyakán lesz. Atyád fiai meghajolnak előtted, Júda, fiatal oroszlán, a zsákmánytól kelsz fel, fiam. Azután elnyújtózkodol, s úgy fekszel ott, mint egy oroszlán, mint egy anyaoroszlán. Ki merészelné azt háborgatni? Nem vétetik el a fejedelmi pálca Júdától, sem a vezéri bot az ő kezéből, míg el nem jön az Eljövendő, akinek a népek engedelmeskedni fognak.",
+                        "ending": "Ez az Isten igéje.",
+                        "type": "object"
+                    },
+                    {
+                        "short_title": "zsoltár",
+                        "ref": "Zsolt 71,2.3-4ab,7-8.17",
+                        "response": "(A Messiáskirály) napjaiban az igazság virága nyílik, * és teljes béke lesz a világ végéig.",
+                        "responseRef": "Vö. 7. vers",
+                        "tone": null,
+                        "verses": [
+                            "Istenem, ítéletedet add át a királynak: * és igazságodat a király fiának,<br>\nhogy igazságosan ítélkezzék népeden, * és méltányosan minden szegényen.",
+                            "A hegyek hozzanak békét a népnek, * és a halmok Igazságot.<br>\nA nép szegényeit igazságban ítéli, * a szűkölködők fiait szabaddá teszi.",
+                            "Napjaiban virágzik az igazság és a teljes béke, * míg csak a hold meg nem szűnik.<br>\nUralkodik tengertől tengerig, * a Folyótól a földkerekség határáig.",
+                            "Legyen áldott a neve örökké, * amíg csak világít a nap, neve fennmaradjon.<br>\nÁldott legyen benne a föld minden népe, * magasztalja őt minden nemzet."
+                        ],
+                        "alleluiaValasz": false,
+                        "text": "Válasz: <b>(A Messiáskirály) napjaiban az igazság virága nyílik, * és teljes béke lesz a világ végéig.</b> (Vö. 7. vers.)<br>\nElőénekes: Istenem, ítéletedet add át a királynak: * és igazságodat a király fiának,<br>\nhogy igazságosan ítélkezzék népeden, * és méltányosan minden szegényen.<br>\nHívek: <b>(A Messiáskirály) napjaiban az igazság virága nyílik, * és teljes béke lesz a világ végéig.</b><br>\nE: A hegyek hozzanak békét a népnek, * és a halmok Igazságot.<br>\nA nép szegényeit igazságban ítéli, * a szűkölködők fiait szabaddá teszi.<br>\nH: <b>(A Messiáskirály) napjaiban az igazság virága nyílik, * és teljes béke lesz a világ végéig.</b><br>\nE: Napjaiban virágzik az igazság és a teljes béke, * míg csak a hold meg nem szűnik.<br>\nUralkodik tengertől tengerig, * a Folyótól a földkerekség határáig.<br>\nH: <b>(A Messiáskirály) napjaiban az igazság virága nyílik, * és teljes béke lesz a világ végéig.</b><br>\nE: Legyen áldott a neve örökké, * amíg csak világít a nap, neve fennmaradjon.<br>\nÁldott legyen benne a föld minden népe, * magasztalja őt minden nemzet.<br>\nH: <b>(A Messiáskirály) napjaiban az igazság virága nyílik, * és teljes béke lesz a világ végéig.</b>",
+                        "title": null,
+                        "type": "object"
+                    },
+                    {
+                        "short_title": "alleluja",
+                        "ref": null,
+                        "text": "Örök isteni Bölcsesség! † Műveidben erő és szépség tündöklik. * Jöjj, taníts meg minket okosan járni az élet útját! – 2. tónus.",
+                        "tone": "2",
+                        "teaser": "Örök isteni Bölcsesség! † Műveidben erő és szépség tündöklik. * Jöjj, taníts meg minket okosan járni az élet útját!",
+                        "title": null,
+                        "type": "object"
+                    },
+                    {
+                        "short_title": "evangélium",
+                        "ref": "Mt 1,1-17",
+                        "teaser": "Jézus Krisztusnak, Dávid fiának származása.",
+                        "title": "† EVANGÉLIUM Szent Máté Könyvéből",
+                        "text": "Jézus Krisztusnak, Dávid és Ábrahám fiának családfája. Ábrahámnak Izsák volt a fia, Izsáknak Jákob, Jákobnak Júda és testvérei, Júdának Fáresz és Zára Támártól, Fáresznek Eszróm. Eszrómnak Árám, Árámnak Aminadáb, Aminadábnak Náásszón, Náásszónnak Szalmon, Szalmonnak Bóász Ráhábtól, Bóásznak Jóbéd Ruttól, Jóbédnek Izáj, Izájnak pedig Dávid király.<br>\nDávidnak Salamon volt a fia Uriás feleségétől, Salamonnak Roboám, Roboámnak Abija, Abijának Ászáf, Ászáfnak Jozafát, Jozafátnak Jórám, Jórámnak Ozijás, Ozijásnak Joatám, Joatámnak Acház, Acháznak Ezekiás, Ezekiásnak Manasszesz, Manasszesznek Ámosz, Ámosznak Joziás, Joziásnak pedig Jekoniás és testvérei a babiloni fogság idején.<br>\nA babiloni fogság után: Jekoniásnak Szálátiél volt a fia, Szálátiélnek Zorobábel, Zorobábelnek Ábiud, Ábiudnak Elijakim, Elijakimnak Ázór, Ázórnak Szádok, Szádoknak Áhim, Áhimnak Eliud, Eliudnak Eleazár, Eleazárnak Mattán, Mattánnak Jákob, Jákobnak pedig József. Ő volt a férje Máriának, akitől a Krisztusnak nevezett Jézus született.<br>\nÖsszesen tehát: Ábrahámtól Dávidig tizennégy nemzedék, Dávidtól a babiloni fogságig tizennégy nemzedék, és a babiloni fogságtól Krisztusig is tizennégy nemzedék.",
+                        "ending": "Ezek az evangélium igéi.",
+                        "type": "object"
+                    },
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": null,
+                        "text": "Pap: Forduljunk kéréseinkkel Jézus Krisztushoz, aki Dávid és Ábrahám fia, az évszázadok óta várva várt Messiás.<br>\n<br>\nLektor: 1. Isten örök bölcsessége, Jézus Krisztus! Műveidben erő és szépség tündöklik: jöjj, tanítsd meg Egyházadat, hogy okosan járja az élet útját!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add a Te békédet és világosságodat vezetőinknek, hogy igazságban kormányozzák országunk életét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, hogy Egyházad mindig hálával emlékezzék meg arról, hogy Krisztusban betöltötted az Ábrahámnak tett ígéreteket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Ajándékozd meg Izrael fiait az üdvösség teljességével!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Segíts, hogy imádsággal és az igaz élet cselekedeteivel siessünk születésed közelgő ünnepe elé!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Az Atya szelíd világossága, Krisztus, hallgasd meg kéréseinket, és vezesd el népedet az üdvösségre! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                        "intro": "Forduljunk kéréseinkkel Jézus Krisztushoz, aki Dávid és Ábrahám fia, az évszázadok óta várva várt Messiás.",
+                        "prayers": [
+                            "Isten örök bölcsessége, Jézus Krisztus! Műveidben erő és szépség tündöklik: jöjj, tanítsd meg Egyházadat, hogy okosan járja az élet útját!",
+                            "Add a Te békédet és világosságodat vezetőinknek, hogy igazságban kormányozzák országunk életét!",
+                            "Add, hogy Egyházad mindig hálával emlékezzék meg arról, hogy Krisztusban betöltötted az Ábrahámnak tett ígéreteket!",
+                            "Ajándékozd meg Izrael fiait az üdvösség teljességével!",
+                            "Segíts, hogy imádsággal és az igaz élet cselekedeteivel siessünk születésed közelgő ünnepe elé!"
+                        ],
+                        "outro": "Az Atya szelíd világossága, Krisztus, hallgasd meg kéréseinket, és vezesd el népedet az üdvösségre! Aki élsz és uralkodol mindörökkön örökké.",
+                        "propria": null,
+                        "type": "object"
+                    },
+                    {
+                        "short_title": "felajánló könyörgés",
+                        "text": "Szenteld meg, Istenünk, Egyházad adományait,\nés engedd, hogy e szent áldozat által\na mennyei kenyér erőt adjon nekünk az új életre.\nKrisztus, a mi Urunk által.",
+                        "title": null,
+                        "type": "object"
+                    },
+                    {
+                        "short_title": "prefáció",
+                        "text": "<i>Krisztus kettős várása\n<br>\n30. A következő prefációt december  17-e és 24-e közötti időszaki misékben mondjuk, valamint az ugyanebben az időben végzett egyéb misékben, amelyeknek nincs saját prefációjuk.</i><br><br>\n\nAz Úr legyen veletek. H.: És a te lelkeddel.<br>\nEmeljük föl szívünket. H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek. H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazsákos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható, örök Isten:\n  Krisztus, a mi Urunk által.<br>\n\nŐt előre hirdette a próféták szózata,\nés kimondhatatlan szeretettel hordozta a Szűzanya,\naz ő közeledtét jelezte Keresztelő János,\n–    majd bizonyságot tett ARról,\n  hogy már hozzánk érkezett.\nŐ megadja nekünk, hogy születésének ünnepét örvendezve várjuk,\n–    és így imádságban VIRrasztva,\n  dicséretében ujjongva találjon minket.\n<br>\n(És) Ezért mi is, miként az angyalok és főangyalok,\na trónod körül álló hatalmas égi szellemek,\nés minden seregek a mennyben,\n(a te) dicsőséged himnuszát zengjük,\n–    és velük EGyütt\n  vég nélkül mondjuk: (énekeljük:)",
+                        "title": null,
+                        "type": "object"
+                    },
+                    {
+                        "short_title": "áldozási ének",
+                        "text": "Íme, eljön, akit várva várnak a nemzetek,\nés dicsőség tölti be az Úr házát. (Vö. Agg 2,8)",
+                        "title": null,
+                        "type": "object"
+                    },
+                    {
+                        "short_title": "áldozás utáni könyörgés",
+                        "text": "Mennyei ajándékaiddal betelve,\nkérünk, mindenható Istenünk:\ntöltsön el minket a vágy,\nhogy Szentlelked által lángra gyúlva,\nmint tiszta fény, úgy ragyogjunk az eljövendő Krisztus előtt.\nAki él és uralkodik mindörökkön örökké.",
+                        "title": null,
+                        "type": "object"
+                    }
+                ],
+                "dayOfPenance": 1,
                 "gloria": "",
                 "credo": ""
             }
