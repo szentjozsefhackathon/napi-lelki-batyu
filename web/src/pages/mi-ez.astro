@@ -13,7 +13,8 @@ const githubRepo = "https://github.com/szentjozsefhackathon/napi-lelki-batyu";
 const cim = "Mi ez a Napi Lelki Batyu? – katolikus igenaptár és napi evangélium";
 const leiras =
   "Mi a Napi Lelki Batyu, mi a különbség az igenaptár és a direktórium között, " +
-  "és hogyan használd a napi evangéliumot, olvasmányokat és szentmise-szövegeket.";
+  "és melyik napon melyik szakasz való A szentmise olvasmányai köteteiből: " +
+  "vasárnapokra, hétköznapokra és a szentek ünnepeire.";
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -95,6 +96,33 @@ const jsonLd = {
       olvasmányok). Ahol ez a kettő ténylegesen eltér, a napi lapon és az
       Olvasmányok nézeten is mindkettő választható.
     </p>
+
+    <h2 id="olvasmanyos-konyvek">Melyik olvasmányos könyvből való?</h2>
+    <p>
+      Ha eddig papíron kerested, hogy mit olvasnak a szentmisén, a hivatalos
+      kötetek így hívják: <em>A szentmise olvasmányai</em>. A Napi Lelki Batyu
+      azt mutatja meg, hogy az adott napon ezekből a könyvekből melyik
+      szakasz az érvényes - maguk a kötetek helyett nem áll, és nem is a
+      kiadásuk. De aki éppen nincs a könyv közelében, vagy a kötet már nem
+      is kapható, itt megtalálja a napi igehelyeket:
+    </p>
+    <ul>
+      <li>
+        <strong>Vasárnapokra és a főbb ünnepekre</strong>: <em>A szentmise
+        olvasmányai - Az „A” év vasárnapjaira és a főbb ünnepekre</em>, valamint
+        a <em>B</em> és a <em>C</em> év kötete.
+      </li>
+      <li>
+        <strong>Hétköznapokra</strong>: <em>A szentmise olvasmányai
+        hétköznapokra I.</em> és <em>II.</em> - ezek a napi lapokon a
+        <strong>köznapi olvasmányok</strong>.
+      </li>
+      <li>
+        <strong>A szentek ünnepeire és emléknapjaira</strong>: <em>A szentmise
+        olvasmányai - A szentek miseolvasmányai</em> - ezek a
+        <strong>saját olvasmányok</strong>.
+      </li>
+    </ul>
 
     <h2>Nem csak olvasmányok</h2>
     <p>

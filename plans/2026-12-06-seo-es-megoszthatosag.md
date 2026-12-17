@@ -224,6 +224,32 @@ feltétlenül arra, ahogy mi nevezzük a dolgokat. Három csoportban:
 - [x] A lábléc minden lapon tartalmazza a főbb nézetek linkjét (már
       részben megvolt, kiegészítve a „Mi ez?" linkkel) → kész.
 
+**A hivatalos olvasmányos könyvek címei** (2026-12-17, felhasználói kérés):
+sokan ezekre keresnek, és nem mind kapható - *A szentmise olvasmányai
+hétköznapokra I. / II.*, *A szentmise olvasmányai - A szentek
+miseolvasmányai*, *A szentmise olvasmányai - Az „A” év vasárnapjaira és a
+főbb ünnepekre* (+ B és C év). Elv: a lapunk azt mutatja meg, **melyik
+szakasz az érvényes** a könyvekből - nem helyettesíti és nem is kiadja
+azokat (a teljes szöveg online közlése elvileg nem megengedett), és
+a szöveg ezt ki is mondja.
+
+- [x] „Melyik olvasmányos könyvből való?" szakasz a „Mi ez?" lapon
+      (`#olvasmanyos-konyvek`): a három könyvcsoport → a napi lap megfelelő
+      része (vasárnap/ünnep, köznapi olvasmány, saját olvasmány) → kész, ha
+      `npm run check` tiszta és a szakasz a lapon látszik.
+- [x] A „Mi ez?" lap `description`-je és a címlap bevezető bekezdése is
+      említi „A szentmise olvasmányai" köteteit, a bekezdés a szakaszra
+      linkel.
+- [ ] **Még nem tudjuk, mit keresnek valójában**: a Search Console (lásd
+      „Teendők a felhasználónál") adja meg, mely kifejezésekre jelenünk
+      meg. Egy-két hét adat után érdemes eldönteni, kell-e önálló
+      leszállóoldal (lásd alább).
+- [ ] *Ötlet, döntést kér:* önálló lap (pl. `/olvasmanyrend/`), a címe
+      „A szentmise olvasmányai - vasárnapokra, hétköznapokra, szentek
+      ünnepeire". Erősebb a keresésre, mint egy szakasz a „Mi ez?" lapon,
+      és ide lehetne tenni a soron lévő évet (A/B/C) és a mai hét
+      linkjeit. Új fájl, ezért csak jóváhagyással.
+
 **Tekintély-jelzések (E-E-A-T)** – a Google nem csak kulcsszavakat néz,
 hanem azt is, hogy miért lehet hinni nekünk. Itt van a legnagyobb
 kiaknázatlan tartalékunk, és épp abban, amiben a konkurencia erős
