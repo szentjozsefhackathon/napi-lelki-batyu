@@ -66,6 +66,11 @@ function osszesNapBetoltve(): Map<string, NapAdat> {
     // az API.md egy mondatától, amit emiatt javítottunk (lásd ott).
     const nap = JSON.parse(nyers) as NapAdat;
     if (nap?.date?.ISO) {
+      // Helyi ünneplések (RR-8): külön listába, hogy minden mai oldal és
+      // link az általános ünnepléseknek megfelelően működjön tovább.
+      const mind = nap.celebration;
+      nap.celebration = mind.filter((c) => !c.local);
+      nap.helyi = mind.filter((c) => c.local);
       gyorsitotar.set(iso, nap);
     }
   }

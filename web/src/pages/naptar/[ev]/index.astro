@@ -13,6 +13,7 @@ import { datumIso } from "../../../lib/datum";
 import { magyarDatumEvNelkul, rovidJelzes } from "../../../lib/format";
 import { rangRovidSzoveg, szinHatter, szinSzegelyKell } from "../../../lib/liturgikus";
 import { hivekKonyorgeseReszek, olvasmanyHelyekTomoren, vanErdemiKulonbseg, olvasmanyokReszek } from "../../../lib/parts";
+import { helyLista } from "../../../lib/unnep";
 import { maBuildkor, mindenNap } from "../../../data/batyu";
 import type { NapAdat } from "../../../data/tipusok";
 
@@ -75,7 +76,8 @@ const breadcrumb = {
 };
 
 function unnepSorKent(nap: NapAdat) {
-  return nap.celebration.map((cel, i) => {
+  // Az általános ünneplések, utánuk a helyiek (egyházmegye, templom, rend)
+  return [...nap.celebration, ...nap.helyi].map((cel, i) => {
     const koznapiOlv = olvasmanyHelyekTomoren(cel.parts);
     const sajatOlv = cel.parts2 ? olvasmanyHelyekTomoren(cel.parts2) : null;
     const vanValasztas =
@@ -87,7 +89,12 @@ function unnepSorKent(nap: NapAdat) {
     const vanEgyetemesKonyorges =
       hivekKonyorgeseReszek(cel.parts).length > 0 ||
       (cel.parts2 ? hivekKonyorgeseReszek(cel.parts2).length > 0 : false);
-    return { cel, koznapiOlv, sajatOlv, vanValasztas, vagy: i > 0, vanEgyetemesKonyorges };
+    return {
+      cel, koznapiOlv, sajatOlv, vanValasztas,
+      vagy: i > 0 && !cel.local,
+      helyiHely: cel.local ? helyLista(cel) : null,
+      vanEgyetemesKonyorges,
+    };
   });
 }
 ---
@@ -144,13 +151,14 @@ function unnepSorKent(nap: NapAdat) {
               </small>
             </td>
             <td>
-              {unnepSorKent(nap).map(({ cel, koznapiOlv, sajatOlv, vanValasztas, vagy, vanEgyetemesKonyorges }) => {
+              {unnepSorKent(nap).map(({ cel, koznapiOlv, sajatOlv, vanValasztas, vagy, helyiHely, vanEgyetemesKonyorges }) => {
                 const szin = szinHatter(cel.colorId);
                 const nagyBetus = Number(cel.level) < 7;
                 const rang = rangRovidSzoveg(cel.celebrationType);
                 return (
                   <p class="naptar-unnep">
                     {vagy && <><span class="vagy vagy-naptar">VAGY</span>{" "}</>}
+                    {helyiHely && <span class="dolt">{helyiHely}: </span>}
                     {szin && (
                       <span
                         class="szin-pont"

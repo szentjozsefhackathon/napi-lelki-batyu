@@ -18,7 +18,7 @@ import ProPopuloJel from "./ProPopuloJel.astro";
 import { magyarDatumRovidenHaAzEv, rovidJelzes } from "../lib/format";
 import { gyvCim, rangSzoveg, szinHatter, szinSzegelyKell } from "../lib/liturgikus";
 import { olvasmanyHelyekTomoren, olvasmanyokReszek, vanErdemiKulonbseg } from "../lib/parts";
-import { unneplesSlugok } from "../lib/unnep";
+import { helyiUnneplesek, helyLista, unneplesSlugok } from "../lib/unnep";
 import { addNap, datumIso, parseIso } from "../lib/datum";
 import { maBuildkor, napAdat } from "../data/batyu";
 import type { NapAdat } from "../data/tipusok";
@@ -39,7 +39,12 @@ interface Props {
 
 const { nap, linkelveANapra = true, nezetLinkek = false } = Astro.props;
 const base = import.meta.env.BASE_URL;
-const unneplesek = unneplesSlugok(nap);
+// Az általános ünneplések, utánuk a helyiek (egyházmegye, templom, rend): a
+// helyi ünneplés nem szabadon választható, ezért "vagy" helyett a hely neve áll.
+const osszes = [
+  ...unneplesSlugok(nap).map((u) => ({ ...u, helyi: false })),
+  ...helyiUnneplesek(nap).map((u) => ({ ...u, helyi: true })),
+];
 // A "pro populo" és a bűnbánati jel a NAPHOZ tartozik, nem az egyes
 // ünneplésekhez - ezért itt, egyszer olvassuk ki (minden celebrationön
 // ugyanaz az érték, mert dátum alapján számolt), NEM az unneplesek.map()
@@ -87,7 +92,7 @@ const holnapNev = holnapIso ? napAdat(holnapIso)?.celebration[0]?.name : undefin
     )}
   </p>
 
-  {unneplesek.map(({ celebration: cel, slug }, i) => {
+  {osszes.map(({ celebration: cel, slug, helyi }, i) => {
     const koznapiOlv = olvasmanyHelyekTomoren(cel.parts);
     const sajatOlv = cel.parts2 ? olvasmanyHelyekTomoren(cel.parts2) : null;
     const vanValasztas =
@@ -107,7 +112,8 @@ const holnapNev = holnapIso ? napAdat(holnapIso)?.celebration[0]?.name : undefin
       <div class="direktorium-unnep">
         <p class="direktorium-unnep-fejlec">
           <span>
-            {i > 0 && <span class="vagy">vagy </span>}
+            {!helyi && i > 0 && <span class="vagy">vagy </span>}
+            {helyi && <span class="helyi-hely">{helyLista(cel)}: </span>}
             {szin && (
               <span
                 class="szin-pont"
@@ -230,6 +236,9 @@ const holnapNev = holnapIso ? napAdat(holnapIso)?.celebration[0]?.name : undefin
   }
   .felkover {
     font-weight: 700;
+  }
+  .helyi-hely {
+    font-style: italic;
   }
   .dolt {
     font-style: italic;

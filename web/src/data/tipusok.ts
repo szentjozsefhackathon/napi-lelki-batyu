@@ -75,6 +75,15 @@ export interface PartAdat {
 /** Egy part lehet egyszerű tétel, vagy alternatívák listája. */
 export type Part = PartAdat | PartAdat[];
 
+/** Helyi ünneplés leírása (egyházmegye, templom, szerzetesrend) - lásd API.md
+ *  "Helyi ünneplések". Az általános ünneplésen a `local` null. */
+export interface LocalAdat {
+  scope: "terület" | "templom" | "közösség";
+  id: string | null;
+  who: string[];
+  note: string | null;
+}
+
 export interface Celebration {
   dateISO: string;
   yearLetter?: string;
@@ -98,6 +107,7 @@ export interface Celebration {
   colorText?: string;
   comunia?: ComuniaBejegyzes[] | null;
   celebrationKey: number;
+  local?: LocalAdat | null;
   dayOfPenance?: number;
   gloria?: string;
   credo?: string;
@@ -123,7 +133,11 @@ export interface Megjegyzes {
 
 export interface NapAdat {
   date: Datum;
+  /** Az ÁLTALÁNOS ünneplések (a betöltő választja le a helyieket, hogy a
+   *  mai oldalak és linkek változatlanul az általánosakkal dolgozzanak). */
   celebration: Celebration[];
+  /** A helyi ünneplések (egyházmegye, templom, rend), a generált lista végéről. */
+  helyi: Celebration[];
   /** A nap megjegyzései - a generátor mindig kiírja, üresen is. */
   notes: Megjegyzes[];
 }

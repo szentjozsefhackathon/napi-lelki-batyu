@@ -21,7 +21,7 @@ import { addNap, datumIso, parseIso, vasarnapja } from "../../lib/datum";
 import { hetKulcsa, hetNapjai } from "../../lib/hetek";
 import { magyarDatum, nagyKezdobetu } from "../../lib/format";
 import { infoReszek, olvasmanyHelyekTomoren, olvasmanyokReszek, vanErdemiKulonbseg } from "../../lib/parts";
-import { unneplesSlugok } from "../../lib/unnep";
+import { helyiUnneplesek, unneplesSlugok } from "../../lib/unnep";
 import { ablakban, ablakEleje, ablakNapjai, maBuildkor, mindenNap, napAdat } from "../../data/batyu";
 
 export async function getStaticPaths() {
@@ -64,7 +64,8 @@ const kovetkezoVasarnap = datumIso(addNap(parseIso(ezAHetVasarnapja), 7));
 const vanElozoVasarnap = hetNapjai(elozoVasarnap).some((iso) => ablakban(iso));
 const vanKovetkezoVasarnap = hetNapjai(kovetkezoVasarnap).some((iso) => ablakban(iso));
 
-const unneplesek = unneplesSlugok(nap);
+// Az általános ünneplések után a helyiek (egyházmegye, templom, rend)
+const unneplesek = [...unneplesSlugok(nap), ...helyiUnneplesek(nap)];
 
 // SEO: laponként más, kulcsszó-gazdag cím és leírás (lásd a SEO-terv
 // "Döntések" szakaszát) - a konkurencia minden lapján ugyanaz a title,

@@ -9,8 +9,8 @@ import InfoResz from "../../../components/InfoResz.astro";
 import Tetel from "../../../components/Tetel.astro";
 import { magyarDatum, nagyKezdobetu, rovidJelzes } from "../../../lib/format";
 import { nezetUtvonalai, type NezetProps } from "../../../lib/nezetUtvonalak";
-import { csakInfoReszek, miseReszek, partCime } from "../../../lib/parts";
-import { unneplesSlugok } from "../../../lib/unnep";
+import { csakInfoReszek, infoReszek, miseReszek, partCime } from "../../../lib/parts";
+import { helyiUnneplesek, helyLista, unneplesSlugok } from "../../../lib/unnep";
 
 export async function getStaticPaths() {
   return nezetUtvonalai(miseReszek);
@@ -54,12 +54,18 @@ const seoLeiras =
         {unneplesSlugok(nap).map(({ celebration: c, slug }) => (
           <a href={`${base}${datum}/mise/${slug}/`}>{c.name}</a>
         ))}
+        {helyiUnneplesek(nap).map(({ celebration: c, slug }) => (
+          <a href={`${base}${datum}/mise/${slug}/`}>{helyLista(c)}: {c.name}</a>
+        ))}
       </p>
     </>
   ) : (
     <>
       <h1 class="nap-cime">{nagyKezdobetu(cel!.title)}</h1>
       {mod === "sajat" && <p class="alcim">saját mise</p>}
+
+      {/* Helyi ünneplésnél az 'info' rész megmondja, kié az ünneplés */}
+      {cel?.local && csakInfo.length === 0 && infoReszek(aktivParts).map((p) => <InfoResz resz={p} />)}
 
       {csakInfo.length > 0 ? (
         csakInfo.map((p) => <InfoResz resz={p} />)

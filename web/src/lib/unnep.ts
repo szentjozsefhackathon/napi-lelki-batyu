@@ -26,7 +26,41 @@ export function unneplesSlugok(nap: NapAdat): UnneplesSlug[] {
   }));
 }
 
-/** Egy adott slug (vagy undefined, ha csak egy ünneplés van) feloldása. */
+/**
+ * A nap helyi ünneplései (egyházmegye, templom, rend), mindig névvel képzett
+ * sluggal (a helyi ünneplésnek nincs "alapértelmezett", slug nélküli címe).
+ *
+ * Ha a helyi ünneplés neve megegyezik egy általános ünneplésével (pl. Szent Mór
+ * pécsi főünnepe az általános emléknap mellett), a rangja is bekerül a slugba;
+ * ha a neve egyedi (pl. "Vác: A székesegyház felszentelése"), a slug a puszta
+ * névből jön, így a korábban már létező linkek is élnek. A hely neve szándékosan
+ * NEM kerül bele: egy ünneplés több helyé is lehet, és a felsorolás bővülésekor
+ * a link ne változzon.
+ */
+export function helyiUnneplesek(nap: NapAdat): UnneplesSlug[] {
+  const altalanosNevek = new Set(nap.celebration.map((c) => c.name));
+  const nevek = nap.helyi.map((c) => {
+    const rend = c.local?.id ? ` ${c.local.id}` : "";
+    return altalanosNevek.has(c.name)
+      ? `${c.name} helyi ${c.celebrationType ?? ""}${rend}`
+      : c.name;
+  });
+  // Az általános nevek is bekerülnek az egyediség-ellenőrzésbe (elöl állnak, így
+  // az ő slugjuk nem változik), a helyiek az utánuk következő szeletet kapják.
+  const slugok = egyediSlugok([...nap.celebration.map((c) => c.name), ...nevek]).slice(
+    nap.celebration.length,
+  );
+  return nap.helyi.map((celebration, i) => ({ celebration, slug: slugok[i] }));
+}
+
+/** A helyi ünneplés helyeinek emberi felsorolása ("A, B és C"). */
+export function helyLista(c: Celebration): string {
+  const who = c.local?.who ?? [];
+  if (who.length <= 1) return who[0] ?? "";
+  return `${who.slice(0, -1).join(", ")} és ${who[who.length - 1]}`;
+}
+
+/** Egy adott slug (vagy undefined, ha csak egy általános ünneplés van) feloldása. */
 export function unneplesSlugAlapjan(
   nap: NapAdat,
   slug: string | undefined,
@@ -35,5 +69,5 @@ export function unneplesSlugAlapjan(
   if (slug === undefined) {
     return lista.length === 1 ? lista[0] : undefined;
   }
-  return lista.find((u) => u.slug === slug);
+  return lista.find((u) => u.slug === slug) ?? helyiUnneplesek(nap).find((u) => u.slug === slug);
 }
