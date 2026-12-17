@@ -64,6 +64,17 @@ a {
   color: inherit;
 }
 
+/* Kódrészlet (fájlnevek, URL-ek a "Mi ez?" lapon): a böngésző alap
+   monospace betűje az EB Garamond mellett feltűnően nagy, ezért a törzsszöveg
+   méretének kb. 75%-a. Névvel megadott első betűcsalád kell, mert a puszta
+   "monospace" kulcsszó a böngészőknél külön (13px-es) alapméretet von
+   maga után. A hosszú URL mobilon törhessen. */
+code {
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 0.75em;
+  overflow-wrap: anywhere;
+}
+
 /* --- Oldalfejléc --- */
 
 .elofej {

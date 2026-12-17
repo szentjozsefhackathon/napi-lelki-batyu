@@ -6,8 +6,13 @@
  * József Hackathon bemutatása is (a jóváhagyott megfogalmazásokkal).
  */
 import Konyv from "../layouts/Konyv.astro";
+import { maBuildkor } from "../data/batyu";
+import { datumIso } from "../lib/datum";
 
 const base = import.meta.env.BASE_URL;
+// Kattintható API-példák: a mai nap és az idei év (a build napja szerint).
+const maIso = datumIso(maBuildkor());
+const ev = maBuildkor().getFullYear();
 const githubRepo = "https://github.com/szentjozsefhackathon/napi-lelki-batyu";
 
 const cim = "Mi ez a Napi Lelki Batyu? – katolikus igenaptár és napi evangélium";
@@ -239,13 +244,11 @@ const jsonLd = {
     </p>
     <ul>
       <li><a href={`${base}igenaptar.json`}><code>igenaptar.json</code></a> – a mai nap körüli időszak (30 nap múlt + 365 nap jövő)</li>
-      <li><code>ÉÉÉÉ-HH-NN.json</code> – egy adott nap minden ünnepe, olvasmányokkal</li>
-      <li><code>ÉÉÉÉ.json</code> – egy teljes naptári év</li>
+      <li><code>ÉÉÉÉ-HH-NN.json</code> – egy adott nap minden ünnepe, olvasmányokkal (példa: <a href={`${base}${maIso}.json`}><code>{maIso}.json</code></a>, a mai nap)</li>
+      <li><code>ÉÉÉÉ.json</code> – egy teljes naptári év (példa: <a href={`${base}${ev}.json`}><code>{ev}.json</code></a>, az idei év)</li>
     </ul>
     <p>
-      A mezők leírása és a további fájlok a
-      <a href={`${githubRepo}/blob/main/API.md`}>teljes API-dokumentációban</a>
-      olvashatók.
+      A mezők leírása és a további fájlok a <a href={`${githubRepo}/blob/main/API.md`}>teljes API-dokumentációban</a> olvashatók.
     </p>
 
     <h2>Ki áll mögötte?</h2>
