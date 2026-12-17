@@ -97,6 +97,25 @@ export function bunbanatCim(dayOfPenance: number | undefined): string {
 }
 
 /**
+ * A GY/V jelölés (T-17) rövid megfejtése a `?` jel tooltipjéhez, pl.
+ * "Temetési mise mondható. Votív mise csak engedéllyel." - csak az, hogy
+ * MI mondható, nem az, hogy MIKOR (az a "Mi ez?" lap #gy-v szakasza).
+ * A szintek jelentése: lásd lib/gyv_processor.py a generátorban.
+ */
+export function gyvCim(gy: number, v: number): string {
+  const gyaszmise =
+    ["Gyászmise nem mondható.", "Temetési mise mondható.", "Gyászmise mondható (halálhír, temetés, első évforduló).", "Megemlékező gyászmise is mondható."][gy] ?? "";
+  const votiv =
+    [
+      "Rituális és votív mise nem mondható.",
+      "Rituális mise mondható, votív mise csak az ordinárius engedélyével.",
+      "Votív mise a templomigazgató vagy a miséző pap megítélése szerint.",
+      "Votív mise szabadon mondható.",
+    ][v] ?? "";
+  return `${gyaszmise} ${votiv}`.trim();
+}
+
+/**
  * A vasárnapi (és parancsolt ünnepi) kereszt magyarázó szövege - ez NEM a
  * bűnbánati jellel azonos jelentés, hanem a "pro populo" / "ad
  * intentionem Ordinarii" mise-kötelezettséget jelzi a plébánosok (és a

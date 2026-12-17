@@ -78,8 +78,8 @@ const jsonLd = {
 
     <h2 id="hatokor">Kiknek készül a naptár?</h2>
     <p>
-      Az adatok <strong>Magyarország latin szertartású egyházmegyéi</strong>
-      számára készülnek, a római kalendárium szerint. Részben figyelünk a
+      Az adatok <strong>Magyarország latin szertartású egyházmegyéi</strong> számára
+      készülnek, a római kalendárium szerint. Részben figyelünk a
       Kárpát-medence többi egyházmegyéjére is - például a felvidékiekre, a
       nagyváradira vagy a szabadkaira -, de az ő naptáruk nálunk nem teljes.
       A helyi ünnepeket (az egyházmegye védőszentjét, a székesegyház
@@ -114,13 +114,13 @@ const jsonLd = {
       </li>
       <li>
         <strong>Hétköznapokra</strong>: <em>A szentmise olvasmányai
-        hétköznapokra I.</em> és <em>II.</em> - ezek a napi lapokon a
-        <strong>köznapi olvasmányok</strong>.
+        hétköznapokra I.</em> és <em>II.</em> - ezek a napi lapokon a <strong>köznapi
+        olvasmányok</strong>.
       </li>
       <li>
         <strong>A szentek ünnepeire és emléknapjaira</strong>: <em>A szentmise
-        olvasmányai - A szentek miseolvasmányai</em> - ezek a
-        <strong>saját olvasmányok</strong>.
+        olvasmányai - A szentek miseolvasmányai</em> - ezek a <strong>saját
+        olvasmányok</strong>.
       </li>
     </ul>
 
@@ -171,6 +171,56 @@ const jsonLd = {
       püspökkari rendelkezés), nem egy liturgikus rangnak. Ha ezek a
       napok péntekre esnek, a † akkor sem jelenik meg.
     </p>
+
+    <h2 id="gy-v">A GY és V jelölések</h2>
+    <p>
+      A direktórium minden nap mellé odaírja, hogy aznap milyen <strong>gyászmise</strong> (<strong>GY</strong>),
+      valamint milyen <strong>rituális, különféle alkalmakra
+      szóló vagy votív mise</strong> (<strong>V</strong>) mondható - ezt látod a
+      kártyák alján, például <em>GY1 V1</em> alakban (Római Misekönyv Általános Rendelkezései,
+      372., 373-374., 376., 380-381.). A szám 0 és 3 között van, és minél
+      kisebb, annál szigorúbb a nap. A jelölést a nap első ünneplése adja: a
+      szabadon választható emléknapok nem változtatnak rajta.
+    </p>
+    <ul>
+      <li>
+        <strong>GY0 V0</strong>: semmilyen gyászmise, rituális, votív vagy
+        különféle alkalmakra szóló mise nem mondható. Ilyenek a parancsolt
+        főünnepek, advent, nagyböjt és húsvét vasárnapjai, nagycsütörtök és a
+        Szent Háromnap.
+      </li>
+      <li>
+        <strong>GY1 V0</strong>: temetési mise mondható, rituális, votív és
+        különféle alkalmakra szóló mise nem. Ilyenek a nem parancsolt
+        főünnepek, halottak napja, hamvazószerda, nagyhétfő-nagyszerda és
+        húsvét nyolcada.
+      </li>
+      <li>
+        <strong>GY1 V1</strong>: temetési és rituális mise mondható; votív
+        vagy különféle alkalmakra szóló mise csak az ordinárius rendeletére
+        vagy engedélyével, súlyosabb szükség idején. Ilyenek az ünnepek, a
+        karácsonyi idő és az évközi idő vasárnapjai.
+      </li>
+      <li>
+        <strong>GY2 V1</strong>: gyászmise végezhető a halálhír vétele után,
+        az eltemetés alkalmával vagy az első évfordulón; rituális mise
+        mondható; votív vagy különféle alkalmakra szóló mise az ordinárius
+        engedélyével. Ilyenek advent köznapjai december 17. és 24. között, a
+        karácsony nyolcada alatti köznapok és nagyböjt köznapjai.
+      </li>
+      <li>
+        <strong>GY2 V2</strong>: gyászmise ugyanúgy, mint fent; votív és
+        különféle alkalmakra szóló mise komoly igény vagy lelkipásztori érdek
+        alapján, a templomigazgató vagy a miséző pap megítélése szerint.
+        Ilyenek a (kötelező) emléknapok, advent köznapjai december 16-ig, a
+        karácsonyi idő köznapjai január 2-től és a húsvéti idő köznapjai.
+      </li>
+      <li>
+        <strong>GY3 V3</strong>: megemlékező gyászmisék is végezhetők, a
+        votív és különféle alkalmakra szóló misék szabadon vehetők. Ilyenek
+        az évközi idő köznapjai.
+      </li>
+    </ul>
 
     <h2>Kövesd RSS-en</h2>
     <p>

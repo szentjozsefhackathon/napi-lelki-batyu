@@ -22,6 +22,11 @@ export interface Datum {
    *  szövegeit vesszük. A generátor (lib.data_transformer
    *  .determineAnticipatedMass) számolja, a frontend csak megjeleníti. */
   anticipatedMass: "vigília" | "másnap" | null;
+  /** A nap GY/V jelölése a nyomtatott direktórium szerint (T-17): `gy` a
+   *  gyászmise, `v` a rituális/votív/különféle alkalmakra szóló misék
+   *  szintje, 0-3. A generátor (lib.gyv_processor) számolja, a frontend
+   *  csak megjeleníti. */
+  massRules: { gy: number; v: number } | null;
 }
 
 /** Egyetlen comunia-bejegyzés (lásd a terv "Ismert korlát" szakaszát). */

@@ -16,7 +16,7 @@ import NapLink from "./NapLink.astro";
 import BunbanatJel from "./BunbanatJel.astro";
 import ProPopuloJel from "./ProPopuloJel.astro";
 import { magyarDatumRovidenHaAzEv, rovidJelzes } from "../lib/format";
-import { rangSzoveg, szinHatter, szinSzegelyKell } from "../lib/liturgikus";
+import { gyvCim, rangSzoveg, szinHatter, szinSzegelyKell } from "../lib/liturgikus";
 import { olvasmanyHelyekTomoren, olvasmanyokReszek, vanErdemiKulonbseg } from "../lib/parts";
 import { unneplesSlugok } from "../lib/unnep";
 import { addNap, datumIso, parseIso } from "../lib/datum";
@@ -167,6 +167,17 @@ const holnapNev = holnapIso ? napAdat(holnapIso)?.celebration[0]?.name : undefin
     <small>
       {nap.celebration[0].volumeOfBreviary}. kötet, {nap.celebration[0].weekOfPsalter}. zsoltáros hét
     </small>
+    {nap.date.massRules && (
+      <small class="direktorium-gyv">
+        GY{nap.date.massRules.gy} V{nap.date.massRules.v}
+        <a
+          class="csak-kepernyon"
+          href={`${base}mi-ez/#gy-v`}
+          title={gyvCim(nap.date.massRules.gy, nap.date.massRules.v)}
+          aria-label={`${gyvCim(nap.date.massRules.gy, nap.date.massRules.v)} Magyarázat a GY és V jelölésekhez.`}
+        >?</a>
+      </small>
+    )}
   </p>
 
   {eloesteSzoveg && holnapIso && holnapNev && (
@@ -243,5 +254,25 @@ const holnapNev = holnapIso ? napAdat(holnapIso)?.celebration[0]?.name : undefin
   .direktorium-zsolozsma {
     margin: var(--ter-s) 0 0;
     color: var(--tinta-halvany);
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0 var(--ter-m);
+  }
+  /* GY/V jelölés (T-17): jobbra, mint a nyomtatott direktóriumban. */
+  .direktorium-gyv {
+    white-space: nowrap;
+  }
+  .direktorium-gyv a {
+    margin-left: 0.3em;
+    padding: 0 0.3em;
+    text-decoration: none;
+    color: var(--rubrika);
+    border: 1px solid var(--szegely);
+    border-radius: 50%;
+    font-size: 0.85em;
+  }
+  .direktorium-gyv a:hover {
+    border-color: var(--rubrika);
   }
 </style>
