@@ -181,6 +181,23 @@ const jsonLd = {
       ünneplése is van, a többit egy rövid, linkelt felsorolás jelzi.
     </p>
 
+    <h2 id="api">Fejlesztőknek: nyílt adat-API</h2>
+    <p>
+      Az adatok statikus JSON-fájlokként szabadon, kulcs nélkül elérhetők
+      (a <code>https://szentjozsefhackathon.github.io/napi-lelki-batyu/</code>
+      címen):
+    </p>
+    <ul>
+      <li><a href={`${base}igenaptar.json`}><code>igenaptar.json</code></a> – a mai nap körüli időszak (30 nap múlt + 365 nap jövő)</li>
+      <li><code>ÉÉÉÉ-HH-NN.json</code> – egy adott nap minden ünnepe, olvasmányokkal</li>
+      <li><code>ÉÉÉÉ.json</code> – egy teljes naptári év</li>
+    </ul>
+    <p>
+      A mezők leírása és a további fájlok a
+      <a href={`${githubRepo}/blob/main/API.md`}>teljes API-dokumentációban</a>
+      olvashatók.
+    </p>
+
     <h2>Ki áll mögötte?</h2>
     <p>
       A Napi Lelki Batyu a <strong>Szent József Hackathon</strong>, a
