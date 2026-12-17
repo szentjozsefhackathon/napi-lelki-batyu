@@ -17,7 +17,7 @@ Tipikus használat:
 
 import copy
 import re
-from datetime import datetime
+from datetime import datetime, timedelta
 from typing import Dict, Any, List, Optional, Tuple
 
 import Levenshtein
@@ -294,6 +294,85 @@ def determineAnticipatedMass(
     if 'igília' in tomorrow_name:
         return 'vigília'
     return 'másnap'
+
+
+def localEveningNotes(days: Dict[str, Dict[str, Any]]) -> Dict[str, List[Dict[str, Any]]]:
+    """
+    Helyi (egyházmegyei, rendi) főünnepek előestéje: ha egy helyi főünnep
+    rangja nagyobb, mint az előző napé, akkor az előző nap estéjén náluk már a
+    másnapot kell venni - ez nap-szintű megjegyzésként kerül az előző napra
+    („Ferencesek: este már a másnapról: …", vigíliánál „este már vigília: …").
+
+    Az előző nap rangja: az általános ünneplései és ugyanannak a helyi
+    közösségnek az ünneplései közül a legmagasabb (a legkisebb `level`). A
+    rangok számítása az alap előestével egyezik (kisebb szám = magasabb rang),
+    de itt szigorúan nagyobb rang kell (`<`), ahogy a szabály szól.
+
+    Args:
+        days: az év napjai (ISO -> napi adat), a `celebration` listával; a
+            határnapok (év első/utolsó napja) szomszédja nincs benne, azt kihagyjuk
+
+    Returns:
+        ISO -> megjegyzés-bejegyzések listája (`id`, `title`, `short`)
+
+    Examples:
+        >>> def nap(*items):
+        ...     return {'celebration': list(items)}
+        >>> ferences = {'id': 'ofm', 'who': ['Ferencesek']}
+        >>> altalanos = {'name': 'köznap', 'level': '10', 'celebrationType': 'köznap', 'local': None}
+        >>> ferenc = {'name': 'Szent Ferenc', 'level': '4', 'celebrationType': 'főünnep', 'local': ferences}
+        >>> days = {'2026-10-03': nap(altalanos), '2026-10-04': nap(altalanos, ferenc)}
+        >>> localEveningNotes(days)['2026-10-03'][0]['short']
+        'Ferencesek: este már a másnapról: Szent Ferenc'
+        >>> localEveningNotes(days)['2026-10-03'][0]['title']
+        'Ferencesek: este már a másnapról'
+        >>> vigilia = dict(ferenc, name='Vigília - Szent Ferenc')
+        >>> localEveningNotes({'2026-10-03': nap(altalanos), '2026-10-04': nap(vigilia)})['2026-10-03'][0]['short']
+        'Ferencesek: este már vigília: Vigília - Szent Ferenc'
+        >>> templom = dict(ferenc, name='Szeged: A székesegyház felszentelése', local={'id': 'sz', 'who': ['Szeged']})
+        >>> localEveningNotes({'2026-10-03': nap(altalanos), '2026-10-04': nap(templom)})['2026-10-03'][0]['short']
+        'Szeged: este már a másnapról: A székesegyház felszentelése'
+        >>> erosebb = dict(altalanos, level='3')
+        >>> localEveningNotes({'2026-10-03': nap(erosebb), '2026-10-04': nap(ferenc)})
+        {}
+        >>> emlek = dict(ferenc, celebrationType='emléknap', level='10')
+        >>> localEveningNotes({'2026-10-03': nap(altalanos), '2026-10-04': nap(emlek)})
+        {}
+    """
+    out: Dict[str, List[Dict[str, Any]]] = {}
+    for iso, day in days.items():
+        previous_iso = (datetime.strptime(iso, '%Y-%m-%d') - timedelta(days=1)).strftime('%Y-%m-%d')
+        previous_day = days.get(previous_iso)
+        if previous_day is None:
+            continue
+        seen = set()
+        for celebration in day['celebration']:
+            local = celebration.get('local')
+            if not local or celebration.get('celebrationType') != 'főünnep':
+                continue
+            previous_level = min(
+                (int(c['level']) for c in previous_day['celebration']
+                 if not c.get('local') or c['local'].get('id') == local.get('id')),
+                default=None,
+            )
+            if previous_level is None or int(celebration['level']) >= previous_level:
+                continue
+            who = ', '.join(local.get('who') or [])
+            name = str(celebration.get('name') or '')
+            kind = 'vigília' if 'igília' in name else 'a másnapról'
+            # Sok helyi név már a közösség nevével kezdődik („Szombathely: A székesegyház…")
+            shown_name = name[len(who) + 1:].lstrip() if who and name.startswith(f"{who}:") else name
+            lead = f"{who}: este már {kind}" if who else f"Este már {kind}"
+            full = f"{lead}: {shown_name}"
+            if full in seen:
+                continue
+            seen.add(full)
+            # A naptár nézet a `title`-t, a direktórium-kártya a `short`-ot mutatja:
+            # a naptárban elég a rövid forma (név nélkül), a kártyán a teljes.
+            out.setdefault(previous_iso, []).append(
+                {'id': f"eloeste-{previous_iso}-{local.get('id')}-{name}", 'title': lead, 'short': full}
+            )
+    return out
 
 
 def transformCelebration(celebration: Dict[str, Any], day: Dict[str, Any]) -> Dict[str, Any]:

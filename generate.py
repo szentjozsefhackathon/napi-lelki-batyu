@@ -467,6 +467,9 @@ def generateLelkiBatyuk(year: int) -> dict:
     for iso, entries in shift_notes.items():
         if iso in lelki_batyuk:
             lelki_batyuk[iso]['notes'].extend(entries)
+    # Helyi főünnepek előestéje: az előző nap megjegyzései közé
+    for iso, entries in data_transformer.localEveningNotes(lelki_batyuk).items():
+        lelki_batyuk[iso]['notes'].extend(entries)
 
     # G. Napi fájlok mentése (a napi_batyuk/ mappába, elkülönítve a
     # static/ "nagy" évi összesítőitől) - csak most, az előeste-jelző
