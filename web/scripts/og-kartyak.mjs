@@ -19,7 +19,7 @@
  * copy-data.mjs - minden `npm run dev`/`build` előtt újragenerál.
  */
 
-import { readdirSync, readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import satori from "satori";
@@ -269,6 +269,276 @@ function kartyaFa({ datum, cim, teaser, ref, tovabbiNevek = [], labSzoveg }) {
   );
 }
 
+// --- T-19: állandó, kulcsszavas kártyák (alap = címlap és "Mi ez?", naptár,
+// heti nézet) - lásd plans/2026-12-17-og-kartyak-t19.md ---
+
+const MARKA = "Napi Lelki Batyu";
+
+// Lásd web/src/lib/liturgikus.ts (EGYSZINU/OSZTOTT_SZIN) - szándékosan
+// duplikálva, ugyanazon okból, mint az ablak-konstansok fent.
+const EGYSZINU = { 1: "#d80707", 2: "#ffffff", 3: "#186420", 4: "#800080", 5: "#f485ba", 6: "#000000" };
+// Osztott színeknél (7, 8, 9) a sávban és a pontban az első fele látszik.
+const OSZTOTT_ELSO_FELE = { 7: 4, 8: 4, 9: 5 };
+
+function szinKod(colorId) {
+  const id = OSZTOTT_ELSO_FELE[colorId] ?? Number(colorId);
+  return EGYSZINU[id] ?? SZIN.szegely;
+}
+
+// Lásd web/src/lib/liturgikus.ts rangRovid() - a "tetszés szerinti emléknap"
+// kisbetűs "e", a többi nagybetűs.
+const RANG_ROVID = { "főünnep": "FÜ", "ünnep": "Ü", "emléknap": "E", "tetszés szerinti emléknap": "e" };
+
+const NAP_ROVID = ["V", "H", "K", "Sze", "Cs", "P", "Szo"];
+
+// A színsáv alatti időszak-feliratok (rövid alak, hogy a keskeny szakaszokra is
+// kiférjen); amelyiknek nincs (nagyhét, szent három nap), az címke nélkül marad.
+const IDOSZAK_CIMKE = {
+  "adventi idő": "advent",
+  "karácsonyi idő": "karácsony",
+  "karácsony nyolcada": "karácsony",
+  "évközi idő": "évközi",
+  "nagyböjti idő": "nagyböjt",
+  "húsvéti idő": "húsvét",
+  "húsvét nyolcada": "húsvét",
+};
+
+const napGyorsitotar = new Map();
+function napOlvasas(iso) {
+  if (!napGyorsitotar.has(iso)) {
+    const utvonal = path.join(napiBatyukDir, `${iso}.json`);
+    napGyorsitotar.set(iso, existsSync(utvonal) ? JSON.parse(readFileSync(utvonal, "utf-8")) : null);
+  }
+  return napGyorsitotar.get(iso);
+}
+
+function addNapUtc(iso, n) {
+  const d = new Date(`${iso}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
+}
+
+function hetVasarnapja(iso) {
+  return addNapUtc(iso, -new Date(`${iso}T00:00:00Z`).getUTCDay());
+}
+
+/** Egymás utáni, azonos kulcsú elemek összevonva: [{ kulcs, nap }]. */
+function csoportosit(lista, kulcsFn) {
+  const eredmeny = [];
+  for (const elem of lista) {
+    const kulcs = kulcsFn(elem);
+    const utolso = eredmeny[eredmeny.length - 1];
+    if (utolso && utolso.kulcs === kulcs) utolso.nap++;
+    else eredmeny.push({ kulcs, nap: 1 });
+  }
+  return eredmeny;
+}
+
+function datumTartomany(elsoIso, utolsoIso) {
+  const [e1, h1, n1] = elsoIso.split("-").map(Number);
+  const [, h2, n2] = utolsoIso.split("-").map(Number);
+  return h1 === h2
+    ? `${e1}. ${HONAPOK[h1 - 1]} ${n1}–${n2}.`
+    : `${e1}. ${HONAPOK[h1 - 1]} ${n1} – ${HONAPOK[h2 - 1]} ${n2}.`;
+}
+
+const nagyKezdobetu = (szoveg) => szoveg.charAt(0).toUpperCase() + szoveg.slice(1);
+
+/** Lásd web/src/lib/hetek.ts hetiCimkek(): a hét első napjának időszaka és
+ *  hete, majd minden időszakváltás neve. */
+function hetiCimke(napok) {
+  const cimkek = [];
+  let elozo = null;
+  napok.forEach((nap, i) => {
+    const cel = nap.celebration[0];
+    if (cel.seasonText === elozo) return;
+    elozo = cel.seasonText;
+    cimkek.push(
+      i === 0 ? nagyKezdobetu(`${cel.seasonText} ${cel.week ? `${cel.week}. ` : ""}hete`) : nagyKezdobetu(cel.seasonText),
+    );
+  });
+  return cimkek.join(" · ");
+}
+
+const szoveg = (tartalom, stilus) =>
+  el("div", { style: { display: "flex", width: "1020px", ...stilus } }, tartalom);
+
+/** Az új kártyák közös kerete: ugyanaz a papír és szegély, de kisebb felső-alsó
+ *  margó, hogy a több szöveg is elférjen. A kártyák a láblécük (kulcsszavak)
+ *  előtt egy `flexGrow: 1` elemet tesznek, ami az aljára tolja. */
+function keret(...gyerekek) {
+  return el(
+    "div",
+    {
+      style: {
+        width: "1200px",
+        height: "630px",
+        boxSizing: "border-box",
+        display: "flex",
+        flexDirection: "column",
+        justifyContent: "flex-start",
+        padding: "64px 90px",
+        background: SZIN.papir,
+        fontFamily: "EB Garamond",
+        border: `2px solid ${SZIN.szegely}`,
+      },
+    },
+    ...gyerekek,
+  );
+}
+
+/** Kulcsszó-sor: piros pontokkal elválasztva, tördelődik. */
+function kulcsszoSor(szavak) {
+  return el(
+    "div",
+    {
+      style: { display: "flex", flexWrap: "wrap", alignItems: "baseline", width: "1020px", fontSize: 28, marginTop: 20 },
+    },
+    ...szavak.flatMap((szo, i) => [
+      i > 0 ? el("div", { style: { color: SZIN.rubrika, marginRight: 10 } }, "•") : null,
+      el("div", { style: { color: SZIN.tintaHalvany, marginRight: 10 } }, szo),
+    ]),
+  );
+}
+
+const lab = (szavak) => kulcsszoSor([...szavak, MARKA]);
+
+/** Szöveges kártya: a címlap és minden olyan oldal, aminek nincs saját képe. */
+function alapKartyaFa() {
+  return keret(
+    szoveg("Katolikus igenaptár", { color: SZIN.rubrika, fontSize: 32, textTransform: "uppercase", letterSpacing: 2 }),
+    szoveg("Napi evangélium és szentmise-olvasmányok", {
+      color: SZIN.rubrika,
+      fontSize: 52,
+      lineHeight: 1.2,
+      textTransform: "uppercase",
+      letterSpacing: 1,
+      marginTop: 18,
+    }),
+    szoveg(
+      "Minden napra az evangélium, a szentírási olvasmányok és a szentmise szövegei egy helyen. Ingyenes, nyílt forráskódú.",
+      { color: SZIN.tinta, fontSize: 44, lineHeight: 1.3, marginTop: 34 },
+    ),
+    el("div", { style: { display: "flex", flexGrow: 1 } }),
+    lab(["evangélium", "olvasmányok", "szentmise", "liturgikus színek", "igenaptár"]),
+  );
+}
+
+/** Naptár-kártya: az év napjai az első ünneplés liturgikus színében, alatta az időszakok. */
+function naptarKartyaFa({ ev, napok }) {
+  // Az emléknapok piros csíkjai zajossá tennék a sávot: a napot az első nem
+  // emléknapi ünneplés színe jelöli (ha nincs ilyen, az első).
+  const napSzine = (nap) => {
+    const fo = nap.celebration.find((c) => !/emléknap/i.test(c.celebrationType ?? "")) ?? nap.celebration[0];
+    return szinKod(fo.colorId);
+  };
+  const sav = csoportosit(napok, napSzine);
+  const cimkek = csoportosit(napok, (nap) => IDOSZAK_CIMKE[nap.celebration[0].seasonText] ?? "");
+  const napSzelesseg = 1020 / napok.length;
+  return keret(
+    szoveg("Liturgikus naptár", { color: SZIN.rubrika, fontSize: 32, textTransform: "uppercase", letterSpacing: 2 }),
+    szoveg(`${ev}. évi liturgikus naptár`, { color: SZIN.tinta, fontSize: 56, lineHeight: 1.2, marginTop: 14 }),
+    szoveg("Minden nap ünnepe, liturgikus színe és olvasmányhelyei egy helyen.", {
+      color: SZIN.tintaHalvany,
+      fontSize: 32,
+      lineHeight: 1.35,
+      marginTop: 16,
+    }),
+    el(
+      "div",
+      { style: { display: "flex", width: "1020px", height: "64px", marginTop: 28, border: `1px solid ${SZIN.szegely}` } },
+      ...sav.map((szakasz) =>
+        el("div", { style: { display: "flex", flexGrow: szakasz.nap, flexBasis: 0, background: szakasz.kulcs } }),
+      ),
+    ),
+    el(
+      "div",
+      { style: { display: "flex", width: "1020px", marginTop: 8 } },
+      ...cimkek.map((szakasz) =>
+        el(
+          "div",
+          {
+            style: {
+              display: "flex",
+              justifyContent: "center",
+              flexGrow: szakasz.nap,
+              flexBasis: 0,
+              overflow: "hidden",
+              whiteSpace: "nowrap",
+              fontSize: 24,
+              color: SZIN.tintaHalvany,
+            },
+          },
+          // Csak akkor írjuk ki, ha a felirat kifér a szakaszba
+          szakasz.kulcs && szakasz.nap * napSzelesseg >= szakasz.kulcs.length * 12 + 10 ? szakasz.kulcs : null,
+        ),
+      ),
+    ),
+    el("div", { style: { display: "flex", flexGrow: 1 } }),
+    lab(["ünnepek", "liturgikus színek", "olvasmányhelyek"]),
+  );
+}
+
+/** Heti kártya: a hét napjai egy kis direktóriumként (szín-pont, név, rang). */
+function hetiKartyaFa({ napok }) {
+  const sorok = napok.map((nap) => {
+    const cel = nap.celebration[0];
+    return {
+      nap: NAP_ROVID[Number(nap.date.dayofWeek)],
+      szin: szinKod(cel.colorId),
+      nev: Number(cel.level) < 7 ? cel.name.toUpperCase() : cel.name,
+      rang: RANG_ROVID[cel.celebrationType] ?? "",
+    };
+  });
+  return keret(
+    szoveg(datumTartomany(napok[0].date.ISO, napok[napok.length - 1].date.ISO), {
+      color: SZIN.rubrika,
+      fontSize: 32,
+      textTransform: "uppercase",
+      letterSpacing: 2,
+    }),
+    szoveg(hetiCimke(napok), { color: SZIN.rubrika, fontSize: 42, textTransform: "uppercase", letterSpacing: 1, marginTop: 8 }),
+    ...sorok.map((sor) =>
+      el(
+        "div",
+        { style: { display: "flex", alignItems: "center", width: "1020px", fontSize: 29, marginTop: 8 } },
+        el("div", {
+          style: {
+            width: "22px",
+            height: "22px",
+            borderRadius: "11px",
+            background: sor.szin,
+            border: `1px solid ${SZIN.tintaHalvany}`,
+            marginRight: "16px",
+          },
+        }),
+        el("div", { style: { display: "flex", width: "64px", color: SZIN.tintaHalvany } }, sor.nap),
+        el(
+          "div",
+          {
+            style: {
+              display: "block",
+              width: "800px",
+              overflow: "hidden",
+              whiteSpace: "nowrap",
+              textOverflow: "ellipsis",
+              color: SZIN.tinta,
+            },
+          },
+          sor.nev,
+        ),
+        el(
+          "div",
+          { style: { display: "flex", width: "92px", justifyContent: "flex-end", color: SZIN.rubrika } },
+          sor.rang,
+        ),
+      ),
+    ),
+    el("div", { style: { display: "flex", flexGrow: 1 } }),
+    lab(["direktórium", "olvasmányrend"]),
+  );
+}
+
 async function pngKeszitese(tree) {
   const svg = await satori(tree, {
     width: 1200,
@@ -289,6 +559,22 @@ async function main() {
   // teljes ablakot. Csak ezt az egy napot írja ki, az alap/archív
   // kártyát nem érinti.
   const csakEzAzIso = process.argv[2];
+  // Gyors ellenőrzés az új kártyákra: `alap`, `naptar-2027`, `het-2026-12-13`
+  if (csakEzAzIso === "alap") {
+    await alapKiirasa();
+    console.log("Kész: alap.png");
+    return;
+  }
+  if (/^naptar-\d{4}$/.test(csakEzAzIso ?? "")) {
+    await naptarKiirasa(csakEzAzIso.slice(7));
+    console.log(`Kész: ${csakEzAzIso}.png`);
+    return;
+  }
+  if (/^het-\d{4}-\d{2}-\d{2}$/.test(csakEzAzIso ?? "")) {
+    await hetiKiirasa(csakEzAzIso.slice(4));
+    console.log(`Kész: ${csakEzAzIso}.png`);
+    return;
+  }
   if (csakEzAzIso) {
     const nap = JSON.parse(readFileSync(path.join(napiBatyukDir, `${csakEzAzIso}.json`), "utf-8"));
     const { datum, cim, teaser, ref, tovabbiNevek } = kartyaSzoveg(nap, kiemelesek);
@@ -318,18 +604,22 @@ async function main() {
     szamlalo++;
   }
 
-  // Alap kártya (lapspecifikus kép nélküli oldalakhoz, pl. naptár, heti
-  // nézet, "Mi ez?" lap).
-  const alapPng = await pngKeszitese(
-    kartyaFa({
-      datum: "Minden napra",
-      cim: "Napi evangélium és szentmise-olvasmányok",
-      teaser: "Add nekem, Uram, a te igédet mindennapi kenyérül.",
-      ref: null,
-      labSzoveg: "Napi Lelki Batyu",
-    }),
-  );
-  writeFileSync(path.join(kimenetDir, "alap.png"), alapPng);
+  // Alap kártya (T-19): a címlap és minden lapspecifikus kép nélküli oldal
+  // ("Mi ez?" stb.) - szöveges, kulcsszavas.
+  await alapKiirasa();
+
+  // Naptár-kártya évenként, heti kártya hetenként (T-19)
+  const evek = [...new Set(fajlok.map((f) => f.slice(0, 4)))].filter((e) => /^\d{4}$/.test(e));
+  for (const ev of evek) await naptarKiirasa(ev);
+
+  const hetek = new Set();
+  // Minden héthez, aminek van oldala (nem csak az ablakhoz): a képek kicsik
+  // és gyorsan készülnek, a hiányzó kép viszont 404-es og:image lenne.
+  for (const fajlnev of fajlok) {
+    const iso = fajlnev.replace(/\.json$/, "");
+    if (/^\d{4}-\d{2}-\d{2}$/.test(iso)) hetek.add(hetVasarnapja(iso));
+  }
+  for (const vasarnap of hetek) await hetiKiirasa(vasarnap);
 
   // Archív-kártya (a gördülő ablakból kiöregedett napi lapokhoz - lásd a
   // SEO-terv 6. szakaszát): egyetlen közös, támogató hangvételű kép.
@@ -344,7 +634,30 @@ async function main() {
   );
   writeFileSync(path.join(kimenetDir, "archiv.png"), archivPng);
 
-  console.log(`Igekártyák kész: ${szamlalo} napi kép (${ablakEleje}..${ablakVege}) + alap + archív.`);
+  console.log(
+    `Igekártyák kész: ${szamlalo} napi kép (${ablakEleje}..${ablakVege}) + alap + archív + ` +
+      `${evek.length} naptár + ${hetek.size} heti kép.`,
+  );
+}
+
+async function alapKiirasa() {
+  writeFileSync(path.join(kimenetDir, "alap.png"), await pngKeszitese(alapKartyaFa()));
+}
+
+async function naptarKiirasa(ev) {
+  const napok = [];
+  for (let iso = `${ev}-01-01`; iso.startsWith(`${ev}-`); iso = addNapUtc(iso, 1)) {
+    const nap = napOlvasas(iso);
+    if (nap) napok.push(nap);
+  }
+  if (napok.length === 0) return;
+  writeFileSync(path.join(kimenetDir, `naptar-${ev}.png`), await pngKeszitese(naptarKartyaFa({ ev, napok })));
+}
+
+async function hetiKiirasa(vasarnap) {
+  const napok = [0, 1, 2, 3, 4, 5, 6].map((n) => napOlvasas(addNapUtc(vasarnap, n))).filter(Boolean);
+  if (napok.length === 0) return;
+  writeFileSync(path.join(kimenetDir, `het-${vasarnap}.png`), await pngKeszitese(hetiKartyaFa({ napok })));
 }
 
 main().catch((err) => {
