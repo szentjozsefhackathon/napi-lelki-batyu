@@ -450,8 +450,7 @@ def loadLocalSolemnities(year: int) -> Dict[str, Dict[str, Any]]:
 
 # short_title -> a readings/ mappa alatti fájlnév, ahol az adott
 # típusú tételek KÖZÖS (katalógusbeli) szövegei egy helyen állnak -
-# lásd plans/2026-12-09-kozos-szovegek-hivatkozassal.md "Kiterjesztés
-# prefációra" szakaszát: ez a nyilvántartás teszi a mechanizmust más
+# ez a nyilvántartás teszi a mechanizmust más
 # short_title-ekre (pl. "prefáció") is bővíthetővé, kódmódosítás
 # nélkül - csak egy sort kell ide felvenni, és el kell készíteni a
 # saját katalógus-fájlt.

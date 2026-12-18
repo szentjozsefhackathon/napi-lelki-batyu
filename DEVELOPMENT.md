@@ -206,7 +206,7 @@ szerepel - `{pápa}`, `{püspök}`, `{elhunyt}`, `{szent}`. Az 1. fázisban
 kimenet emiatt (a kanonikus-választás közben javított elírásokat
 leszámítva) a migráció előttivel megegyezik; egy későbbi 2. fázis fogja
 ténylegesen kitölteni őket (vagy pirosan megjeleníteni, ha nem tölthetők
-ki - lásd `plans/2026-12-09-kozos-szovegek-hivatkozassal.md`).
+ki).
 
 A mechanizmus más `short_title`-re (pl. "prefáció") is bővíthető: csak egy
 sor a `data_loader.MEGOSZTOTT_KATALOGUS_FAJLOK` nyilvántartásban, és egy

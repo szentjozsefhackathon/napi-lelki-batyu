@@ -218,8 +218,7 @@ def determineAnticipatedMass(
 ) -> Optional[str]:
     """
     Megállapítja, hogy a mai nap ESTI szentmiséjén már a holnapi ünneplést
-    kell-e venni ("előeste") - lásd a terv "A szabály" szakaszát
-    (`plans/2026-12-09-eloesti-misek-jelzese.md`, T-14).
+    kell-e venni ("előeste") (T-14).
 
     Előeste csak a főünnepeket és a vasárnapokat illeti (saját első esti
     dicséretük/vesperásuk van), és csak akkor, ha a holnapi ünneplés

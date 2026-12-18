@@ -52,8 +52,7 @@ const osszes = [
 // belsejében, hogy ne ismétlődjön ünneplésenként.
 const dayOfPenance = nap.celebration[0].dayOfPenance;
 const datumSzoveg = magyarDatumRovidenHaAzEv(nap.date.ISO, maBuildkor().getFullYear());
-// A nap megjegyzéseinek RÖVID üzenete (readings/megjegyzesek.json, lásd
-// plans/2026-12-16-megjegyzes-rendszer.md) - a hosszú szöveg csak a napi
+// A nap megjegyzéseinek RÖVID üzenete (readings/megjegyzesek.json) - a hosszú szöveg csak a napi
 // lapon és a címlapon jelenik meg (Megjegyzes.astro).
 const rovidMegjegyzesek = nap.notes.filter((megjegyzes) => megjegyzes.short);
 

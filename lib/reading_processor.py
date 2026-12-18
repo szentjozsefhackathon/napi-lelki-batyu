@@ -111,7 +111,7 @@ def inheritSundayMisePropers(
     return True
 
 
-# Megemlékezés (T-10, lásd plans/2026-12-18-megemlekezes-t10.md): dec. 17-24-én,
+# Megemlékezés (T-10): dec. 17-24-én,
 # karácsony nyolcadában és nagyböjtben a szentek emléknapjai nem ünnepelhetők,
 # csak megemlékezésül vehető a napi kollekta helyett a szent kollektája.
 COMMEMORATION_TYPE = 'megemlékezésül'

@@ -4,8 +4,7 @@ calendar_shifts - elmaradó és áthelyezett ünneplések (T-11, T-22).
 Ütközéskor egy dátumhoz kötött ünneplés vagy elmarad abban az évben, vagy
 áthelyeződik a törzsnapjától legfeljebb MAX_SHIFT nappal később (csak előre).
 A törzsnapot nem kézi listából vesszük: az a nap, ahol az ünneplés a legtöbb
-évben áll. Rangot nem számolunk, csak összevetünk (lásd
-plans/2026-12-17-elmarado-es-athelyezett-unneplesek.md).
+évben áll. Rangot nem számolunk, csak összevetünk.
 
 Egy naptár (az alap vagy egy rendi) évenként: {év: {iso: [nyers ünneplés]}}.
 """

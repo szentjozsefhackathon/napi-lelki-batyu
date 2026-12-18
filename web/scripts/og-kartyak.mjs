@@ -270,7 +270,7 @@ function kartyaFa({ datum, cim, teaser, ref, tovabbiNevek = [], labSzoveg }) {
 }
 
 // --- T-19: állandó, kulcsszavas kártyák (alap = címlap és "Mi ez?", naptár,
-// heti nézet) - lásd plans/2026-12-17-og-kartyak-t19.md ---
+// heti nézet) ---
 
 const MARKA = "Napi Lelki Batyu";
 

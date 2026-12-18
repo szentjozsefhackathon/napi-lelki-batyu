@@ -1,5 +1,5 @@
 """
-GY/V processzor (T-17, lásd plans/2026-12-17-gyv-jelolesek.md).
+GY/V processzor (T-17).
 
 A nyomtatott direktórium minden napnál megadja, milyen gyászmise (GY) és
 milyen rituális / különféle alkalmakra szóló / votív mise (V) mondható.

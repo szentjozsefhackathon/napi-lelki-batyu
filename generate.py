@@ -176,8 +176,7 @@ def generateLelkiBatyuk(year: int) -> dict:
             order_calendars.append((order, calendar, neighbours))
     order_counts = {order['id']: 0 for order, _, _ in order_calendars}
 
-    # Elmaradó és áthelyezett ünneplések (T-11, T-22; lásd
-    # plans/2026-12-17-elmarado-es-athelyezett-unneplesek.md): az alap és a
+    # Elmaradó és áthelyezett ünneplések (T-11, T-22): az alap és a
     # rendi naptárak összevetése a szomszédos évekkel. A törzsnap olvasmányait
     # kapja az áthelyezett ünneplés (movedRaw), az eltérések a date.celebrationShifts-be kerülnek.
     base_calendars = {}
@@ -387,7 +386,7 @@ def generateLelkiBatyuk(year: int) -> dict:
             # olvasmányok keresése UTÁN kerül a parts/parts2 elejére
             data_transformer.addLocalInfoPart(celebration)
 
-            # 12c. Megemlékezés (T-10, lásd plans/2026-12-18-megemlekezes-t10.md):
+            # 12c. Megemlékezés (T-10):
             # nagyböjtben, dec. 17-24-én és karácsony nyolcadában az emléknap
             # csak megemlékezésül vehető - ez az utolsó lépés, mert a rang
             # alapján dolgozó lépések (gloria, credo, bűnbánat) már lefutottak
@@ -406,7 +405,7 @@ def generateLelkiBatyuk(year: int) -> dict:
                 )
                 evkozi_vasarnap_neve = celebration.get('name')
 
-        # D2. GY/V jelölés (T-17, lásd plans/2026-12-17-gyv-jelolesek.md):
+        # D2. GY/V jelölés (T-17):
         # a NAP jellemzője (mint a proPopulo), a nap első ünneplése adja.
         lelki_batyu['date']['massRules'] = gyv_processor.main(
             lelki_batyu['celebration'][0]
@@ -432,8 +431,7 @@ def generateLelkiBatyuk(year: int) -> dict:
                 f"A rendi naptár azonos az alap naptárral, jó fájl lett elmentve? ({order_id}, {year})")
 
     # F. Előeste-jelző (date.anticipatedMass, T-14) - lásd a terv
-    # "A szabály" és "Generátor-mező" szakaszát
-    # (plans/2026-12-09-eloesti-misek-jelzese.md). Ehhez minden napnál a
+    # "A szabály" és "Generátor-mező" szakaszát. Ehhez minden napnál a
     # KÖVETKEZŐ nap első ünneplése kell, ezért csak most, a teljes év
     # feldolgozása UTÁN számolható - nem fér bele a fenti per-napos
     # ciklusba, ahol a holnap még nincs feldolgozva.
@@ -481,7 +479,7 @@ def generateLelkiBatyuk(year: int) -> dict:
     for iso in sorted_isos:
         lelki_batyuk[iso]['date']['celebrationShifts'] = shift_entries.get(iso, [])
 
-    # F2. Megjegyzések (T-12, lásd plans/2026-12-16-megjegyzes-rendszer.md):
+    # F2. Megjegyzések (T-12):
     # nap-szintű `notes` lista minden naphoz. Szintén a teljes év
     # feldolgozása UTÁN, mert a horgony-napok (pl. nagyböjt 4. vasárnapja)
     # kereséséhez az egész év olvasmánykódjai kellenek.

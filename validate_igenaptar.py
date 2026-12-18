@@ -84,7 +84,7 @@ _CONTEXT_PREFIX_PATTERN = re.compile(r"^(\d{4}-\d{2}-\d{2}): (.*)$")
 # web/src/lib/parts.ts (MISE_TETELEK, OLVASMANYOK_TETELEK,
 # HIVEK_KONYORGESE_CIM) és web/src/components/InfoResz.astro ("info", a
 # napi címlapon). Ha ez a lista és a TS-oldali fehérlisták szétcsúsznak,
-# ezt a listát is frissíteni kell - lásd RR-23 a todolistben. Az
+# ezt a listát is frissíteni kell. Az
 # "életrajz" NEM kell ide: azt a generátor (part_processor.remove_biography)
 # már a generálás során kiveszi, sosem kerül a napi_batyuk/ kimenetbe.
 RENDERELT_SHORT_TITLEK = {
@@ -116,7 +116,7 @@ def collect_uncovered_short_titles(napi_batyuk_dir: str) -> List[Tuple[str, int,
     """
     A generált napi_batyuk/*.json fájlokban előforduló, a frontend egyik
     fehérlistája (RENDERELT_SHORT_TITLEK) által sem lefedett short_title-ek
-    összegyűjtése - lásd RR-23 a plans/2016-12-06-todolist.md-ben. A null
+    összegyűjtése. A null
     short_title is idetartozik ("(nincs short_title)" címkével).
 
     Args:
@@ -698,7 +698,7 @@ def validate_igenaptar(igenaptar_path: str, schema_path: str, napi_batyuk_dir: s
         error_count += 1
 
     # 8. short_title-fedettség ellenőrzése (tisztán informatív, nem
-    # befolyásolja az error_count-ot - lásd RR-23 a todolistben)
+    # befolyásolja az error_count-ot)
     print_short_title_coverage_summary(napi_batyuk_dir)
 
     # 9. Legutóbbi generate.py-futás figyelmeztetéseinek összefoglalása
@@ -766,8 +766,7 @@ def find_local_celebration_problems(igenaptar_data: Dict[str, Any]) -> List[str]
 
 def find_shift_problems(igenaptar_data: Dict[str, Any]) -> List[str]:
     """
-    Az elmaradó és áthelyezett ünneplések (`date.celebrationShifts`, T-11/T-22,
-    lásd plans/2026-12-17-elmarado-es-athelyezett-unneplesek.md). Egy
+    Az elmaradó és áthelyezett ünneplések (`date.celebrationShifts`, T-11/T-22). Egy
     „áthelyezve” bejegyzés a törzsnapon áll, és:
     - a `movedTo` a törzsnaptól 1–MAX_SHIFT nappal később van;
     - a célnapon van ilyen nevű ünneplés.
@@ -815,7 +814,7 @@ def find_shift_problems(igenaptar_data: Dict[str, Any]) -> List[str]:
 
 def find_commemoration_problems(igenaptar_data: Dict[str, Any]) -> List[str]:
     """
-    A megemlékezések szabályai (T-10, lásd plans/2026-12-18-megemlekezes-t10.md):
+    A megemlékezések szabályai (T-10):
     - nagyböjtben, dec. 17-24-én és karácsony nyolcadában nincs "emléknap" vagy
       "tetszés szerinti emléknap" típusú ünneplés (megemlékezésül van helyette);
     - "megemlékezésül" csak ezekben az időszakokban van;
