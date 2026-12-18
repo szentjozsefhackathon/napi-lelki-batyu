@@ -48,7 +48,8 @@
             "parts": [
                 {
                     "short_title": "kezdőének",
-                    "text": "2022-es Misekönyv 140. oldal<br>\nA pásztorok sietve útra keltek,\ns megtalálták Máriát, Józsefet,\nés a jászolban fekvő Kisdedet! \n(Lk 2,16)",
+                    "ref": "Lk 2,16",
+                    "text": "A pásztorok sietve útra keltek,\ns megtalálták Máriát, Józsefet,\nés a jászolban fekvő Kisdedet!",
                     "title": null
                 },
                 {
@@ -136,7 +137,8 @@
                 },
                 {
                     "short_title": "áldozási ének",
-                    "text": "A mi Istenünk megjelent a földön,\nés beszélgetett az emberekkel. \n(Bár 3,38)\n",
+                    "ref": "Bár 3,38",
+                    "text": "A mi Istenünk megjelent a földön,\nés beszélgetett az emberekkel.",
                     "title": null
                 },
                 {
@@ -190,11 +192,19 @@
                     "title": "Helyi ünneplés",
                     "text": "Egri Főegyházmegye: Szent János apostol és evangélista, a főegyházmegye védőszentje; főünnep."
                 },
-                {
-                    "short_title": "kezdőének",
-                    "text": "Ő az a János, aki az utolsó vacsorán az Úr mellett foglalt helyet.\nBoldog apostol, mert megnyíltak előtte a mennyország titkai,\nés az egész földkerekségen hirdette az örök élet igéit.\n<br><br><i>Vagy:</i><br>\nSzólásra nyitotta ajkát az Egyházban,\na bölcsesség és az értelem lelkével töltötte be őt az Úr,\na dicsőség ruháját adta rá. (Sir 15,5)",
-                    "title": null
-                },
+                [
+                    {
+                        "short_title": "kezdőének",
+                        "text": "Ő az a János, aki az utolsó vacsorán az Úr mellett foglalt helyet.\nBoldog apostol, mert megnyíltak előtte a mennyország titkai,\nés az egész földkerekségen hirdette az örök élet igéit.",
+                        "title": null
+                    },
+                    {
+                        "short_title": "kezdőének",
+                        "ref": "Sir 15,5",
+                        "text": "Szólásra nyitotta ajkát az Egyházban,\na bölcsesség és az értelem lelkével töltötte be őt az Úr,\na dicsőség ruháját adta rá.",
+                        "title": null
+                    }
+                ],
                 {
                     "short_title": "könyörgés",
                     "text": "Istenünk, te Szent János apostol által\nfeltártad előttünk örök Igéd rejtett titkait.\nKérünk, tedd fogékonnyá értelmünket,\nhogy megértsük,\namit ő oly kiváló bölcsességgel tanított nekünk.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké.",
@@ -269,7 +279,8 @@
                 },
                 {
                     "short_title": "áldozási ének",
-                    "text": "Az Ige testté lett, és közöttünk élt.\nMindannyian az ő teljességéből részesültünk. (Jn 1,14.16)",
+                    "ref": "Jn 1,14.16",
+                    "text": "Az Ige testté lett, és közöttünk élt.\nMindannyian az ő teljességéből részesültünk.",
                     "title": null
                 },
                 {

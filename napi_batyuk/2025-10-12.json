@@ -55,7 +55,8 @@
             "parts": [
                 {
                     "short_title": "kezdőének",
-                    "text": "Ha vétkeinket számon tartod, Uram,\nUram, ki az, aki előtted megállhat?\nÁm nálad mindig kész a megbocsájtás,\nIzrael Istene. (Zsolt 129,3-4)",
+                    "ref": "Zsolt 129,3-4",
+                    "text": "Ha vétkeinket számon tartod, Uram,\nUram, ki az, aki előtted megállhat?\nÁm nálad mindig kész a megbocsájtás,\nIzrael Istene.",
                     "title": null
                 },
                 {
@@ -130,11 +131,20 @@
                     "text": "Urunk, Istenünk, fogadd el híveid könyörgéseit\nés ezeket a felajánlott áldozati adományokat,\nhogy odaadó szolgálatunk révén\na mennyei dicsőségbe jussunk.\nKrisztus, a mi Urunk által.",
                     "title": null
                 },
-                {
-                    "short_title": "áldozási ének",
-                    "text": "A gazdagok nyomorba juthatnak és éhezhetnek; de az Urat keresők nem szenvednek hiányt\nsemmi jóban. (Vö. Zsolt 33,11)\n<br><i>Vagy</i><br>\nAmikor ismét megjelenik az Úr,\nhasonlók leszünk hozzá,\nmert úgy látjuk majd őt, amint van. (1Jn 3,2)\n",
-                    "title": null
-                },
+                [
+                    {
+                        "short_title": "áldozási ének",
+                        "ref": "Vö. Zsolt 33,11",
+                        "text": "A gazdagok nyomorba juthatnak és éhezhetnek; de az Urat keresők nem szenvednek hiányt\nsemmi jóban.",
+                        "title": null
+                    },
+                    {
+                        "short_title": "áldozási ének",
+                        "ref": "1Jn 3,2",
+                        "text": "Amikor ismét megjelenik az Úr,\nhasonlók leszünk hozzá,\nmert úgy látjuk majd őt, amint van.",
+                        "title": null
+                    }
+                ],
                 {
                     "short_title": "áldozás utáni könyörgés",
                     "text": "Kérve kérjük Fölségedet, Urunk, Istenünk,\nhogy amint Fiad szent Testével és Vérével táplálsz,\ntégy minket az isteni élet részesévé.\nKrisztus, a mi Urunk által.",

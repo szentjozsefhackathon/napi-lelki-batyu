@@ -45,7 +45,9 @@
             "parts": [
                 {
                     "short_title": "kezdőének",
-                    "text": "<i>Reggeli misén</i><br>\nÍme, elérkezett már az idők teljessége,\namikor Isten elküldte Fiát a földre. (Vö. Gal 4,4)",
+                    "cause": "Reggeli misén",
+                    "ref": "Vö. Gal 4,4",
+                    "text": "Íme, elérkezett már az idők teljessége,\namikor Isten elküldte Fiát a földre.",
                     "title": null
                 },
                 {
@@ -123,7 +125,8 @@
                 },
                 {
                     "short_title": "áldozási ének",
-                    "text": "Áldott az Úr, atyáink Istene,\nmert meglátogatta népét és megváltotta. (Lk 1,68)",
+                    "ref": "Lk 1,68",
+                    "text": "Áldott az Úr, atyáink Istene,\nmert meglátogatta népét és megváltotta.",
                     "title": null
                 },
                 {

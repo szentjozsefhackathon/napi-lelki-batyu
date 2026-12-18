@@ -39,7 +39,8 @@
             "parts": [
                 {
                     "short_title": "kezdőének",
-                    "text": "Vigadozzál, Jeruzsálem,\nés gyűljetek egybe mind, akik szeretitek őt,\nörvendjetek vigassággal, akik bánkódtatok,\nhogy ujjongjatok és elteljetek vigasztalásának tejével. \n(Vö. Iz 66,10-11)",
+                    "ref": "Vö. Iz 66,10-11",
+                    "text": "Vigadozzál, Jeruzsálem,\nés gyűljetek egybe mind, akik szeretitek őt,\nörvendjetek vigassággal, akik bánkódtatok,\nhogy ujjongjatok és elteljetek vigasztalásának tejével.",
                     "title": null
                 },
                 {
@@ -132,11 +133,29 @@
                     "page": "194",
                     "text": "Az Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható örök Isten:\nKrisztus, a mi Urunk által.\n<br>\n \nAz emberiség a sötétben tévelygett,\nde ő a hit világosságára vezette \nmegtestesülésének titka által,\nés akiket az ősbűn születésüktől szolgaságra vetett,\n–  a keresztvíz által\nIsten gyermekeivé fogadta.\n<br>\nAz ég és a föld ezért énekli néked az imádás új énekét,\nés mi is, az angyalok seregével együtt\n–  hangos szóval hirdetjük\nés vég nélkül mondjuk (zengjük):"
                 },
-                {
-                    "short_title": "áldozási ének",
-                    "text": "<i>A vakon született evangéliuma után</i><br>\nAz Úr megkente szememet:\nelmentem, megmosdottam, látni kezdtem,\nés hittem az Istenben.\n(Vö. Jn 9,11,38)\n<br>\n<br><i>A tékozló fiú evangéliuma után</i><br>\nÖrülnöd kell, fiam, \nmert testvéred halott volt, és életre kelt,\nelveszett és hazakerült. \n(Lk 15,32)\n<br>\n<br><i>Más evangélium esetén</i><br>\nJeruzsálem jól megépült város,\negybeillik annak minden része.\nOda járnak fel a törzsek, az Úr törzsei,\nhogy hálát adjanak nevednek, Urunk!\n(Vö. Zsolt 121,3-4)",
-                    "title": null
-                },
+                [
+                    {
+                        "short_title": "áldozási ének",
+                        "cause": "A vakon született evangéliuma után",
+                        "ref": "Vö. Jn 9,11,38",
+                        "text": "Az Úr megkente szememet:\nelmentem, megmosdottam, látni kezdtem,\nés hittem az Istenben.",
+                        "title": null
+                    },
+                    {
+                        "short_title": "áldozási ének",
+                        "cause": "A tékozló fiú evangéliuma után",
+                        "ref": "Lk 15,32",
+                        "text": "Örülnöd kell, fiam,\nmert testvéred halott volt, és életre kelt,\nelveszett és hazakerült.",
+                        "title": null
+                    },
+                    {
+                        "short_title": "áldozási ének",
+                        "cause": "Más evangélium esetén",
+                        "ref": "Vö. Zsolt 121,3-4",
+                        "text": "Jeruzsálem jól megépült város,\negybeillik annak minden része.\nOda járnak fel a törzsek, az Úr törzsei,\nhogy hálát adjanak nevednek, Urunk!",
+                        "title": null
+                    }
+                ],
                 {
                     "short_title": "áldozás utáni könyörgés",
                     "text": "Istenünk, te megvilágosítasz minden embert,\naki a világra születik.\nKérünk, ragyogja be szívünket kegyelmed fénye,\nhogy mindig úgy gondolkodjunk, \nahogy hozzád méltó, fölségednek kedves,\nés őszinte szívvel szeressünk téged.\nKrisztus, a mi Urunk által.\n<br><br>\nKönyörgés a népért:<br>\nVédelmezd, Urunk, a hozzád kiáltókat,\ntámogasd a gyengéket,\na halál árnyékában járókat éltesd fényeddel,\nés azokat, akiket a bajokból szelíden kimentettél,\nengedd, eljutni égi javaid birtoklására.\nKrisztus, a mi Urunk által.",

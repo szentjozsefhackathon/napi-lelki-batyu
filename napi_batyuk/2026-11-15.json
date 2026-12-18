@@ -63,7 +63,8 @@
             "parts": [
                 {
                     "short_title": "kezdőének",
-                    "text": "így szól az Úr:\nAz én gondolatom a békesség gondolata\nés nem a nyomorúságé;\nhívjatok engem, és meghallgatlak titeket,\nés hazavezetlek fogságotokból, bárhol is éltek.\n(Jer 29,11.12.14)",
+                    "ref": "Jer 29,11.12.14",
+                    "text": "így szól az Úr:\nAz én gondolatom a békesség gondolata\nés nem a nyomorúságé;\nhívjatok engem, és meghallgatlak titeket,\nés hazavezetlek fogságotokból, bárhol is éltek.",
                     "title": null
                 },
                 {
@@ -149,11 +150,20 @@
                     "text": "Kérünk, Urunk, Istenünk,\nhogy a Fölségednek bemutatott áldozati adomány\nszerezze meg nekünk a szívbéli odaadás kegyelmét,\nés vezessen el az örök életre.\nKrisztus, a mi Urunk által.",
                     "title": null
                 },
-                {
-                    "short_title": "áldozási ének",
-                    "text": "Jó nekem az Istenhez ragaszkodnom:\naz Úristenbe helyezni reményemet.\n(Zsolt 72,28)\n<br><i>Vagy</i><br>\nBizony mondom nektek,\nhogy mindazt, amit imádkozva kértek,\nhiggyétek, hogy megkapjátok,\nés akkor valóban teljesül kérésetek - mondja az Úr.\n(Mk 11,23.24)\n",
-                    "title": null
-                },
+                [
+                    {
+                        "short_title": "áldozási ének",
+                        "ref": "Zsolt 72,28",
+                        "text": "Jó nekem az Istenhez ragaszkodnom:\naz Úristenbe helyezni reményemet.",
+                        "title": null
+                    },
+                    {
+                        "short_title": "áldozási ének",
+                        "ref": "Mk 11,23.24",
+                        "text": "Bizony mondom nektek,\nhogy mindazt, amit imádkozva kértek,\nhiggyétek, hogy megkapjátok,\nés akkor valóban teljesül kérésetek - mondja az Úr.",
+                        "title": null
+                    }
+                ],
                 {
                     "short_title": "áldozás utáni könyörgés",
                     "text": "Urunk, Istenünk, magunkhoz vettük a szent áldozat ajándékait.\nAlázattal kérünk, hogy amit szent Fiad\naz ő emlékezetére cselekednünk rendelt,\nnövelje szeretetünket.\nKrisztus, a mi Urunk által.",

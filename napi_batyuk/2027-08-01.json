@@ -48,7 +48,8 @@
             "parts": [
                 {
                     "short_title": "kezdőének",
-                    "text": "Istenem, jöjj segítségemre,\nUram, siess, segíts meg engem!\nSegítőm és szabadítom te vagy,\nén Istenem, ne késlekedj! (Zsolt 69,2.6)",
+                    "ref": "Zsolt 69,2.6",
+                    "text": "Istenem, jöjj segítségemre,\nUram, siess, segíts meg engem!\nSegítőm és szabadítom te vagy,\nén Istenem, ne késlekedj!",
                     "title": null
                 },
                 {
@@ -123,11 +124,20 @@
                     "text": "Irgalmas Urunk, Istenünk,\nszenteld meg ezeket az adományokat,\nés elfogadva lelki áldozatunkat,\nneked szentelt örök áldozattá tegyél minket.\nKrisztus, a mi Urunk által.",
                     "title": null
                 },
-                {
-                    "short_title": "áldozási ének",
-                    "text": "Kenyeret adtál a mennyből, Urunk (Istenünk), amely minden gyönyörűséggel\nés édes ízzel teljes. (Bölcs 16,20)\n<br><i>vagy </i><br>\nÉn vagyok az élet kenyere – mondja az Úr.\nAki hozzám jön, többé nem éhezik,\nés aki bennem hisz, nem szomjazik soha. (Jn 6,35)\n",
-                    "title": null
-                },
+                [
+                    {
+                        "short_title": "áldozási ének",
+                        "ref": "Bölcs 16,20",
+                        "text": "Kenyeret adtál a mennyből, Urunk (Istenünk), amely minden gyönyörűséggel\nés édes ízzel teljes.",
+                        "title": null
+                    },
+                    {
+                        "short_title": "áldozási ének",
+                        "ref": "Jn 6,35",
+                        "text": "Én vagyok az élet kenyere – mondja az Úr.\nAki hozzám jön, többé nem éhezik,\nés aki bennem hisz, nem szomjazik soha.",
+                        "title": null
+                    }
+                ],
                 {
                     "short_title": "áldozás utáni könyörgés",
                     "text": "Urunk, Istenünk, mennyei eledellel tápláltad lelkünket.\nOltalmazz minket állandó pártfogásoddal,\nhogy örök megváltásodra is méltók legyünk.\nKrisztus, a mi Urunk által.",

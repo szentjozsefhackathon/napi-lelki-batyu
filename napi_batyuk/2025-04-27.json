@@ -53,11 +53,20 @@
             "celebrationKey": 0,
             "readingsId": "CHUS02",
             "parts": [
-                {
-                    "short_title": "kezdőének",
-                    "text": "Mint a most született kisdedek,\nhamisítatlan, szellemi tej után vágyakozzatok,\nhogy általa növekedjetek az üdvösségre,\nalleluja!\n(1Pét 2,2)\n<br>\n<i>vagy</i><br>\nÖrüljetek dicsőségeteknek, \nadjatok hálát Istennek,\naki meghívott titeket \na mennyek országába, alleluja! \n(4Ezdr 2,36-37)",
-                    "title": null
-                },
+                [
+                    {
+                        "short_title": "kezdőének",
+                        "ref": "1Pét 2,2",
+                        "text": "Mint a most született kisdedek,\nhamisítatlan, szellemi tej után vágyakozzatok,\nhogy általa növekedjetek az üdvösségre,\nalleluja!",
+                        "title": null
+                    },
+                    {
+                        "short_title": "kezdőének",
+                        "ref": "4Ezdr 2,36-37",
+                        "text": "Örüljetek dicsőségeteknek,\nadjatok hálát Istennek,\naki meghívott titeket\na mennyek országába, alleluja!",
+                        "title": null
+                    }
+                ],
                 {
                     "short_title": "könyörgés",
                     "text": "Örökké irgalmas Istenünk, \nte lángra lobbantod \na neked szentelt nép hitét, \namikor évről évre visszatér húsvét ünnepe. \nNöveld kegyelmedet, amelyet megadtál nekünk.\nAdd, hogy méltóképpen megértsük,\nmilyen vízben tisztultunk\nmilyen Lélekből születtünk újjá,\nés kinek a Vére szerzett nekünk megváltást. \nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a SzentléZe&kel egységben,\nIsten mindörökkön örökké.",
@@ -140,7 +149,8 @@
                 },
                 {
                     "short_title": "áldozási ének",
-                    "text": "Nyújtsd ki kezedet, érintsd meg a szegek helyét,\nés ne légy hitetlen, hanem hívő, alleluja!\n(Vö. Jn 20,27)",
+                    "ref": "Vö. Jn 20,27",
+                    "text": "Nyújtsd ki kezedet, érintsd meg a szegek helyét,\nés ne légy hitetlen, hanem hívő, alleluja!",
                     "title": null
                 },
                 {

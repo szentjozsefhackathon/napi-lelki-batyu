@@ -39,7 +39,8 @@
             "parts": [
                 {
                     "short_title": "kezdőének",
-                    "text": "Ma megtudjátok, hogy eljön az Úr, és üdvözít minket,\nholnap pedig meglátjátok dicsőségét. (Vö. Kiv 16,6-7)",
+                    "ref": "Vö. Kiv 16,6-7",
+                    "text": "Ma megtudjátok, hogy eljön az Úr, és üdvözít minket,\nholnap pedig meglátjátok dicsőségét.",
                     "title": null
                 },
                 {
@@ -124,7 +125,8 @@
                 },
                 {
                     "short_title": "áldozási ének",
-                    "text": "Megnyilvánul előttünk az Úr dicsősége,\nés meglátja minden ember üdvözítő Istenünket. (Vö. Iz 40,5)",
+                    "ref": "Vö. Iz 40,5",
+                    "text": "Megnyilvánul előttünk az Úr dicsősége,\nés meglátja minden ember üdvözítő Istenünket.",
                     "title": null
                 },
                 {
@@ -169,11 +171,19 @@
             "celebrationKey": 1,
             "readingsId": "12-25",
             "parts": [
-                {
-                    "short_title": "kezdőének",
-                    "text": "Így szólt hozzám az Úr:\nFiam vagy nekem, ma adtam neked életet. (Zsolt 2,7)\n<br><br><i>Vagy:</i><br>\nÖrvendezzünk az Úrban mindnyájan,\nmert megszületett Üdvözítőnk:\nma szállott közénk a mennyből az igazi békesség.",
-                    "title": null
-                },
+                [
+                    {
+                        "short_title": "kezdőének",
+                        "ref": "Zsolt 2,7",
+                        "text": "Így szólt hozzám az Úr:\nFiam vagy nekem, ma adtam neked életet.",
+                        "title": null
+                    },
+                    {
+                        "short_title": "kezdőének",
+                        "text": "Örvendezzünk az Úrban mindnyájan,\nmert megszületett Üdvözítőnk:\nma szállott közénk a mennyből az igazi békesség.",
+                        "title": null
+                    }
+                ],
                 {
                     "short_title": "könyörgés",
                     "text": "Istenünk,\nte az igaz világosság felragyogásával tetted fényessé\nezt a legszentebb éjszakát.\nKérünk, hogy akik Fiad megtestesülésének\n\ttündöklő titkát megismertük a földön,\naz ő örömeit is elnyerjük a mennyben.\nAki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké.",
@@ -257,7 +267,8 @@
                 },
                 {
                     "short_title": "áldozási ének",
-                    "text": "Az Ige testté lett, és láttuk dicsőségét. (Jn 1,14)\n",
+                    "ref": "Jn 1,14",
+                    "text": "Az Ige testté lett, és láttuk dicsőségét.",
                     "title": null
                 },
                 {
@@ -296,7 +307,8 @@
             "parts": [
                 {
                     "short_title": "kezdőének",
-                    "text": "Fényesség ragyog ránk a mai napon: Urunk megszületett!\nŐ a Csodálatos, az Isten, a Béke Fejedelme,\na jövendő élet Atyja, és uralmának nem lesz vége. (Vö. Iz 9,2.6; Lk 1,33)",
+                    "ref": "Vö. Iz 9,2.6; Lk 1,33",
+                    "text": "Fényesség ragyog ránk a mai napon: Urunk megszületett!\nŐ a Csodálatos, az Isten, a Béke Fejedelme,\na jövendő élet Atyja, és uralmának nem lesz vége.",
                     "title": null
                 },
                 {
@@ -380,7 +392,8 @@
                 },
                 {
                     "short_title": "áldozási ének",
-                    "text": "Ujjongj, Isten népe, örvendezz, Jeruzsálem:\nnézd, itt jön szent Királyod, a világ Üdvözítője. (Vö. Zak 9,9)",
+                    "ref": "Vö. Zak 9,9",
+                    "text": "Ujjongj, Isten népe, örvendezz, Jeruzsálem:\nnézd, itt jön szent Királyod, a világ Üdvözítője.",
                     "title": null
                 },
                 {
@@ -419,7 +432,8 @@
             "parts": [
                 {
                     "short_title": "kezdőének",
-                    "text": "Misekönyv 138. oldal<br>\nGyermek születik nekünk, és fiú adatik nekünk,\naz uralom az ő vállán lesz.\nÍgy fogják hívni: a nagy határozat Hírvivője. (Iz 9,6)",
+                    "ref": "Iz 9,6",
+                    "text": "Gyermek születik nekünk, és fiú adatik nekünk,\naz uralom az ő vállán lesz.\nÍgy fogják hívni: a nagy határozat Hírvivője.",
                     "title": null
                 },
                 {
@@ -515,7 +529,8 @@
                 },
                 {
                     "short_title": "áldozási ének",
-                    "text": "Meglátta a föld minden határa\nIstenünk szabadítását. \n(Vö. Zsolt 97,3) ",
+                    "ref": "Vö. Zsolt 97,3",
+                    "text": "Meglátta a föld minden határa\nIstenünk szabadítását.",
                     "title": null
                 },
                 {

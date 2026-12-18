@@ -71,7 +71,8 @@
             "parts": [
                 {
                     "short_title": "kezdőének",
-                    "text": "Szent hajlékában lakik az Isten:\nIsten, aki lakást ad házában az egyetértőknek.\nŐ ad hatalmat és erőt népének. (Vö. Zsolt 67,6-7.36)",
+                    "ref": "Vö. Zsolt 67,6-7.36",
+                    "text": "Szent hajlékában lakik az Isten:\nIsten, aki lakást ad házában az egyetértőknek.\nŐ ad hatalmat és erőt népének.",
                     "title": null
                 },
                 {
@@ -147,11 +148,20 @@
                     "text": "Urunk, Istenünk, fogadd el áldozati adományainkat,\namelyeket bőkezűen adott ajándékaidból hozunk eléd.\nAdd, hogy ezek a szent misztériumok\nkegyelmed erejével szenteljék meg földi életünket,\nés vezessenek el az örök boldogságra.\nKrisztus, a mi Urunk által.",
                     "title": null
                 },
-                {
-                    "short_title": "áldozási ének",
-                    "text": "Áldjad, lelkem, az Urat,\nés ne feledd el, hogy mennyi jót tett veled. (Zsolt 102,2)\n\n<br><i>Vagy </i><br>\nBoldogok az irgalmasok, mert majd nekik is irgalmaznak.\nBoldogok a tiszta szívűek, mert meglátják az Istent. (Mt 5,7-8)",
-                    "title": null
-                },
+                [
+                    {
+                        "short_title": "áldozási ének",
+                        "ref": "Zsolt 102,2",
+                        "text": "Áldjad, lelkem, az Urat,\nés ne feledd el, hogy mennyi jót tett veled.",
+                        "title": null
+                    },
+                    {
+                        "short_title": "áldozási ének",
+                        "ref": "Mt 5,7-8",
+                        "text": "Boldogok az irgalmasok, mert majd nekik is irgalmaznak.\nBoldogok a tiszta szívűek, mert meglátják az Istent.",
+                        "title": null
+                    }
+                ],
                 {
                     "short_title": "áldozás utáni könyörgés",
                     "text": "Urunk, Istenünk, magunkhoz vettük ezt a mennyei szentséget,\nszent Fiad szenvedésének örök emlékét.\nAdd, kérünk, hogy üdvösségünkre váljék az az ajándék,\namelyet kimondhatatlan nagy szeretetében\nő maga adott nekünk.\nAki él és uralkodik mindörökkön örökké.",

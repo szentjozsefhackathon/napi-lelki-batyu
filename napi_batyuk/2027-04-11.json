@@ -39,7 +39,8 @@
             "parts": [
                 {
                     "short_title": "kezdőének",
-                    "text": "Ujjongjatok Istennek, minden földek,\nmondjatok nevének éneket,\ndicsőségét dicsérve zengjétek, alleluja!\n(Vö. Zsolt 65,1-2)",
+                    "ref": "Vö. Zsolt 65,1-2",
+                    "text": "Ujjongjatok Istennek, minden földek,\nmondjatok nevének éneket,\ndicsőségét dicsérve zengjétek, alleluja!",
                     "title": null
                 },
                 {
@@ -123,11 +124,29 @@
                     "usage": "A következő prefációt a húsvéti időben mondjuk. A húsvéti vigília miséjén így mondjuk: különösen ezen a szent éjszakán; Húsvétvasárnaptól kezdve Húsvét egész nyolcadában: különösen ezen a szent ünnepen; különben: de különösen most, a húsvéti időben. Ha az I. Eukarisztikus imát, vagyis a Római kánont mondják, akkor A szentek közösségében és Kérünk, Istenünk saját, 439– 441. A húsvéti vigília miséjén így mondjuk: testi feltámadásának szent éjszakáját.",
                     "text": "Az Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy minden időben magasztaljunk, Urunk, téged,\nde különösen ezen a szent (éjszakán) ünnepen,\n(de különösen most, a húsvéti időben,)\n– midőn áldozattá lett értünk KRISZtus,\n  a Húsvéti Bárány.\n<br>\nMert ő az igazi Bárány, aki elvette a világ bűneit,\n– halálunkat halálával MEGtörte,\n  és feltámadásával új életet szerzett nékünk.\n<br>\nA húsvéti öröm ezért kiárad az egész földre,\na nagyvilág örvendezve ujjong,\na mennyei erők és a hatalmas angyalok,\n– (a te) dicsőséged himnuszát ZENgik,\n  és vég nélkül mondják: (éneklik:)"
                 },
-                {
-                    "short_title": "áldozási ének",
-                    "text": "<i>A évben</i><br>\nA tanítványok felismerték az Úr Jézust a kenyértöréskor, alleluja. \n(Lk 24,35)\n<br>\n<i>B évben</i><br>\nSzenvednie kellett Krisztusnak,\nés harmadnap feltámadnia a halálból,\nnevében megtérést kell hirdetni,\nés bünbocsánatot minden népnek, alleluja! \n(Lk 24,46-47)\n<br><i>C évben</i><br>\nJézus így szólt tanítványaihoz: Jöjjetek és egyetek!\nMajd fogta a kenyeret és odaadta nekik, alleluja.\n(Vö. Jn 21,12-13)",
-                    "title": null
-                },
+                [
+                    {
+                        "short_title": "áldozási ének",
+                        "cause": "A évben",
+                        "ref": "Lk 24,35",
+                        "text": "A tanítványok felismerték az Úr Jézust a kenyértöréskor, alleluja.",
+                        "title": null
+                    },
+                    {
+                        "short_title": "áldozási ének",
+                        "cause": "B évben",
+                        "ref": "Lk 24,46-47",
+                        "text": "Szenvednie kellett Krisztusnak,\nés harmadnap feltámadnia a halálból,\nnevében megtérést kell hirdetni,\nés bünbocsánatot minden népnek, alleluja!",
+                        "title": null
+                    },
+                    {
+                        "short_title": "áldozási ének",
+                        "cause": "C évben",
+                        "ref": "Vö. Jn 21,12-13",
+                        "text": "Jézus így szólt tanítványaihoz: Jöjjetek és egyetek!\nMajd fogta a kenyeret és odaadta nekik, alleluja.",
+                        "title": null
+                    }
+                ],
                 {
                     "short_title": "áldozás utáni könyörgés",
                     "text": "Urunk, Istenünk,\ntekints jóságosan népedre,\nés akiket örök életre szóló szentségeiddel megújítottál,\nazokat juttasd el a megdicsőülő test romolhatatlan feltámadására.\nKrisztus, a mi Urunk által.",

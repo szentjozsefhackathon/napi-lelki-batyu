@@ -262,11 +262,20 @@
             "celebrationKey": 1,
             "readingsId": "CHUS01",
             "parts": [
-                {
-                    "short_title": "kezdőének",
-                    "text": "Feltámadtam, és veled vagyok, alleluja!\nKezedet rajtam nyugtatod, alleluja!\nCsodálatos a te tudásod, alleluja, alleluja! \n(Vö. Zsolt 138,18.5-6)\n<br>\n<i>Vagy</i><br>\nValóban feltámadt az Úr, alleluja!\nÖvé a dicsőség és a hatalom örökkön örökké\nalleluja, alleluja! \n(Lk 24,34; vö. Jel 1,6)\n",
-                    "title": null
-                },
+                [
+                    {
+                        "short_title": "kezdőének",
+                        "ref": "Vö. Zsolt 138,18.5-6",
+                        "text": "Feltámadtam, és veled vagyok, alleluja!\nKezedet rajtam nyugtatod, alleluja!\nCsodálatos a te tudásod, alleluja, alleluja!",
+                        "title": null
+                    },
+                    {
+                        "short_title": "kezdőének",
+                        "ref": "Lk 24,34; vö. Jel 1,6",
+                        "text": "Valóban feltámadt az Úr, alleluja!\nÖvé a dicsőség és a hatalom örökkön örökké\nalleluja, alleluja!",
+                        "title": null
+                    }
+                ],
                 {
                     "short_title": "könyörgés",
                     "text": "Istenünk,\na mai napon egyszülött Fiad által legyőzted a halált,\nés kitártad előttünk az örökkévalóság kapuját.\nKrisztus Urunk feltámadását ünnepelve kérünk,\nteremts újjá minket Szentlelked erejével,\nhogy új életre támadjunk.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké.",
@@ -384,7 +393,8 @@
                 },
                 {
                     "short_title": "áldozási ének",
-                    "text": "Hüsvéti Bárányunk, Krisztus, feláldoztatott, alleluja\nüljünk tehát ünnepet a tisztaság és az igazság kovásztalan kenyerével, alleluja, alleluja! \n(1Kor 5,7-8)\n",
+                    "ref": "1Kor 5,7-8",
+                    "text": "Hüsvéti Bárányunk, Krisztus, feláldoztatott, alleluja\nüljünk tehát ünnepet a tisztaság és az igazság kovásztalan kenyerével, alleluja, alleluja!",
                     "title": null
                 },
                 {

@@ -39,7 +39,8 @@
             "parts": [
                 {
                     "short_title": "kezdőének",
-                    "text": "Szolgáltass nekem igazságot, Istenem,\naz istentelen néppel szemben védelmezd ügyemet,\nments meg a gonosz és álnok embertől,\nmert te vagy Istenem és erősségem.\n(Vö. Zsolt 42,1-2)\n",
+                    "ref": "Vö. Zsolt 42,1-2",
+                    "text": "Szolgáltass nekem igazságot, Istenem,\naz istentelen néppel szemben védelmezd ügyemet,\nments meg a gonosz és álnok embertől,\nmert te vagy Istenem és erősségem.",
                     "title": null
                 },
                 {
@@ -123,11 +124,29 @@
                     "usage": "Ha nem a Lázárról szóló evangéliumot olvastuk, a nagyböjti prefációk egyikét kell venni, 434-437. o.",
                     "text": "Az Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható örök Isten:\nKrisztus, a mi Urunk által.\n<br>\n(Ő) Mint valóságos ember, megsiratta barátját, Lázárt,\n–  mint örök Isten\nfeltámasztotta őt a sírból.\n<br>\nAz egész emberiséget is megszánta\n–  és húsvéti szentségei által,\núj életre támasztott minket.\n<br>\nA te Fölségedet általa imádják az angyalok,\nkik szünet nélkül örvendeznek színed előtt.\n<br>\nAdd, kérünk, hogy az ő szavukkal a miénk is eljusson hozzád,\n– és velük együtt\nujjongva mondjuk (zengjük):"
                 },
-                {
-                    "short_title": "áldozási ének",
-                    "text": "<i>Lázár feltámasztásának evangéliuma után</i><br>\nMindaz, aki úgy él, hogy hisz bennem,\nnem hal meg örökre - mondja az Úr.\n(Vö. Jn 11,26)\n<br>\n<br><i>Ha az evangélium a házasságtörö asszonyról szólt</i><br>\n– Asszony, senki sem ítélt el téged? – \nSenki sem, Uram.\n– Én sem ítéllek el: menj, többé már ne vétkezzél!\n(Jn 8,10-11)\n<br><br><i>Más evangélium után</i><br>\nBizony, bizony, mondom nektek:\nha a földbe hullott búzaszem el nem hal,\negymaga marad, de ha elhal, sok termést hoz! \n(Jn 12,24-25)",
-                    "title": null
-                },
+                [
+                    {
+                        "short_title": "áldozási ének",
+                        "cause": "Lázár feltámasztásának evangéliuma után",
+                        "ref": "Vö. Jn 11,26",
+                        "text": "Mindaz, aki úgy él, hogy hisz bennem,\nnem hal meg örökre - mondja az Úr.",
+                        "title": null
+                    },
+                    {
+                        "short_title": "áldozási ének",
+                        "cause": "Ha az evangélium a házasságtörö asszonyról szólt",
+                        "ref": "Jn 8,10-11",
+                        "text": "– Asszony, senki sem ítélt el téged? –\nSenki sem, Uram.\n– Én sem ítéllek el: menj, többé már ne vétkezzél!",
+                        "title": null
+                    },
+                    {
+                        "short_title": "áldozási ének",
+                        "cause": "Más evangélium után",
+                        "ref": "Jn 12,24-25",
+                        "text": "Bizony, bizony, mondom nektek:\nha a földbe hullott búzaszem el nem hal,\negymaga marad, de ha elhal, sok termést hoz!",
+                        "title": null
+                    }
+                ],
                 {
                     "short_title": "áldozás utáni könyörgés",
                     "text": "Kérünk, mindenható Istenünk, add, \nhogy mindig élő tagjai maradjunk szent Fiadnak,\nakinek testét és vérét magunkhoz vettük.\nAki él és uralkodik mindörökkön örökké.\n<br><br>\nKönyörgés a népért:<br>\nÁldd meg, Urunk, Istenünk\nirgalmasságod ajándékát váró népedet.\nAdd meg, hogy amit ösztönzésedre kíván,\nbőkezűségedből meg is kapja.\nKrisztus, a mi Urunk által.",
@@ -137,7 +156,8 @@
             "parts2": [
                 {
                     "short_title": "kezdőének",
-                    "text": "Szolgáltass nekem igazságot, Istenem,\naz istentelen néppel szemben védelmezd ügyemet,\nments meg a gonosz és álnok embertől,\nmert te vagy Istenem és erősségem.\n(Vö. Zsolt 42,1-2)\n",
+                    "ref": "Vö. Zsolt 42,1-2",
+                    "text": "Szolgáltass nekem igazságot, Istenem,\naz istentelen néppel szemben védelmezd ügyemet,\nments meg a gonosz és álnok embertől,\nmert te vagy Istenem és erősségem.",
                     "title": null
                 },
                 {
@@ -231,11 +251,29 @@
                     "usage": "Ha nem a Lázárról szóló evangéliumot olvastuk, a nagyböjti prefációk egyikét kell venni, 434-437. o.",
                     "text": "Az Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható örök Isten:\nKrisztus, a mi Urunk által.\n<br>\n(Ő) Mint valóságos ember, megsiratta barátját, Lázárt,\n–  mint örök Isten\nfeltámasztotta őt a sírból.\n<br>\nAz egész emberiséget is megszánta\n–  és húsvéti szentségei által,\núj életre támasztott minket.\n<br>\nA te Fölségedet általa imádják az angyalok,\nkik szünet nélkül örvendeznek színed előtt.\n<br>\nAdd, kérünk, hogy az ő szavukkal a miénk is eljusson hozzád,\n– és velük együtt\nujjongva mondjuk (zengjük):"
                 },
-                {
-                    "short_title": "áldozási ének",
-                    "text": "<i>Lázár feltámasztásának evangéliuma után</i><br>\nMindaz, aki úgy él, hogy hisz bennem,\nnem hal meg örökre - mondja az Úr.\n(Vö. Jn 11,26)\n<br>\n<br><i>Ha az evangélium a házasságtörö asszonyról szólt</i><br>\n– Asszony, senki sem ítélt el téged? – \nSenki sem, Uram.\n– Én sem ítéllek el: menj, többé már ne vétkezzél!\n(Jn 8,10-11)\n<br><br><i>Más evangélium után</i><br>\nBizony, bizony, mondom nektek:\nha a földbe hullott búzaszem el nem hal,\negymaga marad, de ha elhal, sok termést hoz! \n(Jn 12,24-25)",
-                    "title": null
-                },
+                [
+                    {
+                        "short_title": "áldozási ének",
+                        "cause": "Lázár feltámasztásának evangéliuma után",
+                        "ref": "Vö. Jn 11,26",
+                        "text": "Mindaz, aki úgy él, hogy hisz bennem,\nnem hal meg örökre - mondja az Úr.",
+                        "title": null
+                    },
+                    {
+                        "short_title": "áldozási ének",
+                        "cause": "Ha az evangélium a házasságtörö asszonyról szólt",
+                        "ref": "Jn 8,10-11",
+                        "text": "– Asszony, senki sem ítélt el téged? –\nSenki sem, Uram.\n– Én sem ítéllek el: menj, többé már ne vétkezzél!",
+                        "title": null
+                    },
+                    {
+                        "short_title": "áldozási ének",
+                        "cause": "Más evangélium után",
+                        "ref": "Jn 12,24-25",
+                        "text": "Bizony, bizony, mondom nektek:\nha a földbe hullott búzaszem el nem hal,\negymaga marad, de ha elhal, sok termést hoz!",
+                        "title": null
+                    }
+                ],
                 {
                     "short_title": "áldozás utáni könyörgés",
                     "text": "Kérünk, mindenható Istenünk, add, \nhogy mindig élő tagjai maradjunk szent Fiadnak,\nakinek testét és vérét magunkhoz vettük.\nAki él és uralkodik mindörökkön örökké.\n<br><br>\nKönyörgés a népért:<br>\nÁldd meg, Urunk, Istenünk\nirgalmasságod ajándékát váró népedet.\nAdd meg, hogy amit ösztönzésedre kíván,\nbőkezűségedből meg is kapja.\nKrisztus, a mi Urunk által.",

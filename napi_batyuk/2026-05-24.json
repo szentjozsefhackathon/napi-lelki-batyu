@@ -148,11 +148,20 @@
             "celebrationKey": 1,
             "readingsId": "AHUS08",
             "parts": [
-                {
-                    "short_title": "kezdőének",
-                    "text": "Az Úrnak lelke betölti a földkerekséget,\nés aki egybefogja a mindenséget,\ntud minden szóról, alleluja. (Bölcs 1,7)\n<br>\n<i>Vagy</i><br>\t\t\t\t\t\t\t\nIsten szeretete kiáradt szívünkbe\na bennünk lakó Szentlélek által, alleluja. (Róm 5,5;10,11)",
-                    "title": null
-                },
+                [
+                    {
+                        "short_title": "kezdőének",
+                        "ref": "Bölcs 1,7",
+                        "text": "Az Úrnak lelke betölti a földkerekséget,\nés aki egybefogja a mindenséget,\ntud minden szóról, alleluja.",
+                        "title": null
+                    },
+                    {
+                        "short_title": "kezdőének",
+                        "ref": "Róm 5,5;10,11",
+                        "text": "Isten szeretete kiáradt szívünkbe\na bennünk lakó Szentlélek által, alleluja.",
+                        "title": null
+                    }
+                ],
                 {
                     "short_title": "könyörgés",
                     "text": "Istenünk, te a mai szentséges ünnepen Egyházadat\nés általa a világ minden népét és nemzetét megszentelted.\nÁraszd ki a Szentlélek ajándékait az egész világra,\nés töltsd be híveid szívét isteni kegyelmeddel,\namellyel egykor elindítottad az evangélium hirdetését.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké.",
@@ -234,7 +243,8 @@
                 },
                 {
                     "short_title": "áldozási ének",
-                    "text": "Mindnyájan beteltek Szentlélekkel,\nés hirdették Isten nagy tetteit, alleluja! \n(ApCsel 2,4.11)",
+                    "ref": "ApCsel 2,4.11",
+                    "text": "Mindnyájan beteltek Szentlélekkel,\nés hirdették Isten nagy tetteit, alleluja!",
                     "title": null
                 },
                 {

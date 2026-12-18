@@ -69,7 +69,8 @@
             "parts": [
                 {
                     "short_title": "kezdőének",
-                    "text": "Ne hagyj el engem, én Uram, Istenem,\nne távozz el tőlem; siess segítségemre,\nUram, üdvösségem ereje!\n(Vö. Zsolt 37,22-23)",
+                    "ref": "Vö. Zsolt 37,22-23",
+                    "text": "Ne hagyj el engem, én Uram, Istenem,\nne távozz el tőlem; siess segítségemre,\nUram, üdvösségem ereje!",
                     "title": null
                 },
                 {
@@ -144,11 +145,20 @@
                     "text": "Urunk, Istenünk,\nlegyen kedves előtted ez a tiszta áldozat,\nés árassza ránk bőven szent irgalmadat.\nKrisztus, a mi Urunk által.",
                     "title": null
                 },
-                {
-                    "short_title": "áldozási ének",
-                    "text": "Az élet útját mutatod nekem,\naz öröm teljességét színed előtt, Uram.(Vö. Zsolt 15,11)\n\n<br><i>Vagy</i><br>\nAmint engem az élő Atya küldött,\nés az Atya által élek,\núgy aki engem eszik, az általam él - mondja az Úr.\n(Jn 6,58)\n",
-                    "title": null
-                },
+                [
+                    {
+                        "short_title": "áldozási ének",
+                        "ref": "Vö. Zsolt 15,11",
+                        "text": "Az élet útját mutatod nekem,\naz öröm teljességét színed előtt, Uram.",
+                        "title": null
+                    },
+                    {
+                        "short_title": "áldozási ének",
+                        "ref": "Jn 6,58",
+                        "text": "Amint engem az élő Atya küldött,\nés az Atya által élek,\núgy aki engem eszik, az általam él - mondja az Úr.",
+                        "title": null
+                    }
+                ],
                 {
                     "short_title": "áldozás utáni könyörgés",
                     "text": "Kérünk, Urunk, Istenünk,\nnövekedjen bennünk\negyre hatékonyabban kegyelmed,\nés a mennyei szentség ereje\njóságodból tegyen alkalmassá arra,\nhogy elnyerjük ígéreteidet.\nKrisztus, a mi Urunk által.",

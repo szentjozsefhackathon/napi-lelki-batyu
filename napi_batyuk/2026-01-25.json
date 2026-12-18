@@ -89,7 +89,8 @@
             "parts": [
                 {
                     "short_title": "kezdőének",
-                    "text": "Misekönyv 369. oldal<br>\nÉnekeljetek az Úrnak új éneket,\nénekelj az Úrnak, egész föld.\nMéltóság és fönség van színe előtt,\nszentélyében hatalom és ékesség. \n(Vö. Zsolt 95,1.6)",
+                    "ref": "Vö. Zsolt 95,1.6",
+                    "text": "Énekeljetek az Úrnak új éneket,\nénekelj az Úrnak, egész föld.\nMéltóság és fönség van színe előtt,\nszentélyében hatalom és ékesség.",
                     "title": null
                 },
                 {
@@ -241,11 +242,20 @@
                         "text": "Az Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\n– mi Urunk, szentséges ATyánk,\n  mindenható, örök Isten:\n<br>\nA bűn ugyan elszakította fiaidat tőled,\nde szent Fiad vére és Szentlelked ereje által\n(te) újból magad köré akartad gyűjteni őket:\nhogy a nép, amelyet a Szentháromság egy Isten egyesít,\nmérhetetlen bölcsességed dicséretére Egyházzá váljék,\n– mint Krisztus TESte\n  és a Szentlélek temploma.\n<br>\n(És) Ezért mi is az angyalok kórusához társulunk,\n– dicsőítünk TÉged,\n  és ujjongva mondjuk: (zengjük:)"
                     }
                 ],
-                {
-                    "short_title": "áldozási ének",
-                    "text": "Járuljatok az Úrhoz, és megvilágosodtok,\nés arcotokat nem érheti szégyen. \n(Vö. Zsolt 33,6)\n<br><i>vagy</i><br>\nÉn vagyok a világ világossága - mondja az Úr.\nAki követ engem, nem jár sötétségben,\nhanem övé lesz az élet világossága. \n(Jn 8,12)\n",
-                    "title": null
-                },
+                [
+                    {
+                        "short_title": "áldozási ének",
+                        "ref": "Vö. Zsolt 33,6",
+                        "text": "Járuljatok az Úrhoz, és megvilágosodtok,\nés arcotokat nem érheti szégyen.",
+                        "title": null
+                    },
+                    {
+                        "short_title": "áldozási ének",
+                        "ref": "Jn 8,12",
+                        "text": "Én vagyok a világ világossága - mondja az Úr.\nAki követ engem, nem jár sötétségben,\nhanem övé lesz az élet világossága.",
+                        "title": null
+                    }
+                ],
                 {
                     "short_title": "áldozás utáni könyörgés",
                     "text": "Kérünk, mindenható Urunk, Istenünk:\nadd, hogy éltető kegyelmed erejéből\nmindig boldogan szolgáljunk neked.\nKrisztus, a mi Urunk által.",

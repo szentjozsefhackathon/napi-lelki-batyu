@@ -39,7 +39,8 @@
             "parts": [
                 {
                     "short_title": "kezdőének",
-                    "text": "Könyörülj rajtam, Uram, \nmert egész nap hozzád kiáltok:\nmert te, Uram, jóságos vagy és szelíd,\nés nagy irgalmú azokhoz, \nakik segítségül hívnak téged. \n(Vö. Zsolt 85,3-5)",
+                    "ref": "Vö. Zsolt 85,3-5",
+                    "text": "Könyörülj rajtam, Uram,\nmert egész nap hozzád kiáltok:\nmert te, Uram, jóságos vagy és szelíd,\nés nagy irgalmú azokhoz,\nakik segítségül hívnak téged.",
                     "title": null
                 },
                 {
@@ -115,11 +116,20 @@
                     "text": "Urunk, Istenünk, szerezzen nekünk mindig \nüdvösséges áldást ez az áldozati adomány,\nhogy ami ebben a misztériumban történik,\nannak ereje életté váljék bennünk.\nKrisztus, a mi Urunk által.\n",
                     "title": null
                 },
-                {
-                    "short_title": "áldozási ének",
-                    "text": "Milyen nagy a te jóságod, Uram,\nmelyet a téged félőknek tartogatsz. (Zsolt 30,20)\n<br><i>Vagy </i><br>\n\nBoldogok a békességszerzök,\nmert Isten fiainak hívják majd őket.\nBoldogok, akiket az igazság miatt üldöznek,\nmert övék a mennyek országa. (Mt 5,9-10)",
-                    "title": null
-                },
+                [
+                    {
+                        "short_title": "áldozási ének",
+                        "ref": "Zsolt 30,20",
+                        "text": "Milyen nagy a te jóságod, Uram,\nmelyet a téged félőknek tartogatsz.",
+                        "title": null
+                    },
+                    {
+                        "short_title": "áldozási ének",
+                        "ref": "Mt 5,9-10",
+                        "text": "Boldogok a békességszerzök,\nmert Isten fiainak hívják majd őket.\nBoldogok, akiket az igazság miatt üldöznek,\nmert övék a mennyek országa.",
+                        "title": null
+                    }
+                ],
                 {
                     "short_title": "áldozás utáni könyörgés",
                     "text": "Mennyei asztalod kenyerével tápláltál minket Urunk, Istenünk.\nKérünk, a szeretetnek ez a tápláléka erősítse szívünket,\nhogy testvéreinkben neked szolgáljunk.\nKrisztus, a mi Urunk által.",

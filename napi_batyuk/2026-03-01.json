@@ -37,11 +37,20 @@
             "celebrationKey": 0,
             "readingsId": "ANAB02",
             "parts": [
-                {
-                    "short_title": "kezdőének",
-                    "text": "Neked mondta a szívem: „a te arcodat keresem, vágyakozom a te arcod után, Uram.”\nNe fordítsd el arcodat tőlem!\n(Vö. Zsolt 26,8-9)\n<br><i>Vagy</i><br>\nEmlékezzél meg, Urunk, könyörületedről\nés irgalmasságodról, mely öröktől való!\nNe uralkodjanak ellenségeink fölöttünk;\nszabadíts meg, Izrael Istene,\nminden szorongattatásunkból! \n(Vö. Zsolt 24.6.3.22)",
-                    "title": null
-                },
+                [
+                    {
+                        "short_title": "kezdőének",
+                        "ref": "Vö. Zsolt 26,8-9",
+                        "text": "Neked mondta a szívem: „a te arcodat keresem, vágyakozom a te arcod után, Uram.”\nNe fordítsd el arcodat tőlem!",
+                        "title": null
+                    },
+                    {
+                        "short_title": "kezdőének",
+                        "ref": "Vö. Zsolt 24.6.3.22",
+                        "text": "Emlékezzél meg, Urunk, könyörületedről\nés irgalmasságodról, mely öröktől való!\nNe uralkodjanak ellenségeink fölöttünk;\nszabadíts meg, Izrael Istene,\nminden szorongattatásunkból!",
+                        "title": null
+                    }
+                ],
                 {
                     "short_title": "könyörgés",
                     "text": "Istenünk, te megparancsoltad nekünk, \nhogy szeretett Fiadra hallgassunk.\nKérünk, tápláld lelkünket szent igéddel,\nhogy lelki örömmel szemlélhessük dicsőségedet!\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké.",
@@ -122,7 +131,8 @@
                 },
                 {
                     "short_title": "áldozási ének",
-                    "text": "Ez az én szeretett Fiam, akiben kedvem telik, őt hallgassátok! \n(Mt 17,5)",
+                    "ref": "Mt 17,5",
+                    "text": "Ez az én szeretett Fiam, akiben kedvem telik, őt hallgassátok!",
                     "title": null
                 },
                 {

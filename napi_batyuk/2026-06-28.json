@@ -54,7 +54,8 @@
             "parts": [
                 {
                     "short_title": "kezdőének",
-                    "text": "Tapsoljatok, nemzetek, mindnyájan,\nörvendjetek Istennek ujjongó szóval! (Zsolt 46,2)",
+                    "ref": "Zsolt 46,2",
+                    "text": "Tapsoljatok, nemzetek, mindnyájan,\nörvendjetek Istennek ujjongó szóval!",
                     "title": null
                 },
                 {
@@ -128,11 +129,20 @@
                     "text": "Istenünk, te a szentségi jelek által\nlelkünkbe árasztod a megváltás kegyelmét.\nAdd, hogy szolgálatunk\nszent titkaidhoz méltó legyen.\nKrisztus, a mi Urunk által.",
                     "title": null
                 },
-                {
-                    "short_title": "áldozási ének",
-                    "text": "Áldjad, lelkem, az Urat, és egész bensőm az ő szent nevét! \n(Vö. Zsolt 102,1)\n<br><i>Vagy</i><br>\nAtyám, értük könyörgök,\nhogy ők is egy legyenek mibennünk,\nés így elhiggye a világ, hogy te küldtél engem\n– mondja az Úr. (Jn 17,20-21)",
-                    "title": null
-                },
+                [
+                    {
+                        "short_title": "áldozási ének",
+                        "ref": "Vö. Zsolt 102,1",
+                        "text": "Áldjad, lelkem, az Urat, és egész bensőm az ő szent nevét!",
+                        "title": null
+                    },
+                    {
+                        "short_title": "áldozási ének",
+                        "ref": "Jn 17,20-21",
+                        "text": "Atyám, értük könyörgök,\nhogy ők is egy legyenek mibennünk,\nés így elhiggye a világ, hogy te küldtél engem\n– mondja az Úr.",
+                        "title": null
+                    }
+                ],
                 {
                     "short_title": "áldozás utáni könyörgés",
                     "text": "Kérünk, Urunk, Istenünk,\néltessen minket ez a szent áldozat,\namelyet felajánlottunk, és amelyben részesültünk,\nhogy örök szeretettel hozzád kapcsolódva\nörök életre szóló gyümölcsöt hozzunk.\nKrisztus, a mi Urunk által.",

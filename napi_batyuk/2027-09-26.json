@@ -48,7 +48,8 @@
             "parts": [
                 {
                     "short_title": "kezdőének",
-                    "text": "Mindazt, amit velünk tettél, Urunk,\nigazságosan tetted,\nmert vétkeztünk ellened és parancsaidnak\nnem engedelmeskedtünk;\nmégis dicsőítsd meg nevedet,\nés tégy velünk nagy irgalmasságod szerint.\n(Dán 3,31.29.30.43.42)",
+                    "ref": "Dán 3,31.29.30.43.42",
+                    "text": "Mindazt, amit velünk tettél, Urunk,\nigazságosan tetted,\nmert vétkeztünk ellened és parancsaidnak\nnem engedelmeskedtünk;\nmégis dicsőítsd meg nevedet,\nés tégy velünk nagy irgalmasságod szerint.",
                     "title": null
                 },
                 {
@@ -124,11 +125,20 @@
                     "text": "Add meg nekünk, irgalmas Istenünk, \nhogy ez az áldozat kedves legyen előtted,\nés fakadjon belőle számunkra minden áldás forrása.\nKrisztus, a mi Urunk által.",
                     "title": null
                 },
-                {
-                    "short_title": "áldozási ének",
-                    "text": "Emlékezzél meg szavadról, Uram\namit szolgádnak mondtál,\namellyel nekem reménységet adtál\nmegalázottságomban ez a vigaszom. (Vö. Zsolt 118,49-50)\n<br><i>Vagy</i><br>\nIsten szeretetét arról ismertük fel,\nhogy Ő életét adta értünk.\nNekünk is életünket kell adnunk testvéreinkért. (1Jn 3,16)\n",
-                    "title": null
-                },
+                [
+                    {
+                        "short_title": "áldozási ének",
+                        "ref": "Vö. Zsolt 118,49-50",
+                        "text": "Emlékezzél meg szavadról, Uram\namit szolgádnak mondtál,\namellyel nekem reménységet adtál\nmegalázottságomban ez a vigaszom.",
+                        "title": null
+                    },
+                    {
+                        "short_title": "áldozási ének",
+                        "ref": "1Jn 3,16",
+                        "text": "Isten szeretetét arról ismertük fel,\nhogy Ő életét adta értünk.\nNekünk is életünket kell adnunk testvéreinkért.",
+                        "title": null
+                    }
+                ],
                 {
                     "short_title": "áldozás utáni könyörgés",
                     "text": "Urunk, Istenünk, szolgáljon ez a mennyei misztérium\ntestünk és lelkünk megújulására,\nhogy az örök dicsőségben társörökösei legyünk Fiadnak,\nakinek halálát hirdetjük és vele együtt szenvedünk.\nAki él és uralkodik mindörökkön örökké.",

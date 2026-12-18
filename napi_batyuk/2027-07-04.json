@@ -61,7 +61,8 @@
             "parts": [
                 {
                     "short_title": "kezdőének",
-                    "text": "Befogadtuk, Istenünk, irgalmasságodat templomod belsejében.\nMiként neved, Istenünk, ügy dicséreted is betölti a föld határait, jobbod telve igazsággal. (Vö. Zsolt 47,10-11)",
+                    "ref": "Vö. Zsolt 47,10-11",
+                    "text": "Befogadtuk, Istenünk, irgalmasságodat templomod belsejében.\nMiként neved, Istenünk, ügy dicséreted is betölti a föld határait, jobbod telve igazsággal.",
                     "title": null
                 },
                 {
@@ -136,11 +137,20 @@
                     "text": "Urunk, Istenünk,\ntisztítson meg minket ez a nevednek szentelt áldozat,\nhogy napról napra szentebb életet éljünk.\nKrisztus, a mi Urunk által.",
                     "title": null
                 },
-                {
-                    "short_title": "áldozási ének",
-                    "text": "Ízleljétek és lássátok, milyen édes az Úr,\nboldog az az ember, aki őbenne bízik.(Zsolt 33,9)\n<br><i>vagy</i><br>\nJöjjetek hozzám mind,\nakik fáradtak vagytok és terhet hordoztok,\nés én felüdítelek titeket – mondja az Úr. (Mt 11,28)",
-                    "title": null
-                },
+                [
+                    {
+                        "short_title": "áldozási ének",
+                        "ref": "Zsolt 33,9",
+                        "text": "Ízleljétek és lássátok, milyen édes az Úr,\nboldog az az ember, aki őbenne bízik.",
+                        "title": null
+                    },
+                    {
+                        "short_title": "áldozási ének",
+                        "ref": "Mt 11,28",
+                        "text": "Jöjjetek hozzám mind,\nakik fáradtak vagytok és terhet hordoztok,\nés én felüdítelek titeket – mondja az Úr.",
+                        "title": null
+                    }
+                ],
                 {
                     "short_title": "áldozás utáni könyörgés",
                     "text": "Urunk, Istenünk, határtalan szereteted ajándékaival eltelve\narra kérünk,\nhogy élni tudjunk üdvösségszerző javaiddal,\nés mindig buzgók legyünk dicséretedben.\nKrisztus, a mi Urunk által.",
