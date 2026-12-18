@@ -3880,14 +3880,24 @@
         "igenaptarId": "05-01",
         "name": "Munkás Szent József",
         "parts": [
-            {
-                "short_title": "olvasmány",
-                "ref": "Ter 1,26-2,3 vagy Kol 3,14-15.17.23-24",
-                "teaser": "Töltsétek be a földet és hajtsátok uralmatok alá! ",
-                "title": "OLVASMÁNY a Teremtés könyvéből",
-                "text": "Szólt az Isten: „Teremtsünk embert képmásunkra, magunkhoz hasonlóvá. Ő uralkodjék a tenger halai, az ég madarai, a háziállatok, a mezei vadak és az összes csúszómászó fölött, amely a földön mozog.” Isten megteremtette az embert saját képmására: Isten képmására teremtette őt; férfinak és nőnek teremtette őket.<br>\nIsten megáldotta őket és ezt mondta nekik: „Legyetek termékenyek, szaporodjatok, töltsétek be a földet és vonjátok uralmatok alá. Uralkodjatok a tenger halain, az ég madarain és minden állat fölött, amely a földön mozog.” Azután ezt mondta Isten: „Íme, nektek adok minden növényt az egész földön, amely magot terem, és minden fát, amely magot rejtő gyümölcsöt érlel, hogy táplálékotok legyen. A mező vadjainak, az ég madarainak s mindennek, ami a földön mozog és lélegzik, táplálékul adok minden növényt.”<br>\nÚgy is történt. Isten látta, hogy nagyon jó mindaz, amit alkotott. Este lett és reggel: a hatodik nap.<br>\nÍgy készült el a föld, az ég, és minden, ami benne van. Isten a hetedik napon befejezte művét, amelyet alkotott. A hetedik napon megpihent munkája után, amit végzett.<br>\nEz az Isten igéje. <br>\n<br>\n<i>vagy</i><br>\nSZENTLECKE Szent Pál apostolnak a kolosszeiekhez írt leveléből <br>\n<i>Bármit tesztek, tegyétek szívből, hiszen az Úrnak és nem embereknek teszitek. </i><br>\nTestvéreim! <br>\nLegfőként szeressétek egymást, mert ez a tökéletesség köteléke.\nKrisztus békéje töltse be szíveteket, hiszen erre kaptatok meghívást az egy test közösségében. Legyetek hálásak!<br>\nBármit mondtok vagy tesztek, mindent az Úr Jézus nevében tegyetek. Így adjatok hálát általa az Atyaistennek! Bármit tesztek, tegyétek szívből, hiszen az Úrnak és nem embereknek teszitek. Tudjátok, hogy az Úrtól jutalmul megkapjátok érte az örökséget; az Úr Krisztusnak szolgáljatok.",
-                "ending": "Ez az Isten igéje."
-            },
+            [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Ter 1,26-2,3",
+                    "teaser": "Töltsétek be a földet és hajtsátok uralmatok alá!",
+                    "title": "OLVASMÁNY a Teremtés könyvéből",
+                    "text": "Szólt az Isten: „Teremtsünk embert képmásunkra, magunkhoz hasonlóvá. Ő uralkodjék a tenger halai, az ég madarai, a háziállatok, a mezei vadak és az összes csúszómászó fölött, amely a földön mozog.” Isten megteremtette az embert saját képmására: Isten képmására teremtette őt; férfinak és nőnek teremtette őket.<br>\nIsten megáldotta őket és ezt mondta nekik: „Legyetek termékenyek, szaporodjatok, töltsétek be a földet és vonjátok uralmatok alá. Uralkodjatok a tenger halain, az ég madarain és minden állat fölött, amely a földön mozog.” Azután ezt mondta Isten: „Íme, nektek adok minden növényt az egész földön, amely magot terem, és minden fát, amely magot rejtő gyümölcsöt érlel, hogy táplálékotok legyen. A mező vadjainak, az ég madarainak s mindennek, ami a földön mozog és lélegzik, táplálékul adok minden növényt.”<br>\nÚgy is történt. Isten látta, hogy nagyon jó mindaz, amit alkotott. Este lett és reggel: a hatodik nap.<br>\nÍgy készült el a föld, az ég, és minden, ami benne van. Isten a hetedik napon befejezte művét, amelyet alkotott. A hetedik napon megpihent munkája után, amit végzett.<br>",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Kol 3,14-15.17.23-24",
+                    "teaser": "Bármit tesztek, tegyétek szívből, hiszen az Úrnak és nem embereknek teszitek.",
+                    "title": "SZENTLECKE Szent Pál apostolnak a kolosszeiekhez írt leveléből",
+                    "text": "Testvéreim! <br>\nLegfőként szeressétek egymást, mert ez a tökéletesség köteléke.\nKrisztus békéje töltse be szíveteket, hiszen erre kaptatok meghívást az egy test közösségében. Legyetek hálásak!<br>\nBármit mondtok vagy tesztek, mindent az Úr Jézus nevében tegyetek. Így adjatok hálát általa az Atyaistennek! Bármit tesztek, tegyétek szívből, hiszen az Úrnak és nem embereknek teszitek. Tudjátok, hogy az Úrtól jutalmul megkapjátok érte az örökséget; az Úr Krisztusnak szolgáljatok.",
+                    "ending": "Ez az Isten igéje."
+                }
+            ],
             {
                 "short_title": "zsoltár",
                 "ref": "Zsolt 89,2.3-4.12-13.14 és 16",
@@ -7683,25 +7693,27 @@
                 "text": "Én a világ világossága vagyok –, mondja a mi Urunk. * Aki engem követ, övé lesz az élet világossága.",
                 "tone": "4 g"
             },
-            {
-                "short_title": "evangélium",
-                "ref": "Jn 11,19-27 vagy Lk 10,38-42",
-                "teaser": "Igen, Uram! Hiszem, hogy te vagy a Krisztus, az élő Isten Fia. ",
-                "title": "† EVANGÉLIUM Szent János könyvéből\t",
-                "text": "Abban az időben a zsidók közül sokan jöttek Máriához és Mártához, hogy vigasztalják őket testvérük miatt.<br>\nAmint Márta meghallotta, hogy Jézus jön, eléje sietett, míg Mária otthon maradt. Márta így szólt Jézushoz: „Uram, ha itt lettél volna, nem halt volna meg a testvérem! De tudom, hogy most is, bármit kérsz Istentől, megadja neked.” Jézus ezt felelte neki: „Testvéred fel fog támadni!” Erre Márta így szólt: „Tudom, hogy feltámad a feltámadáskor, az utolsó napon.”<br>\nJézus folytatta: „Én vagyok a feltámadás és az élet. Aki hisz bennem, még ha meghal is, élni fog. Mindaz, aki él és hisz énbennem, az nem hal meg örökre. Hiszed ezt?” Márta ezt válaszolta neki: „Igen, Uram! Hiszem, hogy te vagy a Messiás, az Isten Fia, aki a világba jön!”",
-                "ending": "Ezek az evangélium igéi."
-            },
+            [
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 11,19-27",
+                    "teaser": "Igen, Uram! Hiszem, hogy te vagy a Krisztus, az élő Isten Fia. ",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Abban az időben a zsidók közül sokan jöttek Máriához és Mártához, hogy vigasztalják őket testvérük miatt.<br>\nAmint Márta meghallotta, hogy Jézus jön, eléje sietett, míg Mária otthon maradt. Márta így szólt Jézushoz: „Uram, ha itt lettél volna, nem halt volna meg a testvérem! De tudom, hogy most is, bármit kérsz Istentől, megadja neked.” Jézus ezt felelte neki: „Testvéred fel fog támadni!” Erre Márta így szólt: „Tudom, hogy feltámad a feltámadáskor, az utolsó napon.”<br>\nJézus folytatta: „Én vagyok a feltámadás és az élet. Aki hisz bennem, még ha meghal is, élni fog. Mindaz, aki él és hisz énbennem, az nem hal meg örökre. Hiszed ezt?” Márta ezt válaszolta neki: „Igen, Uram! Hiszem, hogy te vagy a Messiás, az Isten Fia, aki a világba jön!”",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 10,38-42",
+                    "teaser": "Jézust egy Márta nevű asszony látta vendégül; Mária a jobbik részt választotta.",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Abban az időben Jézus és tanítványai betértek az egyik faluba. Egy Márta nevű asszony befogadta őt házába. Ennek nővére, Mária odaült az Úr lábához és hallgatta szavait.<br>\nMárta meg sürgött-forgott a sok házi dologban. Egyszer csak megállt: „Uram – méltatlankodott –, nem törődöl vele, hogy nővérem egyedül hagy szolgálni? Szólj neki, hogy segítsen nekem.” Az Úr azonban így válaszolt: „Márta, Márta, te sok mindennel törődöl, és téged sok minden nyugtalanít, pedig csak egy a szükséges. Mária a jobbik részt választotta. Nem is veszíti el soha.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
             {
                 "short_title": "egyetemes könyörgések",
                 "sharedRef": "37. A SZENT ASSZONYOKRÓL"
-            },
-            {
-                "short_title": "evangélium",
-                "ref": "Jn 11,19-27 vagy Lk 10,38-42",
-                "teaser": "Jézust egy Márta nevű asszony látta vendégül; Mária a jobbik részt választotta.",
-                "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
-                "text": "Abban az időben Jézus és tanítványai betértek az egyik faluba. Egy Márta nevű asszony befogadta őt házába. Ennek nővére, Mária odaült az Úr lábához és hallgatta szavait.<br>\nMárta meg sürgött-forgott a sok házi dologban. Egyszer csak megállt: „Uram – méltatlankodott –, nem törődöl vele, hogy nővérem egyedül hagy szolgálni? Szólj neki, hogy segítsen nekem.” Az Úr azonban így válaszolt: „Márta, Márta, te sok mindennel törődöl, és téged sok minden nyugtalanít, pedig csak egy a szükséges. Mária a jobbik részt választotta. Nem is veszíti el soha.”",
-                "ending": "Ezek az evangélium igéi."
             },
             {
                 "short_title": "életrajz",
@@ -9702,38 +9714,34 @@
         "igenaptarId": "09-05",
         "name": "Kalkuttai Szent Teréz szűz\nkikerült a naptárból",
         "parts": [
-            {
-                "short_title": "olvasmány",
-                "ref": "Én 8,6-7",
-                "teaser": "Erős a szerelem, mint a halál. ",
-                "title": "OLVASMÁNY az Énekek énekéből",
-                "text": "Tégy engem mint pecsétet a szívedre, mint pecsétet a karodra!\nMert a szerelem erős, mint a halál, könyörtelen a féltékenység, mint az alvilág. Nyila tüzes nyíl, az Úrnak lángja.<br>\nTengernyi víz sem olthatja el a szerelmet, egész folyamok sem\ntudnák elsodorni. Ha valaki háza egész vagyonát felkínálná is a szerelemért, azt is kevesellnék!<br>\nEz az Isten igéje.",
-                "ending": "Ez az Isten igéje."
-            },
-            {
-                "short_title": "szentlecke",
-                "ref": "1Kor 12,31-13,13",
-                "teaser": "A szeretet nem szűnik meg sohasem. ",
-                "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből",
-                "text": "Testvéreim! <br>\nTörekedjetek értékesebb adományokra! Ezért mindennél magasztosabb utat mutatok nektek.<br>\nSzólhatok az emberek vagy az angyalok nyelvén, ha szeretet\nnincs bennem, csak zengő érc vagyok vagy pengő cimbalom. Lehet\nprófétáló tehetségem, ismerhetem az összes titkokat és mind a tudományokat; hitemmel elmozdíthatom a hegyeket, ha szeretet\nnincs bennem, mit sem érek. Szétoszthatom bár mindenemet a nélkülözők között, odaadhatom a testemet is égőáldozatul, ha szeretet nincs bennem, mit sem használ nekem.<br>\n*<br>\nA szeretet türelmes, a szeretet jóságos, a szeretet nem féltékeny, nem kérkedik, nem is kevély. Nem tapintatlan, nem keresi a maga javát, nem gerjed haragra, a rosszat nem rója fel. Nem örül a gonoszságnak, örömét az igazság győzelmében leli. Mindent eltűr, mindent elhisz, mindent remél, mindent elvisel.<br>\nA szeretet nem szűnik meg soha. A prófétálás véget ér, a nyelvek\nelhallgatnak, a tudomány elenyészik. Megismerésünk most még töredékes, és töredékes a prófétálásunk is. Ha azonban elérkezik a tökéletes, véget ér az, ami töredékes. Gyermekkoromban úgy beszéltem, mint a gyermek, úgy gondolkoztam, mint a gyermek, úgy ítéltem, mint a gyermek. De amikor elértem a férfikort, elhagytam a gyermek szokásait. Ma még csak tükörben, homályosan látunk, akkor majd színről színre. Most még csak töredékes a tudásom, akkor majd úgy ismerek meg mindent, ahogy most engem ismernek.<br>\nMost még megmarad a hit, a remény és a szeretet, ez a három, de\nközülük a legnagyobb a szeretet.",
-                "ending": "Ez az Isten igéje."
-            },
-            {
-                "short_title": "szentlecke",
-                "ref": "1Kor 12,31-13,13",
-                "teaser": "A szeretet nem szűnik meg sohasem. ",
-                "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből",
-                "text": "Testvéreim! <br>\nTörekedjetek értékesebb adományokra! Ezért mindennél magasztosabb utat mutatok nektek.<br>\nSzólhatok az emberek vagy az angyalok nyelvén, ha szeretet\nnincs bennem, csak zengő érc vagyok vagy pengő cimbalom. Lehet\nprófétáló tehetségem, ismerhetem az összes titkokat és mind a tudományokat; hitemmel elmozdíthatom a hegyeket, ha szeretet\nnincs bennem, mit sem érek. Szétoszthatom bár mindenemet a nélkülözők között, odaadhatom a testemet is égőáldozatul, ha szeretet nincs bennem, mit sem használ nekem.",
-                "ending": "Ez az Isten igéje."
-            },
-            {
-                "short_title": "olvasmány",
-                "ref": "Én 8,6-7 vagy 1Kor 12,31-13,13",
-                "teaser": "Erős a szerelem, mint a halál. ",
-                "title": "OLVASMÁNY az Énekek énekéből",
-                "text": "Tégy engem mint pecsétet a szívedre, mint pecsétet a karodra!\nMert a szerelem erős, mint a halál, könyörtelen a féltékenység, mint az alvilág. Nyila tüzes nyíl, az Úrnak lángja.<br>\nTengernyi víz sem olthatja el a szerelmet, egész folyamok sem\ntudnák elsodorni. Ha valaki háza egész vagyonát felkínálná is a szerelemért, azt is kevesellnék!<br>\nEz az Isten igéje.\n<br><br>\n<i>vagy<br>Hosszabb forma:</i><br>\nSZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből\n<br>\n<i>A szeretet nem szűnik meg sohasem. </i><br>\nTestvéreim! <br>\nTörekedjetek értékesebb adományokra! Ezért mindennél magasztosabb utat mutatok nektek.<br>\nSzólhatok az emberek vagy az angyalok nyelvén, ha szeretet\nnincs bennem, csak zengő érc vagyok vagy pengő cimbalom. Lehet\nprófétáló tehetségem, ismerhetem az összes titkokat és mind a tudományokat; hitemmel elmozdíthatom a hegyeket, ha szeretet\nnincs bennem, mit sem érek. Szétoszthatom bár mindenemet a nélkülözők között, odaadhatom a testemet is égőáldozatul, ha szeretet nincs bennem, mit sem használ nekem.<br>",
-                "ending": "Ez az Isten igéje."
-            },
+            [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Én 8,6-7",
+                    "teaser": "Erős a szerelem, mint a halál. ",
+                    "title": "OLVASMÁNY az Énekek énekéből",
+                    "text": "Tégy engem mint pecsétet a szívedre, mint pecsétet a karodra!\nMert a szerelem erős, mint a halál, könyörtelen a féltékenység, mint az alvilág. Nyila tüzes nyíl, az Úrnak lángja.<br>\nTengernyi víz sem olthatja el a szerelmet, egész folyamok sem\ntudnák elsodorni. Ha valaki háza egész vagyonát felkínálná is a szerelemért, azt is kevesellnék!<br>\nEz az Isten igéje.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Kor 12,31-13,13",
+                    "teaser": "A szeretet nem szűnik meg sohasem. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből",
+                    "text": "Testvéreim! <br>\nTörekedjetek értékesebb adományokra! Ezért mindennél magasztosabb utat mutatok nektek.<br>\nSzólhatok az emberek vagy az angyalok nyelvén, ha szeretet\nnincs bennem, csak zengő érc vagyok vagy pengő cimbalom. Lehet\nprófétáló tehetségem, ismerhetem az összes titkokat és mind a tudományokat; hitemmel elmozdíthatom a hegyeket, ha szeretet\nnincs bennem, mit sem érek. Szétoszthatom bár mindenemet a nélkülözők között, odaadhatom a testemet is égőáldozatul, ha szeretet nincs bennem, mit sem használ nekem.<br>\n*<br>\nA szeretet türelmes, a szeretet jóságos, a szeretet nem féltékeny, nem kérkedik, nem is kevély. Nem tapintatlan, nem keresi a maga javát, nem gerjed haragra, a rosszat nem rója fel. Nem örül a gonoszságnak, örömét az igazság győzelmében leli. Mindent eltűr, mindent elhisz, mindent remél, mindent elvisel.<br>\nA szeretet nem szűnik meg soha. A prófétálás véget ér, a nyelvek\nelhallgatnak, a tudomány elenyészik. Megismerésünk most még töredékes, és töredékes a prófétálásunk is. Ha azonban elérkezik a tökéletes, véget ér az, ami töredékes. Gyermekkoromban úgy beszéltem, mint a gyermek, úgy gondolkoztam, mint a gyermek, úgy ítéltem, mint a gyermek. De amikor elértem a férfikort, elhagytam a gyermek szokásait. Ma még csak tükörben, homályosan látunk, akkor majd színről színre. Most még csak töredékes a tudásom, akkor majd úgy ismerek meg mindent, ahogy most engem ismernek.<br>\nMost még megmarad a hit, a remény és a szeretet, ez a három, de\nközülük a legnagyobb a szeretet.",
+                    "ending": "Ez az Isten igéje.",
+                    "cause": "hosszabb forma"
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Kor 12,31-13,3",
+                    "teaser": "A szeretet nem szűnik meg sohasem. ",
+                    "title": "SZENTLECKE Szent Pál apostolnak a korintusiakhoz írt első leveléből",
+                    "text": "Testvéreim! <br>\nTörekedjetek értékesebb adományokra! Ezért mindennél magasztosabb utat mutatok nektek.<br>\nSzólhatok az emberek vagy az angyalok nyelvén, ha szeretet\nnincs bennem, csak zengő érc vagyok vagy pengő cimbalom. Lehet\nprófétáló tehetségem, ismerhetem az összes titkokat és mind a tudományokat; hitemmel elmozdíthatom a hegyeket, ha szeretet\nnincs bennem, mit sem érek. Szétoszthatom bár mindenemet a nélkülözők között, odaadhatom a testemet is égőáldozatul, ha szeretet nincs bennem, mit sem használ nekem.",
+                    "ending": "Ez az Isten igéje.",
+                    "cause": "rövidebb forma"
+                }
+            ],
             {
                 "short_title": "zsoltár",
                 "ref": "Zsolt 35,6-7ab.8-9.10-11",
@@ -10031,37 +10039,47 @@
                 "text": "Testvéreim!<br>\nÁldott legyen az Isten, Urunk, Jézus Krisztus Atyja, aki Lelkének minden mennyei áldásával a szeretetben megáldott minket Krisztus által. Őbenne választott ki minket a világ teremtése előtt, hogy szentek és feddhetetlenek legyünk színe előtt. Szeretetből eleve arra rendelt minket, hogy akaratának tetszése szerint Jézus Krisztus által fogadott fiakká legyünk, és magasztaljuk fölséges kegyelmét, amellyel szeretett Fiában jóságosan megajándékozott minket.<br>\nŐbenne nyertük el mi is az örökséget annak rendelése szerint, aki mindent szabad elhatározásából tesz. Szolgáljunk hát fölsége dicsőségére, mi, akik már korábban is Krisztusba vetettük reményünket.",
                 "ending": "Ez az Isten igéje."
             },
-            {
-                "short_title": "zsoltár",
-                "ref": "1Sám 2,1.4-5.6-7.8abcd vagy Lk 1,46-47.48-49.50-51.52-53.54-55",
-                "teaser": "Válasz: <b>Szívem ujjong az Úrban, * megváltó Istenemben.</b> Vö. 1a. vers.",
-                "text": "Válasz: <b>Szívem ujjong az Úrban, * megváltó Istenemben.</b> Vö. 1a. vers.<br>\nElőénekes: Szívem ujjong az Úrban, * erővel tölt el Istenem. <br>\nEllenségeimmel bátran szembeszállok * mert örvendezem segítségeden.<br>\nHívek: Szívem ujjong az Úrban, * megváltó Istenemben.<br>\nE: A hatalmasok íja eltörött, * a gyengéket azonban erő övezi. <br>\nKenyérért szegődnek el, kik azelőtt bővelkedtek, * jóllakhatnak, akik nélkülöztek.<br>\nAnya lesz, kinek nem volt gyermeke, * erőtlenné válik a nagy családú.<br>\nH: Szívem ujjong az Úrban, * megváltó Istenemben.<br>\nE: Az Úr adja a halált és az életet, * letaszít az alvilágra és felhoz onnan.<br>\nAz Úr tesz szegénnyé és ő tesz gazdaggá, * ő az, aki megaláz és felmagasztal.<br>\nH: Szívem ujjong az Úrban, * megváltó Istenemben.<br>\nE: Fölemeli a porból a rászorulót, * a sárból a szegényt fölsegíti.<br>\nA fejedelmek sorába ülteti, * a dicsőség trónusára.<br>\nH: Szívem ujjong az Úrban, * megváltó Istenemben.<br><br>\n\n<i>vagy</i><br>\nVálasz: <b>Boldog vagy, Szűz Mária, * mert az örök Atya szent Fiát te hordoztad!</b><br>\nElőénekes: Magasztalja lelkem az Urat, * és szívem ujjong üdvözítő Istenemben.<br>\nHívek: Boldog vagy, Szűz Mária, * mert az örök Atya szent Fiát te hordoztad!<br>\nE: Tekintetre méltatta alázatos szolgálóleányát: * Íme, ezentúl boldognak hirdetnek az összes nemzedékek,<br>\nmert nagyot művelt velem ő, aki Hatalmas: * ő, akit Szentnek hívunk.<br>\nH: Boldog vagy, Szűz Mária, * mert az örök Atya szent Fiát te hordoztad!<br>\nE: Nemzedékről nemzedékre megmarad irgalma azokon, * akik istenfélők.<br>\nCsodát művelt erős karjával: * a kevélykedőket széjjelszórta.<br>\nH: Boldog vagy, Szűz Mária, * mert az örök Atya szent Fiát te hordoztad!<br>\nE: Hatalmasokat elűzött trónjukról, * kicsinyeket pedig felmagasztalt;<br>\naz éhezőket minden jóval betölti, * a gazdagokat elbocsátja üres kézzel.<br>\nH: Boldog vagy, Szűz Mária, * mert az örök Atya szent Fiát te hordoztad!<br>\nE: Gondjába vette gyermekét, Izraelt: * megemlékezett irgalmáról,<br>\nmelyet atyáinknak hajdan megígért, * Ábrahámnak és utódainak mindörökké.<br>\nH: Boldog vagy, Szűz Mária, * mert az örök Atya szent Fiát te hordoztad!"
-            },
+            [
+                {
+                    "short_title": "zsoltár",
+                    "ref": "1Sám 2,1.4-5.6-7.8abcd",
+                    "teaser": "Válasz: <b>Szívem ujjong az Úrban, * megváltó Istenemben.</b> Vö. 1a. vers.",
+                    "text": "Válasz: <b>Szívem ujjong az Úrban, * megváltó Istenemben.</b> Vö. 1a. vers.<br>\nElőénekes: Szívem ujjong az Úrban, * erővel tölt el Istenem. <br>\nEllenségeimmel bátran szembeszállok * mert örvendezem segítségeden.<br>\nHívek: Szívem ujjong az Úrban, * megváltó Istenemben.<br>\nE: A hatalmasok íja eltörött, * a gyengéket azonban erő övezi. <br>\nKenyérért szegődnek el, kik azelőtt bővelkedtek, * jóllakhatnak, akik nélkülöztek.<br>\nAnya lesz, kinek nem volt gyermeke, * erőtlenné válik a nagy családú.<br>\nH: Szívem ujjong az Úrban, * megváltó Istenemben.<br>\nE: Az Úr adja a halált és az életet, * letaszít az alvilágra és felhoz onnan.<br>\nAz Úr tesz szegénnyé és ő tesz gazdaggá, * ő az, aki megaláz és felmagasztal.<br>\nH: Szívem ujjong az Úrban, * megváltó Istenemben.<br>\nE: Fölemeli a porból a rászorulót, * a sárból a szegényt fölsegíti.<br>\nA fejedelmek sorába ülteti, * a dicsőség trónusára.<br>\nH: Szívem ujjong az Úrban, * megváltó Istenemben."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Lk 1,46-47.48-49.50-51.52-53.54-55",
+                    "teaser": "Válasz: <b>Boldog vagy, Szűz Mária, * mert az örök Atya szent Fiát te hordoztad!</b>",
+                    "text": "Válasz: <b>Boldog vagy, Szűz Mária, * mert az örök Atya szent Fiát te hordoztad!</b><br>\nElőénekes: Magasztalja lelkem az Urat, * és szívem ujjong üdvözítő Istenemben.<br>\nHívek: Boldog vagy, Szűz Mária, * mert az örök Atya szent Fiát te hordoztad!<br>\nE: Tekintetre méltatta alázatos szolgálóleányát: * Íme, ezentúl boldognak hirdetnek az összes nemzedékek,<br>\nmert nagyot művelt velem ő, aki Hatalmas: * ő, akit Szentnek hívunk.<br>\nH: Boldog vagy, Szűz Mária, * mert az örök Atya szent Fiát te hordoztad!<br>\nE: Nemzedékről nemzedékre megmarad irgalma azokon, * akik istenfélők.<br>\nCsodát művelt erős karjával: * a kevélykedőket széjjelszórta.<br>\nH: Boldog vagy, Szűz Mária, * mert az örök Atya szent Fiát te hordoztad!<br>\nE: Hatalmasokat elűzött trónjukról, * kicsinyeket pedig felmagasztalt;<br>\naz éhezőket minden jóval betölti, * a gazdagokat elbocsátja üres kézzel.<br>\nH: Boldog vagy, Szűz Mária, * mert az örök Atya szent Fiát te hordoztad!<br>\nE: Gondjába vette gyermekét, Izraelt: * megemlékezett irgalmáról,<br>\nmelyet atyáinknak hajdan megígért, * Ábrahámnak és utódainak mindörökké.<br>\nH: Boldog vagy, Szűz Mária, * mert az örök Atya szent Fiát te hordoztad!"
+                }
+            ],
             {
                 "short_title": "alleluja",
                 "ref": null,
                 "teaser": "<i>vagy</i><br>\nSzülésed után szeplőtelen szűz maradtál; * Istennek szent anyja, könyörögj érettünk. – 7b. t.<br>\n<i>vagy</i><br>\nBoldog vagy, Szűz Mária, † mert hitted, hogy beteljesedik mindaz, * amit az Úr mondott néked. – 5.t.",
                 "text": "<i>vagy</i><br>\nSzülésed után szeplőtelen szűz maradtál; * Istennek szent anyja, könyörögj érettünk. – 7b. t.<br>\n<i>vagy</i><br>\nBoldog vagy, Szűz Mária, † mert hitted, hogy beteljesedik mindaz, * amit az Úr mondott néked. – 5.t."
             },
-            {
-                "short_title": "evangélium",
-                "ref": "Lk 1,26-38",
-                "teaser": "Üdvöz légy, Mária, kegyelemmel teljes! Az Úr veled van! ",
-                "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
-                "text": "Abban az időben Isten elküldte Gábor angyalt Galilea Názáret nevű városába egy szűzhöz, aki jegyese volt egy férfinak, a Dávid házából való Józsefnek. A szűz neve Mária volt. Az angyal belépett hozzá és így szólt: „Üdvöz légy, kegyelemmel teljes! Az Úr veled van! Áldottabb vagy te minden asszonynál!” Ennek hallatára Mária zavarba jött, és gondolkodóba esett, hogy miféle köszöntés ez.<br>\nAz angyal azonban folytatta: Ne félj, Mária! Hisz kegyelmet találtál Istennél! Mert íme, gyermeket fogansz méhedben és fiút szülsz, s Jézusnak fogod őt nevezni! Nagy lesz ő: a Magasságbeli Fiának fogják hívni. Az Úristen neki adja atyjának, Dávidnak trónját. Uralkodni fog Jákob házán mindörökké, és uralmának soha nem lesz vége!<br>\nMária ekkor megkérdezte az angyalt: „Hogyan történhet meg ez, amikor én férfit nem ismerek?” <br>Az angyal ezt válaszolta neki: „A Szentlélek száll le rád, és a Magasságbeli ereje borít be árnyékával. Ezért szent lesz az, ki tőled születik: Isten Fiának fogják őt hívni. Lásd, rokonod, Erzsébet is gyermeket fogant öregségében, sőt, már a hatodik hónapban van, bár magtalannak tartják az emberek. Istennél semmi sem lehetetlen.”<br>\nErre Mária így szólt: „Íme, az Úr szolgálóleánya: történjék velem szavaid szerint!” Ezután az angyal eltávozott",
-                "ending": "Ezek az evangélium igéi."
-            },
+            [
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 1,26-38",
+                    "teaser": "Üdvöz légy, Mária, kegyelemmel teljes! Az Úr veled van! ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Abban az időben Isten elküldte Gábor angyalt Galilea Názáret nevű városába egy szűzhöz, aki jegyese volt egy férfinak, a Dávid házából való Józsefnek. A szűz neve Mária volt. Az angyal belépett hozzá és így szólt: „Üdvöz légy, kegyelemmel teljes! Az Úr veled van! Áldottabb vagy te minden asszonynál!” Ennek hallatára Mária zavarba jött, és gondolkodóba esett, hogy miféle köszöntés ez.<br>\nAz angyal azonban folytatta: Ne félj, Mária! Hisz kegyelmet találtál Istennél! Mert íme, gyermeket fogansz méhedben és fiút szülsz, s Jézusnak fogod őt nevezni! Nagy lesz ő: a Magasságbeli Fiának fogják hívni. Az Úristen neki adja atyjának, Dávidnak trónját. Uralkodni fog Jákob házán mindörökké, és uralmának soha nem lesz vége!<br>\nMária ekkor megkérdezte az angyalt: „Hogyan történhet meg ez, amikor én férfit nem ismerek?” <br>Az angyal ezt válaszolta neki: „A Szentlélek száll le rád, és a Magasságbeli ereje borít be árnyékával. Ezért szent lesz az, ki tőled születik: Isten Fiának fogják őt hívni. Lásd, rokonod, Erzsébet is gyermeket fogant öregségében, sőt, már a hatodik hónapban van, bár magtalannak tartják az emberek. Istennél semmi sem lehetetlen.”<br>\nErre Mária így szólt: „Íme, az Úr szolgálóleánya: történjék velem szavaid szerint!” Ezután az angyal eltávozott",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 1,39-47",
+                    "teaser": "Nagy dolgokat művelt a Hatalmas Isten, felmagasztalta az alázatosakat. ",
+                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
+                    "text": "Azokban a napokban Mária útra kelt, és a hegyek közé, Júda egyik városába sietett. Belépett Zakariás házába, és köszöntötte Erzsébetet. Amikor Erzsébet meghallotta Mária köszöntését, szíve alatt megmozdult a magzat, és a Szentlélek betöltötte Erzsébetet.\nHangos szóval így kiáltott: „Áldott vagy te az asszonyok között, és áldott a te méhednek gyümölcse! De hogyan lehet az, hogy Uramnak anyja látogat el hozzám? Mert íme, amikor fülembe csendült köszöntésed szava, örvendezve felujjongott méhemben a magzat!\nBoldog, aki hitt annak beteljesedésében, amit az Úr mondott neki!”<br>\nMária megszólalt: „Magasztalja lelkem az Urat, és szívem ujjong megváltó Istenemben!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
             {
                 "short_title": "egyetemes könyörgések",
                 "sharedRef": "28. A BOLDOGSÁGOS SZŰZ MÁRIÁRÓL"
-            },
-            {
-                "short_title": "evangélium",
-                "ref": "Lk 1,26-38 vagy Lk 1,39-47",
-                "teaser": "Nagy dolgokat művelt a Hatalmas Isten, felmagasztalta az alázatosakat. ",
-                "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
-                "text": "Azokban a napokban Mária útra kelt, és a hegyek közé, Júda egyik városába sietett. Belépett Zakariás házába, és köszöntötte Erzsébetet. Amikor Erzsébet meghallotta Mária köszöntését, szíve alatt megmozdult a magzat, és a Szentlélek betöltötte Erzsébetet.\nHangos szóval így kiáltott: „Áldott vagy te az asszonyok között, és áldott a te méhednek gyümölcse! De hogyan lehet az, hogy Uramnak anyja látogat el hozzám? Mert íme, amikor fülembe csendült köszöntésed szava, örvendezve felujjongott méhemben a magzat!\nBoldog, aki hitt annak beteljesedésében, amit az Úr mondott neki!”<br>\nMária megszólalt: „Magasztalja lelkem az Urat, és szívem ujjong megváltó Istenemben!”",
-                "ending": "Ezek az evangélium igéi."
             },
             {
                 "short_title": "életrajz",
@@ -10250,14 +10268,24 @@
                 "text": "Boldog vagy, Szentséges Szűz Mária, † mert kínhalál nélkül is megszerezted a vértanúság pálmáját * Urunk keresztje alatt.",
                 "tone": "2"
             },
-            {
-                "short_title": "evangélium",
-                "ref": "Jn 19,25-27 vagy Lk 2,33-35",
-                "teaser": "Íme, a te fiad! Íme, a te anyád. ",
-                "title": "† EVANGÉLIUM Szent János könyvéből\t",
-                "text": "Nagypénteken Jézus keresztje mellett ott állt anyja, valamint anyjának nővére, Mária, aki Kleofás felesége volt, és Mária Magdolna. Amikor Jézus látta, hogy ott áll anyja és a tanítvány, akit szeretett, így szólt anyjához: „Asszony, íme, a te fiad!” Azután a tanítványhoz szólt: „Íme, a te anyád!” Attól az órától fogva házába fogadta őt a tanítvány.<br>\nEzek az evangélium igéi.\n<br><br>\n<i>Vagy:</i><br>\n† EVANGÉLIUM Szent Lukács könyvéből\t\n<br>\nJézus atyja és anyja ámulva hallgatták mindazt, amit Simeon mondott. Simeon pedig megáldotta őket, és így szólt Máriához, Jézus anyjához: „Lám, e Gyermek által sokan elbuknak és sokan feltámadnak Izraelben! Az ellentmondás jele lesz ő – még a te lelkedet is tőr járja át –, hogy napfényre kerüljenek sok szívnek titkos gondolatai!”",
-                "ending": "Ezek az evangélium igéi."
-            },
+            [
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 19,25-27",
+                    "teaser": "Íme, a te fiad! Íme, a te anyád.",
+                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
+                    "text": "Nagypénteken Jézus keresztje mellett ott állt anyja, valamint anyjának nővére, Mária, aki Kleofás felesége volt, és Mária Magdolna. Amikor Jézus látta, hogy ott áll anyja és a tanítvány, akit szeretett, így szólt anyjához: „Asszony, íme, a te fiad!” Azután a tanítványhoz szólt: „Íme, a te anyád!” Attól az órától fogva házába fogadta őt a tanítvány.",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Lk 2,33-35",
+                    "teaser": null,
+                    "title": "† EVANGÉLIUM",
+                    "text": "Szent Lukács könyvéből\t\n<br>\nJézus atyja és anyja ámulva hallgatták mindazt, amit Simeon mondott. Simeon pedig megáldotta őket, és így szólt Máriához, Jézus anyjához: „Lám, e Gyermek által sokan elbuknak és sokan feltámadnak Izraelben! Az ellentmondás jele lesz ő – még a te lelkedet is tőr járja át –, hogy napfényre kerüljenek sok szívnek titkos gondolatai!”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
             {
                 "short_title": "egyetemes könyörgések",
                 "sharedRef": "17. A FÁJDALMAS SZŰZANYÁRÓL (Szeptember 15.)"
@@ -12622,42 +12650,62 @@
                 "text": "A harcok befejeztével Makkabeus Júdás, a választott nép bátor vezére, gyűjtést rendezett, és tizenkétezer ezüst drachmát küldött Jeruzsálembe, hogy engesztelő áldozatot mutassanak be a megholtakért. Jól és hívő lélekkel gondolkodott a feltámadásról. Ha ugyanis nem hitte volna, hogy azok, akik elestek a harcban, egykor feltámadnak, fölöslegesnek és hiábavalónak tartotta volna, hogy a halottakért imádkozzék. Ő azonban fontolóra vette, milyen nagy jutalom vár azokra, akik vallásos lelkülettel pihentek el a halálban.<br>\nSzent és üdvös dolog tehát imádkozni a halottakért, hogy feloldozást nyerjenek bűneiktől.",
                 "ending": "Ez az Isten igéje."
             },
-            {
-                "short_title": "zsoltár",
-                "ref": "Zsolt 22,1 és 22,1-3.4.5.6 vagy 36,39a és 102,8. és 10.13-14.15-16.17-18",
-                "teaser": "<i>vagy</i>",
-                "text": "<i>vagy</i><br>\nVÁLASZ: <b>Az Úr nékem pásztorom, * semmiben nincs hiányom.</b> (1. tónus)<br>\nElőénekes: Az Úr az én pásztorom, nincs is semmiben hiányom: * zöldellő mezőkön ad helyet nékem;<br>\nCsöndes vizekhez vezet engem, * és lelkemet felüdíti.<br>\nAz igazság ösvényén vezet engem, * híven az ő szent nevéhez.<br>\nHívek: Az Úr nékem pásztorom, * semmiben nincs hiányom.<br>\nE: Járjak bár halál-sötét völgyekben, † nem félek én semmi bajtól, * hiszen te velem vagy.<br>\nA te vessződ és a pásztorbotod, * engemet megvigasztalnak.<br>\nH: Az Úr nékem pásztorom, * semmiben nincs hiányom.<br>\nE: Asztalt terítesz nékem, * ellenségeim szeme előtt. <br>\nFejemet megkened olajjal, * serlegem színültig megtöltötted.<br>\nH: Az Úr nékem pásztorom, * semmiben nincs hiányom.<br>\nE: Jóságod és irgalmad nyomon követ * életemnek minden napján;<br>\nés az Úr házában lakhatom * időtlen időkön át.<br>\nH: Az Úr nékem pásztorom, * semmiben nincs hiányom.<br>\n<br>\n<i>vagy</i><br>\nVÁLASZ: <b>Az igazak lelkének * az Úr ad üdvösséget.</b> (2. tónus)<br>\nElőénekes: Irgalmas az Úr és jóságos, * hosszan tűrő és nagy irgalmú.<br>\nNem bűneink szerint bánik velünk, * és nem gonoszságunk szerint fizet vissza.<br>\nHívek: Az igazak lelkének * az Úr ad üdvösséget.<br>\nE: Ahogyan az atya könyörül fiain, * úgy könyörül az Úr azokon, akik félik őt.<br>\nJól tudja ő, hogy miből alkotott minket, * megemlékezik arról, hogy csak por vagyunk.<br>\nH: Az igazak lelkének * az Úr ad üdvösséget.<br>\nE: Az ember napjai a fűhöz hasonlók, * virul, mint a mező virága,<br>\nRáfúj a szél és nincs már többé, * helyét sem lehet többé felismerni.<br>\nH: Az igazak lelkének * az Úr ad üdvösséget.<br>\nE: Az Úr irgalma azonban öröktől tart, † mindörökké az őt félőkön, * s azok fiainak fiain az ő igazsága.<br>\nAzokon, akik szövetségét híven őrzik, * és hűségesen teljesítik parancsát.<br>\nH: Az igazak lelkének * az Úr ad üdvösséget."
-            },
-            {
-                "short_title": "szentlecke",
-                "ref": "Róm 14,7-9.10b-12 vagy 1Tessz 4,13-18",
-                "teaser": "Életünkben és halálunkban egyaránt az Úréi vagyunk.",
-                "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
-                "text": "Testvéreim!<br>\nEgyikünk sem él csak önmagának, és egyikünk sem hal meg csak önmagának. Amíg élünk, Istennek élünk, és ha meghalunk, Istennek halunk meg. Tehát akár élünk, akár meghalunk, mindig az Úréi vagyunk. Krisztus ugyanis azért halt meg és azért támadt fel, hogy mind a holtaknak, mind az élőknek Ura legyen.<br>\nMindnyájan Isten ítélőszéke elé jutunk. A Szentírásban ugyanis ezt olvassuk: „Amint igaz, hogy élek – mondja az Úr –, előttem meghajlik minden térd, és minden nyelv magasztalja az Istent!”<br>\nTehát mindegyikünk számot ad magáról Istennek.",
-                "ending": "Ez az Isten igéje."
-            },
-            {
-                "short_title": "szentlecke",
-                "ref": "Róm 14,7-9.10b-12 vagy 1Tessz 4,13-18",
-                "teaser": "Az örökkévalóságban együtt leszünk Krisztussal és szeretteinkkel.",
-                "title": "SZENTLECKE Szent Pál apostolnak a tesszaloniki hívekhez írt első leveléből",
-                "text": "Testvéreim!<br>\nAz elhunytak sorsáról nem akarunk tájékozatlanságban hagyni benneteket, hogy ne szomorkodjatok, mint a többiek, akiknek nincs reményük.<br>\nHa Jézus – mint ahogy hisszük – meghalt, és feltámadt, akkor Isten vele együtt feltámasztja azokat is, akik Jézusban hunytak el.<br>\nAz Úr tanítása alapján ugyanis ezt mondjuk nektek: Mi, élők, akik az Úr eljöveteléig megmaradunk, nem előzzük meg az elhunytakat. A parancsszóra, a főangyal kiáltására, Isten harsonájának szavára az Úr maga száll le a mennyből. Először a Krisztusban elhunytak támadnak fel, azután mi élők, akik életben maradunk, velük együtt elragadtatunk a magasba, hogy találkozzunk Krisztussal, és örökké az Úrral legyünk.<br>\nVigasztaljátok egymást ezzel a tanítással!",
-                "ending": "Ez az Isten igéje."
-            },
+            [
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 22,1 és 22,1-3.4.5.6",
+                    "teaser": "VÁLASZ: <b>Az Úr nékem pásztorom, * semmiben nincs hiányom.</b> (1. tónus)",
+                    "text": "VÁLASZ: <b>Az Úr nékem pásztorom, * semmiben nincs hiányom.</b> (1. tónus)<br>\nElőénekes: Az Úr az én pásztorom, nincs is semmiben hiányom: * zöldellő mezőkön ad helyet nékem;<br>\nCsöndes vizekhez vezet engem, * és lelkemet felüdíti.<br>\nAz igazság ösvényén vezet engem, * híven az ő szent nevéhez.<br>\nHívek: Az Úr nékem pásztorom, * semmiben nincs hiányom.<br>\nE: Járjak bár halál-sötét völgyekben, † nem félek én semmi bajtól, * hiszen te velem vagy.<br>\nA te vessződ és a pásztorbotod, * engemet megvigasztalnak.<br>\nH: Az Úr nékem pásztorom, * semmiben nincs hiányom.<br>\nE: Asztalt terítesz nékem, * ellenségeim szeme előtt. <br>\nFejemet megkened olajjal, * serlegem színültig megtöltötted.<br>\nH: Az Úr nékem pásztorom, * semmiben nincs hiányom.<br>\nE: Jóságod és irgalmad nyomon követ * életemnek minden napján;<br>\nés az Úr házában lakhatom * időtlen időkön át.<br>\nH: Az Úr nékem pásztorom, * semmiben nincs hiányom."
+                },
+                {
+                    "short_title": "zsoltár",
+                    "ref": "Zsolt 36,39a és 102,8. és 10.13-14.15-16.17-18",
+                    "teaser": "VÁLASZ: <b>Az igazak lelkének * az Úr ad üdvösséget.</b> (2. tónus)",
+                    "text": "VÁLASZ: <b>Az igazak lelkének * az Úr ad üdvösséget.</b> (2. tónus)<br>\nElőénekes: Irgalmas az Úr és jóságos, * hosszan tűrő és nagy irgalmú.<br>\nNem bűneink szerint bánik velünk, * és nem gonoszságunk szerint fizet vissza.<br>\nHívek: Az igazak lelkének * az Úr ad üdvösséget.<br>\nE: Ahogyan az atya könyörül fiain, * úgy könyörül az Úr azokon, akik félik őt.<br>\nJól tudja ő, hogy miből alkotott minket, * megemlékezik arról, hogy csak por vagyunk.<br>\nH: Az igazak lelkének * az Úr ad üdvösséget.<br>\nE: Az ember napjai a fűhöz hasonlók, * virul, mint a mező virága,<br>\nRáfúj a szél és nincs már többé, * helyét sem lehet többé felismerni.<br>\nH: Az igazak lelkének * az Úr ad üdvösséget.<br>\nE: Az Úr irgalma azonban öröktől tart, † mindörökké az őt félőkön, * s azok fiainak fiain az ő igazsága.<br>\nAzokon, akik szövetségét híven őrzik, * és hűségesen teljesítik parancsát.<br>\nH: Az igazak lelkének * az Úr ad üdvösséget."
+                }
+            ],
+            [
+                {
+                    "short_title": "szentlecke",
+                    "ref": "Róm 14,7-9.10b-12",
+                    "teaser": "Életünkben és halálunkban egyaránt az Úréi vagyunk.",
+                    "title": "SZENTLECKE Szent Pál apostolnak a rómaiakhoz írt leveléből",
+                    "text": "Testvéreim!<br>\nEgyikünk sem él csak önmagának, és egyikünk sem hal meg csak önmagának. Amíg élünk, Istennek élünk, és ha meghalunk, Istennek halunk meg. Tehát akár élünk, akár meghalunk, mindig az Úréi vagyunk. Krisztus ugyanis azért halt meg és azért támadt fel, hogy mind a holtaknak, mind az élőknek Ura legyen.<br>\nMindnyájan Isten ítélőszéke elé jutunk. A Szentírásban ugyanis ezt olvassuk: „Amint igaz, hogy élek – mondja az Úr –, előttem meghajlik minden térd, és minden nyelv magasztalja az Istent!”<br>\nTehát mindegyikünk számot ad magáról Istennek.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "1Tessz 4,13-18",
+                    "teaser": "Az örökkévalóságban együtt leszünk Krisztussal és szeretteinkkel.",
+                    "title": "SZENTLECKE Szent Pál apostolnak a tesszaloniki hívekhez írt első leveléből",
+                    "text": "Testvéreim!<br>\nAz elhunytak sorsáról nem akarunk tájékozatlanságban hagyni benneteket, hogy ne szomorkodjatok, mint a többiek, akiknek nincs reményük.<br>\nHa Jézus – mint ahogy hisszük – meghalt, és feltámadt, akkor Isten vele együtt feltámasztja azokat is, akik Jézusban hunytak el.<br>\nAz Úr tanítása alapján ugyanis ezt mondjuk nektek: Mi, élők, akik az Úr eljöveteléig megmaradunk, nem előzzük meg az elhunytakat. A parancsszóra, a főangyal kiáltására, Isten harsonájának szavára az Úr maga száll le a mennyből. Először a Krisztusban elhunytak támadnak fel, azután mi élők, akik életben maradunk, velük együtt elragadtatunk a magasba, hogy találkozzunk Krisztussal, és örökké az Úrral legyünk.<br>\nVigasztaljátok egymást ezzel a tanítással!",
+                    "ending": "Ez az Isten igéje."
+                }
+            ],
             {
                 "short_title": "alleluja",
                 "ref": null,
                 "teaser": "Áldlak téged, Atyám, mennynek és földnek Ura, * mert föltártad a kicsinyeknek országod titkait!<br>\n<i>vagy</i><br>\nAz az akarata Atyámnak, † hogy aki hisz bennem, annak örök élete legyen. * Én feltámasztom őt az utolsó napon.",
                 "text": "Áldlak téged, Atyám, mennynek és földnek Ura, * mert föltártad a kicsinyeknek országod titkait!<br>\n<i>vagy</i><br>\nAz az akarata Atyámnak, † hogy aki hisz bennem, annak örök élete legyen. * Én feltámasztom őt az utolsó napon."
             },
-            {
-                "short_title": "evangélium",
-                "ref": "Mt 11,25-30 vagy Jn 14,1-6",
-                "teaser": "Istent és az ő igazságait csak jóakaratú, alázatos emberek ismerhetik meg.",
-                "title": "EVANGÉLIUM Szent Máté könyvéből",
-                "text": "Jézus egy alkalommal így fejezte be tanítását:<br>\n„Magasztallak téged, Atyám, ég és föld Ura, mert elrejtetted mindezt a bölcsek és okosak elől, és kinyilatkoztattad a kicsinyeknek! Igen, Atyám, így tetszett ez neked! Az én Atyám mindent átadott nekem, és nem ismeri a Fiút senki más, csak az Atya, s az Atyát sem ismeri más, csak a Fiú, és akinek a Fiú ki akarja nyilatkoztatni.<br>\nJöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: én felüdítlek titeket.<br>\nVegyétek magatokra igámat, és tanuljatok tőlem, mert én szelíd vagyok és alázatos szívű, – és nyugalmat talál lelketek. Mert az én igám édes, s az én terhem könnyű.”",
-                "ending": "Ezek az evangélium igéi."
-            },
+            [
+                {
+                    "short_title": "evangélium",
+                    "ref": "Mt 11,25-30",
+                    "teaser": "Istent és az ő igazságait csak jóakaratú, alázatos emberek ismerhetik meg.",
+                    "title": "EVANGÉLIUM Szent Máté könyvéből",
+                    "text": "Jézus egy alkalommal így fejezte be tanítását:<br>\n„Magasztallak téged, Atyám, ég és föld Ura, mert elrejtetted mindezt a bölcsek és okosak elől, és kinyilatkoztattad a kicsinyeknek! Igen, Atyám, így tetszett ez neked! Az én Atyám mindent átadott nekem, és nem ismeri a Fiút senki más, csak az Atya, s az Atyát sem ismeri más, csak a Fiú, és akinek a Fiú ki akarja nyilatkoztatni.<br>\nJöjjetek hozzám mindnyájan, akik fáradtak vagytok, és terhek alatt görnyedtek: én felüdítlek titeket.<br>\nVegyétek magatokra igámat, és tanuljatok tőlem, mert én szelíd vagyok és alázatos szívű, – és nyugalmat talál lelketek. Mert az én igám édes, s az én terhem könnyű.”",
+                    "ending": "Ezek az evangélium igéi."
+                },
+                {
+                    "short_title": "evangélium",
+                    "ref": "Jn 14,1-6",
+                    "teaser": "Jézus lakóhelyet készít nekünk mennyei Atyánknál.",
+                    "title": "EVANGÉLIUM Szent János könyvéből",
+                    "text": "Az utolsó vacsorán Jézus így búcsúzott tanítványaitól:\n„Ne nyugtalankodjék szívetek! Higgyetek az Istenben, és bennem is higgyetek! Atyám házában sok hely van. Ha nem így lenne, mondtam volna-e: Elmegyek és helyet készítek nektek!?<br>\nHa majd elmegyek és helyet készítek nektek, ismét eljövök, és magammal viszlek titeket, hogy ti is ott legyetek, ahol én vagyok. Hiszen ismeritek az utat oda, ahova én megyek!”<br>\nEkkor Tamás így szólt: „Uram, mi nem tudjuk, hogy hova mégy; hogyan ismerhetnénk hát az utat?”<br>\nJézus ezt felelte: „Én vagyok az út, az igazság és az élet. Senki sem juthat el az Atyához, csak általam.”",
+                    "ending": "Ezek az evangélium igéi."
+                }
+            ],
             [
                 {
                     "short_title": "egyetemes könyörgések",
@@ -12701,14 +12749,6 @@
             {
                 "short_title": "áldozás utáni könyörgés",
                 "text": "Mennyei Atyánk, add kegyelmedet,\nhogy örök világosságod és békességed országába jussanak\n\telhunyt gyermekeid,\nakikért ezt a húsvéti áldozatot bemutattuk.\nKrisztus, a mi Urunk által."
-            },
-            {
-                "short_title": "evangélium",
-                "ref": "Mt 11,25-30 vagy Jn 14,1-6",
-                "teaser": "Jézus lakóhelyet készít nekünk mennyei Atyánknál.",
-                "title": "EVANGÉLIUM Szent János könyvéből",
-                "text": "Az utolsó vacsorán Jézus így búcsúzott tanítványaitól:\n„Ne nyugtalankodjék szívetek! Higgyetek az Istenben, és bennem is higgyetek! Atyám házában sok hely van. Ha nem így lenne, mondtam volna-e: Elmegyek és helyet készítek nektek!?<br>\nHa majd elmegyek és helyet készítek nektek, ismét eljövök, és magammal viszlek titeket, hogy ti is ott legyetek, ahol én vagyok. Hiszen ismeritek az utat oda, ahova én megyek!”<br>\nEkkor Tamás így szólt: „Uram, mi nem tudjuk, hogy hova mégy; hogyan ismerhetnénk hát az utat?”<br>\nJézus ezt felelte: „Én vagyok az út, az igazság és az élet. Senki sem juthat el az Atyához, csak általam.”",
-                "ending": "Ezek az evangélium igéi."
             },
             {
                 "short_title": "életrajz",
@@ -16327,14 +16367,24 @@
         "igenaptarId": "05-20a",
         "name": "Boldogságos Szűz Mária az Egyház Anyja – E",
         "parts": [
-            {
-                "short_title": "olvasmány",
-                "ref": "Ter 3,9-15.20 v. ApCsel 1,12-14",
-                "teaser": null,
-                "title": "OLVASMÁNY a Teremtés könyvéből",
-                "text": "Az (első) ember és felesége a bűn elkövetése után elrejtőztek az Édenkert fái között. De az Úristen hívta az embert, és így szólt hozzá: „Hol vagy?”<br>\nŐ így válaszolt: „Hallottam lépteidet a kertben, s féltem, mert mezítelen vagyok, tehát elrejtőztem.”<br>\nDe Isten így szólt: „Ki adta tudtodra, hogy mezítelen vagy? Talán ettél a fáról, amelyről megtiltottam, hogy egyél?”<br>\nAz ember így válaszolt: „Az asszony, akit mellém rendeltél, ő adott nekem a fáról, ezért ettem.”<br>\nAz Úristen megkérdezte az asszonyt: „Mit tettél?” Az asszony így felelt: „A kígyó vezetett félre, azért ettem.”<br>\nAz Úristen így szólt a kígyóhoz: „Mivel ezt tetted, átkozott leszel minden állat és a mező minden vadja között. Hasadon csúszol, és a föld porát eszed életed minden napján. Ellenkezést vetek közéd és az asszony közé, a te ivadékod és az ő ivadéka közé. Az (ő ivadéka) széttiporja fejedet, te pedig a sarkát mardosod.”<br>\nAz ember Évának nevezte feleségét, mert ő lett minden élő anyja.<br>\nEz az Isten igéje.<br><br>\n<i>vagy</i><br>\n<br>\nSZENTLECKE az Apostolok Cselekedeteiből<br>\n<i>Mindannyian egy szívvel, egy lélekkel, állhatatosan imádkoztak Máriával, Jézus anyjával együtt. </i><br>\nMiután Jézus fölvétetett a mennybe, az apostolok az Olajfák hegyéről, amely Jeruzsálemtől egy szombatnapi járásra van, visszatértek Jeruzsálembe. Amint megérkeztek, fölmentek az emeleti terembe, ahol együtt szoktak lenni: Péter és János, Jakab és András, Fülöp és Tamás, Bertalan és Máté, Alfeus fia Jakab, a buzgó Simon és Jakab testvére, Júdás. Mindannyian egy szívvel, egy lélekkel, állhatatosan imádkoztak az asszonyokkal, Máriával, Jézus anyjával és testvéreivel együtt.",
-                "ending": "Ez az Isten igéje."
-            },
+            [
+                {
+                    "short_title": "olvasmány",
+                    "ref": "Ter 3,9-15.20",
+                    "teaser": null,
+                    "title": "OLVASMÁNY a Teremtés könyvéből",
+                    "text": "Az (első) ember és felesége a bűn elkövetése után elrejtőztek az Édenkert fái között. De az Úristen hívta az embert, és így szólt hozzá: „Hol vagy?”<br>\nŐ így válaszolt: „Hallottam lépteidet a kertben, s féltem, mert mezítelen vagyok, tehát elrejtőztem.”<br>\nDe Isten így szólt: „Ki adta tudtodra, hogy mezítelen vagy? Talán ettél a fáról, amelyről megtiltottam, hogy egyél?”<br>\nAz ember így válaszolt: „Az asszony, akit mellém rendeltél, ő adott nekem a fáról, ezért ettem.”<br>\nAz Úristen megkérdezte az asszonyt: „Mit tettél?” Az asszony így felelt: „A kígyó vezetett félre, azért ettem.”<br>\nAz Úristen így szólt a kígyóhoz: „Mivel ezt tetted, átkozott leszel minden állat és a mező minden vadja között. Hasadon csúszol, és a föld porát eszed életed minden napján. Ellenkezést vetek közéd és az asszony közé, a te ivadékod és az ő ivadéka közé. Az (ő ivadéka) széttiporja fejedet, te pedig a sarkát mardosod.”<br>\nAz ember Évának nevezte feleségét, mert ő lett minden élő anyja.",
+                    "ending": "Ez az Isten igéje."
+                },
+                {
+                    "short_title": "szentlecke",
+                    "ref": "ApCsel 1,12-14",
+                    "teaser": null,
+                    "title": "SZENTLECKE",
+                    "text": "az Apostolok Cselekedeteiből<br>\n<i>Mindannyian egy szívvel, egy lélekkel, állhatatosan imádkoztak Máriával, Jézus anyjával együtt. </i><br>\nMiután Jézus fölvétetett a mennybe, az apostolok az Olajfák hegyéről, amely Jeruzsálemtől egy szombatnapi járásra van, visszatértek Jeruzsálembe. Amint megérkeztek, fölmentek az emeleti terembe, ahol együtt szoktak lenni: Péter és János, Jakab és András, Fülöp és Tamás, Bertalan és Máté, Alfeus fia Jakab, a buzgó Simon és Jakab testvére, Júdás. Mindannyian egy szívvel, egy lélekkel, állhatatosan imádkoztak az asszonyokkal, Máriával, Jézus anyjával és testvéreivel együtt.",
+                    "ending": "Ez az Isten igéje."
+                }
+            ],
             {
                 "short_title": "zsoltár",
                 "ref": "Zsolt 86,1-2.3. és 5.6-7",
