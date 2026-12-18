@@ -15,9 +15,12 @@
  *   (a text a teaser+ref+tónus összefűzve, lásd allelujaHtml())
  * - kezdőének / könyörgés / felajánló könyörgés / áldozási ének / áldozás
  *   utáni könyörgés: cím + ref (ha van) jobbra, törzs
- * - prefáció: kinyitható (<details>) - a cím kibontása a text elejéről a
- *   6. fázis feladata (Python oldal); addig a teljes szöveg a kinyitható
- *   testben jelenik meg, cím nélkül (a `title` mező egyelőre üres)
+ * - prefáció (T-4): egy változat esetén kinyitható (<details>), a `title` a
+ *   summary-ban. TÖBB változatnál - és a hívek könyörgésénél is (cimValaszto)
+ *   - a címek sorban, piros tétel-fejléc stílusban, a "vagy" előtt
+ *   sortöréssel (utána nincs); az első az alapértelmezett, a többi szürke,
+ *   kattintásra váltható (rejtett rádiógombok, mint az olvasmány-
+ *   választónál), és mindig csak a kiválasztott változat szövege látszik
  * - egyetemes könyörgések: a szerkezetes intro/prayers/outro mezőt
  *   használja, ha megvan (6. fázis), különben a text-re esik vissza
  *
@@ -35,7 +38,8 @@ import {
   radiosValasztoKell,
   valtozatOka,
 } from "../lib/parts";
-import { szovegBekezdesei, torzsHtml } from "../lib/szoveg";
+import { slugify } from "../lib/slug";
+import { prefacioTorzsHtml, szovegBekezdesei, torzsHtml } from "../lib/szoveg";
 import type { Part, PartAdat } from "../data/tipusok";
 
 interface Props {
@@ -78,6 +82,15 @@ const kozosRef =
  * ugyanerre az id-re kell mutatnia. */
 const radiosValaszto = radiosValasztoKell(part);
 const radioCsoport = radiosValaszto ? radioCsoportId(valtozatok) : "";
+
+/** Cím szerinti választó: prefáció és hívek könyörgése, ha több változat
+ *  van (T-4). A rádiógomb-csoport id-je a címekből képzett (ezeknek nincs
+ *  `ref`-jük, amiből a radioCsoportId dolgozna). */
+const cimValaszto =
+  (cim === "prefáció" || cim === "egyetemes könyörgések") && valtozatok.length > 1;
+const cimCsoport = cimValaszto
+  ? `cv-${slugify(`${cim}-${valtozatok.map((v) => v.title ?? "").join("-")}`)}`
+  : "";
 
 /**
  * Zsoltár - lásd a felhasználó két külön visszajelzését:
@@ -156,8 +169,8 @@ function zsoltarHtml(v: PartAdat, elonezetMod: boolean): string {
   return valaszBlokk + versszakok + (alleluja ? "" : tonusSor);
 }
 
-function egyetemesHtml(v: PartAdat): string {
-  const cimke = v.title ? `<p class="egyetemes-cimke"><strong>${torzsHtml(v.title)}</strong></p>` : "";
+function egyetemesHtml(v: PartAdat, cimmel = true): string {
+  const cimke = cimmel && v.title ?`<p class="egyetemes-cimke"><strong>${torzsHtml(v.title)}</strong></p>` : "";
   const t = egyetemesKonyorgesTartalma(v);
   if (t.szerkezetes) {
     // "Pap:" az intro/outro elején, "Lektor:" saját sorban, alatta
@@ -177,13 +190,15 @@ function egyetemesHtml(v: PartAdat): string {
   return cimke + (t.text ? `<div class="tetel-szoveg">${torzsHtml(t.text)}</div>` : "");
 }
 
-/** Prefáció (T-4): alcím, "mikor mondjuk" és misekönyvi oldal a törzs elején;
- *  a csak hivatkozás tételeknél (nincs `text`) ez adja a tartalmat. */
+/** Prefáció (T-4), a misekönyv tipográfiája szerint: a piros alcím balra, a
+ *  piros "mikor mondjuk" és az oldalszám normál méretben, majd a párbeszéd +
+ *  törzs (prefacioTorzsHtml). A csak hivatkozás tételeknél (nincs `text`) az
+ *  alcím/oldal adja a tartalmat. */
 function prefacioHtml(v: PartAdat): string {
-  const alcim = v.subtitle ? `<p class="tetel-teaser"><em>${torzsHtml(v.subtitle)}</em></p>` : "";
-  const mikor = v.usage ? `<p class="tetel-teaser"><small>${torzsHtml(v.usage)}</small></p>` : "";
-  const oldal = v.page ? `<p class="tetel-teaser"><small>Misekönyv: ${v.page}</small></p>` : "";
-  return alcim + mikor + oldal + altalanosHtml(v);
+  const alcim = v.subtitle ? `<p class="pref-alcim">${torzsHtml(v.subtitle)}</p>` : "";
+  const mikor = v.usage ? `<p class="pref-mikor">${torzsHtml(v.usage)}</p>` : "";
+  const oldal = v.page ? `<p class="pref-mikor">Misekönyv: ${v.page}</p>` : "";
+  return alcim + mikor + oldal + prefacioTorzsHtml(v.text);
 }
 
 function altalanosHtml(v: PartAdat): string {
@@ -249,7 +264,42 @@ function valtozatHtml(reszCim: string, v: PartAdat, elonezetMod: boolean): strin
 }
 ---
 
-{cim === "prefáció" ? (
+{cimValaszto ? (
+  <div class="tetel ne-torjon tetel-radiosvalaszto tetel-cimvalaszto">
+    {/* A rádiógombok, a címkék és a "vagy" jelzések KÖZVETLEN testvérek
+        (a CSS nth-of-type/+ szelektorai ezt igénylik). */}
+    <div class="cimvalaszto-cimek">
+      {valtozatok.map((v, i) => (
+        <>
+          {i > 0 && <span class="vagy cimvalaszto-vagy">vagy</span>}
+          <input
+            type="radio"
+            name={cimCsoport}
+            id={`${cimCsoport}-${i}`}
+            class="alt-radio"
+            checked={i === 0}
+          />
+          <label for={`${cimCsoport}-${i}`} class="cimvalaszto-cim">
+            {v.title || cim}
+          </label>
+        </>
+      ))}
+    </div>
+    <div class="tetel-tartalmak">
+      {valtozatok.map((v) => (
+        <div class="tetel-valtozat-tartalom">
+          <div
+            class="tetel-torzs"
+            set:html={cim === "prefáció" ? prefacioHtml(v) : egyetemesHtml(v, false)}
+          />
+          {v.propria && (
+            <p class="propria-cimke"><small>({v.propria})</small></p>
+          )}
+        </div>
+      ))}
+    </div>
+  </div>
+) : cim === "prefáció" ? (
   valtozatok.map((v) => (
     <details class="kinyithato tetel ne-torjon">
       <summary>{v.title || "prefáció"}</summary>

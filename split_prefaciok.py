@@ -119,8 +119,13 @@ OVERRIDES = {
                  "(és a Boldogságos, mindenkor Szűz Máriának ünnepén)",
         "page": "457 (I.); 458 (II.)",
     }],
-    # 11-30 apostolok: a második ("vagy:") cím nagybetűs, fordított szórendű.
-    "b443482c": [{}, {"title": "II. prefáció az apostolokról"}],
+    # 11-30 apostolok: az első fejlécében nincs cím, csak a téma-sor - a
+    # cím a másodikkal azonos írásmódú ("PREFÁCIÓ AZ APOSTOLOKRÓL II.").
+    "b443482c": [
+        {"title": "Prefáció az apostolokról I.",
+         "subtitle": "Az apostolok Isten népének pásztorai"},
+        {"title": "Prefáció az apostolokról II."},
+    ],
     # Karácsonyi II. és III.: az elöl álló "Karácsonyi prefációk, 430–432. o."
     # a három karácsonyi prefáció közös oldalszáma, nem cím.
     "19808f48": [{
