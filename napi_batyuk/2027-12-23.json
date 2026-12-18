@@ -141,8 +141,8 @@
             "name": "Kęty Szent János áldozópap",
             "readingsBreviarId": "23.12.",
             "volumeOfBreviary": "I",
-            "celebrationType": "tetszés szerinti emléknap",
-            "title": "Kęty Szent János áldozópap (tetszés szerinti emléknap)",
+            "celebrationType": "megemlékezésül",
+            "title": "Kęty Szent János áldozópap (megemlékezésül)",
             "colorId": "2",
             "comunia": [
                 {
@@ -158,12 +158,14 @@
                 {
                     "short_title": "kezdőének",
                     "text": "Gyermek születik nekünk,\nés az ő nevét így hívják: Erős Isten.\nÁldást nyer benne a föld minden nemzetsége. (Vö. Iz 9,6; Zsolt 71,17)",
-                    "title": null
+                    "title": null,
+                    "propria": "adventi idő 4. hét, csütörtök"
                 },
                 {
                     "short_title": "könyörgés",
                     "text": "Mindenható, örök Isten,\nFiad földi születésnapjára készülve\negyre közelebb jutunk Karácsony ünnepéhez.\nKérünk, hogy irgalmazzon nekünk az örök Ige,\naki Szűz Máriától testté lett, és köztünk élt.\nAki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké.",
-                    "title": null
+                    "title": null,
+                    "propria": "adventi idő 4. hét, csütörtök"
                 },
                 {
                     "short_title": "olvasmány",
@@ -222,81 +224,26 @@
                 {
                     "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk,\nszolgáljon tökéletes engesztelésül ez az áldozat,\namelyben az istentisztelet teljessége rejlik számunkra,\nhogy Megváltónk érkezését\nmegtisztult lélekkel ünnepeljük.\nKrisztus, a mi Urunk által.",
-                    "title": null
+                    "title": null,
+                    "propria": "adventi idő 4. hét, csütörtök"
                 },
                 {
                     "short_title": "prefáció",
                     "text": "<i>Krisztus kettős várása\n<br>\n30. A következő prefációt december  17-e és 24-e közötti időszaki misékben mondjuk, valamint az ugyanebben az időben végzett egyéb misékben, amelyeknek nincs saját prefációjuk.</i><br><br>\n\nAz Úr legyen veletek. H.: És a te lelkeddel.<br>\nEmeljük föl szívünket. H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek. H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazsákos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható, örök Isten:\n  Krisztus, a mi Urunk által.<br>\n\nŐt előre hirdette a próféták szózata,\nés kimondhatatlan szeretettel hordozta a Szűzanya,\naz ő közeledtét jelezte Keresztelő János,\n–    majd bizonyságot tett ARról,\n  hogy már hozzánk érkezett.\nŐ megadja nekünk, hogy születésének ünnepét örvendezve várjuk,\n–    és így imádságban VIRrasztva,\n  dicséretében ujjongva találjon minket.\n<br>\n(És) Ezért mi is, miként az angyalok és főangyalok,\na trónod körül álló hatalmas égi szellemek,\nés minden seregek a mennyben,\n(a te) dicsőséged himnuszát zengjük,\n–    és velük EGyütt\n  vég nélkül mondjuk: (énekeljük:)",
-                    "title": null
+                    "title": null,
+                    "propria": "adventi idő 4. hét, csütörtök"
                 },
                 {
                     "short_title": "áldozási ének",
                     "text": "Nézd, az ajtóban állok és kopogok.\nAki meghallja szavam és ajtót nyit,\nbemegyek hozzá, vele eszem, ő meg énvelem. (Jel 3,20)",
-                    "title": null
+                    "title": null,
+                    "propria": "adventi idő 4. hét, csütörtök"
                 },
                 {
                     "short_title": "áldozás utáni könyörgés",
                     "text": "Istenünk, mennyei eledellel tápláltál minket.\nKérünk, ajándékozz meg irgalmasan a te békéddel,\nhogy szeretett Fiad eljövetelekor\négő lámpákkal méltóképpen vonuljunk eléje.\nAki él és uralkodik mindörökkön örökké.",
-                    "title": null
-                }
-            ],
-            "parts2": [
-                {
-                    "short_title": "szentlecke",
-                    "ref": "Jak 2,14-17",
-                    "teaser": "A hit, ha tettek nem származnak belőle, mit sem használ. ",
-                    "title": "SZENTLECKE Szent Jakab apostol leveléből\t",
-                    "text": "Testvéreim!<br>\nMit használ, ha valaki azt állítja, hogy van hite, belőle fakadó tettei azonban nincsenek? Üdvözítheti a hite? Ha valamelyik testvérnek nem volna ruhája és nem volna meg a mindennapi tápláléka, és egyiketek így szólna hozzá: „Menj békében, melegedj, és lakjál jól, de nem adnátok meg neki, amire testének szüksége van, mit használna?<br>\nUgyanígy a hit is, ha tettek nem származnak belőle, magában holt dolog.",
-                    "ending": "Ez az Isten igéje."
-                },
-                {
-                    "short_title": "zsoltár",
-                    "ref": "Zsolt 111,1-2.3-4.5-7a.7b-8.9",
-                    "response": "Boldog az az ember, * aki az Urat féli.",
-                    "responseRef": "1a. vers",
-                    "tone": null,
-                    "verses": [
-                        "Boldog ember, aki féli az Urat, * aki az Úr törvényében örömét leli.<br>\nHatalmas lesz ivadéka a földön, * áldott lesz az igazak nemzetsége.",
-                        "Dicsőség és gazdagság tölti be házát, * igazsága örökre megmarad.<br>\nAz igaz világít, mint fény a sötétségben, * igazságos, jóságos és irgalmas.",
-                        "Boldog ember, aki irgalmas, † és szívesen ad kölcsön, * aki a törvény szerint intézi minden dolgát.<br>\nNem tántorodik meg soha, * az igaz emléke örökké megmarad<br>\n. H: Boldog az az ember, * aki az Urat féli.",
-                        "Rossz hírtől nem kell félnie, * szíve nyugodt, mert az Úrban bízik.<br>\nSzíve erős, nem ismer félelmet, * ellenségei szégyenben maradnak.",
-                        "Bőséges adományt oszt a szegényeknek, † igazsága megmarad örökre, * feje dicsőségesen felemelkedik."
-                    ],
-                    "alleluiaValasz": true,
-                    "text": "Válasz: <b>Boldog az az ember, * aki az Urat féli.</b> (1a. vers.)<br>\nVagy: <b>Alleluja.</b><br>\nElőénekes: Boldog ember, aki féli az Urat, * aki az Úr törvényében örömét leli.<br>\nHatalmas lesz ivadéka a földön, * áldott lesz az igazak nemzetsége.<br>\nHívek: <b>Boldog az az ember, * aki az Urat féli.</b><br>\nVagy: Alleluja.<br>\nE: Dicsőség és gazdagság tölti be házát, * igazsága örökre megmarad.<br>\nAz igaz világít, mint fény a sötétségben, * igazságos, jóságos és irgalmas.<br>\nH: <b>Boldog az az ember, * aki az Urat féli.</b><br>\nVagy: Alleluja.<br>\nE: Boldog ember, aki irgalmas, † és szívesen ad kölcsön, * aki a törvény szerint intézi minden dolgát.<br>\nNem tántorodik meg soha, * az igaz emléke örökké megmarad<br>\n. H: Boldog az az ember, * aki az Urat féli.<br>\nH: <b>Boldog az az ember, * aki az Urat féli.</b><br>\nVagy: Alleluja.<br>\nE: Rossz hírtől nem kell félnie, * szíve nyugodt, mert az Úrban bízik.<br>\nSzíve erős, nem ismer félelmet, * ellenségei szégyenben maradnak.<br>\nH: <b>Boldog az az ember, * aki az Urat féli.</b><br>\nVagy: Alleluja.<br>\nE: Bőséges adományt oszt a szegényeknek, † igazsága megmarad örökre, * feje dicsőségesen felemelkedik.<br>\nH: <b>Boldog az az ember, * aki az Urat féli.</b><br>\nVagy: Alleluja.",
-                    "title": null
-                },
-                {
-                    "short_title": "alleluja",
-                    "ref": "Jn 13,34",
-                    "text": "Jézus mondja: † Új parancsot adok nektek: * Szeressétek egymást, ahogy én szeretlek titeket. Jn 13,34 – 8 G. tónus.",
-                    "tone": "8 G",
-                    "teaser": "Jézus mondja: † Új parancsot adok nektek: * Szeressétek egymást, ahogy én szeretlek titeket.",
-                    "title": null
-                },
-                {
-                    "short_title": "evangélium",
-                    "ref": "Lk 6,27-38",
-                    "teaser": "Legyetek irgalmasok, amint Atyátok is irgalmas! ",
-                    "title": "† EVANGÉLIUM Szent Lukács könyvéből\t",
-                    "text": "Jézus a hegyi beszédben így szólt tanítványaihoz:<br>\n„Nektek, akik hallgattok engem, ezt mondom: Szeressétek ellenségeiteket, tegyetek jót azokkal, akik gyűlölnek titeket. Azokra, akik átkoznak titeket, mondjatok áldást, és imádkozzatok rágalmazóitokért. Ha arcul üt valaki, tartsd oda a másik arcodat is. Annak, aki elveszi köntösödet, add oda a ruhádat is. Mindenkinek, aki kér tőled, adj, és aki elviszi, ami a tied, attól ne kérd vissza. Úgy bánjatok az emberekkel, ahogy szeretnétek, hogy veletek is bánjanak.<br>\nMert ha csak azokat szeretitek, akik titeket is szeretnek, milyen jutalmat várhattok érte Istentől? Hisz a bűnösök is szeretik azokat, akik őket szeretik. Ha csak azokkal tesztek jót, akik veletek is jót tesznek, milyen jutalmat érdemeltek? Hisz ezt a bűnösök is megteszik. Ha csak a visszafizetés reményében adtok kölcsönt, milyen hálára számíthattok? A bűnösök is kölcsönöznek a bűnösöknek, hogy ugyanannyit kapjanak vissza.<br>\nSzeressétek inkább ellenségeiteket: tegyetek jót, adjatok kölcsön, és semmi viszonzást ne várjatok. Így nagy jutalomban részesültök, és fiai lesztek a Magasságbelinek, hisz ő is jóságos a hálátlanok és a gonoszok iránt. Legyetek tehát irgalmasok, amint Atyátok is irgalmas.\nNe mondjatok ítéletet senki fölött, s akkor fölöttetek sem ítélkeznek. Ne ítéljetek el senkit, s akkor titeket sem ítélnek el. Bocsássatok meg, és nektek is megbocsátanak. Adjatok, és akkor ti is kaptok. Jó, tömött, megrázott és túlcsorduló mértékkel mérnek öletekbe. Mert amilyen mértékkel ti mértek, olyannal mérnek majd nektek is.”<br>\nEzek az evangélium igéi.",
-                    "ending": "Egyetemes könyörgések: 32. vagy 36. szám."
-                },
-                {
-                    "short_title": "egyetemes könyörgések",
-                    "title": "32. A PÁPÁKRÓL VAGY LELKIPÁSZTOROKRÓL",
-                    "text": "Pap: Kérjük, testvéreim, Krisztus Urunkat, a jó Pásztort, hogy mutassa meg szeretetét irántunk, és hallgassa meg kéréseinket!<br>\n<br>\nLektor: 1. Urunk, te vagy a pásztorok fejedelme: ne hagyd Egyházadat szent és kiváló lelkipásztorok nélkül!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Aki nyájadat Péterre és utódaira bíztad, add, hogy N. pápánk az apostoli lelkű szent főpapok nyomdokait kövesse!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Aki jóságosan tanítod és neveled a népeket, ne engedd, hogy a világ elveszítse érzékét a lelki táplálék iránt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Aki ismered tieidet, ne engedd, hogy egy is elvesszen azok közül, akikért véredet ontottad!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
-                    "intro": "Kérjük, testvéreim, Krisztus Urunkat, a jó Pásztort, hogy mutassa meg szeretetét irántunk, és hallgassa meg kéréseinket!",
-                    "prayers": [
-                        "Urunk, te vagy a pásztorok fejedelme: ne hagyd Egyházadat szent és kiváló lelkipásztorok nélkül!",
-                        "Aki nyájadat Péterre és utódaira bíztad, add, hogy N. pápánk az apostoli lelkű szent főpapok nyomdokait kövesse!",
-                        "Aki jóságosan tanítod és neveled a népeket, ne engedd, hogy a világ elveszítse érzékét a lelki táplálék iránt!",
-                        "Aki ismered tieidet, ne engedd, hogy egy is elvesszen azok közül, akikért véredet ontottad!",
-                        "Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!",
-                        "Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!"
-                    ],
-                    "outro": "Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.",
-                    "propria": "szentek könyörgéseiből"
+                    "title": null,
+                    "propria": "adventi idő 4. hét, csütörtök"
                 }
             ],
             "parts2cause": "(Vagy) saját olvasmányok",
