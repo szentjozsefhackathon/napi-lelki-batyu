@@ -286,6 +286,18 @@
           "type": ["string", "null"],
           "description": "A rész szövege"
         },
+        "subtitle": {
+          "type": ["string", "null"],
+          "description": "Prefáció: a téma-sor (pl. 'Kettős várakozás Krisztusra')"
+        },
+        "page": {
+          "type": ["string", "null"],
+          "description": "Prefáció: a misekönyv oldala szövegként (pl. '447–454')"
+        },
+        "usage": {
+          "type": ["string", "null"],
+          "description": "Prefáció: mikor szokás mondani"
+        },
         "ending": {
           "type": ["string", "null"],
           "description": "A rész végén lévő formula (pl. 'Ez az Isten igéje.')"

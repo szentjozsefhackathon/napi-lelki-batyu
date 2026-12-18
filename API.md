@@ -298,6 +298,24 @@ Az ünnephez tartozó olvasmányrészek (evangélium, szentlecke, zsoltár, stb.
   - **Közös hívek könyörgése**: ha az `egyetemes könyörgések` rész egy újrafelhasznált,
     számozott katalógusból való (pl. "31. A VÉRTANÚKRÓL"), nem az adott ünnepre írt egyedi
     szöveg, a `propria` értéke `"szentek könyörgéseiből"`.
+- **`prefáció`** (T-4): a forrásban (`readings/*.json`) mezőkre bontva áll, minden mező
+  elhagyható, ha nincs:
+  - `title`: a prefáció címe sorszámmal (pl. `"II. adventi prefáció"`);
+  - `subtitle`: a téma-sor (pl. `"Kettős várakozás Krisztusra"`);
+  - `page`: a misekönyv oldala **szövegként** (pl. `"428"`, `"447–454"`, `"440; ünnepélyes
+    dallammal 1066"`);
+  - `usage`: mikor szokás mondani (pl. `"A következő prefációt december 17-e és 24-e közötti
+    időszaki misékben mondjuk..."`);
+  - `text`: a prefáció törzse. A **kimenetben** az állandó bevezető párbeszéd ("Az Úr legyen
+    veletek ... Méltó és igazságos.") a `text` **elejére** kerül (a generátor teszi hozzá,
+    `lib.part_processor.restore_preface_dialogue`; a forrásban nincs benne), így a régi
+    fogyasztók (KAPP) ugyanazt kapják, mint korábban - a fejléc-adatok viszont már külön
+    mezőben vannak, nem a `text`-ben.
+  - **Csak hivatkozás**: ahol a misekönyv több prefáció közül enged választani (pl. `"Évközi
+    I-VIII. prefáció"`, `page: "447–454"`), a tételnek nincs `text`-je, csak `title` + `page`.
+    Később ezekből választható lista lesz (lásd T-5/T-7).
+  - Ha egy napon két prefáció közül lehet választani, az alternatíva-lista (két part egy
+    tömbben), mint más alternatíváknál.
 - **`egyetemes könyörgések`**: a lapos `text` mező mellett (visszafelé kompatibilitásért) a
   szerkezetes forrás is megvan: `title` (a könyörgés-csoport neve), `intro` (a pap bevezetője),
   `prayers` (a számozott kérések tömbje, "Hívek: ..." válasz nélkül - az mindig ugyanaz a fixen
@@ -403,11 +421,6 @@ Ami a jelenlegi forrásból (lásd DEVELOPMENT.md "Adatforrások") még nem
   (lásd a `propria` mezőt fent), de a többi liturgikus időszakban a
   köznapoknak saját miséjük lenne a misekönyv szerint, ami nekünk nincs
   meg - ezeken a napokon egyszerűen hiányoznak ezek a tételek.
-- **Prefáció-cím kibontása önálló mezőbe.** A `prefáció` rész `text`-jében
-  a cím (ha egyáltalán van) a szöveg elején, HTML-lel keveredve él - de
-  legalább hat eltérő mintázatban (van, ahol nincs is kiírt cím, csak egy
-  "Misekönyv NNN. oldal" hivatkozás). Emberi átnézést igényel, ideális
-  esetben a misekönyvvel összevetve.
 - **Prefáció-hivatkozás** a saját prefáció nélküli napokon (melyik
   időszaki prefáció jár).
 - **Zsoltár strukturált alakja**: az akcentusjelek, a `*` és a `†` adatként,

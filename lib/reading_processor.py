@@ -856,6 +856,7 @@ def _applyPossibility(celebration: Dict[str, Any], possibility: Dict[str, Any]) 
             celebration['parts'] = part_processor.remove_biography(celebration['parts'])
             celebration['parts'] = part_processor.flatten_prayer_of_the_faithful(celebration['parts'])
             celebration['parts'] = part_processor.restore_alleluja_tone_ref(celebration['parts'])
+            celebration['parts'] = part_processor.restore_preface_dialogue(celebration['parts'])
             celebration['parts'] = part_processor.ensure_title_field(celebration['parts'])
         if 'parts2' in celebration:
             celebration['parts2'] = part_processor.merge_weekday_choice_reading(
@@ -868,6 +869,7 @@ def _applyPossibility(celebration: Dict[str, Any], possibility: Dict[str, Any]) 
             celebration['parts2'] = part_processor.remove_biography(celebration['parts2'])
             celebration['parts2'] = part_processor.flatten_prayer_of_the_faithful(celebration['parts2'])
             celebration['parts2'] = part_processor.restore_alleluja_tone_ref(celebration['parts2'])
+            celebration['parts2'] = part_processor.restore_preface_dialogue(celebration['parts2'])
             celebration['parts2'] = part_processor.ensure_title_field(celebration['parts2'])
 
     # Egyéb mezők másolása
@@ -1024,6 +1026,7 @@ def addreadingstolevel10(
         celebration['parts'] = part_processor.remove_biography(celebration['parts'])
         celebration['parts'] = part_processor.flatten_prayer_of_the_faithful(celebration['parts'])
         celebration['parts'] = part_processor.restore_alleluja_tone_ref(celebration['parts'])
+        celebration['parts'] = part_processor.restore_preface_dialogue(celebration['parts'])
         celebration['parts'] = part_processor.ensure_title_field(celebration['parts'])
     if 'parts2' in celebration:
         celebration['parts2'] = part_processor.process_psalm_texts(celebration['parts2'])
@@ -1031,6 +1034,7 @@ def addreadingstolevel10(
         celebration['parts2'] = part_processor.remove_biography(celebration['parts2'])
         celebration['parts2'] = part_processor.flatten_prayer_of_the_faithful(celebration['parts2'])
         celebration['parts2'] = part_processor.restore_alleluja_tone_ref(celebration['parts2'])
+        celebration['parts2'] = part_processor.restore_preface_dialogue(celebration['parts2'])
         celebration['parts2'] = part_processor.ensure_title_field(celebration['parts2'])
 
     return None

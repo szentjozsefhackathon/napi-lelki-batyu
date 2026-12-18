@@ -177,6 +177,15 @@ function egyetemesHtml(v: PartAdat): string {
   return cimke + (t.text ? `<div class="tetel-szoveg">${torzsHtml(t.text)}</div>` : "");
 }
 
+/** Prefáció (T-4): alcím, "mikor mondjuk" és misekönyvi oldal a törzs elején;
+ *  a csak hivatkozás tételeknél (nincs `text`) ez adja a tartalmat. */
+function prefacioHtml(v: PartAdat): string {
+  const alcim = v.subtitle ? `<p class="tetel-teaser"><em>${torzsHtml(v.subtitle)}</em></p>` : "";
+  const mikor = v.usage ? `<p class="tetel-teaser"><small>${torzsHtml(v.usage)}</small></p>` : "";
+  const oldal = v.page ? `<p class="tetel-teaser"><small>Misekönyv: ${v.page}</small></p>` : "";
+  return alcim + mikor + oldal + altalanosHtml(v);
+}
+
 function altalanosHtml(v: PartAdat): string {
   const teaser = v.teaser ? `<p class="tetel-teaser"><em>${torzsHtml(v.teaser)}</em></p>` : "";
   const szoveg = v.text ? `<div class="tetel-szoveg">${torzsHtml(v.text)}</div>` : "";
@@ -241,10 +250,12 @@ function valtozatHtml(reszCim: string, v: PartAdat, elonezetMod: boolean): strin
 ---
 
 {cim === "prefáció" ? (
-  <details class="kinyithato tetel ne-torjon">
-    <summary>{valtozatok[0].title || "prefáció"}</summary>
-    <div class="tetel-torzs" set:html={altalanosHtml(valtozatok[0])} />
-  </details>
+  valtozatok.map((v) => (
+    <details class="kinyithato tetel ne-torjon">
+      <summary>{v.title || "prefáció"}</summary>
+      <div class="tetel-torzs" set:html={prefacioHtml(v)} />
+    </details>
+  ))
 ) : radiosValaszto ? (
   <div class="tetel ne-torjon tetel-radiosvalaszto">
     {/* Ha fejlecNelkul, a napi lap előnézete (TetelElonezet.astro) már

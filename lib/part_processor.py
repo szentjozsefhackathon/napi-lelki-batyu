@@ -516,6 +516,63 @@ def flatten_prayer_of_the_faithful(parts: List[Any]) -> List[Any]:
     return result
 
 
+# A prefáció állandó bevezető párbeszéde. A readings/*.json-ban NEM szerepel
+# (lásd split_prefaciok.py), a generálás kimenetében viszont a `text` elejére
+# kerül, mert a KAPP és az olvasmányok oldal így várja.
+PREFACE_DIALOGUE = (
+    "Az Úr legyen veletek.<br>\n"
+    "  H.: És a te lelkeddel.<br>\n"
+    "Emeljük föl szívünket.<br>\n"
+    "  H.: Fölemeltük az Úrhoz.<br>\n"
+    "Adjunk hálát Urunknak, Istenünknek.<br>\n"
+    "  H.: Méltó és igazságos.<br>\n"
+    "\n"
+)
+
+
+def restore_preface_dialogue(parts: List[Any]) -> List[Any]:
+    """
+    A prefáció `text`-je elé teszi az állandó párbeszédet.
+
+    A readings/*.json-ban a prefáció törzse a párbeszéd NÉLKÜL van tárolva
+    (title/subtitle/page/usage mezők mellett), a generálás kimenetében viszont
+    a régi, teljes alak kell a `text`-ben. A csak hivatkozás-tételek (nincs
+    `text`) érintetlenek maradnak. Idempotens: a `parts`/`parts2` néha ugyanaz
+    a lista, ezért kétszeri lefutás nem szúrhatja be kétszer. Rekurzívan
+    kezeli a beágyazott parts/lista (alternatíva) struktúrákat is.
+
+    Args:
+        parts (List[Any]): Parts tömb feldolgozásra
+
+    Returns:
+        List[Any]: A parts tömb, a prefációk `text`-je a párbeszéddel kezdődik
+
+    Examples:
+        >>> parts = [{'short_title': 'prefáció', 'text': '(Mert) Valóban...'},
+        ...          {'short_title': 'prefáció', 'title': 'Évközi I-VIII.'}]
+        >>> result = restore_preface_dialogue(parts)
+        >>> result[0]['text'].startswith('Az Úr legyen veletek.')
+        True
+        >>> result[0]['text'].endswith('(Mert) Valóban...')
+        True
+        >>> 'text' in result[1]
+        False
+        >>> restore_preface_dialogue(result)[0]['text'].count('Az Úr legyen')
+        1
+    """
+    for i, part in enumerate(parts):
+        if isinstance(part, list):
+            parts[i] = restore_preface_dialogue(part)
+        elif isinstance(part, dict):
+            if 'parts' in part and isinstance(part['parts'], list):
+                part['parts'] = restore_preface_dialogue(part['parts'])
+            if (part.get('short_title') == 'prefáció' and part.get('text')
+                    and not part['text'].startswith('Az Úr legyen veletek')):
+                part['text'] = PREFACE_DIALOGUE + part['text']
+
+    return parts
+
+
 _ALLELUJA_TITLES = {"alleluja", "evangélium előtti vers"}
 
 

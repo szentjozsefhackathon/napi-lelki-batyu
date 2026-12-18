@@ -81,6 +81,7 @@ napi-lelki-batyu/
 │   └── package.json                        # npm run dev / build / check
 │
 ├── generate.py                   # Főprogram: napi lelki batyu generálása
+├── split_prefaciok.py            # A readings/*.json prefációinak mezőkre bontása (T-4)
 ├── validate_igenaptar.py         # Igenaptar + generált fájlok validáló script
 ├── igenaptar-schema.json         # JSON Schema az igenaptar.json-hez
 ├── README.md                     # Rövid áttekintés, saját gépen futtatás
@@ -209,6 +210,32 @@ saját katalógus-fájl - a betöltő/feloldó kód nem módosul.
 **Feloldhatósági ellenőrzés**: a `validate_igenaptar.py` buktató lépésként
 (nem csak informatívan) ellenőrzi, hogy minden `sharedRef` feloldható-e -
 lásd ott a `check_sharedref_resolvability()` függvényt.
+
+#### 📦 Prefációk szerkezete: `split_prefaciok.py` (T-4)
+
+A `readings/*.json`-ban a `prefáció` tételek `title` / `subtitle` / `page` /
+`usage` / `text` mezőkre bontva állnak (lásd `API.md`); az állandó
+párbeszéd nincs bennük, a generátor (`part_processor.restore_preface_dialogue`)
+teszi a kimenet `text`-jének elejére.
+
+A bontást a repó gyökerében lévő `split_prefaciok.py` végezte, és **ott is
+marad**, hogy a módszer és a kézi javítások követhetők legyenek:
+
+```bash
+python3 split_prefaciok.py           # csak kiírja, mi változna
+python3 split_prefaciok.py --lista   # a különböző szövegek új alakja
+python3 split_prefaciok.py --apply   # átírja a readings/*.json fájlokat
+python3 -m doctest split_prefaciok.py
+```
+
+- **Idempotens**: ami már szerkezetes (van `title`/`subtitle`/`page`/`usage`,
+  vagy a `text` már a törzzsel indul), ahhoz nem nyúl - új, még nyers
+  prefációt (pl. újonnan bemásolt) szépen szétvág.
+- Amit nem tud biztosan szétvágni, azt **nem módosítja**, hanem kilistázza;
+  ezekre az `OVERRIDES` táblába kell kézi bejegyzés (kulcs: az eredeti
+  szöveg sha1-ének első 8 jegye, a `--lista` kiírja).
+- Elírásokat (`igazsákos`, `û`/`ô`, `<>`) is javít (`TEXT_FIXES`), és csak
+  olyan törzset ír ki, ami szó szerint része az eredetinek.
 
 #### 📦 `lib.note_processor`
 ```python

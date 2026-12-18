@@ -98,6 +98,13 @@ export interface PartAdat {
   comunia?: string | null;
   /** Emberi címke az átvett miseproprium forrására (6. fázis). */
   propria?: string | null;
+  /** Prefáció (T-4): téma-sor, misekönyvi oldal (szövegként, pl. "440;
+   *  ünnepélyes dallammal 1066") és "mikor mondjuk". A `title` a prefáció
+   *  címe; a `text` a párbeszéddel kezdődik. A csak hivatkozás tételeknek
+   *  nincs `text`-jük. */
+  subtitle?: string | null;
+  page?: string | null;
+  usage?: string | null;
   [key: string]: unknown;
 }
 
