@@ -36,6 +36,7 @@ from .data_transformer import sameSaint
 MISE_TETELEK = [
     'kezdőének', 'könyörgés', 'felajánló könyörgés',
     'prefáció', 'áldozási ének', 'áldozás utáni könyörgés',
+    'könyörgés a népért',
 ]
 
 

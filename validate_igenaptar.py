@@ -89,7 +89,7 @@ _CONTEXT_PREFIX_PATTERN = re.compile(r"^(\d{4}-\d{2}-\d{2}): (.*)$")
 # már a generálás során kiveszi, sosem kerül a napi_batyuk/ kimenetbe.
 RENDERELT_SHORT_TITLEK = {
     "kezdőének", "könyörgés", "felajánló könyörgés", "prefáció",
-    "áldozási ének", "áldozás utáni könyörgés",
+    "áldozási ének", "áldozás utáni könyörgés", "könyörgés a népért",
     "olvasmány", "zsoltár", "szentlecke", "evangélium előtti vers",
     "alleluja", "szekvencia", "passió", "evangélium",
     "első olvasmány", "második olvasmány", "harmadik olvasmány",

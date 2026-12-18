@@ -290,7 +290,7 @@ Az ünnephez tartozó olvasmányrészek (evangélium, szentlecke, zsoltár, stb.
   honnan való, ha nem az adott ünnepre írt, egyedi szöveg:
   - **Átvett miseproprium**: az évközi idő köznapjain (ahol a misekönyv szerint "szabadon
     választható" a mise) a hét vasárnapjának miseproprium-tételeit (`kezdőének`, `könyörgés`,
-    `felajánló könyörgés`, `prefáció`, `áldozási ének`, `áldozás utáni könyörgés`) örökli a nap -
+    `felajánló könyörgés`, `prefáció`, `áldozási ének`, `áldozás utáni könyörgés`, nagyböjtben `könyörgés a népért`) örökli a nap -
     a `propria` ilyenkor a vasárnap neve (pl. `"évközi 5. vasárnap"`). Más liturgikus
     időszakokban (advent, karácsonyi idő, nagyböjt, húsvéti idő) NEM örökölünk, mert ott a
     köznapoknak saját miséjük van, ami még nincs meg nálunk - ezeken a napokon egyszerűen

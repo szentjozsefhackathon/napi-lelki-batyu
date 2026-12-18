@@ -78,6 +78,7 @@ export const MISE_TETELEK = [
   "prefáció",
   "áldozási ének",
   "áldozás utáni könyörgés",
+  "könyörgés a népért",
 ] as const;
 
 /** Az Olvasmányok nézeten megjelenő tételek short_title-jei. */
