@@ -298,6 +298,12 @@ Az ünnephez tartozó olvasmányrészek (evangélium, szentlecke, zsoltár, stb.
   - **Közös hívek könyörgése**: ha az `egyetemes könyörgések` rész egy újrafelhasznált,
     számozott katalógusból való (pl. "31. A VÉRTANÚKRÓL"), nem az adott ünnepre írt egyedi
     szöveg, a `propria` értéke `"szentek könyörgéseiből"`.
+- **`kezdőének`, `áldozási ének`**: a `text` csak az ének szövege; a végén álló bibliai
+  hivatkozás a `ref` mezőben van, a "Vö." előtaggal együtt, ha volt (pl.
+  `"ref": "Vö. Zsolt 22,5"`). A "Misekönyv N. oldal" előtag nincs az adatban. Ha több ének
+  közül lehet választani ("vagy"), az alternatíva-lista (két-három part egy tömbben, mint más
+  alternatíváknál); az egyes énekek `cause` mezője mondja meg, mikor szól (pl. `"A évben"`,
+  `"Reggeli misén"`), ha van ilyen. A weben mindegyik ének látszik, köztük piros "vagy".
 - **`prefáció`** (T-4): a forrásban (`readings/*.json`) mezőkre bontva áll, minden mező
   elhagyható, ha nincs:
   - `title`: a prefáció címe sorszámmal (pl. `"II. adventi prefáció"`);

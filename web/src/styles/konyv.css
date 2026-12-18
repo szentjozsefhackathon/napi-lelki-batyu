@@ -361,6 +361,36 @@ code {
   border-top: 1px dotted var(--szegely);
 }
 
+/* Kezdő-/áldozási ének több változata: nincs pontozott elválasztó, a piros
+   "vagy" választja el őket; fölöttük kis, jobbra igazított hely-sor. */
+.tetel-valtozat-enek + .tetel-valtozat-enek {
+  border-top: none;
+  padding-top: 0;
+}
+
+/* Feltétel-címke az ének fölött ("A évben", "Reggeli misén"). */
+.enek-feltetel {
+  margin: 0 0 var(--ter-xs, 0.25rem);
+  font-size: 0.9em;
+  font-style: italic;
+  color: var(--tinta-halvany);
+}
+
+/* A "vagy" sora: balra a piros dőlt "vagy", jobbra a következő ének
+   hivatkozása a fejléc hivatkozásának stílusában (piros, félkövér). */
+.enek-vagy-sor {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--ter-m);
+  margin: 0;
+}
+
+.enek-vagy-sor .tetel-hely {
+  color: var(--rubrika);
+  font-weight: 600;
+}
+
 /* --- Dicsőség / Hitvallás jelzés --- */
 
 /* Ugyanaz a tipográfia, mint a .tetel-cim-é (uppercase, letter-spacing,

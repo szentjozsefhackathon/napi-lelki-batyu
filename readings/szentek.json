@@ -3,10 +3,17 @@
         "igenaptarId": "01-01",
         "name": "Szűz Mária, Isten anyja (parancsolt főünnep)",
         "parts": [
-            {
-                "short_title": "kezdőének",
-                "text": "Misekönyv 144. oldal<br\n>Üdvöz légy, szent Szülő, te szülted a Királyt,\nki az eget és a földet kormányozza\nörökkön örökké!\n<br><br>\n<i>Vagy:</i><br>\t\t\t\t\nFényesség ragyog ma ránk,\nmert megszületett nekünk a mi Urunk!\nÍgy fogják hívni: Csodálatos Isten,\nBéke Fejedelme, a jövendő világ Atyja;\nés országának nem lesz vége! (Vö. Iz 9,1.5; Lk 1,33)"
-            },
+            [
+                {
+                    "short_title": "kezdőének",
+                    "text": "Üdvöz légy, szent Szülő, te szülted a Királyt,\nki az eget és a földet kormányozza\nörökkön örökké!"
+                },
+                {
+                    "short_title": "kezdőének",
+                    "ref": "Vö. Iz 9,1.5; Lk 1,33",
+                    "text": "Fényesség ragyog ma ránk,\nmert megszületett nekünk a mi Urunk!\nÍgy fogják hívni: Csodálatos Isten,\nBéke Fejedelme, a jövendő világ Atyja;\nés országának nem lesz vége!"
+                }
+            ],
             {
                 "short_title": "könyörgés",
                 "text": "Istenünk, te Mária szűzi anyasága által\nörök üdvösséggel ajándékoztad meg\naz emberi nemet.\nEngedd, kérünk,\nhogy Isten Anyjának közbenjárását mindig érezzük,\nmert tőle kaptuk az élet szerzőjét, Fiadat,\na mi Urunkat, Jézus Krisztust.\nAki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
@@ -74,7 +81,8 @@
             ],
             {
                 "short_title": "áldozási ének",
-                "text": "Jézus Krisztus ugyanaz tegnap, ma és mindörökké. (Zsid 13,8)\n"
+                "ref": "Zsid 13,8",
+                "text": "Jézus Krisztus ugyanaz tegnap, ma és mindörökké."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -305,7 +313,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 148. oldal<br>\nÍme eljött az Uralkodó, az Úr,\naz uralom, a hatalom és a királyság\naz ő kezében van. \n(Vö. Mal 3,1; 1Krón 19,12)"
+                "ref": "Vö. Mal 3,1; 1Krón 19,12",
+                "text": "Íme eljött az Uralkodó, az Úr,\naz uralom, a hatalom és a királyság\naz ő kezében van."
             },
             {
                 "short_title": "könyörgés",
@@ -378,7 +387,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Láttuk csillagát napkeleten, és eljöttünk,\nhogy ajándékainkkal imádjuk az Urat! \n(Vö. Mt 2,2)"
+                "ref": "Vö. Mt 2,2",
+                "text": "Láttuk csillagát napkeleten, és eljöttünk,\nhogy ajándékainkkal imádjuk az Urat!"
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -607,7 +617,7 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 567. oldal<br>\nÍme, a bölcs szűz, az okosak közül való,\naki égő lámpással ment Krisztus elé."
+                "text": "Íme, a bölcs szűz, az okosak közül való,\naki égő lámpással ment Krisztus elé."
             },
             {
                 "short_title": "könyörgés",
@@ -662,7 +672,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Íme, jön már a Vőlegény:\njöjjetek az Úr Krisztus elé! (Mt 25,6)"
+                "ref": "Mt 25,6",
+                "text": "Íme, jön már a Vőlegény:\njöjjetek az Úr Krisztus elé!"
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -1076,7 +1087,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 572. oldal<br>\nTudom, kinek hittem, és biztos vagyok benne,\nhogy az igazságos Bíró meg tudja őrizni\nrábízott kincsemet a végső napig. \n(2Tim 1,12; 4,8)"
+                "ref": "2Tim 1,12; 4,8",
+                "text": "Tudom, kinek hittem, és biztos vagyok benne,\nhogy az igazságos Bíró meg tudja őrizni\nrábízott kincsemet a végső napig."
             },
             {
                 "short_title": "könyörgés",
@@ -1140,7 +1152,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Az Isten Fiába vetett hitben élek,\naki szeretett engem, és önmagát adta értem. (Vö. Gal 2,20)"
+                "ref": "Vö. Gal 2,20",
+                "text": "Az Isten Fiába vetett hitben élek,\naki szeretett engem, és önmagát adta értem."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -1159,7 +1172,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 573. oldal<br>\nHirdessétek a nemzetek között Isten dicsőségét,\ncsodatetteit minden népnek,\nmert nagy az Úr és minden dicséretre méltó. \n(Zsolt 95,3-4)"
+                "ref": "Zsolt 95,3-4",
+                "text": "Hirdessétek a nemzetek között Isten dicsőségét,\ncsodatetteit minden népnek,\nmert nagy az Úr és minden dicséretre méltó."
             },
             {
                 "short_title": "könyörgés",
@@ -1221,7 +1235,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Menjetek az egész világra,\nés hirdessétek az Evangéliumot,\nés én veletek vagyok mindennap\n– mondja az Úr. \n(Mk 16,15; Mt 28,20)"
+                "ref": "Mk 16,15; Mt 28,20",
+                "text": "Menjetek az egész világra,\nés hirdessétek az Evangéliumot,\nés én veletek vagyok mindennap\n– mondja az Úr."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -1406,7 +1421,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 579. oldal <br>\nBefogadtuk, Istenünk, irgalmasságodat\ntemplomod belsejében.\nMiként neved, Istenünk,\núgy dicséreted is betölti a föld határait,\njobbod telve igazsággal. \n(Vö. Zsolt 47,10-11)"
+                "ref": "Vö. Zsolt 47,10-11",
+                "text": "Befogadtuk, Istenünk, irgalmasságodat\ntemplomod belsejében.\nMiként neved, Istenünk,\núgy dicséreted is betölti a föld határait,\njobbod telve igazsággal."
             },
             {
                 "short_title": "könyörgés",
@@ -1481,7 +1497,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Meglátták már szemeim a te üdvösséged,\nmelyet elkészítettél minden nép színe előtt. (Lk 2,30-31)"
+                "ref": "Lk 2,30-31",
+                "text": "Meglátták már szemeim a te üdvösséged,\nmelyet elkészítettél minden nép színe előtt."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -1955,7 +1972,7 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 585. oldal<br>\nEzek a szent férfiak, akik Isten barátai lettek,\nés Isten igazságának hirdetése által szereztek\ndicsőséget maguknak."
+                "text": "Ezek a szent férfiak, akik Isten barátai lettek,\nés Isten igazságának hirdetése által szereztek\ndicsőséget maguknak."
             },
             {
                 "short_title": "könyörgés",
@@ -2011,7 +2028,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "A tanítványok pedig elmentek,\nés hirdették az Evangéliumot mindenütt.\nAz Úr velük együtt munkálkodott,\na tanítást megerősítette, s csodajelekkel kísérte. (Vö. Mk 16,20)"
+                "ref": "Vö. Mk 16,20",
+                "text": "A tanítványok pedig elmentek,\nés hirdették az Evangéliumot mindenütt.\nAz Úr velük együtt munkálkodott,\na tanítást megerősítette, s csodajelekkel kísérte."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -2138,7 +2156,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 687. oldal<br>\nAz Úr így szólt Simon Péterhez:\nkönyörögtem érted, nehogy meginogj a hitedben,\nés egykor megtérve, megerősítsd testvéreidet. (Lk 22,32)"
+                "ref": "Lk 22,32",
+                "text": "Az Úr így szólt Simon Péterhez:\nkönyörögtem érted, nehogy meginogj a hitedben,\nés egykor megtérve, megerősítsd testvéreidet."
             },
             {
                 "short_title": "könyörgés",
@@ -2195,7 +2214,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Péter így szólt Jézushoz:\nTe vagy Krisztus, az élő Isten Fia.\nJézus így válaszolt:\nTe Péter vagy (azaz Kőszikla),\nés én erre a sziklára építem Egyházamat.(Vö. Mt 16,16.18)"
+                "ref": "Vö. Mt 16,16.18",
+                "text": "Péter így szólt Jézushoz:\nTe vagy Krisztus, az élő Isten Fia.\nJézus így válaszolt:\nTe Péter vagy (azaz Kőszikla),\nés én erre a sziklára építem Egyházamat."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -2270,7 +2290,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 588. oldal<br>\nNem ti választottatok engem – mondja az Úr –,\nhanem én választottalak titeket, s arra rendeltelek,\nhogy elmenjetek, gyümölcsöt hozzatok,\nés gyümölcsötök maradandó legyen. (Jn 15,16)"
+                "ref": "Jn 15,16",
+                "text": "Nem ti választottatok engem – mondja az Úr –,\nhanem én választottalak titeket, s arra rendeltelek,\nhogy elmenjetek, gyümölcsöt hozzatok,\nés gyümölcsötök maradandó legyen."
             },
             {
                 "short_title": "könyörgés",
@@ -2333,7 +2354,8 @@
             ],
             {
                 "short_title": "áldozási ének",
-                "text": "Az az én parancsom, hogy szeressétek egymást,\namint én szerettelek benneteket - mondja az Úr. (Jn 15,12)"
+                "ref": "Jn 15,12",
+                "text": "Az az én parancsom, hogy szeressétek egymást,\namint én szerettelek benneteket - mondja az Úr."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -2715,7 +2737,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 595. oldal<br>\nÍme, a hűséges és okos szolga,\nakit az Úr háza népe fölé rendelt. \n(Vö. Lk 12,42)"
+                "ref": "Vö. Lk 12,42",
+                "text": "Íme, a hűséges és okos szolga,\nakit az Úr háza népe fölé rendelt."
             },
             {
                 "short_title": "könyörgés",
@@ -2788,7 +2811,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Jól van, derék és hű szolgám:\nmenj be Urad örömébe!\n (Mt 25,21)"
+                "ref": "Mt 25,21",
+                "text": "Jól van, derék és hű szolgám:\nmenj be Urad örömébe!"
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -2864,7 +2888,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 596. oldal<br>\nÍgy szólt az Úr, amikor a világba lépett:\nÍme, eljöttem, hogy betöltsem akaratodat, Istenem. (Zsid 10,5.7)"
+                "ref": "Zsid 10,5.7",
+                "text": "Így szólt az Úr, amikor a világba lépett:\nÍme, eljöttem, hogy betöltsem akaratodat, Istenem."
             },
             {
                 "short_title": "könyörgés",
@@ -2923,7 +2948,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Íme, a Szűz méhében fogan, és fiút szül,\nés Emmánuelnek fogja hívni. (Iz 7,14)"
+                "ref": "Iz 7,14",
+                "text": "Íme, a Szűz méhében fogan, és fiút szül,\nés Emmánuelnek fogja hívni."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -3613,7 +3639,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 604. oldal<br>\nMenjetek el az egész világra,\nés hirdessétek az Evangéliumot\nminden teremtménynek, alleluja. \n(Mk 16,15)"
+                "ref": "Mk 16,15",
+                "text": "Menjetek el az egész világra,\nés hirdessétek az Evangéliumot\nminden teremtménynek, alleluja."
             },
             {
                 "short_title": "könyörgés",
@@ -3676,7 +3703,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Íme, én veletek vagyok minden nap,\na világ végéig – mondja az Úr –, alleluja. (Mt 28,20)"
+                "ref": "Mt 28,20",
+                "text": "Íme, én veletek vagyok minden nap,\na világ végéig – mondja az Úr –, alleluja."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -4019,7 +4047,7 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 610. oldal<br>\nEzek azok a szent férfiak,\nakiket igaz szeretettel választott ki az Úr,\nörök dicsőségre vezette őket, alleluja!\n"
+                "text": "Ezek azok a szent férfiak,\nakiket igaz szeretettel választott ki az Úr,\nörök dicsőségre vezette őket, alleluja!"
             },
             {
                 "short_title": "könyörgés",
@@ -4080,7 +4108,8 @@
             ],
             {
                 "short_title": "áldozási ének",
-                "text": "Uram, mutasd meg nekünk az Atyát,\nés az elég nekünk.\nFülöp, aki engem látott, látta Atyámat is, alleluja! \n(Vö. Jn 14,8-9)"
+                "ref": "Vö. Jn 14,8-9",
+                "text": "Uram, mutasd meg nekünk az Atyát,\nés az elég nekünk.\nFülöp, aki engem látott, látta Atyámat is, alleluja!"
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -6022,7 +6051,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 637. oldal<br>\nVolt egy ember, akit Isten küldött,\nJános volt a neve.\nAzért jött, hogy tanúságot tegyen a világosságról,\nhogy a népet előkészítse az Úrnak. \n(Jn 1,6-7; Lk 1,17) "
+                "ref": "Jn 1,6-7; Lk 1,17",
+                "text": "Volt egy ember, akit Isten küldött,\nJános volt a neve.\nAzért jött, hogy tanúságot tegyen a világosságról,\nhogy a népet előkészítse az Úrnak."
             },
             {
                 "short_title": "könyörgés",
@@ -6085,7 +6115,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "A mi Istenünk szívének irgalmából,\nmeglátogatott minket felkelő Napunk a magasságból! \n(Vö. Lk 1,78)"
+                "ref": "Vö. Lk 1,78",
+                "text": "A mi Istenünk szívének irgalmából,\nmeglátogatott minket felkelő Napunk a magasságból!"
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -6216,7 +6247,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 639. oldal<br>\nMagasztaljon téged, Uram, minden műved,\nés szentjeid áldjanak!\nHirdessék országod dicsőségét,\nés hatalmadról beszéljenek. \n(Zsolt 144,10-11)"
+                "ref": "Zsolt 144,10-11",
+                "text": "Magasztaljon téged, Uram, minden műved,\nés szentjeid áldjanak!\nHirdessék országod dicsőségét,\nés hatalmadról beszéljenek."
             },
             {
                 "short_title": "könyörgés",
@@ -6279,7 +6311,8 @@
             ],
             {
                 "short_title": "áldozási ének",
-                "text": "Örvendenek és ujjonganak az igazak Isten színe előtt,\nvigadoznak örömükben. \n(Zsolt 67,4)"
+                "ref": "Zsolt 67,4",
+                "text": "Örvendenek és ujjonganak az igazak Isten színe előtt,\nvigadoznak örömükben."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -6354,7 +6387,7 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 643. oldal<br>\nEzek azok a férfiak,\nakik testben élve vérükkel öntözték Isten Egyházának vetését:\nkiitták az Úr kelyhét, és Isten barátai lettek."
+                "text": "Ezek azok a férfiak,\nakik testben élve vérükkel öntözték Isten Egyházának vetését:\nkiitták az Úr kelyhét, és Isten barátai lettek."
             },
             {
                 "short_title": "könyörgés",
@@ -6418,7 +6451,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Péter így szólt Jézushoz: Te vagy a Messiás, az élő Isten Fia.\nJézus így válaszolt: \nTe Péter vagy (azaz Kőszikla),\nés én erre a sziklára építem Egyházamat. (Vö. Mt 16,16.18)"
+                "ref": "Vö. Mt 16,16.18",
+                "text": "Péter így szólt Jézushoz: Te vagy a Messiás, az élő Isten Fia.\nJézus így válaszolt:\nTe Péter vagy (azaz Kőszikla),\nés én erre a sziklára építem Egyházamat."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -6487,7 +6521,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 647. oldal<br>\nMind, akik félitek Istent,\njöjjetek és figyeljetek, mert elbeszélem,\nmilyen nagy dolgokat cselekedett velem az Isten!\n (Zsolt 65,16)"
+                "ref": "Zsolt 65,16",
+                "text": "Mind, akik félitek Istent,\njöjjetek és figyeljetek, mert elbeszélem,\nmilyen nagy dolgokat cselekedett velem az Isten!"
             },
             {
                 "short_title": "könyörgés",
@@ -6558,7 +6593,8 @@
             ],
             {
                 "short_title": "áldozási ének",
-                "text": "Íme, mostantól fogva\nboldognak hirdet engem minden nemzedék,\nmert nagyot tett velem a Hatalmas,\nés szent az ő neve. (Lk 1,48-49)"
+                "ref": "Lk 1,48-49",
+                "text": "Íme, mostantól fogva\nboldognak hirdet engem minden nemzedék,\nmert nagyot tett velem a Hatalmas,\nés szent az ő neve."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -6577,7 +6613,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 648. oldal<br>\nIstenem vagy te, hálát adok neked,\nIstenem vagy te, magasztallak téged;\nhálát adok neked, mert üdvösségem lettél. (Vö. Zsolt 117,28.21)"
+                "ref": "Vö. Zsolt 117,28.21",
+                "text": "Istenem vagy te, hálát adok neked,\nIstenem vagy te, magasztallak téged;\nhálát adok neked, mert üdvösségem lettél."
             },
             {
                 "short_title": "könyörgés",
@@ -6637,7 +6674,8 @@
             ],
             {
                 "short_title": "áldozási ének",
-                "text": "Tedd ide kezedet, tapintsd meg a szögek helyét,\nés ne légy hitetlen, hanem hívő. \n(Vö. Jn 20,27)"
+                "ref": "Vö. Jn 20,27",
+                "text": "Tedd ide kezedet, tapintsd meg a szögek helyét,\nés ne légy hitetlen, hanem hívő."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -6880,7 +6918,7 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 651. oldal<br>\nVolt egy tiszteletre méltó életű férfi:\nBenedek, áldott a kegyelem által és nevében.\nElhagyta atyai házát és örökségét,\negyedül Istennek akart kedvében járni,\naz imádság és a munka által."
+                "text": "Volt egy tiszteletre méltó életű férfi:\nBenedek, áldott a kegyelem által és nevében.\nElhagyta atyai házát és örökségét,\negyedül Istennek akart kedvében járni,\naz imádság és a munka által."
             },
             {
                 "short_title": "könyörgés",
@@ -6933,7 +6971,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Ez a hű és okos szolga,\nakit az Úr házanépe fölé rendelt,\nhogy idejében kiadja részüket az élelemből.\n(Lk 12,42)"
+                "ref": "Lk 12,42",
+                "text": "Ez a hű és okos szolga,\nakit az Úr házanépe fölé rendelt,\nhogy idejében kiadja részüket az élelemből."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -7387,7 +7426,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 657. oldal<br>\nÍgy szólt az Úr Mária Magdolnához:\nMenj el testvéreimhez, és vidd nekik hírül:\nfölmegyek Atyámhoz és a ti Atyátokhoz,\nIstenemhez és a ti Istenetekhez. (Jn 20,17)"
+                "ref": "Jn 20,17",
+                "text": "Így szólt az Úr Mária Magdolnához:\nMenj el testvéreimhez, és vidd nekik hírül:\nfölmegyek Atyámhoz és a ti Atyátokhoz,\nIstenemhez és a ti Istenetekhez."
             },
             {
                 "short_title": "könyörgés",
@@ -7451,7 +7491,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Krisztus szeretete sürget minket,\nhogy akik élnek, már ne önmaguknak éljenek,\nhanem annak, aki értük meghalt és feltámadt. \n(2Kor 5,14-15)"
+                "ref": "2Kor 5,14-15",
+                "text": "Krisztus szeretete sürget minket,\nhogy akik élnek, már ne önmaguknak éljenek,\nhanem annak, aki értük meghalt és feltámadt."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -7470,7 +7511,7 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 659. oldal<br>\nÖrvendezzünk mindnyájan az Úrban\nSzent Brigittát köszöntve,\nakinek ünnepén ujjonganak az angyalok,\nés magasztalják az Isten Fiát."
+                "text": "Örvendezzünk mindnyájan az Úrban\nSzent Brigittát köszöntve,\nakinek ünnepén ujjonganak az angyalok,\nés magasztalják az Isten Fiát."
             },
             {
                 "short_title": "könyörgés",
@@ -7523,7 +7564,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Szereted az igazságot, gyűlölöd a gonoszságot,\nezért kent föl Isten, a te Istened,\naz öröm olajával társaid közül. \n(Zsolt 44,8)"
+                "ref": "Zsolt 44,8",
+                "text": "Szereted az igazságot, gyűlölöd a gonoszságot,\nezért kent föl Isten, a te Istened,\naz öröm olajával társaid közül."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -7601,7 +7643,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 661. oldal<br>\nJézus a Galileai-tenger mellett járva meglátta\nJakabot, Zebedeus fiát és testvérét, Jánost,\namint hálóikat javították,\nés magához hívta őket. (Vö. Mt 4,18.21)"
+                "ref": "Vö. Mt 4,18.21",
+                "text": "Jézus a Galileai-tenger mellett járva meglátta\nJakabot, Zebedeus fiát és testvérét, Jánost,\namint hálóikat javították,\nés magához hívta őket."
             },
             {
                 "short_title": "könyörgés",
@@ -7663,7 +7706,8 @@
             ],
             {
                 "short_title": "áldozási ének",
-                "text": "Ittak az Úr kelyhéből,\nés Isten barátai lettek. \n(Vö. Mt 20,22. 23)"
+                "ref": "Vö. Mt 20,22. 23",
+                "text": "Ittak az Úr kelyhéből,\nés Isten barátai lettek."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -8209,7 +8253,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 669. oldal<br>\nA ragyogó felhőben megjelent a Szentlélek,\nés az Atya hangja hallatszott:\nEz az én szeretett Fiam, akiben kedvem telik, őt hallgassátok. (Vö. Mt 17,5)"
+                "ref": "Vö. Mt 17,5",
+                "text": "A ragyogó felhőben megjelent a Szentlélek,\nés az Atya hangja hallatszott:\nEz az én szeretett Fiam, akiben kedvem telik, őt hallgassátok."
             },
             {
                 "short_title": "könyörgés",
@@ -8293,7 +8338,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Amikor ismét megjelenik az Úr,\nhasonlók leszünk hozzá,\nmert úgy látjuk majd őt, amint van. \n(Vö. 1Jn 3,2)"
+                "ref": "Vö. 1Jn 3,2",
+                "text": "Amikor ismét megjelenik az Úr,\nhasonlók leszünk hozzá,\nmert úgy látjuk majd őt, amint van."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -8474,7 +8520,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 673. oldal<br>\nSemmi másban nem dicsekedhetünk,\nmint a mi Urunk, Jézus Krisztus keresztjében.<br>\nÁltala keresztre szegezték a világot,\nés engem is a világnak.<br>\n(Gal 6,14)"
+                "ref": "Gal 6,14",
+                "text": "Semmi másban nem dicsekedhetünk,\nmint a mi Urunk, Jézus Krisztus keresztjében.<br>\nÁltala keresztre szegezték a világot,\nés engem is a világnak."
             },
             {
                 "short_title": "könyörgés",
@@ -8578,7 +8625,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Ha a halál sötét völgyében is járok,\nnem félek semmi bajtól, mert te velem vagy. (Zsolt 22,4)"
+                "ref": "Zsolt 22,4",
+                "text": "Ha a halál sötét völgyében is járok,\nnem félek semmi bajtól, mert te velem vagy."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -8597,7 +8645,7 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 674. oldal<br>\nÍme, Szent Lőrinc,\naki életét az Egyház szegényeinek szolgálatára szentelte,\nezért a vértanúság lett jutalma,\nhogy ragyogó arccal lépjen az Úr Jézus Krisztus elé."
+                "text": "Íme, Szent Lőrinc,\naki életét az Egyház szegényeinek szolgálatára szentelte,\nezért a vértanúság lett jutalma,\nhogy ragyogó arccal lépjen az Úr Jézus Krisztus elé."
             },
             {
                 "short_title": "könyörgés",
@@ -8649,7 +8697,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Aki nekem szolgál, az engem kövessen,\ns ahol én vagyok, ott lesz az én szolgám is - mondja az Úr. (Vö. Jn 12,26)"
+                "ref": "Vö. Jn 12,26",
+                "text": "Aki nekem szolgál, az engem kövessen,\ns ahol én vagyok, ott lesz az én szolgám is - mondja az Úr."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -8881,10 +8930,17 @@
         "igenaptarId": "08-15",
         "name": "Szűz Mária mennybevétele (Nagyboldogasszony) – FÜ",
         "parts": [
-            {
-                "short_title": "kezdőének",
-                "text": "Misekönyv 679. oldal<br>\nNagy jel tűnt fel az égen:\negy Napba öltözött asszony,\nkinek lába alatt a Hold,\nés fején tizenkét csillagból korona. \n(Vö. Jel 12,1)\n<br><br>\n<i>Vagy:</i><br>\nÖrvendezzünk mindnyájan az Úrban\nünnepi napot ülvén\nNagyboldogasszony tiszteletére,\nkinek Mennybevételén örülnek az angyalok,\nés magasztalják az Istennek Fiát.\n"
-            },
+            [
+                {
+                    "short_title": "kezdőének",
+                    "ref": "Vö. Jel 12,1",
+                    "text": "Nagy jel tűnt fel az égen:\negy Napba öltözött asszony,\nkinek lába alatt a Hold,\nés fején tizenkét csillagból korona."
+                },
+                {
+                    "short_title": "kezdőének",
+                    "text": "Örvendezzünk mindnyájan az Úrban\nünnepi napot ülvén\nNagyboldogasszony tiszteletére,\nkinek Mennybevételén örülnek az angyalok,\nés magasztalják az Istennek Fiát."
+                }
+            ],
             {
                 "short_title": "könyörgés",
                 "text": "Mindenható, örök Isten,\nte a Szeplőtelen Szűz Máriát, Fiad édesanyját\ntestével-lelkével az örök dicsőségbe emelted.\nAdd, hogy mindenkor az odafönt valókra törekedjünk,\nés egykor vele együtt részesei lehessünk dicsőségednek.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
@@ -8947,7 +9003,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Boldognak hirdet engem minden nemzedék,\nmert nagyot tett velem a Hatalmas. \n(Lk 1,48-49)"
+                "ref": "Lk 1,48-49",
+                "text": "Boldognak hirdet engem minden nemzedék,\nmert nagyot tett velem a Hatalmas."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -9169,7 +9226,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 683. oldal<br>\nBoldog az a nemzet, amelynek az Úr az Istene,\na nép, amelyet örökségül választott magának. (Zsolt 32,12)"
+                "ref": "Zsolt 32,12",
+                "text": "Boldog az a nemzet, amelynek az Úr az Istene,\na nép, amelyet örökségül választott magának."
             },
             {
                 "short_title": "könyörgés",
@@ -9234,7 +9292,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "A mi lelkünk az Úrban bízik,\nő a mi segítőnk, a mi oltalmunk,\nőbenne vigad a szívünk. (Zsolt 32,20-21)"
+                "ref": "Zsolt 32,20-21",
+                "text": "A mi lelkünk az Úrban bízik,\nő a mi segítőnk, a mi oltalmunk,\nőbenne vigad a szívünk."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -9405,7 +9464,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 687. oldal<br>\nNapról napra hirdessétek Isten üdvösségét,\nhirdessétek dicsőségét a nemzetek között. (Vö. Zsolt 95,2.3)"
+                "ref": "Vö. Zsolt 95,2.3",
+                "text": "Napról napra hirdessétek Isten üdvösségét,\nhirdessétek dicsőségét a nemzetek között."
             },
             {
                 "short_title": "könyörgés",
@@ -9466,7 +9526,8 @@
             ],
             {
                 "short_title": "áldozási ének",
-                "text": "Nektek adom az országot,\namint nekem adta Atyám,\nhogy asztalomnál egyetek és igyatok országomban\n– mondja az Úr. (Lk 22,29-30)"
+                "ref": "Lk 22,29-30",
+                "text": "Nektek adom az országot,\namint nekem adta Atyám,\nhogy asztalomnál egyetek és igyatok országomban\n– mondja az Úr."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -9887,7 +9948,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 695. oldal<br>\nAz igazak üdve az Úrtól való,\naz Úr oltalmazza őket szenvedés idején. (Zsolt 36,39)"
+                "ref": "Zsolt 36,39",
+                "text": "Az igazak üdve az Úrtól való,\naz Úr oltalmazza őket szenvedés idején."
             },
             {
                 "short_title": "könyörgés",
@@ -9943,7 +10005,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Aki elveszíti életét értem és az evangéliumért,\naz megmenti életét – mondja az Úr. (Vö. Mk 8,35)"
+                "ref": "Vö. Mk 8,35",
+                "text": "Aki elveszíti életét értem és az evangéliumért,\naz megmenti életét – mondja az Úr."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -9962,7 +10025,7 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 696. oldal<br>\nÜljük meg vigadozva\na Boldogságos Szűz Mária születésének ünnepét,\nmert belőle támadt üdvösségünk Napja,\nKrisztus, a mi Istenünk."
+                "text": "Üljük meg vigadozva\na Boldogságos Szűz Mária születésének ünnepét,\nmert belőle támadt üdvösségünk Napja,\nKrisztus, a mi Istenünk."
             },
             {
                 "short_title": "könyörgés",
@@ -10032,7 +10095,8 @@
             ],
             {
                 "short_title": "áldozási ének",
-                "text": "Íme, a Szűz Fiút szül,\naki megszabadítja népét bűneitől. \n(Iz 7,14; Mt 1,21)"
+                "ref": "Iz 7,14; Mt 1,21",
+                "text": "Íme, a Szűz Fiút szül,\naki megszabadítja népét bűneitől."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -10244,7 +10308,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 700. oldal<br>\nMi pedig dicsekedjünk\nUrunk, Jézus Krisztus keresztjében,\nbenne van üdvösségünk,\néletünk és feltámadásunk,\nmert általa van megváltásunk és szabadulásunk. (Vö. Gal 6,14)"
+                "ref": "Vö. Gal 6,14",
+                "text": "Mi pedig dicsekedjünk\nUrunk, Jézus Krisztus keresztjében,\nbenne van üdvösségünk,\néletünk és feltámadásunk,\nmert általa van megváltásunk és szabadulásunk."
             },
             {
                 "short_title": "könyörgés",
@@ -10308,7 +10373,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Ha majd felmagasztalnak a földről,\nmindent magamhoz vonzok – mondja az Úr. \n(Jn 12,32)"
+                "ref": "Jn 12,32",
+                "text": "Ha majd felmagasztalnak a földről,\nmindent magamhoz vonzok – mondja az Úr."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -10615,7 +10681,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 706. oldal<br>\nMenjetek, tegyétek tanítványommá mind a népeket!\nKereszteljétek meg őket, és tanítsátok meg őket\nmindannak megtartására,\namit parancsoltam nektek –  mondja az Úr. (Vö. Mt 28,19-20)"
+                "ref": "Vö. Mt 28,19-20",
+                "text": "Menjetek, tegyétek tanítványommá mind a népeket!\nKereszteljétek meg őket, és tanítsátok meg őket\nmindannak megtartására,\namit parancsoltam nektek –  mondja az Úr."
             },
             {
                 "short_title": "könyörgés",
@@ -10675,7 +10742,8 @@
             ],
             {
                 "short_title": "áldozási ének",
-                "text": "Nem azért jöttem, hogy az igazakat hívjam,\nhanem hogy a bűnösöket –  mondja az Úr.\n(Mt 9,13)"
+                "ref": "Mt 9,13",
+                "text": "Nem azért jöttem, hogy az igazakat hívjam,\nhanem hogy a bűnösöket –  mondja az Úr."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -10744,7 +10812,7 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Miskeönyv 708. oldal<br>\nEz a szent halálig küzdött\nIstenének törvényéért,\nnem félt a gonoszok szavától,\nmert életének alapja szilárd kőszikla volt."
+                "text": "Ez a szent halálig küzdött\nIstenének törvényéért,\nnem félt a gonoszok szavától,\nmert életének alapja szilárd kőszikla volt."
             },
             {
                 "short_title": "könyörgés",
@@ -10800,7 +10868,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Aki követni akar, tagadja meg magát,\nvegye fel keresztjét és kövessen –  mondja az Úr. (Mt 16,24)"
+                "ref": "Mt 16,24",
+                "text": "Aki követni akar, tagadja meg magát,\nvegye fel keresztjét és kövessen –  mondja az Úr."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -11030,7 +11099,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 713. oldal<br>Áldjátok az Urat, angyalai, mind,\nti hatalmasok, akik teljesítitek szavát,\nmihelyt parancsának hangját meghalljátok.\n(Vö. Zsolt 102,20)"
+                "ref": "Vö. Zsolt 102,20",
+                "text": "Áldjátok az Urat, angyalai, mind,\nti hatalmasok, akik teljesítitek szavát,\nmihelyt parancsának hangját meghalljátok."
             },
             {
                 "short_title": "könyörgés",
@@ -11093,7 +11163,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Hálát adok neked, Uram, teljes szívemből,\nangyalaid színe előtt magasztallak.\n(Zsolt 137,1)"
+                "ref": "Zsolt 137,1",
+                "text": "Hálát adok neked, Uram, teljes szívemből,\nangyalaid színe előtt magasztallak."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -11474,7 +11545,7 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 720. oldal<br>\nÖrvendezzünk mindnyájan az Úrban,\nünnepi napot ülvén\nMagyarok Nagyasszonya tiszteletére,\nkinek ünnepén örülnek az angyalok,\nés magasztalják az Istennek Fiát."
+                "text": "Örvendezzünk mindnyájan az Úrban,\nünnepi napot ülvén\nMagyarok Nagyasszonya tiszteletére,\nkinek ünnepén örülnek az angyalok,\nés magasztalják az Istennek Fiát."
             },
             {
                 "short_title": "könyörgés",
@@ -12005,7 +12076,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 726. oldal<br>\nMilyen szép a hegyeken annak lába,\naki békét hirdet, aki örömhírt hoz\nés szabadulást hirdet. (Iz 52,7)"
+                "ref": "Iz 52,7",
+                "text": "Milyen szép a hegyeken annak lába,\naki békét hirdet, aki örömhírt hoz\nés szabadulást hirdet."
             },
             {
                 "short_title": "könyörgés",
@@ -12060,7 +12132,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Az Úr elküldte tanítványait minden városba,\nhogy hirdessék: elközelgett hozzátok\naz Isten országa.\n(Vö. Lk 10,1.9)"
+                "ref": "Vö. Lk 10,1.9",
+                "text": "Az Úr elküldte tanítványait minden városba,\nhogy hirdessék: elközelgett hozzátok\naz Isten országa."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -12468,7 +12541,7 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 732. oldal<br>\nEzek azok a férfiak, akiket az Úr igaz szeretetben kiválasztott,\nés örökké tartó dicsőséggel jutalmazott."
+                "text": "Ezek azok a férfiak, akiket az Úr igaz szeretetben kiválasztott,\nés örökké tartó dicsőséggel jutalmazott."
             },
             {
                 "short_title": "könyörgés",
@@ -12529,7 +12602,8 @@
             ],
             {
                 "short_title": "áldozási ének",
-                "text": "Aki szeret engem, az megtartja szavamat,\nAtyám is szeretni fogja;\nhozzá megyünk, és benne fogunk lakni. \n(Jn 14,23)"
+                "ref": "Jn 14,23",
+                "text": "Aki szeret engem, az megtartja szavamat,\nAtyám is szeretni fogja;\nhozzá megyünk, és benne fogunk lakni."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -12604,7 +12678,7 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Misekönyv 734. oldal<br>Örvendezzünk mindnyájan az Úrban\nünnepi napot ülvén Mindenszentek tiszteletére,\nkiknek ünnepén örülnek az angyalok,\nés magasztalják az Istennek Fiát."
+                "text": "Örvendezzünk mindnyájan az Úrban\nünnepi napot ülvén Mindenszentek tiszteletére,\nkiknek ünnepén örülnek az angyalok,\nés magasztalják az Istennek Fiát."
             },
             {
                 "short_title": "könyörgés",
@@ -12667,7 +12741,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Boldogok a tiszta szívűek, mert meglátják az Istent.\nBoldogok a békességben élők, mert Isten fiainak hívják majd őket.\nBoldogok, akik üldözést szenvednek az igazságért,\nmert övék a mennyek országa. (Mt 5,8-10)"
+                "ref": "Mt 5,8-10",
+                "text": "Boldogok a tiszta szívűek, mert meglátják az Istent.\nBoldogok a békességben élők, mert Isten fiainak hívják majd őket.\nBoldogok, akik üldözést szenvednek az igazságért,\nmert övék a mennyek országa."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -12690,7 +12765,8 @@
             },
             {
                 "short_title": "kezdőének",
-                "text": "Amint Krisztus meghalt és feltámadt,\nugyanúgy feltámasztja Isten azokat is,\nakik Jézusban hunytak el;\nés ahogyan Ádámban minden ember meghal,\nugyanúgy Krisztusban mindenki örök életre támad. (1Tessz 4,14; 1Kor 15,22)"
+                "ref": "1Tessz 4,14; 1Kor 15,22",
+                "text": "Amint Krisztus meghalt és feltámadt,\nugyanúgy feltámasztja Isten azokat is,\nakik Jézusban hunytak el;\nés ahogyan Ádámban minden ember meghal,\nugyanúgy Krisztusban mindenki örök életre támad."
             },
             {
                 "short_title": "könyörgés",
@@ -12789,7 +12865,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Így szól az Úr: Én vagyok a feltámadás és az élet.\nAki hisz bennem, még ha meghal is, élni fog.\nAz, aki úgy él, hogy hisz bennem, nem hal meg örökre. (Jn 11,25-26)"
+                "ref": "Jn 11,25-26",
+                "text": "Így szól az Úr: Én vagyok a feltámadás és az élet.\nAki hisz bennem, még ha meghal is, élni fog.\nAz, aki úgy él, hogy hisz bennem, nem hal meg örökre."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -12917,7 +12994,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Virul az igaz, akár a pálma,\ns úgy növekszik, mint a Libanon cédrusa.\nAz Úr házában van elültetve,\nIstenének csarnokában bont virágot.\n(Zsolt 91,13-14)"
+                "ref": "Zsolt 91,13-14",
+                "text": "Virul az igaz, akár a pálma,\ns úgy növekszik, mint a Libanon cédrusa.\nAz Úr házában van elültetve,\nIstenének csarnokában bont virágot."
             },
             {
                 "short_title": "könyörgés",
@@ -12976,7 +13054,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Boldogok a tiszta szívűek, mert meglátják az Istent.\nBoldogok a békességben élők, mert Isten fiainak hívják majd őket.\nBoldogok, akik üldözést szenvednek az igazságért,\nmert övék a mennyek országa.\n(Mt 5,8-10)"
+                "ref": "Mt 5,8-10",
+                "text": "Boldogok a tiszta szívűek, mert meglátják az Istent.\nBoldogok a békességben élők, mert Isten fiainak hívják majd őket.\nBoldogok, akik üldözést szenvednek az igazságért,\nmert övék a mennyek országa."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -12995,7 +13074,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Láttam, hogy a szent város, az új Jeruzsálem\nalászállt az égből, az Istentől.\nOlyan volt, mint a vőlegényének fölékesített menyasszony.\n(Jel 21,2)"
+                "ref": "Jel 21,2",
+                "text": "Láttam, hogy a szent város, az új Jeruzsálem\nalászállt az égből, az Istentől.\nOlyan volt, mint a vőlegényének fölékesített menyasszony."
             },
             {
                 "short_title": "könyörgés",
@@ -13058,7 +13138,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Mint élő kövek épüljetek Krisztusra,\nhogy lélekből való templom, szent papság legyetek. (1Pét 2,5)"
+                "ref": "1Pét 2,5",
+                "text": "Mint élő kövek épüljetek Krisztusra,\nhogy lélekből való templom, szent papság legyetek."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -13496,7 +13577,9 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "<i>Jótékonykodók miséje, 761.</i><br><br>\nJöjjetek, akiket megáldott az Atya –  mondja az Úr,\nszükséget szenvedtem, és gondot viseltetek rám.\nBizony mondom nektek,\namit legkisebb testvéreim közül egynek tettetek, nekem tettétek. (Mt 25,34.36.40)"
+                "cause": "Jótékonykodók miséje",
+                "ref": "Mt 25,34.36.40",
+                "text": "Jöjjetek, akiket megáldott az Atya –  mondja az Úr,\nszükséget szenvedtem, és gondot viseltetek rám.\nBizony mondom nektek,\namit legkisebb testvéreim közül egynek tettetek, nekem tettétek."
             },
             {
                 "short_title": "könyörgés",
@@ -13555,10 +13638,18 @@
                 "short_title": "felajánló könyörgés",
                 "text": "Fogadd el, néped adományait, Istenünk,\nés add meg nekünk,\nhogy míg Fiad végtelen szeretetének áldozatát megjelenítjük,\nszentjeid példája nyomán\nmegerősödjünk az ő szeretetében és a felebaráti szeretetben.\nKrisztus, a mi Urunk által."
             },
-            {
-                "short_title": "áldozási ének",
-                "text": "Senki sem szeret jobban, mint az, aki életét adja barátaiért. (Jn 15,13)\n<br><br><i>vagy:</i><br>\nArról tudják majd meg rólatok, hogy a tanítványaim vagytok,\nhogy szeretettel vagytok egymás iránt –  mondja az Úr. (Jn 13,35)"
-            },
+            [
+                {
+                    "short_title": "áldozási ének",
+                    "ref": "Jn 15,13",
+                    "text": "Senki sem szeret jobban, mint az, aki életét adja barátaiért."
+                },
+                {
+                    "short_title": "áldozási ének",
+                    "ref": "Jn 13,35",
+                    "text": "Arról tudják majd meg rólatok, hogy a tanítványaim vagytok,\nhogy szeretettel vagytok egymás iránt –  mondja az Úr."
+                }
+            ],
             {
                 "short_title": "áldozás utáni könyörgés",
                 "text": "Istenünk, add, hogy a szent áldozatban megújulva\nkövessük Szent Erzsébet példáját,\naki téged fáradhatatlan buzgósággal tisztelt,\nés népednek kifogyhatatlan szeretettel viselte gondját.\nKrisztus, a mi Urunk által.\n<br><br><i>vagy:</i><br>\nÜdvösségszerző szentségeddel tápláltál minket, Istenünk.\nKérve kérünk, hogy mi, akik Szent Erzsébetet a szeretetben követni igyekszünk, egykor dicsőségében is részesedjünk. Krisztus, a mi Urunk által. \n"
@@ -13901,7 +13992,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Az Úr a Galileai-tenger partján látott két testvért,\nPétert és Andrást.\nMeghívta őket: jöjjetek utánam,\nemberhalászokká teszlek titeket. (Vö. Mt 4,18-19.)"
+                "ref": "Vö. Mt 4,18-19.",
+                "text": "Az Úr a Galileai-tenger partján látott két testvért,\nPétert és Andrást.\nMeghívta őket: jöjjetek utánam,\nemberhalászokká teszlek titeket."
             },
             {
                 "short_title": "könyörgés",
@@ -13962,7 +14054,8 @@
             ],
             {
                 "short_title": "áldozási ének",
-                "text": "András így szólt testvéréhez, Simonhoz:\nMegtaláltuk a Messiást, vagy más szóval a Fölkentet; s elvitte Jézushoz. (Jn 1,41-42)"
+                "ref": "Jn 1,41-42",
+                "text": "András így szólt testvéréhez, Simonhoz:\nMegtaláltuk a Messiást, vagy más szóval a Fölkentet; s elvitte Jézushoz."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -14223,7 +14316,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Örvendezve örvendek az Úrban,\nés lelkem ujjong az én Istenemben,\nmert az üdvösség ruhájába öltöztetett engem,\nés az igazság palástját terítette rám,\nmint menyasszonyra, aki ékszerekkel díszíti magát. (Iz 61,10)"
+                "ref": "Iz 61,10",
+                "text": "Örvendezve örvendek az Úrban,\nés lelkem ujjong az én Istenemben,\nmert az üdvösség ruhájába öltöztetett engem,\nés az igazság palástját terítette rám,\nmint menyasszonyra, aki ékszerekkel díszíti magát."
             },
             {
                 "short_title": "könyörgés",
@@ -14641,7 +14735,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Örvendjen az ég és ujjongjon a föld,\nmert Urunk érkezik,\nhogy megkönyörüljön szegényein. (Vö. Iz 49,13)"
+                "ref": "Vö. Iz 49,13",
+                "text": "Örvendjen az ég és ujjongjon a föld,\nmert Urunk érkezik,\nhogy megkönyörüljön szegényein."
             },
             {
                 "short_title": "könyörgés",
@@ -14706,7 +14801,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Íme, eljön, akit várva várnak a nemzetek,\nés dicsőség tölti be az Úr házát. (Vö. Agg 2,8)"
+                "ref": "Vö. Agg 2,8",
+                "text": "Íme, eljön, akit várva várnak a nemzetek,\nés dicsőség tölti be az Úr házát."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -14784,7 +14880,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Emmánuelnek fogják nevezni,\nami annyit jelent: Velünk az Isten. (Mt 1,23)"
+                "ref": "Mt 1,23",
+                "text": "Emmánuelnek fogják nevezni,\nami annyit jelent: Velünk az Isten."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -14798,7 +14895,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Jön már, akit várunk, nem késlekedik,\nés nem lesz többé félelem határainkon,\nmert ő a mi Szabadítónk. (Vö. Zsid 10,37)"
+                "ref": "Vö. Zsid 10,37",
+                "text": "Jön már, akit várunk, nem késlekedik,\nés nem lesz többé félelem határainkon,\nmert ő a mi Szabadítónk."
             },
             {
                 "short_title": "könyörgés",
@@ -14862,7 +14960,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Eljön hozzánk felkelő Napunk a magasságból,\nhogy lépteinket a békesség útjára vezérelje. (Lk 1,78-79)"
+                "ref": "Lk 1,78-79",
+                "text": "Eljön hozzánk felkelő Napunk a magasságból,\nhogy lépteinket a békesség útjára vezérelje."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -14876,7 +14975,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Vessző kél majd Izáj törzsökéből,\nés Isten dicsősége betölti a földet:\nminden ember meglátja a Szabadítót,\nakit Isten küldött. (Vö. Iz 11,1; 40,5; Lk 3,6) "
+                "ref": "Vö. Iz 11,1; 40,5; Lk 3,6",
+                "text": "Vessző kél majd Izáj törzsökéből,\nés Isten dicsősége betölti a földet:\nminden ember meglátja a Szabadítót,\nakit Isten küldött."
             },
             {
                 "short_title": "könyörgés",
@@ -14940,7 +15040,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Az angyal így szólt Máriához:\nÍme, gyermeket fogansz, fiút szülsz,\nés Jézusnak fogod elnevezni. (Lk 1,31) "
+                "ref": "Lk 1,31",
+                "text": "Az angyal így szólt Máriához:\nÍme, gyermeket fogansz, fiút szülsz,\nés Jézusnak fogod elnevezni."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -14955,7 +15056,8 @@
             "parts": [
                 {
                     "short_title": "kezdőének",
-                    "text": "Csakhamar eljön Urunk és Királyunk:\nneve Emmánuel lesz,\nmert ő a velünk lakó Isten. (Vö. Iz 7,14;8,10)"
+                    "ref": "Vö. Iz 7,14;8,10",
+                    "text": "Csakhamar eljön Urunk és Királyunk:\nneve Emmánuel lesz,\nmert ő a velünk lakó Isten."
                 },
                 {
                     "short_title": "könyörgés",
@@ -15029,7 +15131,8 @@
                 },
                 {
                     "short_title": "áldozási ének",
-                    "text": "Boldog vagy, Mária, mert hitted,\nhogy beteljesedik mindaz,\namit az Úr mondott neked. (Lk 1,45) "
+                    "ref": "Lk 1,45",
+                    "text": "Boldog vagy, Mária, mert hitted,\nhogy beteljesedik mindaz,\namit az Úr mondott neked."
                 },
                 {
                     "short_title": "áldozás utáni könyörgés",
@@ -15095,7 +15198,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Emeljétek fel fejeteket, kapuk,\ntáruljatok föl, örök kapuk:\na dicsőség királya bevonul. (Zsolt 23,7)"
+                "ref": "Zsolt 23,7",
+                "text": "Emeljétek fel fejeteket, kapuk,\ntáruljatok föl, örök kapuk:\na dicsőség királya bevonul."
             },
             {
                 "short_title": "könyörgés",
@@ -15160,7 +15264,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Magasztalja az én lelkem az Urat,\nmert nagyot tett velem a Hatalmas. (Lk 1,46.49)"
+                "ref": "Lk 1,46.49",
+                "text": "Magasztalja az én lelkem az Urat,\nmert nagyot tett velem a Hatalmas."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -15175,7 +15280,8 @@
             "parts": [
                 {
                     "short_title": "kezdőének",
-                    "text": "Gyermek születik nekünk,\nés az ő nevét így hívják: Erős Isten.\nÁldást nyer benne a föld minden nemzetsége. (Vö. Iz 9,6; Zsolt 71,17)"
+                    "ref": "Vö. Iz 9,6; Zsolt 71,17",
+                    "text": "Gyermek születik nekünk,\nés az ő nevét így hívják: Erős Isten.\nÁldást nyer benne a föld minden nemzetsége."
                 },
                 {
                     "short_title": "könyörgés",
@@ -15239,7 +15345,8 @@
                 },
                 {
                     "short_title": "áldozási ének",
-                    "text": "Nézd, az ajtóban állok és kopogok.\nAki meghallja szavam és ajtót nyit,\nbemegyek hozzá, vele eszem, ő meg énvelem. (Jel 3,20)"
+                    "ref": "Jel 3,20",
+                    "text": "Nézd, az ajtóban állok és kopogok.\nAki meghallja szavam és ajtót nyit,\nbemegyek hozzá, vele eszem, ő meg énvelem."
                 },
                 {
                     "short_title": "áldozás utáni könyörgés",
@@ -15306,7 +15413,9 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "<i>Reggeli misén</i><br>\nÍme, elérkezett már az idők teljessége,\namikor Isten elküldte Fiát a földre. (Vö. Gal 4,4)"
+                "cause": "Reggeli misén",
+                "ref": "Vö. Gal 4,4",
+                "text": "Íme, elérkezett már az idők teljessége,\namikor Isten elküldte Fiát a földre."
             },
             {
                 "short_title": "könyörgés",
@@ -15371,7 +15480,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Áldott az Úr, atyáink Istene,\nmert meglátogatta népét és megváltotta. (Lk 1,68)"
+                "ref": "Lk 1,68",
+                "text": "Áldott az Úr, atyáink Istene,\nmert meglátogatta népét és megváltotta."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -15386,7 +15496,8 @@
             "parts": [
                 {
                     "short_title": "kezdőének",
-                    "text": "Ma megtudjátok, hogy eljön az Úr, és üdvözít minket,\nholnap pedig meglátjátok dicsőségét. (Vö. Kiv 16,6-7)"
+                    "ref": "Vö. Kiv 16,6-7",
+                    "text": "Ma megtudjátok, hogy eljön az Úr, és üdvözít minket,\nholnap pedig meglátjátok dicsőségét."
                 },
                 {
                     "short_title": "könyörgés",
@@ -15449,7 +15560,8 @@
                 },
                 {
                     "short_title": "áldozási ének",
-                    "text": "Megnyilvánul előttünk az Úr dicsősége,\nés meglátja minden ember üdvözítő Istenünket. (Vö. Iz 40,5)"
+                    "ref": "Vö. Iz 40,5",
+                    "text": "Megnyilvánul előttünk az Úr dicsősége,\nés meglátja minden ember üdvözítő Istenünket."
                 },
                 {
                     "short_title": "áldozás utáni könyörgés",
@@ -15469,10 +15581,17 @@
             "igenaptarId": "12-25b",
             "name": "Urunk születése: Karácsony – Éjféli mise – FÜ",
             "parts": [
-                {
-                    "short_title": "kezdőének",
-                    "text": "Így szólt hozzám az Úr:\nFiam vagy nekem, ma adtam neked életet. (Zsolt 2,7)\n<br><br><i>Vagy:</i><br>\nÖrvendezzünk az Úrban mindnyájan,\nmert megszületett Üdvözítőnk:\nma szállott közénk a mennyből az igazi békesség."
-                },
+                [
+                    {
+                        "short_title": "kezdőének",
+                        "ref": "Zsolt 2,7",
+                        "text": "Így szólt hozzám az Úr:\nFiam vagy nekem, ma adtam neked életet."
+                    },
+                    {
+                        "short_title": "kezdőének",
+                        "text": "Örvendezzünk az Úrban mindnyájan,\nmert megszületett Üdvözítőnk:\nma szállott közénk a mennyből az igazi békesség."
+                    }
+                ],
                 {
                     "short_title": "könyörgés",
                     "text": "Istenünk,\nte az igaz világosság felragyogásával tetted fényessé\nezt a legszentebb éjszakát.\nKérünk, hogy akik Fiad megtestesülésének\n\ttündöklő titkát megismertük a földön,\naz ő örömeit is elnyerjük a mennyben.\nAki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
@@ -15535,7 +15654,8 @@
                 },
                 {
                     "short_title": "áldozási ének",
-                    "text": "Az Ige testté lett, és láttuk dicsőségét. (Jn 1,14)\n"
+                    "ref": "Jn 1,14",
+                    "text": "Az Ige testté lett, és láttuk dicsőségét."
                 },
                 {
                     "short_title": "áldozás utáni könyörgés",
@@ -15549,7 +15669,8 @@
             "parts": [
                 {
                     "short_title": "kezdőének",
-                    "text": "Fényesség ragyog ránk a mai napon: Urunk megszületett!\nŐ a Csodálatos, az Isten, a Béke Fejedelme,\na jövendő élet Atyja, és uralmának nem lesz vége. (Vö. Iz 9,2.6; Lk 1,33)"
+                    "ref": "Vö. Iz 9,2.6; Lk 1,33",
+                    "text": "Fényesség ragyog ránk a mai napon: Urunk megszületett!\nŐ a Csodálatos, az Isten, a Béke Fejedelme,\na jövendő élet Atyja, és uralmának nem lesz vége."
                 },
                 {
                     "short_title": "könyörgés",
@@ -15611,7 +15732,8 @@
                 },
                 {
                     "short_title": "áldozási ének",
-                    "text": "Ujjongj, Isten népe, örvendezz, Jeruzsálem:\nnézd, itt jön szent Királyod, a világ Üdvözítője. (Vö. Zak 9,9)"
+                    "ref": "Vö. Zak 9,9",
+                    "text": "Ujjongj, Isten népe, örvendezz, Jeruzsálem:\nnézd, itt jön szent Királyod, a világ Üdvözítője."
                 },
                 {
                     "short_title": "áldozás utáni könyörgés",
@@ -15625,7 +15747,8 @@
             "parts": [
                 {
                     "short_title": "kezdőének",
-                    "text": "Misekönyv 138. oldal<br>\nGyermek születik nekünk, és fiú adatik nekünk,\naz uralom az ő vállán lesz.\nÍgy fogják hívni: a nagy határozat Hírvivője. (Iz 9,6)"
+                    "ref": "Iz 9,6",
+                    "text": "Gyermek születik nekünk, és fiú adatik nekünk,\naz uralom az ő vállán lesz.\nÍgy fogják hívni: a nagy határozat Hírvivője."
                 },
                 {
                     "short_title": "könyörgés",
@@ -15699,7 +15822,8 @@
                 },
                 {
                     "short_title": "áldozási ének",
-                    "text": "Meglátta a föld minden határa\nIstenünk szabadítását. \n(Vö. Zsolt 97,3) "
+                    "ref": "Vö. Zsolt 97,3",
+                    "text": "Meglátta a föld minden határa\nIstenünk szabadítását."
                 },
                 {
                     "short_title": "áldozás utáni könyörgés",
@@ -15769,7 +15893,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Míg kövezték Istvánt, így imádkozott:\nUram, Jézus, vedd magadhoz lelkemet! (ApCsel 7,58)"
+                "ref": "ApCsel 7,58",
+                "text": "Míg kövezték Istvánt, így imádkozott:\nUram, Jézus, vedd magadhoz lelkemet!"
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -15786,10 +15911,17 @@
         "igenaptarId": "12-27",
         "name": "Szent János apostol és evangélista – Ü",
         "parts": [
-            {
-                "short_title": "kezdőének",
-                "text": "Ő az a János, aki az utolsó vacsorán az Úr mellett foglalt helyet.\nBoldog apostol, mert megnyíltak előtte a mennyország titkai,\nés az egész földkerekségen hirdette az örök élet igéit.\n<br><br><i>Vagy:</i><br>\nSzólásra nyitotta ajkát az Egyházban,\na bölcsesség és az értelem lelkével töltötte be őt az Úr,\na dicsőség ruháját adta rá. (Sir 15,5)"
-            },
+            [
+                {
+                    "short_title": "kezdőének",
+                    "text": "Ő az a János, aki az utolsó vacsorán az Úr mellett foglalt helyet.\nBoldog apostol, mert megnyíltak előtte a mennyország titkai,\nés az egész földkerekségen hirdette az örök élet igéit."
+                },
+                {
+                    "short_title": "kezdőének",
+                    "ref": "Sir 15,5",
+                    "text": "Szólásra nyitotta ajkát az Egyházban,\na bölcsesség és az értelem lelkével töltötte be őt az Úr,\na dicsőség ruháját adta rá."
+                }
+            ],
             {
                 "short_title": "könyörgés",
                 "text": "Istenünk, te Szent János apostol által\nfeltártad előttünk örök Igéd rejtett titkait.\nKérünk, tedd fogékonnyá értelmünket,\nhogy megértsük,\namit ő oly kiváló bölcsességgel tanított nekünk.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
@@ -15844,7 +15976,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Az Ige testté lett, és közöttünk élt.\nMindannyian az ő teljességéből részesültünk. (Jn 1,14.16)"
+                "ref": "Jn 1,14.16",
+                "text": "Az Ige testté lett, és közöttünk élt.\nMindannyian az ő teljességéből részesültünk."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -15918,7 +16051,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Ők a megváltottak az emberek közül,\naz Isten és a Bárány első termése.\nMindenüvé követték a Bárányt, ahová csak ment. (Jel 14,4)"
+                "ref": "Jel 14,4",
+                "text": "Ők a megváltottak az emberek közül,\naz Isten és a Bárány első termése.\nMindenüvé követték a Bárányt, ahová csak ment."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -15937,7 +16071,8 @@
         "parts": [
             {
                 "short_title": "kezdőének",
-                "text": "Úgy szerette Isten a világot, hogy egyszülött Fiát adta oda,\nhogy aki hisz benne, az el ne vesszen, hanem örökké éljen. (Jn 3,16)"
+                "ref": "Jn 3,16",
+                "text": "Úgy szerette Isten a világot, hogy egyszülött Fiát adta oda,\nhogy aki hisz benne, az el ne vesszen, hanem örökké éljen."
             },
             {
                 "short_title": "könyörgés",
@@ -16001,7 +16136,8 @@
             },
             {
                 "short_title": "áldozási ének",
-                "text": "Istenünk irgalmából eljött hozzánk felkelő Napunk a magasságból. (Lk 1,78)"
+                "ref": "Lk 1,78",
+                "text": "Istenünk irgalmából eljött hozzánk felkelő Napunk a magasságból."
             },
             {
                 "short_title": "áldozás utáni könyörgés",
@@ -16016,7 +16152,8 @@
             "parts": [
                 {
                     "short_title": "kezdőének",
-                    "text": "Mialatt mély csend borult mindenre,\nés az éjszaka sietős útja közepén tartott,\nmindenható Igéd, Urunk, királyi trónjáról eljött közénk. (Bölcs 18,14-15)"
+                    "ref": "Bölcs 18,14-15",
+                    "text": "Mialatt mély csend borult mindenre,\nés az éjszaka sietős útja közepén tartott,\nmindenható Igéd, Urunk, királyi trónjáról eljött közénk."
                 },
                 {
                     "short_title": "könyörgés",
@@ -16080,7 +16217,8 @@
                 },
                 {
                     "short_title": "áldozási ének",
-                    "text": "Mindannyian az ő teljességéből részesültünk,\nkegyelmet kegyelemre halmozva. (Jn 1,16)"
+                    "ref": "Jn 1,16",
+                    "text": "Mindannyian az ő teljességéből részesültünk,\nkegyelmet kegyelemre halmozva."
                 },
                 {
                     "short_title": "áldozás utáni könyörgés",
@@ -16158,7 +16296,8 @@
             "parts": [
                 {
                     "short_title": "kezdőének",
-                    "text": "Gyermek született, Fiú adatott nekünk,\naz ő vállára kerül az uralom.\nÍgy fogják hívni: Isten örök terveinek Hírnöke. (Iz 9,6)"
+                    "ref": "Iz 9,6",
+                    "text": "Gyermek született, Fiú adatott nekünk,\naz ő vállára kerül az uralom.\nÍgy fogják hívni: Isten örök terveinek Hírnöke."
                 },
                 {
                     "short_title": "könyörgés",
@@ -16213,7 +16352,8 @@
                 },
                 {
                     "short_title": "áldozási ének",
-                    "text": "Isten elküldte a világba egyszülött Fiát,\nhogy általa éljünk. (1Jn 4,9)"
+                    "ref": "1Jn 4,9",
+                    "text": "Isten elküldte a világba egyszülött Fiát,\nhogy általa éljünk."
                 },
                 {
                     "short_title": "áldozás utáni könyörgés",

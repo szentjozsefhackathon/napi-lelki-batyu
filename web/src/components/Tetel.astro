@@ -60,8 +60,13 @@ interface Props {
 const { part, fejlecNelkul = false, elonezetMod = false } = Astro.props;
 const valtozatok: PartAdat[] = alternativa(part) ? part : [part];
 const cim = valtozatok[0]?.short_title ?? "";
+/** A fejlécbe kerülő hivatkozás: egy változatnál az övé; kezdő-/áldozási
+ *  éneknél több változatnál is az ELSŐ éneké (a többié a saját énekük első
+ *  sorával egy magasságban áll, lásd lent). */
 const kozosRef =
-  valtozatok.length === 1 ? valtozatok[0].ref ?? null : null;
+  valtozatok.length === 1 || cim === "kezdőének" || cim === "áldozási ének"
+    ? valtozatok[0].ref ?? null
+    : null;
 
 /**
  * Több szabadon választható olvasmány/szentlecke/evangélium (lásd a
@@ -88,6 +93,9 @@ const radioCsoport = radiosValaszto ? radioCsoportId(valtozatok) : "";
  *  `ref`-jük, amiből a radioCsoportId dolgozna). */
 const cimValaszto =
   cim === "prefáció" || (cim === "egyetemes könyörgések" && valtozatok.length > 1);
+/** Kezdőének / áldozási ének: több változat esetén mind látszik, köztük piros
+ *  "vagy" (nem választó). */
+const enekJellegu = cim === "kezdőének" || cim === "áldozási ének";
 const cimCsoport = cimValaszto
   ? `cv-${slugify(`${cim}-${valtozatok.map((v) => v.title ?? "").join("-")}`)}`
   : "";
@@ -354,13 +362,30 @@ function valtozatHtml(reszCim: string, v: PartAdat, elonezetMod: boolean): strin
     )}
 
     {valtozatok.map((valtozat, i) => (
-      <div class="tetel-valtozat">
-        {valtozatok.length > 1 && (
-          <p class="vagy">
-            {i > 0 && "vagy "}
-            {valtozatOka(valtozat) ?? "szabadon választható"}
-            {valtozat.ref && <>: {valtozat.ref}</>}
-          </p>
+      <div class:list={["tetel-valtozat", { "tetel-valtozat-enek": enekJellegu }]}>
+        {enekJellegu ? (
+          <>
+            {/* Kezdő-/áldozási ének: mindegyik változat látszik, közöttük piros
+                "vagy". Az első ének hivatkozása a fejlécben áll (kozosRef); a
+                továbbiaké a "vagy" sorában, jobbra, .tetel-hely stílusban
+                (piros, félkövér). A feltétel-címke ("A évben") kis dőlt sor
+                az ének fölött. */}
+            {i > 0 && (
+              <p class="enek-vagy-sor">
+                <span class="vagy">vagy</span>
+                {valtozat.ref && <span class="tetel-hely">{valtozat.ref}</span>}
+              </p>
+            )}
+            {valtozat.cause && <p class="enek-feltetel">{valtozat.cause}</p>}
+          </>
+        ) : (
+          valtozatok.length > 1 && (
+            <p class="vagy">
+              {i > 0 && "vagy "}
+              {valtozatOka(valtozat) ?? "szabadon választható"}
+              {valtozat.ref && <>: {valtozat.ref}</>}
+            </p>
+          )
         )}
         <div class="tetel-torzs" set:html={valtozatHtml(cim, valtozat, elonezetMod)} />
         {valtozat.propria && (

@@ -85,6 +85,7 @@ napi-lelki-batyu/
 │
 ├── generate.py                   # Főprogram: napi lelki batyu generálása
 ├── split_prefaciok.py            # A readings/*.json prefációinak mezőkre bontása (T-4)
+├── split_enekek.py               # A kezdőének/áldozási ének mezőkre bontása: ref, cause, alternatíva
 ├── migracio_prefaciok.py         # A prefációk közös katalógusba gyűjtése, hivatkozás-tételek listává bontása (T-5, #69)
 ├── validate_igenaptar.py         # Igenaptar + generált fájlok validáló script
 ├── igenaptar-schema.json         # JSON Schema az igenaptar.json-hez
@@ -275,6 +276,24 @@ A katalógus 51 tétele a `prefaciok.pdf`-ből (A mise rendje, az állandó
 prefációk) került be egyszeri importtal; a kulcs/cím és a `page` a PDF
 fejlécéből való (a weblapon az oldalszám nem jelenik meg). Az importszkript
 utóbb kikerült a repóból, a `6b720ac0` commitban még megvan.
+
+#### 📦 Kezdő- és áldozási ének szerkezete: `split_enekek.py`
+
+A `readings/*.json`-ban a `kezdőének` és `áldozási ének` tételek `{short_title, ref?, cause?, text}`
+alakúak (lásd `API.md`): a záró bibliai hivatkozás (`(Zsolt 65,4)`, `(Vö. Jn 6,51)`) a `ref`-be
+került, a "Misekönyv N. oldal" előtag eldobva, a "vagy"-gyal elválasztott énekek beágyazott
+alternatíva-listává bontva (a dőlt feltétel-címke, pl. "A évben", a `cause`-ba).
+
+```bash
+python3 split_enekek.py            # csak kiírja, mi változna
+python3 split_enekek.py --lista    # az átalakított tételek új alakja
+python3 split_enekek.py --apply    # átírja a readings/*.json fájlokat
+python3 -m doctest split_enekek.py
+```
+
+Idempotens (a `ref`-es tételhez nem nyúl); amit nem tud biztosan szétvágni, azt kilistázza (kézi
+felülírás: `OVERRIDES`, kulcs: az eredeti szöveg sha1-ének első 8 jegye). Csak olyan szöveget ír
+ki, ami szó szerint része az eredetinek (az ismert elírás-javítást leszámítva: `ô`→`ő`).
 
 #### 📦 `lib.note_processor`
 ```python
