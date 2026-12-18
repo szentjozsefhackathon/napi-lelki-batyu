@@ -1,6 +1,6 @@
 # „Könyörgés a népért” külön tétellé (#64)
 
-> Állapot: kész, commitra vár · 2026-12-19
+> Állapot: kész · 2026-12-19
 
 ## Cél
 A nagyböjti vasárnapok (NAB01–06, A/B/C év) „áldozás utáni könyörgés”
@@ -23,7 +23,7 @@ nyomtatás, nézet-szűrés).
 - [x] Újragenerálás → kész, ha: a nagyböjti vasárnapok kimenetében új tétel és csak ez változik
 - [x] `npm --prefix web run check` 0/0/0, a mise oldal vizuálisan ellenőrizve (2027-02-14 körüli nagyböjti vasárnap)
 - [x] Doksi (API.md rövid említés), todolist
-- [ ] Commit (kérésre)
+- [x] Commit (kérésre)
 
 ## Nyitott kérdések
 - Hétköznapi nagyböjti propriák: az adatban nincs ilyen „népért” szöveg, tehát nincs mit szétszedni.

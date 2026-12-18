@@ -34,7 +34,7 @@ Kész, ha:
 - [x] Generálás és összevetés a korábbi kimenettel → kész, ha: a feloldott prefációk szövege változatlan (a 6 egyesített cím eltéréseit leszámítva), a többi mező azonos
 - [x] Web: a hiányzó törzsű (csak címes) prefáció szépen jelenik meg a választóban → kész, ha: `npm run check` 0/0/0 és az Évközi napon 8 cím látszik (felhasználói ellenőrzés)
 - [x] Dokumentáció (`DEVELOPMENT.md`, `API.md`), todolist (T-5 prefáció-rész) → kész, ha: frissült
-- [ ] Commit (két rész) — **csak ha kéred**
+- [x] Commit (két rész) — **csak ha kéred**
 
 ## Nyitott kérdések
 

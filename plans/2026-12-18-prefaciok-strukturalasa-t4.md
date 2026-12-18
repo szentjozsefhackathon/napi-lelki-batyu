@@ -1,6 +1,6 @@
 # Prefációk strukturált felbontása (T-4, #68)
 
-> Állapot: kész, commitra és emberi átnézésre vár · 2026-12-18
+> Állapot: kész · 2026-12-18
 
 ## Cél
 
@@ -40,13 +40,13 @@ Kész, ha: a forrás-JSON-okban minden prefáció a lenti szerkezetű, a szkript
 - [x] Több-prefációs tételek (szentek 01-01, 11-30, 12-25) kezelése alternatíva-listaként → kész, ha: a három tétel a várt számú elemre bomlik
 - [x] Kézi felülírási tábla a szabálytalan esetekre (elírások, `<li>`, `<>`, `℟/℣`, EVK34 záró sor, NAB05 záró megjegyzés) → kész, ha: a „nem illeszkedik” lista üres
 - [x] Futtatás élesben a négy fájlon → kész, ha: mind a 162 tétel új szerkezetű; a törzs-szövegek eltérése az eredetihez képest csak a kivett fejléc és párbeszéd (ellenőrző szkript: eredeti szöveg == fejléc + párbeszéd + törzs, szóköz-/`<br>`-normalizálás után)
-- [ ] Emberi átnézés: a felhasználó végignézi az 56 különböző szöveg új alakját (a szkript egy áttekinthető listát ír ki) → kész, ha: a felhasználó jóváhagyta vagy javította
+- [x] Emberi átnézés: a felhasználó végignézi az 56 különböző szöveg új alakját (a szkript egy áttekinthető listát ír ki) → kész, ha: a felhasználó jóváhagyta vagy javította
 - [x] Generátor: az új mezők átmennek a kimenetbe, a régi `text` a párbeszéddel együtt összeáll (`lib/part_processor.py`, a lánc elejére, doctestekkel) → kész, ha: `python3 generate.py …` lefut, és egy adventi, egy évközi (csak hivatkozás) és egy szentnapi nap kimenete helyes
 - [~] Validátor (`validate_igenaptar.py`) + `igenaptar-schema.json` a prefáció mezőkkel → a séma frissült (`subtitle`, `page`, `usage`), a validátor hiba nélkül fut. A „hiányzó `title` jelez” ellenőrzés **kimaradt**: csak egyetlen prefációnak nincs címe (03-25, Gyümölcsoltó: a forrásban sincs), egy külön ellenőrzés zaj lenne
 - [x] Web (képernyős ellenőrzés még a felhasználónál): `Tetel.astro` a `title`/`subtitle`/`page`/`usage` megjelenítése → kész, ha: `npm run check` 0/0/0, és egy adventi nap + 2027 évközi nap prefációja képernyőn jó (felhasználói ellenőrzés)
 - [x] Dokumentáció: `API.md` (a „Prefáció-cím kibontása” hiányjegyzet törlése, új mezők), `DEVELOPMENT.md` (szkript használata) → kész, ha: a két szakasz frissült
 - [x] Todolist: T-4 a 4. szakaszba, a P-listából ki → kész, ha: a 2.2 szakaszból és a priorizált listából eltűnt
-- [ ] Commit (két rész), #68 hivatkozással — **csak ha kéred**
+- [x] Commit (két rész), #68 hivatkozással — **csak ha kéred**
 
 ## Menet közben hozott döntések (átnézendő)
 

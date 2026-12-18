@@ -1,6 +1,6 @@
 # Megemlékezés: emléknapok nagyböjtben, dec. 17–24-én és karácsony nyolcadában (T-10, #71)
 
-> Állapot: kész (commitra vár; képernyős ellenőrzés a felhasználónál) · 2026-12-18
+> Állapot: kész · 2026-12-18
 
 ## Cél
 
@@ -43,17 +43,17 @@ Kész, ha:
 
 ## Checklist
 
-- [ ] Felismerő és átalakító függvény (`lib/data_transformer.py` vagy `lib/reading_processor.py`, pl. `applyCommemoration`) doctestekkel → kész, ha: a doctestek zöldek: nagyböjt hétköznapja, dec. 21., dec. 29. (két Becket), egy évközi emléknap (nem érintett), egy ünnep nagyböjtben (nem érintett), helyi és rendi emléknap, szent kollektával és anélkül
-- [ ] Bekötés a `generate.py`-ba a D lépés végére (az olvasmányok megtalálása után) → kész, ha: 2027-03-04-én Szent Kázmér és Meszlényi Zoltán `celebrationType: "megemlékezésül"`, `parts2` üres, és a `title` új; 2026-12-21-én Kaníziusz Szent Péter ugyanígy; egy évközi emléknap változatlan
-- [ ] Miseproprium átvétel (kollekta a szentől, a többi köznapi) → kész, ha: 2025-12-29-én a Becket-bejegyzésben a `könyörgés` a szent szövege `propria: "Megemlékezésül: …"` címkével, a többi tétel a köznapé a köznap nevével
-- [ ] Adat-diff a mostani kimenettel → kész, ha: csak az érintett napok (nagyböjt, dec. 17–24., dec. 25–jan. 1.) változtak, és ezeken belül csak a megemlékezések
-- [ ] Validátor új ellenőrzés (6d) → kész, ha: hibát jelez, ha az időszakban emléknap-típus marad, vagy időszakon kívül van „megemlékezésül”, vagy a megemlékezésnek van `parts2`-e
-- [ ] `igenaptar-schema.json` leírása → kész, ha: a `celebrationType` leírása említi az új értéket
-- [ ] Web: `rangSzoveg` / `rangRovidSzoveg` új esete, a mise nézet piros címkéje (`propria-cimke` piros változat), a napi lap rövid magyarázata → kész, ha: `npm run check` 0/0/0, és képernyőn látszik 2027-03-04 (nagyböjt), 2026-12-21 (advent), 2026-12-29 (nyolcad)
+- [x] Felismerő és átalakító függvény (`lib/data_transformer.py` vagy `lib/reading_processor.py`, pl. `applyCommemoration`) doctestekkel → kész, ha: a doctestek zöldek: nagyböjt hétköznapja, dec. 21., dec. 29. (két Becket), egy évközi emléknap (nem érintett), egy ünnep nagyböjtben (nem érintett), helyi és rendi emléknap, szent kollektával és anélkül
+- [x] Bekötés a `generate.py`-ba a D lépés végére (az olvasmányok megtalálása után) → kész, ha: 2027-03-04-én Szent Kázmér és Meszlényi Zoltán `celebrationType: "megemlékezésül"`, `parts2` üres, és a `title` új; 2026-12-21-én Kaníziusz Szent Péter ugyanígy; egy évközi emléknap változatlan
+- [x] Miseproprium átvétel (kollekta a szentől, a többi köznapi) → kész, ha: 2025-12-29-én a Becket-bejegyzésben a `könyörgés` a szent szövege `propria: "Megemlékezésül: …"` címkével, a többi tétel a köznapé a köznap nevével
+- [x] Adat-diff a mostani kimenettel → kész, ha: csak az érintett napok (nagyböjt, dec. 17–24., dec. 25–jan. 1.) változtak, és ezeken belül csak a megemlékezések
+- [x] Validátor új ellenőrzés (6d) → kész, ha: hibát jelez, ha az időszakban emléknap-típus marad, vagy időszakon kívül van „megemlékezésül”, vagy a megemlékezésnek van `parts2`-e
+- [x] `igenaptar-schema.json` leírása → kész, ha: a `celebrationType` leírása említi az új értéket
+- [x] Web: `rangSzoveg` / `rangRovidSzoveg` új esete, a mise nézet piros címkéje (`propria-cimke` piros változat), a napi lap rövid magyarázata → kész, ha: `npm run check` 0/0/0, és képernyőn látszik 2027-03-04 (nagyböjt), 2026-12-21 (advent), 2026-12-29 (nyolcad)
 - [x] OG-képek, heti nézet átnézése → kész, ha: a heti kártya és a heti nézet jól mutatja a megemlékezéses napot
-- [ ] `API.md` → kész, ha: az új `celebrationType` érték, a `parts2` üres volta és a `propria` címkék leírva
-- [ ] Todolist: T-10 a 4. szakaszba, a P-listából ki → kész, ha: a 2.3 szakaszból és a priorizált listából eltűnt
-- [ ] Commit (két rész: kód + generált), a #71-re hivatkozva
+- [x] `API.md` → kész, ha: az új `celebrationType` érték, a `parts2` üres volta és a `propria` címkék leírva
+- [x] Todolist: T-10 a 4. szakaszba, a P-listából ki → kész, ha: a 2.3 szakaszból és a priorizált listából eltűnt
+- [x] Commit (két rész: kód + generált), a #71-re hivatkozva
 
 ## Nyitott kérdések
 

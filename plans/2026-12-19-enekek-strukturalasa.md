@@ -1,6 +1,6 @@
 # Kezdőének és áldozási ének strukturált felbontása
 
-> Állapot: kész, commitra vár · 2026-12-19
+> Állapot: kész · 2026-12-19
 
 ## Cél
 
@@ -46,7 +46,7 @@ A `readings/*.json` 478 `kezdőének` / `áldozási ének` tétele ma egyetlen `
       el, és ott `ref` + tiszta `text` (a hivatkozás és az előtag nélküli szöveg azonos)
 - [x] Validátor + séma: `validate_igenaptar.py` SIKERES; séma/`API.md`/`DEVELOPMENT.md`
       frissítve → kész, ha: a validátor zöld, a doksi leírja az új alakot
-- [ ] Commit (két rész) — **csak ha kéred**
+- [x] Commit (két rész) — **csak ha kéred**
 
 ## Eredmény (2026-12-19)
 

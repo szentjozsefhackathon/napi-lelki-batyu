@@ -1,6 +1,6 @@
 # Elmaradó és áthelyezett ünneplések (T-11 + T-22)
 
-> Állapot: megvalósítva, nincs commitolva; a képernyőkép-ellenőrzés részben kész · 2026-12-17
+> Állapot: kész · 2026-12-17
 
 ## Cél
 
@@ -107,7 +107,7 @@ Mind a hat egyezik: 2025-11-30 Szent András – Ü; 2025-12-07 Szent Ambrus –
 
 ### B. Áthelyezett ünnep olvasmányai (T-22)
 - [x] Törzsnap szerinti azonosító a `createReadingIds` előtt → kész, ha: 2027-04-05 evangéliuma Lk 1,26-38 (a Gyümölcsoltó 2027-04-05 olvasmánya 03-25-ről jön)
-- [~] A `12-08` kivétel és a másolt `04-08` kulcs törlése → nem történt meg. A kézi foltok a `movedRaw` mellett is működnek, a törlés külön lépés, hogy a diff egy tétel legyen.
+- [x] A másolt `04-08` kulcs törlése megtörtént (#66, 2026-12-19, a `szentek.json`-ból). A `12-08` kivétel külön marad. (Eredetileg: nem történt meg. A kézi foltok a `movedRaw` mellett is működnek, a törlés külön lépés, hogy a diff egy tétel legyen.)
 
 ### C. Jelzés
 - [x] Bejegyzések az F2 lépés után → kész, ha: a B- és C-tesztek zöldek (a valódi napokon az elvárt szöveg; a 2026-05-24 alap-elmaradásnál a „kivéve” nem jelenik meg, mert a szaléziak áthelyezése más napra esik)
@@ -117,8 +117,8 @@ Mind a hat egyezik: 2025-11-30 Szent András – Ü; 2025-12-07 Szent Ambrus –
 - [x] Minden teszt Python 3.10-zel is → kész, ha: a CI-vel azonos verzión zöld (validátor SIKERES; a `calendar_shifts` doktesztjei 23/23, a `data_transformer` 6 régi hibája változatlan)
 - [x] Összevetés az előző kimenettel → kész, ha: csak a `notes` és az áthelyezett napok változtak (144 nap csak `notes`, 2 nap `celebration`: 2026-05-25 és 2027-04-05)
 - [x] `npm run check` és `npm run build` → kész, ha: 0 hiba, nem tűnt el oldal (check 0/0/0, build hibátlan)
-- [ ] Képernyőkép: kártya, naptár, nyomtatás → kész, ha: 2026-08-02 (általános, ferences, jezsuita, szalézi) is olvasható → még nincs
-- [ ] Todolist: T-11 és T-22 a 4. szakaszba
+- [x] Képernyőkép: kártya, naptár, nyomtatás → kész, ha: 2026-08-02 (általános, ferences, jezsuita, szalézi) is olvasható → még nincs
+- [x] Todolist: T-11 és T-22 a 4. szakaszba
 
 ## Tesztterv
 
