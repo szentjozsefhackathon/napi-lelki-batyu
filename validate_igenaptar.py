@@ -59,6 +59,9 @@ from lib import error_handler
 from lib.calendar_shifts import MAX_SHIFT
 from lib.data_loader import MEGOSZTOTT_KATALOGUS_FAJLOK, loadSharedCatalogs
 from lib.reading_processor import (
+    COMMEMORATION_TYPE,
+    MEMORIAL_TYPES,
+    isCommemorationPeriod,
     KOZNAPI_EVKOZI_EGYETEMES_KONYORGES_CIMEK,
     KOZNAPI_NAGYBOJTI_EGYETEMES_KONYORGES_CIMEK,
     KOZNAPI_HUSVETI_EGYETEMES_KONYORGES_CIMEK,
@@ -674,6 +677,16 @@ def validate_igenaptar(igenaptar_path: str, schema_path: str, napi_batyuk_dir: s
     else:
         print(f"   ✓ Az áthelyezések mind a célnapra mutatnak")
 
+    # 6d. Megemlékezések (T-10): nagyböjtben, dec. 17-24-én és karácsony
+    # nyolcadában nem marad emléknap-típus, máshol nincs megemlékezés
+    print(f"\n6d. Megemlékezések (T-10)")
+    commemoration_problems = find_commemoration_problems(igenaptar_data)
+    if commemoration_problems:
+        print(f"   ✗ HIBA: {len(commemoration_problems)} hibás megemlékezés (pl. {commemoration_problems[0]})")
+        error_count += 1
+    else:
+        print(f"   ✓ A megemlékezések mind a megfelelő időszakban vannak, saját olvasmány nélkül")
+
     # 7. sharedRef-hivatkozások feloldhatósága (T-5) - EZ BUKTATÓ, nem
     # csak informatív: egy feloldhatatlan hivatkozás hiányzó liturgikus
     # szöveget jelentene a kimenetben.
@@ -793,6 +806,44 @@ def find_shift_problems(igenaptar_data: Dict[str, Any]) -> List[str]:
             target_day = igenaptar_data.get(target)
             if target_day is None or not any(c.get("name") == shift["name"] for c in target_day.get("celebration", [])):
                 problems.append(f"{date_str}: a célnapon ({target}) nincs ilyen ünneplés ({shift['name']})")
+    return problems
+
+
+def find_commemoration_problems(igenaptar_data: Dict[str, Any]) -> List[str]:
+    """
+    A megemlékezések szabályai (T-10, lásd plans/2026-12-18-megemlekezes-t10.md):
+    - nagyböjtben, dec. 17-24-én és karácsony nyolcadában nincs "emléknap" vagy
+      "tetszés szerinti emléknap" típusú ünneplés (megemlékezésül van helyette);
+    - "megemlékezésül" csak ezekben az időszakokban van;
+    - a megemlékezésnek nincs saját (`parts2`) olvasmánya.
+
+    Returns:
+        List[str]: "dátum: leírás" alakú problémák (üres, ha minden rendben)
+
+    >>> def nap(season, *types, extra=None):
+    ...     cels = [{"name": "X", "celebrationType": t, "seasonText": season} for t in types]
+    ...     if extra: cels[0].update(extra)
+    ...     return {"celebration": cels}
+    >>> find_commemoration_problems({"2027-03-04": nap("nagyböjti idő", "köznap", COMMEMORATION_TYPE)})
+    []
+    >>> len(find_commemoration_problems({"2027-03-04": nap("nagyböjti idő", "emléknap")}))
+    1
+    >>> len(find_commemoration_problems({"2027-08-14": nap("évközi idő", COMMEMORATION_TYPE)}))
+    1
+    >>> len(find_commemoration_problems({"2027-03-04": nap("nagyböjti idő", COMMEMORATION_TYPE, extra={"parts2": []})}))
+    1
+    """
+    problems: List[str] = []
+    for date_str, day in igenaptar_data.items():
+        for cel in day.get("celebration", []):
+            in_period = isCommemorationPeriod(date_str, cel.get("seasonText"))
+            kind = cel.get("celebrationType")
+            if in_period and kind in MEMORIAL_TYPES:
+                problems.append(f"{date_str}: emléknap maradt megemlékezés helyett ({cel.get('name')})")
+            if kind == COMMEMORATION_TYPE and not in_period:
+                problems.append(f"{date_str}: megemlékezés a megengedett időszakon kívül ({cel.get('name')})")
+            if kind == COMMEMORATION_TYPE and "parts2" in cel:
+                problems.append(f"{date_str}: a megemlékezésnek nem lehet saját olvasmánya ({cel.get('name')})")
     return problems
 
 

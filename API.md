@@ -172,6 +172,19 @@ Az adott nap liturgikus információi és olvasmányai:
 }
 ```
 
+#### Megemlékezésül (`celebrationType: "megemlékezésül"`)
+
+December 17–24-én, karácsony nyolcadában és nagyböjtben a szentek emléknapjai
+nem ünnepelhetők; helyettük a szent kollektája vehető a napi kollekta
+helyett. Ezeket (általános, helyi és rendi emléknapokat egyaránt) a `celebration`
+lista továbbra is önálló elemként tartalmazza, de:
+
+- a `celebrationType` értéke `"megemlékezésül"` (a `level` marad az eredeti, 11 vagy 12);
+- nincs `parts2` (a szentnek nincs saját olvasmánya), a `parts` a köznapé;
+- ha a szentnek megvan a kollektája, az a `parts`-ban a köznapi helyett áll,
+  `propria: "Megemlékezésül: <név>"` felirattal; a többi tétel `propria` mezője a köznap neve;
+- ha a kollekta nálunk nincs meg, a köznapi marad, és nincs "Megemlékezésül" feliratú tétel.
+
 #### Helyi ünneplések (`local`)
 
 Ha egy ünneplés csak egy helyen vagy közösségben érvényes (egyházmegye,

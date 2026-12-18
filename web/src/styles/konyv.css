@@ -350,6 +350,11 @@ code {
   margin-top: 0.3em;
 }
 
+/* Megemlékezésül (T-10): a szent kollektája a napi helyett - kis pirossal */
+.propria-cimke.megemlekezes {
+  color: var(--rubrika);
+}
+
 .tetel-valtozat + .tetel-valtozat {
   margin-top: var(--ter-m);
   padding-top: var(--ter-s);

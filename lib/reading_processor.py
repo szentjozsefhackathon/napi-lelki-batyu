@@ -110,6 +110,134 @@ def inheritSundayMisePropers(
     return True
 
 
+# Megemlékezés (T-10, lásd plans/2026-12-18-megemlekezes-t10.md): dec. 17-24-én,
+# karácsony nyolcadában és nagyböjtben a szentek emléknapjai nem ünnepelhetők,
+# csak megemlékezésül vehető a napi kollekta helyett a szent kollektája.
+COMMEMORATION_TYPE = 'megemlékezésül'
+MEMORIAL_TYPES = ('emléknap', 'tetszés szerinti emléknap')
+
+
+def isCommemorationPeriod(date_iso: str, season_text: Optional[str]) -> bool:
+    """
+    Igaz, ha a napon az emléknapok csak megemlékezésül vehetők: nagyböjti idő,
+    karácsony nyolcada, vagy adventi idő dec. 17-24. között.
+
+    >>> isCommemorationPeriod('2027-03-04', 'nagyböjti idő')
+    True
+    >>> isCommemorationPeriod('2026-12-21', 'adventi idő')
+    True
+    >>> isCommemorationPeriod('2026-12-13', 'adventi idő')
+    False
+    >>> isCommemorationPeriod('2026-12-29', 'karácsony nyolcada')
+    True
+    >>> isCommemorationPeriod('2027-01-05', 'karácsonyi idő')
+    False
+    >>> isCommemorationPeriod('2027-03-23', 'nagyhét')
+    False
+    """
+    if season_text in ('nagyböjti idő', 'karácsony nyolcada'):
+        return True
+    return season_text == 'adventi idő' and '12-17' <= date_iso[5:] <= '12-24'
+
+
+def applyCommemoration(celebration: Dict[str, Any], ferial_name: Optional[str]) -> bool:
+    """
+    Az emléknapból megemlékezést csinál, ha a nap ilyen időszakra esik.
+    In-place módosítja az ünneplést:
+    - a `celebrationType` "megemlékezésül" lesz (a `level` marad), a `title` is;
+    - saját olvasmánya nincs: a `parts2` kulcs törlődik (üres), a `parts` a köznapi tételeket tartja;
+    - a kollekta (`könyörgés`) a szenté, ha megvan a `parts2`-ben: a köznap kollektája
+      helyére kerül, `propria` címkéje "Megemlékezésül: <név>"; a szent többi
+      miseproprium-tétele elmarad;
+    - a többi miseproprium-tétel a köznapról marad, `propria` címkéje a köznap neve.
+    Ha a szentnek nincs kollektája nálunk, a köznap kollektája marad (a "Megemlékezésül"
+    címke ilyenkor nincs sehol: a megjelenítés ebből látja, hogy a szent kollektája hiányzik).
+
+    Args:
+        celebration: egy már feldolgozott ünneplés (parts, parts2 megvan)
+        ferial_name: a nap első (köznapi) ünneplésének neve, a `propria` címkéhez
+
+    Returns:
+        bool: True, ha történt átalakítás
+
+    >>> koznap = [{'short_title': 'kezdőének'}, {'short_title': 'könyörgés', 'text': 'napi'},
+    ...           {'short_title': 'olvasmány'}]
+    >>> szent = {'dateISO': '2026-12-29', 'seasonText': 'karácsony nyolcada', 'name': 'Szent Tamás',
+    ...          'celebrationType': 'emléknap', 'title': 'Szent Tamás (emléknap)', 'level': '11',
+    ...          'parts': koznap, 'parts2': [{'short_title': 'szentlecke'},
+    ...          {'short_title': 'könyörgés', 'text': 'szenté'}, {'short_title': 'prefáció'}]}
+    >>> applyCommemoration(szent, 'karácsony nyolcada 1. hét, hétfő')
+    True
+    >>> szent['celebrationType'], szent['title'], 'parts2' in szent
+    ('megemlékezésül', 'Szent Tamás (megemlékezésül)', False)
+    >>> [(p['short_title'], p.get('text'), p.get('propria')) for p in szent['parts']]
+    [('kezdőének', None, 'karácsony nyolcada 1. hét, hétfő'), ('könyörgés', 'szenté', 'Megemlékezésül: Szent Tamás'), ('olvasmány', None, None)]
+    >>> koznap[1]['text'], 'propria' in koznap[0]
+    ('napi', False)
+    >>> helyi = {'dateISO': '2026-12-29', 'seasonText': 'karácsony nyolcada', 'name': 'Becket', 'celebrationType': 'emléknap',
+    ...          'parts': [{'short_title': 'info', 'text': 'Magyarország: Becket; emléknap.'}]}
+    >>> applyCommemoration(helyi, None), helyi['parts'][0]['text']
+    (True, 'Magyarország: Becket; megemlékezésül.')
+    >>> latin = {'dateISO': '2027-03-04', 'seasonText': 'nagyböjti idő', 'name': 'Szent Kázmér',
+    ...          'celebrationType': 'tetszés szerinti emléknap', 'title': 'Szent Kázmér (tetszés szerinti emléknap)',
+    ...          'parts': [{'short_title': 'olvasmány'}], 'parts2': [{'short_title': 'szentlecke'}]}
+    >>> applyCommemoration(latin, 'nagyböjti idő 3. hét, csütörtök'), 'parts2' in latin, latin['parts']
+    (True, False, [{'short_title': 'olvasmány'}])
+    >>> evkozi = {'dateISO': '2026-08-14', 'seasonText': 'évközi idő', 'name': 'X', 'celebrationType': 'emléknap'}
+    >>> applyCommemoration(evkozi, 'köznap')
+    False
+    >>> unnep = {'dateISO': '2027-03-19', 'seasonText': 'nagyböjti idő', 'name': 'Szent József', 'celebrationType': 'főünnep'}
+    >>> applyCommemoration(unnep, 'köznap')
+    False
+    """
+    if celebration.get('celebrationType') not in MEMORIAL_TYPES:
+        return False
+    if not isCommemorationPeriod(celebration['dateISO'], celebration.get('seasonText')):
+        return False
+
+    # A köznapi tételek másolata: a címkézés ne hasson vissza a köznap ünneplésére
+    parts = copy.deepcopy(celebration.get('parts') or [])
+    own_collect = next(
+        (copy.deepcopy(p) for p in (celebration.get('parts2') or [])
+         if isinstance(p, dict) and p.get('short_title') == 'könyörgés'),
+        None,
+    )
+
+    if own_collect is not None:
+        own_collect['propria'] = f"Megemlékezésül: {celebration['name']}"
+        for i, part in enumerate(parts):
+            if isinstance(part, dict) and part.get('short_title') == 'könyörgés':
+                parts[i] = own_collect
+                break
+        else:  # a köznapnak nincs kollektája nálunk: a kezdőének után, az olvasmányok előtt
+            position = 0
+            while position < len(parts) and isinstance(parts[position], dict) \
+                    and parts[position].get('short_title') in ('info', 'kezdőének'):
+                position += 1
+            parts.insert(position, own_collect)
+
+    for part in parts:
+        if (isinstance(part, dict) and part.get('short_title') in MISE_TETELEK
+                and not part.get('propria') and ferial_name):
+            part['propria'] = ferial_name
+
+    old_type = celebration['celebrationType']
+    # A helyi/rendi "info" rész szövege a rangot is kiírja ("...; tetszés szerinti emléknap.")
+    info_end = f"; {old_type}."
+    for part in parts:
+        if (isinstance(part, dict) and part.get('short_title') == 'info'
+                and isinstance(part.get('text'), str) and part['text'].endswith(info_end)):
+            part['text'] = f"{part['text'][:-len(info_end)]}; {COMMEMORATION_TYPE}."
+    suffix = f" ({old_type})"
+    title = celebration.get('title')
+    if isinstance(title, str) and title.endswith(suffix):
+        celebration['title'] = f"{title[:-len(suffix)]} ({COMMEMORATION_TYPE})"
+    celebration['celebrationType'] = COMMEMORATION_TYPE
+    celebration['parts'] = parts
+    celebration.pop('parts2', None)  # a kulcs hiánya a "nincs saját rész" a többi ünneplésen is
+    return True
+
+
 _HETKOZNAP_NEVEK = {
     1: "hétfő", 2: "kedd", 3: "szerda", 4: "csütörtök", 5: "péntek", 6: "szombat",
 }

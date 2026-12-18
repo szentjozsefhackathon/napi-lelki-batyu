@@ -9,7 +9,7 @@ import InfoResz from "../../../components/InfoResz.astro";
 import Tetel from "../../../components/Tetel.astro";
 import { magyarDatum, nagyKezdobetu, rovidJelzes } from "../../../lib/format";
 import { nezetUtvonalai, type NezetProps } from "../../../lib/nezetUtvonalak";
-import { csakInfoReszek, infoReszek, miseReszek, partCime } from "../../../lib/parts";
+import { csakInfoReszek, infoReszek, miseReszek, partCime, propriaCimke, vezetoValtozat } from "../../../lib/parts";
 import { helyElotag, helyiUnneplesek, unneplesSlugok } from "../../../lib/unnep";
 
 export async function getStaticPaths() {
@@ -24,6 +24,11 @@ const reszek = mod !== "valaszto" ? miseReszek(aktivParts) : [];
 // Pl. Nagyszombat: nincs szentmise, a nap rendjét egyetlen "info" rész mondja el.
 // Helyi ünneplésnél az info csak azt mondja meg, kié: ott kell a "nincs nálunk" is.
 const csakInfo = mod !== "valaszto" && !cel?.local ? csakInfoReszek(aktivParts) : [];
+// Megemlékezésül (T-10): a szent kollektája a "Megemlékezésül: …" címkéjű
+// könyörgés-tétel. Ha nincs, a szent kollektája nálunk még hiányzik.
+const megemlekezesKollektaNelkul =
+  cel?.celebrationType === "megemlékezésül" &&
+  !reszek.some((p) => propriaCimke(vezetoValtozat(p))?.startsWith("Megemlékezésül"));
 const olvUrl =
   mod === "valaszto"
     ? null
@@ -64,6 +69,15 @@ const seoLeiras =
     <>
       <h1 class="nap-cime">{nagyKezdobetu(cel!.title)}</h1>
       {mod === "sajat" && <p class="alcim">saját mise</p>}
+
+      {megemlekezesKollektaNelkul && (
+        <p class="propria-cimke megemlekezes" style="text-align: center;">
+          <small>
+            Megemlékezésül: a napi kollekta helyett a szent kollektája vehető, ez nálunk még nincs
+            meg; minden más a köznapról van.
+          </small>
+        </p>
+      )}
 
       {/* Helyi ünneplésnél az 'info' rész megmondja, kié az ünneplés */}
       {cel?.local && csakInfo.length === 0 && infoReszek(aktivParts).map((p) => <InfoResz resz={p} />)}

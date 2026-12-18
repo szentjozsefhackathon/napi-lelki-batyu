@@ -164,7 +164,7 @@
         },
         "celebrationType": {
           "type": "string",
-          "description": "Az ünnep típusa (pl. köznap, ünnep, emléknap)"
+          "description": "Az ünnep típusa (pl. köznap, ünnep, emléknap). A \"megemlékezésül\" az emléknap, ami december 17–24-én, karácsony nyolcadában és nagyböjtben nem ünnepelhető: saját olvasmánya nincs (nincs parts2), csak a kollektája vehető a napi kollekta helyett."
         },
         "title": {
           "type": "string",

@@ -284,7 +284,7 @@ function valtozatHtml(reszCim: string, v: PartAdat, elonezetMod: boolean): strin
         <div class="tetel-valtozat-tartalom">
           <div class="tetel-torzs" set:html={valtozatHtml(cim, valtozat, elonezetMod)} />
           {valtozat.propria && (
-            <p class="propria-cimke"><small>({valtozat.propria})</small></p>
+            <p class:list={["propria-cimke", { megemlekezes: valtozat.propria.startsWith("Megemlékezésül") }]}><small>({valtozat.propria})</small></p>
           )}
         </div>
       ))}
@@ -310,7 +310,7 @@ function valtozatHtml(reszCim: string, v: PartAdat, elonezetMod: boolean): strin
         )}
         <div class="tetel-torzs" set:html={valtozatHtml(cim, valtozat, elonezetMod)} />
         {valtozat.propria && (
-          <p class="propria-cimke"><small>({valtozat.propria})</small></p>
+          <p class:list={["propria-cimke", { megemlekezes: valtozat.propria.startsWith("Megemlékezésül") }]}><small>({valtozat.propria})</small></p>
         )}
       </div>
     ))}

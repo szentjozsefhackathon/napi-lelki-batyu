@@ -387,6 +387,15 @@ def generateLelkiBatyuk(year: int) -> dict:
             # olvasmányok keresése UTÁN kerül a parts/parts2 elejére
             data_transformer.addLocalInfoPart(celebration)
 
+            # 12c. Megemlékezés (T-10, lásd plans/2026-12-18-megemlekezes-t10.md):
+            # nagyböjtben, dec. 17-24-én és karácsony nyolcadában az emléknap
+            # csak megemlékezésül vehető - ez az utolsó lépés, mert a rang
+            # alapján dolgozó lépések (gloria, credo, bűnbánat) már lefutottak
+            if key > 0:
+                reading_processor.applyCommemoration(
+                    celebration, lelki_batyu['celebration'][0]['name']
+                )
+
             # 13. Ha ez egy évközi vasárnap saját miséje, frissítjük a
             # "legutóbbi évközi vasárnap" állapotot a következő hétre
             if (calendar_day['DayOfWeek']['@Id'] == '0' and

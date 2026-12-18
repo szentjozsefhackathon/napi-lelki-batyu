@@ -154,6 +154,8 @@ export function rangSzoveg(
       return { szoveg: celebrationType, osztaly: "dolt" };
     case "emléknap":
       return { szoveg: "Emléknap" };
+    case "megemlékezésül":
+      return { szoveg: "megemlékezésül", osztaly: "dolt" };
     case "ünnep":
       return { szoveg: "Ünnep", osztaly: "piros" };
     case "főünnep":
@@ -166,13 +168,19 @@ export function rangSzoveg(
 /**
  * A rangSzoveg() rövidített alakja a naptár-nézet tömör táblázatához -
  * ugyanaz a szabály (lásd ott), csak a szöveg egy-két betűre rövidítve:
- * "e" (tetszés szerinti emléknap, kisbetű, dőlt), "E" (emléknap), "Ü"
+ * "e" (tetszés szerinti emléknap, kisbetű, dőlt), "m" (megemlékezésül,
+ * dőlt), "E" (emléknap), "Ü"
  * (ünnep, piros), "FÜ" (főünnep, piros). Köznap/saját szöveg/egyéb: `null`.
+ *
+ * A "megemlékezésül" (T-10) jelölése "m" (dőlt), hogy a naptárban se
+ * keveredjen az "e"/"E" emléknappal.
  */
 export function rangRovidSzoveg(
   celebrationType: string | undefined,
 ): { szoveg: string; osztaly?: "dolt" | "piros" } | null {
   switch (celebrationType) {
+    case "megemlékezésül":
+      return { szoveg: "m", osztaly: "dolt" };
     case "tetszés szerinti emléknap":
       return { szoveg: "e", osztaly: "dolt" };
     case "emléknap":

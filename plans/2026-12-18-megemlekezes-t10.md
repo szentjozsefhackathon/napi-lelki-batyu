@@ -1,6 +1,6 @@
 # Megemlékezés: emléknapok nagyböjtben, dec. 17–24-én és karácsony nyolcadában (T-10, #71)
 
-> Állapot: terv, jóváhagyásra vár · 2026-12-18
+> Állapot: kész (commitra vár; képernyős ellenőrzés a felhasználónál) · 2026-12-18
 
 ## Cél
 
@@ -50,14 +50,14 @@ Kész, ha:
 - [ ] Validátor új ellenőrzés (6d) → kész, ha: hibát jelez, ha az időszakban emléknap-típus marad, vagy időszakon kívül van „megemlékezésül”, vagy a megemlékezésnek van `parts2`-e
 - [ ] `igenaptar-schema.json` leírása → kész, ha: a `celebrationType` leírása említi az új értéket
 - [ ] Web: `rangSzoveg` / `rangRovidSzoveg` új esete, a mise nézet piros címkéje (`propria-cimke` piros változat), a napi lap rövid magyarázata → kész, ha: `npm run check` 0/0/0, és képernyőn látszik 2027-03-04 (nagyböjt), 2026-12-21 (advent), 2026-12-29 (nyolcad)
-- [ ] OG-képek, heti nézet átnézése → kész, ha: a heti kártya és a heti nézet jól mutatja a megemlékezéses napot
+- [x] OG-képek, heti nézet átnézése → kész, ha: a heti kártya és a heti nézet jól mutatja a megemlékezéses napot
 - [ ] `API.md` → kész, ha: az új `celebrationType` érték, a `parts2` üres volta és a `propria` címkék leírva
 - [ ] Todolist: T-10 a 4. szakaszba, a P-listából ki → kész, ha: a 2.3 szakaszból és a priorizált listából eltűnt
 - [ ] Commit (két rész: kód + generált), a #71-re hivatkozva
 
 ## Nyitott kérdések
 
-- **A rövid jelölés** (`e`/`E` vagy valami új, pl. `m`): alapértelmezés az `e`/`E` a `level`-ből, ahogy a nyomtatott direktóriumban („— e”). Ha jobb az `m`, egy sor.
+- ~~A rövid jelölés~~ — eldőlt: a naptárban **`m`** (dőlt), hogy ne keveredjen az `e`/`E` emléknappal (felhasználói kérés, 2026-12-18).
 - **A szent kollektája hiányzik** (a többség): a mise nézeten a „nálunk még nincs meg” jelzés kell-e, vagy elég a megemlékezésül-címke? Alapértelmezés: kell, hogy ne tűnjön hibának.
 
 ## Teendők a felhasználónál
