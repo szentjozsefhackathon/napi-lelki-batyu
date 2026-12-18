@@ -9820,10 +9820,10 @@
                         {
                             "short_title": "olvasmány",
                             "ref": "1Kir 3,4-13",
-                            "teaser": null,
-                            "title": null,
-                            "text": null,
-                            "ending": "Ez az Isten igéje",
+                            "teaser": "Salamon trónra léptekor bölcsességet kér magának, népe javára.",
+                            "title": "OLVASMÁNY a Királyok első könyvéből",
+                            "text": "Trónja megszilárdítása után Salamon király elment Gábaonba, hogy ott áldozatot mutasson be, mert ez híres áldozati hely volt. Ezer áldozati állatot mutatott be Salamon egészen elégő áldozatul azon az oltáron, Gábaonban. <br>\nÉjszaka álmában megjelent az Úr Salamonnak, és azt mondta neki: „Kérj bármit, és én megadom neked!” <br>\nSalamon így válaszolt: „Nagy irgalmasságot cselekedtél szolgáddal, Dáviddal, az én atyámmal, minthogy hűséggel, igazsággal és egyenes szívvel járt színed előtt. Meg is őrizted iránta nagy irgalmasságodat, és fiút adtál neki, aki ma már az ő trónján ül. Uram Istenem, te királlyá tetted szolgádat atyám, Dávid helyett. Pedig én még kicsiny gyermek vagyok, és tapasztalatlan az ügyek intézésében. És most itt áll szolgád a te választott néped között; e nagyszámú nép között, melyet sokasága miatt megszámlálni és megolvasni lehetetlen. Adj tehát szolgádnak tanulékony szívet, hogy igazságot tudjon szolgáltatni népednek, és különbséget tudjon tenni jó és rossz között. Különben ki tudná kormányozni ezt a nagy népet?” <br>\nTetszett az Úrnak a beszéd, hogy Salamon ilyen dolgot kért tőle. Azért így válaszolt neki: „Mivel ilyen dolgot kértél, és nem kértél magadnak sem hosszú életet, sem gazdagságot, sőt még ellenségeid életét sem kérted, hanem bölcsességet kértél magadnak, hogy igazságot tudj szolgáltatni: íme, teljesítem kérésedet. Olyan bölcs és igazságszerető szívet adok neked, hogy hozzád hasonló sem előtted nem volt, sem utánad nem lesz. Sőt amit nem kértél, azt is megadom neked: olyan gazdagságot és dicsőséget adok neked, hogy a te életedben nem lesz hozzád hasonló a királyok között.”",
+                            "ending": "Ez az Isten igéje.",
                             "cause": "II. évben"
                         }
                     ],
@@ -9846,10 +9846,21 @@
                         },
                         {
                             "short_title": "zsoltár",
-                            "ref": "Zsolt 118",
-                            "teaser": null,
-                            "text": null,
+                            "ref": "Zsolt 118,9.10.11.12.13.14",
                             "cause": "II. évben",
+                            "response": "Én Uram, Istenem, * taníts meg igazságaidra engem!",
+                            "responseRef": "12b. vers",
+                            "tone": "4 g",
+                            "verses": [
+                                "Bűntől az ifjú hogyan tisztíthatja meg útját? * Csak úgy, hogy megtartja tanításodat.",
+                                "Egész szívemből téged kereslek, * ne engedd, hogy parancsaidtól eltérjek.",
+                                "Szívem mélyére rejtettem szavadat, * hogy ne vétkezzem ellened.",
+                                "Áldott vagy, Uram, Istenem, * taníts meg igazságaidra engem!",
+                                "Elsorolom ajkammal * szádnak minden rendelését.",
+                                "Végzéseid útján nagyobb örömre találok, * mint bármilyen gazdagságban."
+                            ],
+                            "alleluiaValasz": false,
+                            "text": "Válasz: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b> (12b. vers. - 4 g. tónus.)<br>\nElőénekes: Bűntől az ifjú hogyan tisztíthatja meg útját? * Csak úgy, hogy megtartja tanításodat.<br>\nHívek: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b><br>\nE: Egész szívemből téged kereslek, * ne engedd, hogy parancsaidtól eltérjek.<br>\nH: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b><br>\nE: Szívem mélyére rejtettem szavadat, * hogy ne vétkezzem ellened.<br>\nH: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b><br>\nE: Áldott vagy, Uram, Istenem, * taníts meg igazságaidra engem!<br>\nH: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b><br>\nE: Elsorolom ajkammal * szádnak minden rendelését.<br>\nH: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b><br>\nE: Végzéseid útján nagyobb örömre találok, * mint bármilyen gazdagságban.<br>\nH: <b>Én Uram, Istenem, * taníts meg igazságaidra engem!</b>",
                             "title": null
                         }
                     ],
@@ -32440,7 +32451,7 @@
                         "title": null
                     },
                     {
-                        "short_title": null,
+                        "short_title": "info",
                         "ref": "",
                         "teaser": null,
                         "title": "2019-től május 29-én emlékezik az Egyház Szent VI. Pál pápára",
@@ -36825,7 +36836,7 @@
                 "readingsBreviarId": "16.6.",
                 "volumeOfBreviary": "III",
                 "celebrationType": "tetszés szerinti emléknap",
-                "title": "Szent Márton püspök ereklyéinek átvitele (tetszés szerinti emléknap)",
+                "title": "Szent Márton püspök ereklyéinek átvitele",
                 "colorId": "2",
                 "colorText": "fehér",
                 "comunia": [
@@ -36846,6 +36857,18 @@
                 "celebrationKey": 1,
                 "ferialReadingsId": "EVK111Hetfo",
                 "readingsId": "06-16",
+                "parts2": [
+                    {
+                        "short_title": "info",
+                        "title": "Helyi ünneplés",
+                        "text": "Szombathelyi Egyházmegye és Pannonhalmi Területi Apátság: Szent Márton püspök ereklyéinek átvitele; tetszés szerinti emléknap."
+                    },
+                    {
+                        "teaser": "Saját olvasmányokat nem találtunk. Elnézést.",
+                        "text": "Saját olvasmányokat nem találtunk. Elnézést."
+                    }
+                ],
+                "parts2cause": "(Vagy) saját olvasmányok",
                 "parts": [
                     {
                         "short_title": "info",
@@ -36892,76 +36915,6 @@
                         "ending": "Ezek az evangélium igéi."
                     }
                 ],
-                "parts2": [
-                    {
-                        "short_title": "info",
-                        "title": "Helyi ünneplés",
-                        "text": "Szombathelyi Egyházmegye és Pannonhalmi Területi Apátság: Szent Márton püspök ereklyéinek átvitele; tetszés szerinti emléknap."
-                    },
-                    {
-                        "short_title": null,
-                        "ref": "MTörv 7,6-11",
-                        "teaser": null,
-                        "title": "<i>\"A\" évben</i>",
-                        "text": "<br",
-                        "ending": "<br><br>"
-                    },
-                    {
-                        "short_title": "zsoltár",
-                        "ref": "Zsolt 102,1-2.3-4.6-7.8 és 10",
-                        "response": "Örökkévaló az Úr irgalma * mindazokhoz, akik istenfélők.",
-                        "responseRef": null,
-                        "tone": "11",
-                        "verses": [
-                            "Áldjad, lelkem, az Urat! * Egész bensőm az ő szent nevét áldja.<br>\nÁldjad, lelkem, az Urat, * és ne feledd, hogy hozzád milyen jó volt.",
-                            "Megbocsátja minden vétked, * meggyógyítja minden gyengeséged.<br>\nA pusztulástól megmenti életed, * kegyelmében és irgalmában meg is koronázza.",
-                            "Az Úrigazságot szolgáltat, * és megvédi jogát minden elnyomottnak.<br>\nMegismertette útjait Mózessel, * és terveit Izrael fiaival.",
-                            "Irgalmas és kegyes a mi Istenünk: * nagy irgalmú és hosszan tűrő.<br>\nNem bűneink szerint bánik velünk, * és nem gonoszságunk szerint fizet vissza nekünk."
-                        ],
-                        "alleluiaValasz": false,
-                        "text": "Válasz: <b>Örökkévaló az Úr irgalma * mindazokhoz, akik istenfélők.</b> (11. tónus.)<br>\nElőénekes: Áldjad, lelkem, az Urat! * Egész bensőm az ő szent nevét áldja.<br>\nÁldjad, lelkem, az Urat, * és ne feledd, hogy hozzád milyen jó volt.<br>\nHívek: <b>Örökkévaló az Úr irgalma * mindazokhoz, akik istenfélők.</b><br>\nE: Megbocsátja minden vétked, * meggyógyítja minden gyengeséged.<br>\nA pusztulástól megmenti életed, * kegyelmében és irgalmában meg is koronázza.<br>\nH: <b>Örökkévaló az Úr irgalma * mindazokhoz, akik istenfélők.</b><br>\nE: Az Úrigazságot szolgáltat, * és megvédi jogát minden elnyomottnak.<br>\nMegismertette útjait Mózessel, * és terveit Izrael fiaival.<br>\nH: <b>Örökkévaló az Úr irgalma * mindazokhoz, akik istenfélők.</b><br>\nE: Irgalmas és kegyes a mi Istenünk: * nagy irgalmú és hosszan tűrő.<br>\nNem bűneink szerint bánik velünk, * és nem gonoszságunk szerint fizet vissza nekünk.<br>\nH: <b>Örökkévaló az Úr irgalma * mindazokhoz, akik istenfélők.</b>",
-                        "title": null
-                    },
-                    {
-                        "short_title": "szentlecke",
-                        "ref": "1Jn 4,7-16",
-                        "teaser": "Isten előbb szeretett minket. ",
-                        "title": "SZENTLECKE Szent János apostol első leveléből",
-                        "text": "<i>Isten előbb szeretett minket. </i>",
-                        "ending": "<i>Isten előbb szeretett minket. </i><br>"
-                    },
-                    {
-                        "short_title": null,
-                        "ref": null,
-                        "teaser": "Vegyétek magatokra igámat és tanuljatok tőlem, * mert szelíd vagyok és alázatos szívű! Mt 11,29ab – 2. tónus.",
-                        "text": "Vegyétek magatokra igámat és tanuljatok tőlem, * mert szelíd vagyok és alázatos szívű! Mt 11,29ab – 2. tónus.",
-                        "title": null
-                    },
-                    {
-                        "short_title": "evangélium",
-                        "ref": "Mt 11,25-30",
-                        "teaser": "<i>Tanuljatok tőlem, mert én szelíd vagyok, és alázatos szívű - mondja\naz Úr. </i><br>",
-                        "title": "† EVANGÉLIUM Szent Máté könyvéből",
-                        "text": "az Úr. </i>",
-                        "ending": "az Úr. </i><br>"
-                    },
-                    {
-                        "short_title": "egyetemes könyörgések",
-                        "title": "Egyetemes könyörgések Jézus Szíve ünnepére (Elsőpéntekre is)",
-                        "text": "Pap: Testvéreim! Forduljunk bizalommal Urunkhoz és jó Pásztorunkhoz, Jézus Krisztushoz, akinek Szentséges Szíve szeret bennünket, és minden ügyünkben gondunkat viseli.<br>\n<br>\nLektor: 1. Légy, Urunk, Főpásztora lelkipásztorainknak: Szentatyánknak, püspökeinknek és papjainknak, hogy Szíved szerint vezessék a rájuk bízott nyájat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Támogasd, Urunk, az államfőket, hogy az igazság és a szeretet útján irányítsák népeiket a béke és a boldogulás felé!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Hajolj le, Urunk, irgalmas szívvel a megfáradottakhoz, és könnyítsd meg számukra az élet terheit!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Engedd, Urunk, hogy hívő közösségünk minden tagja megbocsátó és irgalmas szívű legyen a te Szent Szíved példája szerint!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Elhunyt testvéreink Szentséges Szíveden leljék meg az örök nyugodalmat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk! Tekints irgalmasan hozzád könyörgő családodra, amely szívvel-lélekkel rád hagyatkozik és gondviselésedbe veti bizalmát! Maradj vele, éltesd és vezesd! Szabadítsd meg minden bajtól! Áraszd el Szent Szíved áldásával! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
-                        "intro": "Testvéreim! Forduljunk bizalommal Urunkhoz és jó Pásztorunkhoz, Jézus Krisztushoz, akinek Szentséges Szíve szeret bennünket, és minden ügyünkben gondunkat viseli.",
-                        "prayers": [
-                            "Légy, Urunk, Főpásztora lelkipásztorainknak: Szentatyánknak, püspökeinknek és papjainknak, hogy Szíved szerint vezessék a rájuk bízott nyájat!",
-                            "Támogasd, Urunk, az államfőket, hogy az igazság és a szeretet útján irányítsák népeiket a béke és a boldogulás felé!",
-                            "Hajolj le, Urunk, irgalmas szívvel a megfáradottakhoz, és könnyítsd meg számukra az élet terheit!",
-                            "Engedd, Urunk, hogy hívő közösségünk minden tagja megbocsátó és irgalmas szívű legyen a te Szent Szíved példája szerint!",
-                            "Elhunyt testvéreink Szentséges Szíveden leljék meg az örök nyugodalmat!"
-                        ],
-                        "outro": "Urunk! Tekints irgalmasan hozzád könyörgő családodra, amely szívvel-lélekkel rád hagyatkozik és gondviselésedbe veti bizalmát! Maradj vele, éltesd és vezesd! Szabadítsd meg minden bajtól! Áraszd el Szent Szíved áldásával! Aki élsz és uralkodol mindörökkön örökké.",
-                        "propria": null
-                    }
-                ],
-                "parts2cause": "(Vagy) saját olvasmányok",
                 "dayOfPenance": 0,
                 "gloria": "",
                 "credo": ""
@@ -36982,7 +36935,7 @@
                 "readingsBreviarId": "16.6.",
                 "volumeOfBreviary": "III",
                 "celebrationType": "emléknap",
-                "title": "Szent Neitus vértanú (emléknap)",
+                "title": "Szent Neitus vértanú",
                 "colorId": "1",
                 "colorText": "piros",
                 "comunia": [
@@ -37002,6 +36955,18 @@
                 "celebrationKey": 2,
                 "ferialReadingsId": "EVK111Hetfo",
                 "readingsId": "06-16",
+                "parts2": [
+                    {
+                        "short_title": "info",
+                        "title": "Helyi ünneplés",
+                        "text": "Rozsnyói Egyházmegye: Szent Neitus vértanú; emléknap."
+                    },
+                    {
+                        "teaser": "Saját olvasmányokat nem találtunk. Elnézést.",
+                        "text": "Saját olvasmányokat nem találtunk. Elnézést."
+                    }
+                ],
+                "parts2cause": "(Vagy) saját olvasmányok",
                 "parts": [
                     {
                         "short_title": "info",
@@ -37048,76 +37013,6 @@
                         "ending": "Ezek az evangélium igéi."
                     }
                 ],
-                "parts2": [
-                    {
-                        "short_title": "info",
-                        "title": "Helyi ünneplés",
-                        "text": "Rozsnyói Egyházmegye: Szent Neitus vértanú; emléknap."
-                    },
-                    {
-                        "short_title": null,
-                        "ref": "MTörv 7,6-11",
-                        "teaser": null,
-                        "title": "<i>\"A\" évben</i>",
-                        "text": "<br",
-                        "ending": "<br><br>"
-                    },
-                    {
-                        "short_title": "zsoltár",
-                        "ref": "Zsolt 102,1-2.3-4.6-7.8 és 10",
-                        "response": "Örökkévaló az Úr irgalma * mindazokhoz, akik istenfélők.",
-                        "responseRef": null,
-                        "tone": "11",
-                        "verses": [
-                            "Áldjad, lelkem, az Urat! * Egész bensőm az ő szent nevét áldja.<br>\nÁldjad, lelkem, az Urat, * és ne feledd, hogy hozzád milyen jó volt.",
-                            "Megbocsátja minden vétked, * meggyógyítja minden gyengeséged.<br>\nA pusztulástól megmenti életed, * kegyelmében és irgalmában meg is koronázza.",
-                            "Az Úrigazságot szolgáltat, * és megvédi jogát minden elnyomottnak.<br>\nMegismertette útjait Mózessel, * és terveit Izrael fiaival.",
-                            "Irgalmas és kegyes a mi Istenünk: * nagy irgalmú és hosszan tűrő.<br>\nNem bűneink szerint bánik velünk, * és nem gonoszságunk szerint fizet vissza nekünk."
-                        ],
-                        "alleluiaValasz": false,
-                        "text": "Válasz: <b>Örökkévaló az Úr irgalma * mindazokhoz, akik istenfélők.</b> (11. tónus.)<br>\nElőénekes: Áldjad, lelkem, az Urat! * Egész bensőm az ő szent nevét áldja.<br>\nÁldjad, lelkem, az Urat, * és ne feledd, hogy hozzád milyen jó volt.<br>\nHívek: <b>Örökkévaló az Úr irgalma * mindazokhoz, akik istenfélők.</b><br>\nE: Megbocsátja minden vétked, * meggyógyítja minden gyengeséged.<br>\nA pusztulástól megmenti életed, * kegyelmében és irgalmában meg is koronázza.<br>\nH: <b>Örökkévaló az Úr irgalma * mindazokhoz, akik istenfélők.</b><br>\nE: Az Úrigazságot szolgáltat, * és megvédi jogát minden elnyomottnak.<br>\nMegismertette útjait Mózessel, * és terveit Izrael fiaival.<br>\nH: <b>Örökkévaló az Úr irgalma * mindazokhoz, akik istenfélők.</b><br>\nE: Irgalmas és kegyes a mi Istenünk: * nagy irgalmú és hosszan tűrő.<br>\nNem bűneink szerint bánik velünk, * és nem gonoszságunk szerint fizet vissza nekünk.<br>\nH: <b>Örökkévaló az Úr irgalma * mindazokhoz, akik istenfélők.</b>",
-                        "title": null
-                    },
-                    {
-                        "short_title": "szentlecke",
-                        "ref": "1Jn 4,7-16",
-                        "teaser": "Isten előbb szeretett minket. ",
-                        "title": "SZENTLECKE Szent János apostol első leveléből",
-                        "text": "<i>Isten előbb szeretett minket. </i>",
-                        "ending": "<i>Isten előbb szeretett minket. </i><br>"
-                    },
-                    {
-                        "short_title": null,
-                        "ref": null,
-                        "teaser": "Vegyétek magatokra igámat és tanuljatok tőlem, * mert szelíd vagyok és alázatos szívű! Mt 11,29ab – 2. tónus.",
-                        "text": "Vegyétek magatokra igámat és tanuljatok tőlem, * mert szelíd vagyok és alázatos szívű! Mt 11,29ab – 2. tónus.",
-                        "title": null
-                    },
-                    {
-                        "short_title": "evangélium",
-                        "ref": "Mt 11,25-30",
-                        "teaser": "<i>Tanuljatok tőlem, mert én szelíd vagyok, és alázatos szívű - mondja\naz Úr. </i><br>",
-                        "title": "† EVANGÉLIUM Szent Máté könyvéből",
-                        "text": "az Úr. </i>",
-                        "ending": "az Úr. </i><br>"
-                    },
-                    {
-                        "short_title": "egyetemes könyörgések",
-                        "title": "Egyetemes könyörgések Jézus Szíve ünnepére (Elsőpéntekre is)",
-                        "text": "Pap: Testvéreim! Forduljunk bizalommal Urunkhoz és jó Pásztorunkhoz, Jézus Krisztushoz, akinek Szentséges Szíve szeret bennünket, és minden ügyünkben gondunkat viseli.<br>\n<br>\nLektor: 1. Légy, Urunk, Főpásztora lelkipásztorainknak: Szentatyánknak, püspökeinknek és papjainknak, hogy Szíved szerint vezessék a rájuk bízott nyájat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Támogasd, Urunk, az államfőket, hogy az igazság és a szeretet útján irányítsák népeiket a béke és a boldogulás felé!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Hajolj le, Urunk, irgalmas szívvel a megfáradottakhoz, és könnyítsd meg számukra az élet terheit!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Engedd, Urunk, hogy hívő közösségünk minden tagja megbocsátó és irgalmas szívű legyen a te Szent Szíved példája szerint!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Elhunyt testvéreink Szentséges Szíveden leljék meg az örök nyugodalmat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk! Tekints irgalmasan hozzád könyörgő családodra, amely szívvel-lélekkel rád hagyatkozik és gondviselésedbe veti bizalmát! Maradj vele, éltesd és vezesd! Szabadítsd meg minden bajtól! Áraszd el Szent Szíved áldásával! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
-                        "intro": "Testvéreim! Forduljunk bizalommal Urunkhoz és jó Pásztorunkhoz, Jézus Krisztushoz, akinek Szentséges Szíve szeret bennünket, és minden ügyünkben gondunkat viseli.",
-                        "prayers": [
-                            "Légy, Urunk, Főpásztora lelkipásztorainknak: Szentatyánknak, püspökeinknek és papjainknak, hogy Szíved szerint vezessék a rájuk bízott nyájat!",
-                            "Támogasd, Urunk, az államfőket, hogy az igazság és a szeretet útján irányítsák népeiket a béke és a boldogulás felé!",
-                            "Hajolj le, Urunk, irgalmas szívvel a megfáradottakhoz, és könnyítsd meg számukra az élet terheit!",
-                            "Engedd, Urunk, hogy hívő közösségünk minden tagja megbocsátó és irgalmas szívű legyen a te Szent Szíved példája szerint!",
-                            "Elhunyt testvéreink Szentséges Szíveden leljék meg az örök nyugodalmat!"
-                        ],
-                        "outro": "Urunk! Tekints irgalmasan hozzád könyörgő családodra, amely szívvel-lélekkel rád hagyatkozik és gondviselésedbe veti bizalmát! Maradj vele, éltesd és vezesd! Szabadítsd meg minden bajtól! Áraszd el Szent Szíved áldásával! Aki élsz és uralkodol mindörökkön örökké.",
-                        "propria": null
-                    }
-                ],
-                "parts2cause": "(Vagy) saját olvasmányok",
                 "dayOfPenance": 0,
                 "gloria": "",
                 "credo": ""
