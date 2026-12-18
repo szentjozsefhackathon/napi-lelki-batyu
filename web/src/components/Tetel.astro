@@ -15,9 +15,9 @@
  *   (a text a teaser+ref+tónus összefűzve, lásd allelujaHtml())
  * - kezdőének / könyörgés / felajánló könyörgés / áldozási ének / áldozás
  *   utáni könyörgés: cím + ref (ha van) jobbra, törzs
- * - prefáció (T-4): egy változat esetén kinyitható (<details>), a `title` a
- *   summary-ban. TÖBB változatnál - és a hívek könyörgésénél is (cimValaszto)
- *   - a címek sorban, piros tétel-fejléc stílusban, a "vagy" előtt
+ * - prefáció (T-4): MINDIG a cím-választó (cimValaszto) alakban, egy változatnál
+ *   is (fix cím, a törzs mindig nyitva és nyomtatódik); a hívek
+ *   könyörgésénél több változatnál - a címek sorban, piros tétel-fejléc stílusban, a "vagy" előtt
  *   sortöréssel (utána nincs); az első az alapértelmezett, a többi szürke,
  *   kattintásra váltható (rejtett rádiógombok, mint az olvasmány-
  *   választónál), és mindig csak a kiválasztott változat szövege látszik
@@ -87,7 +87,7 @@ const radioCsoport = radiosValaszto ? radioCsoportId(valtozatok) : "";
  *  van (T-4). A rádiógomb-csoport id-je a címekből képzett (ezeknek nincs
  *  `ref`-jük, amiből a radioCsoportId dolgozna). */
 const cimValaszto =
-  (cim === "prefáció" || cim === "egyetemes könyörgések") && valtozatok.length > 1;
+  cim === "prefáció" || (cim === "egyetemes könyörgések" && valtozatok.length > 1);
 const cimCsoport = cimValaszto
   ? `cv-${slugify(`${cim}-${valtozatok.map((v) => v.title ?? "").join("-")}`)}`
   : "";
@@ -299,13 +299,6 @@ function valtozatHtml(reszCim: string, v: PartAdat, elonezetMod: boolean): strin
       ))}
     </div>
   </div>
-) : cim === "prefáció" ? (
-  valtozatok.map((v) => (
-    <details class="kinyithato tetel ne-torjon">
-      <summary>{v.title || "prefáció"}</summary>
-      <div class="tetel-torzs" set:html={prefacioHtml(v)} />
-    </details>
-  ))
 ) : radiosValaszto ? (
   <div class="tetel ne-torjon tetel-radiosvalaszto">
     {/* Ha fejlecNelkul, a napi lap előnézete (TetelElonezet.astro) már

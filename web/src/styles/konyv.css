@@ -620,6 +620,11 @@ code {
   text-decoration: none;
 }
 
+/* Egyetlen változatnál a cím csak fejléc: nem kattintható, nem aláhúzott. */
+.alt-radio:only-of-type + .cimvalaszto-cim {
+  cursor: default;
+}
+
 /* Nyomtatáskor csak a kiválasztott prefáció címe kerül papírra. */
 @media print {
   .cimvalaszto-vagy,
