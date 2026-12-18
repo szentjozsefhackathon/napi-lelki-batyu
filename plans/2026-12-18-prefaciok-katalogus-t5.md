@@ -45,6 +45,17 @@ Kész, ha:
 - Generált kimenet: a nem-prefáció tartalom azonos; 681 szöveg nélküli (még feltöltendő) prefáció-tétel; apostolok I./II. és Mária I./II. a hivatkozásokból mostantól teljes szöveget kap.
 - Validátor: 222 feloldhatatlan hivatkozás (30 különböző) = szándékos hiba, amíg nincs feltöltve; árva tétel nincs.
 
+## PDF-import (2026-12-18)
+
+- `prefaciok.pdf` (51 prefáció) → `import_prefaciok_pdf.py`: 36 új tétel, 15 már meglévő; a katalógus 74 tételes.
+- **Kulcs = a PDF fejléce** (felhasználó): a meglévő tételek és 286 hivatkozás átnevezve.
+- **I./II. szétbontás** (felhasználó): a mennybemenetel „I—II.” és az Oltáriszentség „II. (vagy I.)” hivatkozásai a PDF szerinti két prefációra bomlottak (az Oltáriszentségnél a II. az alapértelmezett).
+- **Húsvéti „(különösen ezen a szent napon)”** (felhasználó): összevonva a „Húsvéti prefáció I.”-gyel.
+- **Szöveg-szabály** (felhasználó): amelyikben több az éneklési hangsúly-jel, az marad; döntetlennél a PDF. A Húsvéti I. így a zárójeles betoldásos PDF-változat lett.
+- **Oldalszám**: a hivatkozásokból ismert misekönyvi oldal az elsődleges, egyébként a PDF fejlécében álló szám. **Figyelem:** a két szám két különböző kiadásból való (pl. Adventi I. = 428, de a PDF-ben a 428. oldal a Közös VI. prefáció) - a mezőben keverednek.
+- **Hiba javítva**: a korábbi migráció a választható prefációkat lapos részekként írta; most beágyazott alternatíva-listák (44 db).
+- Feloldhatatlan hivatkozás: 222 → 1 (`II. prefáció a szent vértanúkról`; a PDF-ben csak egy vértanú-prefáció van). 21 új tétel árva (informatív).
+
 ## Teendők a felhasználónál
 
 - A hiányzó prefációk szövegének feltöltése a `prefaciok.json`-ba (a validátor listázza, melyek hiányoznak).

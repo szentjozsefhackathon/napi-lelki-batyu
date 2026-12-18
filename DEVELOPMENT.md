@@ -86,6 +86,7 @@ napi-lelki-batyu/
 ├── generate.py                   # Főprogram: napi lelki batyu generálása
 ├── split_prefaciok.py            # A readings/*.json prefációinak mezőkre bontása (T-4)
 ├── migracio_prefaciok.py         # A prefációk közös katalógusba gyűjtése, hivatkozás-tételek listává bontása (T-5, #69)
+├── import_prefaciok_pdf.py       # A prefaciok.pdf beolvasása a prefáció-katalógusba (T-5, #69)
 ├── validate_igenaptar.py         # Igenaptar + generált fájlok validáló script
 ├── igenaptar-schema.json         # JSON Schema az igenaptar.json-hez
 ├── README.md                     # Rövid áttekintés, saját gépen futtatás
@@ -270,6 +271,22 @@ python3 -m doctest migracio_prefaciok.py
 
 Idempotens: a már `sharedRef`-es tételt nem bántja, a katalógus meglévő
 tételét nem írja felül.
+
+**Import a `prefaciok.pdf`-ből** (`import_prefaciok_pdf.py`): a PDF (A mise
+rendje, az állandó prefációk, oldalanként egy prefáció) a katalógus irányadó
+forrása. A **kulcs/cím a PDF fejlécéből** képződik (pl. „Adventi I.
+prefáció”, „Prefáció évközi vasárnapokra III.”); a szkript átnevezi a
+meglévő tételeket és a `sharedRef` hivatkozásokat is. A meglévő tételnél csak
+a hiányzó mezőket (`subtitle`, `usage`, `page`) pótolja, a szöveget nem írja
+felül - az eltéréseket kiírja, ember dönt. Az oldalszám (`page`) a
+misekönyv oldala, a PDF saját oldalszámai NEM kerülnek bele. A szkripthez
+kell a `pypdf` (egyszeri import, nem része a projekt függőségeinek).
+
+```bash
+python3 import_prefaciok_pdf.py          # csak kiírja, mit tenne
+python3 import_prefaciok_pdf.py --apply  # beírja a katalógusba, átnevezi a hivatkozásokat
+python3 -m doctest import_prefaciok_pdf.py
+```
 
 #### 📦 `lib.note_processor`
 ```python

@@ -191,14 +191,14 @@ function egyetemesHtml(v: PartAdat, cimmel = true): string {
 }
 
 /** Prefáció (T-4), a misekönyv tipográfiája szerint: a piros alcím balra, a
- *  piros "mikor mondjuk" és az oldalszám normál méretben, majd a párbeszéd +
- *  törzs (prefacioTorzsHtml). A csak hivatkozás tételeknél (nincs `text`) az
- *  alcím/oldal adja a tartalmat. */
+ *  piros "mikor mondjuk" normál méretben, majd a párbeszéd + törzs
+ *  (prefacioTorzsHtml). A csak címes tételeknél (nincs `text`) az alcím és a
+ *  "mikor mondjuk" adja a tartalmat. */
 function prefacioHtml(v: PartAdat): string {
   const alcim = v.subtitle ? `<p class="pref-alcim">${torzsHtml(v.subtitle)}</p>` : "";
   const mikor = v.usage ? `<p class="pref-mikor">${torzsHtml(v.usage)}</p>` : "";
-  const oldal = v.page ? `<p class="pref-mikor">Misekönyv: ${v.page}</p>` : "";
-  return alcim + mikor + oldal + prefacioTorzsHtml(v.text);
+  // Az oldalszám (`page`) adat, de a weblapon nem jelenik meg.
+  return alcim + mikor + prefacioTorzsHtml(v.text);
 }
 
 function altalanosHtml(v: PartAdat): string {
