@@ -200,14 +200,24 @@
                 }
             ],
             "parts2": [
-                {
-                    "short_title": "olvasmány",
-                    "ref": "Ter 1,26-2,3 vagy Kol 3,14-15.17.23-24",
-                    "teaser": "Töltsétek be a földet és hajtsátok uralmatok alá! ",
-                    "title": "OLVASMÁNY a Teremtés könyvéből",
-                    "text": "Szólt az Isten: „Teremtsünk embert képmásunkra, magunkhoz hasonlóvá. Ő uralkodjék a tenger halai, az ég madarai, a háziállatok, a mezei vadak és az összes csúszómászó fölött, amely a földön mozog.” Isten megteremtette az embert saját képmására: Isten képmására teremtette őt; férfinak és nőnek teremtette őket.<br>\nIsten megáldotta őket és ezt mondta nekik: „Legyetek termékenyek, szaporodjatok, töltsétek be a földet és vonjátok uralmatok alá. Uralkodjatok a tenger halain, az ég madarain és minden állat fölött, amely a földön mozog.” Azután ezt mondta Isten: „Íme, nektek adok minden növényt az egész földön, amely magot terem, és minden fát, amely magot rejtő gyümölcsöt érlel, hogy táplálékotok legyen. A mező vadjainak, az ég madarainak s mindennek, ami a földön mozog és lélegzik, táplálékul adok minden növényt.”<br>\nÚgy is történt. Isten látta, hogy nagyon jó mindaz, amit alkotott. Este lett és reggel: a hatodik nap.<br>\nÍgy készült el a föld, az ég, és minden, ami benne van. Isten a hetedik napon befejezte művét, amelyet alkotott. A hetedik napon megpihent munkája után, amit végzett.<br>\nEz az Isten igéje. <br>\n<br>\n<i>vagy</i><br>\nSZENTLECKE Szent Pál apostolnak a kolosszeiekhez írt leveléből <br>\n<i>Bármit tesztek, tegyétek szívből, hiszen az Úrnak és nem embereknek teszitek. </i><br>\nTestvéreim! <br>\nLegfőként szeressétek egymást, mert ez a tökéletesség köteléke.\nKrisztus békéje töltse be szíveteket, hiszen erre kaptatok meghívást az egy test közösségében. Legyetek hálásak!<br>\nBármit mondtok vagy tesztek, mindent az Úr Jézus nevében tegyetek. Így adjatok hálát általa az Atyaistennek! Bármit tesztek, tegyétek szívből, hiszen az Úrnak és nem embereknek teszitek. Tudjátok, hogy az Úrtól jutalmul megkapjátok érte az örökséget; az Úr Krisztusnak szolgáljatok.",
-                    "ending": "Ez az Isten igéje."
-                },
+                [
+                    {
+                        "short_title": "olvasmány",
+                        "ref": "Ter 1,26-2,3",
+                        "teaser": "Töltsétek be a földet és hajtsátok uralmatok alá!",
+                        "title": "OLVASMÁNY a Teremtés könyvéből",
+                        "text": "Szólt az Isten: „Teremtsünk embert képmásunkra, magunkhoz hasonlóvá. Ő uralkodjék a tenger halai, az ég madarai, a háziállatok, a mezei vadak és az összes csúszómászó fölött, amely a földön mozog.” Isten megteremtette az embert saját képmására: Isten képmására teremtette őt; férfinak és nőnek teremtette őket.<br>\nIsten megáldotta őket és ezt mondta nekik: „Legyetek termékenyek, szaporodjatok, töltsétek be a földet és vonjátok uralmatok alá. Uralkodjatok a tenger halain, az ég madarain és minden állat fölött, amely a földön mozog.” Azután ezt mondta Isten: „Íme, nektek adok minden növényt az egész földön, amely magot terem, és minden fát, amely magot rejtő gyümölcsöt érlel, hogy táplálékotok legyen. A mező vadjainak, az ég madarainak s mindennek, ami a földön mozog és lélegzik, táplálékul adok minden növényt.”<br>\nÚgy is történt. Isten látta, hogy nagyon jó mindaz, amit alkotott. Este lett és reggel: a hatodik nap.<br>\nÍgy készült el a föld, az ég, és minden, ami benne van. Isten a hetedik napon befejezte művét, amelyet alkotott. A hetedik napon megpihent munkája után, amit végzett.<br>",
+                        "ending": "Ez az Isten igéje."
+                    },
+                    {
+                        "short_title": "szentlecke",
+                        "ref": "Kol 3,14-15.17.23-24",
+                        "teaser": "Bármit tesztek, tegyétek szívből, hiszen az Úrnak és nem embereknek teszitek.",
+                        "title": "SZENTLECKE Szent Pál apostolnak a kolosszeiekhez írt leveléből",
+                        "text": "Testvéreim! <br>\nLegfőként szeressétek egymást, mert ez a tökéletesség köteléke.\nKrisztus békéje töltse be szíveteket, hiszen erre kaptatok meghívást az egy test közösségében. Legyetek hálásak!<br>\nBármit mondtok vagy tesztek, mindent az Úr Jézus nevében tegyetek. Így adjatok hálát általa az Atyaistennek! Bármit tesztek, tegyétek szívből, hiszen az Úrnak és nem embereknek teszitek. Tudjátok, hogy az Úrtól jutalmul megkapjátok érte az örökséget; az Úr Krisztusnak szolgáljatok.",
+                        "ending": "Ez az Isten igéje."
+                    }
+                ],
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 89,2.3-4.12-13.14 és 16",

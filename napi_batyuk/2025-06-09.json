@@ -109,14 +109,24 @@
                 }
             ],
             "parts2": [
-                {
-                    "short_title": "olvasmány",
-                    "ref": "Ter 3,9-15.20 v. ApCsel 1,12-14",
-                    "teaser": null,
-                    "title": "OLVASMÁNY a Teremtés könyvéből",
-                    "text": "Az (első) ember és felesége a bűn elkövetése után elrejtőztek az Édenkert fái között. De az Úristen hívta az embert, és így szólt hozzá: „Hol vagy?”<br>\nŐ így válaszolt: „Hallottam lépteidet a kertben, s féltem, mert mezítelen vagyok, tehát elrejtőztem.”<br>\nDe Isten így szólt: „Ki adta tudtodra, hogy mezítelen vagy? Talán ettél a fáról, amelyről megtiltottam, hogy egyél?”<br>\nAz ember így válaszolt: „Az asszony, akit mellém rendeltél, ő adott nekem a fáról, ezért ettem.”<br>\nAz Úristen megkérdezte az asszonyt: „Mit tettél?” Az asszony így felelt: „A kígyó vezetett félre, azért ettem.”<br>\nAz Úristen így szólt a kígyóhoz: „Mivel ezt tetted, átkozott leszel minden állat és a mező minden vadja között. Hasadon csúszol, és a föld porát eszed életed minden napján. Ellenkezést vetek közéd és az asszony közé, a te ivadékod és az ő ivadéka közé. Az (ő ivadéka) széttiporja fejedet, te pedig a sarkát mardosod.”<br>\nAz ember Évának nevezte feleségét, mert ő lett minden élő anyja.<br>\nEz az Isten igéje.<br><br>\n<i>vagy</i><br>\n<br>\nSZENTLECKE az Apostolok Cselekedeteiből<br>\n<i>Mindannyian egy szívvel, egy lélekkel, állhatatosan imádkoztak Máriával, Jézus anyjával együtt. </i><br>\nMiután Jézus fölvétetett a mennybe, az apostolok az Olajfák hegyéről, amely Jeruzsálemtől egy szombatnapi járásra van, visszatértek Jeruzsálembe. Amint megérkeztek, fölmentek az emeleti terembe, ahol együtt szoktak lenni: Péter és János, Jakab és András, Fülöp és Tamás, Bertalan és Máté, Alfeus fia Jakab, a buzgó Simon és Jakab testvére, Júdás. Mindannyian egy szívvel, egy lélekkel, állhatatosan imádkoztak az asszonyokkal, Máriával, Jézus anyjával és testvéreivel együtt.",
-                    "ending": "Ez az Isten igéje."
-                },
+                [
+                    {
+                        "short_title": "olvasmány",
+                        "ref": "Ter 3,9-15.20",
+                        "teaser": null,
+                        "title": "OLVASMÁNY a Teremtés könyvéből",
+                        "text": "Az (első) ember és felesége a bűn elkövetése után elrejtőztek az Édenkert fái között. De az Úristen hívta az embert, és így szólt hozzá: „Hol vagy?”<br>\nŐ így válaszolt: „Hallottam lépteidet a kertben, s féltem, mert mezítelen vagyok, tehát elrejtőztem.”<br>\nDe Isten így szólt: „Ki adta tudtodra, hogy mezítelen vagy? Talán ettél a fáról, amelyről megtiltottam, hogy egyél?”<br>\nAz ember így válaszolt: „Az asszony, akit mellém rendeltél, ő adott nekem a fáról, ezért ettem.”<br>\nAz Úristen megkérdezte az asszonyt: „Mit tettél?” Az asszony így felelt: „A kígyó vezetett félre, azért ettem.”<br>\nAz Úristen így szólt a kígyóhoz: „Mivel ezt tetted, átkozott leszel minden állat és a mező minden vadja között. Hasadon csúszol, és a föld porát eszed életed minden napján. Ellenkezést vetek közéd és az asszony közé, a te ivadékod és az ő ivadéka közé. Az (ő ivadéka) széttiporja fejedet, te pedig a sarkát mardosod.”<br>\nAz ember Évának nevezte feleségét, mert ő lett minden élő anyja.",
+                        "ending": "Ez az Isten igéje."
+                    },
+                    {
+                        "short_title": "szentlecke",
+                        "ref": "ApCsel 1,12-14",
+                        "teaser": null,
+                        "title": "SZENTLECKE",
+                        "text": "az Apostolok Cselekedeteiből<br>\n<i>Mindannyian egy szívvel, egy lélekkel, állhatatosan imádkoztak Máriával, Jézus anyjával együtt. </i><br>\nMiután Jézus fölvétetett a mennybe, az apostolok az Olajfák hegyéről, amely Jeruzsálemtől egy szombatnapi járásra van, visszatértek Jeruzsálembe. Amint megérkeztek, fölmentek az emeleti terembe, ahol együtt szoktak lenni: Péter és János, Jakab és András, Fülöp és Tamás, Bertalan és Máté, Alfeus fia Jakab, a buzgó Simon és Jakab testvére, Júdás. Mindannyian egy szívvel, egy lélekkel, állhatatosan imádkoztak az asszonyokkal, Máriával, Jézus anyjával és testvéreivel együtt.",
+                        "ending": "Ez az Isten igéje."
+                    }
+                ],
                 {
                     "short_title": "zsoltár",
                     "ref": "Zsolt 86,1-2.3. és 5.6-7",
