@@ -40354,7 +40354,7 @@
                 "readingsBreviarId": "16.6.",
                 "volumeOfBreviary": "III",
                 "celebrationType": "tetszés szerinti emléknap",
-                "title": "Szent Márton püspök ereklyéinek átvitele",
+                "title": "Szent Márton püspök ereklyéinek átvitele (tetszés szerinti emléknap)",
                 "colorId": "2",
                 "colorText": "fehér",
                 "comunia": [
@@ -40375,20 +40375,6 @@
                 "celebrationKey": 1,
                 "ferialReadingsId": "EVK113Szerda",
                 "readingsId": "06-16",
-                "parts2": [
-                    {
-                        "short_title": "info",
-                        "title": "Helyi ünneplés",
-                        "text": "Szombathelyi Egyházmegye és Pannonhalmi Területi Apátság: Szent Márton püspök ereklyéinek átvitele; tetszés szerinti emléknap.",
-                        "type": "object"
-                    },
-                    {
-                        "teaser": "Saját olvasmányokat nem találtunk. Elnézést.",
-                        "text": "Saját olvasmányokat nem találtunk. Elnézést.",
-                        "type": "object"
-                    }
-                ],
-                "parts2cause": "(Vagy) saját olvasmányok",
                 "parts": [
                     {
                         "short_title": "info",
@@ -40440,6 +40426,15 @@
                         "type": "object"
                     }
                 ],
+                "parts2": [
+                    {
+                        "short_title": "info",
+                        "title": "Helyi ünneplés",
+                        "text": "Szombathelyi Egyházmegye és Pannonhalmi Területi Apátság: Szent Márton püspök ereklyéinek átvitele; tetszés szerinti emléknap.",
+                        "type": "object"
+                    }
+                ],
+                "parts2cause": "(Vagy) saját olvasmányok",
                 "dayOfPenance": 0,
                 "gloria": "",
                 "credo": ""
@@ -40460,7 +40455,7 @@
                 "readingsBreviarId": "16.6.",
                 "volumeOfBreviary": "III",
                 "celebrationType": "emléknap",
-                "title": "Szent Neitus vértanú",
+                "title": "Szent Neitus vértanú (emléknap)",
                 "colorId": "1",
                 "colorText": "piros",
                 "comunia": [
@@ -40480,20 +40475,6 @@
                 "celebrationKey": 2,
                 "ferialReadingsId": "EVK113Szerda",
                 "readingsId": "06-16",
-                "parts2": [
-                    {
-                        "short_title": "info",
-                        "title": "Helyi ünneplés",
-                        "text": "Rozsnyói Egyházmegye: Szent Neitus vértanú; emléknap.",
-                        "type": "object"
-                    },
-                    {
-                        "teaser": "Saját olvasmányokat nem találtunk. Elnézést.",
-                        "text": "Saját olvasmányokat nem találtunk. Elnézést.",
-                        "type": "object"
-                    }
-                ],
-                "parts2cause": "(Vagy) saját olvasmányok",
                 "parts": [
                     {
                         "short_title": "info",
@@ -40545,6 +40526,15 @@
                         "type": "object"
                     }
                 ],
+                "parts2": [
+                    {
+                        "short_title": "info",
+                        "title": "Helyi ünneplés",
+                        "text": "Rozsnyói Egyházmegye: Szent Neitus vértanú; emléknap.",
+                        "type": "object"
+                    }
+                ],
+                "parts2cause": "(Vagy) saját olvasmányok",
                 "dayOfPenance": 0,
                 "gloria": "",
                 "credo": ""
