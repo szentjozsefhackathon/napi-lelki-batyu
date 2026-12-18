@@ -311,9 +311,11 @@ Az ünnephez tartozó olvasmányrészek (evangélium, szentlecke, zsoltár, stb.
     `lib.part_processor.restore_preface_dialogue`; a forrásban nincs benne), így a régi
     fogyasztók (KAPP) ugyanazt kapják, mint korábban - a fejléc-adatok viszont már külön
     mezőben vannak, nem a `text`-ben.
-  - **Csak hivatkozás**: ahol a misekönyv több prefáció közül enged választani (pl. `"Évközi
-    I-VIII. prefáció"`, `page: "447–454"`), a tételnek nincs `text`-je, csak `title` + `page`.
-    Később ezekből választható lista lesz (lásd T-5/T-7).
+  - **Csak címes tétel** (T-5, #69): a prefációk a forrásban közös katalógusból
+    (`readings/prefaciok.json`) töltődnek, a kimenet mégis teljes tétel. Ha egy hivatkozott
+    prefáció még nincs feltöltve a katalógusba, a tételnek nincs `text`-je, csak `title`
+    (és esetleg `page`). Ahol a misekönyv több közül enged választani (pl. Évközi I-VIII.),
+    ott annyi külön tétel van, ahány a választható prefáció (alternatíva-lista).
   - Ha egy napon két prefáció közül lehet választani, az alternatíva-lista (két part egy
     tömbben), mint más alternatíváknál.
 - **`egyetemes könyörgések`**: a lapos `text` mező mellett (visszafelé kompatibilitásért) a

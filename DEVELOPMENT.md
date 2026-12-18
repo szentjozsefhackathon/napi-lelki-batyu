@@ -32,6 +32,9 @@ napi-lelki-batyu/
 │   │                                        # lásd lib.data_loader.loadSharedCatalogs) -
 │   │                                        # a readings/*.json-ban "sharedRef"-fel hivatkozott
 │   │                                        # tételek ide mutatnak, nem ismétlődnek
+│   ├── prefaciok.json                      # Közös prefáció-katalógus (T-5, #69): a prefációk
+│   │                                        # egyetlen helyen, cím szerint; a readings/*.json-ban
+│   │                                        # csak {"short_title": "prefáció", "sharedRef": "<cím>"}
 │   └── errors.txt                          # Feldolgozási hibák napló
 │
 ├── static/                       # A "nagy" generált JSON (commitolt build-eredmény) +
@@ -82,6 +85,7 @@ napi-lelki-batyu/
 │
 ├── generate.py                   # Főprogram: napi lelki batyu generálása
 ├── split_prefaciok.py            # A readings/*.json prefációinak mezőkre bontása (T-4)
+├── migracio_prefaciok.py         # A prefációk közös katalógusba gyűjtése, hivatkozás-tételek listává bontása (T-5, #69)
 ├── validate_igenaptar.py         # Igenaptar + generált fájlok validáló script
 ├── igenaptar-schema.json         # JSON Schema az igenaptar.json-hez
 ├── README.md                     # Rövid áttekintés, saját gépen futtatás
@@ -236,6 +240,36 @@ python3 -m doctest split_prefaciok.py
   szöveg sha1-ének első 8 jegye, a `--lista` kiírja).
 - Elírásokat (`igazsákos`, `û`/`ô`, `<>`) is javít (`TEXT_FIXES`), és csak
   olyan törzset ír ki, ami szó szerint része az eredetinek.
+
+#### 📦 Prefáció-katalógus: `readings/prefaciok.json` (T-5, #69)
+
+A prefációk egyetlen helyen, a `readings/prefaciok.json` listában állnak
+(kulcs a `title`, mezők: `title` / `subtitle` / `page` / `usage` / `text`),
+a `vasA/B/C.json`-ban és a `szentek.json`-ban csak hivatkozás van:
+`{"short_title": "prefáció", "sharedRef": "II. karácsonyi prefáció"}`. A
+betöltő (`resolveSharedRefs`) feltölti; a hivatkozó tételben megadott mező
+(pl. helyi `page`) nyer. Ami **választható lista** (pl. „Évközi I–VIII.”),
+az annyi külön hivatkozás-tétel, ahány prefáció közül lehet választani.
+
+- **Saját (címtelen) prefáció**: mi adunk neki címet, „<Ünnep> prefációja”
+  alakban (pl. „Gyümölcsoltó Boldogasszony prefációja”).
+- **Hiányzó katalógus-tétel** = hibajelzés (a generálás `errors.txt`-je és a
+  validátor 7. lépése, ×N összevonással): a prefációt még fel kell tölteni a
+  `prefaciok.json`-ba. Ilyenkor a kimeneti tételnek csak a címe (és helyi
+  oldalszáma) van. A katalógusban használaton kívüli tétel csak információ.
+- **Cím-ütközés** (ugyanaz a cím több eltérő változattal): a
+  `migracio_prefaciok.py` egyesítette (mezőnként az első kitöltött; a szöveg a
+  legtöbb éneklési hangsúly-jelölésű), az egyesítést kiírta. A címek
+  egységesítése a `prefaciok.json`-ban kézzel történik.
+
+```bash
+python3 migracio_prefaciok.py          # csak kiírja, mit tenne
+python3 migracio_prefaciok.py --apply  # átírja a readings/*.json-t, létrehozza/bővíti a katalógust
+python3 -m doctest migracio_prefaciok.py
+```
+
+Idempotens: a már `sharedRef`-es tételt nem bántja, a katalógus meglévő
+tételét nem írja felül.
 
 #### 📦 `lib.note_processor`
 ```python

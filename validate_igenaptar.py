@@ -52,6 +52,7 @@ import os
 import re
 import sys
 import argparse
+from collections import Counter
 from pathlib import Path
 from typing import Any, Dict, List, Tuple
 
@@ -255,10 +256,13 @@ def print_sharedref_resolvability_check(readings_dir: str = "readings") -> bool:
 
     hibak, arva_cimek = check_sharedref_resolvability(readings_dir)
 
+    # Az ismétlődő hibák (ugyanaz a hivatkozás sok napon) összevonva, ×N-nel.
+    csoportos = Counter(hibak)
     if hibak:
-        print(f"   ✗ HIBA: {len(hibak)} feloldhatatlan sharedRef hivatkozás:")
-        for h in hibak:
-            print(f"      {h}")
+        print(f"   ✗ HIBA: {len(hibak)} feloldhatatlan sharedRef hivatkozás "
+              f"({len(csoportos)} különböző):")
+        for h, db in csoportos.items():
+            print(f"      {h}" + (f" ×{db}" if db > 1 else ""))
     else:
         print("   ✓ Minden sharedRef hivatkozás feloldható")
 
@@ -272,7 +276,7 @@ def print_sharedref_resolvability_check(readings_dir: str = "readings") -> bool:
         lines = ["## sharedRef-hivatkozások feloldhatósága", ""]
         if hibak:
             lines.append(f"**✗ {len(hibak)}** feloldhatatlan hivatkozás (ez hibának számít):")
-            lines.extend(f"- {h}" for h in hibak)
+            lines.extend(f"- {h}" + (f" ×{db}" if db > 1 else "") for h, db in csoportos.items())
             lines.append("")
         if arva_cimek:
             lines.append(

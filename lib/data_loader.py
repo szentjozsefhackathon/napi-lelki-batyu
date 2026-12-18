@@ -457,7 +457,17 @@ def loadLocalSolemnities(year: int) -> Dict[str, Dict[str, Any]]:
 # saját katalógus-fájlt.
 MEGOSZTOTT_KATALOGUS_FAJLOK = {
     "egyetemes könyörgések": "egyetemes_konyorgesek.json",
+    "prefáció": "prefaciok.json",
 }
+
+# short_title -> a katalógus-blokkból átmásolt mezők. Az egyetemes
+# könyörgéseknél a hiányzó mező is átkerül (None), a prefációnál csak a
+# ténylegesen kitöltött (a subtitle/page/usage elhagyható).
+_KATALOGUS_MEZOK = {
+    "egyetemes könyörgések": ("title", "intro", "prayers", "outro"),
+    "prefáció": ("title", "subtitle", "page", "usage", "text"),
+}
+_CSAK_KITOLTOTT_MEZOK = {"prefáció"}
 
 # A megosztott katalógusban az "N." (elhunyt/pápa/püspök/ünnepelt szent
 # neve, amit a celebráns mond ki, nem mi) típus szerint tipizált,
@@ -598,6 +608,11 @@ def resolveSharedRefs(
         'SAJÁT'
         >>> helyi["outro"]
         'O'
+        >>> pref = {"prefáció": {"P": {"title": "P", "text": "T"}}}
+        >>> resz = {"short_title": "prefáció", "sharedRef": "P", "page": "5"}
+        >>> resolveSharedRefs(resz, pref)
+        >>> resz == {"short_title": "prefáció", "page": "5", "title": "P", "text": "T"}
+        True
     """
     if isinstance(obj, dict):
         if "sharedRef" in obj:
@@ -609,10 +624,15 @@ def resolveSharedRefs(
                     f"Feloldhatatlan sharedRef: '{obj.get('sharedRef')}' "
                     f"(short_title: '{short_title}')"
                 )
+                # A hivatkozott cím legalább látszik (a web ne üres tételt mutasson).
+                obj.setdefault("title", obj["sharedRef"])
             else:
-                for mezo in ("title", "intro", "prayers", "outro"):
-                    if mezo not in obj:
-                        obj[mezo] = _helyorzoketFeloldja(blokk.get(mezo))
+                for mezo in _KATALOGUS_MEZOK.get(short_title, ("title", "intro", "prayers", "outro")):
+                    if mezo in obj:
+                        continue
+                    if mezo not in blokk and short_title in _CSAK_KITOLTOTT_MEZOK:
+                        continue
+                    obj[mezo] = _helyorzoketFeloldja(blokk.get(mezo))
             del obj["sharedRef"]
         else:
             for v in obj.values():
