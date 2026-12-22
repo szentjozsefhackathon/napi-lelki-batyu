@@ -1,0 +1,113 @@
+---
+/**
+ * CimlapMa.astro - a címlap "mai" felülete: a cím, a fő menüsor, a nap
+ * direktórium-kártyája olvasmányokkal, és a Holnap-kártya.
+ *
+ * Egy megadott nap ISO-dátumából (`iso` prop) dolgozik, nem a build napjából,
+ * így a napi darab-végpont (lásd a tervet) ugyanezt a komponenst használhatja.
+ */
+import DirektoriumKartya from "./DirektoriumKartya.astro";
+import Megjegyzes from "./Megjegyzes.astro";
+import NapLink from "./NapLink.astro";
+import TetelElonezet from "./TetelElonezet.astro";
+import InfoResz from "./InfoResz.astro";
+import { addNap, datumIso, parseIso } from "../lib/datum";
+import { hetKulcsa } from "../lib/hetek";
+import { magyarDatumEvNelkul, nagyKezdobetu } from "../lib/format";
+import { infoReszek, olvasmanyokReszek, vanErdemiKulonbseg } from "../lib/parts";
+import { unneplesSlugok } from "../lib/unnep";
+import { napAdat } from "../data/batyu";
+
+interface Props {
+  /** A megjelenítendő nap ISO-dátuma (ÉÉÉÉ-HH-NN). */
+  iso: string;
+}
+
+const { iso } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const ma = parseIso(iso);
+const maIso = iso;
+const holnapIso = datumIso(addNap(ma, 1));
+const maAdat = napAdat(maIso);
+const holnapAdat = napAdat(holnapIso);
+const hetVasarnapja = hetKulcsa(maIso);
+const ev = maIso.slice(0, 4);
+const maUnneplesekNyers = maAdat ? unneplesSlugok(maAdat) : [];
+
+// Lásd [datum]/index.astro ugyanilyen megjegyzését: ha több ünneplés
+// köznapi olvasmánya ténylegesen azonos (pl. egy tetszés szerinti
+// emléknap a ferial napéval osztozik), nem ismételjük meg a teljes
+// szöveget, csak visszamutatunk az első előfordulásra.
+const maUnneplesek = maUnneplesekNyers.map(({ celebration: cel, slug }) => {
+  const koznapiReszek = olvasmanyokReszek(cel.parts);
+  const sajatReszek = cel.parts2 ? olvasmanyokReszek(cel.parts2) : null;
+  const vanSajat = sajatReszek !== null && vanErdemiKulonbseg(koznapiReszek, sajatReszek);
+  const infok = infoReszek(cel.parts);
+  return { cel, slug, koznapiReszek, sajatReszek, vanSajat, infok };
+});
+
+const maDuplikaltForras: (number | null)[] = maUnneplesek.map((u, i) => {
+  for (let j = 0; j < i; j++) {
+    if (!vanErdemiKulonbseg(u.koznapiReszek, maUnneplesek[j].koznapiReszek)) {
+      return j;
+    }
+  }
+  return null;
+});
+---
+
+<section>
+  <h1 class="nap-cime">Ma, {magyarDatumEvNelkul(maIso)}</h1>
+
+  <p class="navigacio">
+    <a href={`${base}naptar/${ev}/`}>Naptár</a>
+    {holnapAdat && (
+      <NapLink iso={holnapIso} href={`${base}${holnapIso}/`}>Holnap</NapLink>
+    )}
+    <a href={`${base}het/${hetVasarnapja}/`}>Heti liturgikus rend</a>
+  </p>
+
+  {maAdat ? (
+    <>
+      <DirektoriumKartya nap={maAdat} linkelveANapra={false} nezetLinkek />
+
+      <Megjegyzes megjegyzesek={maAdat.notes} />
+
+      {maUnneplesek.map(({ cel, koznapiReszek, sajatReszek, vanSajat, infok }, i) => {
+        const forrasIdx = maDuplikaltForras[i];
+        const koznapiTartalom = forrasIdx === null ? (
+          koznapiReszek.map((p) => <TetelElonezet part={p} />)
+        ) : (
+          <p class="hianyjelzes" style="text-align: center;">
+            Lásd feljebb: „<a href={`#ma-koznapi-${forrasIdx}`}>{maUnneplesek[forrasIdx].cel.name}</a>" olvasmányainál
+          </p>
+        );
+        return (
+          <section class="ne-torjon" style="max-width: var(--mertek); margin: 0 auto var(--ter-l);">
+            {maUnneplesek.length > 1 && <h2 style="font-size:1.1rem;">{nagyKezdobetu(cel.name)}</h2>}
+            {infok.map((p) => <InfoResz resz={p} />)}
+            {vanSajat ? (
+              <>
+                <h2 class="olvasmanyok-cimsor" id={`ma-koznapi-${i}`}>Köznapi olvasmányok</h2>
+                {koznapiTartalom}
+                <h2 class="olvasmanyok-cimsor">Saját olvasmányok</h2>
+                {sajatReszek!.map((p) => <TetelElonezet part={p} />)}
+              </>
+            ) : (
+              <div id={`ma-koznapi-${i}`}>{koznapiTartalom}</div>
+            )}
+          </section>
+        );
+      })}
+    </>
+  ) : (
+    <p class="hianyjelzes">A mai nap nincs a generált adatok között.</p>
+  )}
+</section>
+
+{holnapAdat && (
+  <section style="max-width: var(--mertek); margin: 0 auto;">
+    <p class="elofej" style="border:none; text-align:left; padding-left:0;">Holnap</p>
+    <DirektoriumKartya nap={holnapAdat} nezetLinkek />
+  </section>
+)}

@@ -9,13 +9,12 @@ import Konyv from "../../../layouts/Konyv.astro";
 import NapLink from "../../../components/NapLink.astro";
 import BunbanatJel from "../../../components/BunbanatJel.astro";
 import ProPopuloJel from "../../../components/ProPopuloJel.astro";
-import { datumIso } from "../../../lib/datum";
 import { magyarDatumEvNelkul, rovidJelzes } from "../../../lib/format";
 import { rangRovidSzoveg, szinHatter, szinSzegelyKell } from "../../../lib/liturgikus";
 import { hivekKonyorgeseReszek, olvasmanyHelyekTomoren, vanErdemiKulonbseg, olvasmanyokReszek } from "../../../lib/parts";
 import { helyElotag } from "../../../lib/unnep";
 import { eloesteRovid, eltolodasSzoveg } from "../../../lib/valtozasok";
-import { maBuildkor, mindenNap } from "../../../data/batyu";
+import { mindenNap } from "../../../data/batyu";
 import type { NapAdat } from "../../../data/tipusok";
 
 export async function getStaticPaths() {
@@ -57,9 +56,6 @@ const hetValtozott: boolean[] = napok.map(
 );
 
 const base = import.meta.env.BASE_URL;
-const ma = maBuildkor();
-const maIso = datumIso(ma);
-const maEbbenAzEvben = ma.getFullYear() === Number(ev);
 const elozoEv = String(Number(ev) - 1);
 const kovetkezoEv = String(Number(ev) + 1);
 
@@ -105,7 +101,7 @@ function unnepSorKent(nap: NapAdat) {
 
   <p class="navigacio">
     {mindenEv.has(elozoEv) && <a href={`${base}naptar/${elozoEv}/`}>← {elozoEv}</a>}
-    {maEbbenAzEvben && <a href={`#nap-${maIso}`}>Ugrás a mai naphoz</a>}
+    <a href="#" data-ma-horgony hidden>Ugrás a mai naphoz</a>
     {mindenEv.has(kovetkezoEv) && <a href={`${base}naptar/${kovetkezoEv}/`}>{kovetkezoEv} →</a>}
   </p>
 

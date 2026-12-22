@@ -1,0 +1,141 @@
+/*
+ * A direktórium-kártya, a megjegyzés és az info-rész stílusai GLOBÁLISAN.
+ *
+ * Korábban ezek a komponensek scoped <style>-jában voltak. A címlap mai
+ * blokkja (CimlapMa) a böngészőben, egy darab-fájlból érkezik, ezért a
+ * címlap CSS-ének nem szabad attól függnie, hogy a komponens ott kirenderelődött-e.
+ * A Konyv layout importálja, így minden lapon elérhető.
+ */
+
+/* ---- DirektoriumKartya ---- */
+.direktorium-datum {
+  font-weight: 600;
+  margin: 0 0 var(--ter-s);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--ter-s) var(--ter-m);
+}
+.direktorium-nezetek {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--ter-m);
+  font-weight: normal;
+  font-size: 0.85rem;
+}
+.direktorium-nezetek a {
+  text-decoration: none;
+  border-bottom: 1px solid var(--szegely);
+}
+.direktorium-nezetek a:hover {
+  border-bottom-color: var(--rubrika);
+}
+.direktorium-unnep {
+  margin: 0 0 var(--ter-s);
+}
+.direktorium-unnep-fejlec {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0 var(--ter-m);
+}
+.direktorium-unnep-reszletek {
+  margin: 0;
+}
+.felkover {
+  font-weight: 700;
+}
+.helyi-hely {
+  font-style: italic;
+}
+.dolt {
+  font-style: italic;
+}
+.piros {
+  color: var(--rubrika);
+}
+.szin-pont {
+  display: inline-block;
+  width: 0.7em;
+  height: 0.7em;
+  border-radius: 50%;
+  margin-right: 0.35em;
+}
+.direktorium-megjegyzes {
+  margin: var(--ter-s) 0 0;
+}
+.direktorium-eloeste {
+  margin: var(--ter-s) 0 0;
+  color: var(--tinta-halvany);
+}
+.direktorium-zsolozsma {
+  margin: var(--ter-s) 0 0;
+  color: var(--tinta-halvany);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0 var(--ter-m);
+}
+/* GY/V jelölés (T-17): jobbra, mint a nyomtatott direktóriumban. */
+.direktorium-gyv {
+  white-space: nowrap;
+}
+.direktorium-gyv a {
+  margin-left: 0.3em;
+  padding: 0 0.3em;
+  text-decoration: none;
+  color: var(--rubrika);
+  border: 1px solid var(--szegely);
+  border-radius: 50%;
+  font-size: 0.85em;
+}
+.direktorium-gyv a:hover {
+  border-color: var(--rubrika);
+}
+
+/* ---- Megjegyzes ---- */
+.megjegyzes {
+  max-width: var(--mertek);
+  margin: 0 auto var(--ter-l);
+  padding: 0 var(--ter-m);
+}
+.megjegyzes-cim {
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.megjegyzes-szoveg {
+  margin-top: var(--ter-s);
+  padding-left: var(--ter-m);
+  border-left: 2px solid var(--rubrika-halvany);
+}
+.megjegyzes-szoveg p {
+  margin: 0 0 var(--ter-s);
+}
+.megjegyzes-szoveg p:last-child {
+  margin-bottom: 0;
+}
+
+/* ---- InfoResz ---- */
+.info-resz {
+  max-width: var(--mertek);
+  margin: 0 auto var(--ter-l);
+  padding: 0 var(--ter-m);
+}
+.info-cim {
+  color: var(--rubrika);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin: 0 0 0.3em;
+}
+.info-ref {
+  font-style: italic;
+  color: var(--tinta-halvany);
+  margin: 0 0 0.3em;
+}
+.info-szoveg {
+  margin: 0;
+}

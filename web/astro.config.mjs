@@ -11,6 +11,12 @@ export default defineConfig({
   trailingSlash: 'always',
   integrations: [
     sitemap({
+      // Átirányító és belépő lapok (nap, mise, olvasmanyok, naptar) kimaradnak:
+      // ezek noindex-ek, és nem tartalmi oldalak (lásd a tervet).
+      filter: (page) =>
+        !["nap/", "mise/", "olvasmanyok/", "naptar/"].some((s) =>
+          page.endsWith(`/napi-lelki-batyu/${s}`),
+        ),
       // Az URL-ekbe ágyazott ISO-dátumot használjuk lastmod-nak (nem a
       // build idejét - lásd a SEO-terv "lastmod a nap adatának
       // dátumából" pontját), hogy a sitemap ne változzon minden egyes

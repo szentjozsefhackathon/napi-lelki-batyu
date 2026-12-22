@@ -20,11 +20,7 @@
  * Store oldal címe "KAPP Alkalmazás", az App Store-é "Kapp-MKPK") - ha a
  * felhasználó másik, hivatalosan megerősített linket ad, azt vesszük át.
  */
-import { datumIso } from "../lib/datum";
-import { maBuildkor } from "../data/batyu";
-
 const base = import.meta.env.BASE_URL;
-const maIso = datumIso(maBuildkor());
 const githubRepo = "https://github.com/szentjozsefhackathon/napi-lelki-batyu";
 const hackathonGithub = "https://github.com/szentjozsefhackathon";
 const kappAndroid = "https://play.google.com/store/apps/details?id=hu.kapp.app";
@@ -116,7 +112,7 @@ const kappIos = "https://apps.apple.com/us/app/kapp-mkpk/id6447632466";
       az ünnephez méltó maradjon a felolvasás akkor is, ha nem elérhető
       a könyv.
     </p>
-    <footer class="kartya-foot"><a href={`${base}${maIso}/olvasmanyok/`}>Mai olvasmányok nyomtatható lapja</a></footer>
+    <footer class="kartya-foot"><a href={base} data-ma-utvonal="/olvasmanyok/">Mai olvasmányok nyomtatható lapja</a></footer>
   </article>
 </section>
 

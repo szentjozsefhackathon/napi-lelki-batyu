@@ -32,28 +32,3 @@ const resz = vezetoValtozat(nyersResz);
   {resz.text && <p class="info-szoveg" set:html={torzsHtml(resz.text)} />}
 </div>
 
-<style>
-  .info-resz {
-    max-width: var(--mertek);
-    margin: 0 auto var(--ter-l);
-    padding: 0 var(--ter-m);
-  }
-
-  .info-cim {
-    color: var(--rubrika);
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    margin: 0 0 0.3em;
-  }
-
-  .info-ref {
-    font-style: italic;
-    color: var(--tinta-halvany);
-    margin: 0 0 0.3em;
-  }
-
-  .info-szoveg {
-    margin: 0;
-  }
-</style>

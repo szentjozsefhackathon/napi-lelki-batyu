@@ -20,7 +20,7 @@ import "@fontsource/eb-garamond/600.css";
 import "@fontsource/eb-garamond/700.css";
 import "../styles/konyv.css";
 import "../styles/print.css";
-import { maBuildkor } from "../data/batyu";
+import "../styles/kartya-blokk.css";
 
 /** Minden lapnak van leírása (SEO-terv 1. szakasz) - ha a hívó nem ad
  *  sajátot, ez az általános, a projektet is bemutató szöveg kerül bele. */
@@ -57,6 +57,8 @@ interface Props {
    *  mert a jelek maguk is csak a napi címlapon/direktóriumon jelennek
    *  meg, itt nincs mihez magyarázatot adni. */
   jelmagyarazat?: boolean;
+  /** Átirányító és belépő lapokra: a keresők ne indexeljék. */
+  noindex?: boolean;
 }
 
 const {
@@ -67,8 +69,8 @@ const {
   ogKep = ALAP_OG_KEP,
   jsonLd,
   jelmagyarazat = true,
+  noindex = false,
 } = Astro.props;
-const naptarEv = maBuildkor().getFullYear();
 const base = import.meta.env.BASE_URL;
 const kanonikusUrl = new URL(Astro.url.pathname, Astro.site).toString();
 /** A címlapon nincs értelme a "vissza a címlapra" jelnek az élőfejben. */
@@ -84,6 +86,7 @@ const jsonLdLista = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{cim} - Napi Lelki Batyu</title>
     <meta name="description" content={leiras} />
+    {noindex && <meta name="robots" content="noindex" />}
     <link rel="canonical" href={kanonikusUrl} />
     <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
     <link rel="alternate" type="application/rss+xml" title="Napi Lelki Batyu - napi evangélium" href={`${base}rss.xml`} />
@@ -130,7 +133,7 @@ const jsonLdLista = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
     <footer class="navigacio csak-kepernyon">
       <a href={base}>Címlap</a>
       <slot name="navigacio" />
-      <a href={`${base}naptar/${naptarEv}/`}>Naptár</a>
+      <a href={`${base}naptar/`}>Naptár</a>
       <a href={`${base}mi-ez/`}>Mi ez?</a>
     </footer>
 
@@ -146,5 +149,24 @@ const jsonLdLista = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
         </small>
       </p>
     )}
+
+    <script>
+      // "Mai" linkek a böngésző helyi napja szerint (nem a build napja szerint):
+      //  - a[data-ma-utvonal="/x/"] -> ÉÉÉÉ-HH-NN/x/
+      //  - a[data-ma-horgony] -> #nap-ÉÉÉÉ-HH-NN, csak ha az oldalon van ilyen sor (alapból rejtett)
+      import { datumFeloldasa } from "../lib-client/datumParam";
+      const base = import.meta.env.BASE_URL;
+      const iso = datumFeloldasa(null);
+      document.querySelectorAll<HTMLAnchorElement>("a[data-ma-utvonal]").forEach((a) => {
+        a.href = `${base}${iso}${a.dataset.maUtvonal ?? "/"}`;
+      });
+      document.querySelectorAll<HTMLAnchorElement>("a[data-ma-horgony]").forEach((a) => {
+        const id = `nap-${iso}`;
+        if (document.getElementById(id)) {
+          a.href = `#${id}`;
+          a.hidden = false;
+        }
+      });
+    </script>
   </body>
 </html>

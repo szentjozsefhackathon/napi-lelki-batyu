@@ -1,34 +1,11 @@
 ---
 /**
- * index.astro - Címlap: a cím ("Ma, {dátum}") alatt egy helyen a fő
- * navigáció (Naptár, Holnap, Heti liturgikus rend - lásd a felhasználó
- * kérését: ne legyen szétszórva a lap több pontján), utána a mai nap
- * direktórium-kártyája (a Nap/Mise/Olvasmányok nézet-linkekkel magában a
- * kártyában, a dátumtól jobbra), majd lejjebb ugyanilyen holnapi kártya.
+ * index.astro - Címlap: a mai nap felülete (CimlapMa komponens: cím,
+ * menüsor, mai direktórium-kártya, Holnap-kártya), utána az intró és az
+ * alsó ismertető kártyák.
  */
 import Konyv from "../layouts/Konyv.astro";
 import CimlapKartyak from "../components/CimlapKartyak.astro";
-import DirektoriumKartya from "../components/DirektoriumKartya.astro";
-import NapLink from "../components/NapLink.astro";
-import TetelElonezet from "../components/TetelElonezet.astro";
-import InfoResz from "../components/InfoResz.astro";
-import Megjegyzes from "../components/Megjegyzes.astro";
-import { addNap, datumIso } from "../lib/datum";
-import { hetKulcsa } from "../lib/hetek";
-import { magyarDatumEvNelkul, nagyKezdobetu } from "../lib/format";
-import { infoReszek, olvasmanyokReszek, vanErdemiKulonbseg } from "../lib/parts";
-import { unneplesSlugok } from "../lib/unnep";
-import { maBuildkor, napAdat } from "../data/batyu";
-
-const ma = maBuildkor();
-const maIso = datumIso(ma);
-const holnapIso = datumIso(addNap(ma, 1));
-const maAdat = napAdat(maIso);
-const holnapAdat = napAdat(holnapIso);
-const hetVasarnapja = hetKulcsa(maIso);
-const ev = ma.getFullYear();
-const base = import.meta.env.BASE_URL;
-const maUnneplesekNyers = maAdat ? unneplesSlugok(maAdat) : [];
 
 // SEO: lásd a SEO-terv "Döntések" és "Tekintély-jelzések" szakaszát - a
 // leírás kimondja a Szent József Hackathon projekt mivoltát is.
@@ -37,6 +14,7 @@ const seoLeiras =
   "Napi evangélium, szentírási olvasmányok és szentmise-szövegek minden napra - " +
   "ingyenes, nyílt forráskódú katolikus igenaptár. A Szent József Hackathon, " +
   "a magyar keresztény programozói önkéntes közösség projektje.";
+const base = import.meta.env.BASE_URL;
 const cimlapUrl = new URL(base, Astro.site).toString();
 const jsonLd = [
   {
@@ -55,27 +33,6 @@ const jsonLd = [
     sameAs: ["https://github.com/szentjozsefhackathon/napi-lelki-batyu"],
   },
 ];
-
-// Lásd [datum]/index.astro ugyanilyen megjegyzését: ha több ünneplés
-// köznapi olvasmánya ténylegesen azonos (pl. egy tetszés szerinti
-// emléknap a ferial napéval osztozik), nem ismételjük meg a teljes
-// szöveget, csak visszamutatunk az első előfordulásra.
-const maUnneplesek = maUnneplesekNyers.map(({ celebration: cel, slug }) => {
-  const koznapiReszek = olvasmanyokReszek(cel.parts);
-  const sajatReszek = cel.parts2 ? olvasmanyokReszek(cel.parts2) : null;
-  const vanSajat = sajatReszek !== null && vanErdemiKulonbseg(koznapiReszek, sajatReszek);
-  const infok = infoReszek(cel.parts);
-  return { cel, slug, koznapiReszek, sajatReszek, vanSajat, infok };
-});
-
-const maDuplikaltForras: (number | null)[] = maUnneplesek.map((u, i) => {
-  for (let j = 0; j < i; j++) {
-    if (!vanErdemiKulonbseg(u.koznapiReszek, maUnneplesek[j].koznapiReszek)) {
-      return j;
-    }
-  }
-  return null;
-});
 ---
 
 <Konyv
@@ -84,61 +41,35 @@ const maDuplikaltForras: (number | null)[] = maUnneplesek.map((u, i) => {
   leiras={seoLeiras}
   jsonLd={jsonLd}
 >
-  <section>
-    <h1 class="nap-cime">Ma, {magyarDatumEvNelkul(maIso)}</h1>
-
-    <p class="navigacio">
-      <a href={`${base}naptar/${ev}/`}>Naptár</a>
-      {holnapAdat && (
-        <NapLink iso={holnapIso} href={`${base}${holnapIso}/`}>Holnap</NapLink>
-      )}
-      <a href={`${base}het/${hetVasarnapja}/`}>Heti liturgikus rend</a>
+  <div id="cimlap-ma" data-base={base} style="min-height: 60vh;">
+    <p class="hianyjelzes">Betöltés…</p>
+  </div>
+  <noscript>
+    <p class="hianyjelzes" style="text-align:center;">
+      A mai nap megjelenítéséhez JavaScript kell. <a href={`${base}naptar/`}>Az éves naptárban</a> minden nap megtalálható.
     </p>
+  </noscript>
 
-    {maAdat ? (
-      <>
-        <DirektoriumKartya nap={maAdat} linkelveANapra={false} nezetLinkek />
-
-        <Megjegyzes megjegyzesek={maAdat.notes} />
-
-        {maUnneplesek.map(({ cel, koznapiReszek, sajatReszek, vanSajat, infok }, i) => {
-          const forrasIdx = maDuplikaltForras[i];
-          const koznapiTartalom = forrasIdx === null ? (
-            koznapiReszek.map((p) => <TetelElonezet part={p} />)
-          ) : (
-            <p class="hianyjelzes" style="text-align: center;">
-              Lásd feljebb: „<a href={`#ma-koznapi-${forrasIdx}`}>{maUnneplesek[forrasIdx].cel.name}</a>" olvasmányainál
-            </p>
-          );
-          return (
-            <section class="ne-torjon" style="max-width: var(--mertek); margin: 0 auto var(--ter-l);">
-              {maUnneplesek.length > 1 && <h2 style="font-size:1.1rem;">{nagyKezdobetu(cel.name)}</h2>}
-              {infok.map((p) => <InfoResz resz={p} />)}
-              {vanSajat ? (
-                <>
-                  <h2 class="olvasmanyok-cimsor" id={`ma-koznapi-${i}`}>Köznapi olvasmányok</h2>
-                  {koznapiTartalom}
-                  <h2 class="olvasmanyok-cimsor">Saját olvasmányok</h2>
-                  {sajatReszek!.map((p) => <TetelElonezet part={p} />)}
-                </>
-              ) : (
-                <div id={`ma-koznapi-${i}`}>{koznapiTartalom}</div>
-              )}
-            </section>
-          );
-        })}
-      </>
-    ) : (
-      <p class="hianyjelzes">A mai nap nincs a generált adatok között.</p>
-    )}
-  </section>
-
-  {holnapAdat && (
-    <section style="max-width: var(--mertek); margin: 0 auto;">
-      <p class="elofej" style="border:none; text-align:left; padding-left:0;">Holnap</p>
-      <DirektoriumKartya nap={holnapAdat} nezetLinkek />
-    </section>
-  )}
+  <script>
+    import { datumFeloldasa } from "../lib-client/datumParam";
+    const el = document.getElementById("cimlap-ma");
+    if (el) {
+      const base = el.dataset.base ?? "/";
+      // A böngésző helyi napja dönt (nem a build napja).
+      const iso = datumFeloldasa(null);
+      fetch(`${base}cimlap-darabok/${iso}.json`)
+        .then((r) => {
+          if (!r.ok) throw new Error(`HTTP ${r.status}`);
+          return r.json();
+        })
+        .then(({ html }: { html: string }) => {
+          el.innerHTML = html;
+        })
+        .catch(() => {
+          el.innerHTML = `<p class="hianyjelzes" style="text-align:center;">Sajnos a mai nap most nem tölthető be. <a href="${base}naptar/">Az éves naptárban</a> megtalálod.</p>`;
+        });
+    }
+  </script>
 
   <p class="hianyjelzes csak-kepernyon" style="max-width: var(--mertek); margin: var(--ter-l) auto; text-align:center;">
     A Napi Lelki Batyu minden napra megadja a szentmise aznapi
