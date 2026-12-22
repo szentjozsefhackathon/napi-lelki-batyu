@@ -52,6 +52,7 @@ const jsonLd = [
 
   <script>
     import { datumFeloldasa } from "../lib-client/datumParam";
+    import { frissitEvKulon } from "../lib-client/evKulon";
     const el = document.getElementById("cimlap-ma");
     if (el) {
       const base = el.dataset.base ?? "/";
@@ -64,6 +65,7 @@ const jsonLd = [
         })
         .then(({ html }: { html: string }) => {
           el.innerHTML = html;
+          frissitEvKulon(el);
         })
         .catch(() => {
           el.innerHTML = `<p class="hianyjelzes" style="text-align:center;">Sajnos a mai nap most nem tölthető be. <a href="${base}naptar/">Az éves naptárban</a> megtalálod.</p>`;

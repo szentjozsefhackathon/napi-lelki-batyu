@@ -15,13 +15,12 @@
 import NapLink from "./NapLink.astro";
 import BunbanatJel from "./BunbanatJel.astro";
 import ProPopuloJel from "./ProPopuloJel.astro";
-import { magyarDatumRovidenHaAzEv, rovidJelzes } from "../lib/format";
+import { magyarDatum, magyarDatumEvNelkul, nagyKezdobetu, rovidJelzes } from "../lib/format";
 import { gyvCim, rangSzoveg, szinHatter, szinSzegelyKell } from "../lib/liturgikus";
 import { olvasmanyHelyekTomoren, olvasmanyokReszek, vanErdemiKulonbseg } from "../lib/parts";
 import { helyElotag, helyiUnneplesek, unneplesSlugok } from "../lib/unnep";
 import { addNap, datumIso, parseIso } from "../lib/datum";
 import { eloesteNev, eloesteRovid, eltolodasSzoveg } from "../lib/valtozasok";
-import { maBuildkor } from "../data/batyu";
 import type { NapAdat } from "../data/tipusok";
 
 interface Props {
@@ -51,7 +50,11 @@ const osszes = [
 // ugyanaz az érték, mert dátum alapján számolt), NEM az unneplesek.map()
 // belsejében, hogy ne ismétlődjön ünneplésenként.
 const dayOfPenance = nap.celebration[0].dayOfPenance;
-const datumSzoveg = magyarDatumRovidenHaAzEv(nap.date.ISO, maBuildkor().getFullYear());
+// Az évszám a böngésző idei évétől függ (lásd lib-client/evKulon.ts), ezért
+// mindkét változat a HTML-ben van, a szkript dönt.
+const datumEvNelkul = nagyKezdobetu(magyarDatumEvNelkul(nap.date.ISO));
+const datumEvvel = magyarDatum(nap.date.ISO);
+const datumEv = nap.date.ISO.slice(0, 4);
 // A nap megjegyzéseinek RÖVID üzenete (readings/megjegyzesek.json) - a hosszú szöveg csak a napi
 // lapon és a címlapon jelenik meg (Megjegyzes.astro).
 const rovidMegjegyzesek = nap.notes.filter((megjegyzes) => megjegyzes.short);
@@ -76,10 +79,10 @@ const eltolodasSorok = nap.date.celebrationShifts.map(eltolodasSzoveg);
     <span class="direktorium-datum-szoveg">
       {linkelveANapra ? (
         <NapLink iso={nap.date.ISO} href={`${base}${nap.date.ISO}/`}>
-          {datumSzoveg}, {nap.date.dayofWeekText}
+          <span class="ev-kulon" data-ev-kulon={datumEv}><span class="ev-nelkul">{datumEvNelkul}</span><span class="ev-val">{datumEvvel}</span></span>, {nap.date.dayofWeekText}
         </NapLink>
       ) : (
-        <>{datumSzoveg}, {nap.date.dayofWeekText}</>
+        <><span class="ev-kulon" data-ev-kulon={datumEv}><span class="ev-nelkul">{datumEvNelkul}</span><span class="ev-val">{datumEvvel}</span></span>, {nap.date.dayofWeekText}</>
       )}
       {" "}
       <ProPopuloJel proPopulo={nap.date.proPopulo} />

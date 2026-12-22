@@ -81,10 +81,18 @@ bőven elég, mert a darabok 9 hónapra előre készülnek.
 - [x] `npm run build` hibátlanul lefut (többször, `BATYU_MA=2026-12-22`).
 - [x] `npm run check` → kész, ellenőrizve: 0 hiba, 0 figyelmeztetés (egy megmaradt,
       már nem használt `datumIso` import került ki a naptár oldalról).
-- [ ] Megmaradt build-napi függések (elfogadva, nem a címlap): 404 évszöveg
-      ([404.astro](../web/src/pages/404.astro)), RSS indulása
-      ([rss.xml.ts](../web/src/pages/rss.xml.ts)), mi-ez példa-linkjei, és a
-      direktórium rövid dátumának évkijelzése ([DirektoriumKartya.astro](../web/src/components/DirektoriumKartya.astro)).
+- [x] Build-napi függések megszüntetése: 404 (`/naptar/` link, év nélkül), mi-ez
+      példa-linkjei (`data-ma-utvonal`, `data-ma-ev`), direktórium évkijelzése
+      (mindkét változat a HTML-ben, [evKulon.ts](../web/src/lib-client/evKulon.ts) dönt) →
+      kész, ellenőrizve: `dist`-ben nincs build-év a 404-en és a mi-ez oldalon; a
+      2027-es darab tartalmazza a `data-ev-kulon` jelölőt; `npm run check` 0 hiba.
+      Böngészőben nincs kipróbálva.
+- [x] RSS megszüntetése (a feed a build napjától függ, a heti cron nem elég a
+      friss tartáshoz): törölve a `rss.xml.ts`, az `@astrojs/rss` függőség
+      (`npm uninstall`), a `Konyv.astro` `alternate` linkje, a címlap „Kövesd RSS-en”
+      kártyája és a mi-ez szakasz → kész, ellenőrizve: `npm run check` 0 hiba, a
+      `dist/rss.xml` nincs, és a `dist/index.html`, `dist/mi-ez/index.html` nem
+      hivatkozik rá.
 
 ## Nyitott kérdések
 - Nincs döntésre váró kérdés. A böngésző-teszt és a Search Console-ellenőrzés a

@@ -11,9 +11,7 @@
  * JS-ben oldható meg (lásd nap.astro hasonló, query-param-os megoldását).
  */
 import Konyv from "../layouts/Konyv.astro";
-import { maBuildkor } from "../data/batyu";
 
-const ev = maBuildkor().getFullYear();
 const base = import.meta.env.BASE_URL;
 ---
 
@@ -30,7 +28,7 @@ const base = import.meta.env.BASE_URL;
     <p id="datum-javaslat" class="hianyjelzes" style="display:none;"></p>
     <p class="navigacio">
       <a href={`${base}`}>Címlap</a>
-      <a href={`${base}naptar/${ev}/`}>Naptár</a>
+      <a href={`${base}naptar/`}>Naptár</a>
     </p>
   </section>
 </Konyv>

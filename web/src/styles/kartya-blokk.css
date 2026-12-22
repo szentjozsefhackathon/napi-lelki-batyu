@@ -96,6 +96,18 @@
   border-color: var(--rubrika);
 }
 
+/* Dátum évszám nélkül, ha a nap a böngésző idei évében van (lib-client/evKulon.ts).
+ * JS nélkül a teljes (évszámos) változat látszik. */
+.ev-kulon .ev-nelkul {
+  display: none;
+}
+.ev-kulon.ev-nelkul-mod .ev-nelkul {
+  display: inline;
+}
+.ev-kulon.ev-nelkul-mod .ev-val {
+  display: none;
+}
+
 /* ---- Megjegyzes ---- */
 .megjegyzes {
   max-width: var(--mertek);

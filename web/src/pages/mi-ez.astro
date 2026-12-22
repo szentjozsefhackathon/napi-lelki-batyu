@@ -6,13 +6,10 @@
  * József Hackathon bemutatása is (a jóváhagyott megfogalmazásokkal).
  */
 import Konyv from "../layouts/Konyv.astro";
-import { maBuildkor } from "../data/batyu";
-import { datumIso } from "../lib/datum";
 
 const base = import.meta.env.BASE_URL;
-// Kattintható API-példák: a mai nap és az idei év (a build napja szerint).
-const maIso = datumIso(maBuildkor());
-const ev = maBuildkor().getFullYear();
+// Kattintható API-példák: a mai nap és az idei év - a linkeket a Konyv
+// szkriptje állítja a böngésző napjára (data-ma-utvonal / data-ma-ev).
 const githubRepo = "https://github.com/szentjozsefhackathon/napi-lelki-batyu";
 
 const cim = "Mi ez a Napi Lelki Batyu? – katolikus igenaptár és napi evangélium";
@@ -231,15 +228,6 @@ const jsonLd = {
       </li>
     </ul>
 
-    <h2>Kövesd RSS-en</h2>
-    <p>
-      A <a href={`${base}rss.xml`}>RSS-feedünk</a> napi bontásban hozza a
-      következő 30 nap igéjét: minden napra az aznapi első ünneplés
-      liturgikus színét és teljes, kinyitott köznapi olvasmányait (nem
-      összecsukva, hogy minden olvasó megjelenítse) - ha a napnak több
-      ünneplése is van, a többit egy rövid, linkelt felsorolás jelzi.
-    </p>
-
     <h2 id="api">Fejlesztőknek: nyílt adat-API</h2>
     <p>
       Az adatok statikus JSON-fájlokként szabadon, kulcs nélkül elérhetők
@@ -248,8 +236,8 @@ const jsonLd = {
     </p>
     <ul>
       <li><a href={`${base}igenaptar.json`}><code>igenaptar.json</code></a> – a mai nap körüli időszak (30 nap múlt + 365 nap jövő)</li>
-      <li><code>ÉÉÉÉ-HH-NN.json</code> – egy adott nap minden ünnepe, olvasmányokkal (példa: <a href={`${base}${maIso}.json`}><code>{maIso}.json</code></a>, a mai nap)</li>
-      <li><code>ÉÉÉÉ.json</code> – egy teljes naptári év (példa: <a href={`${base}${ev}.json`}><code>{ev}.json</code></a>, az idei év)</li>
+      <li><code>ÉÉÉÉ-HH-NN.json</code> – egy adott nap minden ünnepe, olvasmányokkal (példa: <a href={base} data-ma-utvonal=".json"><code>a mai nap</code></a>)</li>
+      <li><code>ÉÉÉÉ.json</code> – egy teljes naptári év (példa: <a href={base} data-ma-ev=".json"><code>az idei év</code></a>)</li>
     </ul>
     <p>
       A mezők leírása és a további fájlok a <a href={`${githubRepo}/blob/main/API.md`}>teljes API-dokumentációban</a> olvashatók.

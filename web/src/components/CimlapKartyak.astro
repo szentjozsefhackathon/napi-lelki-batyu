@@ -2,7 +2,7 @@
 /**
  * CimlapKartyak.astro - a címlap alján megjelenő, "ízelítő" méretű kártyák
  * rácsa (lásd a SEO-terv "A címlap kártyái" szakaszát): KAPP, breviar.sk,
- * Szent József Hackathon, fejlesztői API, kapcsolódó projektek, RSS,
+ * Szent József Hackathon, fejlesztői API, kapcsolódó projektek,
  * nyomtatás. Mindegyik pár mondat + egy "foot" rész - a címlap főszereplője
  * a napi ige marad, ezek csak utána jönnek, és kulcsszavakat/bizalmi
  * jelzéseket (E-E-A-T) visznek természetes szövegben.
@@ -90,18 +90,6 @@ const kappIos = "https://apps.apple.com/us/app/kapp-mkpk/id6447632466";
       <a href="https://papima.hu/">papima.hu</a> - imádkozzunk papjainkért
     </p>
     <footer class="kartya-foot"><a href={hackathonGithub}>Projektjeink a GitHub-on</a></footer>
-  </article>
-
-  <article class="kartya">
-    <h2>Kövesd RSS-en</h2>
-    <p>
-      Minden napra az aktuális szentírási részek - add hozzá a napi
-      igét az RSS-olvasódhoz, vagy használd közvetlenül a JSON API-t. A
-      feedben a nap liturgikus színe és az első ünneplés teljes,
-      kinyitott olvasmányai megvannak, nem csak rövid idézet - a
-      további ünneplésekre talál linket.
-    </p>
-    <footer class="kartya-foot"><a href={`${base}rss.xml`}>RSS-feed</a></footer>
   </article>
 
   <article class="kartya">

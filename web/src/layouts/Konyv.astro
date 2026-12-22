@@ -89,7 +89,6 @@ const jsonLdLista = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
     {noindex && <meta name="robots" content="noindex" />}
     <link rel="canonical" href={kanonikusUrl} />
     <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
-    <link rel="alternate" type="application/rss+xml" title="Napi Lelki Batyu - napi evangélium" href={`${base}rss.xml`} />
 
     <meta property="og:type" content={ogTipus} />
     <meta property="og:site_name" content="Napi Lelki Batyu" />
@@ -155,11 +154,17 @@ const jsonLdLista = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
       //  - a[data-ma-utvonal="/x/"] -> ÉÉÉÉ-HH-NN/x/
       //  - a[data-ma-horgony] -> #nap-ÉÉÉÉ-HH-NN, csak ha az oldalon van ilyen sor (alapból rejtett)
       import { datumFeloldasa } from "../lib-client/datumParam";
+      import { frissitEvKulon } from "../lib-client/evKulon";
       const base = import.meta.env.BASE_URL;
       const iso = datumFeloldasa(null);
       document.querySelectorAll<HTMLAnchorElement>("a[data-ma-utvonal]").forEach((a) => {
         a.href = `${base}${iso}${a.dataset.maUtvonal ?? "/"}`;
       });
+      // "Idei év" linkek: a böngésző évéhez igazított évszámos fájl (pl. 2027.json)
+      document.querySelectorAll<HTMLAnchorElement>("a[data-ma-ev]").forEach((a) => {
+        a.href = `${base}${iso.slice(0, 4)}${a.dataset.maEv ?? ""}`;
+      });
+      frissitEvKulon(document);
       document.querySelectorAll<HTMLAnchorElement>("a[data-ma-horgony]").forEach((a) => {
         const id = `nap-${iso}`;
         if (document.getElementById(id)) {
