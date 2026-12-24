@@ -6827,6 +6827,22 @@
         "igenaptarId": "NAB06",
         "name": "Virágvasárnap - ünnepi mise",
         "parts": [
+            {
+                "short_title": "szertartás",
+                "sharedRef": "Virágvasárnap: barkaszentelés és körmenet"
+            },
+            {
+                "short_title": "szertartás",
+                "sharedRef": "Virágvasárnap: a bevonulás evangéliuma (B év)"
+            },
+            {
+                "short_title": "szertartás",
+                "sharedRef": "Virágvasárnap: a körmenet és énekei"
+            },
+            {
+                "short_title": "szertartás",
+                "sharedRef": "Virágvasárnap: ünnepélyes vagy egyszerű bevonulás"
+            },
             [
                 {
                     "short_title": "kezdőének",
@@ -7024,6 +7040,22 @@
     "HUS01v": {
         "name": "Húsvétvasárnap, Urunk feltámadásának ünnepe - Húsvéti vigília",
         "parts": [
+            {
+                "short_title": "szertartás",
+                "sharedRef": "Fényünnepség: tűzszentelés és a húsvéti gyertya előkészítése"
+            },
+            {
+                "short_title": "szertartás",
+                "sharedRef": "Körmenet a húsvéti gyertyával"
+            },
+            {
+                "short_title": "szertartás",
+                "sharedRef": "Húsvéti örömének"
+            },
+            {
+                "short_title": "szertartás",
+                "sharedRef": "Az igeliturgia bevezetése"
+            },
             [
                 {
                     "short_title": "olvasmány",
@@ -7056,6 +7088,10 @@
                 "responseRef": null,
                 "alleluiaValasz": false
             },
+            {
+                "short_title": "szertartás",
+                "sharedRef": "Könyörgés az első olvasmány után"
+            },
             [
                 {
                     "short_title": "olvasmány",
@@ -7087,6 +7123,10 @@
                 "alleluiaValasz": false
             },
             {
+                "short_title": "szertartás",
+                "sharedRef": "Könyörgés a második olvasmány után"
+            },
+            {
                 "short_title": "olvasmány",
                 "ref": "Kiv 14,5-31.15,1",
                 "teaser": "Izrael fiai átvonultak a száraz tengerfenéken.",
@@ -7107,6 +7147,10 @@
                 "response": "Énekeljünk az <u>Ú</u>rnak, * mert d<u>i</u>csőség övezi.",
                 "responseRef": null,
                 "alleluiaValasz": false
+            },
+            {
+                "short_title": "szertartás",
+                "sharedRef": "Könyörgés a harmadik olvasmány után"
             },
             {
                 "short_title": "olvasmány",
@@ -7130,6 +7174,10 @@
                 "alleluiaValasz": false
             },
             {
+                "short_title": "szertartás",
+                "sharedRef": "Könyörgés a negyedik olvasmány után"
+            },
+            {
                 "short_title": "olvasmány",
                 "ref": "Iz 55, 1-11",
                 "teaser": "Gyertek hozzám, és élni fog lelketek. Örök szövetséget kötök veletek.",
@@ -7148,6 +7196,10 @@
                 "response": "Örömmel meríts<u>e</u>tek vizet * az üdvösség forrásaib<u>ó</u>l.",
                 "responseRef": null,
                 "alleluiaValasz": false
+            },
+            {
+                "short_title": "szertartás",
+                "sharedRef": "Könyörgés az ötödik olvasmány után"
             },
             {
                 "short_title": "olvasmány",
@@ -7171,11 +7223,27 @@
                 "alleluiaValasz": false
             },
             {
+                "short_title": "szertartás",
+                "sharedRef": "Könyörgés a hatodik olvasmány után"
+            },
+            {
                 "short_title": "olvasmány",
                 "ref": "Ez 36, 16-17a. 18-28",
                 "teaser": "Akkor majd tiszta vizet hintek rátok, és új szívet adok nektek.",
                 "title": "OLVASMÁNY Ezekiel próféta könyvéből",
                 "text": "Az Úr szózatot intézett hozzám: „Emberfia, Izrael háza a saját földjén lakott, de beszennyezte életmódjával és tetteivel. Ekkor rájuk zúdítottam haragomat a vér miatt, amelyet ontottak az országban, és a bálványok miatt, amelyekkel tisztátalanná tették azt. Szétszórtam őket a népek közé, és szétszélesztettem az országokban. Életmódjuk és tetteik szerint ítélkeztem fölöttük. A népek között, ahova kerültek, megszentségtelenítették szent nevemet, hiszen azt mondják róluk: Ez az Úr népe, az ő földjéről jöttek ki. De tekintettel voltam szent nevemre, amelyet Izrael háza megszentségtelenített a népek között, ahová került. Ezért mondd meg Izrael házának: Ezt mondja az Úr, az Isten: Nem miattatok teszem ezt, Izrael háza, hanem szent nevemért, amelyet megszentségtelenítettetek a népek között, amelyek közé kerültetek. Szentté teszem nagy nevemet, amelyet gyalázat ért a népek között, amelyet megszentségtelenítettetek közöttük. Akkor majd megtudják a népek, hogy én vagyok az Úr – mondja az Úr, az Isten – amikor a szemük láttára megmutatom rajtatok, hogy szent vagyok.<br>Kihozlak titeket a népek közül, összegyűjtelek minden országból, és visszaviszlek saját földetekre. Akkor majd tiszta vizet hintek rátok, hogy megtisztuljatok minden tisztátalanságtól, s minden bálványtól megtisztítalak benneteket.<br>Új szívet adok nektek, és új lelket oltok belétek, kiveszem testetekből a kőszívet, és hússzívet adok nektek. Az én lelkemet oltom belétek, és gondoskodom róla, hogy parancsaim szerint éljetek, és szemetek előtt tartsátok törvényeimet, és hozzájuk igazodjatok. Abban az országban laktok majd, amelyet atyáitoknak adtam, s az én népem lesztek, én meg a ti Istenetek leszek.”"
+            },
+            {
+                "short_title": "szertartás",
+                "sharedRef": "Könyörgés a hetedik olvasmány után"
+            },
+            {
+                "short_title": "szertartás",
+                "sharedRef": "Dicsőség"
+            },
+            {
+                "short_title": "könyörgés",
+                "text": "Istenünk, te ezt a szent húsvéti éjszakát\nUrunk feltámadásának fényével beragyogod.\nKérünk, éleszd föl Egyházadban\naz istengyermekség lelkét,\nhogy akik testben és lélekben megújultak,\ntiszta szívvel szolgáljanak neked.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké."
             },
             {
                 "short_title": "szentlecke",
@@ -7206,6 +7274,18 @@
                 "ending": "Ezek az evangélium igéi."
             },
             {
+                "short_title": "szertartás",
+                "sharedRef": "A keresztség liturgiája"
+            },
+            {
+                "short_title": "szertartás",
+                "sharedRef": "A víz megáldása"
+            },
+            {
+                "short_title": "szertartás",
+                "sharedRef": "A keresztségi fogadás megújítása"
+            },
+            {
                 "short_title": "felajánló könyörgés",
                 "text": "Kérünk, Urunk, Istenünk,\nfogadd el néped könyörgését és bemutatott adományait,\nhogy a húsvéti misztériumokba beavatva gyógyulást nyerjünk,\nés eljussunk az örök életre.\nKrisztus, a mi Urunk által."
             },
@@ -7221,6 +7301,10 @@
             {
                 "short_title": "áldozás utáni könyörgés",
                 "text": "Kérünk, Urunk, Istenünk,\náraszd szívünkbe szereteted Szentlelkét,\nhogy akiket húsvéti szentségeiddel tápláltál,\nazoknak szívét forrassza eggyé atyai jóságod.\nKrisztus, a mi Urunk által."
+            },
+            {
+                "short_title": "szertartás",
+                "sharedRef": "Elbocsátás"
             }
         ],
         "igenaptarId": "HUS01v"

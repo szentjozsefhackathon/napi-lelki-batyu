@@ -282,7 +282,7 @@
         },
         "short_title": {
           "type": ["string", "null"],
-          "description": "Rövid cím (olvasmány, zsoltár, evangélium, stb.)"
+          "description": "Rövid cím (olvasmány, zsoltár, evangélium, szertartás, stb.)"
         },
         "title": {
           "type": ["string", "null"],

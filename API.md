@@ -263,7 +263,7 @@ Az ünnephez tartozó olvasmányrészek (evangélium, szentlecke, zsoltár, stb.
 [
   {
     "type": "object",                          // Típus: "object" vagy "array"
-    "short_title": "evangélium",               // Rész típusa: evangélium, olvasmány, szentlecke, zsoltár, passió
+    "short_title": "evangélium",               // Rész típusa: evangélium, olvasmány, szentlecke, zsoltár, passió, szertartás stb.
     "title": "EVANGÉLIUM Máté 1:1-17",        // Rész címe
     "ref": "Mt 1:1-17",                       // Bibliográfiai referencia
     "teaser": "Jézus Krisztus nemzetségtáblázata...",  // Rövid kivonat az elején
@@ -359,6 +359,16 @@ Az ünnephez tartozó olvasmányrészek (evangélium, szentlecke, zsoltár, stb.
     ott annyi külön tétel van, ahány a választható prefáció (alternatíva-lista).
   - Ha egy napon két prefáció közül lehet választani, az alternatíva-lista (két part egy
     tömbben), mint más alternatíváknál.
+- **`szertartás`**: a rendhagyó napok saját szertartási szövege a Misekönyvből (hamvazás,
+  barkaszentelés, gyertyaszentelés, a papi ígéretek megújítása, lábmosás, hódolat a kereszt előtt,
+  a húsvéti vigília részei stb.). Mezői: `title` (mindig kitöltött, ezt érdemes fejlécnek
+  kiírni, mint az `info`-nál) és `text`. A `parts`-ban a liturgia szerinti helyén áll, egy napon
+  több is lehet. Aki nem akarja megjeleníteni, a `short_title` alapján kihagyhatja.
+  A `text` egyszerű HTML: `<i>` = rubrika (a könyvben piros), `<b>` = alcím, `<br>` = sortörés,
+  két `<br>` egymás után = új bekezdés.
+- **`egyetemes könyörgések` nagypénteken**: a tíz ünnepélyes könyörgés egyetlen `text`, a fenti
+  jelöléssel; `intro`, `prayers` és `outro` itt nincs.
+- **`title`**: a kulcs minden részen ott van, de lehet `null` (pl. `könyörgés`, `zsoltár`).
 - **`egyetemes könyörgések`**: a lapos `text` mező mellett (visszafelé kompatibilitásért) a
   szerkezetes forrás is megvan: `title` (a könyörgés-csoport neve), `intro` (a pap bevezetője),
   `prayers` (a számozott kérések tömbje, "Hívek: ..." válasz nélkül - az mindig ugyanaz a fixen

@@ -27,6 +27,9 @@ def main (celebration: Dict[str, Any]) -> str:
         error_handler.error(str(e))
         return "default"
     try:
+        ##### Húsvéti vigília: a keresztségi fogadás megújítása áll a helyén (Misekönyv)
+        if "húsvéti vigília" in str(name).lower():
+            return credotypes["nincs"]
         ##### Amikor biztosan van
         if (
                 ##### Karácsony és Évközi minden vasárnap

@@ -33,6 +33,8 @@ from .data_transformer import sameSaint
 # A Mise nézeten megjelenő tételek short_title-jei - lásd a web/src/lib/
 # parts.ts MISE_TETELEK listáját, ez a Python-oldali megfelelője (a két
 # oldal szándékosan nem oszt meg kódot, de a listának egyeznie kell).
+# Kivétel a "szertartás" (hamvazás, lábmosás stb.): itt nem szerepel, mert ez a
+# lista más napra átvihető tételeké, a szertartás pedig csak a saját napjáé.
 MISE_TETELEK = [
     'kezdőének', 'könyörgés', 'felajánló könyörgés',
     'prefáció', 'áldozási ének', 'áldozás utáni könyörgés',

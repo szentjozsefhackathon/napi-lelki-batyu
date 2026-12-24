@@ -615,6 +615,66 @@ code {
   color: var(--rubrika);
 }
 
+/* --- Szertartások (hamvazás, szent három nap stb.) a misekönyv szerint: a
+   címek középen, feketén; a rubrika (<i>) piros, nem dőlt; a szereplők és a
+   felsorolás számai külön hasábban. Lásd szoveg.ts szertartasHtml(). --- */
+
+.szertartas .tetel-fejlec {
+  justify-content: center;
+  text-align: center;
+  color: var(--tinta);
+}
+
+.szertartas i {
+  font-style: normal;
+  color: var(--rubrika);
+}
+
+.szert-blokk {
+  margin-bottom: var(--ter-m);
+}
+
+.szert-alcim {
+  margin: var(--ter-m) 0 var(--ter-s);
+  text-align: center;
+  font-size: 1em;
+  font-weight: 600;
+  text-transform: uppercase;
+  break-after: avoid;
+}
+
+.szert-behuzott {
+  text-indent: 1.5em;
+}
+
+.szert-szam {
+  text-align: center;
+}
+
+/* A dallam jelzése a sor jobb szélén, mint a könyvben. */
+.szert-dallamos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  column-gap: 1em;
+}
+
+.szert-sor {
+  display: grid;
+  grid-template-columns: 6em 1fr;
+  column-gap: 0.5em;
+}
+
+.szert-szamozott {
+  grid-template-columns: 1.2em 1fr;
+}
+
+@media (max-width: 600px) {
+  .szert-sor:not(.szert-szamozott) {
+    grid-template-columns: 4.6em 1fr;
+  }
+}
+
 /* --- Prefáció-választó (T-4): több prefáció közül választani kell. A címek
    egymás alatt, tétel-fejléc stílusban; a kiválasztott piros, a többi
    szürke, pöttyözött aláhúzással (kattintható); köztük a szokásos piros

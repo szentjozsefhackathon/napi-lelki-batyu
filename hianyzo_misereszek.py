@@ -16,7 +16,8 @@ Mi számít hiánynak:
   össze, de könyörgésnek csak a szent saját könyörgése számít (megemlékezésnél is).
 - Vasárnap és főünnepen két olvasmány kell az evangélium előtt.
 - "könyörgés a népért" csak nagyböjt vasárnapjain kötelező.
-- Nagypénteken és nagyszombaton nincs mise; a húsvéti vigíliának nincs kezdőéneke.
+- Nagypénteken és nagyszombaton nincs mise; a húsvéti vigíliának nincs kezdőéneke,
+  a krizmaszentelési misének nincs egyetemes könyörgése (Misekönyv).
 """
 import argparse
 import json
@@ -104,6 +105,8 @@ def hianyzo_reszek(cel: Dict[str, Any]) -> Tuple[str, ...]:
         kellenek.discard("könyörgés a népért")
     if "Húsvéti vigília" in cel.get("name", ""):
         kellenek.discard("kezdőének")
+    if "krizmaszentelési" in cel.get("name", "").lower():
+        kellenek.discard("egyetemes könyörgések")
 
     hianyzik = []
     for resz, cimek in RESZEK.items():

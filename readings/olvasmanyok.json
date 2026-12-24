@@ -20352,6 +20352,10 @@
                 "text": "A hegyi beszédben Jézus így szólt tanítványaihoz:<br>\nVigyázzatok! Jótetteitekkel ne hivalkodjatok az emberek előtt, mert így a mennyei Atyától nem kaptok értük jutalmat. Amikor tehát alamizsnát osztasz, ne kürtöltess magad előtt, mint a képmutatók teszik a zsinagógákban és az utcákon, hogy dicsérjék őket az emberek! Bizony mondom nektek, ezzel már meg is kapták jutalmukat. Amikor te adsz alamizsnát, ne tudja bal kezed, mit cselekszik a jobb kezed, hogy adományod rejtekben legyen, és akkor Atyád jutalmaz meg érte, aki lát téged a rejtekben is.<br>\nAmikor pedig imádkoztok, ne legyetek olyanok, mint a képmutatók, akik szeretnek az emberek szeme láttára a zsinagógákban és az utcasarkokon állva imádkozni! Bizony mondom nektek, már meg is kapták jutalmukat. Amikor imádkozol, menj be a szobádba, és zárt ajtó mögött, a rejtekben imádkozzál Atyádhoz! Atyád, aki a rejtekben is lát, megfizet neked.<br>\nAmikor böjtöltök, ne legyetek mogorvák, mint a képmutatók! Keserű arcot mutatnak, hogy az emberek meglássák rajtuk a böjtölést. Bizony mondom nektek, ezzel már meg is kapták jutalmukat. Amikor te böjtölsz, illatosítsd be hajadat és mosd meg arcodat, hogy az emberek ne vegyék észre böjtölésedet, csak Atyád, aki a rejtekben jelen van! Atyád, aki a rejtekben is lát, megfizet neked.",
                 "ending": "Ezek az evangélium igéi."
             },
+            {
+                "short_title": "szertartás",
+                "sharedRef": "A hamu megáldása és a hamvazás"
+            },
             [
                 {
                     "short_title": "egyetemes könyörgések",
@@ -23309,6 +23313,10 @@
                 "text": "Abban az időben:<br>Jézus elment Názáretbe, ahol nevelkedett. Egyik szombaton szokása szerint elment a zsinagógába, és ott felolvasásra jelentkezett. Izajás próféta tekercsét adták oda neki. Amikor szétbontotta a tekercset, éppen arra a helyre talált, ahol a következők álltak:<br><quote>Az Úr Lelke van rajtam,<br>mert az Úr fölkent engem,<br>hogy örömhírt hozzak a szegényeknek.<br>Azért küldött engem,<br>hogy szabadulást hirdessek a raboknak,<br>és látást a vakoknak,<br>hogy szabadon bocsássam a letiportakat,<br>és hirdessem az Úr kegyelmi esztendejét.<br></quote>Jézus összecsavarta a tekercset, visszaadta a zsinagógaszolgának és leült. A zsinagógában minden szem rászegeződött. Akkor elkezdte kifejteni nekik: „Ma a ti fületek hallatára teljesedett be ez az Írás.”"
             },
             {
+                "short_title": "szertartás",
+                "sharedRef": "A papi ígéretek megújítása"
+            },
+            {
                 "short_title": "felajánló könyörgés",
                 "text": "Kérünk, Urunk, Istenünk, hogy ennek az áldozatnak ereje\ntörölje le rólunk jóságosan mindazt, ami régi,\nés növelje bennünk, ami új és üdvösséges.\nKrisztus, a mi Urunk által."
             },
@@ -23384,12 +23392,24 @@
                 "ending": "Ezek az evangélium igéi."
             },
             {
+                "short_title": "szertartás",
+                "sharedRef": "A lábmosás szertartása"
+            },
+            {
+                "short_title": "szertartás",
+                "sharedRef": "Az adományok körmenete"
+            },
+            {
                 "short_title": "felajánló könyörgés",
                 "text": "Kérünk, Urunk, Istenünk:\nsegíts, hogy méltón ünnepeljük ezeket a szent titkokat,\nmert valahányszor ennek az áldozatnak emlékét megüljük,\na megváltás műve valósul meg bennünk.\nKrisztus, a mi Urunk által."
             },
             {
                 "short_title": "prefáció",
                 "sharedRef": "Prefáció a Legszentebb Oltáriszentségről I."
+            },
+            {
+                "short_title": "szertartás",
+                "sharedRef": "Az I. Eukarisztikus ima saját részei"
             },
             {
                 "short_title": "áldozási ének",
@@ -23399,6 +23419,10 @@
             {
                 "short_title": "áldozás utáni könyörgés",
                 "text": "Kérünk, mindenható Istenünk,\nhogy amint most az utolsó vacsora táplálékával megerősítesz minket,\ntégy egykor szent Fiad örök lakomájának részesévé.\nKrisztus, a mi Urunk által."
+            },
+            {
+                "short_title": "szertartás",
+                "sharedRef": "Az Oltáriszentség átvitele"
             }
         ]
     },
@@ -23406,6 +23430,10 @@
         "igenaptarId": "NAB065Pentek",
         "name": "Nagypéntek",
         "parts": [
+            {
+                "short_title": "szertartás",
+                "sharedRef": "Nagypénteki bevezető szertartás"
+            },
             [
                 {
                     "short_title": "könyörgés",
@@ -23416,6 +23444,10 @@
                     "text": "Istenünk, te az ősbűnnek az egész emberi nemre átszálló örökségét,\na halált legyőzted szent Fiadnak,\na mi Urunk, Jézus Krisztusnak szenvedésével.\nAdd, hogy mi, akik hozzá hasonlókká váltunk,\nmiként emberi természetünk révén hordozzuk a földi ember képét,\núgy kegyelmétől megszentelve\na mennyei ember képét is hordozhassuk.\nKrisztus, a mi Urunk által.\nH.: Ámen."
                 }
             ],
+            {
+                "short_title": "szertartás",
+                "sharedRef": "I. rész: Igeliturgia"
+            },
             {
                 "short_title": "olvasmány",
                 "ref": "Iz 52,13-53,12",
@@ -23453,8 +23485,29 @@
                 "ending": null
             },
             {
+                "short_title": "egyetemes könyörgések",
+                "title": "Egyetemes könyörgések",
+                "text": "10. <i>Az igeliturgiát befejezik az Egyetemes könyörgések, mégpedig a következőképpen: A pap – aszerint, hogy hol alkalmasabb – a papi szék előtt, vagy az ambón, vagy az oltárnál állva összetett kézzel mondja a könyörgés felhívó részét, amely kifejezi a könyörgés szándékát. Ez után a felhívó rész után egy kis ideig mindenki csendben imádkozik, majd a pap kitárt karral elmondja magát a könyörgést. A hívek a könyörgés egész ideje alatt térdelhetnek vagy állhatnak.</i><br>\n<br>\n11. <i>Püspöki konferenciák előírhatják a nép akklamációját a pap könyörgése előtt, és arról is dönthetnek, hogy megmaradjon-e a diakónus hagyományos felszólítása a letérdelésre és csendes imádkozásra:</i> Boruljunk térdre! – Álljatok fel!<br>\n<br>\n12. <i>Súlyos szükség esetén a helyi főpásztor megengedheti vagy elrendelheti, hogy még más különleges szándékokat is kapcsoljanak az Egyetemes könyörgésekhez.</i><br>\n<br>\n13. <i>A misekönyvben található alábbi könyörgésekből a pap kiválaszthatja azokat, amelyek a helyi körülményeknek leginkább megfelelnek; de meg kell tartani az Egyetemes könyörgésekre megállapított sorrendet. (Vö. Misekönyv, Általános rendelkezések,</i> 46).<br>\n<br>\n<b>I. AZ ANYASZENTEGYHÁZÉRT</b><br>\nAz Isten Egyházáért imádkozzunk, testvérek,<br>\nhogy Urunk, Istenünk vezesse békében, növelje egységben,<br>\ns az egész világon tartsa meg épségben,<br>\nés adja meg nekünk, hogy békés nyugalomban éljünk, és dicsőíthessük a mindenható Atyaistent!<br>\n<br>\n<i>Csendben imádkoznak, majd a pap folytatja:</i><br>\n<br>\nMindenható, örök Isten,<br>\nte örök dicsőségedet Krisztus Urunkban minden népnek megmutattad:<br>\nőrizd meg a megváltás művét,<br>\nhogy Egyházad az egész világon elterjedjen,<br>\nés állhatatos hittel kitartson neved megvallásában.<br>\nKrisztus, a mi Urunk által.<br>\n<i>H.:</i> Ámen.<br>\n<br>\n<b>II. A PÁPÁÉRT</b><br>\nA Szentatyáért, <i>N.</i> pápáért imádkozzunk, testvérek,<br>\naz Úristen kiváltságos helyre emelte őt a püspöki rendben.<br>\nAz Egyház javára tartsa meg jó egészségben és erőben,<br>\nhogy tovább kormányozhassa Isten szent népét.<br>\n<br>\n<i>Csendben imádkoznak, majd a pap folytatja:</i><br>\n<br>\nMindenható, örök Isten,<br>\nte irányítasz mindent a világon:<br>\nhallgasd meg irgalmasan könyörgésünket,<br>\nés tartsd meg kegyesen Szentatyánkat;<br>\nsegíts, hogy a keresztény nép gondviselésed kormányzásával<br>\nennek a pápának vezetése alatt<br>\ngyarapodjék hitben és érdemekben.<br>\nKrisztus, a mi Urunk által.<br>\n<i>H.:</i> Ámen.<br>\n<br>\n<b>III. A PAPSÁGÉRT ÉS A HÍVEKÉRT</b><br>\nMost <i>N.</i> püspökünkért és minden püspökért,<br>\naz áldozópapokért, a szerpapokért és az Egyházban szolgálatot teljesítő<br>\nhívekért imádkozzunk, testvérek,<br>\n– valamint Isten egész népéért.<br>\n<br>\n<i>Csendben imádkoznak, majd a pap folytatja:</i><br>\n<br>\nMindenható, örök Isten,<br>\nSzentlelked megszenteli és vezeti Egyházad minden tagját:<br>\nhallgass meg minket,<br>\namikor a papságért és az összes hívekért hozzád esedezünk,<br>\nhogy kegyelmed segítségével<br>\nmindnyájan hűségesen szolgáljunk néked.<br>\nKrisztus, a mi Urunk által.<br>\n<i>H.:</i> Ámen.<br>\n<br>\n<b>IV. A KERESZTELENDŐKÉRT</b><br>\nA keresztség előtt állókért imádkozzunk, testvérek:<br>\naz Úristen nyissa meg szívüket, és tárja fel előttük a kegyelem kapuját,<br>\nhogy újjászületve a keresztség vizében, bűneik bocsánatát elnyerjék,<br>\nés immár ők is a mi Urunk Jézus Krisztusban éljenek.<br>\n<br>\n<i>Csendben imádkoznak, majd a pap folytatja:</i><br>\n<br>\nMindenható, örök Isten,<br>\nEgyházadat mindig új tagokkal gyarapítod:<br>\nnöveld a keresztelendőkben a hitet és igazságaid megértését;<br>\nadd, hogy a keresztség vizében újjászületve<br>\ngyermekeid közé kerüljenek.<br>\nKrisztus, a mi Urunk által.<br>\n<i>H.:</i> Ámen.<br>\n<br>\n<b>V. A KERESZTÉNYEK EGYSÉGÉÉRT</b><br>\nMost imádkozzunk összes testvéreinkért, akik Krisztusban hisznek,<br>\nhogy Urunk és Istenünk őket igaz tetteik útján<br>\n<i>–</i> az egyetlen Egyházba gyűjtse össze, és őrizze.<br>\n<br>\n<i>Csendben imádkoznak, majd a pap folytatja:</i><br>\n<br>\nMindenható, örök Isten,<br>\nami szétszóródott, te összegyűjtöd,<br>\nés amit összegyűjtöttél, megőrzöd:<br>\ntekints kegyesen Fiad nyájára, és add,<br>\nhogy a hit osztatlan épsége és a szeretet köteléke egyesítse azokat,<br>\nakiket megszentelt az egy keresztség.<br>\nKrisztus, a mi Urunk által.<br>\n<i>H.:</i> Ámen.<br>\n<br>\n<b>VI. A ZSIDÓKÉRT</b><br>\nA zsidókért is imádkozzunk, testvérek,<br>\nhogy azok, akikhez előbb szólott Urunk Istenünk, őt egyre jobban szeressék,<br>\n<i>–</i> és állhatatosan őrizzék a szövetségi hűséget.<br>\n<br>\nCsendben imádkoznak, majd a pap folytatja:<br>\n<br>\nMindenható, örök Isten,<br>\nte ígéreteidet Ábrahámnak és utódainak adtad:<br>\nhallgasd meg kegyesen Egyházad könyörgését,<br>\nhogy az Ószövetség választott népe eljuthasson<br>\na megváltás teljességére.<br>\nKrisztus, a mi Urunk által.<br>\n<i>H.:</i> Ámen.<br>\n<br>\n<b>VII. AZOKÉRT, AKIK NEM HISZNEK KRISZTUSBAN</b><br>\nMost azokért imádkozzunk, akik nem hisznek Krisztusban!<br>\nA Szentlélek világossága töltse el őket,<br>\n<i>–</i> hogy megtalálják ők is az üdvösség útját.<br>\n<br>\n<i>Csendben imádkoznak, majd a pap folytatja:</i><br>\n<br>\nMindenható, örök Isten,<br>\nadd, hogy azok, akik még nem hisznek Krisztusban,<br>\nőszinte szívvel járjanak előtted, és találják meg az igazságot;<br>\nmi pedig a kölcsönös szeretetben mindig előbbre haladjunk,<br>\nés isteni életed titkának mélyebb megértésére vágyakozva<br>\ntökéletesebb tanúságot tegyünk a világban isteni szeretetedről.<br>\nKrisztus, a mi Urunk által.<br>\n<i>H.:</i> Ámen.<br>\n<br>\n<b>VIII. AZOKÉRT, AKIK NEM HISZNEK ISTENBEN</b><br>\nMost azokért imádkozzunk, akik nem hisznek Istenben,<br>\nhogy őszinte szívvel az igazságot keresve<br>\n– megtalálják Istent, és kegyelmével eljussanak hozzá!<br>\n<br>\n<i>Csendben imádkoznak, majd a pap folytatja:</i><br>\n<br>\nMindenható, örök Isten,<br>\nte úgy alkottál meg minden embert,<br>\nhogy vágyakozó szívvel keressen téged,<br>\nés csak benned találja meg nyugalmát:<br>\nkérünk, add, hogy az emberek minden akadály ellenére<br>\nörömmel valljanak igaz Istennek és az emberi nem Atyjának,<br>\nés mindenki felismerje atyai jóságod jeleit,<br>\nvalamint híveid jótetteinek tanúságtételét.<br>\nKrisztus, a mi Urunk által.<br>\n<i>H.:</i> Ámen.<br>\n<br>\n<b>IX. A VILÁGI VEZETŐKÉRT</b><br>\nAz államfőkért és a hatóságokért imádkozzunk, testvérek:<br>\naz Úristen irányítsa értelmüket és szívüket,<br>\n<i>–</i> hogy szándéka szerint szolgálják mindenki szabadságát és az áldott békét.<br>\n<i>Csendben imádkoznak, majd a pap folytatja:</i><br>\n<br>\nMindenható, örök Isten,<br>\nkezedben van az emberek sorsa és megszabod a népek jogait:<br>\ntekints kegyesen azokra, akik fölöttünk hatalmat gyakorolnak,<br>\nés add, hogy az igazi békesség,<br>\na vallás szabadsága és a népek jóléte<br>\nmegvalósuljon az egész világon.<br>\nKrisztus, a mi Urunk által.<br>\n<i>H.:</i> Ámen.<br>\n<br>\n<b>X. A SZENVEDŐKÉRT</b><br>\n<br>\nMost azért imádkozzunk, kedves testvéreim, a mindenható Istenhez,<br>\nhogy tisztítsa meg a világot minden tévelytől,<br>\na betegséget tartsa távol tőlünk,<br>\naz éhínséget űzze el,<br>\na börtönöket nyissa meg,<br>\na bilincseket oldja fel,<br>\naz utazóknak adjon biztonságot és szerencsés érkezést,<br>\n– a betegeknek gyógyulást, a haldoklóknak pedig örök életet.<br>\n<br>\n<i>Csendben imádkoznak, majd a pap folytatja:</i><br>\n<br>\nMindenható, örök Isten, szomorúak vigasztalója,<br>\nbajbajutottak erőssége:<br>\njusson el hozzád könyörgésünk,<br>\namikor a sokféle bajból hozzád kiáltunk:<br>\nérezzük mindnyájan boldog örömmel,<br>\nhogy a megpróbáltatások idején velünk van irgalmas jóságod.<br>\nKrisztus, a mi Urunk által.<br>\n<i>H.:</i> Ámen."
+            },
+            {
+                "short_title": "szertartás",
+                "sharedRef": "II. rész: Hódolat a szent kereszt előtt"
+            },
+            {
+                "short_title": "szertartás",
+                "sharedRef": "Énekek a szent kereszt tisztelete közben"
+            },
+            {
+                "short_title": "szertartás",
+                "sharedRef": "III. rész: Szentáldozás"
+            },
+            {
                 "short_title": "áldozás utáni könyörgés",
                 "text": "Könyörögjünk!\nMindenható, örök Isten,\nte Jézus Krisztusnak áldott halálával és feltámadásával\nmegváltottál minket.\nŐrizd meg bennünk irgalmad művét,\nhogy ebben a szent misztériumban részesedve,\nneked szentelt áldozat legyen egész életünk.\nKrisztus, a mi Urunk által.\nH.: Ámen."
+            },
+            {
+                "short_title": "könyörgés a népért",
+                "text": "Mennyei Atyánk, szent Fiad halálát a te néped\nsaját feltámadásának reményében ünnepelte.\nKérünk, áradjon népedre bőséges áldásod,\nnyerjen bocsánatot, részesüljön vigasztalásban,\nszent hite növekedjék, és jusson el az örök üdvösségre.\nKrisztus, a mi Urunk által."
             }
         ]
     },

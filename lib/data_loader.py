@@ -457,6 +457,7 @@ def loadLocalSolemnities(year: int) -> Dict[str, Dict[str, Any]]:
 MEGOSZTOTT_KATALOGUS_FAJLOK = {
     "egyetemes könyörgések": "egyetemes_konyorgesek.json",
     "prefáció": "prefaciok.json",
+    "szertartás": "szertartasok.json",
 }
 
 # short_title -> a katalógus-blokkból átmásolt mezők. Az egyetemes
@@ -465,6 +466,7 @@ MEGOSZTOTT_KATALOGUS_FAJLOK = {
 _KATALOGUS_MEZOK = {
     "egyetemes könyörgések": ("title", "intro", "prayers", "outro"),
     "prefáció": ("title", "subtitle", "page", "usage", "text"),
+    "szertartás": ("title", "text"),
 }
 _CSAK_KITOLTOTT_MEZOK = {"prefáció"}
 

@@ -70,8 +70,10 @@ export function valtozatOka(valtozat: PartAdat): string | null {
   return valtozat.cause ?? null;
 }
 
-/** A Mise nézeten megjelenő tételek short_title-jei, a könyvbeli sorrendben. */
+/** A Mise nézeten megjelenő tételek short_title-jei, a könyvbeli sorrendben.
+ *  A "szertartás" (hamvazás, lábmosás stb.) helyét mindig a `parts` adja. */
 export const MISE_TETELEK = [
+  "szertartás",
   "kezdőének",
   "könyörgés",
   "felajánló könyörgés",
@@ -109,9 +111,18 @@ function szures(parts: Part[] | undefined, cimek: readonly string[]): Part[] {
   });
 }
 
+/** Nagypéntek egyetemes könyörgései: a misekönyv saját szövege, rubrikákkal
+ *  (nincs `intro`/`prayers`), ezért szertartásként jelenik meg. */
+export function szertartasosKonyorgesek(p: Part): boolean {
+  const v = vezetoValtozat(p);
+  return partCime(p) === HIVEK_KONYORGESE_CIM && Boolean(v.text) && !v.intro && !v.prayers?.length;
+}
+
 /** A Mise nézethez tartozó részek, eredeti sorrendben megtartva. */
 export function miseReszek(parts: Part[] | undefined): Part[] {
-  return szures(parts, MISE_TETELEK);
+  return (parts ?? []).filter(
+    (p) => szures([p], MISE_TETELEK).length > 0 || szertartasosKonyorgesek(p),
+  );
 }
 
 /** A Mise nézet egy tétele: a szent sajátja (`misek: null`), vagy egy közös

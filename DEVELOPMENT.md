@@ -35,6 +35,8 @@ napi-lelki-batyu/
 │   ├── prefaciok.json                      # Közös prefáció-katalógus (T-5, #69): a prefációk
 │   │                                        # egyetlen helyen, cím szerint; a readings/*.json-ban
 │   │                                        # csak {"short_title": "prefáció", "sharedRef": "<cím>"}
+│   ├── szertartasok.json                   # Közös szertartás-katalógus: a szent három nap, a hamvazás,
+│   │                                        # a virágvasárnap és a gyertyaszentelő szövegei
 │   └── errors.txt                          # Feldolgozási hibák napló
 │
 ├── static/                       # A "nagy" generált JSON (commitolt build-eredmény) +
@@ -277,6 +279,16 @@ A katalógus 51 tétele a `prefaciok.pdf`-ből (A mise rendje, az állandó
 prefációk) került be egyszeri importtal; a kulcs/cím és a `page` a PDF
 fejlécéből való (a weblapon az oldalszám nem jelenik meg). Az importszkript
 utóbb kikerült a repóból, a `6b720ac0` commitban még megvan.
+
+#### 📦 Szertartás-katalógus: `readings/szertartasok.json`
+
+A `Misekonyv_1.pdf` szertartási szövegei `{title, text}` elemekként; a napokon
+csak hivatkozás van: `{"short_title": "szertartás", "sharedRef": "A lábmosás szertartása"}`.
+Egy szertartás helyét a `parts` sorrendje adja, más napra nem öröklődik. A
+`text` jelölése: `<i>` = piros rubrika, `<b>` = alcím, `<br>` + üres sor =
+bekezdésköz; a weben a `szoveg.ts` `szertartasHtml()` függvénye rajzolja ki a
+misekönyv tipográfiájával. A Húsvéti örömének (hosszabb szöveg) és az első
+virágvasárnapi antifóna a PDF-ben csak kottakép, onnan leírt szöveg.
 
 #### 📦 Kezdő- és áldozási ének szerkezete: `split_enekek.py`
 

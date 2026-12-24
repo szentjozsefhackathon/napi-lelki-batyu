@@ -100,6 +100,7 @@ RENDERELT_SHORT_TITLEK = {
     "negyedik olvasmány", "ötödik olvasmány", "hatodik olvasmány",
     "hetedik olvasmány",
     "egyetemes könyörgések",
+    "szertartás",
     "info",
 }
 
