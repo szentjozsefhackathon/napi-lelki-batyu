@@ -87,21 +87,38 @@
                     "text": "Amikor elérkezett Erzsébet szülésének ideje, fiúgyermeket szült. Szomszédjai és rokonai meghallották, hogy milyen irgalmas volt hozzá az Úr, és együtt örült vele mindenki. A nyolcadik napon jöttek, hogy körülmetéljék a gyermeket. Atyja nevéről Zakariásnak akarták hívni. De anyja ellenezte: „Nem, János legyen a neve.” Azok megjegyezték: „Hiszen senki sincs a rokonságodban, akit így hívnának!”<br>\nÉrdeklődtek erre atyjától, hogyan akarja őt nevezni. Atyja írótáblát kért, és ezeket a szavakat írta rá: János a neve.” Erre mindnyájan meglepődtek. Neki pedig megnyílt az ajka, és megoldódott a nyelve: szólni kezdett, és magasztalta Istent.<br>\nAkkor félelem szállta meg az összes szomszédokat, és Júdában meg az egész hegyvidéken erről az eseményről beszéltek. Aki csak hallott róla, elgondolkodva mondta: „Mi lesz ebből a gyermekből? Hiszen nyilván az Úr van vele.”",
                     "ending": "Ezek az evangélium igéi."
                 },
-                {
-                    "short_title": "egyetemes könyörgések",
-                    "title": null,
-                    "text": "Pap: Forduljunk kéréseinkkel Jézus Krisztushoz, aki eljővén meghozta népe számára az üdvösséget.<br>\n<br>\nLektor: 1. Krisztus Urunk, Emmánuel, törvényadó királyunk! Jöjj, és mentsd meg népedet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Segítsd Egyházadat, hogy megtisztult lélekkel készüljön születésed közelgő ünnepére!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, hogy szeretettel forduljunk mindazok felé, akiknek egyedül kell ünnepelniük a karácsonyt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Segítsd a lelkipásztorokat, hogy miközben másoknak hirdetik születésed örömhírét, maguk is átéljék közelségedet a liturgiában, az imádságban és a testvéri együttlétben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Állj a betegek és az őket gondozók mellett ezen az ünnepen is!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mert te vagy reményünk, Urunk, és benned nyerjük el a teljességet, ezért fogadd dicséretünket! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
-                    "intro": "Forduljunk kéréseinkkel Jézus Krisztushoz, aki eljővén meghozta népe számára az üdvösséget.",
-                    "prayers": [
-                        "Krisztus Urunk, Emmánuel, törvényadó királyunk! Jöjj, és mentsd meg népedet!",
-                        "Segítsd Egyházadat, hogy megtisztult lélekkel készüljön születésed közelgő ünnepére!",
-                        "Add, hogy szeretettel forduljunk mindazok felé, akiknek egyedül kell ünnepelniük a karácsonyt!",
-                        "Segítsd a lelkipásztorokat, hogy miközben másoknak hirdetik születésed örömhírét, maguk is átéljék közelségedet a liturgiában, az imádságban és a testvéri együttlétben!",
-                        "Állj a betegek és az őket gondozók mellett ezen az ünnepen is!"
-                    ],
-                    "outro": "Mert te vagy reményünk, Urunk, és benned nyerjük el a teljességet, ezért fogadd dicséretünket! Aki élsz és uralkodol mindörökkön örökké.",
-                    "propria": null
-                },
+                [
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "Az evangélium szövegéhez",
+                        "text": "Pap: Forduljunk kéréseinkkel Jézus Krisztushoz, aki eljővén meghozta népe számára az üdvösséget.<br>\n<br>\nLektor: 1. Krisztus Urunk, Emmánuel, törvényadó királyunk! Jöjj, és mentsd meg népedet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Segítsd Egyházadat, hogy megtisztult lélekkel készüljön születésed közelgő ünnepére!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, hogy szeretettel forduljunk mindazok felé, akiknek egyedül kell ünnepelniük a karácsonyt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Segítsd a lelkipásztorokat, hogy miközben másoknak hirdetik születésed örömhírét, maguk is átéljék közelségedet a liturgiában, az imádságban és a testvéri együttlétben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Állj a betegek és az őket gondozók mellett ezen az ünnepen is!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mert te vagy reményünk, Urunk, és benned nyerjük el a teljességet, ezért fogadd dicséretünket! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                        "intro": "Forduljunk kéréseinkkel Jézus Krisztushoz, aki eljővén meghozta népe számára az üdvösséget.",
+                        "prayers": [
+                            "Krisztus Urunk, Emmánuel, törvényadó királyunk! Jöjj, és mentsd meg népedet!",
+                            "Segítsd Egyházadat, hogy megtisztult lélekkel készüljön születésed közelgő ünnepére!",
+                            "Add, hogy szeretettel forduljunk mindazok felé, akiknek egyedül kell ünnepelniük a karácsonyt!",
+                            "Segítsd a lelkipásztorokat, hogy miközben másoknak hirdetik születésed örömhírét, maguk is átéljék közelségedet a liturgiában, az imádságban és a testvéri együttlétben!",
+                            "Állj a betegek és az őket gondozók mellett ezen az ünnepen is!"
+                        ],
+                        "outro": "Mert te vagy reményünk, Urunk, és benned nyerjük el a teljességet, ezért fogadd dicséretünket! Aki élsz és uralkodol mindörökkön örökké.",
+                        "propria": null
+                    },
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "Az olvasmány szövegéhez",
+                        "text": "Pap: Forduljunk kéréseinkkel Jézus Krisztushoz, aki eljőve meghozta népe számára az üdvösséget:<br>\n<br>\nLektor: 1. Krisztus Urunk, Emmánuel, törvényadó királyunk! Jöjj, és mentsd meg népedet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Tisztítsd meg, Urunk, Egyházadat, hogy a szeretet és a béke jelévé legyen a világban!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Hallgasd meg mindazok kérését, akik megtisztulásért és gyógyulásért fordulnak hozzád!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Világosítsd meg, Urunk, szelíd világosságoddal a hit nélkül élők karácsonyát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Mindazokért könyörgünk hozzád, akiknek ma érkezik el életük utolsó órája.<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mert te vagy reményünk, Urunk, és benned nyerjük el a teljességet, ezért fogadd dicséretünket! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                        "intro": "Forduljunk kéréseinkkel Jézus Krisztushoz, aki eljőve meghozta népe számára az üdvösséget:",
+                        "prayers": [
+                            "Krisztus Urunk, Emmánuel, törvényadó királyunk! Jöjj, és mentsd meg népedet!",
+                            "Tisztítsd meg, Urunk, Egyházadat, hogy a szeretet és a béke jelévé legyen a világban!",
+                            "Hallgasd meg mindazok kérését, akik megtisztulásért és gyógyulásért fordulnak hozzád!",
+                            "Világosítsd meg, Urunk, szelíd világosságoddal a hit nélkül élők karácsonyát!",
+                            "Mindazokért könyörgünk hozzád, akiknek ma érkezik el életük utolsó órája."
+                        ],
+                        "outro": "Mert te vagy reményünk, Urunk, és benned nyerjük el a teljességet, ezért fogadd dicséretünket! Aki élsz és uralkodol mindörökkön örökké.",
+                        "propria": null
+                    }
+                ],
                 {
                     "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk,\nszolgáljon tökéletes engesztelésül ez az áldozat,\namelyben az istentisztelet teljessége rejlik számunkra,\nhogy Megváltónk érkezését\nmegtisztult lélekkel ünnepeljük.\nKrisztus, a mi Urunk által.",
@@ -212,21 +229,38 @@
                     "text": "Amikor elérkezett Erzsébet szülésének ideje, fiúgyermeket szült. Szomszédjai és rokonai meghallották, hogy milyen irgalmas volt hozzá az Úr, és együtt örült vele mindenki. A nyolcadik napon jöttek, hogy körülmetéljék a gyermeket. Atyja nevéről Zakariásnak akarták hívni. De anyja ellenezte: „Nem, János legyen a neve.” Azok megjegyezték: „Hiszen senki sincs a rokonságodban, akit így hívnának!”<br>\nÉrdeklődtek erre atyjától, hogyan akarja őt nevezni. Atyja írótáblát kért, és ezeket a szavakat írta rá: János a neve.” Erre mindnyájan meglepődtek. Neki pedig megnyílt az ajka, és megoldódott a nyelve: szólni kezdett, és magasztalta Istent.<br>\nAkkor félelem szállta meg az összes szomszédokat, és Júdában meg az egész hegyvidéken erről az eseményről beszéltek. Aki csak hallott róla, elgondolkodva mondta: „Mi lesz ebből a gyermekből? Hiszen nyilván az Úr van vele.”",
                     "ending": "Ezek az evangélium igéi."
                 },
-                {
-                    "short_title": "egyetemes könyörgések",
-                    "title": null,
-                    "text": "Pap: Forduljunk kéréseinkkel Jézus Krisztushoz, aki eljővén meghozta népe számára az üdvösséget.<br>\n<br>\nLektor: 1. Krisztus Urunk, Emmánuel, törvényadó királyunk! Jöjj, és mentsd meg népedet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Segítsd Egyházadat, hogy megtisztult lélekkel készüljön születésed közelgő ünnepére!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, hogy szeretettel forduljunk mindazok felé, akiknek egyedül kell ünnepelniük a karácsonyt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Segítsd a lelkipásztorokat, hogy miközben másoknak hirdetik születésed örömhírét, maguk is átéljék közelségedet a liturgiában, az imádságban és a testvéri együttlétben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Állj a betegek és az őket gondozók mellett ezen az ünnepen is!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mert te vagy reményünk, Urunk, és benned nyerjük el a teljességet, ezért fogadd dicséretünket! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
-                    "intro": "Forduljunk kéréseinkkel Jézus Krisztushoz, aki eljővén meghozta népe számára az üdvösséget.",
-                    "prayers": [
-                        "Krisztus Urunk, Emmánuel, törvényadó királyunk! Jöjj, és mentsd meg népedet!",
-                        "Segítsd Egyházadat, hogy megtisztult lélekkel készüljön születésed közelgő ünnepére!",
-                        "Add, hogy szeretettel forduljunk mindazok felé, akiknek egyedül kell ünnepelniük a karácsonyt!",
-                        "Segítsd a lelkipásztorokat, hogy miközben másoknak hirdetik születésed örömhírét, maguk is átéljék közelségedet a liturgiában, az imádságban és a testvéri együttlétben!",
-                        "Állj a betegek és az őket gondozók mellett ezen az ünnepen is!"
-                    ],
-                    "outro": "Mert te vagy reményünk, Urunk, és benned nyerjük el a teljességet, ezért fogadd dicséretünket! Aki élsz és uralkodol mindörökkön örökké.",
-                    "propria": null
-                },
+                [
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "Az evangélium szövegéhez",
+                        "text": "Pap: Forduljunk kéréseinkkel Jézus Krisztushoz, aki eljővén meghozta népe számára az üdvösséget.<br>\n<br>\nLektor: 1. Krisztus Urunk, Emmánuel, törvényadó királyunk! Jöjj, és mentsd meg népedet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Segítsd Egyházadat, hogy megtisztult lélekkel készüljön születésed közelgő ünnepére!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Add, hogy szeretettel forduljunk mindazok felé, akiknek egyedül kell ünnepelniük a karácsonyt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Segítsd a lelkipásztorokat, hogy miközben másoknak hirdetik születésed örömhírét, maguk is átéljék közelségedet a liturgiában, az imádságban és a testvéri együttlétben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Állj a betegek és az őket gondozók mellett ezen az ünnepen is!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mert te vagy reményünk, Urunk, és benned nyerjük el a teljességet, ezért fogadd dicséretünket! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                        "intro": "Forduljunk kéréseinkkel Jézus Krisztushoz, aki eljővén meghozta népe számára az üdvösséget.",
+                        "prayers": [
+                            "Krisztus Urunk, Emmánuel, törvényadó királyunk! Jöjj, és mentsd meg népedet!",
+                            "Segítsd Egyházadat, hogy megtisztult lélekkel készüljön születésed közelgő ünnepére!",
+                            "Add, hogy szeretettel forduljunk mindazok felé, akiknek egyedül kell ünnepelniük a karácsonyt!",
+                            "Segítsd a lelkipásztorokat, hogy miközben másoknak hirdetik születésed örömhírét, maguk is átéljék közelségedet a liturgiában, az imádságban és a testvéri együttlétben!",
+                            "Állj a betegek és az őket gondozók mellett ezen az ünnepen is!"
+                        ],
+                        "outro": "Mert te vagy reményünk, Urunk, és benned nyerjük el a teljességet, ezért fogadd dicséretünket! Aki élsz és uralkodol mindörökkön örökké.",
+                        "propria": null
+                    },
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "Az olvasmány szövegéhez",
+                        "text": "Pap: Forduljunk kéréseinkkel Jézus Krisztushoz, aki eljőve meghozta népe számára az üdvösséget:<br>\n<br>\nLektor: 1. Krisztus Urunk, Emmánuel, törvényadó királyunk! Jöjj, és mentsd meg népedet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Tisztítsd meg, Urunk, Egyházadat, hogy a szeretet és a béke jelévé legyen a világban!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Hallgasd meg mindazok kérését, akik megtisztulásért és gyógyulásért fordulnak hozzád!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Világosítsd meg, Urunk, szelíd világosságoddal a hit nélkül élők karácsonyát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Mindazokért könyörgünk hozzád, akiknek ma érkezik el életük utolsó órája.<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mert te vagy reményünk, Urunk, és benned nyerjük el a teljességet, ezért fogadd dicséretünket! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                        "intro": "Forduljunk kéréseinkkel Jézus Krisztushoz, aki eljőve meghozta népe számára az üdvösséget:",
+                        "prayers": [
+                            "Krisztus Urunk, Emmánuel, törvényadó királyunk! Jöjj, és mentsd meg népedet!",
+                            "Tisztítsd meg, Urunk, Egyházadat, hogy a szeretet és a béke jelévé legyen a világban!",
+                            "Hallgasd meg mindazok kérését, akik megtisztulásért és gyógyulásért fordulnak hozzád!",
+                            "Világosítsd meg, Urunk, szelíd világosságoddal a hit nélkül élők karácsonyát!",
+                            "Mindazokért könyörgünk hozzád, akiknek ma érkezik el életük utolsó órája."
+                        ],
+                        "outro": "Mert te vagy reményünk, Urunk, és benned nyerjük el a teljességet, ezért fogadd dicséretünket! Aki élsz és uralkodol mindörökkön örökké.",
+                        "propria": null
+                    }
+                ],
                 {
                     "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk,\nszolgáljon tökéletes engesztelésül ez az áldozat,\namelyben az istentisztelet teljessége rejlik számunkra,\nhogy Megváltónk érkezését\nmegtisztult lélekkel ünnepeljük.\nKrisztus, a mi Urunk által.",

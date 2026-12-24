@@ -97,21 +97,38 @@
                     "text": "Azokban a napokban Mária útra kelt, és a hegyek közé, Júda egyik városába sietett. Belépett Zakariás házába, és köszöntötte Erzsébetet. Amikor Erzsébet meghallotta Mária köszöntését, szíve alatt megmozdult a magzat, és a Szentlélek betöltötte Erzsébetet. Hangos szóval így kiáltott: „Áldott vagy te az asszonyok között, és áldott a te méhednek gyümölcse! De hogyan lehet az, hogy Uramnak anyja látogat el hozzám? Mert íme, amikor fülembe csendült köszöntésed szava, örvendezve felujjongott méhemben a magzat! Boldog, aki hitt annak beteljesedésében, amit az Úr mondott neki!”",
                     "ending": "Ezek az evangélium igéi."
                 },
-                {
-                    "short_title": "egyetemes könyörgések",
-                    "title": null,
-                    "text": "Pap: Terjesszük Jézus Krisztus elé kéréseinket, akinek közelségét érezve Keresztelő Szent János felujjongott édesanyja szíve alatt.<br>\n<br>\nLektor: 1. Igazság napja, szent virradat, az örök világosság visszfénye, Krisztus! Eljöveteleddel hozz fényt mindazoknak, akik a halál árnyékában ülnek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Segítsd a népek vezetőit, hogy őszintén és kölcsönös megbecsüléssel közeledjenek egymáshoz!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Adj mindnyájunknak őszinte barátokat, akik jóban-rosszban mellettünk állnak!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Adj nagylelkű szeretetet a házaspároknak, hogy örömmel fogadják a gyermekeket, akikkel megajándékozod házasságukat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Töröld el, Urunk, elhunyt testvéreink bűneit, és üdvözítsd őket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Jöjj el, Urunk, és ne késlekedjél, szabadítsd meg hűséges népedet! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
-                    "intro": "Terjesszük Jézus Krisztus elé kéréseinket, akinek közelségét érezve Keresztelő Szent János felujjongott édesanyja szíve alatt.",
-                    "prayers": [
-                        "Igazság napja, szent virradat, az örök világosság visszfénye, Krisztus! Eljöveteleddel hozz fényt mindazoknak, akik a halál árnyékában ülnek!",
-                        "Segítsd a népek vezetőit, hogy őszintén és kölcsönös megbecsüléssel közeledjenek egymáshoz!",
-                        "Adj mindnyájunknak őszinte barátokat, akik jóban-rosszban mellettünk állnak!",
-                        "Adj nagylelkű szeretetet a házaspároknak, hogy örömmel fogadják a gyermekeket, akikkel megajándékozod házasságukat!",
-                        "Töröld el, Urunk, elhunyt testvéreink bűneit, és üdvözítsd őket!"
-                    ],
-                    "outro": "Jöjj el, Urunk, és ne késlekedjél, szabadítsd meg hűséges népedet! Aki élsz és uralkodol mindörökkön örökké.",
-                    "propria": null
-                },
+                [
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "Az evangélium szövegéhez",
+                        "text": "Pap: Terjesszük Jézus Krisztus elé kéréseinket, akinek közelségét érezve Keresztelő Szent János felujjongott édesanyja szíve alatt.<br>\n<br>\nLektor: 1. Igazság napja, szent virradat, az örök világosság visszfénye, Krisztus! Eljöveteleddel hozz fényt mindazoknak, akik a halál árnyékában ülnek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Segítsd a népek vezetőit, hogy őszintén és kölcsönös megbecsüléssel közeledjenek egymáshoz!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Adj mindnyájunknak őszinte barátokat, akik jóban-rosszban mellettünk állnak!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Adj nagylelkű szeretetet a házaspároknak, hogy örömmel fogadják a gyermekeket, akikkel megajándékozod házasságukat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Töröld el, Urunk, elhunyt testvéreink bűneit, és üdvözítsd őket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Jöjj el, Urunk, és ne késlekedjél, szabadítsd meg hűséges népedet! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                        "intro": "Terjesszük Jézus Krisztus elé kéréseinket, akinek közelségét érezve Keresztelő Szent János felujjongott édesanyja szíve alatt.",
+                        "prayers": [
+                            "Igazság napja, szent virradat, az örök világosság visszfénye, Krisztus! Eljöveteleddel hozz fényt mindazoknak, akik a halál árnyékában ülnek!",
+                            "Segítsd a népek vezetőit, hogy őszintén és kölcsönös megbecsüléssel közeledjenek egymáshoz!",
+                            "Adj mindnyájunknak őszinte barátokat, akik jóban-rosszban mellettünk állnak!",
+                            "Adj nagylelkű szeretetet a házaspároknak, hogy örömmel fogadják a gyermekeket, akikkel megajándékozod házasságukat!",
+                            "Töröld el, Urunk, elhunyt testvéreink bűneit, és üdvözítsd őket!"
+                        ],
+                        "outro": "Jöjj el, Urunk, és ne késlekedjél, szabadítsd meg hűséges népedet! Aki élsz és uralkodol mindörökkön örökké.",
+                        "propria": null
+                    },
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "Az olvasmány szövegéhez",
+                        "text": "Pap: Jézus Krisztus az Egyház jegyese, terjesszük elé kéréseinket:<br>\n<br>\nLektor: 1. Igazság Napja, szent virradat, az örök világosság visszfénye, Krisztus! Eljöveteleddel hozz fényt mindazoknak, akik a halál árnyékában ülnek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, Urunk, hogy karácsony közelgő ünnepén a te békéd és reménységed töltse el családjainkat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Éleszd fel, Urunk, papjaid szívében az első szeretetet, és újítsd meg elkötelezettségüket irántad!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, Urunk, hogy a házastársak egymás iránti szeretete belőled táplálkozzék, és szüntelenül megújuljon!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Vezesd, Urunk, elhunytjainkat az örök boldogságra!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Jöjj el, Urunk, és ne késlekedjél, szabadítsd meg hűséges népedet! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                        "intro": "Jézus Krisztus az Egyház jegyese, terjesszük elé kéréseinket:",
+                        "prayers": [
+                            "Igazság Napja, szent virradat, az örök világosság visszfénye, Krisztus! Eljöveteleddel hozz fényt mindazoknak, akik a halál árnyékában ülnek!",
+                            "Add, Urunk, hogy karácsony közelgő ünnepén a te békéd és reménységed töltse el családjainkat!",
+                            "Éleszd fel, Urunk, papjaid szívében az első szeretetet, és újítsd meg elkötelezettségüket irántad!",
+                            "Add, Urunk, hogy a házastársak egymás iránti szeretete belőled táplálkozzék, és szüntelenül megújuljon!",
+                            "Vezesd, Urunk, elhunytjainkat az örök boldogságra!"
+                        ],
+                        "outro": "Jöjj el, Urunk, és ne késlekedjél, szabadítsd meg hűséges népedet! Aki élsz és uralkodol mindörökkön örökké.",
+                        "propria": null
+                    }
+                ],
                 {
                     "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk,\nfogadd tetszéssel Egyházad áldozati adományait,\namelyeket a te jóvoltodból hozunk színed elé.\nKérünk, változtasd át üdvösséget adó áldozattá.\nKrisztus, a mi Urunk által.",
@@ -236,21 +253,38 @@
                     "text": "Azokban a napokban Mária útra kelt, és a hegyek közé, Júda egyik városába sietett. Belépett Zakariás házába, és köszöntötte Erzsébetet. Amikor Erzsébet meghallotta Mária köszöntését, szíve alatt megmozdult a magzat, és a Szentlélek betöltötte Erzsébetet. Hangos szóval így kiáltott: „Áldott vagy te az asszonyok között, és áldott a te méhednek gyümölcse! De hogyan lehet az, hogy Uramnak anyja látogat el hozzám? Mert íme, amikor fülembe csendült köszöntésed szava, örvendezve felujjongott méhemben a magzat! Boldog, aki hitt annak beteljesedésében, amit az Úr mondott neki!”",
                     "ending": "Ezek az evangélium igéi."
                 },
-                {
-                    "short_title": "egyetemes könyörgések",
-                    "title": null,
-                    "text": "Pap: Terjesszük Jézus Krisztus elé kéréseinket, akinek közelségét érezve Keresztelő Szent János felujjongott édesanyja szíve alatt.<br>\n<br>\nLektor: 1. Igazság napja, szent virradat, az örök világosság visszfénye, Krisztus! Eljöveteleddel hozz fényt mindazoknak, akik a halál árnyékában ülnek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Segítsd a népek vezetőit, hogy őszintén és kölcsönös megbecsüléssel közeledjenek egymáshoz!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Adj mindnyájunknak őszinte barátokat, akik jóban-rosszban mellettünk állnak!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Adj nagylelkű szeretetet a házaspároknak, hogy örömmel fogadják a gyermekeket, akikkel megajándékozod házasságukat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Töröld el, Urunk, elhunyt testvéreink bűneit, és üdvözítsd őket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Jöjj el, Urunk, és ne késlekedjél, szabadítsd meg hűséges népedet! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
-                    "intro": "Terjesszük Jézus Krisztus elé kéréseinket, akinek közelségét érezve Keresztelő Szent János felujjongott édesanyja szíve alatt.",
-                    "prayers": [
-                        "Igazság napja, szent virradat, az örök világosság visszfénye, Krisztus! Eljöveteleddel hozz fényt mindazoknak, akik a halál árnyékában ülnek!",
-                        "Segítsd a népek vezetőit, hogy őszintén és kölcsönös megbecsüléssel közeledjenek egymáshoz!",
-                        "Adj mindnyájunknak őszinte barátokat, akik jóban-rosszban mellettünk állnak!",
-                        "Adj nagylelkű szeretetet a házaspároknak, hogy örömmel fogadják a gyermekeket, akikkel megajándékozod házasságukat!",
-                        "Töröld el, Urunk, elhunyt testvéreink bűneit, és üdvözítsd őket!"
-                    ],
-                    "outro": "Jöjj el, Urunk, és ne késlekedjél, szabadítsd meg hűséges népedet! Aki élsz és uralkodol mindörökkön örökké.",
-                    "propria": null
-                },
+                [
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "Az evangélium szövegéhez",
+                        "text": "Pap: Terjesszük Jézus Krisztus elé kéréseinket, akinek közelségét érezve Keresztelő Szent János felujjongott édesanyja szíve alatt.<br>\n<br>\nLektor: 1. Igazság napja, szent virradat, az örök világosság visszfénye, Krisztus! Eljöveteleddel hozz fényt mindazoknak, akik a halál árnyékában ülnek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Segítsd a népek vezetőit, hogy őszintén és kölcsönös megbecsüléssel közeledjenek egymáshoz!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Adj mindnyájunknak őszinte barátokat, akik jóban-rosszban mellettünk állnak!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Adj nagylelkű szeretetet a házaspároknak, hogy örömmel fogadják a gyermekeket, akikkel megajándékozod házasságukat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Töröld el, Urunk, elhunyt testvéreink bűneit, és üdvözítsd őket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Jöjj el, Urunk, és ne késlekedjél, szabadítsd meg hűséges népedet! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                        "intro": "Terjesszük Jézus Krisztus elé kéréseinket, akinek közelségét érezve Keresztelő Szent János felujjongott édesanyja szíve alatt.",
+                        "prayers": [
+                            "Igazság napja, szent virradat, az örök világosság visszfénye, Krisztus! Eljöveteleddel hozz fényt mindazoknak, akik a halál árnyékában ülnek!",
+                            "Segítsd a népek vezetőit, hogy őszintén és kölcsönös megbecsüléssel közeledjenek egymáshoz!",
+                            "Adj mindnyájunknak őszinte barátokat, akik jóban-rosszban mellettünk állnak!",
+                            "Adj nagylelkű szeretetet a házaspároknak, hogy örömmel fogadják a gyermekeket, akikkel megajándékozod házasságukat!",
+                            "Töröld el, Urunk, elhunyt testvéreink bűneit, és üdvözítsd őket!"
+                        ],
+                        "outro": "Jöjj el, Urunk, és ne késlekedjél, szabadítsd meg hűséges népedet! Aki élsz és uralkodol mindörökkön örökké.",
+                        "propria": null
+                    },
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "Az olvasmány szövegéhez",
+                        "text": "Pap: Jézus Krisztus az Egyház jegyese, terjesszük elé kéréseinket:<br>\n<br>\nLektor: 1. Igazság Napja, szent virradat, az örök világosság visszfénye, Krisztus! Eljöveteleddel hozz fényt mindazoknak, akik a halál árnyékában ülnek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, Urunk, hogy karácsony közelgő ünnepén a te békéd és reménységed töltse el családjainkat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Éleszd fel, Urunk, papjaid szívében az első szeretetet, és újítsd meg elkötelezettségüket irántad!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, Urunk, hogy a házastársak egymás iránti szeretete belőled táplálkozzék, és szüntelenül megújuljon!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Vezesd, Urunk, elhunytjainkat az örök boldogságra!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Jöjj el, Urunk, és ne késlekedjél, szabadítsd meg hűséges népedet! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                        "intro": "Jézus Krisztus az Egyház jegyese, terjesszük elé kéréseinket:",
+                        "prayers": [
+                            "Igazság Napja, szent virradat, az örök világosság visszfénye, Krisztus! Eljöveteleddel hozz fényt mindazoknak, akik a halál árnyékában ülnek!",
+                            "Add, Urunk, hogy karácsony közelgő ünnepén a te békéd és reménységed töltse el családjainkat!",
+                            "Éleszd fel, Urunk, papjaid szívében az első szeretetet, és újítsd meg elkötelezettségüket irántad!",
+                            "Add, Urunk, hogy a házastársak egymás iránti szeretete belőled táplálkozzék, és szüntelenül megújuljon!",
+                            "Vezesd, Urunk, elhunytjainkat az örök boldogságra!"
+                        ],
+                        "outro": "Jöjj el, Urunk, és ne késlekedjél, szabadítsd meg hűséges népedet! Aki élsz és uralkodol mindörökkön örökké.",
+                        "propria": null
+                    }
+                ],
                 {
                     "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk,\nfogadd tetszéssel Egyházad áldozati adományait,\namelyeket a te jóvoltodból hozunk színed elé.\nKérünk, változtasd át üdvösséget adó áldozattá.\nKrisztus, a mi Urunk által.",

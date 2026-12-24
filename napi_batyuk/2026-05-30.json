@@ -445,75 +445,290 @@
                     "ending": "Ezek az evangélium igéi."
                 }
             ],
-            "parts2": [
-                [
-                    {
-                        "short_title": "olvasmány",
-                        "ref": "Sir 51,17-27",
-                        "teaser": "Dicsőítem Istent, aki bölcsességet adott nekem. ",
-                        "title": "OLVASMÁNY Sirák fiának könyvéből",
-                        "text": "Magasztalom, dicsőítem és áldom az Úr nevét.<br>\nIfjúkoromban, mielőtt utakra indultam, nyíltan bölcsességet kértem imáimban.<br>\nA templom kapujában könyörögtem érte, és mindmáig törekszem utána.<br>\nAmikor kivirágzott, mint a korán érő szőlő, örömét lelte benne a szívem.<br>\nA helyes úton mentem, amikor ifjúkoromtól a nyomában jártam.<br>\nHa egy kissé feléje fordítottam fülemet és befogadtam, nagy bölcsességet szereztem, és nagy előmenetelt tettem benne.<br>\nDicsőítem Istenemet, aki nekem bölcsességet adott.<br>\nElhatároztam, hogy be is gyakorlom.<br>\nBuzgón törekedtem a jóra, és nem vallok szégyent.<br>\nKeményen küzdött érte a lelkem, és buzgólkodtam a törvény megtartásában.<br>\nMagasba emeltem kezemet, és ráébredtem tudatlanságomra.<br>\nLelkemet a bölcsességre irányítottam, és amikor szívem megtisztult, rátaláltam.",
-                        "ending": "Ez az Isten igéje.",
-                        "cause": "I. évben"
-                    },
-                    {
-                        "short_title": "szentlecke",
-                        "ref": "Júd 17,20b-25",
-                        "teaser": "Istennek hatalma van megőrizni minket a bűntől, hogy az ítélet napján boldog örömmel álljunk szent színe előtt. ",
-                        "title": "SZENTLECKE Szent Júdás apostol leveléből",
-                        "text": "Testvéreim! <br>\nGondoljatok a tanításra, amelyet Urunk Jézus Krisztus apostolai előre megmondottak nektek! Épüljetek szent hitetek alapjára! Imádkozzatok a Szentlélekben! Tartsatok ki Isten szeretetében, és várjatok Urunk Jézus Krisztus örök életet adó irgalmára!<br>\nKönyörüljetek a tévelygőkön. Másokat mentsetek meg, kiragadva őket a tűzből. A többieket pedig félelemmel és rettegéssel szánjátok, és mint a fertőzött ruhától, tartsátok magatokat távol tőlük!<br>\nIstennek azonban van hatalma megőrizni titeket a bűntől és (Krisztus eljövetelekor) szeplőtelenül és boldog örömmel dicsőséges színe elé állítani. Egyedül üdvözítő Istenünknek, Urunk Jézus Krisztus által legyen dicsőség és magasztalás, uralkodás és hatalom, amint az idő kezdete előtt, most és mindörökké! Ámen.",
-                        "ending": "Ez az Isten igéje."
-                    }
-                ],
-                [
-                    {
-                        "short_title": "zsoltár",
-                        "ref": "Zsolt 18,8.9.10.11",
-                        "cause": "I. évben",
-                        "response": "Amit az Úr megszabott, * öröm a szívnek.",
-                        "responseRef": "9a. vers",
-                        "tone": "2",
-                        "verses": [
-                            "Tökéletes az Úr törvénye: * megújítja a lelket.<br>\nAz Úr rendelése megbízható: * bölcsességet ad a kicsinyeknek.",
-                            "Az Úr végzése igaz: * megvidámítja a szívet.<br>\nAz Úr parancsa világos: * fényt gyújt a szemnek.",
-                            "Az Úr félelme tiszta: * örökké megmarad.<br>\nAz Úr ítéletei igazak, * és egytől egyig igazságosak.",
-                            "Értékesebb az aranynál, * és a legdrágább drágakőnél.<br>\nÉdesebb a méznél, * a csorduló lépes méznél."
+            "propria": [
+                {
+                    "id": "KOZOS-SzuzMaria",
+                    "name": "Szűz Mária miséje",
+                    "number": 1,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Sedulius",
+                            "text": "Üdvöz légy, Szűzanya!\nTe szülted a Királyt,\naki az ég és a föld Ura mindörökkön-örökké.",
+                            "propria": "Szűz Mária miséje, 1.",
+                            "title": null
+                        },
+                        [
+                            {
+                                "short_title": "könyörgés",
+                                "text": "Engedd, kérünk, Úristen, hogy mi, a te szolgáid,\nfolytonos lelki és testi jólétnek örvendhessünk,\nés a Boldogságos, mindenkor Szűz Máriának\ndicsőséges közbenjárására a jelen szomorúságtól megszabaduljunk,\nés örökké tartó örömet élvezzünk.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
+                                "propria": "Szűz Mária miséje, 1.",
+                                "title": null
+                            },
+                            {
+                                "short_title": "könyörgés",
+                                "text": "Urunk, Istenünk, bocsásd meg irgalmasan vétkeinket,\nhogy akik saját érdemeinkkel nem dicsekedhetünk,\nFiad szülőanyjának,\na Boldogságos Szűz Máriának közbenjárására üdvözüljünk.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
+                                "propria": "Szűz Mária miséje, 1.",
+                                "title": null
+                            }
                         ],
-                        "alleluiaValasz": false,
-                        "text": "Válasz: <b>Amit az Úr megszabott, * öröm a szívnek.</b> (9a. vers. - 2. tónus.)<br>\nElőénekes: Tökéletes az Úr törvénye: * megújítja a lelket.<br>\nAz Úr rendelése megbízható: * bölcsességet ad a kicsinyeknek.<br>\nHívek: <b>Amit az Úr megszabott, * öröm a szívnek.</b><br>\nE: Az Úr végzése igaz: * megvidámítja a szívet.<br>\nAz Úr parancsa világos: * fényt gyújt a szemnek.<br>\nH: <b>Amit az Úr megszabott, * öröm a szívnek.</b><br>\nE: Az Úr félelme tiszta: * örökké megmarad.<br>\nAz Úr ítéletei igazak, * és egytől egyig igazságosak.<br>\nH: <b>Amit az Úr megszabott, * öröm a szívnek.</b><br>\nE: Értékesebb az aranynál, * és a legdrágább drágakőnél.<br>\nÉdesebb a méznél, * a csorduló lépes méznél.<br>\nH: <b>Amit az Úr megszabott, * öröm a szívnek.</b>",
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Urunk, Istenünk, segítsen minket szent Fiad,\naki emberré lett és Szűztől született.\nŐ, aki édesanyjának szűzi épségét nem vette el,\nhanem inkább megszentelte,\nszabadítson meg gyarlóságainktól,\nés tegye kedvessé előtted áldozatunkat.\nAki él és uralkodik mindörökkön-örökké.",
+                            "propria": "Szűz Mária miséje, 1.",
+                            "title": null
+                        },
+                        [
+                            {
+                                "short_title": "prefáció",
+                                "title": "Prefáció a Boldogságos Szűz Máriáról I.",
+                                "subtitle": "Szűz Mária anyasága",
+                                "page": "412",
+                                "usage": "A következő prefációt a Boldogságos Szűz Mária miséiben mondjuk, hozzáadva az ünnep megemlítését, amint az egyes miséknél található.",
+                                "text": "Az Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\n– mi Urunk, szentséges ATyánk,\n  mindenható, örök Isten:\n<br>\ns a Boldogságos, mindenkor szűz Mária ...ünnepén\n– téged DIcsérjünk,\n  magasztaljunk és áldjunk.\nMert ő foganta Egyszülöttedet a Szentlélek által,\nés szüzességének teljes ragyogásában világra hozta\n– az örök világosságot, a mi URunkat,\n  Jézus Krisztust.\n<br>\nA te fölségedet általa dicsérik az angyalok,\nés imádják az uralkodó szellemek,\n  az égi hatalmak rettegik;\na mennyei seregek, az ég erői s a boldog szeráfkórusok\n  ujjongva együtt tisztelik.\nAdd, kérünk, hogy az ő szavukhoz társuljon szózatunk,\n  és alázatos megvallással mondjuk: (zengjük:)",
+                                "propria": "Szűz Mária miséje, 1."
+                            },
+                            {
+                                "short_title": "prefáció",
+                                "title": "Prefáció a Boldogságos Szűz Máriáról II.",
+                                "subtitle": "Az Egyház Mária szavaival magasztalja Istent",
+                                "page": "413",
+                                "usage": "A következő prefációt a Boldogságos Szűz Mária miséiben mondjuk.",
+                                "text": "Az Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy téged szentjeidben csodálatra méltónak valljunk,\nde kiváltképpen, amikor tiszteljük a Boldogságos Szűz Máriát,\n– az ő hálaadó éneke ÁLtal\n  jóságodért magasztaljunk téged.\n<br>\nTe valóban nagy csodákat műveltél szerte az egész földön:\n– és nemzedékről nemzedékre FOLYtatod,\n  amit jóvoltodból tettél értünk.\nMert alázatos szolgálóleányodat kegyes szemmel nézted,\n– és általa adtad nekünk FIadat:\n  Üdvözítő Urunkat, Jézus Krisztust.\n<br>\nA te fölségedet őáltala dicsőíti az angyalok hatalmas kórusa:\n– boldogan ÁLdanak,\n  mert mindörökké látnak téged.\nAdd, kérünk, hogy az ő szavukhoz társuljon szózatunk,\n– és velük EGyütt\nszüntelen ujjongással mondjuk: (zengjük:)",
+                                "propria": "Szűz Mária miséje, 1."
+                            }
+                        ],
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Vö. Lk 11,27",
+                            "text": "Boldog asszony Szűz Mária:\nméhében hordozta az örök Atya Fiát.",
+                            "propria": "Szűz Mária miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Urunk, Istenünk, magunkhoz vettük az égi kenyeret.\nKérjük kegyelmedet,\nhogy akik Szűz Máriát örvendezve ünnepeljük,\nőt követve mi is méltók legyünk a megváltás művét szolgálni.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szűz Mária miséje, 1.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-SzuzMaria",
+                    "name": "Szűz Mária miséje",
+                    "number": 2,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "text": "Boldog vagy, Szűz Mária,\nmert méhedben hordoztad az ég és föld Teremtőjét;\nvilágra szülted azt, aki alkotott,\nés mindörökké szűz maradsz.",
+                            "propria": "Szűz Mária miséje, 2.",
+                            "title": null
+                        },
+                        [
+                            {
+                                "short_title": "könyörgés",
+                                "text": "Légy oltalmunk, irgalmas Istenünk,\nhogy mi, akik Fiad édesanyjának emlékezetét ünnepeljük,\nközbenjárására vétkeinkből új életre támadjunk.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
+                                "propria": "Szűz Mária miséje, 2.",
+                                "title": null
+                            },
+                            {
+                                "short_title": "könyörgés",
+                                "text": "Kérünk, Istenünk, legyen segítségünkre\na Boldogságos Szűz Máriának áldott közbenjárása,\nszabadítson meg minden veszélytől\nés hozza meg nekünk a te békéd örömét.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
+                                "propria": "Szűz Mária miséje, 2.",
+                                "title": null
+                            }
+                        ],
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Fiad édesanyjának emlékezetét ünnepelve arra kérünk,\nIstenünk, hogy az áldozat, melyet bemutatunk,\nbőséges kegyelmedből\nminket magunkat is tegyen örök áldozattá.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szűz Mária miséje, 2.",
+                            "title": null
+                        },
+                        [
+                            {
+                                "short_title": "prefáció",
+                                "title": "Prefáció a Boldogságos Szűz Máriáról I.",
+                                "subtitle": "Szűz Mária anyasága",
+                                "page": "412",
+                                "usage": "A következő prefációt a Boldogságos Szűz Mária miséiben mondjuk, hozzáadva az ünnep megemlítését, amint az egyes miséknél található.",
+                                "text": "Az Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\n– mi Urunk, szentséges ATyánk,\n  mindenható, örök Isten:\n<br>\ns a Boldogságos, mindenkor szűz Mária ...ünnepén\n– téged DIcsérjünk,\n  magasztaljunk és áldjunk.\nMert ő foganta Egyszülöttedet a Szentlélek által,\nés szüzességének teljes ragyogásában világra hozta\n– az örök világosságot, a mi URunkat,\n  Jézus Krisztust.\n<br>\nA te fölségedet általa dicsérik az angyalok,\nés imádják az uralkodó szellemek,\n  az égi hatalmak rettegik;\na mennyei seregek, az ég erői s a boldog szeráfkórusok\n  ujjongva együtt tisztelik.\nAdd, kérünk, hogy az ő szavukhoz társuljon szózatunk,\n  és alázatos megvallással mondjuk: (zengjük:)",
+                                "propria": "Szűz Mária miséje, 2."
+                            },
+                            {
+                                "short_title": "prefáció",
+                                "title": "Prefáció a Boldogságos Szűz Máriáról II.",
+                                "subtitle": "Az Egyház Mária szavaival magasztalja Istent",
+                                "page": "413",
+                                "usage": "A következő prefációt a Boldogságos Szűz Mária miséiben mondjuk.",
+                                "text": "Az Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy téged szentjeidben csodálatra méltónak valljunk,\nde kiváltképpen, amikor tiszteljük a Boldogságos Szűz Máriát,\n– az ő hálaadó éneke ÁLtal\n  jóságodért magasztaljunk téged.\n<br>\nTe valóban nagy csodákat műveltél szerte az egész földön:\n– és nemzedékről nemzedékre FOLYtatod,\n  amit jóvoltodból tettél értünk.\nMert alázatos szolgálóleányodat kegyes szemmel nézted,\n– és általa adtad nekünk FIadat:\n  Üdvözítő Urunkat, Jézus Krisztust.\n<br>\nA te fölségedet őáltala dicsőíti az angyalok hatalmas kórusa:\n– boldogan ÁLdanak,\n  mert mindörökké látnak téged.\nAdd, kérünk, hogy az ő szavukhoz társuljon szózatunk,\n– és velük EGyütt\nszüntelen ujjongással mondjuk: (zengjük:)",
+                                "propria": "Szűz Mária miséje, 2."
+                            }
+                        ],
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Lk 1,49",
+                            "text": "Nagyot tett velem a hatalmas Isten;\nszentséges az ő neve.",
+                            "propria": "Szűz Mária miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Örök megváltásodnak részesei lettünk, Istenünk.\nKérve kérünk,\nhogy amíg Fiad édesanyjának emlékezetét ünnepeljük,\ntedd teljesebbé bennünk kegyelmed ajándékait,\nés életünkben egyre jobban megtapasztaljuk\nüdvözítő jóságodat.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szűz Mária miséje, 2.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-SzuzMaria",
+                    "name": "Szűz Mária miséje",
+                    "number": 3,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Vö. Jud 13,23. 25",
+                            "text": "Asszonyunk, Szűz Mária: – megáldott téged a magasságos Isten,\núgy, mint senki más asszonyt a földön;\nnevednek oly nagy fényt adott,\nhogy dicséreted nem fogy el az emberek ajkán.",
+                            "propria": "Szűz Mária miséje, 3.",
+                            "title": null
+                        },
+                        [
+                            {
+                                "short_title": "könyörgés",
+                                "text": "A Boldogságos Szűz Mária dicsőséges emlékét ünnepelve,\nkérünk, Istenünk, hogy az ő közbenjárására\nmi is elnyerhessük kegyelmed teljességét.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
+                                "propria": "Szűz Mária miséje, 3.",
+                                "title": null
+                            },
+                            {
+                                "short_title": "könyörgés",
+                                "text": "Urunk, Jézus Krisztus,\nte magad választottad ki Mária szűzi méhét hajlékodul.\nKérünk, add meg nekünk, hogy az ő oltalmában bizakodva\nemlékezetét örömmel ünnepeljük.\nAki élsz és uralkodol\naz Atyaistennel és a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
+                                "propria": "Szűz Mária miséje, 3.",
+                                "title": null
+                            }
+                        ],
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Istenünk, örvendezve ajánljuk fel ezt a dicsőséges áldozatot\nFiad édesanyjának ünnepén.\nAdd, kérünk, hogy amit ebben az áldozatban oltárodra tettünk,\nmegváltásodnak örök javait gyarapítsa bennünk.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szűz Mária miséje, 3.",
+                            "title": null
+                        },
+                        [
+                            {
+                                "short_title": "prefáció",
+                                "title": "Prefáció a Boldogságos Szűz Máriáról I.",
+                                "subtitle": "Szűz Mária anyasága",
+                                "page": "412",
+                                "usage": "A következő prefációt a Boldogságos Szűz Mária miséiben mondjuk, hozzáadva az ünnep megemlítését, amint az egyes miséknél található.",
+                                "text": "Az Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\n– mi Urunk, szentséges ATyánk,\n  mindenható, örök Isten:\n<br>\ns a Boldogságos, mindenkor szűz Mária ...ünnepén\n– téged DIcsérjünk,\n  magasztaljunk és áldjunk.\nMert ő foganta Egyszülöttedet a Szentlélek által,\nés szüzességének teljes ragyogásában világra hozta\n– az örök világosságot, a mi URunkat,\n  Jézus Krisztust.\n<br>\nA te fölségedet általa dicsérik az angyalok,\nés imádják az uralkodó szellemek,\n  az égi hatalmak rettegik;\na mennyei seregek, az ég erői s a boldog szeráfkórusok\n  ujjongva együtt tisztelik.\nAdd, kérünk, hogy az ő szavukhoz társuljon szózatunk,\n  és alázatos megvallással mondjuk: (zengjük:)",
+                                "propria": "Szűz Mária miséje, 3."
+                            },
+                            {
+                                "short_title": "prefáció",
+                                "title": "Prefáció a Boldogságos Szűz Máriáról II.",
+                                "subtitle": "Az Egyház Mária szavaival magasztalja Istent",
+                                "page": "413",
+                                "usage": "A következő prefációt a Boldogságos Szűz Mária miséiben mondjuk.",
+                                "text": "Az Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy téged szentjeidben csodálatra méltónak valljunk,\nde kiváltképpen, amikor tiszteljük a Boldogságos Szűz Máriát,\n– az ő hálaadó éneke ÁLtal\n  jóságodért magasztaljunk téged.\n<br>\nTe valóban nagy csodákat műveltél szerte az egész földön:\n– és nemzedékről nemzedékre FOLYtatod,\n  amit jóvoltodból tettél értünk.\nMert alázatos szolgálóleányodat kegyes szemmel nézted,\n– és általa adtad nekünk FIadat:\n  Üdvözítő Urunkat, Jézus Krisztust.\n<br>\nA te fölségedet őáltala dicsőíti az angyalok hatalmas kórusa:\n– boldogan ÁLdanak,\n  mert mindörökké látnak téged.\nAdd, kérünk, hogy az ő szavukhoz társuljon szózatunk,\n– és velük EGyütt\nszüntelen ujjongással mondjuk: (zengjük:)",
+                                "propria": "Szűz Mária miséje, 3."
+                            }
+                        ],
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Vö. Lk 1,48",
+                            "text": "Boldognak hirdet engem minden nemzedék,\nmivel Isten tekintetre méltatta alázatos szolgáló leányát.",
+                            "propria": "Szűz Mária miséje, 3.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Urunk, Istenünk, magunkhoz vettük a mennyei eledelt.\nKönyörögve kérünk,\nhogy mi, akik most tisztelettel ünnepeljük\na Boldogságos Szűz Mária emlékezetét,\negykor a mennyei lakoma részesei lehessünk.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szűz Mária miséje, 3.",
+                            "title": null
+                        }
+                    ]
+                }
+            ],
+            "parts2": [
+                {
+                    "short_title": "kezdőének",
+                    "ref": "Sedulius",
+                    "text": "Üdvöz légy, Szűzanya!\nTe szülted a Királyt,\naki az ég és a föld Ura mindörökkön-örökké.",
+                    "propria": "Szűz Mária miséje, 1.",
+                    "title": null
+                },
+                [
+                    {
+                        "short_title": "könyörgés",
+                        "text": "Engedd, kérünk, Úristen, hogy mi, a te szolgáid,\nfolytonos lelki és testi jólétnek örvendhessünk,\nés a Boldogságos, mindenkor Szűz Máriának\ndicsőséges közbenjárására a jelen szomorúságtól megszabaduljunk,\nés örökké tartó örömet élvezzünk.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
+                        "propria": "Szűz Mária miséje, 1.",
                         "title": null
                     },
                     {
-                        "short_title": "zsoltár",
-                        "ref": "Zsolt 62,2.3-4.5-6",
-                        "response": "Hozzád vágyódik szívem, * én Uram, Istenem.",
-                        "responseRef": "Vö. 2b. vers",
-                        "tone": "7 b",
-                        "verses": [
-                            "Uram, Istenem, virrasztva kereslek, * az én Istenem te vagy nékem.<br>\nTéged szomjaz a lelkem, testem utánad eped, * mint a puszta tikkadt, kiaszott földje.",
-                            "Szentélyedben neked szolgáltam, * hogy erődet és dicsőségedet megláthassam.<br>\nMert irgalmad többet ér, mint az élet, * ezért ajkam dicsőít téged.",
-                            "Neked mondok áldást, amíg csak élek, * a te nevedben tárom imára kezemet.<br>\nMint dús lakomával, teljék be lelkem, * ajkam ujjong, szám dicsőít téged."
-                        ],
-                        "alleluiaValasz": false,
-                        "text": "Válasz: <b>Hozzád vágyódik szívem, * én Uram, Istenem.</b> (Vö. 2b. vers. - 7 b. tónus.)<br>\nElőénekes: Uram, Istenem, virrasztva kereslek, * az én Istenem te vagy nékem.<br>\nTéged szomjaz a lelkem, testem utánad eped, * mint a puszta tikkadt, kiaszott földje.<br>\nHívek: <b>Hozzád vágyódik szívem, * én Uram, Istenem.</b><br>\nE: Szentélyedben neked szolgáltam, * hogy erődet és dicsőségedet megláthassam.<br>\nMert irgalmad többet ér, mint az élet, * ezért ajkam dicsőít téged.<br>\nH: <b>Hozzád vágyódik szívem, * én Uram, Istenem.</b><br>\nE: Neked mondok áldást, amíg csak élek, * a te nevedben tárom imára kezemet.<br>\nMint dús lakomával, teljék be lelkem, * ajkam ujjong, szám dicsőít téged.<br>\nH: <b>Hozzád vágyódik szívem, * én Uram, Istenem.</b>",
+                        "short_title": "könyörgés",
+                        "text": "Urunk, Istenünk, bocsásd meg irgalmasan vétkeinket,\nhogy akik saját érdemeinkkel nem dicsekedhetünk,\nFiad szülőanyjának,\na Boldogságos Szűz Máriának közbenjárására üdvözüljünk.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
+                        "propria": "Szűz Mária miséje, 1.",
                         "title": null
                     }
                 ],
                 {
-                    "short_title": "alleluja",
-                    "ref": "Vö. Kol 3,16a és 17c",
-                    "text": "Krisztus igéje éljen bennetek gazdagon, * Krisztus által adjatok hálát Istennek, az Atyának! Vö. Kol 3,16a és 17c – 10. tónus.",
-                    "tone": "10",
-                    "teaser": "Krisztus igéje éljen bennetek gazdagon, * Krisztus által adjatok hálát Istennek, az Atyának!",
+                    "short_title": "olvasmány",
+                    "teaser": "Olvasmányok a Boldogságos Szűz Mária közös olvasmányaiból",
+                    "text": "A Boldogságos Szűz Mária közös olvasmányai megtalálhatóak a <i>Szentek miseolvasmányai</i> kötetből 569-592",
+                    "ending": "Ez az Isten igéje",
                     "title": null
                 },
                 {
-                    "short_title": "evangélium",
-                    "ref": "Mk 11,27-33",
-                    "teaser": "Amit Jézus cselekszik, isteni hatalommal teszi. ",
-                    "title": "† EVANGÉLIUM Szent Márk könyvéből",
-                    "text": "Abban az időben Jézus ismét Jeruzsálembe ment tanítványaival.<br>\nAmikor a templomban járt, odaléptek hozzá a főpapok, az írástudók meg a nép elöljárói, és megkérdezték tőle: „Miféle hatalommal teszed ezeket? Ki adta neked a hatalmat, hogy ilyeneket tegyél?” Jézus így válaszolt: „Én is kérdezek tőletek valamit. Feleljetek rá, és akkor majd én is megmondom nektek, hogy milyen hatalommal cselekszem. János keresztsége a mennyből volt-e vagy az emberektől? Válaszoljatok nekem!”<br>\nErre tanakodni kezdtek egymás között. Így okoskodtak: „Ha azt mondjuk: »A mennyből volt«, azt fogja felelni: »Hát akkor miért nem hittetek neki?« Mondjuk talán azt, hogy »Az emberektől?” Féltek azonban a néptől, mert mindenki azt tartotta, hogy János valóban próféta volt.<br>\nVégül is ezt válaszolták: „Nem tudjuk.” Jézus erre azt felelte: „Akkor én sem mondom meg, milyen hatalommal cselekszem ezeket.”",
-                    "ending": "Ezek az evangélium igéi."
+                    "short_title": "egyetemes könyörgések",
+                    "title": "28. A BOLDOGSÁGOS SZŰZ MÁRIÁRÓL",
+                    "text": "Pap: Imádkozzunk, testvéreim, a Boldogságos Szűzanyával együtt, mert ha ő velünk imádkozik, szent Fia bizonnyal meghallgatja kéréseinket!<br>\n<br>\nLektor: 1. Urunk, te Szűz Anyádat rendelted Egyházad anyjává. Az ő közbenjárására tartsd meg a szent hitben N. pápánkat, N. főpásztorunkat, a püspökök testületét, papjainkat és az egész hívő népet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Urunk, Szűz Anyád a világ királynője. Az ő közbenjárására add meg, hogy az emberek békében és boldogságban éljenek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Urunk, Szűz Anyád a mi nagyasszonyunk és patrónánk. Az ő közbenjárására add meg, hogy nemzetünk békében és egyetértésben gyarapodjék és boldoguljon!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Urunk, Szűz Anyád a mi édes reménységünk. Az ő közbenjárására nyerjen védelmet az erőtlen és az elhagyott, találjon rá az igazságra a tévelygő, és térjen hozzád a bűnös!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Urunk, Szűz Anyád a mennyország ajtaja. Az ő közbenjárására engedd el (N. testvérünk és összes) elhunyt testvéreink hátralevő büntetését, és vezesd be őket az örök életre!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, szálljon fel imádságunk dicsőséges trónusodhoz, és ne engedd, hogy csalódottan, üres kézzel távozzunk! Szűz Anyádnak, mennyei édesanyánknak közbenjárására hallgasd meg kéréseinket! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                    "intro": "Imádkozzunk, testvéreim, a Boldogságos Szűzanyával együtt, mert ha ő velünk imádkozik, szent Fia bizonnyal meghallgatja kéréseinket!",
+                    "prayers": [
+                        "Urunk, te Szűz Anyádat rendelted Egyházad anyjává. Az ő közbenjárására tartsd meg a szent hitben N. pápánkat, N. főpásztorunkat, a püspökök testületét, papjainkat és az egész hívő népet!",
+                        "Urunk, Szűz Anyád a világ királynője. Az ő közbenjárására add meg, hogy az emberek békében és boldogságban éljenek!",
+                        "Urunk, Szűz Anyád a mi nagyasszonyunk és patrónánk. Az ő közbenjárására add meg, hogy nemzetünk békében és egyetértésben gyarapodjék és boldoguljon!",
+                        "Urunk, Szűz Anyád a mi édes reménységünk. Az ő közbenjárására nyerjen védelmet az erőtlen és az elhagyott, találjon rá az igazságra a tévelygő, és térjen hozzád a bűnös!",
+                        "Urunk, Szűz Anyád a mennyország ajtaja. Az ő közbenjárására engedd el (N. testvérünk és összes) elhunyt testvéreink hátralevő büntetését, és vezesd be őket az örök életre!"
+                    ],
+                    "outro": "Urunk, szálljon fel imádságunk dicsőséges trónusodhoz, és ne engedd, hogy csalódottan, üres kézzel távozzunk! Szűz Anyádnak, mennyei édesanyánknak közbenjárására hallgasd meg kéréseinket! Aki élsz és uralkodol mindörökkön örökké.",
+                    "propria": "szentek könyörgéseiből"
+                },
+                {
+                    "short_title": "felajánló könyörgés",
+                    "text": "Urunk, Istenünk, segítsen minket szent Fiad,\naki emberré lett és Szűztől született.\nŐ, aki édesanyjának szűzi épségét nem vette el,\nhanem inkább megszentelte,\nszabadítson meg gyarlóságainktól,\nés tegye kedvessé előtted áldozatunkat.\nAki él és uralkodik mindörökkön-örökké.",
+                    "propria": "Szűz Mária miséje, 1.",
+                    "title": null
+                },
+                [
+                    {
+                        "short_title": "prefáció",
+                        "title": "Prefáció a Boldogságos Szűz Máriáról I.",
+                        "subtitle": "Szűz Mária anyasága",
+                        "page": "412",
+                        "usage": "A következő prefációt a Boldogságos Szűz Mária miséiben mondjuk, hozzáadva az ünnep megemlítését, amint az egyes miséknél található.",
+                        "text": "Az Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\n– mi Urunk, szentséges ATyánk,\n  mindenható, örök Isten:\n<br>\ns a Boldogságos, mindenkor szűz Mária ...ünnepén\n– téged DIcsérjünk,\n  magasztaljunk és áldjunk.\nMert ő foganta Egyszülöttedet a Szentlélek által,\nés szüzességének teljes ragyogásában világra hozta\n– az örök világosságot, a mi URunkat,\n  Jézus Krisztust.\n<br>\nA te fölségedet általa dicsérik az angyalok,\nés imádják az uralkodó szellemek,\n  az égi hatalmak rettegik;\na mennyei seregek, az ég erői s a boldog szeráfkórusok\n  ujjongva együtt tisztelik.\nAdd, kérünk, hogy az ő szavukhoz társuljon szózatunk,\n  és alázatos megvallással mondjuk: (zengjük:)",
+                        "propria": "Szűz Mária miséje, 1."
+                    },
+                    {
+                        "short_title": "prefáció",
+                        "title": "Prefáció a Boldogságos Szűz Máriáról II.",
+                        "subtitle": "Az Egyház Mária szavaival magasztalja Istent",
+                        "page": "413",
+                        "usage": "A következő prefációt a Boldogságos Szűz Mária miséiben mondjuk.",
+                        "text": "Az Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy téged szentjeidben csodálatra méltónak valljunk,\nde kiváltképpen, amikor tiszteljük a Boldogságos Szűz Máriát,\n– az ő hálaadó éneke ÁLtal\n  jóságodért magasztaljunk téged.\n<br>\nTe valóban nagy csodákat műveltél szerte az egész földön:\n– és nemzedékről nemzedékre FOLYtatod,\n  amit jóvoltodból tettél értünk.\nMert alázatos szolgálóleányodat kegyes szemmel nézted,\n– és általa adtad nekünk FIadat:\n  Üdvözítő Urunkat, Jézus Krisztust.\n<br>\nA te fölségedet őáltala dicsőíti az angyalok hatalmas kórusa:\n– boldogan ÁLdanak,\n  mert mindörökké látnak téged.\nAdd, kérünk, hogy az ő szavukhoz társuljon szózatunk,\n– és velük EGyütt\nszüntelen ujjongással mondjuk: (zengjük:)",
+                        "propria": "Szűz Mária miséje, 1."
+                    }
+                ],
+                {
+                    "short_title": "áldozási ének",
+                    "ref": "Vö. Lk 11,27",
+                    "text": "Boldog asszony Szűz Mária:\nméhében hordozta az örök Atya Fiát.",
+                    "propria": "Szűz Mária miséje, 1.",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozás utáni könyörgés",
+                    "text": "Urunk, Istenünk, magunkhoz vettük az égi kenyeret.\nKérjük kegyelmedet,\nhogy akik Szűz Máriát örvendezve ünnepeljük,\nőt követve mi is méltók legyünk a megváltás művét szolgálni.\nKrisztus, a mi Urunk által.",
+                    "propria": "Szűz Mária miséje, 1.",
+                    "title": null
                 }
             ],
             "parts2cause": "(Vagy) saját olvasmányok",

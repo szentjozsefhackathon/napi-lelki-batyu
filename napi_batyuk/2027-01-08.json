@@ -77,21 +77,53 @@
                     "text": "Egy alkalommal Jézus nagy tömeget látott maga előtt. Megesett a szíve az embereken, mert olyanok voltak, mint a pásztor nélküli juhok. Ezért sok mindenre kezdte őket tanítani.\nKésőre járt már az idő, amikor odaléptek hozzá tanítványai, és figyelmeztették: „A vidék elhagyatott, az idő is eljárt. Bocsásd el őket, hogy a környékbeli tanyákra és falvakba mehessenek, és ennivalót vegyenek maguknak!”<br>\nJézus azonban így válaszolt: „Ti adjatok nekik enni!” Azok megjegyezték: „Talán menjünk kenyeret venni kétszáz dénárért, hogy elláthassuk őket?”<br>\nErre Jézus megkérdezte: „Hány kenyeretek van? Menjetek, nézzetek csak körül!” Körülnéztek és jelentették: „Öt kenyerünk és két halunk.”<br>\nEkkor meghagyta nekik, hogy csoportokban telepítsék le mindnyájukat a zöld gyepre. Le is telepedtek százas és ötvenes csoportokban.<br>\nJézus ezután fogta az öt kenyeret és a két halat, föltekintett az égre, és hálát adott. Majd megtörte a kenyereket, és tanítványainak adta, hogy osszák ki. A két halat is szétosztotta valamennyiük között. Mindnyájan ettek, és jól is laktak, sőt még tizenkét kosarat szedtek tele a kenyér és a hal maradékából; pedig ötezer férfi evett a kenyérből.",
                     "ending": "Ezek az evangélium igéi."
                 },
-                {
-                    "short_title": "egyetemes könyörgések",
-                    "title": null,
-                    "text": "Pap: Testvéreim! Kérjük a mennyei Atyát, hogy nagyra értékeljük és gondosan őrizzük lelkünkben az isteni élet ajándékát!<br>\n<br>\nLektor: 1. Hogy a mindennapi életünk állandóan tanúsítsa keresztény voltunkat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Hogy a rendszeres imaélet, szentmisére járás és a szentségek buzgó vétele által erősítsük hitünket.<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Hogy gyermeki bizalommal fogadjuk el mindig és mindenben a mennyei Atya akaratát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Hogy egyházközségünk tagjai igaz testvéri szeretettel viseltessenek egymás iránt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Hogy nagy testvéreinkben, a szentekben vonzó példaképekre és hathatós közbenjárókra leljünk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Jézus Krisztus! Te emberré lettél, hogy mi Isten gyermekei és a mennyország örökösei lehessünk. Add, hogy kegyelmedet felhasználva, buzgó keresztény életet éljünk, életünk végén pedig eljussunk az Isten gyermekei számára készített boldog örök életre. Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
-                    "intro": "Testvéreim! Kérjük a mennyei Atyát, hogy nagyra értékeljük és gondosan őrizzük lelkünkben az isteni élet ajándékát!",
-                    "prayers": [
-                        "Hogy a mindennapi életünk állandóan tanúsítsa keresztény voltunkat!",
-                        "Hogy a rendszeres imaélet, szentmisére járás és a szentségek buzgó vétele által erősítsük hitünket.",
-                        "Hogy gyermeki bizalommal fogadjuk el mindig és mindenben a mennyei Atya akaratát!",
-                        "Hogy egyházközségünk tagjai igaz testvéri szeretettel viseltessenek egymás iránt!",
-                        "Hogy nagy testvéreinkben, a szentekben vonzó példaképekre és hathatós közbenjárókra leljünk!"
-                    ],
-                    "outro": "Urunk, Jézus Krisztus! Te emberré lettél, hogy mi Isten gyermekei és a mennyország örökösei lehessünk. Add, hogy kegyelmedet felhasználva, buzgó keresztény életet éljünk, életünk végén pedig eljussunk az Isten gyermekei számára készített boldog örök életre. Aki élsz és uralkodol mindörökkön örökké.",
-                    "propria": null
-                },
+                [
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": null,
+                        "text": "Pap: Testvéreim! Kérjük a mennyei Atyát, hogy nagyra értékeljük és gondosan őrizzük lelkünkben az isteni élet ajándékát!<br>\n<br>\nLektor: 1. Hogy a mindennapi életünk állandóan tanúsítsa keresztény voltunkat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Hogy a rendszeres imaélet, szentmisére járás és a szentségek buzgó vétele által erősítsük hitünket.<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Hogy gyermeki bizalommal fogadjuk el mindig és mindenben a mennyei Atya akaratát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Hogy egyházközségünk tagjai igaz testvéri szeretettel viseltessenek egymás iránt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Hogy nagy testvéreinkben, a szentekben vonzó példaképekre és hathatós közbenjárókra leljünk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Jézus Krisztus! Te emberré lettél, hogy mi Isten gyermekei és a mennyország örökösei lehessünk. Add, hogy kegyelmedet felhasználva, buzgó keresztény életet éljünk, életünk végén pedig eljussunk az Isten gyermekei számára készített boldog örök életre. Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                        "intro": "Testvéreim! Kérjük a mennyei Atyát, hogy nagyra értékeljük és gondosan őrizzük lelkünkben az isteni élet ajándékát!",
+                        "prayers": [
+                            "Hogy a mindennapi életünk állandóan tanúsítsa keresztény voltunkat!",
+                            "Hogy a rendszeres imaélet, szentmisére járás és a szentségek buzgó vétele által erősítsük hitünket.",
+                            "Hogy gyermeki bizalommal fogadjuk el mindig és mindenben a mennyei Atya akaratát!",
+                            "Hogy egyházközségünk tagjai igaz testvéri szeretettel viseltessenek egymás iránt!",
+                            "Hogy nagy testvéreinkben, a szentekben vonzó példaképekre és hathatós közbenjárókra leljünk!"
+                        ],
+                        "outro": "Urunk, Jézus Krisztus! Te emberré lettél, hogy mi Isten gyermekei és a mennyország örökösei lehessünk. Add, hogy kegyelmedet felhasználva, buzgó keresztény életet éljünk, életünk végén pedig eljussunk az Isten gyermekei számára készített boldog örök életre. Aki élsz és uralkodol mindörökkön örökké.",
+                        "propria": null
+                    },
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "Az olvasmány szövegéhez",
+                        "text": "Pap: Forduljunk kéréseinkkel Krisztushoz, aki mindennapi szükségeinkben gondoskodik rólunk:<br>\n<br>\nLektor: 1. Erősítsd meg, Urunk, a pápával egységben lévő püspököket szent Egyházad vezetésére!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Fékezd, Urunk, a gőgösöket és fennhéjázókat, és emeld fel azokat, akik elnyomatástól szenvednek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Erősítsd meg mindazokat, akik a fiatal nemzedék nevelésének szentelték életüket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Légy támasza, Urunk, a szétesett családoknak!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, hogy szeretettel szolgáljuk rászoruló embertársainkat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mert te meghallgatod a benned bízók kéréseit, téged dicsérünk és áldunk mindörökkön örökké.<br>\nHívek: Ámen.",
+                        "intro": "Forduljunk kéréseinkkel Krisztushoz, aki mindennapi szükségeinkben gondoskodik rólunk:",
+                        "prayers": [
+                            "Erősítsd meg, Urunk, a pápával egységben lévő püspököket szent Egyházad vezetésére!",
+                            "Fékezd, Urunk, a gőgösöket és fennhéjázókat, és emeld fel azokat, akik elnyomatástól szenvednek!",
+                            "Erősítsd meg mindazokat, akik a fiatal nemzedék nevelésének szentelték életüket!",
+                            "Légy támasza, Urunk, a szétesett családoknak!",
+                            "Add, hogy szeretettel szolgáljuk rászoruló embertársainkat!"
+                        ],
+                        "outro": "Mert te meghallgatod a benned bízók kéréseit, téged dicsérünk és áldunk mindörökkön örökké.",
+                        "propria": null
+                    },
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "Az evangélium szövegéhez",
+                        "text": "Pap: Forduljunk kéréseinkkel Krisztushoz, aki mindennapi szükségeinkben gondoskodik rólunk:<br>\n<br>\nLektor: 1. Enyhítsd, Urunk, Egyházad szolgálata által a világban jelen lévő testi és lelki éhínséget!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Adj a hatalmasoknak józanságot és belátást, hogy a legszegényebbek ügyét is képviseljék döntéseikben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Erősítsd meg mindazokat, akik életüket embertársaik ínségének enyhítésére szentelték!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Légy támasza súlyos betegségben szenvedő testvéreinknek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, hogy elhunytjaink nálad találjanak örök nyugodalmat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mert te azt akarod, hogy életünk legyen, és bőségben legyen, téged dicsérünk és áldunk mindörökkön örökké.<br>\nHívek: Ámen.",
+                        "intro": "Forduljunk kéréseinkkel Krisztushoz, aki mindennapi szükségeinkben gondoskodik rólunk:",
+                        "prayers": [
+                            "Enyhítsd, Urunk, Egyházad szolgálata által a világban jelen lévő testi és lelki éhínséget!",
+                            "Adj a hatalmasoknak józanságot és belátást, hogy a legszegényebbek ügyét is képviseljék döntéseikben!",
+                            "Erősítsd meg mindazokat, akik életüket embertársaik ínségének enyhítésére szentelték!",
+                            "Légy támasza súlyos betegségben szenvedő testvéreinknek!",
+                            "Add, hogy elhunytjaink nálad találjanak örök nyugodalmat!"
+                        ],
+                        "outro": "Mert te azt akarod, hogy életünk legyen, és bőségben legyen, téged dicsérünk és áldunk mindörökkön örökké.",
+                        "propria": null
+                    }
+                ],
                 {
                     "short_title": "kezdőének",
                     "ref": "Zsolt 111,4",
@@ -243,21 +275,53 @@
                     "text": "Egy alkalommal Jézus nagy tömeget látott maga előtt. Megesett a szíve az embereken, mert olyanok voltak, mint a pásztor nélküli juhok. Ezért sok mindenre kezdte őket tanítani.\nKésőre járt már az idő, amikor odaléptek hozzá tanítványai, és figyelmeztették: „A vidék elhagyatott, az idő is eljárt. Bocsásd el őket, hogy a környékbeli tanyákra és falvakba mehessenek, és ennivalót vegyenek maguknak!”<br>\nJézus azonban így válaszolt: „Ti adjatok nekik enni!” Azok megjegyezték: „Talán menjünk kenyeret venni kétszáz dénárért, hogy elláthassuk őket?”<br>\nErre Jézus megkérdezte: „Hány kenyeretek van? Menjetek, nézzetek csak körül!” Körülnéztek és jelentették: „Öt kenyerünk és két halunk.”<br>\nEkkor meghagyta nekik, hogy csoportokban telepítsék le mindnyájukat a zöld gyepre. Le is telepedtek százas és ötvenes csoportokban.<br>\nJézus ezután fogta az öt kenyeret és a két halat, föltekintett az égre, és hálát adott. Majd megtörte a kenyereket, és tanítványainak adta, hogy osszák ki. A két halat is szétosztotta valamennyiük között. Mindnyájan ettek, és jól is laktak, sőt még tizenkét kosarat szedtek tele a kenyér és a hal maradékából; pedig ötezer férfi evett a kenyérből.",
                     "ending": "Ezek az evangélium igéi."
                 },
-                {
-                    "short_title": "egyetemes könyörgések",
-                    "title": null,
-                    "text": "Pap: Testvéreim! Kérjük a mennyei Atyát, hogy nagyra értékeljük és gondosan őrizzük lelkünkben az isteni élet ajándékát!<br>\n<br>\nLektor: 1. Hogy a mindennapi életünk állandóan tanúsítsa keresztény voltunkat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Hogy a rendszeres imaélet, szentmisére járás és a szentségek buzgó vétele által erősítsük hitünket.<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Hogy gyermeki bizalommal fogadjuk el mindig és mindenben a mennyei Atya akaratát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Hogy egyházközségünk tagjai igaz testvéri szeretettel viseltessenek egymás iránt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Hogy nagy testvéreinkben, a szentekben vonzó példaképekre és hathatós közbenjárókra leljünk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Jézus Krisztus! Te emberré lettél, hogy mi Isten gyermekei és a mennyország örökösei lehessünk. Add, hogy kegyelmedet felhasználva, buzgó keresztény életet éljünk, életünk végén pedig eljussunk az Isten gyermekei számára készített boldog örök életre. Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
-                    "intro": "Testvéreim! Kérjük a mennyei Atyát, hogy nagyra értékeljük és gondosan őrizzük lelkünkben az isteni élet ajándékát!",
-                    "prayers": [
-                        "Hogy a mindennapi életünk állandóan tanúsítsa keresztény voltunkat!",
-                        "Hogy a rendszeres imaélet, szentmisére járás és a szentségek buzgó vétele által erősítsük hitünket.",
-                        "Hogy gyermeki bizalommal fogadjuk el mindig és mindenben a mennyei Atya akaratát!",
-                        "Hogy egyházközségünk tagjai igaz testvéri szeretettel viseltessenek egymás iránt!",
-                        "Hogy nagy testvéreinkben, a szentekben vonzó példaképekre és hathatós közbenjárókra leljünk!"
-                    ],
-                    "outro": "Urunk, Jézus Krisztus! Te emberré lettél, hogy mi Isten gyermekei és a mennyország örökösei lehessünk. Add, hogy kegyelmedet felhasználva, buzgó keresztény életet éljünk, életünk végén pedig eljussunk az Isten gyermekei számára készített boldog örök életre. Aki élsz és uralkodol mindörökkön örökké.",
-                    "propria": null
-                }
+                [
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": null,
+                        "text": "Pap: Testvéreim! Kérjük a mennyei Atyát, hogy nagyra értékeljük és gondosan őrizzük lelkünkben az isteni élet ajándékát!<br>\n<br>\nLektor: 1. Hogy a mindennapi életünk állandóan tanúsítsa keresztény voltunkat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Hogy a rendszeres imaélet, szentmisére járás és a szentségek buzgó vétele által erősítsük hitünket.<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Hogy gyermeki bizalommal fogadjuk el mindig és mindenben a mennyei Atya akaratát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Hogy egyházközségünk tagjai igaz testvéri szeretettel viseltessenek egymás iránt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Hogy nagy testvéreinkben, a szentekben vonzó példaképekre és hathatós közbenjárókra leljünk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Jézus Krisztus! Te emberré lettél, hogy mi Isten gyermekei és a mennyország örökösei lehessünk. Add, hogy kegyelmedet felhasználva, buzgó keresztény életet éljünk, életünk végén pedig eljussunk az Isten gyermekei számára készített boldog örök életre. Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                        "intro": "Testvéreim! Kérjük a mennyei Atyát, hogy nagyra értékeljük és gondosan őrizzük lelkünkben az isteni élet ajándékát!",
+                        "prayers": [
+                            "Hogy a mindennapi életünk állandóan tanúsítsa keresztény voltunkat!",
+                            "Hogy a rendszeres imaélet, szentmisére járás és a szentségek buzgó vétele által erősítsük hitünket.",
+                            "Hogy gyermeki bizalommal fogadjuk el mindig és mindenben a mennyei Atya akaratát!",
+                            "Hogy egyházközségünk tagjai igaz testvéri szeretettel viseltessenek egymás iránt!",
+                            "Hogy nagy testvéreinkben, a szentekben vonzó példaképekre és hathatós közbenjárókra leljünk!"
+                        ],
+                        "outro": "Urunk, Jézus Krisztus! Te emberré lettél, hogy mi Isten gyermekei és a mennyország örökösei lehessünk. Add, hogy kegyelmedet felhasználva, buzgó keresztény életet éljünk, életünk végén pedig eljussunk az Isten gyermekei számára készített boldog örök életre. Aki élsz és uralkodol mindörökkön örökké.",
+                        "propria": null
+                    },
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "Az olvasmány szövegéhez",
+                        "text": "Pap: Forduljunk kéréseinkkel Krisztushoz, aki mindennapi szükségeinkben gondoskodik rólunk:<br>\n<br>\nLektor: 1. Erősítsd meg, Urunk, a pápával egységben lévő püspököket szent Egyházad vezetésére!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Fékezd, Urunk, a gőgösöket és fennhéjázókat, és emeld fel azokat, akik elnyomatástól szenvednek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Erősítsd meg mindazokat, akik a fiatal nemzedék nevelésének szentelték életüket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Légy támasza, Urunk, a szétesett családoknak!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, hogy szeretettel szolgáljuk rászoruló embertársainkat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mert te meghallgatod a benned bízók kéréseit, téged dicsérünk és áldunk mindörökkön örökké.<br>\nHívek: Ámen.",
+                        "intro": "Forduljunk kéréseinkkel Krisztushoz, aki mindennapi szükségeinkben gondoskodik rólunk:",
+                        "prayers": [
+                            "Erősítsd meg, Urunk, a pápával egységben lévő püspököket szent Egyházad vezetésére!",
+                            "Fékezd, Urunk, a gőgösöket és fennhéjázókat, és emeld fel azokat, akik elnyomatástól szenvednek!",
+                            "Erősítsd meg mindazokat, akik a fiatal nemzedék nevelésének szentelték életüket!",
+                            "Légy támasza, Urunk, a szétesett családoknak!",
+                            "Add, hogy szeretettel szolgáljuk rászoruló embertársainkat!"
+                        ],
+                        "outro": "Mert te meghallgatod a benned bízók kéréseit, téged dicsérünk és áldunk mindörökkön örökké.",
+                        "propria": null
+                    },
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "Az evangélium szövegéhez",
+                        "text": "Pap: Forduljunk kéréseinkkel Krisztushoz, aki mindennapi szükségeinkben gondoskodik rólunk:<br>\n<br>\nLektor: 1. Enyhítsd, Urunk, Egyházad szolgálata által a világban jelen lévő testi és lelki éhínséget!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Adj a hatalmasoknak józanságot és belátást, hogy a legszegényebbek ügyét is képviseljék döntéseikben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Erősítsd meg mindazokat, akik életüket embertársaik ínségének enyhítésére szentelték!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Légy támasza súlyos betegségben szenvedő testvéreinknek!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, hogy elhunytjaink nálad találjanak örök nyugodalmat!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mert te azt akarod, hogy életünk legyen, és bőségben legyen, téged dicsérünk és áldunk mindörökkön örökké.<br>\nHívek: Ámen.",
+                        "intro": "Forduljunk kéréseinkkel Krisztushoz, aki mindennapi szükségeinkben gondoskodik rólunk:",
+                        "prayers": [
+                            "Enyhítsd, Urunk, Egyházad szolgálata által a világban jelen lévő testi és lelki éhínséget!",
+                            "Adj a hatalmasoknak józanságot és belátást, hogy a legszegényebbek ügyét is képviseljék döntéseikben!",
+                            "Erősítsd meg mindazokat, akik életüket embertársaik ínségének enyhítésére szentelték!",
+                            "Légy támasza súlyos betegségben szenvedő testvéreinknek!",
+                            "Add, hogy elhunytjaink nálad találjanak örök nyugodalmat!"
+                        ],
+                        "outro": "Mert te azt akarod, hogy életünk legyen, és bőségben legyen, téged dicsérünk és áldunk mindörökkön örökké.",
+                        "propria": null
+                    }
+                ]
             ],
             "dayOfPenance": 1,
             "gloria": "",

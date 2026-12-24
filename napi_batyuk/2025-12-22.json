@@ -88,21 +88,38 @@
                     "text": "Erzsébet meglátogatása alkalmával Mária így magasztalta Istent: „Magasztalja lelkem az Urat, és szívem ujjong megváltó Istenemben! Mert tekintetre méltatta alázatos szolgálóleányát, lám, ezentúl boldognak hirdet engem minden nemzedék. Nagy dolgokat művelt velem a Hatalmas, szentséges az ő neve! Irgalma nemzedékről nemzedékre száll, mindazokra, akik félik őt. Nagyszerű dolgot tett karja ereje, széjjelszórta mind a gőgös szívűeket. Lesöpörte trónjukról a hatalmasokat, és felmagasztalta az alázatosakat. Az éhezőket elhalmozta minden jóval, de a gazdagokat elküldte Üres kézzel. Felkarolta gyermekét, Izraelt, megemlékezve irgalmasságáról, amint atyáinknak megígérte: Ábrahámnak és utódainak mindörökre!” Mária ott maradt még körülbelül három hónapig, azután visszatért otthonába.",
                     "ending": "Ezek az evangélium igéi."
                 },
-                {
-                    "short_title": "egyetemes könyörgések",
-                    "title": null,
-                    "text": "Pap: Imádkozzunk Jézus Krisztushoz, akinek elküldésével Isten megemlékezett irgalmáról és az atyáknak tett ígéretéről.<br>\n<br>\nLektor: 1. Nemzetek királya, Egyházad szegletköve, Jézus Krisztus! Jöjj, és mentsd meg az embert, akit a föld sarából alkottál!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Vezesd el a teljességre, Urunk, Egyházadat reményben és szeretetben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Istenünk, te hatalmas dolgokat műveltél tieiddel, újítsd meg napjainkban is szereteted csodáit!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Vedd el tőlünk a szív nyugtalanságát és a kishitűséget! Te légy békénk és örömünk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Tekints irgalommal az édesanyákra, akik elveszítették gyermeküket! Állj mellettük vigasztaló szereteteddel!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mert a te hűséged nemzedékről nemzedékre sziklaszilárdan áll, ezért magasztalunk mindörökkön örökké.<br>\nHívek: Ámen.",
-                    "intro": "Imádkozzunk Jézus Krisztushoz, akinek elküldésével Isten megemlékezett irgalmáról és az atyáknak tett ígéretéről.",
-                    "prayers": [
-                        "Nemzetek királya, Egyházad szegletköve, Jézus Krisztus! Jöjj, és mentsd meg az embert, akit a föld sarából alkottál!",
-                        "Vezesd el a teljességre, Urunk, Egyházadat reményben és szeretetben!",
-                        "Istenünk, te hatalmas dolgokat műveltél tieiddel, újítsd meg napjainkban is szereteted csodáit!",
-                        "Vedd el tőlünk a szív nyugtalanságát és a kishitűséget! Te légy békénk és örömünk!",
-                        "Tekints irgalommal az édesanyákra, akik elveszítették gyermeküket! Állj mellettük vigasztaló szereteteddel!"
-                    ],
-                    "outro": "Mert a te hűséged nemzedékről nemzedékre sziklaszilárdan áll, ezért magasztalunk mindörökkön örökké.",
-                    "propria": null
-                },
+                [
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "Az evangélium szövegéhez",
+                        "text": "Pap: Imádkozzunk Jézus Krisztushoz, akinek elküldésével Isten megemlékezett irgalmáról és az atyáknak tett ígéretéről.<br>\n<br>\nLektor: 1. Nemzetek királya, Egyházad szegletköve, Jézus Krisztus! Jöjj, és mentsd meg az embert, akit a föld sarából alkottál!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Vezesd el a teljességre, Urunk, Egyházadat reményben és szeretetben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Istenünk, te hatalmas dolgokat műveltél tieiddel, újítsd meg napjainkban is szereteted csodáit!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Vedd el tőlünk a szív nyugtalanságát és a kishitűséget! Te légy békénk és örömünk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Tekints irgalommal az édesanyákra, akik elveszítették gyermeküket! Állj mellettük vigasztaló szereteteddel!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mert a te hűséged nemzedékről nemzedékre sziklaszilárdan áll, ezért magasztalunk mindörökkön örökké.<br>\nHívek: Ámen.",
+                        "intro": "Imádkozzunk Jézus Krisztushoz, akinek elküldésével Isten megemlékezett irgalmáról és az atyáknak tett ígéretéről.",
+                        "prayers": [
+                            "Nemzetek királya, Egyházad szegletköve, Jézus Krisztus! Jöjj, és mentsd meg az embert, akit a föld sarából alkottál!",
+                            "Vezesd el a teljességre, Urunk, Egyházadat reményben és szeretetben!",
+                            "Istenünk, te hatalmas dolgokat műveltél tieiddel, újítsd meg napjainkban is szereteted csodáit!",
+                            "Vedd el tőlünk a szív nyugtalanságát és a kishitűséget! Te légy békénk és örömünk!",
+                            "Tekints irgalommal az édesanyákra, akik elveszítették gyermeküket! Állj mellettük vigasztaló szereteteddel!"
+                        ],
+                        "outro": "Mert a te hűséged nemzedékről nemzedékre sziklaszilárdan áll, ezért magasztalunk mindörökkön örökké.",
+                        "propria": null
+                    },
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "Az olvasmány szövegéhez",
+                        "text": "Pap: Imádkozzunk Jézus Krisztushoz, aki szűztől születve eljött, hogy minden embert elvezessen az Atyához:<br>\n<br>\nLektor: 1. Nemzetek királya, Egyházad szegletköve, Jézus Krisztus! Jöjj, és mentsd meg az embert, akit a föld sarából alkottál!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, hogy példádat követve Egyházad szeretettel forduljon a szegények és szükséget szenvedők felé!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Engedd, hogy a hatalmasok és önelégültek felismerjék életük törékenységét, és leborulva imádjanak téged, a mindenség Istenét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, hogy mindnyájan ismerjük és irántad való szeretetből teljesítsük is vallási kötelezettségeinket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Emeld, Urunk, magadhoz elhunyt testvéreinket, és ültesd őket jobbodra, szentjeid sorába!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mert a te hűséged nemzedékről nemzedékre sziklaszilárdan áll, ezért magasztalunk mindörökkön örökké.<br>\nHívek: Ámen.",
+                        "intro": "Imádkozzunk Jézus Krisztushoz, aki szűztől születve eljött, hogy minden embert elvezessen az Atyához:",
+                        "prayers": [
+                            "Nemzetek királya, Egyházad szegletköve, Jézus Krisztus! Jöjj, és mentsd meg az embert, akit a föld sarából alkottál!",
+                            "Add, hogy példádat követve Egyházad szeretettel forduljon a szegények és szükséget szenvedők felé!",
+                            "Engedd, hogy a hatalmasok és önelégültek felismerjék életük törékenységét, és leborulva imádjanak téged, a mindenség Istenét!",
+                            "Add, hogy mindnyájan ismerjük és irántad való szeretetből teljesítsük is vallási kötelezettségeinket!",
+                            "Emeld, Urunk, magadhoz elhunyt testvéreinket, és ültesd őket jobbodra, szentjeid sorába!"
+                        ],
+                        "outro": "Mert a te hűséged nemzedékről nemzedékre sziklaszilárdan áll, ezért magasztalunk mindörökkön örökké.",
+                        "propria": null
+                    }
+                ],
                 {
                     "short_title": "felajánló könyörgés",
                     "text": "Hűséges szeretetedben bízva, Istenünk,\najándékokkal sietünk szent oltárodhoz,\nhogy kegyelmed által megtisztulva\njavunkra váljék ez az üdvösséges áldozat,\namelyet most neked bemutatunk.\nKrisztus, a mi Urunk által.",

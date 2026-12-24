@@ -93,21 +93,38 @@
                     "text": "Hat hónappal Keresztelő János születésének hírüladása után Isten elküldte Gábor angyalt Galilea Názáret nevű városába egy szűzhöz, aki jegyese volt egy férfinak, a Dávid házából való Józsefnek. A szűz neve Mária volt. Az angyal belépett hozzá, és így szólt: „Üdvöz légy, kegyelemmel teljes! Az Úr veled van! Áldottabb vagy te minden asszonynál!” Ennek hallatára Mária zavarba jött és gondolkodóba esett, hogy miféle köszöntés ez. <br>\nAz angyal azonban folytatta: „Ne félj, Mária! Hisz kegyelmet találtál Istennél! Mert íme, gyermeket fogansz méhedben és fiút szülsz, s Jézusnak fogod őt nevezni! Nagy lesz ő: a Magasságbeli Fiának fogják hívni. Uralkodni fog Jákob házán mindörökké, és uralmának soha nem lesz vége!”<br>\nMária ekkor megkérdezte az angyalt: „Hogyan történhet meg ez, amikor én férfit nem ismerek?” Az angyal ezt válaszolta neki: „A Szentlélek száll le rád, és a Magasságbeli ereje borít be árnyékával. Ezért szent lesz az, aki tőled születik: Isten Fiának fogják őt hívni. Lásd, rokonod, Erzsébet is gyermeket fogant öregségében, sőt, már a hatodik hónapban van, bár magtalannak tartják az emberek. Istennél semmi sem lehetetlen.”<br>\nErre Mária így szólt: „Íme, az Úr szolgálóleánya: történjék velem szavaid szerint!” Ezután az angyal eltávozott.",
                     "ending": "Ezek az evangélium igéi."
                 },
-                {
-                    "short_title": "egyetemes könyörgések",
-                    "title": null,
-                    "text": "Pap: Forduljunk bizalommal Urunkhoz, Jézus Krisztushoz, aki megtestesült a Szentlélek erejéből Szűz Máriától, és értünk emberré lett.<br>\n<br>\nLektor: 1. Krisztus Urunk, Dávid kulcsa, aki megnyitod Atyád országának ajtaját: Szabadítsd ki börtönükből a bűn rabjait!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, hogy Egyházad mindig figyelmes szívvel hallgassa igéidet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Segítsd meg, Urunk, az éhínség sújtotta földrészek népeit! Ébreszd fel irántuk az európai népek felelősségérzetét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Tekints irgalmasan mindazokra, akiknek élete válságba jutott!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, hogy tehetségünkhöz mérten segítsük a szükséget szenvedőket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Szent, erős és halhatatlan Istenünk, jöjj és mentsd meg benned bízó népedet! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
-                    "intro": "Forduljunk bizalommal Urunkhoz, Jézus Krisztushoz, aki megtestesült a Szentlélek erejéből Szűz Máriától, és értünk emberré lett.",
-                    "prayers": [
-                        "Krisztus Urunk, Dávid kulcsa, aki megnyitod Atyád országának ajtaját: Szabadítsd ki börtönükből a bűn rabjait!",
-                        "Add, hogy Egyházad mindig figyelmes szívvel hallgassa igéidet!",
-                        "Segítsd meg, Urunk, az éhínség sújtotta földrészek népeit! Ébreszd fel irántuk az európai népek felelősségérzetét!",
-                        "Tekints irgalmasan mindazokra, akiknek élete válságba jutott!",
-                        "Add, hogy tehetségünkhöz mérten segítsük a szükséget szenvedőket!"
-                    ],
-                    "outro": "Szent, erős és halhatatlan Istenünk, jöjj és mentsd meg benned bízó népedet! Aki élsz és uralkodol mindörökkön örökké.",
-                    "propria": null
-                },
+                [
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "Az evangélium szövegéhez",
+                        "text": "Pap: Forduljunk bizalommal Urunkhoz, Jézus Krisztushoz, aki megtestesült a Szentlélek erejéből Szűz Máriától, és értünk emberré lett.<br>\n<br>\nLektor: 1. Krisztus Urunk, Dávid kulcsa, aki megnyitod Atyád országának ajtaját: Szabadítsd ki börtönükből a bűn rabjait!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Add, hogy Egyházad mindig figyelmes szívvel hallgassa igéidet!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Segítsd meg, Urunk, az éhínség sújtotta földrészek népeit! Ébreszd fel irántuk az európai népek felelősségérzetét!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Tekints irgalmasan mindazokra, akiknek élete válságba jutott!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Add, hogy tehetségünkhöz mérten segítsük a szükséget szenvedőket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Szent, erős és halhatatlan Istenünk, jöjj és mentsd meg benned bízó népedet! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                        "intro": "Forduljunk bizalommal Urunkhoz, Jézus Krisztushoz, aki megtestesült a Szentlélek erejéből Szűz Máriától, és értünk emberré lett.",
+                        "prayers": [
+                            "Krisztus Urunk, Dávid kulcsa, aki megnyitod Atyád országának ajtaját: Szabadítsd ki börtönükből a bűn rabjait!",
+                            "Add, hogy Egyházad mindig figyelmes szívvel hallgassa igéidet!",
+                            "Segítsd meg, Urunk, az éhínség sújtotta földrészek népeit! Ébreszd fel irántuk az európai népek felelősségérzetét!",
+                            "Tekints irgalmasan mindazokra, akiknek élete válságba jutott!",
+                            "Add, hogy tehetségünkhöz mérten segítsük a szükséget szenvedőket!"
+                        ],
+                        "outro": "Szent, erős és halhatatlan Istenünk, jöjj és mentsd meg benned bízó népedet! Aki élsz és uralkodol mindörökkön örökké.",
+                        "propria": null
+                    },
+                    {
+                        "short_title": "egyetemes könyörgések",
+                        "title": "Az olvasmány szövegéhez",
+                        "text": "Pap: Forduljunk bizalommal Urunkhoz, Jézus Krisztushoz, aki Szűz Máriától értünk emberré lett:<br>\n<br>\nLektor: 1. Krisztus Urunk, Dávid kulcsa, aki megnyitod Atyád országának ajtaját: szabadítsd ki börtönükből a bűn rabjait.<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Tedd Egyházadat a szabadság és a felebaráti szeretet otthonává, hogy új reményt ébresszen minden emberben.<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Fékezd, Urunk, a hatalmasok gőgjét, ne élhessenek vissza hatalmukkal a védtelenek kárára!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Add, hogy a közelgő ünnepekre bűnbánattal és a szeretet figyelmességével készüljünk!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Szabadítsd ki, Urunk, elhunytjainkat a halál hatalmából, és vezesd őket világosságod országába!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Mert te meghallgatod a téged keresőket, ezért magasztalunk és áldunk. Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
+                        "intro": "Forduljunk bizalommal Urunkhoz, Jézus Krisztushoz, aki Szűz Máriától értünk emberré lett:",
+                        "prayers": [
+                            "Krisztus Urunk, Dávid kulcsa, aki megnyitod Atyád országának ajtaját: szabadítsd ki börtönükből a bűn rabjait.",
+                            "Tedd Egyházadat a szabadság és a felebaráti szeretet otthonává, hogy új reményt ébresszen minden emberben.",
+                            "Fékezd, Urunk, a hatalmasok gőgjét, ne élhessenek vissza hatalmukkal a védtelenek kárára!",
+                            "Add, hogy a közelgő ünnepekre bűnbánattal és a szeretet figyelmességével készüljünk!",
+                            "Szabadítsd ki, Urunk, elhunytjainkat a halál hatalmából, és vezesd őket világosságod országába!"
+                        ],
+                        "outro": "Mert te meghallgatod a téged keresőket, ezért magasztalunk és áldunk. Aki élsz és uralkodol mindörökkön örökké.",
+                        "propria": null
+                    }
+                ],
                 {
                     "short_title": "felajánló könyörgés",
                     "text": "Kérünk, Istenünk, tekints Fiad egyetlen áldozatára,\nhogy annak szent titkában részesedve\nelnyerhessük az üdvösséget,\namelyben hiszünk és amelyet reménykedve várunk.\nKrisztus, a mi Urunk által.",
