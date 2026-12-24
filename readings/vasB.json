@@ -5436,12 +5436,15 @@
     "OrokFopap": {
         "igenaptarId": "OrokFopap",
         "name": "A mi Urunk, Jézus Krisztus, az Örök Főpap",
+        "propria": [
+            "VOTIV-3-B"
+        ],
         "parts": [
             [
                 {
                     "short_title": "olvasmány",
                     "ref": "Jer 31,31-34",
-                    "teaser": "Az Úr új szövetséget köt majd népével és vétkeire többé nem emlékezik.",
+                    "teaser": "Új szövetséget kötök vele, és vétkeire többé nem emlékezem.",
                     "title": "OLVASMÁNY Jeremiás próféta könyvéből",
                     "text": "„Íme, napok jönnek — mondja az Úr —, amikor új szövetséget kötök Izrael házával és Júda házával. De nem olyan szövetséget, mint amilyet atyáikkal kötöttem azon a napon, amikor kézen fogva kivezettem őket Egyiptom földjéről. Azt a szövetségemet ugyanis megszegték, pedig Uruk voltam — mondja az Úr.<br>Ez lesz az a szövetség, amelyet majd Izrael házával kötök, ha elérkeznek azok a napok — mondja az Úr: Bensejükbe adom törvényemet, és a szívükbe írom. Istenük leszek, ők meg az én népem lesznek. Többé nem lesz szükség arra, hogy az egyik ember a másikat, testvér a testvérét így tanítsa: »Ismerd meg az Urat,« mert mindnyájan ismerni fognak a legkisebbtől a legnagyobbig — mondja az Úr —, mivel megbocsátom gonoszságaikat, és vétkeikre többé nem emlékezem.”",
                     "ending": "Ez az Isten igéje."
@@ -5449,7 +5452,7 @@
                 {
                     "short_title": "szentlecke",
                     "ref": "Zsid 10,11-18",
-                    "teaser": "Krisztus egyetlen áldozattal örökre tökéletessé tette a választottakat.",
+                    "teaser": "Egyetlen áldozattal örökre tökéletessé tette a megszentelteket.",
                     "title": "SZENTLECKE a Zsidókhoz írt levélből",
                     "text": "Testvéreim!<br>\nMinden ószövetségi pap naponta elvégzi szolgálatát, és ugyanazt az áldozatot többször is bemutatja. Ezeknek azonban nincs erejük a bűn eltörlésére. Krisztus ellenben csak egy áldozatot mutatott be a bűnökért, és örökre helyet foglalt az Isten jobbján. Már csak arra vár, hogy minden ellensége hódolattal leboruljon lába előtt. Egyetlen áldozattal örökre tökéletessé tette a megszentelteket.<br>\nEzt bizonyítja a Szentlélek is, amikor így szól (Jeremiás próféta által): „Ez az a szövetség, amelyet ama napok után kötök velük. Törvényemet szívükbe írom és elméjükbe vésem, bűneikre és engedetlenségükre nem gondolok többé.”<br>\nAhol pedig ezek a bűnök már bocsánatot nyertek, ott nincs többé szükség a bűnért való áldozatra.",
                     "ending": "Ez az Isten igéje."
@@ -5460,7 +5463,7 @@
                 "ref": "Zsolt 109,1. 2. 3. 4.",
                 "response": "Pap vagy te mindörökké, * Melkizedek rendje szerint.",
                 "responseRef": "Vö. 4bc",
-                "tone": null,
+                "tone": "6",
                 "verses": [
                     "Így szólt az Úr az én Uramhoz: † „Jobbom felől foglalj helyet, * míg minden ellenségedet lábad alá vetem zsámolyul.”",
                     "Kinyújtja az Úr Sionból hatalmad vesszejét: * „Ellenségeid között uralkodjál.”",
@@ -5495,6 +5498,10 @@
                     "Urunk, te kiérdemelted híveid számára a feltámadást és az örök dicsőséget: add, hogy elhunyt testvéreink elnyerjék ígéreteid teljesülését!"
                 ],
                 "outro": "Istenünk, a kereszt botránya megmutatta számunkra örök bölcsességedet és irántunk való végtelen szeretetedet. Engedd, hogy mindig bizakodó lélekkel dicsekedjünk Krisztus keresztjével. Aki él és uralkodik mindörökkön örökké."
+            },
+            {
+                "short_title": "prefáció",
+                "sharedRef": "Krisztus papsága és a papok szolgálata"
             }
         ]
     },

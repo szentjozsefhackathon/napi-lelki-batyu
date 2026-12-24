@@ -5717,6 +5717,9 @@
     "OrokFopap": {
         "igenaptarId": "OrokFopap",
         "name": "A mi Urunk, Jézus Krisztus, az Örök Főpap",
+        "propria": [
+            "VOTIV-3-B"
+        ],
         "parts": [
             [
                 {
@@ -5730,7 +5733,7 @@
                 {
                     "short_title": "szentlecke",
                     "ref": "Zsid 10,4-10",
-                    "teaser": "Krisztus azért jött a világba, hogy teljesítse Atyja akaratát.",
+                    "teaser": "A könyvtekercsben rólam írva van, hogy teljesítsem akaratodat.",
                     "title": "SZENTLECKE a Zsidókhoz írt levélből",
                     "text": "Testvéreim!<br>\nLehetetlen, hogy bikák és bakok vére bűnöket töröljön el. Ezért\nnyilatkozik így Krisztus, amikor a világba lép: „Áldozatot és ajándékot\nnem kívántál, hanem emberi testet alkottál nekem. Nem kedves előtted az\nengesztelő és az égőáldozat.”<br>\nEzért így szóltam: Íme elmegyek, hogy teljesítsem akaratodat, Istenem,\namint a könyvtekercsben rólam írva van. Először tehát azt mondta:\n„Áldozatot, ajándékot, engesztelő és égőáldozatot nem akartál, nem volt\naz kedves előtted”, jóllehet ezeket a törvény írta elő. Azután így folytatta:\n„Íme, elmegyek, hogy teljesítsem akaratodat.” Tehát az előzőeket eltörli, hogy helyükbe állítsa az utóbbit. Vagyis Isten akarata szerint Jézus Krisztus testének feláldozásával egyszer s mindenkorra megszentel minket.",
                     "ending": "Ez az Isten igéje."
@@ -5740,7 +5743,7 @@
                 "short_title": "zsoltár",
                 "ref": "Zsolt 39, 7-8a. 8b-9. 10. 17",
                 "response": "Hirdessétek Urunk halálát, * amíg újra el nem jön!",
-                "responseRef": "1Kor 11,26b)",
+                "responseRef": "1Kor 11,26b",
                 "tone": "7 b",
                 "verses": [
                     "Sem véres, sem ételáldozat nem kellett neked, * fülemet azonban megnyitottad.<br>\nNem követeltél égő- és engesztelő áldozatot, * így szóltam akkor: „Íme, eljövök.”",
@@ -5758,7 +5761,7 @@
             {
                 "short_title": "evangélium",
                 "ref": "Mt 26, 36-42",
-                "teaser": "Krisztus azért jött a világba, hogy teljesítse Atyja akaratát.",
+                "teaser": "Halálosan szomorú az én lelkem.",
                 "title": "† EVANGÉLIUM Szent Máté evangélista könyvéből",
                 "text": "Jézus elment tanítványaival egy majorba, amelyet Getszemáninak hívnak, és azt mondta a tanítványoknak: „Üljetek le itt, amíg én elmegyek és imádkozom.” Maga mellé vette Pétert és Zebedeus két fiát, majd szomorúság és gyötrődés vett erőt rajta. Akkor azt mondta nekik: „Halálosan szomorú az én lelkem. Maradjatok itt, és virrasszatok velem.”<br>Egy kissé előbbre ment, arcra borult és így imádkozott: „Atyám, ha lehetséges, múljék el tőlem ez a kehely. De ne úgy legyen, ahogy én akarom, hanem ahogy te.”<br>Ezután odament a tanítványokhoz, és alva találta őket. Azt mondta Péternek: „Így hát nem tudtatok egy órát sem virrasztani velem? Virrasszatok és imádkozzatok, hogy kísértésbe ne essetek! A lélek ugyan kész, de a test erőtlen.”<br> Aztán elment másodszor is, és így imádkozott: „Atyám, ha nem lehet, hogy elmúljon ez a kehely anélkül, hogy kiigyam, legyen meg a te akaratod.”",
                 "ending": "Ezek az evangélium igéi."
@@ -5776,6 +5779,10 @@
                     "Urunk, te kiérdemelted híveid számára a feltámadást és az örök dicsőséget: add, hogy elhunyt testvéreink elnyerjék ígéreteid teljesülését!"
                 ],
                 "outro": "Istenünk, a kereszt botránya megmutatta számunkra örök bölcsességedet és irántunk való végtelen szeretetedet. Engedd, hogy mindig bizakodó lélekkel dicsekedjünk Krisztus keresztjével. Aki él és uralkodik mindörökkön örökké."
+            },
+            {
+                "short_title": "prefáció",
+                "sharedRef": "Krisztus papsága és a papok szolgálata"
             }
         ]
     },

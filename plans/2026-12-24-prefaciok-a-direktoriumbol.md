@@ -21,6 +21,8 @@ saját könyörgést kap, a dokumentumában megjelölt közös misékkel.
 - Fisher és Morus: a 2026-os „szerzetesek, szm.” elírásnak látszik, a 2023-as és 2024-es
   „pref. a vértanúkról” az irányadó.
 - A saját bejegyzésbe írt prefációban is kitöltjük a „Szent N.” helyőrzőt.
+- Örök Főpap: a votív mise a könyvben az Oltáriszentség prefációit adja, de a Direktórium (2023–2026) az
+  ünnepre a „Krisztus papságáról és a papok szolgálatáról” szólót írja elő, ezért ez a saját tétel.
 
 ## Checklist
 - [x] Prefációk (174 bejegyzés) és a négy könyörgés beírása
@@ -34,7 +36,7 @@ saját könyörgést kap, a dokumentumában megjelölt közös misékkel.
 - [x] Szent Ilona (08-18, Szlovákia) nem kapja Eudes Szent János szövegeit (régi hiba); saját szövege nincs,
       ezért a teljes misék száma 586 → 585
 - [x] Newman és Kalkuttai Szent Teréz hivatalos olvasmányai, Faustina alleluja verse
-
-## Nyitott kérdések
-- Újabb Szentek Miseszövegei: van-e belőle PDF vagy fotó? (a többi hiányzó könyörgéshez)
-- Örök Főpap: a Krisztus papságáról szóló prefáció és a votív mise átvétele
+- [x] Örök Főpap: `propria: ["VOTIV-3-B"]` (a Misekönyv rubrikája szerint ez Krisztus örök Főpap votív miséje)
+      és a krizmamisével közös, `prefaciok.json`-ba áttett prefáció → 36/36 ünnep teljes
+- [x] Örök Főpap: az A, B és C évi olvasmányok géppel összevetve a hivatalos PDF-fel, az eltérések javítva
+- [~] A többi hiányzó könyörgés — az Újabb Szentek Miseszövegei nincs meg

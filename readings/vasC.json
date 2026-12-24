@@ -5471,7 +5471,10 @@
     },
     "OrokFopap": {
         "igenaptarId": "OrokFopap",
-        "name": "Urunk, Jézus Krisztus, az Örök Főpap",
+        "name": "A mi Urunk, Jézus Krisztus, az Örök Főpap",
+        "propria": [
+            "VOTIV-3-B"
+        ],
         "parts": [
             [
                 {
@@ -5479,12 +5482,12 @@
                     "ref": "Iz 6,1-4.8",
                     "teaser": "Szent, szent, szent a Seregek Ura!",
                     "title": "OLVASMÁNY Izajás próféta könyvéből",
-                    "text": "Abban az esztendőben, amikor meghalt Uzija király, láttam az Urat. Magas és fönséges királyi széken ült, és uszálya betöltötte a templomot. Szeráfok lebegtek fölötte: mindegyiknek hat-hat szárnya volt. Kettővel befödték arcukat, kettővel befödték lábukat, kettővel lebegtek.<br>\nÍgy kiáltott egyik a másiknak: „Szent, szent, szent a Seregek Ura, dicsôsége betölti az egész földet!” A hangos kiáltástól megrendültek a templomküszöbök alapjai is, és a templom megtelt füsttel.<br>\nAzután hallottam az Úr szavát, amint így szólt: „Kit küldjek el? Ki megy el nekünk?” Így válaszoltam: „Íme, itt vagyok, engem küldj el!”",
+                    "text": "Abban az esztendőben, amikor meghalt Uzija király, láttam az Urat. Magas és fönséges királyi széken ült, és uszálya betöltötte a templomot. Szeráfok lebegtek fölötte: mindegyiknek hat-hat szárnya volt. Kettővel befödték arcukat, kettővel befödték lábukat, kettővel lebegtek.<br>\nÍgy kiáltott egyik a másiknak: „Szent, szent, szent a Seregek Ura, dicsősége betölti az egész földet!” A hangos kiáltástól megrendültek a templomküszöbök alapjai is, és a templom megtelt füsttel.<br>\nAzután hallottam az Úr szavát, amint így szólt: „Kit küldjek el? Ki megy el nekünk?” Így válaszoltam: „Íme, itt vagyok, engem küldj el!”",
                     "ending": "Ez az Isten igéje."
                 },
                 {
                     "short_title": "szentlecke",
-                    "ref": "Zsid 10,11-18",
+                    "ref": "Zsid 2,10-18",
                     "teaser": "Krisztus egyetlen áldozattal örökre tökéletessé tette a választottakat.",
                     "title": "SZENTLECKE a Zsidókhoz írt levélből",
                     "text": "Testvéreim!<br>Isten — akiért és aki által a mindenség lett, és aki számtalan fiát elvezette az üdvösségre — Jézust, üdvösségük szerzőjét a szenvedésben megdicsőítse. Mert a megszentelő is, és a megszenteltek is ugyanattól az egy Istentől vannak. Ezért (Jézus) nem szégyenli testvéreinek nevezni azokat, akiket megszentelt, amikor azt mondja (Istennek az ő Atyjának):<br>„Hirdetlek majd téged testvéreimnek,<br>És a hívek közösségében dicsőítelek téged.”<br>És ismét: „Bízni fogok őbenne”.<br>És ismét: „Íme, én és gyermekeim, akiket Isten nekem adott.”<br>Akik egy és ugyanazon atya gyermekei, azoknak közös a testük és a vérük. Ebből Jézus is részt vállalt. Így akarta legyőzni halála által azt, aki a halálon uralkodott, tudniillik a sátánt; és így akarta felszabadítani azokat, akiket egész életükre rabszolgává tett a haláltól való félelem. Hiszen Jézus nem az angyalokat karolta fel, hanem Ábrahám leszármazottait. Ezért minden tekintetben hasonlóvá kellett válnia testvéreihez, hogy irgalmas lehessen és Istenhez hűséges főpap, és így kiengesztelje a nép bűneit. Tud tehát segíteni azokon, akik kísértéssel küzdenek, mivel maga is kísértést szenvedett.",
@@ -5496,11 +5499,11 @@
                 "ref": "Zsolt 22,1-3a. 3b-4. 5. 6",
                 "response": "Az Úr nékem pásztorom, * ínséget nem kell látnom.",
                 "responseRef": "1. vers",
-                "tone": null,
+                "tone": "9",
                 "verses": [
                     "Az Úr nékem pásztorom, * ínséget nem kell látnom.<br>\nZöldellő mezőkön terelget engem, * csendes vizekhez vezet, és lelkemet felüdíti.",
-                    "Az igazság ösvényén vezet engem, * ahogyan ő megígérte.A halál sötét<br>\nvölgyében sem félek, mert ott vagy velem, * biztonságot ad vessződ és pásztorbotod.",
-                    "Számomra asztalt terítettél, * hogy üldözôimet szégyen érje.<br>\nFejemet megkented olajoddal, * serlegemet csordultig megtöltötted.",
+                    "Az igazság ösvényén vezet engem, * ahogyan ő megígérte.<br>\nA halál sötét völgyében sem félek, mert ott vagy velem, * biztonságot ad vessződ és pásztorbotod.",
+                    "Számomra asztalt terítettél, * hogy üldözőimet szégyen érje.<br>\nFejemet megkented olajoddal, * serlegemet csordultig megtöltötted.",
                     "Jóságod és irgalmad nyomon követ * életemnek minden napján.<br>\nOtthonom lesz az Isten háza * mindörökké, szünet nélkül."
                 ],
                 "alleluiaValasz": false
@@ -5531,6 +5534,10 @@
                     "Urunk, te kiérdemelted híveid számára a feltámadást és az örök dicsőséget: add, hogy elhunyt testvéreink elnyerjék ígéreteid teljesülését!"
                 ],
                 "outro": "Istenünk, a kereszt botránya megmutatta számunkra örök bölcsességedet és irántunk való végtelen szeretetedet. Engedd, hogy mindig bizakodó lélekkel dicsekedjünk Krisztus keresztjével. Aki él és uralkodik mindörökkön örökké."
+            },
+            {
+                "short_title": "prefáció",
+                "sharedRef": "Krisztus papsága és a papok szolgálata"
             }
         ]
     },
