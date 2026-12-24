@@ -663,7 +663,7 @@ def loadKatolikusData() -> Dict[str, Any]:
     
     Examples:
         >>> readings = loadKatolikusData()
-        Loading katolikusData from jsons: .vasA..vasB..vasC..olvasmanyok..szentek..custom. OK
+        Loading katolikusData from jsons: .vasA..vasB..vasC..olvasmanyok..szentek..custom..kozos. OK
         >>> 'vasA01' in readings or 'A01' in readings
         True
     """
@@ -673,7 +673,8 @@ def loadKatolikusData() -> Dict[str, Any]:
     katolikus_data = {}
     
     # A fájlok, amiket be kell tölteni
-    sources = ["vasA", "vasB", "vasC", "olvasmanyok", "szentek", "custom"]
+    # (a kozos.json a szentek közös miséi, a bejegyzések `propria` hivatkozásaihoz)
+    sources = ["vasA", "vasB", "vasC", "olvasmanyok", "szentek", "custom", "kozos"]
     
     for name in sources:
         # Státusz jelzés a konzolra

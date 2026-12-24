@@ -182,6 +182,20 @@
           "type": ["array", "null"],
           "description": "Közös részek (communia)"
         },
+        "propria": {
+          "type": "array",
+          "description": "A választható közös misék, ha a szentnek nincs meg minden saját misetétele. A hiányzó tételeket az első adja a parts-ban (emléknapon a parts2-ben).",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": { "type": "string", "description": "A misecsoport kulcsa (readings/kozos.json)" },
+              "name": { "type": "string", "description": "A misecsoport neve" },
+              "number": { "type": ["integer", "null"], "description": "A mise sorszáma a csoportban; null, ha csak egy van" },
+              "parts": { "type": "array", "description": "A szentnél hiányzó tételek ebből a miséből" }
+            },
+            "required": ["id", "name", "parts"]
+          }
+        },
         "celebrationKey": {
           "type": "integer",
           "minimum": 0,

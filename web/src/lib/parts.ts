@@ -15,7 +15,7 @@
  * átírást igényelni.
  */
 import { slugify } from "./slug";
-import type { Part, PartAdat } from "../data/tipusok";
+import type { KozosMise, Part, PartAdat } from "../data/tipusok";
 
 export function alternativa(p: Part): p is PartAdat[] {
   return Array.isArray(p);
@@ -112,6 +112,43 @@ function szures(parts: Part[] | undefined, cimek: readonly string[]): Part[] {
 /** A Mise nézethez tartozó részek, eredeti sorrendben megtartva. */
 export function miseReszek(parts: Part[] | undefined): Part[] {
   return szures(parts, MISE_TETELEK);
+}
+
+/** A Mise nézet egy tétele: a szent sajátja (`misek: null`), vagy egy közös
+ *  mise tétele, amely csak a felsorolt sorszámú misék választásakor látszik. */
+export interface MiseTetel {
+  part: Part;
+  misek: number[] | null;
+}
+
+/** A Mise nézet tételei a választható közös misékkel. Az azonos szövegű
+ *  közös tételek (pl. ugyanaz a prefáció) egyszer szerepelnek. */
+export function miseTetelek(reszek: Part[], kozosMisek: KozosMise[]): MiseTetel[] {
+  if (kozosMisek.length === 0) return reszek.map((part) => ({ part, misek: null }));
+  const kozosCimek = new Set(kozosMisek.flatMap((m) => m.parts.map(partCime)));
+  const tetelek: MiseTetel[] = reszek
+    .filter((p) => !kozosCimek.has(partCime(p)))
+    .map((part) => ({ part, misek: null }));
+  const lattuk = new Map<string, MiseTetel>();
+  kozosMisek.forEach((mise, i) => {
+    for (const part of mise.parts) {
+      const kulcs = JSON.stringify(part, (k, v) => (k === "propria" ? undefined : v));
+      const volt = lattuk.get(kulcs);
+      if (volt) {
+        volt.misek!.push(i);
+        // Több misében is szerepel: egyetlen mise neve félrevezető címke volna
+        volt.part = alternativa(volt.part)
+          ? volt.part.map((v) => ({ ...v, propria: null }))
+          : { ...volt.part, propria: null };
+      } else {
+        const uj = { part, misek: [i] };
+        lattuk.set(kulcs, uj);
+        tetelek.push(uj);
+      }
+    }
+  });
+  const sorrend = (t: MiseTetel) => (MISE_TETELEK as readonly string[]).indexOf(partCime(t.part) ?? "");
+  return tetelek.sort((a, b) => sorrend(a) - sorrend(b));
 }
 
 /** Az Olvasmányok nézethez tartozó részek, eredeti sorrendben megtartva. */

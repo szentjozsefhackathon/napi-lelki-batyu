@@ -172,6 +172,36 @@ Az adott nap liturgikus információi és olvasmányai:
 }
 ```
 
+#### Közös misék (`propria` az ünneplésen)
+
+A legtöbb szentnek csak néhány saját misetétele van (gyakran csak a könyörgés), a többi
+valamelyik közös miséből vehető. Ilyenkor:
+
+- a `parts` (emléknapon a `parts2`) **teljes**: a hiányzó tételeket az első választható közös mise
+  adja, a tétel `propria` címkéje megmondja, melyik (pl. `"Lelkipásztorok miséje, 1."`);
+- az ünneplés `propria` listája az **összes** választható közös misét felsorolja, mindegyiknél csak
+  a szentnél hiányzó tételekkel. Aki nem akar választást adni, figyelmen kívül hagyhatja.
+
+```json
+"propria": [
+  { "id": "KOZOS-Lelkipasztorok", "name": "Lelkipásztorok miséje", "number": 1, "parts": [...] },
+  { "id": "KOZOS-Hithirdetok", "name": "Hithirdetők miséje", "number": 1, "parts": [...] }
+]
+```
+
+A `number` a mise sorszáma a csoportban, vagy `null`, ha a csoportban csak egy van. A liturgikus
+időhöz kötött misék (pl. vértanúk húsvéti időben) közül csak az időben illők szerepelnek. A
+`parts` elemei alternatívánál itt minden fájlban egyszerű listák. A "Szent N." helyén a szent
+neve áll, kivéve a ragozott alakokat és a több szentről szóló szövegeket.
+
+A forrásban (`readings/szentek.json`, `custom.json`) a bejegyzés `propria` mezője kulcsok listája a
+`parts` mellett: `"propria": ["KOZOS-Lelkipasztorok", "KOZOS-Hithirdetok"]`; a közös misék a
+`readings/kozos.json`-ban vannak. **A szentnél csak a saját tétele álljon**, a közösből valót a
+generátor tölti ki.
+
+Ugyanígy működik a halottak napja három, szabadon választható miséje: ezek nem közös misék, ezért az
+`id` `"MISEK-HalottakNapja"`, `KOZOS-` helyett `MISEK-` előtaggal.
+
 #### Megemlékezésül (`celebrationType: "megemlékezésül"`)
 
 December 17–24-én, karácsony nyolcadában és nagyböjtben a szentek emléknapjai
@@ -290,8 +320,10 @@ Az ünnephez tartozó olvasmányrészek (evangélium, szentlecke, zsoltár, stb.
   honnan való, ha nem az adott ünnepre írt, egyedi szöveg:
   - **Átvett miseproprium**: az évközi idő köznapjain (ahol a misekönyv szerint "szabadon
     választható" a mise) a hét vasárnapjának miseproprium-tételeit (`kezdőének`, `könyörgés`,
-    `felajánló könyörgés`, `prefáció`, `áldozási ének`, `áldozás utáni könyörgés`, nagyböjtben `könyörgés a népért`) örökli a nap -
-    a `propria` ilyenkor a vasárnap neve (pl. `"évközi 5. vasárnap"`). Más liturgikus
+    `felajánló könyörgés`, `áldozási ének`, `áldozás utáni könyörgés`) kapja a nap - a
+    `propria` ilyenkor a vasárnap neve (pl. `"Évközi 5. vasárnap"`). A hét száma dönt: ha a
+    vasárnap helyén ünnep volt, a köznapokon akkor is a számozott vasárnap miséje áll. A
+    `prefáció` a hat közös prefáció (alternatívák), mert az évközi I-VIII. vasárnapra szól. Más liturgikus
     időszakokban (advent, karácsonyi idő, nagyböjt, húsvéti idő) NEM örökölünk, mert ott a
     köznapoknak saját miséjük van. Az évközi 1. és 34. hét köznapjai sem a vasárnapét kapják
     (azon ünnep van), hanem a misekönyv külön miséjét; a `propria` itt `"Évközi 1. vasárnap"`,
@@ -299,6 +331,8 @@ Az ünnephez tartozó olvasmányrészek (evangélium, szentlecke, zsoltár, stb.
   - **Közös hívek könyörgése**: ha az `egyetemes könyörgések` rész egy újrafelhasznált,
     számozott katalógusból való (pl. "31. A VÉRTANÚKRÓL"), nem az adott ünnepre írt egyedi
     szöveg, a `propria` értéke `"szentek könyörgéseiből"`.
+  - **Közös mise**: a szentnél hiányzó, közösből kitöltött tételnél a közös mise neve (lásd
+    fent, "Közös misék"; az ünneplés ugyanilyen nevű mezője a választható misék listája).
 - **`kezdőének`, `áldozási ének`**: a `text` csak az ének szövege; a végén álló bibliai
   hivatkozás a `ref` mezőben van, a "Vö." előtaggal együtt, ha volt (pl.
   `"ref": "Vö. Zsolt 22,5"`). A "Misekönyv N. oldal" előtag nincs az adatban. Ha több ének

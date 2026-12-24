@@ -663,6 +663,56 @@ code {
   }
 }
 
+/* --- Közös mise választója a Mise nézet címe alatt (KozosMiseValaszto) --- */
+
+.kozos-valaszto {
+  position: relative;
+  max-width: var(--mertek);
+  margin: 0 auto var(--ter-l);
+  padding: 0 var(--ter-m);
+  text-align: center;
+}
+
+.kozos-csoport {
+  display: inline-block;
+}
+
+.kozos-cim {
+  cursor: pointer;
+  padding: 0.2em;
+  color: var(--tinta-halvany);
+}
+
+.kozos-nev,
+.kozos-szam {
+  text-decoration: underline dotted;
+  text-underline-offset: 0.2em;
+}
+
+.kozos-nev + .kozos-szam {
+  margin-left: 0.4em;
+}
+
+/* A csoport neve akkor is kiemelt, ha a 2., 3. miséje van kiválasztva. */
+.kozos-csoport:has(.alt-radio:checked) .kozos-nev,
+.alt-radio:checked + .kozos-cim .kozos-szam {
+  color: var(--rubrika);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.alt-radio:focus-visible + .kozos-cim {
+  outline: 2px solid var(--rubrika);
+}
+
+@media print {
+  .kozos-valaszto .vagy,
+  .kozos-csoport:not(:has(.alt-radio:checked)),
+  .kozos-csoport .alt-radio:not(:checked) + .kozos-cim .kozos-szam {
+    display: none;
+  }
+}
+
 /* --- Navigáció --- */
 
 .navigacio {

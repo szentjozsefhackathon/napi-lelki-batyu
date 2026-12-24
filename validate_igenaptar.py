@@ -67,6 +67,7 @@ from lib.reading_processor import (
     MEMORIAL_TYPES,
     isCommemorationPeriod,
     KOZNAPI_EVKOZI_EGYETEMES_KONYORGES_CIMEK,
+    KOZNAPI_EVKOZI_PREFACIO_CIMEK,
     KOZNAPI_NAGYBOJTI_EGYETEMES_KONYORGES_CIMEK,
     KOZNAPI_HUSVETI_EGYETEMES_KONYORGES_CIMEK,
 )
@@ -203,6 +204,8 @@ def check_sharedref_resolvability(readings_dir: str = "readings") -> Tuple[List[
         hasznalt["egyetemes könyörgések"].update(KOZNAPI_EVKOZI_EGYETEMES_KONYORGES_CIMEK)
         hasznalt["egyetemes könyörgések"].update(KOZNAPI_NAGYBOJTI_EGYETEMES_KONYORGES_CIMEK)
         hasznalt["egyetemes könyörgések"].update(KOZNAPI_HUSVETI_EGYETEMES_KONYORGES_CIMEK)
+    if "prefáció" in hasznalt:   # évközi köznapokon (reading_processor.addWeekdayMass)
+        hasznalt["prefáció"].update(KOZNAPI_EVKOZI_PREFACIO_CIMEK)
 
     hibak: List[str] = []
 
@@ -245,6 +248,48 @@ def check_sharedref_resolvability(readings_dir: str = "readings") -> Tuple[List[
     ]
 
     return hibak, arva_cimek
+
+
+def check_propria_references(readings_dir: str = "readings") -> Tuple[List[str], List[str]]:
+    """
+    A bejegyzések `propria` hivatkozásai (közös misék, readings/kozos.json).
+
+    Returns:
+        Tuple[List[str], List[str]]: `(hibak, masolatok)` -
+            `hibak`: nem létező kulcsra mutató vagy nem lista hivatkozás (BUKTATÓ,
+            mert a szent miséje hiányos maradna);
+            `masolatok`: a szentnél szó szerint a hivatkozott közös szövege áll
+            (informatív: elég a hivatkozás, a tétel törölhető).
+    """
+    def szoveg(v):
+        return " ".join(re.findall(r"\w+", re.sub(r"<[^>]+>", " ", v.get("text") or "").lower()))
+
+    def valtozatok(bej):
+        for p in bej.get("parts", []):
+            yield from p if isinstance(p, list) else [p]
+
+    kulcsok: Dict[str, List[Dict[str, Any]]] = {}
+    for nev in ("olvasmanyok", "szentek", "custom", "kozos"):
+        with open(f"{readings_dir}/{nev}.json", encoding="utf8") as f:
+            for kulcs, ertek in json.load(f).items():
+                kulcsok.setdefault(kulcs, []).extend(ertek if isinstance(ertek, list) else [ertek])
+
+    hibak, masolatok = [], []
+    for kulcs, bejegyzesek in kulcsok.items():
+        for bej in bejegyzesek:
+            hivatkozasok = bej.get("propria", [])
+            if not isinstance(hivatkozasok, list):
+                hibak.append(f"{kulcs} ({bej.get('name')}): a propria nem lista")
+                continue
+            kozos = set()
+            for h in hivatkozasok:
+                if h not in kulcsok:
+                    hibak.append(f"{kulcs} ({bej.get('name')}): feloldhatatlan propria hivatkozás '{h}'")
+                for mise in kulcsok.get(h, []):
+                    kozos |= {(v.get("short_title"), szoveg(v)) for v in valtozatok(mise) if v.get("text")}
+            masolatok += [f"{kulcs} ({bej.get('name')}): {v['short_title']}"
+                          for v in valtozatok(bej) if (v.get("short_title"), szoveg(v)) in kozos]
+    return hibak, masolatok
 
 
 def print_sharedref_resolvability_check(readings_dir: str = "readings") -> bool:
@@ -699,6 +744,21 @@ def validate_igenaptar(igenaptar_path: str, schema_path: str, napi_batyuk_dir: s
     # szöveget jelentene a kimenetben.
     if not print_sharedref_resolvability_check():
         error_count += 1
+
+    # 7b. A közös misékre mutató `propria` hivatkozások - BUKTATÓ
+    print(f"\n7b. propria hivatkozások (közös misék)")
+    propria_hibak, propria_masolatok = check_propria_references()
+    if propria_hibak:
+        print(f"   ✗ HIBA: {len(propria_hibak)} hibás hivatkozás:")
+        for h in propria_hibak:
+            print(f"      {h}")
+        error_count += 1
+    else:
+        print("   ✓ Minden propria hivatkozás feloldható")
+    if propria_masolatok:
+        print(f"   ⚠ {len(propria_masolatok)} tétel a hivatkozott közös mise másolata (törölhető, informatív):")
+        for m in propria_masolatok:
+            print(f"      {m}")
 
     # 8. short_title-fedettség ellenőrzése (tisztán informatív, nem
     # befolyásolja az error_count-ot)

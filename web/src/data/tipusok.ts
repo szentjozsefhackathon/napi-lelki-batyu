@@ -120,6 +120,16 @@ export interface LocalAdat {
   note: string | null;
 }
 
+/** Egy választható közös mise: a szentnél hiányzó tételek ebből vehetők
+ *  (lásd API.md "Közös misék"). Az első szövege már a `parts`/`parts2`-ben van. */
+export interface KozosMise {
+  id: string;
+  name: string;
+  /** A mise sorszáma a csoportban; null, ha a csoportban csak egy van. */
+  number: number | null;
+  parts: Part[];
+}
+
 export interface Celebration {
   dateISO: string;
   yearLetter?: string;
@@ -142,6 +152,8 @@ export interface Celebration {
   colorId?: string;
   colorText?: string;
   comunia?: ComuniaBejegyzes[] | null;
+  /** A választható közös misék, ha a szentnek nincs meg minden saját tétele. */
+  propria?: KozosMise[];
   celebrationKey: number;
   local?: LocalAdat | null;
   dayOfPenance?: number;

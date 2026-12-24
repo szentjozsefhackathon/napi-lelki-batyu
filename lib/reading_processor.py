@@ -46,11 +46,13 @@ _HETKOZNAP_KODOK = {
 
 
 def hasOwnMiseTetelek(parts: Optional[List[Any]]) -> bool:
-    """Igaz, ha a parts listában van legalább egy miseproprium-tétel."""
-    return any(
-        isinstance(part, dict) and part.get('short_title') in MISE_TETELEK
-        for part in (parts or [])
-    )
+    """
+    Igaz, ha a parts listában van legalább egy miseproprium-tétel ("vagy"-lista is).
+
+    >>> hasOwnMiseTetelek([{'short_title': 'olvasmány'}]), hasOwnMiseTetelek([[{'short_title': 'könyörgés'}]])
+    (False, True)
+    """
+    return any(partType(part) in MISE_TETELEK for part in (parts or []))
 
 
 def extractMiseTetelek(parts: Optional[List[Any]]) -> List[Any]:
@@ -61,68 +63,172 @@ def extractMiseTetelek(parts: Optional[List[Any]]) -> List[Any]:
     hasson vissza a forrás (vasárnapi) celebration-re, se a korábban már
     kiszolgált napok másolataira.
     """
-    return [
-        copy.deepcopy(part) for part in (parts or [])
-        if isinstance(part, dict) and part.get('short_title') in MISE_TETELEK
-    ]
+    return [copy.deepcopy(part) for part in (parts or []) if partType(part) in MISE_TETELEK]
 
 
-def inheritSundayMisePropers(
-    celebration: Dict[str, Any],
-    sunday_mise_parts: Optional[List[Any]],
-    sunday_name: Optional[str]
-) -> bool:
+# A mise rendje: a hiányzó tétel beillesztésének helyéhez. Az itt nem szereplő
+# típus (info) helye közömbös.
+MASS_ORDER = {
+    "kezdőének": 0, "könyörgés": 1,
+    **dict.fromkeys(("olvasmány", "zsoltár", "szentlecke", "szekvencia", "alleluja",
+                     "evangélium előtti vers", "evangélium", "passió"), 2),
+    "egyetemes könyörgések": 3, "felajánló könyörgés": 4, "prefáció": 5,
+    "áldozási ének": 6, "áldozás utáni könyörgés": 7, "könyörgés a népért": 8, "életrajz": 9,
+}
+
+
+def partType(part: Any) -> Optional[str]:
+    """Egy tétel (vagy "vagy"-lista) short_title-je."""
+    return (part[0] if isinstance(part, list) else part).get('short_title')
+
+
+def insertByMassOrder(parts: List[Any], part: Any) -> None:
     """
-    Miseproprium öröklése az évközi idő köznapjain, a hét vasárnapjáról.
+    A tétel beszúrása (in-place) a mise rendje szerinti helyre: az utolsó nála
+    nem későbbi tétel mögé, de az "info" után.
 
-    A misekönyv szerint az évközi idő köznapjain "szabadon választható" a
-    mise - ott a vasárnapi (vagy egy tetszőleges időszaki) mise szövegei
-    használhatók. Csak EBBEN a szezonban örökölünk (nem adventben,
-    karácsonyi időben, nagyböjtben, húsvéti időben - ott a köznapoknak
-    saját miséjük van, ami nekünk nincs meg, lásd a terv "Még hiányzó
-    adat" szakaszát) - hamis adatot nem írunk ki, inkább hiányjelzés marad
-    azokon a napokon.
-
-    In-place egészíti ki celebration['parts']-ot a vasárnap miseproprium-
-    tételeivel, mindegyiken "propria" címkével (a vasárnap neve), HA:
-    - season == '5' (évközi idő)
-    - level == '13' (köznap)
-    - a celebrationnek még nincs saját miseproprium-tétele
-    - van követhető vasárnapi forrás
-
-    Args:
-        celebration: Az ünnep adatai (már a parts feldolgozva)
-        sunday_mise_parts: A hét vasárnapjának miseproprium-tételei
-            (extractMiseTetelek eredménye - FONTOS: minden hívásnál saját,
-            friss mélymásolatot kell adni, nem ugyanazt a listát több napra)
-        sunday_name: A vasárnap neve (a "propria" címke szövege)
-
-    Returns:
-        bool: True, ha történt öröklés
+    >>> parts = [{'short_title': 'info'}, {'short_title': 'könyörgés'}, {'short_title': 'evangélium'}]
+    >>> for t in ('áldozási ének', 'kezdőének'):
+    ...     insertByMassOrder(parts, {'short_title': t})
+    >>> [p['short_title'] for p in parts]
+    ['info', 'kezdőének', 'könyörgés', 'evangélium', 'áldozási ének']
     """
-    if celebration.get('season') != '5':
-        return False
-    if celebration.get('level') != '13':
-        return False
-    if hasOwnMiseTetelek(celebration.get('parts')):
-        return False
-    if not sunday_mise_parts:
+    position = 0
+    while position < len(parts) and partType(parts[position]) == 'info':
+        position += 1
+    for i, existing in enumerate(parts):
+        if MASS_ORDER.get(partType(existing), 99) <= MASS_ORDER[partType(part)]:
+            position = i + 1
+    parts.insert(position, part)
+
+
+def saintShortName(name: str) -> Optional[str]:
+    """
+    A szent neve a közös misék "Szent N." helyőrzője helyére, vagy None, ha az
+    ünneplés neve nem pontosan egy szentet nevez meg.
+
+    >>> saintShortName('Marchiai Szent Jakab áldozópap'), saintShortName('Boldog Gizella')
+    ('Szent Jakab', 'Boldog Gizella')
+    >>> saintShortName('Szent II. János Pál pápa'), saintShortName('Páduai Szent Antal az I. Rendből')
+    ('Szent II. János Pál', 'Szent Antal')
+    >>> saintShortName('Szent Kozma és Damján vértanúk'), saintShortName('Szent Péter és Szent Pál apostolok')
+    (None, None)
+    >>> saintShortName('Miki Szent Pál és társai vértanúk'), saintShortName('Szűz Mária szombatja')
+    (None, None)
+    """
+    upper = 'A-ZÁÉÍÓÖŐÚÜŰ'
+    name = name.replace('\u00ad', '')
+    if re.search(rf'\b(és|valamint) [{upper}]|társai|társnői|vértanúk', name):
+        return None
+    found = re.findall(rf'\b((?:Szent|Boldog) (?:[IVX]+\. )?[{upper}]\w+(?: [{upper}]\w+)*)', name)
+    return found[0] if len(found) == 1 else None
+
+
+def _withSaintName(part: Any, saint: Optional[str]) -> Any:
+    """
+    A "Szent N." kitöltése. A ragozott ("Szent N.-t") és a több szentről szóló
+    ("Szent N. és Szent N.") szöveg marad, ahogy a könyvben áll.
+
+    >>> _withSaintName({'text': 'Szent N. ünnepén'}, 'Boldog Gizella')['text']
+    'Boldog Gizella ünnepén'
+    >>> _withSaintName({'text': 'Szent N.-t dicsérjük'}, 'Szent Jakab')['text']
+    'Szent N.-t dicsérjük'
+    """
+    if isinstance(part, list):
+        return [_withSaintName(p, saint) for p in part]
+    text = part.get('text')
+    if saint and text and not re.search(r'N\.(-\w+)? és ', text):
+        part['text'] = re.sub(r'Szent N\.(?!-)', saint, text)
+    return part
+
+
+def commonMasses(entry: Any, season: Optional[str]) -> List[Dict[str, Any]]:
+    """
+    Egy közös misecsoport időben illő miséi: ha van a liturgikus időre szóló
+    (`season` lista), csak azok, különben az időhöz nem kötöttek.
+
+    >>> group = [{'name': 'a'}, {'name': 'b', 'season': ['10', '11']}]
+    >>> [m['name'] for m in commonMasses(group, '10')], [m['name'] for m in commonMasses(group, '5')]
+    (['b'], ['a'])
+    """
+    masses = entry if isinstance(entry, list) else [entry]
+    return ([m for m in masses if season in m.get('season', [])]
+            or [m for m in masses if not m.get('season')])
+
+
+def fillFromPropria(celebration: Dict[str, Any], keys: List[str], katolikus_data: Dict[str, Any]) -> bool:
+    """
+    A hiányzó misetételek kitöltése a bejegyzés `propria` hivatkozásaiból
+    (readings/kozos.json, vagy bármely más kulcs). A szent saját tétele marad.
+
+    A `parts`-ba az első választható mise tételei kerülnek, `propria` címkével;
+    a celebration `propria` listája az összes választható misét tartalmazza
+    (csak a hiányzó tételekkel), hogy a weben váltani lehessen köztük.
+
+    >>> data = {'K1': [{'name': 'Papok miséje', 'parts': [{'short_title': 'kezdőének', 'text': 'x'},
+    ...                {'short_title': 'könyörgés', 'text': 'közös'}]},
+    ...               {'name': 'Papok miséje', 'parts': [{'short_title': 'kezdőének', 'text': 'y'}]}],
+    ...         'K2': {'name': 'Szüzek miséje', 'parts': [{'short_title': 'kezdőének', 'text': 'Szent N. z'}]}}
+    >>> cel = {'name': 'Szent Ágota szűz', 'season': '5', 'parts': [{'short_title': 'könyörgés', 'text': 'saját'}]}
+    >>> fillFromPropria(cel, ['K1', 'K2'], data)
+    True
+    >>> [(p['short_title'], p['text'], p.get('propria')) for p in cel['parts']]
+    [('kezdőének', 'x', 'Papok miséje, 1.'), ('könyörgés', 'saját', None)]
+    >>> [(c['id'], c['number'], c['parts'][0]['text']) for c in cel['propria']]
+    [('K1', 1, 'x'), ('K1', 2, 'y'), ('K2', None, 'Szent Ágota z')]
+    >>> fillFromPropria({'name': 'X', 'parts': [{'short_title': 'kezdőének'}]}, ['K2'], data)
+    False
+    """
+    own_types = {partType(p) for p in celebration['parts']}
+    saint = saintShortName(celebration.get('name') or '')
+    choices = []
+    for key in keys:
+        if key not in katolikus_data:
+            error(f"Feloldhatatlan propria hivatkozás: '{key}'")
+            continue
+        masses = commonMasses(katolikus_data[key], celebration.get('season'))
+        for number, mass in enumerate(masses, 1):
+            label = f"{mass['name']}, {number}." if len(masses) > 1 else mass['name']
+            parts = [
+                _withSaintName(copy.deepcopy(p), saint) for p in mass['parts']
+                if partType(p) in MISE_TETELEK and partType(p) not in own_types
+            ]
+            if not parts:
+                continue
+            for part in parts:
+                for variant in part if isinstance(part, list) else [part]:
+                    variant['propria'] = label
+            choices.append({
+                'id': key, 'name': mass['name'], 'number': number if len(masses) > 1 else None,
+                'parts': part_processor.ensure_title_field(part_processor.restore_preface_dialogue(parts)),
+            })
+    if not choices:
         return False
 
-    for part in sunday_mise_parts:
-        part['propria'] = sunday_name
-
-    celebration['parts'] = (celebration.get('parts') or []) + sunday_mise_parts
+    # Új lista: a celebration['parts'] a betöltött forrással közös lehet
+    celebration['parts'] = list(celebration['parts'])
+    for part in copy.deepcopy(choices[0]['parts']):
+        insertByMassOrder(celebration['parts'], part)
+    celebration['propria'] = choices
     return True
+
+
+# Évközi köznapon a prefáció a közös prefációkból való; az évközi I-VIII. csak
+# vasárnapra szól. A forrásban nincs rájuk sharedRef, a generátor teszi be őket.
+KOZNAPI_EVKOZI_PREFACIO_CIMEK = [f"Közös prefáció {szam}." for szam in ("I", "II", "III", "IV", "V", "VI")]
 
 
 def weekdayMassKey(celebration: Dict[str, Any]) -> Optional[str]:
     """
-    Annak a köznapi misének a kulcsa (readings/olvasmanyok.json), amely nem az
-    olvasmányok kulcsán áll: a karácsonyi időben a misekönyv a hét napja szerint
-    ad misét (Vízkereszt előtt KAR01…, utána KAR02…), az olvasmányaink viszont
-    dátum szerintiek; az évközi 1. és 34. vasárnap helyén ünnep van, a hét
-    köznapjainak ezért külön miséje van.
+    Annak a köznapi misének a kulcsa a readings/ adataiban, amely nem az
+    olvasmányok kulcsán áll:
+    - a karácsonyi időben a misekönyv a hét napja szerint ad misét (Vízkereszt
+      előtt KAR01…, utána KAR02…), az olvasmányaink viszont dátum szerintiek;
+    - az évközi időben a hét vasárnapjának miséje, a hét SZÁMA szerint: ha a
+      vasárnap helyén ünnep volt (pl. Szentháromság, Nagyboldogasszony), a
+      köznapokra akkor sem az ünnep miséje való;
+    - az évközi 1. és 34. vasárnap helyén mindig ünnep van, ezeknek a heteknek
+      külön köznapi miséje van.
 
     >>> weekdayMassKey({'level': '13', 'season': '3', 'week': '2', 'dayofWeek': 1})
     'KAR011Hetfo'
@@ -130,9 +236,11 @@ def weekdayMassKey(celebration: Dict[str, Any]) -> Optional[str]:
     'KAR026Szombat'
     >>> weekdayMassKey({'level': '13', 'season': '5', 'week': '34', 'dayofWeek': 2})
     'EVK34hetkoznap'
-    >>> weekdayMassKey({'level': '13', 'season': '5', 'week': '5', 'dayofWeek': 2}) is None
-    True
+    >>> weekdayMassKey({'level': '13', 'season': '5', 'week': '5', 'dayofWeek': 2, 'yearLetter': 'B'})
+    'BEVK05'
     >>> weekdayMassKey({'level': '12', 'season': '4', 'week': '2', 'dayofWeek': 2}) is None
+    True
+    >>> weekdayMassKey({'level': '13', 'season': '6', 'week': '2', 'dayofWeek': 2}) is None
     True
     """
     day = celebration.get('dayofWeek')
@@ -141,28 +249,38 @@ def weekdayMassKey(celebration: Dict[str, Any]) -> Optional[str]:
     season = celebration.get('season')
     if season in ('3', '4'):
         return f"KAR0{'1' if season == '3' else '2'}{day}{_HETKOZNAP_KODOK[day]}"
-    if season == '5' and str(celebration.get('week')) in ('1', '34'):
-        return f"EVK{str(celebration['week']).zfill(2)}hetkoznap"
+    if season == '5':
+        week = str(celebration.get('week')).zfill(2)
+        return f"EVK{week}hetkoznap" if week in ('01', '34') else f"{celebration.get('yearLetter')}EVK{week}"
     return None
 
 
-def addWeekdayMass(celebration: Dict[str, Any], katolikus_data: Dict[str, Any]) -> bool:
+def addWeekdayMass(
+    celebration: Dict[str, Any],
+    katolikus_data: Dict[str, Any],
+    katalogusok: Dict[str, Dict[str, Dict[str, Any]]],
+) -> bool:
     """
     A weekdayMassKey() szerinti köznapi mise tételeinek hozzáadása (in-place).
     Csak a miseproprium-tételeket veszi át (a "vagy" listákat is), olvasmányt nem.
-    Az évközi tételek "propria" címkéje a mise neve, mert a könyvben ott keresendő.
+    Az évközi tételek "propria" címkéje a vasárnap neve ("Évközi 5. vasárnap"),
+    mert a könyvben ott keresendő; a prefáció nem a vasárnapé, hanem a közös
+    prefációk közül választható (KOZNAPI_EVKOZI_PREFACIO_CIMEK).
 
-    >>> data = {'EVK01hetkoznap': {'name': 'Évközi 1. vasárnap', 'parts': [
+    >>> data = {'AEVK05': {'name': 'Évközi 5. vasárnap – X', 'parts': [
     ...     {'short_title': 'olvasmány'}, {'short_title': 'könyörgés', 'text': 'K'},
+    ...     {'short_title': 'prefáció', 'title': 'vasárnapi', 'text': 'V'},
     ...     [{'short_title': 'áldozási ének', 'text': 'a'}, {'short_title': 'áldozási ének', 'text': 'b'}]]}}
-    >>> nap = {'level': '13', 'season': '5', 'week': '1', 'dayofWeek': 1, 'parts': [{'short_title': 'evangélium'}]}
-    >>> addWeekdayMass(nap, data)
+    >>> kat = {'prefáció': {c: {'title': c, 'text': 'P'} for c in KOZNAPI_EVKOZI_PREFACIO_CIMEK}}
+    >>> nap = {'level': '13', 'season': '5', 'week': '5', 'dayofWeek': 1, 'yearLetter': 'A',
+    ...        'parts': [{'short_title': 'evangélium'}]}
+    >>> addWeekdayMass(nap, data, kat)
     True
-    >>> [p[0]['short_title'] if isinstance(p, list) else p['short_title'] for p in nap['parts']]
-    ['evangélium', 'könyörgés', 'áldozási ének']
-    >>> nap['parts'][2][1]['propria']
-    'Évközi 1. vasárnap'
-    >>> addWeekdayMass(nap, data)
+    >>> [partType(p) for p in nap['parts']]
+    ['evangélium', 'könyörgés', 'prefáció', 'áldozási ének']
+    >>> len(nap['parts'][2]), nap['parts'][2][0]['title'], nap['parts'][3][1]['propria']
+    (6, 'Közös prefáció I.', 'Évközi 5. vasárnap')
+    >>> addWeekdayMass(nap, data, kat)
     False
     """
     key = weekdayMassKey(celebration)
@@ -173,14 +291,15 @@ def addWeekdayMass(celebration: Dict[str, Any], katolikus_data: Dict[str, Any]) 
         error(f"Hiányzó köznapi mise: {key}")
         return False
 
-    mass_parts = [
-        copy.deepcopy(part) for part in source['parts']
-        if (part[0] if isinstance(part, list) else part).get('short_title') in MISE_TETELEK
-    ]
+    mass_parts = extractMiseTetelek(source['parts'])
     if celebration['season'] == '5':
+        mass_parts = [part for part in mass_parts if partType(part) != 'prefáció']
         for part in mass_parts:
             for variant in part if isinstance(part, list) else [part]:
-                variant['propria'] = source['name']
+                variant['propria'] = f"Évközi {celebration['week']}. vasárnap"
+        prefaces = [{'short_title': 'prefáció', 'sharedRef': title} for title in KOZNAPI_EVKOZI_PREFACIO_CIMEK]
+        data_loader.resolveSharedRefs(prefaces, katalogusok)
+        insertByMassOrder(mass_parts, prefaces)
     mass_parts = part_processor.ensure_title_field(part_processor.restore_preface_dialogue(mass_parts))
     celebration['parts'] = (celebration.get('parts') or []) + mass_parts
     return True
@@ -311,6 +430,7 @@ def applyCommemoration(celebration: Dict[str, Any], ferial_name: Optional[str]) 
     celebration['celebrationType'] = COMMEMORATION_TYPE
     celebration['parts'] = parts
     celebration.pop('parts2', None)  # a kulcs hiánya a "nincs saját rész" a többi ünneplésen is
+    celebration.pop('propria', None)  # a kollektán kívül minden a köznapról van, nem a közösből
     return True
 
 
@@ -409,7 +529,7 @@ def addFerialOrdinaryTimeUniversalPrayers(
 
     Csak season == '5' (évközi idő) ÉS level == '13' (köznap, nincs
     felülíró ünnep/emléknap) esetén fut - ugyanaz a feltétel, mint
-    inheritSundayMisePropers()-nél: azokon a napokon, ahol a mise
+    weekdayMassKey()-nél: azokon a napokon, ahol a mise
     "szabadon választható", az egyetemes könyörgésnek is a köznapi
     formulák közül kell választania, nem egy felülíró ünnep saját
     szövegéből (azt a sharedRef már a parts-ban hordozza, ezért ott ez a
@@ -427,7 +547,7 @@ def addFerialOrdinaryTimeUniversalPrayers(
 
     Args:
         celebration: Az ünnep adatai (már a findReadings/
-            inheritSundayMisePropers lefutott rajta)
+            addWeekdayMass lefutott rajta)
         katalogusok: data_loader.loadSharedCatalogs() eredménye
 
     Returns:
@@ -479,7 +599,7 @@ def addLentenFerialUniversalPrayers(
 
     Args:
         celebration: Az ünnep adatai (már a findReadings/
-            inheritSundayMisePropers lefutott rajta)
+            addWeekdayMass lefutott rajta)
         katalogusok: data_loader.loadSharedCatalogs() eredménye
 
     Returns:
@@ -534,7 +654,7 @@ def addEasterFerialUniversalPrayers(
 
     Args:
         celebration: Az ünnep adatai (már a findReadings/
-            inheritSundayMisePropers lefutott rajta)
+            addWeekdayMass lefutott rajta)
         katalogusok: data_loader.loadSharedCatalogs() eredménye
 
     Returns:
@@ -744,7 +864,7 @@ def findReadings(
     # 0. Szerzetesrendi ünneplés: csak névegyezéssel (a köznapja a szokásos úton megy)
     if isOrderCelebration(celebration):
         possibility = findOrderPossibility(celebration, katolikus_data, order_readings or {})
-        return _applyPossibility(celebration, possibility) if possibility else False
+        return _applyPossibility(celebration, possibility, katolikus_data) if possibility else False
 
     # 1. Kód alapján keres
     if readings_id not in katolikus_data:
@@ -852,7 +972,7 @@ def findReadings(
         # 9. Ünnep adatainak frissítése az olvasmánnyal
         possibility = best_match
 
-    return _applyPossibility(celebration, possibility)
+    return _applyPossibility(celebration, possibility, katolikus_data)
 
 
 def findOrderPossibility(
@@ -890,7 +1010,8 @@ def findOrderPossibility(
     return None
 
 
-def _applyPossibility(celebration: Dict[str, Any], possibility: Dict[str, Any]) -> bool:
+def _applyPossibility(celebration: Dict[str, Any], possibility: Dict[str, Any],
+                      katolikus_data: Dict[str, Any]) -> bool:
     """A megtalált olvasmány-bejegyzés adatainak átvétele az ünneplésbe (in-place)."""
     # Title frissítése - a rangot jelző zárójeles toldalék ("(főünnep)",
     # "(ünnep)", "(emléknap)", "(tetszés szerinti emléknap)") hasznos
@@ -951,6 +1072,11 @@ def _applyPossibility(celebration: Dict[str, Any], possibility: Dict[str, Any]) 
             celebration['parts2'] = part_processor.restore_alleluja_tone_ref(celebration['parts2'])
             celebration['parts2'] = part_processor.restore_preface_dialogue(celebration['parts2'])
             celebration['parts2'] = part_processor.ensure_title_field(celebration['parts2'])
+
+    # A hiányzó misetételek a közös misékből. Itt a `parts` még biztosan a
+    # szenté: emléknapon az addreadingstolevel10 teszi át a parts2-be.
+    if possibility.get('propria') and 'parts' in celebration:
+        fillFromPropria(celebration, possibility['propria'], katolikus_data)
 
     # Egyéb mezők másolása
     if 'excerpt' in possibility:

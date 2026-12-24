@@ -98,6 +98,10 @@
     "01-02": {
         "igenaptarId": "01-02",
         "name": "Nagy Szent Vazul és Nazianzi Szent Gergely, püspökök és egyháztanítók",
+        "propria": [
+            "KOZOS-Puspokok",
+            "KOZOS-Egyhaztanitok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -430,6 +434,9 @@
     "01-07": {
         "igenaptarId": "01-07",
         "name": "Penyaforti Szent Rajmund áldozópap",
+        "propria": [
+            "KOZOS-Lelkipasztorok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -486,6 +493,10 @@
     "01-13": {
         "igenaptarId": "01-13",
         "name": "Szent Hiláriusz (Vidor) püspök és egyháztanító",
+        "propria": [
+            "KOZOS-Puspokok",
+            "KOZOS-Egyhaztanitok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -547,6 +558,9 @@
     "01-15": {
         "igenaptarId": "01-15",
         "name": "Remete Szent Pál",
+        "propria": [
+            "KOZOS-Szerzetesek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -674,11 +688,10 @@
     "01-18": {
         "igenaptarId": "01-18",
         "name": "Árpád-házi Szent Margit szűz  – Ü",
+        "propria": [
+            "KOZOS-Szuzek"
+        ],
         "parts": [
-            {
-                "short_title": "kezdőének",
-                "text": "Íme, a bölcs szűz, az okosak közül való,\naki égő lámpással ment Krisztus elé."
-            },
             {
                 "short_title": "könyörgés",
                 "text": "Istenünk, szüzesség kedvelője és védelmezője,\nSzent Margit a te kegyelmedből fonta egybe\na szűzi élet szépségét a jócselekedetek érdemével.\nEngedd, kérünk, hogy az üdvösséges bűnbánattal\nvisszaszerezzük lelkünk tisztaságát.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
@@ -723,21 +736,8 @@
                 "sharedRef": "1. ÁRPÁD-HÁZI SZENT MARGITRÓL"
             },
             {
-                "short_title": "felajánló könyörgés",
-                "text": "Szent Margit szűz életében kegyelmed csodás erejét ünnepeljük.\nKérve kérjük Fölségedet, Urunk, Istenünk,\nhogy amint az ő szűzi életét szívesen fogadtad,\nteljék kedved a mi szolgálatunkban is.\nKrisztus, a mi Urunk által."
-            },
-            {
                 "short_title": "prefáció",
                 "sharedRef": "Prefáció a szüzekről és a szerzetesekről"
-            },
-            {
-                "short_title": "áldozási ének",
-                "ref": "Mt 25,6",
-                "text": "Íme, jön már a Vőlegény:\njöjjetek az Úr Krisztus elé!"
-            },
-            {
-                "short_title": "áldozás utáni könyörgés",
-                "text": "Urunk, Istenünk, te isteni adományoddal erősítettél meg minket.\nAdd, hogy Szent Margit példáját követve\nJézus szenvedését hordozzuk halandó testünkben,\nés minden igyekezetünkkel hozzád ragaszkodjunk.\nKrisztus, a mi Urunk által."
             },
             {
                 "short_title": "életrajz",
@@ -750,6 +750,10 @@
         {
             "igenaptarId": "01-20",
             "name": "Szent Fábián pápa és vértanú",
+            "propria": [
+                "KOZOS-EgyVertanu",
+                "KOZOS-Papak"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -811,6 +815,9 @@
         {
             "igenaptarId": "01-20b",
             "name": "Szent Sebestyén vértanú",
+            "propria": [
+                "KOZOS-EgyVertanu"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -917,6 +924,10 @@
     "01-21": {
         "igenaptarId": "01-21",
         "name": "Szent Ágnes szűz és vértanú",
+        "propria": [
+            "KOZOS-EgyVertanu",
+            "KOZOS-Szuzek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -1048,6 +1059,9 @@
         {
             "igenaptarId": "01-22",
             "name": "Szent Vince diakónus és vértanú",
+            "propria": [
+                "KOZOS-EgyVertanu"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -1104,6 +1118,10 @@
     "01-24": {
         "igenaptarId": "01-24",
         "name": "Szalézi Szent Ferenc püspök és egyháztanító",
+        "propria": [
+            "KOZOS-Puspokok",
+            "KOZOS-Egyhaztanitok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -1340,6 +1358,10 @@
     "01-27": {
         "igenaptarId": "01-27",
         "name": "Merici Szent Angéla szűz",
+        "propria": [
+            "KOZOS-Szuzek",
+            "KOZOS-Nevelok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -1402,6 +1424,10 @@
     "01-28": {
         "igenaptarId": "01-28",
         "name": "Aquinói Szent Tamás áldozópap és egyháztanító",
+        "propria": [
+            "KOZOS-Egyhaztanitok",
+            "KOZOS-Lelkipasztorok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -1456,6 +1482,10 @@
     "01-31": {
         "igenaptarId": "01-31",
         "name": "Bosco Szent János áldozópap",
+        "propria": [
+            "KOZOS-Lelkipasztorok",
+            "KOZOS-Nevelok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -1615,6 +1645,10 @@
         {
             "igenaptarId": "02-03",
             "name": "Szent Balázs püspök és vértanú",
+            "propria": [
+                "KOZOS-EgyVertanu",
+                "KOZOS-Puspokok"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -1674,6 +1708,10 @@
         {
             "igenaptarId": "02-03b",
             "name": "Szent Anszgár (Oszkár) püspök",
+            "propria": [
+                "KOZOS-Hithirdetok",
+                "KOZOS-Puspokok"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -1744,6 +1782,10 @@
     "02-05": {
         "igenaptarId": "02-05",
         "name": "Szent Ágota szűz és vértanú",
+        "propria": [
+            "KOZOS-EgyVertanu",
+            "KOZOS-Szuzek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -1812,6 +1854,9 @@
     "02-06": {
         "igenaptarId": "02-06",
         "name": "Miki Szent Pál és társai vértanúk",
+        "propria": [
+            "KOZOS-TobbVertanu"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -1868,6 +1913,9 @@
         {
             "igenaptarId": "02-08a",
             "name": "Emiliáni Szent Jeromos hitvalló",
+            "propria": [
+                "KOZOS-Nevelok"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -1986,6 +2034,10 @@
     "02-10": {
         "igenaptarId": "02-10",
         "name": "Szent Skolasztika szűz",
+        "propria": [
+            "KOZOS-Szuzek",
+            "KOZOS-Szerzetesek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -2043,6 +2095,9 @@
     "02-11": {
         "igenaptarId": "02-11",
         "name": "A Lourdes-i Boldogságos Szűz Mária",
+        "propria": [
+            "KOZOS-SzuzMaria"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -2173,6 +2228,9 @@
     "02-17": {
         "igenaptarId": "02-17",
         "name": "A Szervita rend hét szent alapítója",
+        "propria": [
+            "KOZOS-Szerzetesek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -2229,6 +2287,10 @@
     "02-21": {
         "igenaptarId": "02-21",
         "name": "Damiáni Szent Péter püspök és egyháztanító",
+        "propria": [
+            "KOZOS-Egyhaztanitok",
+            "KOZOS-Puspokok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -2367,6 +2429,10 @@
     "02-23": {
         "igenaptarId": "02-23",
         "name": "Szent Polikárp püspök és vértanú",
+        "propria": [
+            "KOZOS-EgyVertanu",
+            "KOZOS-Puspokok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -2512,6 +2578,9 @@
         {
             "igenaptarId": "03-04",
             "name": "Szent Kázmér",
+            "propria": [
+                "KOZOS-Szentek"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -2616,6 +2685,10 @@
     "03-07": {
         "igenaptarId": "03-07",
         "name": "Szent Perpétua és Felicitász vértanúk",
+        "propria": [
+            "KOZOS-TobbVertanu",
+            "KOZOS-SzentAsszonyok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -2670,6 +2743,10 @@
     "03-08": {
         "igenaptarId": "03-08",
         "name": "Istenes Szent János szerzetes",
+        "propria": [
+            "KOZOS-Szerzetesek",
+            "KOZOS-Jotekonykodok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -2726,6 +2803,9 @@
     "03-09": {
         "igenaptarId": "03-09",
         "name": "Római Szent Franciska szerzetesnő",
+        "propria": [
+            "KOZOS-Szerzetesek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -2783,6 +2863,10 @@
         {
             "igenaptarId": "03-17",
             "name": "Szent Patrik püspök",
+            "propria": [
+                "KOZOS-Hithirdetok",
+                "KOZOS-Puspokok"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -2838,6 +2922,9 @@
         {
             "igenaptarId": "03-17",
             "name": "A győri Könnyező Szűz Mária",
+            "propria": [
+                "KOZOS-SzuzMaria"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -2849,6 +2936,10 @@
     "03-18": {
         "igenaptarId": "03-18",
         "name": "Jeruzsálemi Szent Cirill püspök és egyháztanító",
+        "propria": [
+            "KOZOS-Puspokok",
+            "KOZOS-Egyhaztanitok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -3004,6 +3095,9 @@
     "03-23": {
         "igenaptarId": "03-23",
         "name": "Mongrovejói Szent Turibiusz püspök",
+        "propria": [
+            "KOZOS-Puspokok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -3140,6 +3234,9 @@
     "04-02": {
         "igenaptarId": "04-02",
         "name": "Paolai Szent Ferenc remete",
+        "propria": [
+            "KOZOS-Szerzetesek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -3194,6 +3291,10 @@
     "04-04": {
         "igenaptarId": "04-04",
         "name": "Sevillai Szent Izidor, püspök és egyháztanító",
+        "propria": [
+            "KOZOS-Puspokok",
+            "KOZOS-Egyhaztanitok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -3254,6 +3355,9 @@
     "04-05": {
         "igenaptarId": "04-05",
         "name": "Ferrer Szent Vince áldozópap",
+        "propria": [
+            "KOZOS-Hithirdetok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -3309,6 +3413,10 @@
     "04-07": {
         "igenaptarId": "04-07",
         "name": "De la Salle Szent János, áldozópap",
+        "propria": [
+            "KOZOS-Lelkipasztorok",
+            "KOZOS-Nevelok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -3369,6 +3477,10 @@
     "04-11": {
         "igenaptarId": "04-11",
         "name": "Szent Szaniszló, püspök és vértanú",
+        "propria": [
+            "KOZOS-EgyVertanu",
+            "KOZOS-Puspokok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -3430,6 +3542,10 @@
     "04-13": {
         "igenaptarId": "04-13",
         "name": "Szent I. Márton, pápa és vértanú",
+        "propria": [
+            "KOZOS-EgyVertanu",
+            "KOZOS-Papak"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -3491,6 +3607,9 @@
     "04-16": {
         "igenaptarId": "04-16",
         "name": "Soubirous Szent Mária Bernadett, szűz",
+        "propria": [
+            "KOZOS-Szuzek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -3553,6 +3672,10 @@
     "04-21": {
         "igenaptarId": "04-21",
         "name": "Szent Anzelm püspök és egyháztanító",
+        "propria": [
+            "KOZOS-Puspokok",
+            "KOZOS-Egyhaztanitok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -3707,6 +3830,9 @@
         {
             "igenaptarId": "04-24a",
             "name": "Szent György vértanú",
+            "propria": [
+                "KOZOS-EgyVertanu"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -3762,6 +3888,10 @@
         {
             "igenaptarId": "04-24b",
             "name": "Sigmaringeni Szent Fidél áldozópap és vértanú",
+            "propria": [
+                "KOZOS-EgyVertanu",
+                "KOZOS-Lelkipasztorok"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -3909,6 +4039,10 @@
         {
             "igenaptarId": "04-28",
             "name": "Chanel Szent Péter áldozópap és vértanú",
+            "propria": [
+                "KOZOS-EgyVertanu",
+                "KOZOS-Hithirdetok"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -4099,6 +4233,9 @@
     "04-30": {
         "igenaptarId": "04-30",
         "name": "Szent V. Piusz pápa",
+        "propria": [
+            "KOZOS-Papak"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -4241,6 +4378,10 @@
     "05-02": {
         "igenaptarId": "05-02",
         "name": "Szent Atanáz püspök és egyháztanító",
+        "propria": [
+            "KOZOS-Puspokok",
+            "KOZOS-Egyhaztanitok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -4391,6 +4532,9 @@
         {
             "igenaptarId": "05-04",
             "name": "Szent Flórián vértanú",
+            "propria": [
+                "KOZOS-EgyVertanu"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -4472,6 +4616,10 @@
     "05-07": {
         "igenaptarId": "05-07",
         "name": "Boldog Gizella",
+        "propria": [
+            "KOZOS-SzentAsszonyok",
+            "KOZOS-Szerzetesek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -4552,6 +4700,9 @@
         {
             "igenaptarId": "05-12a",
             "name": "Szent Néreusz és Szent Akhilleusz vértanúk",
+            "propria": [
+                "KOZOS-TobbVertanu"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -4606,6 +4757,9 @@
         {
             "igenaptarId": "05-12b",
             "name": "Szent Pongrác vértanú",
+            "propria": [
+                "KOZOS-EgyVertanu"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -4713,6 +4867,9 @@
     "05-16": {
         "igenaptarId": "05-16",
         "name": "Nepomuki Szent János áldozópap és vértanú",
+        "propria": [
+            "KOZOS-EgyVertanu"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -4781,6 +4938,10 @@
     "05-18": {
         "igenaptarId": "05-18",
         "name": "Szent I. János pápa és vértanú",
+        "propria": [
+            "KOZOS-EgyVertanu",
+            "KOZOS-Papak"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -4843,6 +5004,9 @@
         {
             "igenaptarId": "05-20",
             "name": "Sienai Szent Bernardin áldozópap",
+            "propria": [
+                "KOZOS-Hithirdetok"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -4962,6 +5126,10 @@
     "05-22": {
         "igenaptarId": "05-22",
         "name": "Casciai Szent Rita szerzetesnő",
+        "propria": [
+            "KOZOS-SzentAsszonyok",
+            "KOZOS-Szerzetesek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -5105,6 +5273,9 @@
     "05-24": {
         "igenaptarId": "05-24",
         "name": "Szűz Mária,  keresztények segítsége",
+        "propria": [
+            "KOZOS-SzuzMaria"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -5169,6 +5340,10 @@
         {
             "igenaptarId": "05-25",
             "name": "Tiszteletreméltó Szent Béda áldozópap és egyháztanító",
+            "propria": [
+                "KOZOS-Egyhaztanitok",
+                "KOZOS-Szerzetesek"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -5229,6 +5404,9 @@
         {
             "igenaptarId": "05-25b",
             "name": "Szent VII. Gergely pápa",
+            "propria": [
+                "KOZOS-Papak"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -5284,6 +5462,10 @@
         {
             "igenaptarId": "05-25c",
             "name": "Pazzi Szent Mária Magdolna szűz",
+            "propria": [
+                "KOZOS-Szuzek",
+                "KOZOS-Szerzetesek"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -5339,6 +5521,10 @@
     "05-26": {
         "igenaptarId": "05-26",
         "name": "Néri Szent Fülöp áldozópap",
+        "propria": [
+            "KOZOS-Lelkipasztorok",
+            "KOZOS-Szerzetesek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -5403,6 +5589,10 @@
     "05-27": {
         "igenaptarId": "05-27c",
         "name": "Canterburyi Szent Ágoston püspök",
+        "propria": [
+            "KOZOS-Hithirdetok",
+            "KOZOS-Puspokok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -5464,6 +5654,9 @@
     "05-29": {
         "igenaptarId": "05-29",
         "name": "Szent VI. Pál pápa",
+        "propria": [
+            "KOZOS-Papak"
+        ],
         "parts": [
             {
                 "short_title": "szentlecke",
@@ -5670,6 +5863,9 @@
     "06-02": {
         "igenaptarId": "06-02",
         "name": "Szent Marcellínusz és Szent Péter vértanúk",
+        "propria": [
+            "KOZOS-TobbVertanu"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -5724,6 +5920,9 @@
     "06-03": {
         "igenaptarId": "06-03b",
         "name": "Lwanga Szent Károly és társai vértanúk",
+        "propria": [
+            "KOZOS-TobbVertanu"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -5786,6 +5985,10 @@
     "06-05": {
         "igenaptarId": "06-05",
         "name": "Szent Bonifác püspök és vértanú",
+        "propria": [
+            "KOZOS-EgyVertanu",
+            "KOZOS-Hithirdetok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -5845,6 +6048,10 @@
     "06-06": {
         "igenaptarId": "06-06",
         "name": "Szent Norbert püspök",
+        "propria": [
+            "KOZOS-Puspokok",
+            "KOZOS-Szerzetesek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -5901,6 +6108,10 @@
         {
             "igenaptarId": "06-08b",
             "name": "Prágai Szent Ágnes szűz",
+            "propria": [
+                "KOZOS-Szuzek",
+                "KOZOS-Szerzetesek"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -5965,6 +6176,9 @@
     "06-09": {
         "igenaptarId": "06-09",
         "name": "Szent Efrém diakónus és egyháztanító",
+        "propria": [
+            "KOZOS-Egyhaztanitok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -6102,6 +6316,11 @@
     "06-13": {
         "igenaptarId": "06-13",
         "name": "Páduai Szent Antal áldozópap és egyháztanító",
+        "propria": [
+            "KOZOS-Lelkipasztorok",
+            "KOZOS-Egyhaztanitok",
+            "KOZOS-Szerzetesek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -6163,6 +6382,10 @@
     "06-15": {
         "igenaptarId": "06-15",
         "name": "Árpád-házi Boldog Jolán szerzetesnő",
+        "propria": [
+            "KOZOS-SzentAsszonyok",
+            "KOZOS-Szerzetesek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -6218,6 +6441,9 @@
     "06-19": {
         "igenaptarId": "06-19",
         "name": "Szent Romuald apát",
+        "propria": [
+            "KOZOS-Szerzetesek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -6345,6 +6571,9 @@
         {
             "igenaptarId": "06-22a",
             "name": "Nolai Szent Paulínusz püspök",
+            "propria": [
+                "KOZOS-Puspokok"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -6400,6 +6629,9 @@
         {
             "igenaptarId": "06-22b",
             "name": "Fisher Szent János püspök, vértanú\nés Morus Szent Tamás vértanú",
+            "propria": [
+                "KOZOS-EgyVertanu"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -6595,6 +6827,10 @@
     "06-26": {
         "igenaptarId": "06-26",
         "name": "Alexandriai Szent Cirill püspök és egyháztanító",
+        "propria": [
+            "KOZOS-Puspokok",
+            "KOZOS-Egyhaztanitok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -6740,6 +6976,10 @@
     "06-28": {
         "igenaptarId": "06-28",
         "name": "Szent Iréneusz püspök és vértanú",
+        "propria": [
+            "KOZOS-EgyVertanu",
+            "KOZOS-Puspokok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -6892,6 +7132,9 @@
     "06-30": {
         "igenaptarId": "06-30",
         "name": "A római Egyház első szent vértanúi",
+        "propria": [
+            "KOZOS-TobbVertanu"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -7119,6 +7362,9 @@
     "07-04": {
         "igenaptarId": "07-04",
         "name": "Portugáliai Szent Erzsébet",
+        "propria": [
+            "KOZOS-Jotekonykodok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -7175,6 +7421,11 @@
     "07-05": {
         "igenaptarId": "07-05",
         "name": "Zaccaria Szent Antal Mária áldozópap",
+        "propria": [
+            "KOZOS-Lelkipasztorok",
+            "KOZOS-Nevelok",
+            "KOZOS-Szerzetesek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -7235,6 +7486,10 @@
     "07-06": {
         "igenaptarId": "07-06",
         "name": "Goretti Szent Mária szűz és vértanú",
+        "propria": [
+            "KOZOS-EgyVertanu",
+            "KOZOS-Szuzek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -7428,6 +7683,9 @@
     "07-13": {
         "igenaptarId": "07-13",
         "name": "Szent Henrik császár",
+        "propria": [
+            "KOZOS-Szentek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -7482,6 +7740,9 @@
     "07-14": {
         "igenaptarId": "07-14",
         "name": "Lellisi Szent Kamill áldozópap",
+        "propria": [
+            "KOZOS-Jotekonykodok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -7538,6 +7799,10 @@
     "07-15": {
         "igenaptarId": "07-15",
         "name": "Szent Bonaventura püspök és egyháztanító",
+        "propria": [
+            "KOZOS-Puspokok",
+            "KOZOS-Egyhaztanitok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -7598,6 +7863,9 @@
     "07-16": {
         "igenaptarId": "07-16",
         "name": "Kármelhegyi Boldogasszony",
+        "propria": [
+            "KOZOS-SzuzMaria"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -7654,6 +7922,9 @@
     "07-17": {
         "igenaptarId": "07-17",
         "name": "Szent Zoerárd-András és Benedek remeték",
+        "propria": [
+            "KOZOS-Szerzetesek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -7840,6 +8111,10 @@
     "07-21": {
         "igenaptarId": "07-21",
         "name": "Brindisi Szent Lőrinc  áldozópap és egyháztanító",
+        "propria": [
+            "KOZOS-Lelkipasztorok",
+            "KOZOS-Egyhaztanitok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -7994,6 +8269,10 @@
     "07-23": {
         "igenaptarId": "07-23",
         "name": "Svéd Szent Brigitta, szerzetesnő, Európa társvédőszentje – Ü",
+        "propria": [
+            "KOZOS-Szerzetesek",
+            "KOZOS-SzentAsszonyok"
+        ],
         "parts": [
             {
                 "short_title": "kezdőének",
@@ -8045,17 +8324,9 @@
                 "sharedRef": "37. A SZENT ASSZONYOKRÓL"
             },
             {
-                "short_title": "felajánló könyörgés",
-                "text": "Irgalmas Istenünk,\nte Szent Brigittában a régi ember helyébe\na saját képedre kialakítottad az újat.\nAdd, hogy mi is\nlélekben megújulva ajánlhassuk fel\nezt az engesztelő áldozatot.\nKrisztus, a mi Urunk által."
-            },
-            {
                 "short_title": "áldozási ének",
                 "ref": "Zsolt 44,8",
                 "text": "Szereted az igazságot, gyűlölöd a gonoszságot,\nezért kent föl Isten, a te Istened,\naz öröm olajával társaid közül."
-            },
-            {
-                "short_title": "áldozás utáni könyörgés",
-                "text": "Kérünk, mindenható Istenünk, hogy mi,\nakiket ennek a szentségnek ereje táplál,\nSzent Brigitta példájára\ntéged mindennél jobban keressünk,\nés ebben a világban az új ember vonásait viseljük.\nKrisztus, a mi Urunk által."
             },
             {
                 "short_title": "életrajz",
@@ -8067,6 +8338,10 @@
     "07-24": {
         "igenaptarId": "07-24",
         "name": "Árpád-házi Szent Kinga  szűz",
+        "propria": [
+            "KOZOS-Szuzek",
+            "KOZOS-Szerzetesek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -8418,6 +8693,10 @@
     "07-30": {
         "igenaptarId": "07-30",
         "name": "Aranyszavú (Krizológ) Szent Péter püspök\nés egyháztanító",
+        "propria": [
+            "KOZOS-Puspokok",
+            "KOZOS-Egyhaztanitok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -8548,6 +8827,10 @@
     "08-01": {
         "igenaptarId": "08-01",
         "name": "Liguori Szent Alfonz Mária püspök és egyháztanító",
+        "propria": [
+            "KOZOS-Puspokok",
+            "KOZOS-Egyhaztanitok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -8617,6 +8900,9 @@
         {
             "igenaptarId": "08-02a",
             "name": "Vercelli Szent Özséb püspök",
+            "propria": [
+                "KOZOS-Puspokok"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -8724,6 +9010,9 @@
     "08-04": {
         "igenaptarId": "08-04",
         "name": "Vianney Szent János Mária áldozópap",
+        "propria": [
+            "KOZOS-Lelkipasztorok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -8777,6 +9066,9 @@
     "08-05": {
         "igenaptarId": "08-05",
         "name": "Szűz Mária római főtemplomának felszentelése (Havas Boldogasszony)",
+        "propria": [
+            "KOZOS-SzuzMaria"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -8937,6 +9229,9 @@
         {
             "igenaptarId": "08-07",
             "name": "Szent II. Szixtusz pápa és társai, vértanúk",
+            "propria": [
+                "KOZOS-EgyVertanu"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -8998,6 +9293,10 @@
         {
             "igenaptarId": "08-07b",
             "name": "Szent Kajetán áldozópap",
+            "propria": [
+                "KOZOS-Lelkipasztorok",
+                "KOZOS-Szerzetesek"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -9055,6 +9354,10 @@
     "08-08": {
         "igenaptarId": "08-08",
         "name": "Szent Domonkos áldozópap",
+        "propria": [
+            "KOZOS-Lelkipasztorok",
+            "KOZOS-Szerzetesek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -9315,6 +9618,10 @@
     "08-11": {
         "igenaptarId": "08-11",
         "name": "Szent Klára szűz",
+        "propria": [
+            "KOZOS-Szuzek",
+            "KOZOS-Szerzetesek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -9369,6 +9676,9 @@
     "08-12": {
         "igenaptarId": "08-12",
         "name": "Chantal Szent Johanna Franciska szerzetesnő",
+        "propria": [
+            "KOZOS-Szerzetesek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -9423,6 +9733,9 @@
     "08-13": {
         "igenaptarId": "08-13",
         "name": "Boldog XI. Ince pápa",
+        "propria": [
+            "KOZOS-Papak"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -9656,6 +9969,10 @@
         {
             "igenaptarId": "08-16",
             "name": "Szent Ponciánusz pápa és Szent Hippolitusz áldozópap, vértanúk",
+            "propria": [
+                "KOZOS-TobbVertanu",
+                "KOZOS-Lelkipasztorok"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -9762,6 +10079,10 @@
     "08-18": {
         "igenaptarId": "08-18",
         "name": "Eudes Szent János áldozópap",
+        "propria": [
+            "KOZOS-Lelkipasztorok",
+            "KOZOS-Szerzetesek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -9816,6 +10137,10 @@
     "08-19": {
         "igenaptarId": "08-19",
         "name": "Szent Bernát apát és egyháztanító",
+        "propria": [
+            "KOZOS-Egyhaztanitok",
+            "KOZOS-Szerzetesek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -9964,6 +10289,9 @@
     "08-21": {
         "igenaptarId": "08-21",
         "name": "Szent X. Piusz pápa",
+        "propria": [
+            "KOZOS-Papak"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -10110,6 +10438,10 @@
     "08-23": {
         "igenaptarId": "08-23",
         "name": "Limai Szent Róza szűz",
+        "propria": [
+            "KOZOS-Szuzek",
+            "KOZOS-Szerzetesek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -10247,6 +10579,9 @@
         {
             "igenaptarId": "08-25",
             "name": "Szent Lajos király",
+            "propria": [
+                "KOZOS-Szentek"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -10303,6 +10638,10 @@
         {
             "igenaptarId": "08-25b",
             "name": "Kalazanci Szent József áldozópap",
+            "propria": [
+                "KOZOS-Nevelok",
+                "KOZOS-Lelkipasztorok"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -10374,6 +10713,9 @@
     "08-27": {
         "igenaptarId": "08-27",
         "name": "Szent Mónika",
+        "propria": [
+            "KOZOS-SzentAsszonyok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -10577,6 +10919,10 @@
     "09-03": {
         "igenaptarId": "09-03",
         "name": "Nagy Szent Gergely pápa és egyháztanító",
+        "propria": [
+            "KOZOS-Papak",
+            "KOZOS-Egyhaztanitok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -10947,6 +11293,9 @@
     "09-12": {
         "igenaptarId": "09-12",
         "name": "Szűz Mária szent Neve",
+        "propria": [
+            "KOZOS-SzuzMaria"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -11028,6 +11377,10 @@
     "09-13": {
         "igenaptarId": "09-13",
         "name": "Aranyszájú (Krizosztomosz) Szent János püspök és egyháztanító",
+        "propria": [
+            "KOZOS-Puspokok",
+            "KOZOS-Egyhaztanitok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -11281,6 +11634,10 @@
     "09-16": {
         "igenaptarId": "09-16",
         "name": "Szent Kornél pápa és Szent Ciprián püspök, vértanúk",
+        "propria": [
+            "KOZOS-TobbVertanu",
+            "KOZOS-Puspokok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -11351,6 +11708,10 @@
         {
             "igenaptarId": "09-17",
             "name": "Bellarmin Szent Róbert püspök és egyháztanító",
+            "propria": [
+                "KOZOS-Puspokok",
+                "KOZOS-Egyhaztanitok"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -11427,6 +11788,10 @@
     "09-19": {
         "igenaptarId": "09-19",
         "name": "Szent Januáriusz püspök és vértanú",
+        "propria": [
+            "KOZOS-EgyVertanu",
+            "KOZOS-Puspokok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -11689,11 +12054,11 @@
     "09-24": {
         "igenaptarId": "09-24",
         "name": "Szent Gellért püspök és vértanú – Ü",
+        "propria": [
+            "KOZOS-EgyVertanu",
+            "KOZOS-Puspokok"
+        ],
         "parts": [
-            {
-                "short_title": "kezdőének",
-                "text": "Ez a szent halálig küzdött\nIstenének törvényéért,\nnem félt a gonoszok szavától,\nmert életének alapja szilárd kőszikla volt."
-            },
             {
                 "short_title": "könyörgés",
                 "text": "Istenünk, te a vértanúság győzelmével koronáztad\nés a halhatatlanság dicsőségével övezted Szent Gellért püspököt.\nEngedd jóságosan, hogy akinek emlékét\náhítatos lélekkel ünnepeljük itt a földön,\nannak örök oltalma védelmezzen a mennyben.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
@@ -11747,11 +12112,6 @@
                 "sharedRef": "Prefáció a vértanúkról"
             },
             {
-                "short_title": "áldozási ének",
-                "ref": "Mt 16,24",
-                "text": "Aki követni akar, tagadja meg magát,\nvegye fel keresztjét és kövessen –  mondja az Úr."
-            },
-            {
                 "short_title": "áldozás utáni könyörgés",
                 "text": "Urunk, Istenünk, betöltötted családodat\nFiad drága Testének és Vérének lakomájával.\nAdd, kérünk, hogy Szent Gellért püspök\nés vértanú közbenjárása\nlelkünk és testünk javára és üdvösségére váljék. Krisztus, a mi Urunk által."
             },
@@ -11765,6 +12125,9 @@
     "09-26": {
         "igenaptarId": "09-26",
         "name": "Szent Kozma és Damján vértanúk",
+        "propria": [
+            "KOZOS-TobbVertanu"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -11903,6 +12266,9 @@
         {
             "igenaptarId": "09-28a",
             "name": "Szent Vencel vértanú",
+            "propria": [
+                "KOZOS-EgyVertanu"
+            ],
             "parts": [
                 {
                     "short_title": "info",
@@ -11962,6 +12328,9 @@
         {
             "igenaptarId": "09-28b",
             "name": "Ruiz Szent Lőrinc és társai vértanúk",
+            "propria": [
+                "KOZOS-TobbVertanu"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -12453,6 +12822,10 @@
     "10-06": {
         "igenaptarId": "10-06",
         "name": "Szent Brúnó áldozópap",
+        "propria": [
+            "KOZOS-Lelkipasztorok",
+            "KOZOS-Szerzetesek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -12682,6 +13055,9 @@
         {
             "igenaptarId": "10-09",
             "name": "Szent Dénes püspök és társai, vértanúk",
+            "propria": [
+                "KOZOS-TobbVertanu"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -12743,6 +13119,10 @@
         {
             "igenaptarId": "10-09b",
             "name": "Leonardi Szent János áldozópap",
+            "propria": [
+                "KOZOS-Hithirdetok",
+                "KOZOS-Jotekonykodok"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -12856,6 +13236,10 @@
     "10-14": {
         "igenaptarId": "10-14",
         "name": "Szent I. Kallixtusz pápa és vértanú",
+        "propria": [
+            "KOZOS-EgyVertanu",
+            "KOZOS-Papak"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -12997,6 +13381,9 @@
         {
             "igenaptarId": "10-16a",
             "name": "Szent Hedvig szerzetesnő",
+            "propria": [
+                "KOZOS-Szerzetesek"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -13051,6 +13438,10 @@
         {
             "igenaptarId": "10-16b",
             "name": "Alacoque Szent Margit Mária szűz",
+            "propria": [
+                "KOZOS-Szuzek",
+                "KOZOS-Szerzetesek"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -13262,6 +13653,10 @@
         {
             "igenaptarId": "10-19",
             "name": "De Brébeuf Szent János és Jogues Szent Izsák, áldozópapok és társaik, észak-amerikai vértanúk",
+            "propria": [
+                "KOZOS-TobbVertanu",
+                "KOZOS-Hithirdetok"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -13518,6 +13913,9 @@
     "10-23": {
         "igenaptarId": "10-23",
         "name": "Kapisztrán Szent János áldozópap",
+        "propria": [
+            "KOZOS-Hithirdetok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -13580,6 +13978,10 @@
     "10-24": {
         "igenaptarId": "10-24",
         "name": "Claret Szent Antal Mária püspök",
+        "propria": [
+            "KOZOS-Hithirdetok",
+            "KOZOS-Puspokok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -13635,6 +14037,9 @@
     "10-25": {
         "igenaptarId": "10-25",
         "name": "Szent Mór püspök",
+        "propria": [
+            "KOZOS-Puspokok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -13924,19 +14329,13 @@
     "11-02": {
         "igenaptarId": "11-02",
         "name": "Halottak napja",
+        "propria": [
+            "MISEK-HalottakNapja"
+        ],
         "parts": [
             {
                 "short_title": "info",
-                "text": "A misék, amelyek itt következnek, a miséző tetszése szerint választhatók. Ha november 2-a vasárnapra esik, a mise a halottak napjáról veendő.<br>A misekönyv három szövegváltozatot tartalmaz, mi az elsőt közöljük."
-            },
-            {
-                "short_title": "kezdőének",
-                "ref": "1Tessz 4,14; 1Kor 15,22",
-                "text": "Amint Krisztus meghalt és feltámadt,\nugyanúgy feltámasztja Isten azokat is,\nakik Jézusban hunytak el;\nés ahogyan Ádámban minden ember meghal,\nugyanúgy Krisztusban mindenki örök életre támad."
-            },
-            {
-                "short_title": "könyörgés",
-                "text": "Mennyei Atyánk, hallgasd meg jóságosan imádságunkat,\namikor húsvéti hittel valljuk,\nhogy szent Fiad a halálból életre támadt.\nKérünk, erősítsd bennünk azt a reménységet,\nhogy elhunyt híveidnek is megadod a boldog feltámadást.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
+                "text": "A misék, amelyek itt következnek, a miséző tetszése szerint választhatók. Ha november 2-a vasárnapra esik, a mise a halottak napjáról veendő."
             },
             {
                 "short_title": "info",
@@ -14042,23 +14441,6 @@
                 }
             ],
             {
-                "short_title": "felajánló könyörgés",
-                "text": "Fogadd kegyesen adományainkat, Istenünk.\nKérünk, vedd fel elhunyt gyermekeidet\n\tszent Fiad dicsőségébe,\nakinek fölséges áldozata\ntestvéri szeretetben kapcsol össze minket.\nAki él és uralkodik mindörökkön örökké."
-            },
-            {
-                "short_title": "prefáció",
-                "sharedRef": "Prefáció a megholtakról I."
-            },
-            {
-                "short_title": "áldozási ének",
-                "ref": "Jn 11,25-26",
-                "text": "Így szól az Úr: Én vagyok a feltámadás és az élet.\nAki hisz bennem, még ha meghal is, élni fog.\nAz, aki úgy él, hogy hisz bennem, nem hal meg örökre."
-            },
-            {
-                "short_title": "áldozás utáni könyörgés",
-                "text": "Mennyei Atyánk, add kegyelmedet,\nhogy örök világosságod és békességed országába jussanak\n\telhunyt gyermekeid,\nakikért ezt a húsvéti áldozatot bemutattuk.\nKrisztus, a mi Urunk által."
-            },
-            {
                 "short_title": "életrajz",
                 "text": "998-ban Szent Odilo clunyi apát vette fel a bencés rend liturgiájában minden meghaltnak emlékezetét. Ez azután clunyi reform nyomán másfelé is elterjedt, és a 14. században Rómában is átvették.\n",
                 "source": "igenaptar.katolikus.hu"
@@ -14068,6 +14450,9 @@
     "11-03": {
         "igenaptarId": "11-03",
         "name": "Porres Szent Márton szerzetes",
+        "propria": [
+            "KOZOS-Szerzetesek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -14122,6 +14507,9 @@
     "11-04": {
         "igenaptarId": "11-04",
         "name": "Borromeo Szent Károly püspök",
+        "propria": [
+            "KOZOS-Puspokok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -14265,16 +14653,10 @@
     "11-09": {
         "igenaptarId": "11-09",
         "name": "A lateráni bazilika felszentelése – Ü",
+        "propria": [
+            "KOZOS-Templomszenteles-B"
+        ],
         "parts": [
-            {
-                "short_title": "kezdőének",
-                "ref": "Jel 21,2",
-                "text": "Láttam, hogy a szent város, az új Jeruzsálem\nalászállt az égből, az Istentől.\nOlyan volt, mint a vőlegényének fölékesített menyasszony."
-            },
-            {
-                "short_title": "könyörgés",
-                "text": "Istenünk, te élő kövekből, választottaidból\nemelsz örök hajlékot fölséges nevednek.\nAdd, hogy Egyházadat bőkezűen töltse el\n\taz ajándékozó Szentlélek,\nés hívő népedből egyre inkább felépüljön\n\ta mennyei Jeruzsálem.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké.<br><br>\n<i>Vagy:</i><br>\nIstenünk, te Egyháznak nevezted népedet.\nAdd, hogy az a közösség, amely nevedben egybegyűlt,\ncsak téged szolgáljon, szeressen és kövessen;\nés vezetéseddel jusson el a megígért mennyei hazába.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké.\n"
-            },
             {
                 "short_title": "olvasmány",
                 "ref": "Ez 47,1-2.8-9.12",
@@ -14323,21 +14705,8 @@
                 "sharedRef": "27. TEMPLOMSZENTELÉSRŐL ÉS TEMPLOMBÚCSÚRA"
             },
             {
-                "short_title": "felajánló könyörgés",
-                "text": "Kérünk, Istenünk,\nfogadd szívesen áldozati adományainkat.\nAdd meg, hogy mindazok, akik itt hozzád folyamodnak,\nszentségeid kegyelmében részesüljenek,\nés elnyerjék, amire vágyakoznak.\nKrisztus, a mi Urunk által."
-            },
-            {
                 "short_title": "prefáció",
                 "sharedRef": "Az Egyháznak, Krisztus jegyesének és a Szentlélek templomának misztériuma"
-            },
-            {
-                "short_title": "áldozási ének",
-                "ref": "1Pét 2,5",
-                "text": "Mint élő kövek épüljetek Krisztusra,\nhogy lélekből való templom, szent papság legyetek."
-            },
-            {
-                "short_title": "áldozás utáni könyörgés",
-                "text": "Istenünk, te úgy akartad,\nhogy a földi Egyház a mennyei Jeruzsálem előképe legyen.\nEngedd, hogy az áldozatban való részesedésünk\nkegyelmed templomává tegyen minket,\nés egykor majd juttasson el dicsőséges hajlékodba.\nKrisztus, a mi Urunk által.\n"
             },
             {
                 "short_title": "életrajz",
@@ -14349,6 +14718,10 @@
     "11-10": {
         "igenaptarId": "11-10",
         "name": "Nagy Szent Leó pápa és egyháztanító",
+        "propria": [
+            "KOZOS-Papak",
+            "KOZOS-Egyhaztanitok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -14490,6 +14863,10 @@
     "11-12": {
         "igenaptarId": "11-12",
         "name": "Szent Jozafát püspök és vértanú",
+        "propria": [
+            "KOZOS-EgyVertanu",
+            "KOZOS-Puspokok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -14558,6 +14935,10 @@
     "11-13": {
         "igenaptarId": "11-13",
         "name": "Magyar szentek és boldogok",
+        "propria": [
+            "KOZOS-Szentek",
+            "VOTIV-16"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -14614,6 +14995,10 @@
     "11-15": {
         "igenaptarId": "11-15",
         "name": "Nagy Szent Albert püspök és egyháztanító",
+        "propria": [
+            "KOZOS-Puspokok",
+            "KOZOS-Egyhaztanitok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -14668,6 +15053,9 @@
     "11-16": {
         "igenaptarId": "11-16",
         "name": "Skóciai Szent Margit",
+        "propria": [
+            "KOZOS-Jotekonykodok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -14724,6 +15112,10 @@
     "11-17": {
         "igenaptarId": "11-17",
         "name": "Nagy Szent Gertrúd szűz",
+        "propria": [
+            "KOZOS-Szuzek",
+            "KOZOS-Szerzetesek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -14856,13 +15248,10 @@
     "11-19": {
         "igenaptarId": "11-19",
         "name": "Árpád-házi Szent Erzsébet – Ü",
+        "propria": [
+            "KOZOS-Jotekonykodok"
+        ],
         "parts": [
-            {
-                "short_title": "kezdőének",
-                "cause": "Jótékonykodók miséje",
-                "ref": "Mt 25,34.36.40",
-                "text": "Jöjjetek, akiket megáldott az Atya –  mondja az Úr,\nszükséget szenvedtem, és gondot viseltetek rám.\nBizony mondom nektek,\namit legkisebb testvéreim közül egynek tettetek, nekem tettétek."
-            },
             {
                 "short_title": "könyörgés",
                 "text": "Istenünk, te megadtad Árpád-házi Szent Erzsébetnek,\nhogy a szegényekben Krisztust lássa és tisztelje.\nKözbenjárására add,\nhogy mi is lankadatlan szeretettel segítsük embertársainkat\nminden testi-lelki bajukban.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké."
@@ -14917,26 +15306,6 @@
                 "sharedRef": "23. ÁRPÁD-HÁZI SZENT ERZSÉBETRŐL (november 19.)"
             },
             {
-                "short_title": "felajánló könyörgés",
-                "text": "Fogadd el, néped adományait, Istenünk,\nés add meg nekünk,\nhogy míg Fiad végtelen szeretetének áldozatát megjelenítjük,\nszentjeid példája nyomán\nmegerősödjünk az ő szeretetében és a felebaráti szeretetben.\nKrisztus, a mi Urunk által."
-            },
-            [
-                {
-                    "short_title": "áldozási ének",
-                    "ref": "Jn 15,13",
-                    "text": "Senki sem szeret jobban, mint az, aki életét adja barátaiért."
-                },
-                {
-                    "short_title": "áldozási ének",
-                    "ref": "Jn 13,35",
-                    "text": "Arról tudják majd meg rólatok, hogy a tanítványaim vagytok,\nhogy szeretettel vagytok egymás iránt –  mondja az Úr."
-                }
-            ],
-            {
-                "short_title": "áldozás utáni könyörgés",
-                "text": "Istenünk, add, hogy a szent áldozatban megújulva\nkövessük Szent Erzsébet példáját,\naki téged fáradhatatlan buzgósággal tisztelt,\nés népednek kifogyhatatlan szeretettel viselte gondját.\nKrisztus, a mi Urunk által.\n<br><br><i>vagy:</i><br>\nÜdvösségszerző szentségeddel tápláltál minket, Istenünk.\nKérve kérünk, hogy mi, akik Szent Erzsébetet a szeretetben követni igyekszünk, egykor dicsőségében is részesedjünk. Krisztus, a mi Urunk által. \n"
-            },
-            {
                 "short_title": "életrajz",
                 "text": "1207-ben Sárospatakon született. Szülei II. Endre király és Gertrúd. Wartburg várában nevelkedett. 14 éves korában Wartburg őrgrófjának, Lajosnak lett a felesége. Már húszéves korában megözvegyült. A jó feleség mintaképe volt. El kellett hagynia gyermekeivel együtt otthonát. További éveit Marburgban élte le. Mint ferences harmadrendi szegénységi fogadalmat tett. Egész életét az önfeláldozó felebaráti szeretet jellemezte. Meghalt 1231. november 17-én Marburgban. Már négy évvel halála után szentté avatták. Fejereklyéjét a bécsi Szent Erzsébet-templomban őrzik.",
                 "source": "igenaptar.katolikus.hu"
@@ -14946,6 +15315,9 @@
     "11-21": {
         "igenaptarId": "11-21",
         "name": "A Boldogságos Szűz Mária bemutatása a templomban",
+        "propria": [
+            "KOZOS-SzuzMaria"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -15002,6 +15374,10 @@
     "11-22": {
         "igenaptarId": "11-22",
         "name": "Szent Cecília szűz és vértanú",
+        "propria": [
+            "KOZOS-EgyVertanu",
+            "KOZOS-Szuzek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -15063,6 +15439,10 @@
         {
             "igenaptarId": "11-23a",
             "name": "Szent I. Kelemen pápa és vértanú",
+            "propria": [
+                "KOZOS-EgyVertanu",
+                "KOZOS-Papak"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -15124,6 +15504,10 @@
         {
             "igenaptarId": "11-23b",
             "name": "Szent Kolumbán apát",
+            "propria": [
+                "KOZOS-Hithirdetok",
+                "KOZOS-Szerzetesek"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -15391,6 +15775,9 @@
     "12-03": {
         "igenaptarId": "12-03",
         "name": "Xavéri Szent Ferenc áldozópap",
+        "propria": [
+            "KOZOS-Hithirdetok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -15453,6 +15840,10 @@
         {
             "igenaptarId": "12-04",
             "name": "Damaszkuszi Szent János áldozópap és egyháztanító",
+            "propria": [
+                "KOZOS-Lelkipasztorok",
+                "KOZOS-Egyhaztanitok"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -15547,6 +15938,9 @@
     "12-06": {
         "igenaptarId": "12-06",
         "name": "Szent Miklós püspök",
+        "propria": [
+            "KOZOS-Puspokok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -15602,6 +15996,10 @@
     "12-07": {
         "igenaptarId": "12-07",
         "name": "Szent Ambrus püspök és egyháztanító",
+        "propria": [
+            "KOZOS-Puspokok",
+            "KOZOS-Egyhaztanitok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -15839,6 +16237,9 @@
     "12-11": {
         "igenaptarId": "12-11",
         "name": "Szent I. Damazusz pápa",
+        "propria": [
+            "KOZOS-Papak"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -15945,6 +16346,10 @@
     "12-13": {
         "igenaptarId": "12-13",
         "name": "Szent Lúcia szűz és vértanú",
+        "propria": [
+            "KOZOS-EgyVertanu",
+            "KOZOS-Szuzek"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -16525,6 +16930,10 @@
         {
             "igenaptarId": "12-21b",
             "name": "Kaníziusz Szent Péter áldozópap és egyháztanító",
+            "propria": [
+                "KOZOS-Lelkipasztorok",
+                "KOZOS-Egyhaztanitok"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -16743,6 +17152,10 @@
         {
             "igenaptarId": "12-23b",
             "name": "Kety Szent János áldozópap",
+            "propria": [
+                "KOZOS-Lelkipasztorok",
+                "KOZOS-Jotekonykodok"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -16944,10 +17357,20 @@
                     "short_title": "felajánló könyörgés",
                     "text": "Kérünk, Istenünk, add kegyelmedet,\nhogy buzgó szívvel készüljünk szent Karácsony ünnepére,\nmert ez az ünnep nyitja meg nekünk megváltásunk forrását.\nKrisztus, a mi Urunk által."
                 },
-                {
-                    "short_title": "prefáció",
-                    "sharedRef": "Karácsonyi I. prefáció"
-                },
+                [
+                    {
+                        "short_title": "prefáció",
+                        "sharedRef": "Karácsonyi I. prefáció"
+                    },
+                    {
+                        "short_title": "prefáció",
+                        "sharedRef": "Karácsonyi II. prefáció"
+                    },
+                    {
+                        "short_title": "prefáció",
+                        "sharedRef": "Karácsonyi III. prefáció"
+                    }
+                ],
                 {
                     "short_title": "áldozási ének",
                     "ref": "Vö. Iz 40,5",
@@ -17038,10 +17461,20 @@
                     "short_title": "felajánló könyörgés",
                     "text": "Kérünk, Istenünk, fogadd kegyesen mai ünnepi áldozatunkat,\nhogy az itt megvalósuló titokzatos csere által\neljussunk Üdvözítőnk dicsőségére,\nakiben emberségünk már egyesült az istenséggel.\nAki él és uralkodik mindörökkön örökké."
                 },
-                {
-                    "short_title": "prefáció",
-                    "sharedRef": "Karácsonyi I. prefáció"
-                },
+                [
+                    {
+                        "short_title": "prefáció",
+                        "sharedRef": "Karácsonyi I. prefáció"
+                    },
+                    {
+                        "short_title": "prefáció",
+                        "sharedRef": "Karácsonyi II. prefáció"
+                    },
+                    {
+                        "short_title": "prefáció",
+                        "sharedRef": "Karácsonyi III. prefáció"
+                    }
+                ],
                 {
                     "short_title": "áldozási ének",
                     "ref": "Jn 1,14",
@@ -17116,10 +17549,20 @@
                     "short_title": "felajánló könyörgés",
                     "text": "Kérünk, mennyei Atyánk, hogy áldozati ajándékunk jelenítse meg azt,\namit Karácsonykor ünnepelünk:\nahogyan ma emberi alakban felragyogott előttünk az Isten,\núgy ez a földi áldozat szerezze meg nekünk\naz isteni életet.\nKrisztus, a mi Urunk által."
                 },
-                {
-                    "short_title": "prefáció",
-                    "sharedRef": "Karácsonyi I. prefáció"
-                },
+                [
+                    {
+                        "short_title": "prefáció",
+                        "sharedRef": "Karácsonyi I. prefáció"
+                    },
+                    {
+                        "short_title": "prefáció",
+                        "sharedRef": "Karácsonyi II. prefáció"
+                    },
+                    {
+                        "short_title": "prefáció",
+                        "sharedRef": "Karácsonyi III. prefáció"
+                    }
+                ],
                 {
                     "short_title": "áldozási ének",
                     "ref": "Vö. Zak 9,9",
@@ -17206,10 +17649,20 @@
                     "short_title": "felajánló könyörgés",
                     "text": "Kérünk, jóságos Istenünk,\nfogadd el ünnepi áldozatunkat,\nmert ezen a napon vette kezdetét\na tökéletes kiengesztelődés,\nés istentiszteletünk teljessége.\nKrisztus, a mi Urunk által.\n"
                 },
-                {
-                    "short_title": "prefáció",
-                    "sharedRef": "Karácsonyi I. prefáció"
-                },
+                [
+                    {
+                        "short_title": "prefáció",
+                        "sharedRef": "Karácsonyi I. prefáció"
+                    },
+                    {
+                        "short_title": "prefáció",
+                        "sharedRef": "Karácsonyi II. prefáció"
+                    },
+                    {
+                        "short_title": "prefáció",
+                        "sharedRef": "Karácsonyi III. prefáció"
+                    }
+                ],
                 {
                     "short_title": "áldozási ének",
                     "ref": "Vö. Zsolt 97,3",
@@ -17277,10 +17730,20 @@
                 "short_title": "felajánló könyörgés",
                 "text": "Urunk, Istenünk, fogadd szívesen áldozati adományainkat,\namelyeket odaadó szeretettel szentelünk a mai napon neked,\nés Szent István vértanú dicsőséges emlékünnepén felajánlunk.\nKrisztus, a mi Urunk által.\n"
             },
-            {
-                "short_title": "prefáció",
-                "sharedRef": "Karácsonyi I. prefáció"
-            },
+            [
+                {
+                    "short_title": "prefáció",
+                    "sharedRef": "Karácsonyi I. prefáció"
+                },
+                {
+                    "short_title": "prefáció",
+                    "sharedRef": "Karácsonyi II. prefáció"
+                },
+                {
+                    "short_title": "prefáció",
+                    "sharedRef": "Karácsonyi III. prefáció"
+                }
+            ],
             {
                 "short_title": "áldozási ének",
                 "ref": "ApCsel 7,58",
@@ -17360,10 +17823,20 @@
                 "short_title": "felajánló könyörgés",
                 "text": "Kérünk, Istenünk, szenteld meg felajánlott adományainkat,\nés add, hogy ebből az égi lakomából\naz örök Ige titokzatos életét merítsük,\nmelynek titkait ugyanebből a forrásból tártad fel\n\tJános apostolodnak.\nKrisztus, a mi Urunk által."
             },
-            {
-                "short_title": "prefáció",
-                "sharedRef": "Karácsonyi I. prefáció"
-            },
+            [
+                {
+                    "short_title": "prefáció",
+                    "sharedRef": "Karácsonyi I. prefáció"
+                },
+                {
+                    "short_title": "prefáció",
+                    "sharedRef": "Karácsonyi II. prefáció"
+                },
+                {
+                    "short_title": "prefáció",
+                    "sharedRef": "Karácsonyi III. prefáció"
+                }
+            ],
             {
                 "short_title": "áldozási ének",
                 "ref": "Jn 1,14.16",
@@ -17435,10 +17908,20 @@
                 "short_title": "felajánló könyörgés",
                 "text": "Istenünk, fogadd el buzgó híveid áldozati adományait,\nés tisztítsd meg azokat,\nakik tudatosan szolgálnak neked az áldozat bemutatásánál,\nhiszen annak erejével még az öntudatra nem jutott kisdedeket is\nelvezetted az üdvösségre.\nKrisztus, a mi Urunk által."
             },
-            {
-                "short_title": "prefáció",
-                "sharedRef": "Karácsonyi I. prefáció"
-            },
+            [
+                {
+                    "short_title": "prefáció",
+                    "sharedRef": "Karácsonyi I. prefáció"
+                },
+                {
+                    "short_title": "prefáció",
+                    "sharedRef": "Karácsonyi II. prefáció"
+                },
+                {
+                    "short_title": "prefáció",
+                    "sharedRef": "Karácsonyi III. prefáció"
+                }
+            ],
             {
                 "short_title": "áldozási ének",
                 "ref": "Jel 14,4",
@@ -17521,10 +18004,20 @@
                     "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk, fogadd el áldozati adományainkat,\namelyekben titokzatos csere valósul meg számunkra:\nfelajánljuk a tőled kapott ajándékokat,\nés megnyerünk téged magadat.\nKrisztus, a mi Urunk által."
                 },
-                {
-                    "short_title": "prefáció",
-                    "sharedRef": "Karácsonyi I. prefáció"
-                },
+                [
+                    {
+                        "short_title": "prefáció",
+                        "sharedRef": "Karácsonyi I. prefáció"
+                    },
+                    {
+                        "short_title": "prefáció",
+                        "sharedRef": "Karácsonyi II. prefáció"
+                    },
+                    {
+                        "short_title": "prefáció",
+                        "sharedRef": "Karácsonyi III. prefáció"
+                    }
+                ],
                 {
                     "short_title": "áldozási ének",
                     "ref": "Lk 1,78",
@@ -17539,6 +18032,10 @@
         {
             "igenaptarId": "12-29",
             "name": "Becket Szent Tamás püspök és vértanú",
+            "propria": [
+                "KOZOS-EgyVertanu",
+                "KOZOS-Puspokok"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",
@@ -17613,10 +18110,20 @@
                     "short_title": "felajánló könyörgés",
                     "text": "Kérünk, Istenünk, fogadd kegyesen néped adományait.\nAdd, hogy mennyei ajándékaidból meg is kapjuk azt,\namit buzgó hittel vallunk.\nKrisztus, a mi Urunk által."
                 },
-                {
-                    "short_title": "prefáció",
-                    "sharedRef": "Karácsonyi I. prefáció"
-                },
+                [
+                    {
+                        "short_title": "prefáció",
+                        "sharedRef": "Karácsonyi I. prefáció"
+                    },
+                    {
+                        "short_title": "prefáció",
+                        "sharedRef": "Karácsonyi II. prefáció"
+                    },
+                    {
+                        "short_title": "prefáció",
+                        "sharedRef": "Karácsonyi III. prefáció"
+                    }
+                ],
                 {
                     "short_title": "áldozási ének",
                     "ref": "Jn 1,16",
@@ -17748,10 +18255,20 @@
                     "short_title": "felajánló könyörgés",
                     "text": "Istenünk, te vagy az igazi buzgóság és békesség forrása.\nAdd meg kérünk, hogy méltóképpen tiszteljük fölségedet\n\tezzel az áldozati ajándékkal,\nés miközben részt veszünk a szent áldozatban,\nmindnyájunk szíve egyesüljön a hitben.\nKrisztus, a mi Urunk által."
                 },
-                {
-                    "short_title": "prefáció",
-                    "sharedRef": "Karácsonyi I. prefáció"
-                },
+                [
+                    {
+                        "short_title": "prefáció",
+                        "sharedRef": "Karácsonyi I. prefáció"
+                    },
+                    {
+                        "short_title": "prefáció",
+                        "sharedRef": "Karácsonyi II. prefáció"
+                    },
+                    {
+                        "short_title": "prefáció",
+                        "sharedRef": "Karácsonyi III. prefáció"
+                    }
+                ],
                 {
                     "short_title": "áldozási ének",
                     "ref": "1Jn 4,9",
@@ -17766,6 +18283,9 @@
         {
             "igenaptarId": "12-31b",
             "name": "Szent I. Szilveszter pápa",
+            "propria": [
+                "KOZOS-Papak"
+            ],
             "parts": [
                 {
                     "short_title": "könyörgés",

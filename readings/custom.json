@@ -12,6 +12,10 @@
     },
     "SzekesegyhazFelszentelése": {
         "name": "Székesegyház felszentelése",
+        "propria": [
+            "KOZOS-Templomszenteles-A",
+            "KOZOS-Templomszenteles-B"
+        ],
         "parts": [
             {
                 "short_title": "info",
@@ -22,6 +26,9 @@
     },
     "10-26": {
         "name": "A saját templom felszentelése (ha annak napja nem ismeretes)",
+        "propria": [
+            "KOZOS-Templomszenteles-A"
+        ],
         "parts": [
             {
                 "short_title": "olvasmány",
@@ -55,6 +62,9 @@
     "06-04": {
         "name": "Szent Quirinus (Kerény) püspök és vértanú",
         "alert": "Szombathely Egyházmegyében",
+        "propria": [
+            "KOZOS-EgyVertanu"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",
@@ -69,6 +79,9 @@
     "06-16": [
         {
             "name": "Szent Márton püspök ereklyéinek átvitele",
+            "propria": [
+                "11-11"
+            ],
             "parts": []
         },
         {
@@ -124,6 +137,10 @@
     "11-28": {
         "name": "Marchiai Szent Jakab áldozópap",
         "alert": "A Szeged-Csanádi Egyházmegyében",
+        "propria": [
+            "KOZOS-Lelkipasztorok",
+            "KOZOS-Hithirdetok"
+        ],
         "parts": [
             {
                 "short_title": "könyörgés",

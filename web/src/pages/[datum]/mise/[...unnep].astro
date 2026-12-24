@@ -6,10 +6,11 @@
  */
 import Konyv from "../../../layouts/Konyv.astro";
 import InfoResz from "../../../components/InfoResz.astro";
+import KozosMiseValaszto from "../../../components/KozosMiseValaszto.astro";
 import Tetel from "../../../components/Tetel.astro";
 import { magyarDatum, nagyKezdobetu, rovidJelzes } from "../../../lib/format";
 import { nezetUtvonalai, type NezetProps } from "../../../lib/nezetUtvonalak";
-import { csakInfoReszek, infoReszek, miseReszek, partCime, propriaCimke, vezetoValtozat } from "../../../lib/parts";
+import { csakInfoReszek, infoReszek, miseReszek, miseTetelek, partCime, propriaCimke, vezetoValtozat } from "../../../lib/parts";
 import { helyElotag, helyiUnneplesek, unneplesSlugok } from "../../../lib/unnep";
 
 export async function getStaticPaths() {
@@ -19,8 +20,18 @@ export async function getStaticPaths() {
 const { mod, nap, cel, unnepSlug } = Astro.props as NezetProps;
 const { datum } = Astro.params;
 const base = import.meta.env.BASE_URL;
-const aktivParts = mod === "sajat" ? cel?.parts2 : cel?.parts;
+// Emléknapon a `parts` a köznapi olvasmányoké, miseszöveg nélkül: ilyenkor a
+// szent saját miséje jelenik meg az alapértelmezett lapon is.
+const sajatMise =
+  mod === "sajat" || (miseReszek(cel?.parts).length === 0 && miseReszek(cel?.parts2).length > 0);
+const aktivParts = sajatMise ? cel?.parts2 : cel?.parts;
 const reszek = mod !== "valaszto" ? miseReszek(aktivParts) : [];
+// A választható közös misék a szent saját részeihez tartoznak (parts2, ha van).
+const kozosMisek = cel?.propria && (sajatMise || !cel.parts2) ? cel.propria : [];
+const tetelek = miseTetelek(reszek, kozosMisek);
+/** Az adott című tétel utolsó előfordulása-e (a Dicsőség/Hitvallás egyszer, a
+ *  közös változatok után áll). */
+const utolso = (i: number) => partCime(tetelek[i].part) !== (tetelek[i + 1] ? partCime(tetelek[i + 1].part) : null);
 // Pl. Nagyszombat: nincs szentmise, a nap rendjét egyetlen "info" rész mondja el.
 // Helyi ünneplésnél az info csak azt mondja meg, kié: ott kell a "nincs nálunk" is.
 const csakInfo = mod !== "valaszto" && !cel?.local ? csakInfoReszek(aktivParts) : [];
@@ -68,7 +79,8 @@ const seoLeiras =
   ) : (
     <>
       <h1 class="nap-cime">{nagyKezdobetu(cel!.title)}</h1>
-      {mod === "sajat" && <p class="alcim">saját mise</p>}
+      {sajatMise && <p class="alcim">saját mise</p>}
+      {kozosMisek.length > 0 && <KozosMiseValaszto misek={kozosMisek} />}
 
       {megemlekezesKollektaNelkul && (
         <p class="propria-cimke megemlekezes" style="text-align: center;">
@@ -91,11 +103,17 @@ const seoLeiras =
           mise szövegei érvényesek.
         </p>
       ) : (
-        reszek.map((p) => {
-          const cim = partCime(p);
+        tetelek.map(({ part, misek }, i) => {
+          const cim = utolso(i) ? partCime(part) : null;
           return (
             <>
-              <Tetel part={p} />
+              {misek ? (
+                <div class:list={["kozos-tetel", misek.map((m) => `kozos-tetel-${m}`)]}>
+                  <Tetel part={part} />
+                </div>
+              ) : (
+                <Tetel part={part} />
+              )}
               {/* A Dicsőség a kezdőének után, a könyörgés előtt; a
                   Hitvallás a könyörgés után, a felajánló könyörgés előtt -
                   lásd a felhasználó kérését. A .liturgikus-jelzes

@@ -1,0 +1,61 @@
+---
+/**
+ * KozosMiseValaszto.astro - a Mise nézet címe alatt: melyik közös miséből
+ * valók a szentnél hiányzó tételek. Kattintásra a lap közös tételei
+ * (`.kozos-tetel-N`) a választott miséére váltanak.
+ *
+ * Tiszta CSS (rejtett rádiógombok + :has()), mint a prefáció-választó;
+ * nyomtatásban csak a kiválasztott mise neve és szövege jelenik meg.
+ */
+import type { KozosMise } from "../data/tipusok";
+
+interface Props {
+  misek: KozosMise[];
+}
+
+const { misek } = Astro.props;
+
+/** A misék csoportonként ("Lelkipásztorok miséje" 1 2 3), az eredeti sorszámmal. */
+const csoportok: { nev: string; tagok: { index: number; szam: number | null }[] }[] = [];
+misek.forEach((m, index) => {
+  if (csoportok.at(-1)?.nev !== m.name) csoportok.push({ nev: m.name, tagok: [] });
+  csoportok.at(-1)!.tagok.push({ index, szam: m.number });
+});
+
+// A misék száma laponként más, ezért a láthatóság szabályai itt készülnek.
+const szabaly = misek
+  .map((_, i) => `body:has(#kozos-mise-${i}:checked) .kozos-tetel-${i}`)
+  .join(",");
+const stilus = `.kozos-tetel{display:none}${szabaly}{display:block}`;
+
+/** A "MISEK-" csoport magának a napnak a több miséje (halottak napja), nem közös mise. */
+const sajatMisek = misek.every((m) => m.id.startsWith("MISEK-"));
+---
+
+<style is:inline set:html={stilus} />
+<div class="kozos-valaszto">
+  <span>{sajatMisek ? "Szabadon választható: " : "A hiányzó részek a közösből: "}</span>
+  {csoportok.map((cs, n) => (
+    <>
+      {n > 0 && <span class="vagy"> vagy </span>}
+      <span class="kozos-csoport">
+        {cs.tagok.map(({ index, szam }, t) => (
+          <>
+            <input
+              type="radio"
+              name="kozos-mise"
+              id={`kozos-mise-${index}`}
+              class="alt-radio"
+              checked={index === 0}
+              aria-label={szam ? `${cs.nev}, ${szam}.` : cs.nev}
+            />
+            <label for={`kozos-mise-${index}`} class="kozos-cim">
+              {t === 0 && <span class="kozos-nev">{cs.nev}</span>}
+              {szam && <span class="kozos-szam">{szam}.</span>}
+            </label>
+          </>
+        ))}
+      </span>
+    </>
+  ))}
+</div>

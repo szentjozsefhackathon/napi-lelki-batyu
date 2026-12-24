@@ -230,12 +230,6 @@ def generateLelkiBatyuk(year: int) -> dict:
     index_readings_id = {}  # Olvasmánykód szerinti index
     index_name = {}  # Ünnep név szerinti index
 
-    # Az évközi idő köznapi miseproprium-örökléséhez: a hét vasárnapjának
-    # miseproprium-tételei és neve - mindig a legutóbb látott, season==5
-    # vasárnap adataira frissül (lásd reading_processor.inheritSundayMisePropers)
-    evkozi_vasarnap_mise_parts = None
-    evkozi_vasarnap_neve = None
-
     # 4. Minden nap feldolgozása
     calendar_days = breviar_data['LHData']['CalendarDay']
 
@@ -353,17 +347,10 @@ def generateLelkiBatyuk(year: int) -> dict:
             # 8. Credo
             celebration['credo'] = credo_processor.main(celebration)
 
-            # 9a. A karácsonyi idő és az évközi 1. és 34. hét köznapi miséje
-            reading_processor.addWeekdayMass(celebration, katolikus_data)
-
-            # 9b. Évközi idő köznapi miseproprium öröklése a hét
-            # vasárnapjáról (lásd a terv "Döntések" szakaszát - csak
-            # évközi időben, mert ott "szabadon választható" a mise;
-            # adventben/karácsonyban/nagyböjtben/húsvétban a köznapoknak
-            # saját miséjük van, amit hamis adatként nem helyettesítünk)
-            reading_processor.inheritSundayMisePropers(
-                celebration, evkozi_vasarnap_mise_parts, evkozi_vasarnap_neve
-            )
+            # 9. A karácsonyi és az évközi idő köznapi miséje (évközi időben a
+            # hét vasárnapjáé, közös prefációval); a többi időszakban a
+            # köznap miséje az olvasmányaival együtt áll a forrásban
+            reading_processor.addWeekdayMass(celebration, katolikus_data, megosztott_katalogusok)
 
             # 10. Évközi idő köznapi egyetemes könyörgése (hétfő-szombat) -
             # a hét paritása szerinti sorrendben, VAGY-alternatívaként
@@ -397,18 +384,6 @@ def generateLelkiBatyuk(year: int) -> dict:
                 reading_processor.applyCommemoration(
                     celebration, lelki_batyu['celebration'][0]['name']
                 )
-
-            # 13. Ha ez egy évközi vasárnap saját miséje, frissítjük a
-            # "legutóbbi évközi vasárnap" állapotot a következő hétre (a helyi
-            # ünneplés, pl. egy székesegyház felszentelése, nem a hét miséje)
-            if (calendar_day['DayOfWeek']['@Id'] == '0' and
-                    not celebration.get('local') and
-                    celebration.get('season') == '5' and
-                    reading_processor.hasOwnMiseTetelek(celebration.get('parts'))):
-                evkozi_vasarnap_mise_parts = reading_processor.extractMiseTetelek(
-                    celebration['parts']
-                )
-                evkozi_vasarnap_neve = celebration.get('name')
 
         # D2. GY/V jelölés (T-17):
         # a NAP jellemzője (mint a proPopulo), a nap első ünneplése adja.
