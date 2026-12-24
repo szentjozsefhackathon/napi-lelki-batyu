@@ -216,7 +216,7 @@ def folyamatos_misek(lapok):
     """Az összes mise, oldalhatároktól függetlenül.
 
     Új mise kezdődik az áldozás utáni könyörgés utáni csupa nagybetűs sornál,
-    illetve ha kezdőének vagy könyörgés jön, de abból a misében már volt.
+    minden kezdőéneknél, és ha könyörgés jön, de abból a misében már volt.
     """
     csoportok, volt = [[]], set()
     for pdf_page, szoveg in lapok:
@@ -226,7 +226,8 @@ def folyamatos_misek(lapok):
             nev = _short_title(cimke["cimke"]) if cimke and not cimke["nincs"] else None
             vege = KOTELEZO[-1] in volt
             if (vege and not cimke and _nagybetus(sor)) or (
-                nev in ("kezdőének", "könyörgés") and (vege or nev in volt)
+                (nev == "kezdőének" and volt)
+                or (nev == "könyörgés" and (vege or nev in volt))
             ):
                 csoportok.append(_lecsuszott_cim(csoportok[-1]) if cimke else [])
                 volt = set()
