@@ -39,4 +39,11 @@ saját könyörgést kap, a dokumentumában megjelölt közös misékkel.
 - [x] Örök Főpap: `propria: ["VOTIV-3-B"]` (a Misekönyv rubrikája szerint ez Krisztus örök Főpap votív miséje)
       és a krizmamisével közös, `prefaciok.json`-ba áttett prefáció → 36/36 ünnep teljes
 - [x] Örök Főpap: az A, B és C évi olvasmányok géppel összevetve a hivatalos PDF-fel, az eltérések javítva
+- [x] Adventi és karácsonyi köznapok egyetemes könyörgései a PDF-ből (olvasmányhoz és evangéliumhoz írt
+      változat választékként, a meglévő szövegek megmaradtak); 606 / 875 teljes mise
+- [x] Pünkösdhétfő: a Szentlélek votív miséje (`VOTIV-7`, három változat), két új prefáció
+- [x] Szűz Mária szombati emléknapja: mind az 54 szombaton a köznapi olvasmányok + `KOZOS-SzuzMaria`
+      (a kód eddig csak a 34. hét szombatján vette figyelembe a bejegyzést)
+- [x] A szombati Mária-emléknap a „28. A Boldogságos Szűz Máriáról” könyörgést kapja; 607 / 875 teljes mise
+- [~] A Szentlélek-mise egyetemes könyörgése — nincs megadott szöveg, szándékosan üres
 - [~] A többi hiányzó könyörgés — az Újabb Szentek Miseszövegei nincs meg

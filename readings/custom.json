@@ -2,11 +2,18 @@
     "SzuzMariaSzombatja": {
         "igenaptarId": "SzuzMariaSzombatja",
         "name": "Szűz Mária szombati emléknapja",
+        "propria": [
+            "KOZOS-SzuzMaria"
+        ],
         "parts": [
             {
                 "short_title": "olvasmány",
                 "teaser": "Olvasmányok a Boldogságos Szűz Mária közös olvasmányaiból",
                 "text": "A Boldogságos Szűz Mária közös olvasmányai megtalálhatóak a <i>Szentek miseolvasmányai</i> kötetből 569-592"
+            },
+            {
+                "short_title": "egyetemes könyörgések",
+                "sharedRef": "28. A BOLDOGSÁGOS SZŰZ MÁRIÁRÓL"
             }
         ]
     },
@@ -213,6 +220,9 @@
     "PUNKOSDHetfo": {
         "igenaptarId": "PUNKOSDHetfo",
         "name": "Votív mise a Szentlélekről",
+        "propria": [
+            "VOTIV-7"
+        ],
         "parts": [
             {
                 "short_title": "info",

@@ -866,6 +866,10 @@ def findReadings(
         possibility = findOrderPossibility(celebration, katolikus_data, order_readings or {})
         return _applyPossibility(celebration, possibility, katolikus_data) if possibility else False
 
+    # Szűz Mária szombati emléknapja: a dátumkulcs a köznapé, ezért névről kapja a sajátját
+    if celebration.get('name') == 'Szűz Mária szombati emléknapja' and 'SzuzMariaSzombatja' in katolikus_data:
+        return _applyPossibility(celebration, katolikus_data['SzuzMariaSzombatja'], katolikus_data)
+
     # 1. Kód alapján keres
     if readings_id not in katolikus_data:
         # 2. Év-betűvel próbálkozik
@@ -894,13 +898,7 @@ def findReadings(
     else:
         possibilities = readings_data
     
-    # 4. Szűz Mária szombatja hozzáadása (ha szombat és magasabb rangú)
-    if (celebration.get('dayofWeek') == 6 and
-        int(celebration.get('level', '13')) > 9):
-        if 'SzuzMariaSzombatja' in katolikus_data:
-            possibilities.append(katolikus_data['SzuzMariaSzombatja'])
-    
-    # 5. Székesegyháza felszentelése hozzáadása speciális esetben
+    # 4. Székesegyháza felszentelése hozzáadása speciális esetben
     if re.search("székesegyház felszentelése", celebration.get('name', '')):
         if 'SzekesegyhazFelszentelése' in katolikus_data:
             possibilities.append(katolikus_data['SzekesegyhazFelszentelése'])
