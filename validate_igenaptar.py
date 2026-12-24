@@ -13,14 +13,16 @@ Ez a script ellenőrzi, hogy az igenaptar.json fájl:
    megosztott katalógusokban (T-5) - EZ BUKTATÓ, mert egy feloldhatatlan
    hivatkozás hiányzó liturgikus szöveget jelentene a kimenetben.
 
-Emellett (két tisztán informatív lépés, egyik sem befolyásolja a
+Emellett (három tisztán informatív lépés, egyik sem befolyásolja a
 validálás eredményét):
 - összegyűjti, van-e a generált adatban olyan short_title, amit a
   frontend egyik nézete (web/src/lib/parts.ts fehérlistái) sem jelenít
   meg - ilyenkor az a rész csendben eltűnik a kimenetből (lásd RR-23);
 - beolvassa a generate.py hibanaplóját (readings/errors.txt),
-  csoportosítva.
-Mindkettő kiírásra kerül konzolra, és ha GitHub Actions-ben fut
+  csoportosítva;
+- csoportosítva kiírja, melyik miséből melyik miserész hiányzik
+  (hianyzo_misereszek.py).
+Mindegyik kiírásra kerül konzolra, és ha GitHub Actions-ben fut
 (GITHUB_STEP_SUMMARY env var), a job summary-ba is markdown-ban. A
 sharedRef-ellenőrzés (6.) az árva (senki által nem hivatkozott)
 katalógus-tételeket is jelzi, de csak informatívan.
@@ -56,6 +58,7 @@ from collections import Counter
 from pathlib import Path
 from typing import Any, Dict, List, Tuple
 
+import hianyzo_misereszek
 from lib import error_handler
 from lib.calendar_shifts import MAX_SHIFT
 from lib.data_loader import MEGOSZTOTT_KATALOGUS_FAJLOK, loadSharedCatalogs
@@ -705,7 +708,12 @@ def validate_igenaptar(igenaptar_path: str, schema_path: str, napi_batyuk_dir: s
     # (tisztán informatív, nem befolyásolja az error_count-ot)
     print_error_log_summary(errors_log_path)
 
-    # 10. Összefoglalás
+    # 10. Hiányzó miserészek (tisztán informatív, nem befolyásolja az
+    # error_count-ot; önállóan is futtatható: hianyzo_misereszek.py)
+    print(f"\n10. Hiányzó miserészek")
+    hianyzo_misereszek.kiir(napi_batyuk_dir)
+
+    # 11. Összefoglalás
     print(f"\n" + "=" * 60)
     
     if error_count > 0:

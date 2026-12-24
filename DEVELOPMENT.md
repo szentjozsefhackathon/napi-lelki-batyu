@@ -88,6 +88,7 @@ napi-lelki-batyu/
 ├── split_enekek.py               # A kezdőének/áldozási ének mezőkre bontása: ref, cause, alternatíva
 ├── migracio_prefaciok.py         # A prefációk közös katalógusba gyűjtése, hivatkozás-tételek listává bontása (T-5, #69)
 ├── validate_igenaptar.py         # Igenaptar + generált fájlok validáló script
+├── hianyzo_misereszek.py         # Melyik miséből melyik miserész hiányzik (informatív, a validáló is hívja)
 ├── igenaptar-schema.json         # JSON Schema az igenaptar.json-hez
 ├── README.md                     # Rövid áttekintés, saját gépen futtatás
 ├── API.md                        # Az adatok API-ként: fájlok, séma, rangok, színek
@@ -413,6 +414,11 @@ Ez megvédi az alkalmazást attól, hogy hibás adatok kerüljenek az igenaptar.
    üzenet szerint, dátumlistával) kiírja konzolra, és ha GitHub
    Actions-ben fut (`GITHUB_STEP_SUMMARY` env var), markdown-ban a
    job summary-ba is.
+8. **Hiányzó miserészek** (tisztán informatív): melyik generált miséből
+   melyik miserész hiányzik, csoportosítva. GitHub Actions-ben a teljes
+   lista a job summary-ban van, és egy figyelmeztetés is megjelenik.
+   Önállóan: `python hianyzo_misereszek.py` (`--mind`: teljes lista). Hogy
+   mi számít hiánynak, a fájl elején áll.
 
 ### ⚠️ Hibakezelés
 
