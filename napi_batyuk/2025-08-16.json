@@ -683,6 +683,24 @@
                     "propria": "Vértanúk miséje, 1.",
                     "title": null
                 },
+                [
+                    {
+                        "short_title": "prefáció",
+                        "title": "Prefáció a vértanúkról",
+                        "subtitle": "A vértanúk tanúságtétele",
+                        "page": "420",
+                        "usage": "A következő prefációt a vértanúk főünnepein és ünnepein mondjuk. Mondható a vértanúk emléknapjain is.",
+                        "text": "Az Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\n– mi Urunk, szentséges ATyánk,\n  mindenható, örök Isten:\n<br>\nMert Szent N. hitünkért vérét ontotta,\na Megváltó nyomába lépett, és kegyelmed csodálatos erejét hirdeti,\nmely gyöngeségében is hőssé avatja érted szenvedő hívedet,\n– és bátor tanúságtételre ad erőt NÉki\n  Krisztus, a mi Urunk által.\n<br>\n(És) Ezért a mennyei hatalmas angyalokkal együtt\na földön mi is szüntelenül magasztalunk téged,\n– fölségedet DIcsérjük,\n  és hangos szóval vég nélkül mondjuk: (zengjük:)"
+                    },
+                    {
+                        "short_title": "prefáció",
+                        "title": "Prefáció a lelkipásztorokról",
+                        "subtitle": "A szent lelkipásztorok tevékenysége az Egyházban",
+                        "page": "421",
+                        "usage": "A következő prefációt a szent lelkipásztorok főünnepein és ünnepein mondjuk. Mondható a szent lelkipásztorok emléknapjain is.",
+                        "text": "Az Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható, örök Isten:\n  Krisztus, a mi Urunk által.\n<br>\nMert megadod Egyházadnak, hogy örvendezzék Szent N. ünnepén,\nés erősödjék buzgóságának példája láttán;\n– igehirdetésével OKtatod,\n  és előtted kedves közbenjárására óvod és véded népedet.\n<br>\nMi ezért az angyalok és szentek kórusával együtt,\n– dicséreted himnuszát ZENGjük,\n  és vég nélkül mondjuk: (énekeljük:)"
+                    }
+                ],
                 {
                     "short_title": "áldozási ének",
                     "ref": "Lk 22,28-30",
@@ -772,7 +790,228 @@
                     "ending": "Ezek az evangélium igéi."
                 }
             ],
+            "propria": [
+                {
+                    "id": "KOZOS-Szentek",
+                    "name": "Szentek általános miséje",
+                    "number": 1,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Zsolt 144,10-11",
+                            "text": "Magasztaljon téged, Uram, minden műved,\nés szentjeid áldást mondjanak!\nHirdessék, hogy országod milyen dicsősédes,\nés hatalmadról beszéljenek!",
+                            "propria": "Szentek általános miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Kérünk, Istenünk, fogadd jó szívvel könyörgéseinket,\ns hogy oltárod szolgálatára méltók legyünk,\na szentek közbenjárásával segíts és oltalmazz minket.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szentek általános miséje, 1.",
+                            "title": null
+                        },
+                        [
+                            {
+                                "short_title": "áldozási ének",
+                                "ref": "Zsolt 67,4",
+                                "text": "Örvendenek és ujjonganak Isten előtt az igazak,\nelragadtatással ünnepelnek.",
+                                "propria": "Szentek általános miséje, 1.",
+                                "title": null
+                            },
+                            {
+                                "short_title": "áldozási ének",
+                                "ref": "Lk 12,37",
+                                "text": "Boldogok azok a szolgák, akiket megérkezésekor Uruk ébren talál.\nBizony mondom nektek, felövezi magát, asztalhoz ülteti őket,\nés megy, hogy kiszolgálja őket.",
+                                "propria": "Szentek általános miséje, 1.",
+                                "title": null
+                            }
+                        ],
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Mindenható, örök Isten,\nminden vigasztalás és béke Atyja,\nadd, hogy házad népe, mely szentjeid ünnepén\nneved dicséretére összegyűlt,\negyszülött Fiad testében és vérében részesedve\nelnyerje az örök élet zálogát.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szentek általános miséje, 1.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Szentek",
+                    "name": "Szentek általános miséje",
+                    "number": 2,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Zsolt 63,11",
+                            "text": "Az igaz örvend az Úrban, és őbenne bízik,\nőbenne dicsekszik minden igaz szívű.",
+                            "propria": "Szentek általános miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Kérünk, mindenható Istenünk, hogy ez az áldozat,\namelyet szentjeid tiszteletére alázatos szívvel felajánlunk neked,\nlegyen előtted kedves,\nszámunkra pedig szerezzen testi és lelki tisztulást.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szentek általános miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Jn 12,26",
+                            "text": "Aki nekem szolgál, az engem kövessen,\nés ahol én vagyok, ott lesz a szolgám is – mondja az Úr.",
+                            "propria": "Szentek általános miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Szentjeid égi születésnapján arra kérünk, Istenünk,\nhogy mi, akiket szent lakomád részesévé tettél,\nörökké élvezzük azokat a javakat,\namelyekkel most kegyesen megerősítettél.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szentek általános miséje, 2.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Szentek",
+                    "name": "Szentek általános miséje",
+                    "number": 3,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Zsolt 20,2-3",
+                            "text": "Urunk, hatalmadnak örvend az igaz, és ujjongva ujjong segítséged miatt.\nSzíve vágyát betöltötted, nem tagadtad meg ajka óhaját.",
+                            "propria": "Szentek általános miséje, 3.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Kérünk, Istenünk, hogy ez az áldozat,\namelyet Szent Rókus emlékezetére bemutatunk neked,\nárassza hívő népedre a béke és az egység áldását.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szentek általános miséje, 3.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Mt 16,24",
+                            "text": "Aki követni akar, tagadja meg magát,\nvegye keresztjét és kövessen – mondja az Úr.",
+                            "propria": "Szentek általános miséje, 3.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Urunk, Istenünk,\na mennyei lakoma, amelyben Szent Rókus emléknapján részesültünk,\nszentelje meg szívünket és lelkünket,\nhogy valóban az isteni természet részesei lehessünk.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szentek általános miséje, 3.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Szentek",
+                    "name": "Szentek általános miséje",
+                    "number": 4,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Mal 2,6",
+                            "text": "Az igaz törvényt mondogatta ajka;\nszáját sohasem szennyezte hazugság,\nvelem járt mindig, béke és igazsák vette körül,\nés sok embert kiragadott a bűnből – mondja az Úr.",
+                            "propria": "Szentek általános miséje, 4.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Fölséges Istenünk, add, hogy ez az áldozat,\namelyet Szent Rókus ünnepén oltárodon bemutatunk,\nlegyen kedves előtted, nekünk pedig üdvösségünkre váljék.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szentek általános miséje, 4.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Mt 5,8-9",
+                            "text": "Boldogok a tiszta szívűek, mert meglátják az Istent.\nBoldogok a békességszerzők, mert Isten fiainak hívják majd őket.\nBoldogok, akik üldözést szenvednek az igazságért,\nmert övék a mennyek országa.",
+                            "propria": "Szentek általános miséje, 4.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Mennyei kenyérrel tápláltál minket, Istenünk.\nKönyörögve kérünk,\nhogy áldozatunk,\namellyel köteles hódolatunkat róttuk le előtted,\nérezhetően gyarapítsa bennünk üdvözítő kegyelmedet.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szentek általános miséje, 4.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Szentek",
+                    "name": "Szentek általános miséje",
+                    "number": 5,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Zsolt 91,13-14",
+                            "text": "Virul az igaz, akár a pálma, s úgy növekszik, mint a Libanon cédrusa.\nAz Úr házában van elültetve, Istenének csarnokában bont virágot.",
+                            "propria": "Szentek általános miséje, 5.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Oltárodra helyeztük áldozati adományainkat, Istenünk.\nKérünk, add meg nekünk azt az áhítatot,\namelyet Szent Rókus szívébe oltottál.\nSegíts, hogy tiszta szívvel és odaadó lélekkel\nvegyünk részt a szent cselekményekben,\nés áldozatunk neked kedves, számunkra pedig üdvös legyen.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szentek általános miséje, 5.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Mt 11,28",
+                            "text": "Jöjjetek hozzám mindnyájan, akik elfáradtatok, s akik terhet\nhordoztok, én megkönnyítelek titeket – mondja az Úr.",
+                            "propria": "Szentek általános miséje, 5.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Istenünk, add, hogy az áldozati lakomában való részesedés\nüdvösségünkre szolgáljon,\nés igazságod fényét gyullassza fel szívünkben.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szentek általános miséje, 5.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Szentek",
+                    "name": "Szentek általános miséje",
+                    "number": 6,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Jer 17,7-8",
+                            "text": "Áldott a férfi, aki az Úrban bízik, akinek reménye az Úr:\nerős, mint a folyó partjára ültetett fa,\namelynek gyökere nedvességet ér;\na szárazságtól sem kell félnie.",
+                            "propria": "Szentek általános miséje, 6.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Irgalmas Istenünk, szentjeid ünnepén könyörögve tesszük oltárodra\náldozati adományainkat.\nAdd, hogy ez az áldozat neked dicsőségedre szolgáljon,\nszámunkra pedig eszközölje ki bőséges áldásodat.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szentek általános miséje, 6.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Jn 15,9",
+                            "text": "Amint engem szeret az Atya, úgy szeretlek én is titeket.\nMaradjatok meg szeretetemben – mondja az Úr.",
+                            "propria": "Szentek általános miséje, 6.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Kérünk, Urunk, Istenünk,\nhogy a mennyei vendégség,\namelyen szentjeidre emlékezvén részt vettünk,\nhozza meg számunkra az üdvösség és a béke gyümölcsét.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szentek általános miséje, 6.",
+                            "title": null
+                        }
+                    ]
+                }
+            ],
             "parts2": [
+                {
+                    "short_title": "kezdőének",
+                    "ref": "Zsolt 144,10-11",
+                    "text": "Magasztaljon téged, Uram, minden műved,\nés szentjeid áldást mondjanak!\nHirdessék, hogy országod milyen dicsősédes,\nés hatalmadról beszéljenek!",
+                    "propria": "Szentek általános miséje, 1.",
+                    "title": null
+                },
+                {
+                    "short_title": "könyörgés",
+                    "text": "Kérünk, Urunk,\nőrizd meg mindenkor irgalmasan népedet,\nés Szent Rókus közbenjárására\nóvd meg testünket és lelkünket minden fertőzéstől.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
+                    "title": null
+                },
                 {
                     "short_title": "szentlecke",
                     "ref": "1Kor 1,26-31",
@@ -827,6 +1066,52 @@
                     ],
                     "outro": "Mennyei Atyánk, nyisd meg lelki szemünket, hogy nagy testvéreinkben, a szentekben megcsodáljuk, mire képes kegyelmeddel az ember! Erősítsd akaratunkat, hogy földi hivatásunknak hűséges betöltésével méltónak bizonyuljunk szent példaképeinkhez! Krisztus, a mi Urunk által.",
                     "propria": "szentek könyörgéseiből"
+                },
+                {
+                    "short_title": "felajánló könyörgés",
+                    "text": "Kérünk, Istenünk, fogadd jó szívvel könyörgéseinket,\ns hogy oltárod szolgálatára méltók legyünk,\na szentek közbenjárásával segíts és oltalmazz minket.\nKrisztus, a mi Urunk által.",
+                    "propria": "Szentek általános miséje, 1.",
+                    "title": null
+                },
+                [
+                    {
+                        "short_title": "prefáció",
+                        "title": "Prefáció a szentekről I.",
+                        "subtitle": "A szentek és hívek dicsősége",
+                        "page": "418",
+                        "usage": "A következő prefációt Mindenszenteknek, a templom védőszentjeinek, továbbá szenteknek főünnepein és ünnepein mondjuk, hacsak nincs saját prefációjuk. Mondható a szentek emléknapjain is.",
+                        "text": "Az Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\n– mi Urunk, szentséges ATyánk,\n  mindenható, örök Isten:\n<br>\nKit szentjeidnek serege áld és ünnepel,\n– mert megkoronázod BENnük\n  a kegyelmedből szerzett érdemet.\nAz ő szent életük példakép számunkra,\n– s mert egy családba TARtozunk,\n  közbenjárnak értünk nálad:\nhogy felbátorodva tanúságtételük által,\naz előttünk álló pályát győzelmesen fussuk végig,\n– és hervadhatatlan koszorút nyerjünk velük EGyütt\n  Krisztus, a mi Urunk által.\n<br>\n(És) Ezért, miként az angyalok és főangyalok,\na szentek hatalmas seregével együtt\n– dicséreted himnuszát ZENGjük,\n  és vég nélkül mondjuk: (énekeljük:)"
+                    },
+                    {
+                        "short_title": "prefáció",
+                        "title": "Prefáció a szentekről II.",
+                        "subtitle": "A szentek közbenjárnak értünk",
+                        "page": "419",
+                        "usage": "A következő prefációt Mindenszenteknek, a templom védőszentjeinek, továbbá szenteknek főünnepein és ünnepein mondjuk, hacsak nincs saját prefációjuk. Mondható a szentek emléknapjain is.",
+                        "text": "Az Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\n– mi Urunk, szentséges Atyánk, mindenható, örök Isten:\nKrisztus, a mi Urunk által.\n<br>\nMert szentjeidnek példás élete által\naz Anyaszentegyházat újra meg újra csodás termékenységgel\n        áldod meg,\n– és így bizonyságot teszel ARról,\n  hogy mennyire szeretsz és pártolsz minket.\nS hogy üdvösségünk szent titka valóra váljék bennünk,\na szentek nagyszerű példája sarkall minket,\n– de imádsággal is közbenjárnak ÉRtünk,\n  jóságod mindenkor kérve.\n<br>\n(És) Ezért, Urunk, az angyalokkal és a szentekkel együtt\n– magasztalunk TÉged\n  és ujjongva mondjuk: (zengjük:)"
+                    }
+                ],
+                [
+                    {
+                        "short_title": "áldozási ének",
+                        "ref": "Zsolt 67,4",
+                        "text": "Örvendenek és ujjonganak Isten előtt az igazak,\nelragadtatással ünnepelnek.",
+                        "propria": "Szentek általános miséje, 1.",
+                        "title": null
+                    },
+                    {
+                        "short_title": "áldozási ének",
+                        "ref": "Lk 12,37",
+                        "text": "Boldogok azok a szolgák, akiket megérkezésekor Uruk ébren talál.\nBizony mondom nektek, felövezi magát, asztalhoz ülteti őket,\nés megy, hogy kiszolgálja őket.",
+                        "propria": "Szentek általános miséje, 1.",
+                        "title": null
+                    }
+                ],
+                {
+                    "short_title": "áldozás utáni könyörgés",
+                    "text": "Mindenható, örök Isten,\nminden vigasztalás és béke Atyja,\nadd, hogy házad népe, mely szentjeid ünnepén\nneved dicséretére összegyűlt,\negyszülött Fiad testében és vérében részesedve\nelnyerje az örök élet zálogát.\nKrisztus, a mi Urunk által.",
+                    "propria": "Szentek általános miséje, 1.",
+                    "title": null
                 }
             ],
             "parts2cause": "(Vagy) saját olvasmányok",
