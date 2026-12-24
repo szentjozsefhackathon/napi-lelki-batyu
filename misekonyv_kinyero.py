@@ -25,13 +25,16 @@ Egy bejegyzés (a tételek mezőnevei a readings/*.json fájlokéi):
     {"page": "105",            # nyomtatott oldalszám szövegként, vagy null
      "pdf_page": 107,          # hányadik oldal a PDF-ben
      "header": "...",          # élőfej
-     "title": "...",           # csupa nagybetűs cím
+     "date": "...",            # "December 24."-szerű sor, vagy ""
+     "title": "...",           # cím; több címsor " – " jellel összefűzve
      "subtitle": "...",        # a cím utáni, tétel előtti első rövid sor
      "rubric": "...",          # minden egyéb szöveg az első tétel előtt
      "parts": [{"short_title": "kezdőének", "ref": "...", "text": "..."},
                [{...}, {...}]]}   # beágyazott lista: "Vagy:" változatok
 
 A cím/alcím/rubrika szétválasztása csak szövegből becsült, ezt nézd át.
+Ismeri a csupa nagybetűs címeket és a PPEK-féle kiadást is (ppek.hu, "PPEK /
+Misekönyv 105" élőfej, kisbetűs címek).
 Függőség: pdftotext (poppler-utils).
 """
 
@@ -73,6 +76,33 @@ REF_RE = re.compile(
 )
 
 
+PREFACIO_RE = re.compile(r"^(?=.{,90}$)[A-ZÁÉÍÓÖŐÚÜŰ].*prefáció.*\d\.?$")
+HONAPOK = ("Január|Február|Március|Április|Május|Június|Július|Augusztus|"
+           "Szeptember|Október|November|December")
+DATUM_RE = re.compile(rf"^(?:{HONAPOK})\s+\d{{1,2}}\.?$", re.IGNORECASE)
+CIMSZO_RE = re.compile(
+    r"vasárnap|hétfő|kedd|szerda|csütörtök|péntek|szombat|\bmise|\bidő\b|köznap|"
+    r"ünnep|vigília|nagyböjt|húsvét|pünkösd|karácsony|advent|szent|boldog|szűz",
+    re.IGNORECASE)
+
+
+def _cimsor(sor, elozo=None):
+    """Címnek látszik-e a sor? `elozo`: az előtte álló sor (None: oldal eleje).
+
+    >>> _cimsor("Advent I. vasárnapja"), _cimsor("December 24.")
+    (True, True)
+    >>> _cimsor("Kitalált mondat vége, szombat.")
+    False
+    """
+    if DATUM_RE.match(sor) or _nagybetus(sor):
+        return True
+    if elozo is not None and not elozo.endswith((".", "!", "?", ")")):
+        return False
+    return bool(len(sor) <= 70 and sor[0].isupper()
+                and not sor.endswith((".", ",", ";", ":", "!", "?"))
+                and CIMSZO_RE.search(sor))
+
+
 def _short_title(cimke):
     tomor = re.sub(r"\s+", "", cimke)
     return next(nev for c, nev in CIMKEK if c.replace(" ", "") == tomor)
@@ -100,7 +130,10 @@ def _elofej(sorok):
         return None, "", sorok
     for minta in (r"^(?P<o>\d{1,4})(?:\s+(?P<c>\D.*))?$", r"^(?P<c>\D.*?)\s+(?P<o>\d{1,4})$"):
         talalat = re.match(minta, sorok[0])
-        if talalat and (talalat["c"] or "") == (talalat["c"] or "").upper():
+        if talalat and (
+            (talalat["c"] or "") == (talalat["c"] or "").upper()
+            or "PPEK" in talalat["c"]
+        ):
             return talalat["o"], talalat["c"] or "", sorok[1:]
     if re.fullmatch(r"\d{1,4}", sorok[-1]):
         return sorok[-1], "", sorok[:-1]
@@ -108,17 +141,19 @@ def _elofej(sorok):
 
 
 def _fejresz(sorok):
-    """(cím, alcím, rubrika) az első tétel előtti sorokból."""
-    cim, tobbi = [], []
+    """(dátum, cím, alcím, rubrika) az első tétel előtti sorokból."""
+    datum, cim, tobbi = "", [], []
     for sor in sorok:
-        if not tobbi and sor == sor.upper() and re.search(r"[A-ZÁÉÍÓÖŐÚÜŰ]{2}", sor):
-            cim.append(sor)
-        else:
+        if tobbi or not _cimsor(sor):
             tobbi.append(sor)
+        elif DATUM_RE.match(sor) and not datum:
+            datum = sor
+        else:
+            cim.append(sor)
     alcim = ""
     if cim and tobbi and len(tobbi[0]) <= 60 and not tobbi[0].endswith((".", ",", ":")):
         alcim = tobbi.pop(0)
-    return " ".join(cim), alcim, "\n".join(tobbi)
+    return datum, " – ".join(cim), alcim, "\n".join(tobbi)
 
 
 def _sorok(szoveg):
@@ -141,6 +176,8 @@ def _tagolas(sorok):
                 blokkok.append([nev, [[cimke["maradek"]] if cimke["maradek"] else []]])
         elif not blokkok:
             fej.append(sor)
+        elif PREFACIO_RE.match(sor):
+            blokkok.append(["prefáció", [[sor]]])
         elif vagy:
             blokkok[-1][1].append([vagy.group(1)] if vagy.group(1) else [])
         else:
@@ -170,9 +207,10 @@ def oldal_feldolgozasa(szoveg, pdf_page):
     ures = [n for n, v in blokkok if n in KOTELEZO and not any(v)]
     if ures:
         return None, "üres tétel: " + ", ".join(ures)
-    cim, alcim, rubrika = _fejresz(fej)
+    datum, cim, alcim, rubrika = _fejresz(fej)
     return {
-        "page": page, "pdf_page": pdf_page, "header": elofej, "title": cim,
+        "page": page, "pdf_page": pdf_page, "header": elofej, "date": datum,
+        "title": cim,
         "subtitle": alcim, "rubric": rubrika, "parts": _parts(blokkok),
     }, None
 
@@ -203,7 +241,8 @@ def _lecsuszott_cim(csoport):
         sor = csoport[i][3]
         if CIMKE_RE.match(sor):
             break
-        if _nagybetus(sor):
+        elozo = csoport[i - 1] if i and csoport[i - 1][0] == csoport[i][0] else None
+        if _cimsor(sor, elozo[3] if elozo else None):
             kezdet = i
     if kezdet is None:
         return []
@@ -240,12 +279,12 @@ def folyamatos_misek(lapok):
         fej, blokkok = _tagolas([elem[3] for elem in csoport])
         if not blokkok:
             continue
-        cim, alcim, rubrika = _fejresz(fej)
+        datum, cim, alcim, rubrika = _fejresz(fej)
         nevek = {nev for nev, valtozatok in blokkok if any(valtozatok)}
         misek.append({
             "page": csoport[0][1],
             "pdf_pages": sorted({elem[0] for elem in csoport}),
-            "header": csoport[0][2], "title": cim, "subtitle": alcim,
+            "header": csoport[0][2], "date": datum, "title": cim, "subtitle": alcim,
             "rubric": rubrika, "complete": nevek.issuperset(KOTELEZO),
             "parts": _parts(blokkok),
         })
