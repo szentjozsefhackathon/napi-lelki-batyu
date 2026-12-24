@@ -1073,6 +1073,14 @@ def _applyPossibility(celebration: Dict[str, Any], possibility: Dict[str, Any],
             celebration['parts2'] = part_processor.restore_preface_dialogue(celebration['parts2'])
             celebration['parts2'] = part_processor.ensure_title_field(celebration['parts2'])
 
+    # A katalógusból való prefációban is a szent neve álljon ("Szent N.")
+    if 'parts' in celebration:
+        saint = saintShortName(celebration.get('name') or '')
+        celebration['parts'] = [
+            _withSaintName(copy.deepcopy(part), saint) if partType(part) == 'prefáció' else part
+            for part in celebration['parts']
+        ]
+
     # A hiányzó misetételek a közös misékből. Itt a `parts` még biztosan a
     # szenté: emléknapon az addreadingstolevel10 teszi át a parts2-be.
     if possibility.get('propria') and 'parts' in celebration:

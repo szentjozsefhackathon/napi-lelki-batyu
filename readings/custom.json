@@ -104,6 +104,11 @@
         "alert": "(A szlovákiai egyházmegyékben)",
         "parts": []
     },
+    "08-18": {
+        "name": "Szent Ilona császárné",
+        "alert": "(A szlovákiai egyházmegyékben)",
+        "parts": []
+    },
     "09-22": {
         "name": "Szent Emmerám püspök és vértanú",
         "alert": "(A Nyitrai Egyházmegyében)",
@@ -116,7 +121,52 @@
     },
     "10-09": {
         "name": "Szent John Henry Newman áldozópap és egyháztanító",
-        "parts": []
+        "propria": [
+            "KOZOS-Lelkipasztorok",
+            "KOZOS-Egyhaztanitok"
+        ],
+        "parts": [
+            {
+                "short_title": "könyörgés",
+                "text": "Istenünk, te Szent John Henry áldozópapnak\nmegadtad, hogy szelíd fényedet követve\nEgyházadban megtalálja a békét.\nEngedd jóságosan,\nhogy az ő közbenjárására és példája szerint,\naz előképek és hasonlatok világából\nigazságod teljességére jussunk.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké."
+            },
+            {
+                "short_title": "olvasmány",
+                "ref": "Sir 39,8-14",
+                "teaser": "Eltölti őt az értelem lelkével.",
+                "title": "OLVASMÁNY Sirák fia könyvéből",
+                "text": "Ha az Úr, a Hatalmas úgy akarja, akkor eltölti választottját az értelem lelkével. Bölcs szavak törnek elő belőle, mint a zápor, és imádságában dicséri az Urat. Bölcsen gondolkodik és ért a tudományhoz, és Isten titkain elmélkedik.<br>\nNyilvánosságra is hozza tudásának kincseit, és az Úr szövetségének törvényével dicsekszik. Bölcsességét sokan magasztalják, s az nem is múlik el az idők végéig.<br>\nEmlékezete nem enyészik el, neve fennmarad nemzedékről nemzedékre. Bölcsességét emlegetik a népek, és a gyülekezet hirdeti dicséretét.",
+                "ending": "Ez az Isten igéje."
+            },
+            {
+                "short_title": "zsoltár",
+                "ref": "Zsolt 39,2 és 4ab.7-8a.8b-9.10",
+                "response": "Íme, eljövök, Uram, * hogy teljesítsem azt, amit kívánsz.",
+                "responseRef": "Vö. 8a és 9a. vers",
+                "tone": null,
+                "verses": [
+                    "Várva vártam az Urat, * és ő lehajolt hozzám.<br>\nÚj éneket adott az ajkamra, * Istenünknek zengő éneket.",
+                    "Sem véres, sem ételáldozat nem kellett neked, * fülemet azonban megnyitottad.<br>\nNem követeltél égő- és engesztelő áldozatot, * így szóltam akkor: „Íme, eljövök.”",
+                    "A könyvtekercsben rólam írva áll, * hogy akaratodat teljesítsem.<br>\nErre vágyom, Istenem, * törvényed szívemet örömmel tölti el.",
+                    "Igazságodat hirdetem a nagy közösségben, * ajkam el nem hallgat, Uram, jól tudod."
+                ],
+                "alleluiaValasz": false
+            },
+            {
+                "short_title": "alleluja",
+                "ref": "Mt 23,9b.10b",
+                "text": "Egy a ti Atyátok, a mennyei, * és egy a ti tanítótok, a Krisztus.",
+                "tone": "8 G"
+            },
+            {
+                "short_title": "evangélium",
+                "ref": "Mt 13,47-52",
+                "teaser": "Új és régi",
+                "title": "† EVANGÉLIUM Szent Máté könyvéből",
+                "text": "Abban az időben Jézus így szólt tanítványaihoz:<br>\n„Hasonló a mennyek országa a tengerbe vetett hálóhoz is, amely minden fajta halat összefogott. Amikor megtelt, felhúzták a partra, leültek, és a jókat edényekbe gyűjtötték, a hitványát pedig kidobták. Így lesz a világ végén is. Az angyalok kimennek majd, a gonoszokat elválasztják az igazaktól, és bedobják őket a tüzes kemencébe. Lesz majd ott sírás és fogcsikorgatás.<br>\nMegértettétek mindezeket?” Azt felelték neki: „Igen.” Ő pedig azt mondta nekik: „Így tehát minden írástudó, aki járatos a mennyek országában, hasonló a házigazdához, aki kincseiből újat és régit hoz elő.”",
+                "ending": "Ezek az evangélium igéi."
+            }
+        ]
     },
     "10-16": {
         "name": "Szent Gaál áldozópap",
