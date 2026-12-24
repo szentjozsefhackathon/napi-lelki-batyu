@@ -3,3 +3,7 @@ breviarRaw*.xml
 .venv/
 __pycache__/
 readings/errors.txt
+
+# misekonyv_kinyero.py kimenete (jogvédett szöveg, ne kerüljön a repóba engedély nélkül)
+misekonyv*.json
+misekonyv*.pdf
