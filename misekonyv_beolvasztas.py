@@ -43,6 +43,9 @@ KEZI_PAROK = {
 }
 # Uj bejegyzes: mindig megemlekezes (karacsony nyolcada, nagybojt), ezert olvasmany nelkul is teljes
 UJ_BEJEGYZES = {("12-29", "Becket"), ("03-17", "A győri Könnyező")}
+# Olvasmany nelkuli bejegyzesek: a generator (reading_processor.addWeekdayMass) csak a misejuket
+# veszi at, mert ezeken a koznapokon az olvasmany mas kulcson van (karacsonyi idoben datum szerint)
+CSAK_MISE = r"KAR0[12]\d\w+|EVK(01|34)hetkoznap"
 # Az egyeb.json (votiv misek) darabjai, amelyek azota sajat napot kaptak
 EGYEBBOL = {"VOTIV-8-B": "PUNK01", "VOTIV-4": "01-03"}
 
@@ -138,10 +141,10 @@ def main():
     parok, kimaradt = [], []          # (forras, fajl, kulcs, bejegyzes)
     for f in ("vasarnapok", "hetkoznapok"):
         for kulcs, m in forras[f].items():
-            # a KAR01x/KAR02x a het napja szerinti, nalunk viszont datum szerintiek a koznapok
-            celok = [] if re.match(r"KAR0\d\d", kulcs) else [
-                (m, fajl, k, bej) for fajl in FAJLOK for k in (kulcs, "A" + kulcs)
-                for bej in lista(readings[fajl].get(k, []))]
+            if re.fullmatch(CSAK_MISE, kulcs) and kulcs not in readings["olvasmanyok"]:
+                readings["olvasmanyok"][kulcs] = {"igenaptarId": kulcs, "name": m["name"], "parts": []}
+            celok = [(m, fajl, k, bej) for fajl in FAJLOK for k in (kulcs, "A" + kulcs)
+                     for bej in lista(readings[fajl].get(k, []))]
             parok += celok
             if not celok:
                 kimaradt.append((kulcs, m))

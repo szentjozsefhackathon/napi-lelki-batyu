@@ -353,7 +353,10 @@ def generateLelkiBatyuk(year: int) -> dict:
             # 8. Credo
             celebration['credo'] = credo_processor.main(celebration)
 
-            # 9. Évközi idő köznapi miseproprium öröklése a hét
+            # 9a. A karácsonyi idő és az évközi 1. és 34. hét köznapi miséje
+            reading_processor.addWeekdayMass(celebration, katolikus_data)
+
+            # 9b. Évközi idő köznapi miseproprium öröklése a hét
             # vasárnapjáról (lásd a terv "Döntések" szakaszát - csak
             # évközi időben, mert ott "szabadon választható" a mise;
             # adventben/karácsonyban/nagyböjtben/húsvétban a köznapoknak
@@ -396,8 +399,10 @@ def generateLelkiBatyuk(year: int) -> dict:
                 )
 
             # 13. Ha ez egy évközi vasárnap saját miséje, frissítjük a
-            # "legutóbbi évközi vasárnap" állapotot a következő hétre
+            # "legutóbbi évközi vasárnap" állapotot a következő hétre (a helyi
+            # ünneplés, pl. egy székesegyház felszentelése, nem a hét miséje)
             if (calendar_day['DayOfWeek']['@Id'] == '0' and
+                    not celebration.get('local') and
                     celebration.get('season') == '5' and
                     reading_processor.hasOwnMiseTetelek(celebration.get('parts'))):
                 evkozi_vasarnap_mise_parts = reading_processor.extractMiseTetelek(

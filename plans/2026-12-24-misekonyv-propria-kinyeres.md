@@ -129,8 +129,10 @@ Szkript: `misekonyv_beolvasztas.py` (`--apply` nélkül csak kiírja, mit tenne;
 - [x] 999 új tétel; a korábbi részek változatlanok (HEAD-del összevetve), ismételve 0 teendő
 - [x] `generate.py` 2025–2027 a meglévő (decemberi) zsolozsma-adatból, `validate_igenaptar.py` sikeres
 - [x] `npm --prefix web run build`: 2340 oldal, hiba nélkül
-- [~] Karácsonyi köznapok, évközi 1. és 34. hét miséje — nincs bekötve: a könyvben a hét napja
-      szerint állnak, a karácsonyi olvasmányaink dátum szerint; a generátornak kell összekötnie
+- [x] Karácsonyi köznapok, évközi 1. és 34. hét miséje bekötve (+82 tétel az olvasmanyok.json-ban;
+      `reading_processor.addWeekdayMass`): 2025–2027-ben 47 köznap kapta meg, más nap nem változott.
+      A 34. hét eddig tévesen Krisztus Király miséjét örökölte. Emléknapokra (`level` 10–12) nem
+      kerül, ahogy a vasárnapi mise sem. Elírás javítva a readings/-ben: „végéi” → „végéig”
 
 ### Átnézendő szövegek
 - 07-18 Hedvig, 07-24 Kinga, 10-25 Mór: a régi szöveg még „Boldog”-ot mond.

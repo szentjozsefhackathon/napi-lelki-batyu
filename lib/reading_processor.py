@@ -39,6 +39,11 @@ MISE_TETELEK = [
     'könyörgés a népért',
 ]
 
+# A hét napjai az olvasmánykódokban
+_HETKOZNAP_KODOK = {
+    1: "Hetfo", 2: "Kedd", 3: "Szerda", 4: "Csutortok", 5: "Pentek", 6: "Szombat",
+}
+
 
 def hasOwnMiseTetelek(parts: Optional[List[Any]]) -> bool:
     """Igaz, ha a parts listában van legalább egy miseproprium-tétel."""
@@ -108,6 +113,76 @@ def inheritSundayMisePropers(
         part['propria'] = sunday_name
 
     celebration['parts'] = (celebration.get('parts') or []) + sunday_mise_parts
+    return True
+
+
+def weekdayMassKey(celebration: Dict[str, Any]) -> Optional[str]:
+    """
+    Annak a köznapi misének a kulcsa (readings/olvasmanyok.json), amely nem az
+    olvasmányok kulcsán áll: a karácsonyi időben a misekönyv a hét napja szerint
+    ad misét (Vízkereszt előtt KAR01…, utána KAR02…), az olvasmányaink viszont
+    dátum szerintiek; az évközi 1. és 34. vasárnap helyén ünnep van, a hét
+    köznapjainak ezért külön miséje van.
+
+    >>> weekdayMassKey({'level': '13', 'season': '3', 'week': '2', 'dayofWeek': 1})
+    'KAR011Hetfo'
+    >>> weekdayMassKey({'level': '13', 'season': '4', 'week': '2', 'dayofWeek': 6})
+    'KAR026Szombat'
+    >>> weekdayMassKey({'level': '13', 'season': '5', 'week': '34', 'dayofWeek': 2})
+    'EVK34hetkoznap'
+    >>> weekdayMassKey({'level': '13', 'season': '5', 'week': '5', 'dayofWeek': 2}) is None
+    True
+    >>> weekdayMassKey({'level': '12', 'season': '4', 'week': '2', 'dayofWeek': 2}) is None
+    True
+    """
+    day = celebration.get('dayofWeek')
+    if celebration.get('level') != '13' or day not in _HETKOZNAP_KODOK:
+        return None
+    season = celebration.get('season')
+    if season in ('3', '4'):
+        return f"KAR0{'1' if season == '3' else '2'}{day}{_HETKOZNAP_KODOK[day]}"
+    if season == '5' and str(celebration.get('week')) in ('1', '34'):
+        return f"EVK{str(celebration['week']).zfill(2)}hetkoznap"
+    return None
+
+
+def addWeekdayMass(celebration: Dict[str, Any], katolikus_data: Dict[str, Any]) -> bool:
+    """
+    A weekdayMassKey() szerinti köznapi mise tételeinek hozzáadása (in-place).
+    Csak a miseproprium-tételeket veszi át (a "vagy" listákat is), olvasmányt nem.
+    Az évközi tételek "propria" címkéje a mise neve, mert a könyvben ott keresendő.
+
+    >>> data = {'EVK01hetkoznap': {'name': 'Évközi 1. vasárnap', 'parts': [
+    ...     {'short_title': 'olvasmány'}, {'short_title': 'könyörgés', 'text': 'K'},
+    ...     [{'short_title': 'áldozási ének', 'text': 'a'}, {'short_title': 'áldozási ének', 'text': 'b'}]]}}
+    >>> nap = {'level': '13', 'season': '5', 'week': '1', 'dayofWeek': 1, 'parts': [{'short_title': 'evangélium'}]}
+    >>> addWeekdayMass(nap, data)
+    True
+    >>> [p[0]['short_title'] if isinstance(p, list) else p['short_title'] for p in nap['parts']]
+    ['evangélium', 'könyörgés', 'áldozási ének']
+    >>> nap['parts'][2][1]['propria']
+    'Évközi 1. vasárnap'
+    >>> addWeekdayMass(nap, data)
+    False
+    """
+    key = weekdayMassKey(celebration)
+    if key is None or hasOwnMiseTetelek(celebration.get('parts')):
+        return False
+    source = katolikus_data.get(key)
+    if source is None:
+        error(f"Hiányzó köznapi mise: {key}")
+        return False
+
+    mass_parts = [
+        copy.deepcopy(part) for part in source['parts']
+        if (part[0] if isinstance(part, list) else part).get('short_title') in MISE_TETELEK
+    ]
+    if celebration['season'] == '5':
+        for part in mass_parts:
+            for variant in part if isinstance(part, list) else [part]:
+                variant['propria'] = source['name']
+    mass_parts = part_processor.ensure_title_field(part_processor.restore_preface_dialogue(mass_parts))
+    celebration['parts'] = (celebration.get('parts') or []) + mass_parts
     return True
 
 
@@ -514,10 +589,9 @@ def createReadingIds(celebration: Dict[str, Any], day: Dict[str, Any]) -> bool:
         '5': "EVK", "6": "NAB", "10": "HUS", "11": "HUS"
     }
     
-    weekday_codes = {
-        1: "Hetfo", 2: "Kedd", 3: "Szerda", 4: "Csutortok", 5: "Pentek", 6: "Szombat"
-    }
-    
+    weekday_codes = _HETKOZNAP_KODOK
+
+
     # A data_transformer-ben a addCustomCelebrationstoBreviarData()-ban már van egy lépés, ahol a readingsId-ket előre generáljuk bizonyos ünnepekre.
     if(celebration.get('readingsId')):
         return True  # Már van readingsId, nem kell újra generálni
@@ -714,6 +788,11 @@ def findReadings(
     
     if isinstance(readings_data, dict):
         possibility = readings_data
+        # Székesegyház felszentelése olyan napon, ahol nálunk csak egy szent van:
+        # nem az ő szövegeit kapja (pl. 05-07: Eger - Boldog Gizella)
+        if (re.search("székesegyház felszentelése", celebration.get('name', '')) and
+                'felszentelése' not in possibility.get('name', '')):
+            possibility = katolikus_data.get('SzekesegyhazFelszentelése', possibility)
     # Van, hogy egyetlen readingsId-hez több szent is tartozik, például amikor egy napon több szentet is ünnepelhetünk. 
     # Ilyenkor valami alapján ki kell találni, hogy épp melyik szenthez tartozó olvasmányt kell használni. 
     # Ezért van a possibilities lista, amiben az összes lehetséges olvasmány benne van, és ezek közül kell kiválasztani a megfelelőt.
