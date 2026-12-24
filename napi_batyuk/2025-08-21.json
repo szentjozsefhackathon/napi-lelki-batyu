@@ -86,6 +86,11 @@
             ],
             "parts2": [
                 {
+                    "short_title": "könyörgés",
+                    "text": "Istenünk, te Szent X. Piusz pápát\nmennyei bölcsességgel és apostoli erővel töltötted el,\nhogy védelmezze a katolikus hitet,\nés mindent megújítson Krisztusban.\nAdd, hogy tanítását és példáját követve\nelnyerjük a mennyei jutalmat.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
+                    "title": null
+                },
+                {
                     "short_title": "szentlecke",
                     "ref": "1Tessz 2,2b-8",
                     "teaser": "Az apostol nemcsak Isten evangéliumát, hanem saját életét is híveinek adja. ",
@@ -140,6 +145,16 @@
                     ],
                     "outro": "Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.",
                     "propria": "szentek könyörgéseiből"
+                },
+                {
+                    "short_title": "felajánló könyörgés",
+                    "text": "Urunk, Istenünk, fogadd szívesen adományainkat.\nAdd, hogy Szent X. Piusz pápa tanítását követve\ne szent titkokat őszinte hódolattal ünnepeljük,\nés hívő lélekkel fogadjuk.\nKrisztus, a mi Urunk által.",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozás utáni könyörgés",
+                    "text": "Urunk, Istenünk, Szent X. Piusz pápa emlékezetét ünnepelve\nkérünk, hogy a mennyei asztal tegyen állhatatossá a hitben\nés egyetértővé a szeretetben.\nKrisztus, a mi Urunk által.",
+                    "title": null
                 }
             ],
             "parts2cause": "(Vagy) saját olvasmányok",
@@ -189,60 +204,10 @@
                     "text": "Szatmár: A székesegyház felszentelése; ünnep."
                 },
                 {
-                    "short_title": "szentlecke",
-                    "ref": "1Tessz 2,2b-8",
-                    "teaser": "Az apostol nemcsak Isten evangéliumát, hanem saját életét is híveinek adja. ",
-                    "title": "SZENTLECKE Szent Pál apostolnak a tesszalonikai hívekhez írt első leveléből ",
-                    "text": "Testvéreim! <br>\nIstenünkben bízva, a sok nehézség ellenére is hirdetni mertük Isten evangéliumát. A mi tanításunk nem megtévesztésből vagy hamis szándékból származik, nem is csalásból, hanem úgy beszélünk, mint akit Isten alkalmasnak ítélt az evangélium hirdetésére. Nem is az embereknek akarunk tetszeni, hanem Istennek, aki szívünket vizsgálja.<br>\nAzt is tudjátok, hogy nem szoktunk hízelegni, és kapzsiság sem vezetett minket soha, Isten rá a tanúnk. Emberi elismerést sohasem kerestünk, sem a tietekét, sem másokét. És bár – mint Krisztus apostolai – követelményeket is támaszthattunk volna veletek szemben, mégis olyan gyengédek voltunk hozzátok, mint a gyermekét dajkáló anya. Annyira közel álltatok szívünkhöz, hogy nemcsak Isten evangéliumát, hanem életünket is nektek akartuk adni, annyira megszerettünk benneteket.",
-                    "ending": "Ez az Isten igéje."
-                },
-                {
-                    "short_title": "zsoltár",
-                    "ref": "Zsolt 88,2-3.4-5.21-22.25 és 27",
-                    "response": "Hadd énekeljem örökké * Urunknak irgalmas jóságát.",
-                    "responseRef": "Vö. 2. vers",
-                    "tone": null,
-                    "verses": [
-                        "A Úr irgalmáról éneklek örökkön-örökké, * hűségedet nemzedékről nemzedékre hirdeti ajkam.<br>\nÍgy szóltál: † „Irgalmam szilárdan áll mindörökké.” * Valóban, a te hűséged erős, miként a mennybolt.",
-                        "Választottammal szövetséget kötöttem, * megesküdtem szolgámnak, Dávidnak.<br>\nMegerősítem ivadékodat örökre, * és megszilárdítom trónodat nemzedékről nemzedékre.",
-                        "Kiválasztottam szolgámat, Dávidot, * szent olajommal felkentem.<br>\nBiztos támasza kezem lesz, * karom teszi őt erőssé.",
-                        "Vele lesz hűségem és kegyelmem, * magasra emelkedik feje az én nevemben.<br>\nÍgy szólít majd engem: † „Atyám vagy nékem, * Istenem és üdvöm sziklája.”"
-                    ],
-                    "alleluiaValasz": false,
-                    "text": "Válasz: <b>Hadd énekeljem örökké * Urunknak irgalmas jóságát.</b> (Vö. 2. vers.)<br>\nElőénekes: A Úr irgalmáról éneklek örökkön-örökké, * hűségedet nemzedékről nemzedékre hirdeti ajkam.<br>\nÍgy szóltál: † „Irgalmam szilárdan áll mindörökké.” * Valóban, a te hűséged erős, miként a mennybolt.<br>\nHívek: <b>Hadd énekeljem örökké * Urunknak irgalmas jóságát.</b><br>\nE: Választottammal szövetséget kötöttem, * megesküdtem szolgámnak, Dávidnak.<br>\nMegerősítem ivadékodat örökre, * és megszilárdítom trónodat nemzedékről nemzedékre.<br>\nH: <b>Hadd énekeljem örökké * Urunknak irgalmas jóságát.</b><br>\nE: Kiválasztottam szolgámat, Dávidot, * szent olajommal felkentem.<br>\nBiztos támasza kezem lesz, * karom teszi őt erőssé.<br>\nH: <b>Hadd énekeljem örökké * Urunknak irgalmas jóságát.</b><br>\nE: Vele lesz hűségem és kegyelmem, * magasra emelkedik feje az én nevemben.<br>\nÍgy szólít majd engem: † „Atyám vagy nékem, * Istenem és üdvöm sziklája.”<br>\nH: <b>Hadd énekeljem örökké * Urunknak irgalmas jóságát.</b>",
+                    "short_title": "info",
+                    "teaser": "Olvasmányok a templomszentelés évfordulójáról.",
+                    "text": "Választható olvasmányok megtalálhatóak: Szentek miseolvasmányai (2001), 555-568. o.",
                     "title": null
-                },
-                {
-                    "short_title": "alleluja",
-                    "ref": "Jn 10,14",
-                    "text": "Jézus mondja: † Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem. Jn 10,14 – 8 G. tónus.",
-                    "tone": "8 G",
-                    "teaser": "Jézus mondja: † Én vagyok a jó Pásztor. * Ismerem juhaimat, és juhaim ismernek engem.",
-                    "title": null
-                },
-                {
-                    "short_title": "evangélium",
-                    "ref": "Jn 21,15-17",
-                    "teaser": "Legeltesd bárányaimat! Legeltesd juhaimat! ",
-                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
-                    "text": "Amikor (feltámadása után egy alkalommal) Jézus megjelent tanítványainak és velük étkezett, megkérdezte Simon Pétertől: „Simon, János fia, jobban szeretsz-e engem, mint ezek?” Péter így szólt: „Igen, Uram, te tudod, hogy szeretlek!” Erre Jézus azt mondta neki: „Legeltesd bárányaimat!”<br>\nAztán újra megkérdezte tőle: „Simon, János fia, szeretsz te engem?” Ő azt felelte: „Igen, Uram, tudod, hogy szeretlek!” Erre azt mondta neki: „Legeltesd juhaimat!”<br>\nMajd harmadszor is megkérdezte tőle: „Simon, János fia, szeretsz engem?” Péter elszomorodott, hogy harmadszor is megkérdezte: „Szeretsz engem?”, és ezt válaszolta: „Uram, te mindent tudsz, azt is tudod, hogy szeretlek!” Jézus pedig ismét ezt mondta: „Legeltesd juhaimat!”",
-                    "ending": "Ezek az evangélium igéi."
-                },
-                {
-                    "short_title": "egyetemes könyörgések",
-                    "title": "32. A PÁPÁKRÓL VAGY LELKIPÁSZTOROKRÓL",
-                    "text": "Pap: Kérjük, testvéreim, Krisztus Urunkat, a jó Pásztort, hogy mutassa meg szeretetét irántunk, és hallgassa meg kéréseinket!<br>\n<br>\nLektor: 1. Urunk, te vagy a pásztorok fejedelme: ne hagyd Egyházadat szent és kiváló lelkipásztorok nélkül!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Aki nyájadat Péterre és utódaira bíztad, add, hogy N. pápánk az apostoli lelkű szent főpapok nyomdokait kövesse!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Aki jóságosan tanítod és neveled a népeket, ne engedd, hogy a világ elveszítse érzékét a lelki táplálék iránt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Aki ismered tieidet, ne engedd, hogy egy is elvesszen azok közül, akikért véredet ontottad!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
-                    "intro": "Kérjük, testvéreim, Krisztus Urunkat, a jó Pásztort, hogy mutassa meg szeretetét irántunk, és hallgassa meg kéréseinket!",
-                    "prayers": [
-                        "Urunk, te vagy a pásztorok fejedelme: ne hagyd Egyházadat szent és kiváló lelkipásztorok nélkül!",
-                        "Aki nyájadat Péterre és utódaira bíztad, add, hogy N. pápánk az apostoli lelkű szent főpapok nyomdokait kövesse!",
-                        "Aki jóságosan tanítod és neveled a népeket, ne engedd, hogy a világ elveszítse érzékét a lelki táplálék iránt!",
-                        "Aki ismered tieidet, ne engedd, hogy egy is elvesszen azok közül, akikért véredet ontottad!",
-                        "Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!",
-                        "Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!"
-                    ],
-                    "outro": "Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.",
-                    "propria": "szentek könyörgéseiből"
                 }
             ],
             "dayOfPenance": 0,

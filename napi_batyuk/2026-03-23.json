@@ -37,6 +37,17 @@
             "celebrationKey": 0,
             "readingsId": "NAB051Hetfo",
             "parts": [
+                {
+                    "short_title": "kezdőének",
+                    "ref": "Zsolt 55,2",
+                    "text": "Irgalmazz nekem, Istenem, mert rajtam taposnak,\nfolyvást szorongatnak s el akarnak nyomni.",
+                    "title": null
+                },
+                {
+                    "short_title": "könyörgés",
+                    "text": "Istenünk, a te mérhetetlen kegyelmed\ngazdagon elhalmoz minket minden áldással.\nKérünk, vezess át bennünket a régiből az új életre,\nhogy készen találj, amikor megnyitod előttünk\ndicsőséges mennyei országodat.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
+                    "title": null
+                },
                 [
                     {
                         "short_title": "olvasmány",
@@ -100,6 +111,40 @@
                         "ending": "Ezek az evangélium igéi."
                     }
                 ],
+                {
+                    "short_title": "felajánló könyörgés",
+                    "text": "Engedd, Istenünk, hogy amikor bemutatjuk a szent áldozatot,\nfelajánlhassuk neked testi vezeklésünk gyümölcseként\nlelkünk tisztaságát és örömét.\nKrisztus, a mi Urunk által.",
+                    "title": null
+                },
+                {
+                    "short_title": "prefáció",
+                    "title": "Prefáció Urunk szenvedéséről I.",
+                    "subtitle": "A megfeszített Krisztus ereje",
+                    "page": "393",
+                    "usage": "A következő prefációt Nagyböjt V. hetében, valamint a szent keresztről és Urunk szenvedéséről szóló misékben mondjuk.",
+                    "text": "Az Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\n– mi Urunk, szentséges ATyánk,\n  mindenható, örök Isten:\n<br>\n(Mert) Fiadnak üdvözítő szenvedése által\naz egész világ felismerte, milyen nagy hálával tartozunk néked:\na kereszt kimondhatatlan ereje nyilván hirdeti,\n– hogy Krisztus győzött a VIlágon,\n  és megfeszítve Úrrá lett rajta.\n<br>\n(És) Ezért mi is az összes angyalokkal és szentekkel együtt\n– Urunknak vallunk TÉged,\n  és ujjongva mondjuk: (zengjük:)"
+                },
+                [
+                    {
+                        "short_title": "áldozási ének",
+                        "cause": "Ha az Evangélium a házasságtörő nőről szólt",
+                        "ref": "Jn 8,10-11",
+                        "text": "Asszony, senki sem ítélt el? Senki sem, Uram!\nÉn sem ítéllek el. Menj, de többé ne vétkezzél!",
+                        "title": null
+                    },
+                    {
+                        "short_title": "áldozási ének",
+                        "cause": "ha más Evangélium volt",
+                        "ref": "Jn 8,12",
+                        "text": "Én vagyok a világ világossága.\nAki követ, nem jár többé sötétségben,\nhanem övé lesz az élet világossága\n– mondja az Úr.",
+                        "title": null
+                    }
+                ],
+                {
+                    "short_title": "áldozás utáni könyörgés",
+                    "text": "Urunk, Istenünk,\náldott szentséged megerősített minket.\nAdd, hogy bűneinktől újra meg újra megtisztulva\negyre közelebb jussunk hozzád Krisztus követésének útján.\nAki él és uralkodik mindörökkön-örökké.",
+                    "title": null
+                },
                 [
                     {
                         "short_title": "egyetemes könyörgések",
@@ -162,6 +207,19 @@
             "ferialReadingsId": "NAB051Hetfo",
             "readingsId": "03-23",
             "parts": [
+                {
+                    "short_title": "kezdőének",
+                    "ref": "Zsolt 55,2",
+                    "text": "Irgalmazz nekem, Istenem, mert rajtam taposnak,\nfolyvást szorongatnak s el akarnak nyomni.",
+                    "title": null,
+                    "propria": "nagyböjti idő 5. hét, hétfő"
+                },
+                {
+                    "short_title": "könyörgés",
+                    "text": "Istenünk, te Szent Turibiusz püspök apostoli gondoskodásával\nés igazságért égő buzgóságával gyarapítottad Egyházadat.\nAdd, hogy keresztény néped a hitben és az életszentségben\nfolytonosan előbbre jusson.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
+                    "title": null,
+                    "propria": "Megemlékezésül: Mongrovejói Szent Turibiusz püspök"
+                },
                 [
                     {
                         "short_title": "olvasmány",
@@ -224,7 +282,44 @@
                         "text": "Egy alkalommal Jézus így beszélt a templomban egybegyűlt zsidókhoz:<br>\n„Én vagyok a világ világossága. Aki engem követ, nem jár sötétségben, hanem övé lesz az élet világossága.”<br>\nA farizeusok erre azt mondták: „Te önmagadról tanúskodsz. Tanúbizonyságod nem érvényes.”<br>\nJézus így válaszolt: „Igaz, hogy én önmagamról tanúskodom, mégis érvényes a tanúságtételem, mert tudom, honnét jöttem és hová megyek. Ti ellenben nem tudjátok, honnét jöttem és hová megyek. Ti a test szerint ítéltek. Én nem mondok senkiről ítéletet, de ha kijelentek valamit, igaz az én állításom, mert nem vagyok egyedül, hanem én és az Atya, aki küldött engem. Márpedig a ti törvényetek azt írja, hogy két személy együttes bizonyságtétele hitelt érdemel. Bizonyságot teszek tehát magamról én, és bizonyságot tesz rólam, aki engem küldött: az Atya.”<br>\nErre megkérdezték tőle: „Hol a te Atyád?” Jézus azt felelte: „Sem engem nem ismertek, sem Atyámat. Ha ismernétek engem, Atyámat is ismernétek,”<br>\nEzeket mondta Jézus a templomkincstár mellett, amikor tanított a templomban. De senki sem fogta el, mert még nem jött el az ő órája.",
                         "ending": "Ezek az evangélium igéi."
                     }
-                ]
+                ],
+                {
+                    "short_title": "felajánló könyörgés",
+                    "text": "Engedd, Istenünk, hogy amikor bemutatjuk a szent áldozatot,\nfelajánlhassuk neked testi vezeklésünk gyümölcseként\nlelkünk tisztaságát és örömét.\nKrisztus, a mi Urunk által.",
+                    "title": null,
+                    "propria": "nagyböjti idő 5. hét, hétfő"
+                },
+                {
+                    "short_title": "prefáció",
+                    "title": "Prefáció Urunk szenvedéséről I.",
+                    "subtitle": "A megfeszített Krisztus ereje",
+                    "page": "393",
+                    "usage": "A következő prefációt Nagyböjt V. hetében, valamint a szent keresztről és Urunk szenvedéséről szóló misékben mondjuk.",
+                    "text": "Az Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\n– mi Urunk, szentséges ATyánk,\n  mindenható, örök Isten:\n<br>\n(Mert) Fiadnak üdvözítő szenvedése által\naz egész világ felismerte, milyen nagy hálával tartozunk néked:\na kereszt kimondhatatlan ereje nyilván hirdeti,\n– hogy Krisztus győzött a VIlágon,\n  és megfeszítve Úrrá lett rajta.\n<br>\n(És) Ezért mi is az összes angyalokkal és szentekkel együtt\n– Urunknak vallunk TÉged,\n  és ujjongva mondjuk: (zengjük:)",
+                    "propria": "nagyböjti idő 5. hét, hétfő"
+                },
+                [
+                    {
+                        "short_title": "áldozási ének",
+                        "cause": "Ha az Evangélium a házasságtörő nőről szólt",
+                        "ref": "Jn 8,10-11",
+                        "text": "Asszony, senki sem ítélt el? Senki sem, Uram!\nÉn sem ítéllek el. Menj, de többé ne vétkezzél!",
+                        "title": null
+                    },
+                    {
+                        "short_title": "áldozási ének",
+                        "cause": "ha más Evangélium volt",
+                        "ref": "Jn 8,12",
+                        "text": "Én vagyok a világ világossága.\nAki követ, nem jár többé sötétségben,\nhanem övé lesz az élet világossága\n– mondja az Úr.",
+                        "title": null
+                    }
+                ],
+                {
+                    "short_title": "áldozás utáni könyörgés",
+                    "text": "Urunk, Istenünk,\náldott szentséged megerősített minket.\nAdd, hogy bűneinktől újra meg újra megtisztulva\negyre közelebb jussunk hozzád Krisztus követésének útján.\nAki él és uralkodik mindörökkön-örökké.",
+                    "title": null,
+                    "propria": "nagyböjti idő 5. hét, hétfő"
+                }
             ],
             "parts2cause": "(Vagy) saját olvasmányok",
             "dayOfPenance": 0,

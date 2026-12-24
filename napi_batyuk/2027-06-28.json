@@ -100,6 +100,11 @@
             ],
             "parts2": [
                 {
+                    "short_title": "könyörgés",
+                    "text": "Istenünk, te megadtad Szent Iréneusz püspöknek,\nhogy hathatósan védelmezze\na szent tanítás igazságait és az Egyház békéjét. Közbenjárására add,\nhogy hitben és szeretetben megújulva,\nmindig nagy gonddal ápoljuk az egységet és az egyetértést.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
+                    "title": null
+                },
+                {
                     "short_title": "szentlecke",
                     "ref": "2Tim 2,22b-26",
                     "teaser": "Isten szolgája legyen mindenkihez barátságos és szelíd, ha másokat meg kell intenie. ",
@@ -170,7 +175,17 @@
                         "outro": "Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.",
                         "propria": "szentek könyörgéseiből"
                     }
-                ]
+                ],
+                {
+                    "short_title": "felajánló könyörgés",
+                    "text": "Urunk, Istenünk, szolgáljon dicsősédedre ez az áldozat,\namelyet Szent Iréneusz püspök mennyei születése napján\nörömmel felajánlunk neked.\nSegítsen minket, hogy mindig az igazságot keressük,\nés az Egyház hitét rendületlenül megtartsuk,\negységét pedig sértetlenül megőrizzük.\nKrisztus, a mi Urunk által.",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozás utáni könyörgés",
+                    "text": "Kérünk, Istenünk, hogy e szent áldozat által add\nmeg nekünk a hit növekedését,\nhogy mindazt, amit Szent Iréneusz vértanú\nhaláláig dicsőségesen megtartott,\nmi is igazán kövessük, és üdvösséget találjunk benne.\nKrisztus, a mi Urunk által.",
+                    "title": null
+                }
             ],
             "parts2cause": "(Vagy) saját olvasmányok",
             "dayOfPenance": 0,
@@ -219,77 +234,11 @@
                     "text": "Gyulafehérvár: A székesegyház felszentelése; ünnep."
                 },
                 {
-                    "short_title": "szentlecke",
-                    "ref": "2Tim 2,22b-26",
-                    "teaser": "Isten szolgája legyen mindenkihez barátságos és szelíd, ha másokat meg kell intenie. ",
-                    "title": "SZENTLECKE Szent Pál apostolnak Timóteushoz írt második leveléből ",
-                    "text": "Szeretett Fiam! <br>\nTörekedjél az igaz életre, a hitre, a szeretetre és a békességre azokkal együtt, akik tiszta szívből hívják segítségül az Urat. Térj ki az oktalan és fegyelmezetlen viták elől, hiszen tudod, hogy csak veszekedéssé fajulnak.<br>\nMárpedig az Úr szolgája ne veszekedjék, inkább legyen mindenkihez barátságos, tanításra kész és türelmes. Ellenfeleit szelíden intse, hátha megadja nekik Isten a bűnbánat kegyelmét, hogy felismerjék az igazságot – kikerüljenek az ördög kelepcéjéből, aki fogva tartja őket –, és teljesítsék az ő akaratát.",
-                    "ending": "Ez az Isten igéje."
-                },
-                {
-                    "short_title": "zsoltár",
-                    "ref": "36,3-4.5-6.30-31",
-                    "response": "Az igaz ember ajka * hirdeti a bölcsességet!",
-                    "responseRef": "Vö. 30. vers",
-                    "tone": null,
-                    "verses": [
-                        "Bízzál az Úrban és a jót cselekedd, * így lakhatsz a földeden és biztonságban élhetsz.<br>\nAz Úrban legyen örömed, * és ő teljesíti szíved vágyait.",
-                        "Bízd sorsodat az Úrra, benne remélj, * és ő gondoskodik rólad.<br>\nIgazságodat napfényre hozza, * mint a déli nap, úgy ragyog igazad.",
-                        "Bölcsességet szól az igaz ajka, * és nyelve az igazságot hirdeti.<br>\nIsten törvénye él a szívében, * nem is ingadoznak soha léptei."
-                    ],
-                    "alleluiaValasz": false,
-                    "text": "Válasz: <b>Az igaz ember ajka * hirdeti a bölcsességet!</b> (Vö. 30. vers.)<br>\nElőénekes: Bízzál az Úrban és a jót cselekedd, * így lakhatsz a földeden és biztonságban élhetsz.<br>\nAz Úrban legyen örömed, * és ő teljesíti szíved vágyait.<br>\nHívek: <b>Az igaz ember ajka * hirdeti a bölcsességet!</b><br>\nE: Bízd sorsodat az Úrra, benne remélj, * és ő gondoskodik rólad.<br>\nIgazságodat napfényre hozza, * mint a déli nap, úgy ragyog igazad.<br>\nH: <b>Az igaz ember ajka * hirdeti a bölcsességet!</b><br>\nE: Bölcsességet szól az igaz ajka, * és nyelve az igazságot hirdeti.<br>\nIsten törvénye él a szívében, * nem is ingadoznak soha léptei.<br>\nH: <b>Az igaz ember ajka * hirdeti a bölcsességet!</b>",
+                    "short_title": "info",
+                    "teaser": "Olvasmányok a templomszentelés évfordulójáról.",
+                    "text": "Választható olvasmányok megtalálhatóak: Szentek miseolvasmányai (2001), 555-568. o.",
                     "title": null
-                },
-                {
-                    "short_title": "alleluja",
-                    "ref": "Jn 15,9b.5b",
-                    "text": "Jézus mondja: † Maradjatok meg szeretetemben! * Aki bennem marad, és én őbenne, az bőséges termést hoz. Jn 15,9b.5b – 1. tónus.",
-                    "tone": "1",
-                    "teaser": "Jézus mondja: † Maradjatok meg szeretetemben! * Aki bennem marad, és én őbenne, az bőséges termést hoz.",
-                    "title": null
-                },
-                {
-                    "short_title": "evangélium",
-                    "ref": "Jn 17,20-26",
-                    "teaser": "Azt akarom, hogy ott legyenek velem, ahol én vagyok. ",
-                    "title": "† EVANGÉLIUM Szent János könyvéből\t",
-                    "text": "Az utolsó vacsorán Jézus az égre emelte szemét és így imádkozott:\n„Szent Atyám, nemcsak tanítványaimért könyörgök, hanem azokért is, akik a szavukra hinni fognak bennem.<br>\nEgy legyenek mindnyájan. Amint te, Atyám bennem vagy és én tebenned, úgy legyenek ők is mibennünk, és így elhiggye a világ, hogy te küldtél engem. Megosztottam velük a dicsőséget, amelyet nekem adtál, hogy egy legyenek, amint mi egy vagyunk: én őbennük, te énbennem, hogy így ők is teljesen egy legyenek, s megtudja a világ, hogy te küldtél engem, és szereted őket, amint engem szerettél.<br>\nAtyám! Azt akarom, hogy akiket nekem adtál, ott legyenek velem, ahol én vagyok, s lássák dicsőségemet, amelyet nekem adtál, mivel már a világ teremtése előtt szerettél.<br>\nÉn igaz Atyám! A világ nem ismert meg, de én ismerlek, s ők is megismerték, hogy te küldtél engem.<br>\nMegismertettem velük nevedet, és ezután is megismertetem, hogy a szeretet, amellyel engem szeretsz, bennük legyen, és én is őbennük legyek.”",
-                    "ending": "Ezek az evangélium igéi."
-                },
-                [
-                    {
-                        "short_title": "egyetemes könyörgések",
-                        "title": "31. A VÉRTANÚKRÓL",
-                        "text": "Pap: Imádkozzunk, testvéreim, a mi Urunkhoz, Jézus Krisztushoz, aki a vértanúk hősiessége által mutatja meg a világnak az igaz hit értékét és az áldozatvállalás magasztosságát!<br>\n<br>\nLektor: 1. Vértanúidért, akik mindhalálig hűségesek maradtak hozzád, őrizd meg népedet az igaz hitben!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Vértanúidért, akik szabad lélekkel tettek tanúságot rólad, add meg az egész világnak a lelkiismereti szabadság ajándékát!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Vértanúidért, akik téged követve keresztjüket vállalták, add, hogy az élet minden baját mi is erős lélekkel viseljük!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Vértanúidért, akik tisztára mosták lelkük köntösét szent véredben, add, hogy legyőzzük a test és a világ csábításait!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Vértanúidért, akik együtt uralkodnak veled, fogadd be (N. testvérünket és összes) halottainkat örök országodba!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Győzelmes királyunk, Jézus Krisztus! Látod, hogy nélküled mennyire gyengék vagyunk. Állj híveid mellett a megpróbáltatás idején, és add meg nekik erősítő kegyelmedet! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
-                        "intro": "Imádkozzunk, testvéreim, a mi Urunkhoz, Jézus Krisztushoz, aki a vértanúk hősiessége által mutatja meg a világnak az igaz hit értékét és az áldozatvállalás magasztosságát!",
-                        "prayers": [
-                            "Vértanúidért, akik mindhalálig hűségesek maradtak hozzád, őrizd meg népedet az igaz hitben!",
-                            "Vértanúidért, akik szabad lélekkel tettek tanúságot rólad, add meg az egész világnak a lelkiismereti szabadság ajándékát!",
-                            "Vértanúidért, akik téged követve keresztjüket vállalták, add, hogy az élet minden baját mi is erős lélekkel viseljük!",
-                            "Vértanúidért, akik tisztára mosták lelkük köntösét szent véredben, add, hogy legyőzzük a test és a világ csábításait!",
-                            "Vértanúidért, akik együtt uralkodnak veled, fogadd be (N. testvérünket és összes) halottainkat örök országodba!"
-                        ],
-                        "outro": "Győzelmes királyunk, Jézus Krisztus! Látod, hogy nélküled mennyire gyengék vagyunk. Állj híveid mellett a megpróbáltatás idején, és add meg nekik erősítő kegyelmedet! Aki élsz és uralkodol mindörökkön örökké.",
-                        "propria": "szentek könyörgéseiből"
-                    },
-                    {
-                        "short_title": "egyetemes könyörgések",
-                        "title": "32. A PÁPÁKRÓL VAGY LELKIPÁSZTOROKRÓL",
-                        "text": "Pap: Kérjük, testvéreim, Krisztus Urunkat, a jó Pásztort, hogy mutassa meg szeretetét irántunk, és hallgassa meg kéréseinket!<br>\n<br>\nLektor: 1. Urunk, te vagy a pásztorok fejedelme: ne hagyd Egyházadat szent és kiváló lelkipásztorok nélkül!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n2. Aki nyájadat Péterre és utódaira bíztad, add, hogy N. pápánk az apostoli lelkű szent főpapok nyomdokait kövesse!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n3. Aki jóságosan tanítod és neveled a népeket, ne engedd, hogy a világ elveszítse érzékét a lelki táplálék iránt!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n4. Aki ismered tieidet, ne engedd, hogy egy is elvesszen azok közül, akikért véredet ontottad!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n5. Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\n6. Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!<br>\nHívek: <i>Kérünk téged, hallgass meg minket!</i><br>\n<br>\nPap: Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.<br>\nHívek: Ámen.",
-                        "intro": "Kérjük, testvéreim, Krisztus Urunkat, a jó Pásztort, hogy mutassa meg szeretetét irántunk, és hallgassa meg kéréseinket!",
-                        "prayers": [
-                            "Urunk, te vagy a pásztorok fejedelme: ne hagyd Egyházadat szent és kiváló lelkipásztorok nélkül!",
-                            "Aki nyájadat Péterre és utódaira bíztad, add, hogy N. pápánk az apostoli lelkű szent főpapok nyomdokait kövesse!",
-                            "Aki jóságosan tanítod és neveled a népeket, ne engedd, hogy a világ elveszítse érzékét a lelki táplálék iránt!",
-                            "Aki ismered tieidet, ne engedd, hogy egy is elvesszen azok közül, akikért véredet ontottad!",
-                            "Aki válladra veszed a gyengét, és felkutatod az elveszett bárányt, erősítsd meg gyenge hitünket, és térítsd vissza magadhoz azokat, akik elhagytak téged!",
-                            "Aki életedet adtad juhaidért, öleld szent Szívedre N.-t és többi elhunyt testvérünket!"
-                        ],
-                        "outro": "Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.",
-                        "propria": "szentek könyörgéseiből"
-                    }
-                ]
+                }
             ],
             "dayOfPenance": 0,
             "gloria": "Dicsőség",

@@ -47,6 +47,17 @@
             "readingsId": "NAB003Szerda",
             "parts": [
                 {
+                    "short_title": "kezdőének",
+                    "ref": "Bölcs 11,24-25. 27",
+                    "text": "Az egész világon könyörülsz, Urunk,\nés semmit sem vetsz el abból, ami kezed műve,\neltörlöd az emberek bűneit, ha bűnbánatot tartanak,\nés irgalmas vagy hozzánk, Urunk, Istenünk.",
+                    "title": null
+                },
+                {
+                    "short_title": "könyörgés",
+                    "text": "Kérünk, Istenünk, a szent böjt elkezdése adjon erőt nekünk\nkeresztény életünk minden küzdelmére,\nhogy a bűnök ellen vívott harcainkban\naz önmegtagadás legyen biztos erőforrásunk.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
+                    "title": null
+                },
+                {
                     "short_title": "olvasmány",
                     "ref": "Joel 2,12-18",
                     "teaser": "Isten büntető ítélete gyakran buzdítás a hozzá való őszinte visszatérésre. Megtérésünk gyökeres, komoly cselekedet legyen!",
@@ -125,7 +136,41 @@
                         "outro": "Mindenható, örök Isten, irgalom Atyja! Fordulj felénk jóságosan, amikor bűnbánattal és bizalommal közeledünk hozzád, és újítsd meg kegyelmedet népedben. Krisztus, a mi Urunk által.",
                         "propria": null
                     }
-                ]
+                ],
+                {
+                    "short_title": "felajánló könyörgés",
+                    "text": "A szent Negyvennap kezdetén ünnepélyesen mutatjuk be áldozatunkat.\nSegíts, Istenünk,\nhogy szívből megtérjünk, gyakoroljuk a tevékeny szeretetet,\ntartózkodjunk a káros élvezetektől,\nés bűneinktől megtisztulva\nbuzgón ünnepeljük szent Fiad szenvedését.\nAki él és uralkodik mindörökkön-örökké.",
+                    "title": null
+                },
+                [
+                    {
+                        "short_title": "prefáció",
+                        "title": "Nagyböjti III. prefáció",
+                        "subtitle": "Az önmegtartóztatás gyümölcsei",
+                        "page": "391",
+                        "usage": "A következő prefációt Nagyböjt köznapjain és a böjti napokon mondjuk.",
+                        "text": "Az Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\n– mi Urunk, szentséges ATyánk,\n  mindenható, örök Isten:\n<br>\nTe úgy akartad, hogy önmegtagadással dicsőítsünk téged,\nbűnös vágyainkat féken tartsuk,\n– és a nélkülözőket SEgítve\n  atyai jóságodat kövessük.\n<br>\n(És) Ezért az angyalok megszámlálhatatlan seregével együtt,\n– magasztalunk TÉged\n  és hálás szívvel mondjuk: (zengjük:)"
+                    },
+                    {
+                        "short_title": "prefáció",
+                        "title": "Nagyböjti IV. prefáció",
+                        "subtitle": "A böjt gyümölcsei",
+                        "page": "392",
+                        "usage": "A következő prefációt Nagyböjt köznapjain és a böjti napokon mondjuk.",
+                        "text": "Az Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\n– mi Urunk, szentséges ATyánk,\n  mindenható, örök Isten:\n<br>\nMert testi böjtölésünkkel a bűnt fékezed,\nfölemeled a lelket,\n– szent erőt és jutalmat BŐven adsz\n  Krisztus, a mi Urunk által.\n<br>\nA te fölségedet általa dicsérik az angyalok,\nés imádják az uralkodó szellemek,\n az égi hatalmak rettegik;\na mennyei seregek, az ég erői s a boldog szeráfkórusok\n ujjongva együtt tisztelik.\nAdd, kérünk, hogy az ő szavukhoz társuljon szózatunk,\n és alázatos megvallással mondjuk: (zengjük:)"
+                    }
+                ],
+                {
+                    "short_title": "áldozási ének",
+                    "ref": "Zsolt 1,2-3",
+                    "text": "Aki éjjel-nappal az Úr törvényéről elmélkedik,\nidejében megtermi gyümölcsét.",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozás utáni könyörgés",
+                    "text": "Szentségi ajándékaid segítsenek minket, Istenünk,\nhogy neked tetsző módon böjtöljünk,\nés böjtölésünk lelkünknek is gyógyulására váljék.\nKrisztus, a mi Urunk által.",
+                    "title": null
+                }
             ],
             "dayOfPenance": 3,
             "gloria": "",
