@@ -293,8 +293,7 @@ Az ünnephez tartozó olvasmányrészek (evangélium, szentlecke, zsoltár, stb.
     `felajánló könyörgés`, `prefáció`, `áldozási ének`, `áldozás utáni könyörgés`, nagyböjtben `könyörgés a népért`) örökli a nap -
     a `propria` ilyenkor a vasárnap neve (pl. `"évközi 5. vasárnap"`). Más liturgikus
     időszakokban (advent, karácsonyi idő, nagyböjt, húsvéti idő) NEM örökölünk, mert ott a
-    köznapoknak saját miséjük van, ami még nincs meg nálunk - ezeken a napokon egyszerűen
-    hiányoznak ezek a tételek.
+    köznapoknak saját miséjük van (a karácsonyi idő köznapjaié még hiányzik).
   - **Közös hívek könyörgése**: ha az `egyetemes könyörgések` rész egy újrafelhasznált,
     számozott katalógusból való (pl. "31. A VÉRTANÚKRÓL"), nem az adott ünnepre írt egyedi
     szöveg, a `propria` értéke `"szentek könyörgéseiből"`.
@@ -423,12 +422,12 @@ szabadon választható emléknapok a köznap jelölését nem változtatják. Fo
 Ami a jelenlegi forrásból (lásd DEVELOPMENT.md "Adatforrások") még nem
 állítható elő, vagy csak részben:
 
-- **Advent, karácsonyi idő, nagyböjt és húsvéti idő köznapjainak saját
-  miséje** (kezdőének, könyörgés, felajánló és áldozás utáni könyörgés,
-  áldozási ének). Az évközi idő köznapjain ezt a hét vasárnapjáról örököljük
-  (lásd a `propria` mezőt fent), de a többi liturgikus időszakban a
-  köznapoknak saját miséjük lenne a misekönyv szerint, ami nekünk nincs
-  meg - ezeken a napokon egyszerűen hiányoznak ezek a tételek.
+- **A karácsonyi idő köznapjainak (jan. 2-tól) és az évközi 1. hétnek a
+  miséje**: a szöveg megvan (`misekonyv/hetkoznapok.json`: `KAR01…`, `KAR02…`,
+  `EVK01hetkoznap`), de a hét napja szerint, a mi olvasmányaink viszont dátum
+  szerint állnak - a generátor még nem köti össze őket. Az advent, a nagyböjt és
+  a húsvéti idő köznapjainak miséjét a régebbi misekönyvből pótoltuk
+  (`misekonyv_beolvasztas.py`).
 - **Prefáció-hivatkozás** a saját prefáció nélküli napokon (melyik
   időszaki prefáció jár).
 - **Zsoltár strukturált alakja**: az akcentusjelek, a `*` és a `†` adatként,

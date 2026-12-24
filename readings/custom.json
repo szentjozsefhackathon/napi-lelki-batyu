@@ -55,7 +55,12 @@
     "06-04": {
         "name": "Szent Quirinus (Kerény) püspök és vértanú",
         "alert": "Szombathely Egyházmegyében",
-        "parts": []
+        "parts": [
+            {
+                "short_title": "könyörgés",
+                "text": "Mindenható Istenünk, tekints gyöngeségünkre,\nés minket, akiket bűneink súlya földre nyom,\noltalmazzon vértanúdnak, Szent Quirinus püspöknek\ndicsőséges közbenjárása.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké."
+            }
+        ]
     },
     "06-08": {
         "name": "Boldog Sándor István",
@@ -90,7 +95,7 @@
         "name": "Szent Emmerám püspök és vértanú",
         "alert": "(A Nyitrai Egyházmegyében)",
         "parts": []
-    },    
+    },
     "10-03": {
         "name": "Boldog Bogdánffy Szilárd püspök és vértanú",
         "alert": "A nagyváradi egyházmegyében",
@@ -99,7 +104,7 @@
     "10-09": {
         "name": "Szent John Henry Newman áldozópap és egyháztanító",
         "parts": []
-    },    
+    },
     "10-16": {
         "name": "Szent Gaál áldozópap",
         "alert": "A szlovákiai egyházmegyékben",
@@ -119,7 +124,12 @@
     "11-28": {
         "name": "Marchiai Szent Jakab áldozópap",
         "alert": "A Szeged-Csanádi Egyházmegyében",
-        "parts": []
+        "parts": [
+            {
+                "short_title": "könyörgés",
+                "text": "Istenünk, te Marchiai Szent Jakabot\na lelkek üdvére az evangélium kiváló hirdetőjévé tetted,\nhogy a bűnösöket az erény útjára visszavezesse.\nEngedd jóságosan,\nhogy közbenjárására minden bűntől megtisztultan\nelnyerjük az örök életet.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.\n____________________\n* Ejtsd: Márkiai"
+            }
+        ]
     },
     "NAB066Szombat": {
         "igenaptarId": "NAB066Szombat",
@@ -148,6 +158,21 @@
         "igenaptarId": "HUS083v",
         "name": "Pünkösd, vigília mise",
         "parts": [
+            {
+                "short_title": "kezdőének",
+                "ref": "Róm 5,5;10,11",
+                "text": "Isten szeretete kiáradt szívünkbe\na bennünk lakó Szentlélek által, alleluja."
+            },
+            [
+                {
+                    "short_title": "könyörgés",
+                    "text": "Mindenható, örök Isten,\nrendelésed szerint ötven napon át ünnepeltük\nHúsvét szent titkát.\nAdd, hogy a világon szétszóródott sokféle nemzet\nmennyei segítségeddel közös nyelvre találjon,\nés neved megvallásában egyesüljön.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké."
+                },
+                {
+                    "short_title": "könyörgés",
+                    "text": "Mindenható Istenünk,\nadd, hogy felragyogjon fölöttünk dicsőséged fénye,\nés Szentlelked világossága bátorítsa azok szívét,\nakik kegyelmedből újjászülettek.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké."
+                }
+            ],
             [
                 {
                     "short_title": "olvasmány",
@@ -211,6 +236,23 @@
                 "title": "† EVANGÉLIUM Szent János könyvéből",
                 "text": "Az ünnep utolsó, nagy napján Jézus a templomban volt, és fennhangon hirdette: „Aki szomjazik, jöjjön hozzám, és igyék, aki hisz bennem: belsejéből, az Írás szava szerint, élő víz folyói fakadnak.”<br>\nEzt a Lélekről mondta, amelyben a benne hívők részesülnek. A Lélek ugyanis még nem jött el, mert még nem dicsőült meg Jézus.",
                 "ending": "Ezek az evangélium igéi."
+            },
+            {
+                "short_title": "felajánló könyörgés",
+                "text": "Kérünk, Istenünk, áraszd el Szentlelked áldásával\nezeket az áldozati adományokat.\nFakadjon belőlük Egyházadban a szeretet,\namely az egész világ előtt bizonyítja,\nhogy valóban megváltottál minket.\nKrisztus, a mi Urunk által."
+            },
+            {
+                "short_title": "prefáció",
+                "sharedRef": "Pünkösd szent titkáról"
+            },
+            {
+                "short_title": "áldozási ének",
+                "ref": "Jn 7,37",
+                "text": "Az ünnep utolsó napján Jézus a templomban\nhangos szóval hirdette:\nAki szomjazik, jöjjön hozzám és igyék, alleluja."
+            },
+            {
+                "short_title": "áldozás utáni könyörgés",
+                "text": "Istenünk, magunkhoz vett ajándékaid\nszüntelenül táplálják bennünk annak a Szentléleknek tüzét,\nakit az apostolokra csodálatosan kiárasztottál.\nKrisztus, a mi Urunk által."
             }
         ]
     },
@@ -218,6 +260,15 @@
         "igenaptarId": "VIG06-24",
         "name": "Vigília - Keresztelő Szent János születése",
         "parts": [
+            {
+                "short_title": "kezdőének",
+                "ref": "Lk 1,15. 14",
+                "text": "Nagy lesz ő az Úr előtt,\nmár anyja méhében a Szentlélek fogja eltölteni,\nés sokan örülnek majd születésén."
+            },
+            {
+                "short_title": "könyörgés",
+                "text": "Add, kérünk, mindenható Istenünk,\nhogy házad népe az üdvösség útján járjon,\nés Keresztelő Szent János buzdításait követve\nbiztosan eljusson az általa előre hirdetett Messiáshoz,\nJézus Krisztushoz,\nAki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké."
+            },
             {
                 "short_title": "olvasmány",
                 "ref": "Jer 1,4-10",
@@ -247,6 +298,23 @@
                 "title": "† EVANGÉLIUM Szent Lukács könyvéből",
                 "text": "Heródesnek, Júdea királyának korában élt egy Abija osztályából való Zakariás nevű pap. Felesége Áron leányai közé tartozott, s Erzsébetnek hívták. Mindketten igazak voltak az Isten előtt, szentül éltek, az Úr parancsai és rendelkezései szerint. De nem volt gyermekük, mert Erzsébet meddő volt, és már mindketten életük alkonya felé jártak.<br>\nTörtént mégis, hogy amikor Zakariás osztályának sorrendjében papi szolgálatát teljesítette az Isten színe előtt, s a papság körében hagyományos szokás szerint rá esett a sor, hogy illatáldozatot mutasson be, bement az Úr templomának szentélyébe. Az illatáldozat órájában az egész nép kint várta, és közben imádkozott.<br>\nÁm megjelent neki az Úr angyala az illatáldozat oltárának jobb oldalán. Amikor Zakariás meglátta, zavarba jött, és elfogta a félelem. Az angyal azonban így szólt hozzá: „Ne félj, Zakariás, mert imád meghallgatásra talált! Feleséged, Erzsébet, fiút szül neked, s te Jánosnak fogod nevezni. Örömödre lesz, és ujjongani fogsz rajta, és sokan örülnek majd születésén. Mert nagy lesz az Úr előtt, bort és mámorító italt nem fog inni, hanem már anyja méhében a Szentlélek fogja eltölteni. Izrael fiai közül sokat megtérít Urukhoz, Istenükhöz. Ő maga Illés szellemével és erejével előtte fog járni az Úrnak, hogy az apák szívét fiaik felé fordítsa, az engedetleneket az igazak okosságára térítse, s így a népet előkészítse az Úrnak.”",
                 "ending": "Ezek az evangélium igéi."
+            },
+            {
+                "short_title": "felajánló könyörgés",
+                "text": "Urunk, Istenünk, fogadd szívesen néped áldozati adományait,\namelyeket Keresztelő Szent János ünnepén mutatunk be előtted.\nSegíts, hogy mindennapi életünkben is megvalósítsuk azt,\namit e szentségben ünneplünk. Krisztus, a mi Urunk által."
+            },
+            {
+                "short_title": "prefáció",
+                "sharedRef": "Az Előhírnök küldetése"
+            },
+            {
+                "short_title": "áldozási ének",
+                "ref": "Lk 1,68",
+                "text": "Áldott az Úr, atyáink Istene,\nmert meglátogatta népét és megváltotta."
+            },
+            {
+                "short_title": "áldozás utáni könyörgés",
+                "text": "Urunk, Istenünk, részesültünk a szent lakomában.\nKísérjen minket Keresztelő Szent János hathatós imája,\nhogy szent Fiad, az Isten Báránya megengesztelődjék irántunk,\nés elvegye bűneinket, ahogyan a Keresztelő megjövendölte róla.\nAki él és uralkodik mindörökkön-örökké."
             }
         ]
     },
@@ -254,6 +322,14 @@
         "igenaptarId": "VIG06-29",
         "name": "Vigília - Szent Péter és Szent Pál apostolok",
         "parts": [
+            {
+                "short_title": "kezdőének",
+                "text": "Péter apostol és Pál, a nemzetek tanítója\ntanított minket a te törvényedre, Urunk."
+            },
+            {
+                "short_title": "könyörgés",
+                "text": "Urunk és Istenünk, engedd, hogy támaszra találjunk\nSzent Péter és Pál apostol közbenjárásában.\nAdd, hogy akik Egyházadnak elsőként közvetítették\nkegyelmi ajándékaidat,\nörök üdvösségünk elnyerésében is segítsenek minket.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké."
+            },
             {
                 "short_title": "olvasmány",
                 "ref": "ApCsel 3,1-10",
@@ -289,6 +365,23 @@
                 "title": "† EVANGÉLIUM Szent János könyvéből",
                 "text": "Amikor (feltámadása után egy alkalommal) Jézus megjelent tanítványainak és velük étkezett, megkérdezte Simon Pétertől: „Simon, János fia, jobban szeretsz-e engem, mint ezek?” Péter így szólt: „Igen, Uram, te tudod, hogy szeretlek.” Erre Jézus azt mondta neki: „Legeltesd bárányaimat!”<br>\nAztán újra megkérdezte tőle: „Simon, János fia, szeretsz te engem?” Ő azt felelte: „Igen, Uram, tudod, hogy szeretlek!” Erre azt mondta neki: „Legeltesd juhaimat!”<br>\nMajd harmadszor is megkérdezte tőle: „Simon, János fia, szeretsz engem?” Péter elszomorodott, hogy harmadszor is megkérdezte: „Szeretsz engem?”, és ezt válaszolta: „Uram, te mindent tudsz, azt is tudod, hogy szeretlek!” Jézus pedig ismét ezt mondta: „Legeltesd juhaimat!<br>\nBizony, bizony, mondom neked: Amikor még fiatal voltál, felövezted magad, és oda mentél, ahová akartál. De ha megöregszel, kiterjeszted karjaidat. Más fog felövezni téged, és oda visz, ahova nem akarod.” Azt jelezte e szavakkal, hogy (Péter) milyen halállal dicsőíti majd meg az Istent. Azután még hozzátette: „Kövess engem!”",
                 "ending": "Ezek az evangélium igéi."
+            },
+            {
+                "short_title": "felajánló könyörgés",
+                "text": "Urunk, Istenünk,\nSzent Péter és Szent Pál apostolok ünnepén örvendezve,\noltárodra helyezzük adományainkat,\nés kérünk,\nhogy amennyire félnünk kellene érdemtelenségünk miatt,\nannyira örvendjünk annak, hogy irgalmasan üdvözítesz minket.\nKrisztus, a mi Urunk által."
+            },
+            {
+                "short_title": "prefáció",
+                "sharedRef": "Péter és Pál kettős küldetése az Egyházban"
+            },
+            {
+                "short_title": "áldozási ének",
+                "ref": "Jn 21,15. 17",
+                "text": "Simon, János fia, jobban szeretsz engem, mint ezek?\nUram, te mindent tudsz, azt is tudod, hogy szeretlek."
+            },
+            {
+                "short_title": "áldozás utáni könyörgés",
+                "text": "Kérünk, Istenünk,\nmennyei szentségeddel erősítsd híveidet,\nakiket az apostolok tanításával megvilágosítottál.\nKrisztus, a mi Urunk által."
             }
         ]
     },
@@ -296,6 +389,14 @@
         "igenaptarId": "VIG08-15",
         "name": "Vigília - Szűz Mária mennybevétele (Nagyboldogasszony)",
         "parts": [
+            {
+                "short_title": "kezdőének",
+                "text": "Megdicsőített téged az Isten, Mária,\nfelmagasztalt ma az angyalok fölé,\nörök diadalt ülsz Krisztussal."
+            },
+            {
+                "short_title": "könyörgés",
+                "text": "Istenünk, te a mai napon\ntúláradó dicsőséggel megkoronáztad a Boldogságos Szűz Máriát,\nakit alázatosságáért tekintetre méltattál\nés abban a kegyelemben részesítettél,\nhogy egyszülött Fiad test szerint tőle szülessék.\nKözbenjárására add, hogy megváltásunk szent titka által\nelnyerjük az üdvösséget és részesüljünk dicsőségedből.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké."
+            },
             {
                 "short_title": "olvasmány",
                 "ref": "1Krón 15,3-4.15-16;16,1-2",
@@ -325,6 +426,23 @@
                 "title": "† EVANGÉLIUM Szent Lukács könyvéből",
                 "text": "Egy alkalommal, amikor Jézus tanított, felkiáltott egy asszony a tömegből: „Boldog a méh, mely hordozott téged, és az emlő, amely táplált!”<br>\nErre ő így válaszolt: „És még milyen boldogok azok, akik Isten szavát hallgatják és meg is tartják!”",
                 "ending": "Ezek az evangélium igéi."
+            },
+            {
+                "short_title": "felajánló könyörgés",
+                "text": "Kérünk, Istenünk,\nfogadd el ezt az engesztelő és dicsőítő áldozatot,\namelyet Nagyboldogasszony napján bemutatunk,\nhogy bűneinkre bocsánatot nyerjünk\nés folytonos hálaadásra buzduljunk. Krisztus,\na mi Urunk által."
+            },
+            {
+                "short_title": "prefáció",
+                "sharedRef": "A dicsőséges Mennybefelvett Szűz Mária"
+            },
+            {
+                "short_title": "áldozási ének",
+                "ref": "Vö. Lk 11,27",
+                "text": "Boldog asszony Szűz Mária:\nméhében hordozta az örök Atya Fiát."
+            },
+            {
+                "short_title": "áldozás utáni könyörgés",
+                "text": "A mennyei lakoma részesei lettünk, Urunk, Istenünk.\nAdd jóságosan,\nhogy mi, akik Isten Anyjának mennybevételét ünnepeljük,\nminden fenyegető rossztól megszabaduljunk.\nKrisztus, a mi Urunk által."
             }
         ]
     }
