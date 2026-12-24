@@ -331,7 +331,82 @@
                     "title": null
                 }
             ],
+            "propria": [
+                {
+                    "id": "KOZOS-TobbVertanu",
+                    "name": "Vértanúk miséje",
+                    "number": 1,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Vö. Mt 25,34",
+                            "text": "Jöjjetek, Atyám áldottai, vegyétek birtokba a világ kezdetétől\nnektek készített országot. Alleluja.",
+                            "propria": "Vértanúk miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Istenünk, szentjeid drága halálának emlékezetére\nfelajánljuk neked ezt az áldozatot,\namely minden vértanúság ősforrása.\nKrisztus, a mi Urunk által.",
+                            "propria": "Vértanúk miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Jel 2,7",
+                            "text": "A győztesnek az élet fájáról adok enni,\namely az Isten paradicsomában van. Alleluja.",
+                            "propria": "Vértanúk miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Szent vértanúidnak, N.-nek és N.-nek mennyei győzelmét\nisteni lakomával ünnepeltük, jóságos Atyánk.\nKönyörögve kérünk,\nadd, hogy mi, akiket az élet kenyerével tápláltál,\ngyőztesként ehessünk az élet fájáról, a paradicsomban.\nKrisztus, a mi Urunk által.",
+                            "propria": "Vértanúk miséje, 1.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-TobbVertanu",
+                    "name": "Vértanúk miséje",
+                    "number": 2,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Vö. Jel 12,11",
+                            "text": "Ezek a szentek,\nakik a Bárány véréhez hűségesek maradtak a győzelemig,\nszeretetükben mindent feledni tudtak a halálig;\nezért Krisztus örök királyi méltóságában részesültek. Alleluja.",
+                            "propria": "Vértanúk miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Istenünk,\ntekints jóságos szemmel áldozati adományainkra,\nés szenteld meg azokat a Szentlélek áldásával.\nKérünk, alakítsd ki általuk szívünkben azt az erős szeretetet,\namellyel szent vértanúid, N. és N.\nminden testi kínt legyőztek.\nKrisztus, a mi Urunk által.",
+                            "propria": "Vértanúk miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "2 Tim 2,11-12",
+                            "text": "Ha Krisztussal együtt meghaltunk, vele együtt élni is fogunk;\nha szenvedéséből részt vállalunk, részünk lesz dicsőségében is.",
+                            "propria": "Vértanúk miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "A közös kenyér tápláló erejével megújítottad életünket,\nIstenünk. Szent N. és N. emléknapján könyörögve kérünk,\nerősíts meg szereteted hűségében,\nés add, hogy a feltámadt Krisztus új élete\nteljesen kibontakozzék bennünk.\nKrisztus, a mi Urunk által.",
+                            "propria": "Vértanúk miséje, 2.",
+                            "title": null
+                        }
+                    ]
+                }
+            ],
             "parts2": [
+                {
+                    "short_title": "kezdőének",
+                    "ref": "Vö. Mt 25,34",
+                    "text": "Jöjjetek, Atyám áldottai, vegyétek birtokba a világ kezdetétől\nnektek készített országot. Alleluja.",
+                    "propria": "Vértanúk miséje, 1.",
+                    "title": null
+                },
                 {
                     "short_title": "könyörgés",
                     "text": "Mindenható Istenünk,\nmost megemlékezünk Szent Néreusz és Szent Achilleusz vértanúk\nbátor hitvallásáról.\nAdd éreznünk,\nhogy áldott közbenjárásukkal segítenek minket.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
@@ -390,6 +465,25 @@
                     ],
                     "outro": "Győzelmes királyunk, Jézus Krisztus! Látod, hogy nélküled mennyire gyengék vagyunk. Állj híveid mellett a megpróbáltatás idején, és add meg nekik erősítő kegyelmedet! Aki élsz és uralkodol mindörökkön örökké.",
                     "propria": "szentek könyörgéseiből"
+                },
+                {
+                    "short_title": "felajánló könyörgés",
+                    "text": "Istenünk, szentjeid drága halálának emlékezetére\nfelajánljuk neked ezt az áldozatot,\namely minden vértanúság ősforrása.\nKrisztus, a mi Urunk által.",
+                    "propria": "Vértanúk miséje, 1.",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozási ének",
+                    "ref": "Jel 2,7",
+                    "text": "A győztesnek az élet fájáról adok enni,\namely az Isten paradicsomában van. Alleluja.",
+                    "propria": "Vértanúk miséje, 1.",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozás utáni könyörgés",
+                    "text": "Szent vértanúidnak, N.-nek és N.-nek mennyei győzelmét\nisteni lakomával ünnepeltük, jóságos Atyánk.\nKönyörögve kérünk,\nadd, hogy mi, akiket az élet kenyerével tápláltál,\ngyőztesként ehessünk az élet fájáról, a paradicsomban.\nKrisztus, a mi Urunk által.",
+                    "propria": "Vértanúk miséje, 1.",
+                    "title": null
                 }
             ],
             "parts2cause": "(Vagy) saját olvasmányok",
@@ -536,7 +630,49 @@
                     "title": null
                 }
             ],
+            "propria": [
+                {
+                    "id": "KOZOS-EgyVertanu",
+                    "name": "Egy vértanú miséje",
+                    "number": null,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Vö. 4 Ezdr 2,35",
+                            "text": "Szentjeidet, Urunk, örök világosságod világába vezetted;\növék a boldog örökkévalóság. Alleluja.",
+                            "propria": "Egy vértanú miséje",
+                            "title": null
+                        },
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Fölséges Istenünk,\nfogadd el dicsőítő és engesztelő áldozatunkat,\namelyet Szent Pongrác vértanúd ünnepén bemutatunk neked,\nhogy ez az áldozat valóban szerezze meg nekünk bocsánatodat,\nés örök hálát fakasszon szívünkben.\nKrisztus, a mi Urunk által.",
+                            "propria": "Egy vértanú miséje",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Jn 12,24-25",
+                            "text": "Ha a búzaszem nem hull a földbe és meg nem hal, egyedül marad;\nde ha meghal, bőséges termést hoz. Alleluja.",
+                            "propria": "Egy vértanú miséje",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "A mai ünnepet örömmel megülve\nrészesültünk mennyei ajándékaidban, Istenünk.\nAdd meg, kérünk, hogy mi,\nakik ezzel az áldozati lakomával Fiad halálát hirdetjük,\na szent vértanúkkal együtt\nFiad dicsőséges feltámadásának is részesei lehessünk.\nAki él és uralkodik mindörökkön-örökké.",
+                            "propria": "Egy vértanú miséje",
+                            "title": null
+                        }
+                    ]
+                }
+            ],
             "parts2": [
+                {
+                    "short_title": "kezdőének",
+                    "ref": "Vö. 4 Ezdr 2,35",
+                    "text": "Szentjeidet, Urunk, örök világosságod világába vezetted;\növék a boldog örökkévalóság. Alleluja.",
+                    "propria": "Egy vértanú miséje",
+                    "title": null
+                },
                 {
                     "short_title": "könyörgés",
                     "text": "Add, Istenünk, hogy Egyházad\nSzent Pongrác vértanú támogatásában bizakodva örvendjen,\nés dicsőséges közbenjárása révén\na te odaadó szolgálatodban kitartson.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
@@ -597,6 +733,25 @@
                     ],
                     "outro": "Győzelmes királyunk, Jézus Krisztus! Látod, hogy nélküled mennyire gyengék vagyunk. Állj híveid mellett a megpróbáltatás idején, és add meg nekik erősítő kegyelmedet! Aki élsz és uralkodol mindörökkön örökké.",
                     "propria": "szentek könyörgéseiből"
+                },
+                {
+                    "short_title": "felajánló könyörgés",
+                    "text": "Fölséges Istenünk,\nfogadd el dicsőítő és engesztelő áldozatunkat,\namelyet Szent Pongrác vértanúd ünnepén bemutatunk neked,\nhogy ez az áldozat valóban szerezze meg nekünk bocsánatodat,\nés örök hálát fakasszon szívünkben.\nKrisztus, a mi Urunk által.",
+                    "propria": "Egy vértanú miséje",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozási ének",
+                    "ref": "Jn 12,24-25",
+                    "text": "Ha a búzaszem nem hull a földbe és meg nem hal, egyedül marad;\nde ha meghal, bőséges termést hoz. Alleluja.",
+                    "propria": "Egy vértanú miséje",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozás utáni könyörgés",
+                    "text": "A mai ünnepet örömmel megülve\nrészesültünk mennyei ajándékaidban, Istenünk.\nAdd meg, kérünk, hogy mi,\nakik ezzel az áldozati lakomával Fiad halálát hirdetjük,\na szent vértanúkkal együtt\nFiad dicsőséges feltámadásának is részesei lehessünk.\nAki él és uralkodik mindörökkön-örökké.",
+                    "propria": "Egy vértanú miséje",
+                    "title": null
                 }
             ],
             "parts2cause": "(Vagy) saját olvasmányok",

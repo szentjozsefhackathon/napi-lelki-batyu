@@ -87,7 +87,97 @@
                     "ending": "Ezek az evangélium igéi."
                 }
             ],
+            "propria": [
+                {
+                    "id": "KOZOS-EgyVertanu",
+                    "name": "Egy vértanú miséje",
+                    "number": 1,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "text": "Ez a szent halálig küzdött Istenének törvényéért,\nnem félt a gonoszok szavától,\nmert életének alapja szilárd kőszikla volt.",
+                            "propria": "Egy vértanú miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Mt 16,24",
+                            "text": "Aki követni akar, tagadja meg magát,\nvegye fel keresztjét és kövessen – mondja az Úr.",
+                            "propria": "Egy vértanú miséje, 1.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-EgyVertanu",
+                    "name": "Egy vértanú miséje",
+                    "number": 2,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "text": "Ez az igaz tanú, akinek Krisztus nevéért vérét ontották,\nnem félt a bírák fenyegető szavától,\nés elnyerte a mennyei koronát.",
+                            "propria": "Egy vértanú miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Jn 15,5",
+                            "text": "Én vagyok az igaz szőlőtő, ti a szőlővesszők, mondja az Úr;\naki bennem marad, és én őbenne, az bő termést hoz.",
+                            "propria": "Egy vértanú miséje, 2.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Puspokok",
+                    "name": "Püspökök miséje",
+                    "number": 1,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Ez 34,11. 23-24",
+                            "text": "Gondot viselek juhaimra, mondja az Úr,\nés pásztort támasztok közöttük, hogy legeltesse őket:\nén, az Úr leszek Istenük.",
+                            "propria": "Püspökök miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Jn 15,16",
+                            "text": "Nem ti választottatok engem, mondja az Úr,\nhanem én választottalak titeket.\nArra rendeltelek, hogy elmenjetek, termést hozzatok,\nés termésetek maradandó legyen.",
+                            "propria": "Püspökök miséje, 1.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Puspokok",
+                    "name": "Püspökök miséje",
+                    "number": 2,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "1 Sám 2,35",
+                            "text": "Hűséges papot támasztok magamnak – mondja az Úr,\nő majd mindent szívem szerint tesz, ahogyan kívánom.",
+                            "propria": "Püspökök miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Jn 10,10",
+                            "text": "Azért jöttem, hogy életük legyen,\nés bővebben legyen – mondja az Úr.",
+                            "propria": "Püspökök miséje, 2.",
+                            "title": null
+                        }
+                    ]
+                }
+            ],
             "parts2": [
+                {
+                    "short_title": "kezdőének",
+                    "text": "Ez a szent halálig küzdött Istenének törvényéért,\nnem félt a gonoszok szavától,\nmert életének alapja szilárd kőszikla volt.",
+                    "propria": "Egy vértanú miséje, 1.",
+                    "title": null
+                },
                 {
                     "short_title": "könyörgés",
                     "text": "Urunk, Istenünk,\nadd, hogy elevenen munkálkodjék Egyházadban a Szentlélek,\nakivel betelve Szent Jozafát püspök\néletét adta övéiért.\nKözbenjárására erősíts meg minket is Szentlelkeddel,\nhogy készséggel adjuk akár életünket is testvéreinkért.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
@@ -168,6 +258,13 @@
                 {
                     "short_title": "felajánló könyörgés",
                     "text": "Jóságos Istenünk, add áldásodat felajánlott adományainkra,\nés erősíts meg minket abban a hitben,\namelyet Szent Jozafát püspök vére hullásával megpecsételt.\nKrisztus, a mi Urunk által.",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozási ének",
+                    "ref": "Mt 16,24",
+                    "text": "Aki követni akar, tagadja meg magát,\nvegye fel keresztjét és kövessen – mondja az Úr.",
+                    "propria": "Egy vértanú miséje, 1.",
                     "title": null
                 },
                 {

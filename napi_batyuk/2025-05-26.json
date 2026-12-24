@@ -156,7 +156,139 @@
                     "title": null
                 }
             ],
+            "propria": [
+                {
+                    "id": "KOZOS-Lelkipasztorok",
+                    "name": "Lelkipásztorok miséje",
+                    "number": 1,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Lk 4,18",
+                            "text": "Az Úr lelke rajtam, kiválasztott és megjelölt engem,\nő küldött, hogy az üdvösség örömhírét vigyem a szegényeknek,\nés meggyógyítsam a megtört szívűeket.",
+                            "propria": "Lelkipásztorok miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Mt 28,20",
+                            "text": "Íme, én veletek vagyok mindennap,\na világ végezetéig – mondja az Úr.",
+                            "propria": "Lelkipásztorok miséje, 1.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Lelkipasztorok",
+                    "name": "Lelkipásztorok miséje",
+                    "number": 2,
+                    "parts": [
+                        [
+                            {
+                                "short_title": "kezdőének",
+                                "ref": "Jer 3. 15",
+                                "text": "Szívem szerint való pásztorokat adok nektek;\nmajd az igaz tudomány és tanítás forrásához vezetnek titeket.",
+                                "propria": "Lelkipásztorok miséje, 2.",
+                                "title": null
+                            },
+                            {
+                                "short_title": "kezdőének",
+                                "ref": "Dán 3,84. 87",
+                                "text": "Isten papjai áldjátok az Urat,\nszentek és alázatos szívűek, dicsérjétek őt.",
+                                "propria": "Lelkipásztorok miséje, 2.",
+                                "title": null
+                            }
+                        ],
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Mt 20,28",
+                            "text": "Az Emberfia nem azért jött, hogy neki szolgáljanak,\nhanem hogy ő szolgáljon másoknak, és odaadja életét,\nváltságul sokakért.",
+                            "propria": "Lelkipásztorok miséje, 2.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Lelkipasztorok",
+                    "name": "Lelkipásztorok miséje",
+                    "number": 3,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Zsolt 131,9",
+                            "text": "Igazságba öltözzenek papjaid, Urunk,\nés szentjeid ujjongjanak!",
+                            "propria": "Lelkipásztorok miséje, 3.",
+                            "title": null
+                        },
+                        [
+                            {
+                                "short_title": "áldozási ének",
+                                "ref": "Mt 24,46-47",
+                                "text": "Boldog a szolga, akit ébren talál az érkező Úr,\nbizony mondom nektek, rábízza mindenét.",
+                                "propria": "Lelkipásztorok miséje, 3.",
+                                "title": null
+                            },
+                            {
+                                "short_title": "áldozási ének",
+                                "ref": "Lk 12,42",
+                                "text": "Ez a hűséges és okos szolga,\nakit házanépe fölé rendelt az Úr,\nhogy bőven adjon nekik kenyeret a maga idejében.",
+                                "propria": "Lelkipásztorok miséje, 3.",
+                                "title": null
+                            }
+                        ]
+                    ]
+                },
+                {
+                    "id": "KOZOS-Szerzetesek",
+                    "name": "Szerzetesek miséje",
+                    "number": 1,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Zsolt 15,5-6",
+                            "text": "Az Úr az én örökrészem és kelyhem;\nte irányítod, Uram, sorsomat.\nA mérőzsinór értékes részt juttatott nekem,\nvalóban pompás az én örökrészem.",
+                            "propria": "Szerzetesek miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Vö. Mt 19,27-29",
+                            "text": "Bizony mondom nektek, hogy ti, akik mindent elhagytatok,\nés követtetek engem, százszoros jutalomban részesültök\nés megkapjátok az örök életet.",
+                            "propria": "Szerzetesek miséje, 1.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Szerzetesek",
+                    "name": "Szerzetesek miséje",
+                    "number": 2,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Vö. Zsolt 23,5-6",
+                            "text": "Ezek azok a szentek, akiket megáldott az Úr,\nés kegyelmével elhalmozott az üdvözítő Isten,\nmert ők az istenkeresők nemzedéke.",
+                            "propria": "Szerzetesek miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Zsolt 33,9",
+                            "text": "Ízleljétek és lássátok, mily édes az Úr,\nboldog az az ember, aki benne bízik.",
+                            "propria": "Szerzetesek miséje, 2.",
+                            "title": null
+                        }
+                    ]
+                }
+            ],
             "parts2": [
+                {
+                    "short_title": "kezdőének",
+                    "ref": "Lk 4,18",
+                    "text": "Az Úr lelke rajtam, kiválasztott és megjelölt engem,\nő küldött, hogy az üdvösség örömhírét vigyem a szegényeknek,\nés meggyógyítsam a megtört szívűeket.",
+                    "propria": "Lelkipásztorok miséje, 1.",
+                    "title": null
+                },
                 {
                     "short_title": "könyörgés",
                     "text": "Istenünk, te mindenkor az életszentség dicsőségével\ntünteted ki hűséges szolgáidat.\nGyújtsd lángra bennünk is a Szentlélek tüzét,\namely Néri Szent Fülöp szívét oly csodálatosan áthatotta.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
@@ -222,6 +354,13 @@
                 {
                     "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk, felajánljuk neked a dicsérő áldozatot,\nés kérve kérünk,\nhogy Néri Szent Fülöp példájára\nmindig vidáman és készséges lélekkel szolgáljuk\nneved dicsőségét és felebarátaink javát.\nKrisztus, a mi Urunk által.",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozási ének",
+                    "ref": "Mt 28,20",
+                    "text": "Íme, én veletek vagyok mindennap,\na világ végezetéig – mondja az Úr.",
+                    "propria": "Lelkipásztorok miséje, 1.",
                     "title": null
                 },
                 {

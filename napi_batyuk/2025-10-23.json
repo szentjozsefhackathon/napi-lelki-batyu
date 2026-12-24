@@ -83,7 +83,86 @@
                     "ending": "Ezek az evangélium igéi."
                 }
             ],
+            "propria": [
+                {
+                    "id": "KOZOS-Hithirdetok",
+                    "name": "Hithirdetők miséje",
+                    "number": 1,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "text": "Ezek a szent férfiak, akik Isten barátai lettek,\nés Isten igazságának hirdetése által\nszereztek dicsőséget maguknak.",
+                            "propria": "Hithirdetők miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Ez 34,15",
+                            "text": "Magam legeltetem juhaimat,\nés nyugodt pihenőre vezetem őket – mondja az Úr.",
+                            "propria": "Hithirdetők miséje, 1.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Hithirdetok",
+                    "name": "Hithirdetők miséje",
+                    "number": 2,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Iz 52,7",
+                            "text": "Milyen nagy öröm, hogy közeledik már a hegyekből\na béke hírnöke, az áldás követe, üdvösségünk hirdetője.",
+                            "propria": "Hithirdetők miséje, 2.",
+                            "title": null
+                        },
+                        [
+                            {
+                                "short_title": "áldozási ének",
+                                "ref": "Mk 16,15, Mt 28,20",
+                                "text": "Menjetek a földkerekség minden tájára,\nhirdessétek az Evangéliumot,\nés én veletek vagyok mindennap – mondja az Úr.",
+                                "propria": "Hithirdetők miséje, 2.",
+                                "title": null
+                            },
+                            {
+                                "short_title": "áldozási ének",
+                                "ref": "Jn 15,4-5",
+                                "text": "Maradjatok bennem, és én bennetek – mondja az Úr.\nAki bennem marad, és én őbenne, az bő termést hoz.",
+                                "propria": "Hithirdetők miséje, 2.",
+                                "title": null
+                            }
+                        ]
+                    ]
+                },
+                {
+                    "id": "KOZOS-Hithirdetok",
+                    "name": "Hithirdetők miséje",
+                    "number": 3,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Zsolt 95,3-4",
+                            "text": "Hirdessétek a pogányok között Isten dicsőségét,\nminden nép előtt az ő nagy tetteit,\nmert nagy az Úr és minden dicséretre méltó.",
+                            "propria": "Hithirdetők miséje, 3.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Vö. Lk 10. 1. 9",
+                            "text": "Az Úr elküldte tanítványait, hogy hirdessék a népeknek:\nelközelgett hozzátok az Isten országa.",
+                            "propria": "Hithirdetők miséje, 3.",
+                            "title": null
+                        }
+                    ]
+                }
+            ],
             "parts2": [
+                {
+                    "short_title": "kezdőének",
+                    "text": "Ezek a szent férfiak, akik Isten barátai lettek,\nés Isten igazságának hirdetése által\nszereztek dicsőséget maguknak.",
+                    "propria": "Hithirdetők miséje, 1.",
+                    "title": null
+                },
                 {
                     "short_title": "könyörgés",
                     "text": "Istenünk, te Kapisztrán Szent Jánost küldted\nszorongattatásban élő híveid megerősítésére.\nAdd, hogy oltalmad alatt biztonságban éljünk,\nés őrizd meg Egyházadat szüntelen békében.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
@@ -147,6 +226,13 @@
                 {
                     "short_title": "felajánló könyörgés",
                     "text": "Istenünk, tekints megengesztelődve áldozati adományunkra,\namelyet ma felajánlunk.\nKapisztrán Szent János áldozópap közbenjárására add,\nhogy ellenségeink cselvetései között szilárdan helytálljunk.\nKrisztus, a mi Urunk által.",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozási ének",
+                    "ref": "Ez 34,15",
+                    "text": "Magam legeltetem juhaimat,\nés nyugodt pihenőre vezetem őket – mondja az Úr.",
+                    "propria": "Hithirdetők miséje, 1.",
                     "title": null
                 },
                 {
@@ -202,6 +288,12 @@
                     "text": "Katonai Ordinariátus: Kapisztrán Szent János áldozópap, az Ordinariátus védőszentje; főünnep."
                 },
                 {
+                    "short_title": "kezdőének",
+                    "text": "Ezek a szent férfiak, akik Isten barátai lettek,\nés Isten igazságának hirdetése által\nszereztek dicsőséget maguknak.",
+                    "propria": "Hithirdetők miséje, 1.",
+                    "title": null
+                },
+                {
                     "short_title": "könyörgés",
                     "text": "Istenünk, te Kapisztrán Szent Jánost küldted\nszorongattatásban élő híveid megerősítésére.\nAdd, hogy oltalmad alatt biztonságban éljünk,\nés őrizd meg Egyházadat szüntelen békében.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
                     "title": null
@@ -267,9 +359,89 @@
                     "title": null
                 },
                 {
+                    "short_title": "áldozási ének",
+                    "ref": "Ez 34,15",
+                    "text": "Magam legeltetem juhaimat,\nés nyugodt pihenőre vezetem őket – mondja az Úr.",
+                    "propria": "Hithirdetők miséje, 1.",
+                    "title": null
+                },
+                {
                     "short_title": "áldozás utáni könyörgés",
                     "text": "Mindenható Istenünk,\nte mennyei étellel és itallal tápláltál minket.\nKapisztrán Szent János áldozópap közbenjárására\nvédelmezz minket minden ellenségtől,\nés őrizd Egyházadat szüntelen békében.\nKrisztus, a mi Urunk által.",
                     "title": null
+                }
+            ],
+            "propria": [
+                {
+                    "id": "KOZOS-Hithirdetok",
+                    "name": "Hithirdetők miséje",
+                    "number": 1,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "text": "Ezek a szent férfiak, akik Isten barátai lettek,\nés Isten igazságának hirdetése által\nszereztek dicsőséget maguknak.",
+                            "propria": "Hithirdetők miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Ez 34,15",
+                            "text": "Magam legeltetem juhaimat,\nés nyugodt pihenőre vezetem őket – mondja az Úr.",
+                            "propria": "Hithirdetők miséje, 1.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Hithirdetok",
+                    "name": "Hithirdetők miséje",
+                    "number": 2,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Iz 52,7",
+                            "text": "Milyen nagy öröm, hogy közeledik már a hegyekből\na béke hírnöke, az áldás követe, üdvösségünk hirdetője.",
+                            "propria": "Hithirdetők miséje, 2.",
+                            "title": null
+                        },
+                        [
+                            {
+                                "short_title": "áldozási ének",
+                                "ref": "Mk 16,15, Mt 28,20",
+                                "text": "Menjetek a földkerekség minden tájára,\nhirdessétek az Evangéliumot,\nés én veletek vagyok mindennap – mondja az Úr.",
+                                "propria": "Hithirdetők miséje, 2.",
+                                "title": null
+                            },
+                            {
+                                "short_title": "áldozási ének",
+                                "ref": "Jn 15,4-5",
+                                "text": "Maradjatok bennem, és én bennetek – mondja az Úr.\nAki bennem marad, és én őbenne, az bő termést hoz.",
+                                "propria": "Hithirdetők miséje, 2.",
+                                "title": null
+                            }
+                        ]
+                    ]
+                },
+                {
+                    "id": "KOZOS-Hithirdetok",
+                    "name": "Hithirdetők miséje",
+                    "number": 3,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Zsolt 95,3-4",
+                            "text": "Hirdessétek a pogányok között Isten dicsőségét,\nminden nép előtt az ő nagy tetteit,\nmert nagy az Úr és minden dicséretre méltó.",
+                            "propria": "Hithirdetők miséje, 3.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Vö. Lk 10. 1. 9",
+                            "text": "Az Úr elküldte tanítványait, hogy hirdessék a népeknek:\nelközelgett hozzátok az Isten országa.",
+                            "propria": "Hithirdetők miséje, 3.",
+                            "title": null
+                        }
+                    ]
                 }
             ],
             "dayOfPenance": 0,

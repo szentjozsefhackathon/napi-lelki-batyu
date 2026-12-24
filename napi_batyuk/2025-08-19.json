@@ -93,7 +93,127 @@
                     "ending": "Ezek az evangélium igéi."
                 }
             ],
+            "propria": [
+                {
+                    "id": "KOZOS-Egyhaztanitok",
+                    "name": "Egyháztanítók miséje",
+                    "number": 1,
+                    "parts": [
+                        [
+                            {
+                                "short_title": "kezdőének",
+                                "ref": "Sir 15,5",
+                                "text": "Szólásra nyitotta ajkát az Egyházban,\na bölcsesség és az értelem lelkével töltötte be őt az Úr,\na dicsőség ruháját adta rá.",
+                                "propria": "Egyháztanítók miséje, 1.",
+                                "title": null
+                            },
+                            {
+                                "short_title": "kezdőének",
+                                "ref": "Zsolt 36,30-31",
+                                "text": "Az igaz ember bölcsességet beszél,\nnyelve helyesen szól, szívében Isten törvénye lakik.",
+                                "propria": "Egyháztanítók miséje, 1.",
+                                "title": null
+                            }
+                        ],
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Lk 12,42",
+                            "text": "Ez a hűséges és okos szolga,\nakit háza népe fölé rendelt az Úr,\nhogy bőven adjon nekik kenyeret a maga idejében.",
+                            "propria": "Egyháztanítók miséje, 1.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Egyhaztanitok",
+                    "name": "Egyháztanítók miséje",
+                    "number": 2,
+                    "parts": [
+                        [
+                            {
+                                "short_title": "kezdőének",
+                                "ref": "Dán 12,3",
+                                "text": "Az Isten igazságaiban jártas emberek\nragyogni fognak, mint a fénylő égbolt,\ns akik igazságra tanítottak sokakat,\ntündökölnek örökkön-örökké, miként a csillagok.",
+                                "propria": "Egyháztanítók miséje, 2.",
+                                "title": null
+                            },
+                            {
+                                "short_title": "kezdőének",
+                                "ref": "Vö. Sir 44,15. 14",
+                                "text": "A szentek bölcsességének híre szájról szájra jár a nemzetek között,\ndicséretüket zengi az Egyház, nevük él mindörökké.",
+                                "propria": "Egyháztanítók miséje, 2.",
+                                "title": null
+                            }
+                        ],
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "1 Kor 1,23-24",
+                            "text": "A megfeszített Krisztust hirdetjük,\nKrisztust, Isten erejét, Isten bölcsességét.",
+                            "propria": "Egyháztanítók miséje, 2.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Szerzetesek",
+                    "name": "Szerzetesek miséje",
+                    "number": 1,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Zsolt 15,5-6",
+                            "text": "Az Úr az én örökrészem és kelyhem;\nte irányítod, Uram, sorsomat.\nA mérőzsinór értékes részt juttatott nekem,\nvalóban pompás az én örökrészem.",
+                            "propria": "Szerzetesek miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Vö. Mt 19,27-29",
+                            "text": "Bizony mondom nektek, hogy ti, akik mindent elhagytatok,\nés követtetek engem, százszoros jutalomban részesültök\nés megkapjátok az örök életet.",
+                            "propria": "Szerzetesek miséje, 1.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Szerzetesek",
+                    "name": "Szerzetesek miséje",
+                    "number": 2,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Vö. Zsolt 23,5-6",
+                            "text": "Ezek azok a szentek, akiket megáldott az Úr,\nés kegyelmével elhalmozott az üdvözítő Isten,\nmert ők az istenkeresők nemzedéke.",
+                            "propria": "Szerzetesek miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Zsolt 33,9",
+                            "text": "Ízleljétek és lássátok, mily édes az Úr,\nboldog az az ember, aki benne bízik.",
+                            "propria": "Szerzetesek miséje, 2.",
+                            "title": null
+                        }
+                    ]
+                }
+            ],
             "parts2": [
+                [
+                    {
+                        "short_title": "kezdőének",
+                        "ref": "Sir 15,5",
+                        "text": "Szólásra nyitotta ajkát az Egyházban,\na bölcsesség és az értelem lelkével töltötte be őt az Úr,\na dicsőség ruháját adta rá.",
+                        "propria": "Egyháztanítók miséje, 1.",
+                        "title": null
+                    },
+                    {
+                        "short_title": "kezdőének",
+                        "ref": "Zsolt 36,30-31",
+                        "text": "Az igaz ember bölcsességet beszél,\nnyelve helyesen szól, szívében Isten törvénye lakik.",
+                        "propria": "Egyháztanítók miséje, 1.",
+                        "title": null
+                    }
+                ],
                 {
                     "short_title": "könyörgés",
                     "text": "Istenünk, te Szent Bernát apát lelkében\nfelszítottad a házadért való buzgóságot,\nhogy lángoljon és világítson Egyházadban.\nKözbenjárására add, hogy lelkülete buzdítson minket,\nés mindig a világosság fiaiként éljünk.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
@@ -157,6 +277,13 @@
                 {
                     "short_title": "felajánló könyörgés",
                     "text": "Fölséges Istenünk,\nfelajánljuk neked az egység és a béke áldozatát\nSzent Bernát apát ünnepén,\naki tündöklő szavával és életével\nállhatatosan munkálkodott azon,\nhogy Egyházadban az egyetértés fennmaradjon.\nKrisztus, a mi Urunk által.",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozási ének",
+                    "ref": "Lk 12,42",
+                    "text": "Ez a hűséges és okos szolga,\nakit háza népe fölé rendelt az Úr,\nhogy bőven adjon nekik kenyeret a maga idejében.",
+                    "propria": "Egyháztanítók miséje, 1.",
                     "title": null
                 },
                 {

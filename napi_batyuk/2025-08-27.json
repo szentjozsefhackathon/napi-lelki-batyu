@@ -83,7 +83,82 @@
                     "ending": "Ezek az evangélium igéi."
                 }
             ],
+            "propria": [
+                {
+                    "id": "KOZOS-SzentAsszonyok",
+                    "name": "Szent asszonyok miséje",
+                    "number": 1,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Vö. Péld 31,30. 28",
+                            "text": "Az istenfélő asszonyt mindenki dicséri;\nfiai boldognak hirdetik,\nés férje dicsekedve emlegeti.",
+                            "propria": "Szent asszonyok miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Istenünk, felajánljuk neked áldozati adományainkat\nSzent Mónika emlékezetének napján.\nKönyörögve kérünk: szerezzen számunkra ez az áldozat\nbocsánatot és békét.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szent asszonyok miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Mt 13,45-46",
+                            "text": "A mennyek országa hasonlít a kereskedőhöz,\naki igazgyöngyöt keresett.\nAmikor egy nagyon értékeset talált,\nfogta magát, eladta mindenét, amije csak volt és megvette azt.",
+                            "propria": "Szent asszonyok miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Mindenható Istenünk,\nma, Szent Mónika ünnepén ( emléknapján)\nmennyei szentséged kegyelmével világosítsd meg szívünket,\nés szítsd föl bennünk a szeretet tüzét,\nhogy szent vágyaktól ösztönözve\negyre több jót cselekedjünk.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szent asszonyok miséje, 1.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-SzentAsszonyok",
+                    "name": "Szent asszonyok miséje",
+                    "number": 2,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Vö. Péld 14,1-2",
+                            "text": "Íme, az okos asszony: felépítette házát,\nigaz úton járt, mert az istenfélelem vezette.",
+                            "propria": "Szent asszonyok miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Istenünk, fogadd szívesen néped áldozatát,\nhogy amit Szent N.-re emlékezve\náhítatos lélekkel ünneplünk, annak üdvös hasznát érezzük.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szent asszonyok miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Mt 12,50",
+                            "text": "Aki teljesíti mennyei Atyám akaratát,\naz nekem mind testvérem, nővérem és anyám – mondja az Úr.",
+                            "propria": "Szent asszonyok miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Istenünk, te Szent Mónika ünnepén (emléknapján)\nmennyei ajándékokban részesítettél minket.\nAdd, kérünk, hogy hatásukra megtisztuljunk,\nés segítségükkel új erőre kapjunk.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szent asszonyok miséje, 2.",
+                            "title": null
+                        }
+                    ]
+                }
+            ],
             "parts2": [
+                {
+                    "short_title": "kezdőének",
+                    "ref": "Vö. Péld 31,30. 28",
+                    "text": "Az istenfélő asszonyt mindenki dicséri;\nfiai boldognak hirdetik,\nés férje dicsekedve emlegeti.",
+                    "propria": "Szent asszonyok miséje, 1.",
+                    "title": null
+                },
                 {
                     "short_title": "könyörgés",
                     "text": "Irgalmas Istenünk, szomorúak vigasztalója,\nte Szent Mónika könnyes imádságát fiának,\nÁgostonnak megtérésével jutalmaztad.\nKözbenjárásukra add, hogy bűneinket megsirassuk,\nés megbocsátó kegyelmedet elnyerjük.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
@@ -143,6 +218,25 @@
                     ],
                     "outro": "Istenünk, te megadod az érdemszerző élet lehetőségét a férjes asszonyoknak családjuk körében, az özvegyeknek pedig a szeretet szolgálatában. Engedd, hogy a szent asszonyok hősi példáját követve mindnyájan kiérdemeljük az emberek megbecsülését itt a földön, és a dicsőség koronáját nálad a mennyben! Krisztus, a mi Urunk által.",
                     "propria": "szentek könyörgéseiből"
+                },
+                {
+                    "short_title": "felajánló könyörgés",
+                    "text": "Istenünk, felajánljuk neked áldozati adományainkat\nSzent Mónika emlékezetének napján.\nKönyörögve kérünk: szerezzen számunkra ez az áldozat\nbocsánatot és békét.\nKrisztus, a mi Urunk által.",
+                    "propria": "Szent asszonyok miséje, 1.",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozási ének",
+                    "ref": "Mt 13,45-46",
+                    "text": "A mennyek országa hasonlít a kereskedőhöz,\naki igazgyöngyöt keresett.\nAmikor egy nagyon értékeset talált,\nfogta magát, eladta mindenét, amije csak volt és megvette azt.",
+                    "propria": "Szent asszonyok miséje, 1.",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozás utáni könyörgés",
+                    "text": "Mindenható Istenünk,\nma, Szent Mónika ünnepén ( emléknapján)\nmennyei szentséged kegyelmével világosítsd meg szívünket,\nés szítsd föl bennünk a szeretet tüzét,\nhogy szent vágyaktól ösztönözve\negyre több jót cselekedjünk.\nKrisztus, a mi Urunk által.",
+                    "propria": "Szent asszonyok miséje, 1.",
+                    "title": null
                 }
             ],
             "parts2cause": "(Vagy) saját olvasmányok",
@@ -196,6 +290,144 @@
                     "teaser": "Olvasmányok a templomszentelés évfordulójáról.",
                     "text": "Választható olvasmányok megtalálhatóak: Szentek miseolvasmányai (2001), 555-568. o.",
                     "title": null
+                },
+                {
+                    "short_title": "kezdőének",
+                    "ref": "Zsolt 67,36",
+                    "text": "Csodálatos vagy, Isten, szentélyedben!\nUrunk ad népének hatalmat és erőt;\náldott a mi Istenünk!",
+                    "propria": "Templomszentelés évfordulója, a felszentelt templomban",
+                    "title": null
+                },
+                {
+                    "short_title": "könyörgés",
+                    "text": "Istenünk, te megengeded,\nhogy templomunk felszentelésének napját\nlelkünk javára évente megünnepeljük,\nhallgasd meg néped könyörgő szavát.\nAdd, hogy erről a helyről mindig tiszta áldozat szálljon eléd,\nreánk pedig a megváltás bőséges kegyelme áradjon.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
+                    "propria": "Templomszentelés évfordulója, a felszentelt templomban",
+                    "title": null
+                },
+                {
+                    "short_title": "felajánló könyörgés",
+                    "text": "Urunk, Istenünk, megemlékezünk arról a napról,\namelyen házadat dicsőséggel és szentséggel betöltötted.\nKérünk, add meg nekünk,\nhogy magunk legyünk benne a neked mindig kedves áldozat.\nKrisztus, a mi Urunk által.",
+                    "propria": "Templomszentelés évfordulója, a felszentelt templomban",
+                    "title": null
+                },
+                {
+                    "short_title": "prefáció",
+                    "title": "Isten templomának, az Egyháznak misztériuma",
+                    "text": "Az Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható, örök Isten:\n  Krisztus, a mi Urunk által.\nMert megadod nekünk, hogy látható szentélyt építsünk,\nmely Isten és ember kegyelmi kapcsolatának csodálatos jelképe és színhelye,\n– és ide várod jóságos atyai SZÍVveI\n  az élet zarándokútját járó népedet.\nTe itt építesz minket élő templommá,\nés gyarapítod a világszerte elterjedt Egyházat, Krisztus testét,\n– hogy a békéről szóló LÁtomás\n  a mennyei Jeruzsálemben valóra váljék.\n(És) Ezért mi is, szentjeid boldog seregével együtt\na dicsőség templomában magasztalunk téged:\n– Fölségedet DIcsérjük,\n  és hálás szível mondjuk: (zengjük:)\nSzent vagy, szent vagy, szent vagy, mindenség Ura,...",
+                    "propria": "Templomszentelés évfordulója, a felszentelt templomban"
+                },
+                {
+                    "short_title": "áldozási ének",
+                    "ref": "1 Kor 3,16–17",
+                    "text": "Isten temploma vagytok, Isten lelke lakik bennetek.\nIsten temploma szent, és ti vagytok az a templom.",
+                    "propria": "Templomszentelés évfordulója, a felszentelt templomban",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozás utáni könyörgés",
+                    "text": "Kérünk, Istenünk,\nadd, hogy ez a neked szentelt nép\nmindig örömmel fogadja áldásodat,\nés akik ebben az ünnepi áldozatban testi jelenlétükkel részt vettek,\nlelkiekben sokszoros jutalmat nyerjenek.\nKrisztus, a mi Urunk által.",
+                    "propria": "Templomszentelés évfordulója, a felszentelt templomban",
+                    "title": null
+                }
+            ],
+            "propria": [
+                {
+                    "id": "KOZOS-Templomszenteles-A",
+                    "name": "Templomszentelés évfordulója, a felszentelt templomban",
+                    "number": null,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Zsolt 67,36",
+                            "text": "Csodálatos vagy, Isten, szentélyedben!\nUrunk ad népének hatalmat és erőt;\náldott a mi Istenünk!",
+                            "propria": "Templomszentelés évfordulója, a felszentelt templomban",
+                            "title": null
+                        },
+                        {
+                            "short_title": "könyörgés",
+                            "text": "Istenünk, te megengeded,\nhogy templomunk felszentelésének napját\nlelkünk javára évente megünnepeljük,\nhallgasd meg néped könyörgő szavát.\nAdd, hogy erről a helyről mindig tiszta áldozat szálljon eléd,\nreánk pedig a megváltás bőséges kegyelme áradjon.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
+                            "propria": "Templomszentelés évfordulója, a felszentelt templomban",
+                            "title": null
+                        },
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Urunk, Istenünk, megemlékezünk arról a napról,\namelyen házadat dicsőséggel és szentséggel betöltötted.\nKérünk, add meg nekünk,\nhogy magunk legyünk benne a neked mindig kedves áldozat.\nKrisztus, a mi Urunk által.",
+                            "propria": "Templomszentelés évfordulója, a felszentelt templomban",
+                            "title": null
+                        },
+                        {
+                            "short_title": "prefáció",
+                            "title": "Isten templomának, az Egyháznak misztériuma",
+                            "text": "Az Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható, örök Isten:\n  Krisztus, a mi Urunk által.\nMert megadod nekünk, hogy látható szentélyt építsünk,\nmely Isten és ember kegyelmi kapcsolatának csodálatos jelképe és színhelye,\n– és ide várod jóságos atyai SZÍVveI\n  az élet zarándokútját járó népedet.\nTe itt építesz minket élő templommá,\nés gyarapítod a világszerte elterjedt Egyházat, Krisztus testét,\n– hogy a békéről szóló LÁtomás\n  a mennyei Jeruzsálemben valóra váljék.\n(És) Ezért mi is, szentjeid boldog seregével együtt\na dicsőség templomában magasztalunk téged:\n– Fölségedet DIcsérjük,\n  és hálás szível mondjuk: (zengjük:)\nSzent vagy, szent vagy, szent vagy, mindenség Ura,...",
+                            "propria": "Templomszentelés évfordulója, a felszentelt templomban"
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "1 Kor 3,16–17",
+                            "text": "Isten temploma vagytok, Isten lelke lakik bennetek.\nIsten temploma szent, és ti vagytok az a templom.",
+                            "propria": "Templomszentelés évfordulója, a felszentelt templomban",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Kérünk, Istenünk,\nadd, hogy ez a neked szentelt nép\nmindig örömmel fogadja áldásodat,\nés akik ebben az ünnepi áldozatban testi jelenlétükkel részt vettek,\nlelkiekben sokszoros jutalmat nyerjenek.\nKrisztus, a mi Urunk által.",
+                            "propria": "Templomszentelés évfordulója, a felszentelt templomban",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Templomszenteles-B",
+                    "name": "Templomszentelés évfordulója, a felszentelt templomon kívül",
+                    "number": null,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Jel 21,2",
+                            "text": "Láttam, hogy a szent város, az új Jeruzsálem\nalászállt az égből, az Istentől.\nOlyan volt, mint a vőlegényének fölékesített menyasszony.",
+                            "propria": "Templomszentelés évfordulója, a felszentelt templomon kívül",
+                            "title": null
+                        },
+                        [
+                            {
+                                "short_title": "könyörgés",
+                                "text": "Istenünk, te élő kövekből, választottaidból\nemelsz örök hajlékot fölséges nevednek.\nAdd, hogy Egyházadat bőkezűen töltse el\naz ajándékozó Szentlélek,\nés hívő népedből egyre inkább felépüljön\na mennyei Jeruzsálem.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
+                                "propria": "Templomszentelés évfordulója, a felszentelt templomon kívül",
+                                "title": null
+                            },
+                            {
+                                "short_title": "könyörgés",
+                                "text": "Istenünk, te Egyháznak nevezted népedet.\nAdd, hogy az a közösség, amely nevedben egybegyűlt,\ncsak téged szolgáljon, szeressen és kövessen;\nés vezetéseddel jusson el a megígért mennyei hazába.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
+                                "propria": "Templomszentelés évfordulója, a felszentelt templomon kívül",
+                                "title": null
+                            }
+                        ],
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Kérünk, Istenünk,\nfogadd szívesen áldozati adományainkat.\nAdd meg, hogy mindazok, akik itt hozzád folyamodnak,\nszentségeid kegyelmében részesüljenek,\nés elnyerjék, amire vágyakoznak.\nKrisztus, a mi Urunk által.",
+                            "propria": "Templomszentelés évfordulója, a felszentelt templomon kívül",
+                            "title": null
+                        },
+                        {
+                            "short_title": "prefáció",
+                            "title": "Az Egyháznak, Krisztus jegyesének és a Szentlélek templomának misztériuma",
+                            "text": "Az Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\n–  mi Urunk, szentséges ATYánk,\n  mindenható, örök Isten:\n<br>\nMert jótékonyságod lakhelyéül választod az imádság házát,\nhogy kegyelmed folytonos segítsége által minket a Szentlélek templomává építs,\n–  melyet ragyogva ELtölt\n  a neked tetsző élet fénye.\nDe Krisztus jegyesét, az Egyházat is jelenti a látható épület,\nmert Egyházadban is szüntelenül folytatod a megszentelés művét,\n–  hogy számtalan gyermek boldog anyjaként elnyerje TŐled\n  dicsőséged fényét.\n<br>\n(És) ezért mi is, az összes angyalokkal és szentekkel együtt\n–  magasztalunk TÉged,\n  és ujjongva mondjuk: (zengjük:)",
+                            "propria": "Templomszentelés évfordulója, a felszentelt templomon kívül"
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "1 Pét 2,5",
+                            "text": "Mint élő kövek épüljetek Krisztusra,\nhogy lélekből való templom, szent papság legyetek.",
+                            "propria": "Templomszentelés évfordulója, a felszentelt templomon kívül",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Istenünk, te úgy akartad,\nhogy a földi Egyház a mennyei Jeruzsálem előképe legyen.\nEngedd, hogy az áldozatban való részesedésünk\nkegyelmed templomává tegyen minket,\nés egykor majd juttasson el dicsőséges hajlékodba.\nKrisztus, a mi Urunk által.",
+                            "propria": "Templomszentelés évfordulója, a felszentelt templomon kívül",
+                            "title": null
+                        }
+                    ]
                 }
             ],
             "dayOfPenance": 0,

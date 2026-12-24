@@ -87,7 +87,116 @@
                     "ending": "Ezek az evangélium igéi."
                 }
             ],
+            "propria": [
+                {
+                    "id": "KOZOS-Papak",
+                    "name": "Pápák vagy püspökök miséje",
+                    "number": 1,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "text": "Kiválasztotta és főpapjává szentelte őt az Úr;\nmegnyitotta kincstárát és elhalmozta őt kegyelmeivel.",
+                            "propria": "Pápák vagy püspökök miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Vö. Jn 10,11",
+                            "text": "A jó pásztor életét adta juhaiért.",
+                            "propria": "Pápák vagy püspökök miséje, 1.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Papak",
+                    "name": "Pápák vagy püspökök miséje",
+                    "number": 2,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Vö. Sir 45,30",
+                            "text": "Rábízta Isten a béke szövetségét, népe fejedelmévé tette őt,\nörök papi méltóságban részesítette.",
+                            "propria": "Pápák vagy püspökök miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Jn 21,17",
+                            "text": "Uram, te mindent tudsz, tudod, hogy szeretlek.",
+                            "propria": "Pápák vagy püspökök miséje, 2.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Egyhaztanitok",
+                    "name": "Egyháztanítók miséje",
+                    "number": 1,
+                    "parts": [
+                        [
+                            {
+                                "short_title": "kezdőének",
+                                "ref": "Sir 15,5",
+                                "text": "Szólásra nyitotta ajkát az Egyházban,\na bölcsesség és az értelem lelkével töltötte be őt az Úr,\na dicsőség ruháját adta rá.",
+                                "propria": "Egyháztanítók miséje, 1.",
+                                "title": null
+                            },
+                            {
+                                "short_title": "kezdőének",
+                                "ref": "Zsolt 36,30-31",
+                                "text": "Az igaz ember bölcsességet beszél,\nnyelve helyesen szól, szívében Isten törvénye lakik.",
+                                "propria": "Egyháztanítók miséje, 1.",
+                                "title": null
+                            }
+                        ],
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Lk 12,42",
+                            "text": "Ez a hűséges és okos szolga,\nakit háza népe fölé rendelt az Úr,\nhogy bőven adjon nekik kenyeret a maga idejében.",
+                            "propria": "Egyháztanítók miséje, 1.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Egyhaztanitok",
+                    "name": "Egyháztanítók miséje",
+                    "number": 2,
+                    "parts": [
+                        [
+                            {
+                                "short_title": "kezdőének",
+                                "ref": "Dán 12,3",
+                                "text": "Az Isten igazságaiban jártas emberek\nragyogni fognak, mint a fénylő égbolt,\ns akik igazságra tanítottak sokakat,\ntündökölnek örökkön-örökké, miként a csillagok.",
+                                "propria": "Egyháztanítók miséje, 2.",
+                                "title": null
+                            },
+                            {
+                                "short_title": "kezdőének",
+                                "ref": "Vö. Sir 44,15. 14",
+                                "text": "A szentek bölcsességének híre szájról szájra jár a nemzetek között,\ndicséretüket zengi az Egyház, nevük él mindörökké.",
+                                "propria": "Egyháztanítók miséje, 2.",
+                                "title": null
+                            }
+                        ],
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "1 Kor 1,23-24",
+                            "text": "A megfeszített Krisztust hirdetjük,\nKrisztust, Isten erejét, Isten bölcsességét.",
+                            "propria": "Egyháztanítók miséje, 2.",
+                            "title": null
+                        }
+                    ]
+                }
+            ],
             "parts2": [
+                {
+                    "short_title": "kezdőének",
+                    "text": "Kiválasztotta és főpapjává szentelte őt az Úr;\nmegnyitotta kincstárát és elhalmozta őt kegyelmeivel.",
+                    "propria": "Pápák vagy püspökök miséje, 1.",
+                    "title": null
+                },
                 {
                     "short_title": "könyörgés",
                     "text": "Istenünk, te népedet irgalmaddal gyámolítod\nés szeretettel kormányozod.\nNagy Szent Gergely pápa közbenjárására\nadd meg a bölcsesség Lelkét azoknak,\nakikre Egyházadban a vezetés gondját bíztad,\nhogy a szent nyáj gyarapodjék,\nés ez pásztorainak örök dicsőségére szolgáljon.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
@@ -170,6 +279,13 @@
                 {
                     "short_title": "felajánló könyörgés",
                     "text": "Kérünk, Istenünk, tekints ránk kegyesen,\nhogy Nagy Szent Gergely pápa napján\njavunkra váljék ez az áldozat,\namelynek bemutatásával az egész világ vétkeit eltörölted.\nKrisztus, a mi Urunk által.",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozási ének",
+                    "ref": "Vö. Jn 10,11",
+                    "text": "A jó pásztor életét adta juhaiért.",
+                    "propria": "Pápák vagy püspökök miséje, 1.",
                     "title": null
                 },
                 {

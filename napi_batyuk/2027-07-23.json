@@ -111,7 +111,8 @@
                 },
                 {
                     "short_title": "felajánló könyörgés",
-                    "text": "Irgalmas Istenünk,\nte Szent Brigittában a régi ember helyébe\na saját képedre kialakítottad az újat.\nAdd, hogy mi is\nlélekben megújulva ajánlhassuk fel\nezt az engesztelő áldozatot.\nKrisztus, a mi Urunk által.",
+                    "text": "Istenünk, te Szent Brigitta lelkében a régi ember helyébe\nsaját képedre kialakítottad az újat.\nAdd, hogy mi is lélekben megújulva\najánlhassuk fel ezt az engesztelő áldozatot.\nKrisztus, a mi Urunk által.",
+                    "propria": "Szerzetesek miséje, 1.",
                     "title": null
                 },
                 {
@@ -122,8 +123,87 @@
                 },
                 {
                     "short_title": "áldozás utáni könyörgés",
-                    "text": "Kérünk, mindenható Istenünk, hogy mi,\nakiket ennek a szentségnek ereje táplál,\nSzent Brigitta példájára\ntéged mindennél jobban keressünk,\nés ebben a világban az új ember vonásait viseljük.\nKrisztus, a mi Urunk által.",
+                    "text": "Kérünk, mindenható Istenünk,\nhogy mi, akiket ennek a szentségnek ereje táplál,\nSzent Brigitta példájára téged mindennél jobban keressünk,\nés ebben a világban az új ember vonásait viseljük.\nKrisztus, a mi Urunk által.",
+                    "propria": "Szerzetesek miséje, 1.",
                     "title": null
+                }
+            ],
+            "propria": [
+                {
+                    "id": "KOZOS-Szerzetesek",
+                    "name": "Szerzetesek miséje",
+                    "number": 1,
+                    "parts": [
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Istenünk, te Szent Brigitta lelkében a régi ember helyébe\nsaját képedre kialakítottad az újat.\nAdd, hogy mi is lélekben megújulva\najánlhassuk fel ezt az engesztelő áldozatot.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szerzetesek miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Kérünk, mindenható Istenünk,\nhogy mi, akiket ennek a szentségnek ereje táplál,\nSzent Brigitta példájára téged mindennél jobban keressünk,\nés ebben a világban az új ember vonásait viseljük.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szerzetesek miséje, 1.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Szerzetesek",
+                    "name": "Szerzetesek miséje",
+                    "number": 2,
+                    "parts": [
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Istenünk, fogadd jó szívvel áldozati adományainkat,\namelyekkel Szent Brigitta ünnepén oltárod előtt hódolunk.\nSzabadíts ki a földi érdekek hálóiból,\nés te magad légy a mi igen nagy gazdagságunk.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szerzetesek miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Kérünk, Istenünk, hogy ennek az áldozatnak erejével\nés Szent Brigitta példájával vezess minket mindig szereteted útján.\nA jót, amit elkezdtél bennünk,\nőrizd és érleld is meg életünkben\nKrisztus dicsőséges eljövetelének napjára.\nAki él és uralkodik mindörökkön-örökké.",
+                            "propria": "Szerzetesek miséje, 2.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-SzentAsszonyok",
+                    "name": "Szent asszonyok miséje",
+                    "number": 1,
+                    "parts": [
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Istenünk, felajánljuk neked áldozati adományainkat\nSzent Brigitta emlékezetének napján.\nKönyörögve kérünk: szerezzen számunkra ez az áldozat\nbocsánatot és békét.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szent asszonyok miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Mindenható Istenünk,\nma, Szent Brigitta ünnepén ( emléknapján)\nmennyei szentséged kegyelmével világosítsd meg szívünket,\nés szítsd föl bennünk a szeretet tüzét,\nhogy szent vágyaktól ösztönözve\negyre több jót cselekedjünk.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szent asszonyok miséje, 1.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-SzentAsszonyok",
+                    "name": "Szent asszonyok miséje",
+                    "number": 2,
+                    "parts": [
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Istenünk, fogadd szívesen néped áldozatát,\nhogy amit Szent N.-re emlékezve\náhítatos lélekkel ünneplünk, annak üdvös hasznát érezzük.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szent asszonyok miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Istenünk, te Szent Brigitta ünnepén (emléknapján)\nmennyei ajándékokban részesítettél minket.\nAdd, kérünk, hogy hatásukra megtisztuljunk,\nés segítségükkel új erőre kapjunk.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szent asszonyok miséje, 2.",
+                            "title": null
+                        }
+                    ]
                 }
             ],
             "dayOfPenance": 0,

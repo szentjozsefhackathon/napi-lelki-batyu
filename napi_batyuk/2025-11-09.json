@@ -46,13 +46,23 @@
                     "short_title": "kezdőének",
                     "ref": "Jel 21,2",
                     "text": "Láttam, hogy a szent város, az új Jeruzsálem\nalászállt az égből, az Istentől.\nOlyan volt, mint a vőlegényének fölékesített menyasszony.",
+                    "propria": "Templomszentelés évfordulója, a felszentelt templomon kívül",
                     "title": null
                 },
-                {
-                    "short_title": "könyörgés",
-                    "text": "Istenünk, te élő kövekből, választottaidból\nemelsz örök hajlékot fölséges nevednek.\nAdd, hogy Egyházadat bőkezűen töltse el\n\taz ajándékozó Szentlélek,\nés hívő népedből egyre inkább felépüljön\n\ta mennyei Jeruzsálem.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké.<br><br>\n<i>Vagy:</i><br>\nIstenünk, te Egyháznak nevezted népedet.\nAdd, hogy az a közösség, amely nevedben egybegyűlt,\ncsak téged szolgáljon, szeressen és kövessen;\nés vezetéseddel jusson el a megígért mennyei hazába.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön örökké.\n",
-                    "title": null
-                },
+                [
+                    {
+                        "short_title": "könyörgés",
+                        "text": "Istenünk, te élő kövekből, választottaidból\nemelsz örök hajlékot fölséges nevednek.\nAdd, hogy Egyházadat bőkezűen töltse el\naz ajándékozó Szentlélek,\nés hívő népedből egyre inkább felépüljön\na mennyei Jeruzsálem.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
+                        "propria": "Templomszentelés évfordulója, a felszentelt templomon kívül",
+                        "title": null
+                    },
+                    {
+                        "short_title": "könyörgés",
+                        "text": "Istenünk, te Egyháznak nevezted népedet.\nAdd, hogy az a közösség, amely nevedben egybegyűlt,\ncsak téged szolgáljon, szeressen és kövessen;\nés vezetéseddel jusson el a megígért mennyei hazába.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
+                        "propria": "Templomszentelés évfordulója, a felszentelt templomon kívül",
+                        "title": null
+                    }
+                ],
                 {
                     "short_title": "olvasmány",
                     "ref": "Ez 47,1-2.8-9.12",
@@ -119,6 +129,7 @@
                 {
                     "short_title": "felajánló könyörgés",
                     "text": "Kérünk, Istenünk,\nfogadd szívesen áldozati adományainkat.\nAdd meg, hogy mindazok, akik itt hozzád folyamodnak,\nszentségeid kegyelmében részesüljenek,\nés elnyerjék, amire vágyakoznak.\nKrisztus, a mi Urunk által.",
+                    "propria": "Templomszentelés évfordulója, a felszentelt templomon kívül",
                     "title": null
                 },
                 {
@@ -128,14 +139,65 @@
                 },
                 {
                     "short_title": "áldozási ének",
-                    "ref": "1Pét 2,5",
+                    "ref": "1 Pét 2,5",
                     "text": "Mint élő kövek épüljetek Krisztusra,\nhogy lélekből való templom, szent papság legyetek.",
+                    "propria": "Templomszentelés évfordulója, a felszentelt templomon kívül",
                     "title": null
                 },
                 {
                     "short_title": "áldozás utáni könyörgés",
-                    "text": "Istenünk, te úgy akartad,\nhogy a földi Egyház a mennyei Jeruzsálem előképe legyen.\nEngedd, hogy az áldozatban való részesedésünk\nkegyelmed templomává tegyen minket,\nés egykor majd juttasson el dicsőséges hajlékodba.\nKrisztus, a mi Urunk által.\n",
+                    "text": "Istenünk, te úgy akartad,\nhogy a földi Egyház a mennyei Jeruzsálem előképe legyen.\nEngedd, hogy az áldozatban való részesedésünk\nkegyelmed templomává tegyen minket,\nés egykor majd juttasson el dicsőséges hajlékodba.\nKrisztus, a mi Urunk által.",
+                    "propria": "Templomszentelés évfordulója, a felszentelt templomon kívül",
                     "title": null
+                }
+            ],
+            "propria": [
+                {
+                    "id": "KOZOS-Templomszenteles-B",
+                    "name": "Templomszentelés évfordulója, a felszentelt templomon kívül",
+                    "number": null,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Jel 21,2",
+                            "text": "Láttam, hogy a szent város, az új Jeruzsálem\nalászállt az égből, az Istentől.\nOlyan volt, mint a vőlegényének fölékesített menyasszony.",
+                            "propria": "Templomszentelés évfordulója, a felszentelt templomon kívül",
+                            "title": null
+                        },
+                        [
+                            {
+                                "short_title": "könyörgés",
+                                "text": "Istenünk, te élő kövekből, választottaidból\nemelsz örök hajlékot fölséges nevednek.\nAdd, hogy Egyházadat bőkezűen töltse el\naz ajándékozó Szentlélek,\nés hívő népedből egyre inkább felépüljön\na mennyei Jeruzsálem.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
+                                "propria": "Templomszentelés évfordulója, a felszentelt templomon kívül",
+                                "title": null
+                            },
+                            {
+                                "short_title": "könyörgés",
+                                "text": "Istenünk, te Egyháznak nevezted népedet.\nAdd, hogy az a közösség, amely nevedben egybegyűlt,\ncsak téged szolgáljon, szeressen és kövessen;\nés vezetéseddel jusson el a megígért mennyei hazába.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
+                                "propria": "Templomszentelés évfordulója, a felszentelt templomon kívül",
+                                "title": null
+                            }
+                        ],
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Kérünk, Istenünk,\nfogadd szívesen áldozati adományainkat.\nAdd meg, hogy mindazok, akik itt hozzád folyamodnak,\nszentségeid kegyelmében részesüljenek,\nés elnyerjék, amire vágyakoznak.\nKrisztus, a mi Urunk által.",
+                            "propria": "Templomszentelés évfordulója, a felszentelt templomon kívül",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "1 Pét 2,5",
+                            "text": "Mint élő kövek épüljetek Krisztusra,\nhogy lélekből való templom, szent papság legyetek.",
+                            "propria": "Templomszentelés évfordulója, a felszentelt templomon kívül",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Istenünk, te úgy akartad,\nhogy a földi Egyház a mennyei Jeruzsálem előképe legyen.\nEngedd, hogy az áldozatban való részesedésünk\nkegyelmed templomává tegyen minket,\nés egykor majd juttasson el dicsőséges hajlékodba.\nKrisztus, a mi Urunk által.",
+                            "propria": "Templomszentelés évfordulója, a felszentelt templomon kívül",
+                            "title": null
+                        }
+                    ]
                 }
             ],
             "dayOfPenance": 0,

@@ -110,7 +110,233 @@
                     "ending": "Ezek az evangélium igéi."
                 }
             ],
+            "propria": [
+                {
+                    "id": "KOZOS-EgyVertanu",
+                    "name": "Egy vértanú miséje",
+                    "number": 1,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "text": "Ez a szent halálig küzdött Istenének törvényéért,\nnem félt a gonoszok szavától,\nmert életének alapja szilárd kőszikla volt.",
+                            "propria": "Egy vértanú miséje, 1.",
+                            "title": null
+                        },
+                        [
+                            {
+                                "short_title": "felajánló könyörgés",
+                                "text": "Kérünk, Istenünk,\náldásoddal szenteld meg ezeket az áldozati adományokat,\nés gyújtsd fel bennünk is szeretetednek tüzét,\namely által Szent Ágota úrrá lett minden testi gyötrelmen.\nKrisztus, a mi Urunk által.",
+                                "propria": "Egy vértanú miséje, 1.",
+                                "title": null
+                            },
+                            {
+                                "short_title": "felajánló könyörgés",
+                                "text": "Kérünk, Istenünk, fogadd jó szívvel ezeket az adományokat,\namelyeket Szent Ágota vértanúd emlékezetére hoztunk színed elé.\nLegyenek kedvesek Fölséged előtt,\nahogy az ő kiomló vérét is értékes áldozatul fogadtad.\nKrisztus, a mi Urunk által.",
+                                "propria": "Egy vértanú miséje, 1.",
+                                "title": null
+                            }
+                        ],
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Mt 16,24",
+                            "text": "Aki követni akar, tagadja meg magát,\nvegye fel keresztjét és kövessen – mondja az Úr.",
+                            "propria": "Egy vértanú miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Magunkhoz vettük szent Fiad testét és vérét, Istenünk.\nKérünk, adja meg a szentáldozás azt a lelki erőt,\namely Szent Ágota vértanúdat szolgálatodban hűségessé,\na szenvedésben pedig diadalmassá tette.\nKrisztus, a mi Urunk által.",
+                            "propria": "Egy vértanú miséje, 1.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-EgyVertanu",
+                    "name": "Egy vértanú miséje",
+                    "number": 2,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "text": "Ez az igaz tanú, akinek Krisztus nevéért vérét ontották,\nnem félt a bírák fenyegető szavától,\nés elnyerte a mennyei koronát.",
+                            "propria": "Egy vértanú miséje, 2.",
+                            "title": null
+                        },
+                        [
+                            {
+                                "short_title": "felajánló könyörgés",
+                                "text": "Jóságos Istenünk,\náraszd áldásodat áldozati adományainkra,\nminket pedig erősíts meg abban a hitben,\namelyről Szent Ágota vére hullásával tett tanúságot.\nKrisztus, a mi Urunk által.",
+                                "propria": "Egy vértanú miséje, 2.",
+                                "title": null
+                            },
+                            {
+                                "short_title": "felajánló könyörgés",
+                                "text": "Istenünk, felajánljuk neked áldozati adományainkat\nSzent Ágota vértanúd emlékezetére,\nakit semmilyen próbatétel sem szakíthatott el\naz egy kenyér és egy test közösségétől, amelyben élünk.\nKrisztus, a mi Urunk által.",
+                                "propria": "Egy vértanú miséje, 2.",
+                                "title": null
+                            }
+                        ],
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Jn 15,5",
+                            "text": "Én vagyok az igaz szőlőtő, ti a szőlővesszők, mondja az Úr;\naki bennem marad, és én őbenne, az bő termést hoz.",
+                            "propria": "Egy vértanú miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "A szent áldozatban megerősödve,\nkérünk, segíts meg, Istenünk,\nhogy Szent Ágota csodálatos állhatatosságát követni tudjuk,\nés a kitartó hűség örök jutalmát elnyerjük.\nKrisztus, a mi Urunk által.",
+                            "propria": "Egy vértanú miséje, 2.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Szuzek",
+                    "name": "Szüzek miséje",
+                    "number": 1,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "text": "Íme, a bölcs szűz, az okos szüzek közül való,\naki égő lámpával ment Krisztus elé.",
+                            "propria": "Szüzek miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Szent Ágota szűz életében kegyelmed csodás erejét ünnepeljük.\nKérve kérjük Fölségedet, Istenünk,\nhogy amint az ő szűzi életét szívesen fogadtad,\nteljék kedved a mi szolgálatunkban is.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szüzek miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Mt 25,6",
+                            "text": "Íme, jön már a Vőlegény:\njöjjetek az Úr Krisztus elé!",
+                            "propria": "Szüzek miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Urunk, Istenünk, te isteni adományoddal erősítettél meg minket.\nAdd, hogy Szent Ágota példáját követve\nJézus szenvedését hordozzuk halandó testünkben,\nés minden igyekezetünkkel hozzád ragaszkodjunk.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szüzek miséje, 1.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Szuzek",
+                    "name": "Szüzek miséje",
+                    "number": 2,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "text": "Örvendjünk, vigadjunk, mert a mindenség Ura szent és dicsőséges\nszüzet tüntetett ki szeretetével.",
+                            "propria": "Szüzek miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Kérünk, Istenünk,\nrészesíts minket ennek az áldozatnak áldásaiban.\nAdd, hogy Szent Ágota példájára\na régi ember földies életét levetve\nés a mennyei élet útján előrehaladva\núj emberré legyünk.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szüzek miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Mt 25,4. 6",
+                            "text": "Az öt okos szűz lámpásával együtt\nolajat is vitt a korsójában.\nÉjfélkor kiáltás hallatszott: Íme, jön már a Vőlegény:\njöjjetek az Úr Krisztus elé!",
+                            "propria": "Szüzek miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Istenünk,\negyszülött Fiad testének és vérének szent vendégsége\nemeljen ki minket\na mulandó dolgok vonzásából,\nhogy téged Szent Ágota példájára\na földön egyre igazabb szeretettel szeressünk,\na boldog örök életben pedig színről színre meglássunk.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szüzek miséje, 2.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Szuzek",
+                    "name": "Szüzek miséje",
+                    "number": 3,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "text": "Jöjj, Krisztus jegyese, fogadd a koronát,\nmelyet örökre neked szánt az Úr!",
+                            "propria": "Szüzek miséje, 3.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Fogadd el, Urunk, Istenünk, alázatos szolgálatunk adományait,\namelyeket Szent Ágota szűz emlékezetének napján oltárodra helyezünk.\nAdd, hogy ez a szeplőtelen áldozat\nmindig szítsa fel szívünkben a szeretet lángját.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szüzek miséje, 3.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Vö. Lk 10,42",
+                            "text": "Ez az okos szűz a legjobb részt választotta,\nsoha senki el nem veheti tőle.",
+                            "propria": "Szüzek miséje, 3.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Mennyei kenyérrel tápláltál minket, irgalmas Istenünk.\nKönyörögve kérünk, hogy amíg Szent Ágota emlékezetét\nörvendezve megünnepeljük,\nbűneink bocsánatával és a testi egészség áldásával együtt\nadd meg nekünk szent kegyelmedet,\nés egykor majd az örök dicsőséget.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szüzek miséje, 3.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Szuzek",
+                    "name": "Szüzek miséje",
+                    "number": 4,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Zsolt 148,12-14",
+                            "text": "Áldjátok, szüzek az Úr nevét, mert egyedül az ő neve szent;\ndicsősége betölti a mennyet és földet.",
+                            "propria": "Szüzek miséje, 4.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Felajánljuk áldozati adományainkat, Istenünk,\nés Szent N. és Szent N. szűz életében\nkegyelmed csodálatos erejét ünnepeljük.\nAdd, kérünk, hogy amint az ő érdemeiket szívesen fogadtad,\nkedved teljék a mi szolgálatunkban is.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szüzek miséje, 4.",
+                            "title": null
+                        },
+                        [
+                            {
+                                "short_title": "áldozási ének",
+                                "ref": "Mt 25,10",
+                                "text": "Megérkezett a Vőlegény, és a szüzeket, akiket készen talált,\nmagával vitte a menyegzős lakomára.",
+                                "propria": "Szüzek miséje, 4.",
+                                "title": null
+                            },
+                            {
+                                "short_title": "áldozási ének",
+                                "ref": "Jn 14,21 és 23",
+                                "text": "Aki szeret engem, azt Atyám is szeretni fogja;\nhozzá megyünk, és benne fogunk lakni.",
+                                "propria": "Szüzek miséje, 4.",
+                                "title": null
+                            }
+                        ],
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Istenünk, Szent N. és Szent N. szűz ünnepén részesültünk szent lakomádban. Kérünk, táplálja ez lelkünkben a hit égő lámpását,\nhogy Fiad érkezését méltó készülettel várjuk,\nés mennyei vendégségébe eljussunk.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szüzek miséje, 4.",
+                            "title": null
+                        }
+                    ]
+                }
+            ],
             "parts2": [
+                {
+                    "short_title": "kezdőének",
+                    "text": "Ez a szent halálig küzdött Istenének törvényéért,\nnem félt a gonoszok szavától,\nmert életének alapja szilárd kőszikla volt.",
+                    "propria": "Egy vértanú miséje, 1.",
+                    "title": null
+                },
                 {
                     "short_title": "könyörgés",
                     "text": "Urunk, Istenünk, járjon közben nálad bűneink bocsánatáért\nSzent Ágota szűz és vértanú,\naki mindig kedves volt előtted,\nmert tiszta életével és vértanúhalálával\nmegmutatta kegyelmed erejét.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
@@ -187,7 +413,34 @@
                         "outro": "Urunk, te kedveled a szüzességet, de megszenteled a hitvesek szeretetét is. Teljesítsd kéréseinket, és adj Egyházadnak hívásodat követő szüzeket és törvényed szerint élő házastársakat! Aki élsz és uralkodol mindörökkön örökké.",
                         "propria": "szentek könyörgéseiből"
                     }
-                ]
+                ],
+                [
+                    {
+                        "short_title": "felajánló könyörgés",
+                        "text": "Kérünk, Istenünk,\náldásoddal szenteld meg ezeket az áldozati adományokat,\nés gyújtsd fel bennünk is szeretetednek tüzét,\namely által Szent Ágota úrrá lett minden testi gyötrelmen.\nKrisztus, a mi Urunk által.",
+                        "propria": "Egy vértanú miséje, 1.",
+                        "title": null
+                    },
+                    {
+                        "short_title": "felajánló könyörgés",
+                        "text": "Kérünk, Istenünk, fogadd jó szívvel ezeket az adományokat,\namelyeket Szent Ágota vértanúd emlékezetére hoztunk színed elé.\nLegyenek kedvesek Fölséged előtt,\nahogy az ő kiomló vérét is értékes áldozatul fogadtad.\nKrisztus, a mi Urunk által.",
+                        "propria": "Egy vértanú miséje, 1.",
+                        "title": null
+                    }
+                ],
+                {
+                    "short_title": "áldozási ének",
+                    "ref": "Mt 16,24",
+                    "text": "Aki követni akar, tagadja meg magát,\nvegye fel keresztjét és kövessen – mondja az Úr.",
+                    "propria": "Egy vértanú miséje, 1.",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozás utáni könyörgés",
+                    "text": "Magunkhoz vettük szent Fiad testét és vérét, Istenünk.\nKérünk, adja meg a szentáldozás azt a lelki erőt,\namely Szent Ágota vértanúdat szolgálatodban hűségessé,\na szenvedésben pedig diadalmassá tette.\nKrisztus, a mi Urunk által.",
+                    "propria": "Egy vértanú miséje, 1.",
+                    "title": null
+                }
             ],
             "parts2cause": "(Vagy) saját olvasmányok",
             "dayOfPenance": 1,

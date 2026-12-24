@@ -83,7 +83,58 @@
                     "ending": "Ezek az evangélium igéi."
                 }
             ],
+            "propria": [
+                {
+                    "id": "KOZOS-Puspokok",
+                    "name": "Püspökök miséje",
+                    "number": 1,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Ez 34,11. 23-24",
+                            "text": "Gondot viselek juhaimra, mondja az Úr,\nés pásztort támasztok közöttük, hogy legeltesse őket:\nén, az Úr leszek Istenük.",
+                            "propria": "Püspökök miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Jn 15,16",
+                            "text": "Nem ti választottatok engem, mondja az Úr,\nhanem én választottalak titeket.\nArra rendeltelek, hogy elmenjetek, termést hozzatok,\nés termésetek maradandó legyen.",
+                            "propria": "Püspökök miséje, 1.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Puspokok",
+                    "name": "Püspökök miséje",
+                    "number": 2,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "1 Sám 2,35",
+                            "text": "Hűséges papot támasztok magamnak – mondja az Úr,\nő majd mindent szívem szerint tesz, ahogyan kívánom.",
+                            "propria": "Püspökök miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Jn 10,10",
+                            "text": "Azért jöttem, hogy életük legyen,\nés bővebben legyen – mondja az Úr.",
+                            "propria": "Püspökök miséje, 2.",
+                            "title": null
+                        }
+                    ]
+                }
+            ],
             "parts2": [
+                {
+                    "short_title": "kezdőének",
+                    "ref": "Ez 34,11. 23-24",
+                    "text": "Gondot viselek juhaimra, mondja az Úr,\nés pásztort támasztok közöttük, hogy legeltesse őket:\nén, az Úr leszek Istenük.",
+                    "propria": "Püspökök miséje, 1.",
+                    "title": null
+                },
                 {
                     "short_title": "könyörgés",
                     "text": "Urunk, Istenünk,\nőrizd meg népedben Borromeo Szent Károly püspök lelkületét,\nhogy Egyházad szüntelenül megújuljon Fiad képmására,\nés így megismertesse Krisztust a világgal.\nAki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
@@ -148,6 +199,13 @@
                 {
                     "short_title": "felajánló könyörgés",
                     "text": "Urunk, Istenünk, tekints áldozati adományainkra,\nmelyeket Borromeo Szent Károly püspök emléknapján\noltárodra helyezünk.\nŐt lelkipásztori buzgóságáért\nés erényeinek kiváló érdemeiért kitüntetted.\nEnnek az áldozatnak az erejéből add meg nekünk is,\nhogy munkálkodásunk igaz eredményekben bővelkedjék.\nKrisztus, a mi Urunk által.",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozási ének",
+                    "ref": "Jn 15,16",
+                    "text": "Nem ti választottatok engem, mondja az Úr,\nhanem én választottalak titeket.\nArra rendeltelek, hogy elmenjetek, termést hozzatok,\nés termésetek maradandó legyen.",
+                    "propria": "Püspökök miséje, 1.",
                     "title": null
                 },
                 {

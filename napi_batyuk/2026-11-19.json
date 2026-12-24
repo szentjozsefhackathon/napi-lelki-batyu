@@ -44,9 +44,9 @@
             "parts": [
                 {
                     "short_title": "kezdőének",
-                    "cause": "Jótékonykodók miséje",
-                    "ref": "Mt 25,34.36.40",
-                    "text": "Jöjjetek, akiket megáldott az Atya –  mondja az Úr,\nszükséget szenvedtem, és gondot viseltetek rám.\nBizony mondom nektek,\namit legkisebb testvéreim közül egynek tettetek, nekem tettétek.",
+                    "ref": "Mt 25,34. 36. 40",
+                    "text": "Jöjjetek, akiket megáldott az Atya – mondja az Úr,\nszükséget szenvedtem, és gondot viseltetek rám.\nBizony mondom nektek,\namit legkisebb testvéreim közül egynek tettetek, nekem tettétek.",
+                    "propria": "Jótékonykodók miséje",
                     "title": null
                 },
                 {
@@ -121,6 +121,7 @@
                 {
                     "short_title": "felajánló könyörgés",
                     "text": "Fogadd el, néped adományait, Istenünk,\nés add meg nekünk,\nhogy míg Fiad végtelen szeretetének áldozatát megjelenítjük,\nszentjeid példája nyomán\nmegerősödjünk az ő szeretetében és a felebaráti szeretetben.\nKrisztus, a mi Urunk által.",
+                    "propria": "Jótékonykodók miséje",
                     "title": null
                 },
                 [
@@ -128,19 +129,82 @@
                         "short_title": "áldozási ének",
                         "ref": "Jn 15,13",
                         "text": "Senki sem szeret jobban, mint az, aki életét adja barátaiért.",
+                        "propria": "Jótékonykodók miséje",
                         "title": null
                     },
                     {
                         "short_title": "áldozási ének",
                         "ref": "Jn 13,35",
-                        "text": "Arról tudják majd meg rólatok, hogy a tanítványaim vagytok,\nhogy szeretettel vagytok egymás iránt –  mondja az Úr.",
+                        "text": "Arról tudják majd meg rólatok, hogy a tanítványaim vagytok,\nhogy szeretettel vagytok egymás iránt – mondja az Úr.",
+                        "propria": "Jótékonykodók miséje",
                         "title": null
                     }
                 ],
+                [
+                    {
+                        "short_title": "áldozás utáni könyörgés",
+                        "text": "Istenünk, add, hogy a szent áldozatban megújulva\nkövessük Szent Erzsébet példáját,\naki téged fáradhatatlan buzgósággal tisztelt,\nés népednek kifogyhatatlan szeretettel viselte gondját.\nKrisztus, a mi Urunk által.",
+                        "propria": "Jótékonykodók miséje",
+                        "title": null
+                    },
+                    {
+                        "short_title": "áldozás utáni könyörgés",
+                        "text": "Üdvösségszerző szentségeddel tápláltál minket, Istenünk.\nKérve kérünk,\nhogy mi, akik Szent N.-t a szeretetben követni igyekszünk,\negykor dicsőségében is részesedjünk.\nKrisztus, a mi Urunk által.",
+                        "propria": "Jótékonykodók miséje",
+                        "title": null
+                    }
+                ]
+            ],
+            "propria": [
                 {
-                    "short_title": "áldozás utáni könyörgés",
-                    "text": "Istenünk, add, hogy a szent áldozatban megújulva\nkövessük Szent Erzsébet példáját,\naki téged fáradhatatlan buzgósággal tisztelt,\nés népednek kifogyhatatlan szeretettel viselte gondját.\nKrisztus, a mi Urunk által.\n<br><br><i>vagy:</i><br>\nÜdvösségszerző szentségeddel tápláltál minket, Istenünk.\nKérve kérünk, hogy mi, akik Szent Erzsébetet a szeretetben követni igyekszünk, egykor dicsőségében is részesedjünk. Krisztus, a mi Urunk által. \n",
-                    "title": null
+                    "id": "KOZOS-Jotekonykodok",
+                    "name": "Jótékonykodók miséje",
+                    "number": null,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Mt 25,34. 36. 40",
+                            "text": "Jöjjetek, akiket megáldott az Atya – mondja az Úr,\nszükséget szenvedtem, és gondot viseltetek rám.\nBizony mondom nektek,\namit legkisebb testvéreim közül egynek tettetek, nekem tettétek.",
+                            "propria": "Jótékonykodók miséje",
+                            "title": null
+                        },
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Fogadd el, néped adományait, Istenünk,\nés add meg nekünk,\nhogy míg Fiad végtelen szeretetének áldozatát megjelenítjük,\nszentjeid példája nyomán\nmegerősödjünk az ő szeretetében és a felebaráti szeretetben.\nKrisztus, a mi Urunk által.",
+                            "propria": "Jótékonykodók miséje",
+                            "title": null
+                        },
+                        [
+                            {
+                                "short_title": "áldozási ének",
+                                "ref": "Jn 15,13",
+                                "text": "Senki sem szeret jobban, mint az, aki életét adja barátaiért.",
+                                "propria": "Jótékonykodók miséje",
+                                "title": null
+                            },
+                            {
+                                "short_title": "áldozási ének",
+                                "ref": "Jn 13,35",
+                                "text": "Arról tudják majd meg rólatok, hogy a tanítványaim vagytok,\nhogy szeretettel vagytok egymás iránt – mondja az Úr.",
+                                "propria": "Jótékonykodók miséje",
+                                "title": null
+                            }
+                        ],
+                        [
+                            {
+                                "short_title": "áldozás utáni könyörgés",
+                                "text": "Istenünk, add, hogy a szent áldozatban megújulva\nkövessük Szent Erzsébet példáját,\naki téged fáradhatatlan buzgósággal tisztelt,\nés népednek kifogyhatatlan szeretettel viselte gondját.\nKrisztus, a mi Urunk által.",
+                                "propria": "Jótékonykodók miséje",
+                                "title": null
+                            },
+                            {
+                                "short_title": "áldozás utáni könyörgés",
+                                "text": "Üdvösségszerző szentségeddel tápláltál minket, Istenünk.\nKérve kérünk,\nhogy mi, akik Szent N.-t a szeretetben követni igyekszünk,\negykor dicsőségében is részesedjünk.\nKrisztus, a mi Urunk által.",
+                                "propria": "Jótékonykodók miséje",
+                                "title": null
+                            }
+                        ]
+                    ]
                 }
             ],
             "dayOfPenance": 0,

@@ -250,6 +250,13 @@
                     "text": "Ferencesek: Páduai Szent Antal áldozópap és egyháztanító az I. Rendből; ünnep."
                 },
                 {
+                    "short_title": "kezdőének",
+                    "ref": "Lk 4,18",
+                    "text": "Az Úr lelke rajtam, kiválasztott és megjelölt engem,\nő küldött, hogy az üdvösség örömhírét vigyem a szegényeknek,\nés meggyógyítsam a megtört szívűeket.",
+                    "propria": "Lelkipásztorok miséje, 1.",
+                    "title": null
+                },
+                {
                     "short_title": "könyörgés",
                     "text": "Mindenható, örök Isten,\nte néped számára Páduai Szent Antalt kiváló igehirdetővé\nés gondjaiban hathatós közbenjáróvá tetted.\nAdd, hogy segítségével mi is a krisztusi élet útján járjunk,\nés minden nehézségben érezzük támogatásodat.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
                     "title": null
@@ -327,7 +334,311 @@
                         "outro": "Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.",
                         "propria": "szentek könyörgéseiből"
                     }
+                ],
+                {
+                    "short_title": "felajánló könyörgés",
+                    "text": "Mindenható Istenünk, kérve kérjük Fölségedet,\nhogy ez a szentek emlékezetére felajánlott áldozat,\nmíg isteni hatalmadat dicsőíti,\ntegye hatékonnyá a mi életünkben is üdvözítő kegyelmedet.\nKrisztus, a mi Urunk által.",
+                    "propria": "Lelkipásztorok miséje, 1.",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozási ének",
+                    "ref": "Mt 28,20",
+                    "text": "Íme, én veletek vagyok mindennap,\na világ végezetéig – mondja az Úr.",
+                    "propria": "Lelkipásztorok miséje, 1.",
+                    "title": null
+                },
+                [
+                    {
+                        "short_title": "áldozás utáni könyörgés",
+                        "text": "Kérünk, Istenünk, hogy ez az áldozat, amelyben részesültünk,\nkészítsen elő bennünket az örök élet örömére,\namelyet Szent Antal hűséges szolgálatával kiérdemelt.\nKrisztus, a mi Urunk által.",
+                        "propria": "Lelkipásztorok miséje, 1.",
+                        "title": null
+                    },
+                    {
+                        "short_title": "áldozás utáni könyörgés",
+                        "text": "Mindenható Istenünk, add, hogy mi,\nakiket a szent lakomával tápláltál,\nSzent Antal példáját állhatatosan kövessük,\ntéged szüntelen áhítattal tiszteljünk,\nés szeretetből fakadó tettekben folytonosan gazdagodjunk.\nKrisztus, a mi Urunk által.",
+                        "propria": "Lelkipásztorok miséje, 1.",
+                        "title": null
+                    }
                 ]
+            ],
+            "propria": [
+                {
+                    "id": "KOZOS-Lelkipasztorok",
+                    "name": "Lelkipásztorok miséje",
+                    "number": 1,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Lk 4,18",
+                            "text": "Az Úr lelke rajtam, kiválasztott és megjelölt engem,\nő küldött, hogy az üdvösség örömhírét vigyem a szegényeknek,\nés meggyógyítsam a megtört szívűeket.",
+                            "propria": "Lelkipásztorok miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Mindenható Istenünk, kérve kérjük Fölségedet,\nhogy ez a szentek emlékezetére felajánlott áldozat,\nmíg isteni hatalmadat dicsőíti,\ntegye hatékonnyá a mi életünkben is üdvözítő kegyelmedet.\nKrisztus, a mi Urunk által.",
+                            "propria": "Lelkipásztorok miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Mt 28,20",
+                            "text": "Íme, én veletek vagyok mindennap,\na világ végezetéig – mondja az Úr.",
+                            "propria": "Lelkipásztorok miséje, 1.",
+                            "title": null
+                        },
+                        [
+                            {
+                                "short_title": "áldozás utáni könyörgés",
+                                "text": "Kérünk, Istenünk, hogy ez az áldozat, amelyben részesültünk,\nkészítsen elő bennünket az örök élet örömére,\namelyet Szent Antal hűséges szolgálatával kiérdemelt.\nKrisztus, a mi Urunk által.",
+                                "propria": "Lelkipásztorok miséje, 1.",
+                                "title": null
+                            },
+                            {
+                                "short_title": "áldozás utáni könyörgés",
+                                "text": "Mindenható Istenünk, add, hogy mi,\nakiket a szent lakomával tápláltál,\nSzent Antal példáját állhatatosan kövessük,\ntéged szüntelen áhítattal tiszteljünk,\nés szeretetből fakadó tettekben folytonosan gazdagodjunk.\nKrisztus, a mi Urunk által.",
+                                "propria": "Lelkipásztorok miséje, 1.",
+                                "title": null
+                            }
+                        ]
+                    ]
+                },
+                {
+                    "id": "KOZOS-Lelkipasztorok",
+                    "name": "Lelkipásztorok miséje",
+                    "number": 2,
+                    "parts": [
+                        [
+                            {
+                                "short_title": "kezdőének",
+                                "ref": "Jer 3. 15",
+                                "text": "Szívem szerint való pásztorokat adok nektek;\nmajd az igaz tudomány és tanítás forrásához vezetnek titeket.",
+                                "propria": "Lelkipásztorok miséje, 2.",
+                                "title": null
+                            },
+                            {
+                                "short_title": "kezdőének",
+                                "ref": "Dán 3,84. 87",
+                                "text": "Isten papjai áldjátok az Urat,\nszentek és alázatos szívűek, dicsérjétek őt.",
+                                "propria": "Lelkipásztorok miséje, 2.",
+                                "title": null
+                            }
+                        ],
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Kérünk, Istenünk, fogadd el néped áldozatát,\nhogy amit most Szent N. és Szent N. ünnepén\na te dicsőségedre bemutatunk,\nnekünk örök üdvösségünkre váljék.\nKrisztus, a mi Urunk által.",
+                            "propria": "Lelkipásztorok miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Mt 20,28",
+                            "text": "Az Emberfia nem azért jött, hogy neki szolgáljanak,\nhanem hogy ő szolgáljon másoknak, és odaadja életét,\nváltságul sokakért.",
+                            "propria": "Lelkipásztorok miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Részesültünk mennyei lakomádban,\nIstenünk, Szent N. és Szent N. emlékezetének ünnepén.\nAdd meg, kérünk, hogy amit most itt megünnepeltünk,\nannak teljességét az örök élet örömében elérjük.\nKrisztus, a mi Urunk által.",
+                            "propria": "Lelkipásztorok miséje, 2.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Lelkipasztorok",
+                    "name": "Lelkipásztorok miséje",
+                    "number": 3,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Zsolt 131,9",
+                            "text": "Igazságba öltözzenek papjaid, Urunk,\nés szentjeid ujjongjanak!",
+                            "propria": "Lelkipásztorok miséje, 3.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Kérünk, Istenünk, fogadd el áldozati adományainkat,\namelyeket Szent N. és Szent N. ünnepén oltárodra helyeztünk.\nAdd, hogy ez a titokzatos áldozat\neszközölje ki számunkra megbocsátó irgalmadat,\namint őket a te dicsőségedbe elvezette.\nKrisztus, a mi Urunk által.",
+                            "propria": "Lelkipásztorok miséje, 3.",
+                            "title": null
+                        },
+                        [
+                            {
+                                "short_title": "áldozási ének",
+                                "ref": "Mt 24,46-47",
+                                "text": "Boldog a szolga, akit ébren talál az érkező Úr,\nbizony mondom nektek, rábízza mindenét.",
+                                "propria": "Lelkipásztorok miséje, 3.",
+                                "title": null
+                            },
+                            {
+                                "short_title": "áldozási ének",
+                                "ref": "Lk 12,42",
+                                "text": "Ez a hűséges és okos szolga,\nakit házanépe fölé rendelt az Úr,\nhogy bőven adjon nekik kenyeret a maga idejében.",
+                                "propria": "Lelkipásztorok miséje, 3.",
+                                "title": null
+                            }
+                        ],
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Mindenható Istenünk, ez a mennyei vendégség\ntöltsön el kegyelmed erejével mindnyájunkat,\nakik Szent N. és Szent N. ünnepét megüljük.\nAdd, hogy a hit ajándékát épségben megőrizzük,\nés mindig az üdvösség fényes ösvényén haladjunk.\nKrisztus, a mi Urunk által.",
+                            "propria": "Lelkipásztorok miséje, 3.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Egyhaztanitok",
+                    "name": "Egyháztanítók miséje",
+                    "number": 1,
+                    "parts": [
+                        [
+                            {
+                                "short_title": "kezdőének",
+                                "ref": "Sir 15,5",
+                                "text": "Szólásra nyitotta ajkát az Egyházban,\na bölcsesség és az értelem lelkével töltötte be őt az Úr,\na dicsőség ruháját adta rá.",
+                                "propria": "Egyháztanítók miséje, 1.",
+                                "title": null
+                            },
+                            {
+                                "short_title": "kezdőének",
+                                "ref": "Zsolt 36,30-31",
+                                "text": "Az igaz ember bölcsességet beszél,\nnyelve helyesen szól, szívében Isten törvénye lakik.",
+                                "propria": "Egyháztanítók miséje, 1.",
+                                "title": null
+                            }
+                        ],
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Istenünk, fogadd szívesen ezt az áldozatot,\namelyet készséges szívvel bemutatunk Szent Antal ünnepén,\nhogy tanításán felbuzdulva téged dicsőítsünk,\nés magunkat is egészen neked adjuk.\nKrisztus, a mi Urunk által.",
+                            "propria": "Egyháztanítók miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Lk 12,42",
+                            "text": "Ez a hűséges és okos szolga,\nakit háza népe fölé rendelt az Úr,\nhogy bőven adjon nekik kenyeret a maga idejében.",
+                            "propria": "Egyháztanítók miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Istenünk, te Krisztussal, az élő kenyérrel tápláltál minket.\nKérünk: Krisztus legyen tanítómesterünk is,\nhogy Szent Antal ünnepén igazságodat mindjobban megismerjük,\nés szeretetben tettekre váltsuk.\nKrisztus, a mi Urunk által.",
+                            "propria": "Egyháztanítók miséje, 1.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Egyhaztanitok",
+                    "name": "Egyháztanítók miséje",
+                    "number": 2,
+                    "parts": [
+                        [
+                            {
+                                "short_title": "kezdőének",
+                                "ref": "Dán 12,3",
+                                "text": "Az Isten igazságaiban jártas emberek\nragyogni fognak, mint a fénylő égbolt,\ns akik igazságra tanítottak sokakat,\ntündökölnek örökkön-örökké, miként a csillagok.",
+                                "propria": "Egyháztanítók miséje, 2.",
+                                "title": null
+                            },
+                            {
+                                "short_title": "kezdőének",
+                                "ref": "Vö. Sir 44,15. 14",
+                                "text": "A szentek bölcsességének híre szájról szájra jár a nemzetek között,\ndicséretüket zengi az Egyház, nevük él mindörökké.",
+                                "propria": "Egyháztanítók miséje, 2.",
+                                "title": null
+                            }
+                        ],
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Kérünk, Istenünk,\nadd, hogy Szentlelked ebben az áldozatban árasszon el minket\nannak a hitnek a fényességével,\namellyel Szent N.-t a te dicsőséged terjesztésére\nfolytonosan megvilágosította.\nKrisztus, a mi Urunk által.",
+                            "propria": "Egyháztanítók miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "1 Kor 1,23-24",
+                            "text": "A megfeszített Krisztust hirdetjük,\nKrisztust, Isten erejét, Isten bölcsességét.",
+                            "propria": "Egyháztanítók miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Mennyei lakomádból erőt merítve\nkönyörögve kérünk, Istenünk:\nsegíts, hogy Szent Antal tanítása szerint\najándékaidért szüntelenül hálásak legyünk.\nKrisztus, a mi Urunk által.",
+                            "propria": "Egyháztanítók miséje, 2.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Szerzetesek",
+                    "name": "Szerzetesek miséje",
+                    "number": 1,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Zsolt 15,5-6",
+                            "text": "Az Úr az én örökrészem és kelyhem;\nte irányítod, Uram, sorsomat.\nA mérőzsinór értékes részt juttatott nekem,\nvalóban pompás az én örökrészem.",
+                            "propria": "Szerzetesek miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Istenünk, te Szent Antal lelkében a régi ember helyébe\nsaját képedre kialakítottad az újat.\nAdd, hogy mi is lélekben megújulva\najánlhassuk fel ezt az engesztelő áldozatot.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szerzetesek miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Vö. Mt 19,27-29",
+                            "text": "Bizony mondom nektek, hogy ti, akik mindent elhagytatok,\nés követtetek engem, százszoros jutalomban részesültök\nés megkapjátok az örök életet.",
+                            "propria": "Szerzetesek miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Kérünk, mindenható Istenünk,\nhogy mi, akiket ennek a szentségnek ereje táplál,\nSzent Antal példájára téged mindennél jobban keressünk,\nés ebben a világban az új ember vonásait viseljük.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szerzetesek miséje, 1.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Szerzetesek",
+                    "name": "Szerzetesek miséje",
+                    "number": 2,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Vö. Zsolt 23,5-6",
+                            "text": "Ezek azok a szentek, akiket megáldott az Úr,\nés kegyelmével elhalmozott az üdvözítő Isten,\nmert ők az istenkeresők nemzedéke.",
+                            "propria": "Szerzetesek miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Istenünk, fogadd jó szívvel áldozati adományainkat,\namelyekkel Szent Antal ünnepén oltárod előtt hódolunk.\nSzabadíts ki a földi érdekek hálóiból,\nés te magad légy a mi igen nagy gazdagságunk.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szerzetesek miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Zsolt 33,9",
+                            "text": "Ízleljétek és lássátok, mily édes az Úr,\nboldog az az ember, aki benne bízik.",
+                            "propria": "Szerzetesek miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Kérünk, Istenünk, hogy ennek az áldozatnak erejével\nés Szent Antal példájával vezess minket mindig szereteted útján.\nA jót, amit elkezdtél bennünk,\nőrizd és érleld is meg életünkben\nKrisztus dicsőséges eljövetelének napjára.\nAki él és uralkodik mindörökkön-örökké.",
+                            "propria": "Szerzetesek miséje, 2.",
+                            "title": null
+                        }
+                    ]
+                }
             ],
             "dayOfPenance": 0,
             "gloria": "Dicsőség",
@@ -379,6 +690,144 @@
                     "teaser": "Olvasmányok a templomszentelés évfordulójáról.",
                     "text": "Választható olvasmányok megtalálhatóak: Szentek miseolvasmányai (2001), 555-568. o.",
                     "title": null
+                },
+                {
+                    "short_title": "kezdőének",
+                    "ref": "Zsolt 67,36",
+                    "text": "Csodálatos vagy, Isten, szentélyedben!\nUrunk ad népének hatalmat és erőt;\náldott a mi Istenünk!",
+                    "propria": "Templomszentelés évfordulója, a felszentelt templomban",
+                    "title": null
+                },
+                {
+                    "short_title": "könyörgés",
+                    "text": "Istenünk, te megengeded,\nhogy templomunk felszentelésének napját\nlelkünk javára évente megünnepeljük,\nhallgasd meg néped könyörgő szavát.\nAdd, hogy erről a helyről mindig tiszta áldozat szálljon eléd,\nreánk pedig a megváltás bőséges kegyelme áradjon.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
+                    "propria": "Templomszentelés évfordulója, a felszentelt templomban",
+                    "title": null
+                },
+                {
+                    "short_title": "felajánló könyörgés",
+                    "text": "Urunk, Istenünk, megemlékezünk arról a napról,\namelyen házadat dicsőséggel és szentséggel betöltötted.\nKérünk, add meg nekünk,\nhogy magunk legyünk benne a neked mindig kedves áldozat.\nKrisztus, a mi Urunk által.",
+                    "propria": "Templomszentelés évfordulója, a felszentelt templomban",
+                    "title": null
+                },
+                {
+                    "short_title": "prefáció",
+                    "title": "Isten templomának, az Egyháznak misztériuma",
+                    "text": "Az Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható, örök Isten:\n  Krisztus, a mi Urunk által.\nMert megadod nekünk, hogy látható szentélyt építsünk,\nmely Isten és ember kegyelmi kapcsolatának csodálatos jelképe és színhelye,\n– és ide várod jóságos atyai SZÍVveI\n  az élet zarándokútját járó népedet.\nTe itt építesz minket élő templommá,\nés gyarapítod a világszerte elterjedt Egyházat, Krisztus testét,\n– hogy a békéről szóló LÁtomás\n  a mennyei Jeruzsálemben valóra váljék.\n(És) Ezért mi is, szentjeid boldog seregével együtt\na dicsőség templomában magasztalunk téged:\n– Fölségedet DIcsérjük,\n  és hálás szível mondjuk: (zengjük:)\nSzent vagy, szent vagy, szent vagy, mindenség Ura,...",
+                    "propria": "Templomszentelés évfordulója, a felszentelt templomban"
+                },
+                {
+                    "short_title": "áldozási ének",
+                    "ref": "1 Kor 3,16–17",
+                    "text": "Isten temploma vagytok, Isten lelke lakik bennetek.\nIsten temploma szent, és ti vagytok az a templom.",
+                    "propria": "Templomszentelés évfordulója, a felszentelt templomban",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozás utáni könyörgés",
+                    "text": "Kérünk, Istenünk,\nadd, hogy ez a neked szentelt nép\nmindig örömmel fogadja áldásodat,\nés akik ebben az ünnepi áldozatban testi jelenlétükkel részt vettek,\nlelkiekben sokszoros jutalmat nyerjenek.\nKrisztus, a mi Urunk által.",
+                    "propria": "Templomszentelés évfordulója, a felszentelt templomban",
+                    "title": null
+                }
+            ],
+            "propria": [
+                {
+                    "id": "KOZOS-Templomszenteles-A",
+                    "name": "Templomszentelés évfordulója, a felszentelt templomban",
+                    "number": null,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Zsolt 67,36",
+                            "text": "Csodálatos vagy, Isten, szentélyedben!\nUrunk ad népének hatalmat és erőt;\náldott a mi Istenünk!",
+                            "propria": "Templomszentelés évfordulója, a felszentelt templomban",
+                            "title": null
+                        },
+                        {
+                            "short_title": "könyörgés",
+                            "text": "Istenünk, te megengeded,\nhogy templomunk felszentelésének napját\nlelkünk javára évente megünnepeljük,\nhallgasd meg néped könyörgő szavát.\nAdd, hogy erről a helyről mindig tiszta áldozat szálljon eléd,\nreánk pedig a megváltás bőséges kegyelme áradjon.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
+                            "propria": "Templomszentelés évfordulója, a felszentelt templomban",
+                            "title": null
+                        },
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Urunk, Istenünk, megemlékezünk arról a napról,\namelyen házadat dicsőséggel és szentséggel betöltötted.\nKérünk, add meg nekünk,\nhogy magunk legyünk benne a neked mindig kedves áldozat.\nKrisztus, a mi Urunk által.",
+                            "propria": "Templomszentelés évfordulója, a felszentelt templomban",
+                            "title": null
+                        },
+                        {
+                            "short_title": "prefáció",
+                            "title": "Isten templomának, az Egyháznak misztériuma",
+                            "text": "Az Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\nmi Urunk, szentséges Atyánk, mindenható, örök Isten:\n  Krisztus, a mi Urunk által.\nMert megadod nekünk, hogy látható szentélyt építsünk,\nmely Isten és ember kegyelmi kapcsolatának csodálatos jelképe és színhelye,\n– és ide várod jóságos atyai SZÍVveI\n  az élet zarándokútját járó népedet.\nTe itt építesz minket élő templommá,\nés gyarapítod a világszerte elterjedt Egyházat, Krisztus testét,\n– hogy a békéről szóló LÁtomás\n  a mennyei Jeruzsálemben valóra váljék.\n(És) Ezért mi is, szentjeid boldog seregével együtt\na dicsőség templomában magasztalunk téged:\n– Fölségedet DIcsérjük,\n  és hálás szível mondjuk: (zengjük:)\nSzent vagy, szent vagy, szent vagy, mindenség Ura,...",
+                            "propria": "Templomszentelés évfordulója, a felszentelt templomban"
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "1 Kor 3,16–17",
+                            "text": "Isten temploma vagytok, Isten lelke lakik bennetek.\nIsten temploma szent, és ti vagytok az a templom.",
+                            "propria": "Templomszentelés évfordulója, a felszentelt templomban",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Kérünk, Istenünk,\nadd, hogy ez a neked szentelt nép\nmindig örömmel fogadja áldásodat,\nés akik ebben az ünnepi áldozatban testi jelenlétükkel részt vettek,\nlelkiekben sokszoros jutalmat nyerjenek.\nKrisztus, a mi Urunk által.",
+                            "propria": "Templomszentelés évfordulója, a felszentelt templomban",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Templomszenteles-B",
+                    "name": "Templomszentelés évfordulója, a felszentelt templomon kívül",
+                    "number": null,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Jel 21,2",
+                            "text": "Láttam, hogy a szent város, az új Jeruzsálem\nalászállt az égből, az Istentől.\nOlyan volt, mint a vőlegényének fölékesített menyasszony.",
+                            "propria": "Templomszentelés évfordulója, a felszentelt templomon kívül",
+                            "title": null
+                        },
+                        [
+                            {
+                                "short_title": "könyörgés",
+                                "text": "Istenünk, te élő kövekből, választottaidból\nemelsz örök hajlékot fölséges nevednek.\nAdd, hogy Egyházadat bőkezűen töltse el\naz ajándékozó Szentlélek,\nés hívő népedből egyre inkább felépüljön\na mennyei Jeruzsálem.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
+                                "propria": "Templomszentelés évfordulója, a felszentelt templomon kívül",
+                                "title": null
+                            },
+                            {
+                                "short_title": "könyörgés",
+                                "text": "Istenünk, te Egyháznak nevezted népedet.\nAdd, hogy az a közösség, amely nevedben egybegyűlt,\ncsak téged szolgáljon, szeressen és kövessen;\nés vezetéseddel jusson el a megígért mennyei hazába.\nA mi Urunk, Jézus Krisztus, a te Fiad által,\naki veled él és uralkodik a Szentlélekkel egységben,\nIsten mindörökkön-örökké.",
+                                "propria": "Templomszentelés évfordulója, a felszentelt templomon kívül",
+                                "title": null
+                            }
+                        ],
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Kérünk, Istenünk,\nfogadd szívesen áldozati adományainkat.\nAdd meg, hogy mindazok, akik itt hozzád folyamodnak,\nszentségeid kegyelmében részesüljenek,\nés elnyerjék, amire vágyakoznak.\nKrisztus, a mi Urunk által.",
+                            "propria": "Templomszentelés évfordulója, a felszentelt templomon kívül",
+                            "title": null
+                        },
+                        {
+                            "short_title": "prefáció",
+                            "title": "Az Egyháznak, Krisztus jegyesének és a Szentlélek templomának misztériuma",
+                            "text": "Az Úr legyen veletek.<br>\n  H.: És a te lelkeddel.<br>\nEmeljük föl szívünket.<br>\n  H.: Fölemeltük az Úrhoz.<br>\nAdjunk hálát Urunknak, Istenünknek.<br>\n  H.: Méltó és igazságos.<br>\n\n(Mert) Valóban méltó és igazságos, illő és üdvös,\nhogy mindig és mindenütt hálát adjunk néked,\n–  mi Urunk, szentséges ATYánk,\n  mindenható, örök Isten:\n<br>\nMert jótékonyságod lakhelyéül választod az imádság házát,\nhogy kegyelmed folytonos segítsége által minket a Szentlélek templomává építs,\n–  melyet ragyogva ELtölt\n  a neked tetsző élet fénye.\nDe Krisztus jegyesét, az Egyházat is jelenti a látható épület,\nmert Egyházadban is szüntelenül folytatod a megszentelés művét,\n–  hogy számtalan gyermek boldog anyjaként elnyerje TŐled\n  dicsőséged fényét.\n<br>\n(És) ezért mi is, az összes angyalokkal és szentekkel együtt\n–  magasztalunk TÉged,\n  és ujjongva mondjuk: (zengjük:)",
+                            "propria": "Templomszentelés évfordulója, a felszentelt templomon kívül"
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "1 Pét 2,5",
+                            "text": "Mint élő kövek épüljetek Krisztusra,\nhogy lélekből való templom, szent papság legyetek.",
+                            "propria": "Templomszentelés évfordulója, a felszentelt templomon kívül",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Istenünk, te úgy akartad,\nhogy a földi Egyház a mennyei Jeruzsálem előképe legyen.\nEngedd, hogy az áldozatban való részesedésünk\nkegyelmed templomává tegyen minket,\nés egykor majd juttasson el dicsőséges hajlékodba.\nKrisztus, a mi Urunk által.",
+                            "propria": "Templomszentelés évfordulója, a felszentelt templomon kívül",
+                            "title": null
+                        }
+                    ]
                 }
             ],
             "dayOfPenance": 0,
@@ -425,6 +874,13 @@
                     "short_title": "info",
                     "title": "Helyi ünneplés",
                     "text": "Pasarét: A templom búcsúünnepe (Páduaui Szent Antal), ferencesek temploma; főünnep."
+                },
+                {
+                    "short_title": "kezdőének",
+                    "ref": "Lk 4,18",
+                    "text": "Az Úr lelke rajtam, kiválasztott és megjelölt engem,\nő küldött, hogy az üdvösség örömhírét vigyem a szegényeknek,\nés meggyógyítsam a megtört szívűeket.",
+                    "propria": "Lelkipásztorok miséje, 1.",
+                    "title": null
                 },
                 {
                     "short_title": "könyörgés",
@@ -504,7 +960,311 @@
                         "outro": "Urunk, Jézus Krisztus, hallgasd meg néped kéréseit, és örvendeztesd meg nyájadat a pásztorok gondosságával, a pásztorokat pedig a rájuk bízott lelkek engedelmességével! Aki élsz és uralkodol mindörökkön örökké.",
                         "propria": "szentek könyörgéseiből"
                     }
+                ],
+                {
+                    "short_title": "felajánló könyörgés",
+                    "text": "Mindenható Istenünk, kérve kérjük Fölségedet,\nhogy ez a szentek emlékezetére felajánlott áldozat,\nmíg isteni hatalmadat dicsőíti,\ntegye hatékonnyá a mi életünkben is üdvözítő kegyelmedet.\nKrisztus, a mi Urunk által.",
+                    "propria": "Lelkipásztorok miséje, 1.",
+                    "title": null
+                },
+                {
+                    "short_title": "áldozási ének",
+                    "ref": "Mt 28,20",
+                    "text": "Íme, én veletek vagyok mindennap,\na világ végezetéig – mondja az Úr.",
+                    "propria": "Lelkipásztorok miséje, 1.",
+                    "title": null
+                },
+                [
+                    {
+                        "short_title": "áldozás utáni könyörgés",
+                        "text": "Kérünk, Istenünk, hogy ez az áldozat, amelyben részesültünk,\nkészítsen elő bennünket az örök élet örömére,\namelyet Szent Antal hűséges szolgálatával kiérdemelt.\nKrisztus, a mi Urunk által.",
+                        "propria": "Lelkipásztorok miséje, 1.",
+                        "title": null
+                    },
+                    {
+                        "short_title": "áldozás utáni könyörgés",
+                        "text": "Mindenható Istenünk, add, hogy mi,\nakiket a szent lakomával tápláltál,\nSzent Antal példáját állhatatosan kövessük,\ntéged szüntelen áhítattal tiszteljünk,\nés szeretetből fakadó tettekben folytonosan gazdagodjunk.\nKrisztus, a mi Urunk által.",
+                        "propria": "Lelkipásztorok miséje, 1.",
+                        "title": null
+                    }
                 ]
+            ],
+            "propria": [
+                {
+                    "id": "KOZOS-Lelkipasztorok",
+                    "name": "Lelkipásztorok miséje",
+                    "number": 1,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Lk 4,18",
+                            "text": "Az Úr lelke rajtam, kiválasztott és megjelölt engem,\nő küldött, hogy az üdvösség örömhírét vigyem a szegényeknek,\nés meggyógyítsam a megtört szívűeket.",
+                            "propria": "Lelkipásztorok miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Mindenható Istenünk, kérve kérjük Fölségedet,\nhogy ez a szentek emlékezetére felajánlott áldozat,\nmíg isteni hatalmadat dicsőíti,\ntegye hatékonnyá a mi életünkben is üdvözítő kegyelmedet.\nKrisztus, a mi Urunk által.",
+                            "propria": "Lelkipásztorok miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Mt 28,20",
+                            "text": "Íme, én veletek vagyok mindennap,\na világ végezetéig – mondja az Úr.",
+                            "propria": "Lelkipásztorok miséje, 1.",
+                            "title": null
+                        },
+                        [
+                            {
+                                "short_title": "áldozás utáni könyörgés",
+                                "text": "Kérünk, Istenünk, hogy ez az áldozat, amelyben részesültünk,\nkészítsen elő bennünket az örök élet örömére,\namelyet Szent Antal hűséges szolgálatával kiérdemelt.\nKrisztus, a mi Urunk által.",
+                                "propria": "Lelkipásztorok miséje, 1.",
+                                "title": null
+                            },
+                            {
+                                "short_title": "áldozás utáni könyörgés",
+                                "text": "Mindenható Istenünk, add, hogy mi,\nakiket a szent lakomával tápláltál,\nSzent Antal példáját állhatatosan kövessük,\ntéged szüntelen áhítattal tiszteljünk,\nés szeretetből fakadó tettekben folytonosan gazdagodjunk.\nKrisztus, a mi Urunk által.",
+                                "propria": "Lelkipásztorok miséje, 1.",
+                                "title": null
+                            }
+                        ]
+                    ]
+                },
+                {
+                    "id": "KOZOS-Lelkipasztorok",
+                    "name": "Lelkipásztorok miséje",
+                    "number": 2,
+                    "parts": [
+                        [
+                            {
+                                "short_title": "kezdőének",
+                                "ref": "Jer 3. 15",
+                                "text": "Szívem szerint való pásztorokat adok nektek;\nmajd az igaz tudomány és tanítás forrásához vezetnek titeket.",
+                                "propria": "Lelkipásztorok miséje, 2.",
+                                "title": null
+                            },
+                            {
+                                "short_title": "kezdőének",
+                                "ref": "Dán 3,84. 87",
+                                "text": "Isten papjai áldjátok az Urat,\nszentek és alázatos szívűek, dicsérjétek őt.",
+                                "propria": "Lelkipásztorok miséje, 2.",
+                                "title": null
+                            }
+                        ],
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Kérünk, Istenünk, fogadd el néped áldozatát,\nhogy amit most Szent N. és Szent N. ünnepén\na te dicsőségedre bemutatunk,\nnekünk örök üdvösségünkre váljék.\nKrisztus, a mi Urunk által.",
+                            "propria": "Lelkipásztorok miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Mt 20,28",
+                            "text": "Az Emberfia nem azért jött, hogy neki szolgáljanak,\nhanem hogy ő szolgáljon másoknak, és odaadja életét,\nváltságul sokakért.",
+                            "propria": "Lelkipásztorok miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Részesültünk mennyei lakomádban,\nIstenünk, Szent N. és Szent N. emlékezetének ünnepén.\nAdd meg, kérünk, hogy amit most itt megünnepeltünk,\nannak teljességét az örök élet örömében elérjük.\nKrisztus, a mi Urunk által.",
+                            "propria": "Lelkipásztorok miséje, 2.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Lelkipasztorok",
+                    "name": "Lelkipásztorok miséje",
+                    "number": 3,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Zsolt 131,9",
+                            "text": "Igazságba öltözzenek papjaid, Urunk,\nés szentjeid ujjongjanak!",
+                            "propria": "Lelkipásztorok miséje, 3.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Kérünk, Istenünk, fogadd el áldozati adományainkat,\namelyeket Szent N. és Szent N. ünnepén oltárodra helyeztünk.\nAdd, hogy ez a titokzatos áldozat\neszközölje ki számunkra megbocsátó irgalmadat,\namint őket a te dicsőségedbe elvezette.\nKrisztus, a mi Urunk által.",
+                            "propria": "Lelkipásztorok miséje, 3.",
+                            "title": null
+                        },
+                        [
+                            {
+                                "short_title": "áldozási ének",
+                                "ref": "Mt 24,46-47",
+                                "text": "Boldog a szolga, akit ébren talál az érkező Úr,\nbizony mondom nektek, rábízza mindenét.",
+                                "propria": "Lelkipásztorok miséje, 3.",
+                                "title": null
+                            },
+                            {
+                                "short_title": "áldozási ének",
+                                "ref": "Lk 12,42",
+                                "text": "Ez a hűséges és okos szolga,\nakit házanépe fölé rendelt az Úr,\nhogy bőven adjon nekik kenyeret a maga idejében.",
+                                "propria": "Lelkipásztorok miséje, 3.",
+                                "title": null
+                            }
+                        ],
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Mindenható Istenünk, ez a mennyei vendégség\ntöltsön el kegyelmed erejével mindnyájunkat,\nakik Szent N. és Szent N. ünnepét megüljük.\nAdd, hogy a hit ajándékát épségben megőrizzük,\nés mindig az üdvösség fényes ösvényén haladjunk.\nKrisztus, a mi Urunk által.",
+                            "propria": "Lelkipásztorok miséje, 3.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Egyhaztanitok",
+                    "name": "Egyháztanítók miséje",
+                    "number": 1,
+                    "parts": [
+                        [
+                            {
+                                "short_title": "kezdőének",
+                                "ref": "Sir 15,5",
+                                "text": "Szólásra nyitotta ajkát az Egyházban,\na bölcsesség és az értelem lelkével töltötte be őt az Úr,\na dicsőség ruháját adta rá.",
+                                "propria": "Egyháztanítók miséje, 1.",
+                                "title": null
+                            },
+                            {
+                                "short_title": "kezdőének",
+                                "ref": "Zsolt 36,30-31",
+                                "text": "Az igaz ember bölcsességet beszél,\nnyelve helyesen szól, szívében Isten törvénye lakik.",
+                                "propria": "Egyháztanítók miséje, 1.",
+                                "title": null
+                            }
+                        ],
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Istenünk, fogadd szívesen ezt az áldozatot,\namelyet készséges szívvel bemutatunk Szent Antal ünnepén,\nhogy tanításán felbuzdulva téged dicsőítsünk,\nés magunkat is egészen neked adjuk.\nKrisztus, a mi Urunk által.",
+                            "propria": "Egyháztanítók miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Lk 12,42",
+                            "text": "Ez a hűséges és okos szolga,\nakit háza népe fölé rendelt az Úr,\nhogy bőven adjon nekik kenyeret a maga idejében.",
+                            "propria": "Egyháztanítók miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Istenünk, te Krisztussal, az élő kenyérrel tápláltál minket.\nKérünk: Krisztus legyen tanítómesterünk is,\nhogy Szent Antal ünnepén igazságodat mindjobban megismerjük,\nés szeretetben tettekre váltsuk.\nKrisztus, a mi Urunk által.",
+                            "propria": "Egyháztanítók miséje, 1.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Egyhaztanitok",
+                    "name": "Egyháztanítók miséje",
+                    "number": 2,
+                    "parts": [
+                        [
+                            {
+                                "short_title": "kezdőének",
+                                "ref": "Dán 12,3",
+                                "text": "Az Isten igazságaiban jártas emberek\nragyogni fognak, mint a fénylő égbolt,\ns akik igazságra tanítottak sokakat,\ntündökölnek örökkön-örökké, miként a csillagok.",
+                                "propria": "Egyháztanítók miséje, 2.",
+                                "title": null
+                            },
+                            {
+                                "short_title": "kezdőének",
+                                "ref": "Vö. Sir 44,15. 14",
+                                "text": "A szentek bölcsességének híre szájról szájra jár a nemzetek között,\ndicséretüket zengi az Egyház, nevük él mindörökké.",
+                                "propria": "Egyháztanítók miséje, 2.",
+                                "title": null
+                            }
+                        ],
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Kérünk, Istenünk,\nadd, hogy Szentlelked ebben az áldozatban árasszon el minket\nannak a hitnek a fényességével,\namellyel Szent N.-t a te dicsőséged terjesztésére\nfolytonosan megvilágosította.\nKrisztus, a mi Urunk által.",
+                            "propria": "Egyháztanítók miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "1 Kor 1,23-24",
+                            "text": "A megfeszített Krisztust hirdetjük,\nKrisztust, Isten erejét, Isten bölcsességét.",
+                            "propria": "Egyháztanítók miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Mennyei lakomádból erőt merítve\nkönyörögve kérünk, Istenünk:\nsegíts, hogy Szent Antal tanítása szerint\najándékaidért szüntelenül hálásak legyünk.\nKrisztus, a mi Urunk által.",
+                            "propria": "Egyháztanítók miséje, 2.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Szerzetesek",
+                    "name": "Szerzetesek miséje",
+                    "number": 1,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Zsolt 15,5-6",
+                            "text": "Az Úr az én örökrészem és kelyhem;\nte irányítod, Uram, sorsomat.\nA mérőzsinór értékes részt juttatott nekem,\nvalóban pompás az én örökrészem.",
+                            "propria": "Szerzetesek miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Istenünk, te Szent Antal lelkében a régi ember helyébe\nsaját képedre kialakítottad az újat.\nAdd, hogy mi is lélekben megújulva\najánlhassuk fel ezt az engesztelő áldozatot.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szerzetesek miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Vö. Mt 19,27-29",
+                            "text": "Bizony mondom nektek, hogy ti, akik mindent elhagytatok,\nés követtetek engem, százszoros jutalomban részesültök\nés megkapjátok az örök életet.",
+                            "propria": "Szerzetesek miséje, 1.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Kérünk, mindenható Istenünk,\nhogy mi, akiket ennek a szentségnek ereje táplál,\nSzent Antal példájára téged mindennél jobban keressünk,\nés ebben a világban az új ember vonásait viseljük.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szerzetesek miséje, 1.",
+                            "title": null
+                        }
+                    ]
+                },
+                {
+                    "id": "KOZOS-Szerzetesek",
+                    "name": "Szerzetesek miséje",
+                    "number": 2,
+                    "parts": [
+                        {
+                            "short_title": "kezdőének",
+                            "ref": "Vö. Zsolt 23,5-6",
+                            "text": "Ezek azok a szentek, akiket megáldott az Úr,\nés kegyelmével elhalmozott az üdvözítő Isten,\nmert ők az istenkeresők nemzedéke.",
+                            "propria": "Szerzetesek miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "felajánló könyörgés",
+                            "text": "Istenünk, fogadd jó szívvel áldozati adományainkat,\namelyekkel Szent Antal ünnepén oltárod előtt hódolunk.\nSzabadíts ki a földi érdekek hálóiból,\nés te magad légy a mi igen nagy gazdagságunk.\nKrisztus, a mi Urunk által.",
+                            "propria": "Szerzetesek miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozási ének",
+                            "ref": "Zsolt 33,9",
+                            "text": "Ízleljétek és lássátok, mily édes az Úr,\nboldog az az ember, aki benne bízik.",
+                            "propria": "Szerzetesek miséje, 2.",
+                            "title": null
+                        },
+                        {
+                            "short_title": "áldozás utáni könyörgés",
+                            "text": "Kérünk, Istenünk, hogy ennek az áldozatnak erejével\nés Szent Antal példájával vezess minket mindig szereteted útján.\nA jót, amit elkezdtél bennünk,\nőrizd és érleld is meg életünkben\nKrisztus dicsőséges eljövetelének napjára.\nAki él és uralkodik mindörökkön-örökké.",
+                            "propria": "Szerzetesek miséje, 2.",
+                            "title": null
+                        }
+                    ]
+                }
             ],
             "dayOfPenance": 0,
             "gloria": "Dicsőség",
