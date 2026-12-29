@@ -14,7 +14,7 @@ export default defineConfig({
       // Átirányító és belépő lapok (nap, mise, olvasmanyok, naptar) kimaradnak:
       // ezek noindex-ek, és nem tartalmi oldalak (lásd a tervet).
       filter: (page) =>
-        !["nap/", "mise/", "olvasmanyok/", "naptar/"].some((s) =>
+        !["nap/", "mise/", "olvasmanyok/", "naptar/", "attekintes/"].some((s) =>
           page.endsWith(`/napi-lelki-batyu/${s}`),
         ),
       // Az URL-ekbe ágyazott ISO-dátumot használjuk lastmod-nak (nem a

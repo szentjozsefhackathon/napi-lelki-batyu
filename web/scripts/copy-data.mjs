@@ -21,6 +21,7 @@
 
 import { cp, mkdir, readdir } from "node:fs/promises";
 import { existsSync } from "node:fs";
+import { execFileSync } from "node:child_process";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -67,6 +68,8 @@ async function main() {
     path.join(repoRoot, "static", "images.zip"),
     path.join(publicDir, "images.zip"),
   );
+  // Kibontva is (kepek/), mert az /attekintes/ oldal nem lát bele a zipbe
+  execFileSync("unzip", ["-o", "-q", path.join(publicDir, "images.zip"), "-d", path.join(publicDir, "kepek")]);
   console.log(`Kész (${total} JSON + images.zip).`);
 }
 

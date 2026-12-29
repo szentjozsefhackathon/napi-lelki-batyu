@@ -8,7 +8,7 @@
   "scripts": {
     "predev": "node scripts/copy-data.mjs",
     "dev": "astro dev",
-    "prebuild": "node scripts/copy-data.mjs && node scripts/og-kartyak.mjs",
+    "prebuild": "node scripts/copy-data.mjs && node scripts/og-kartyak.mjs && node scripts/lelkipakk-kartyak.mjs",
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",

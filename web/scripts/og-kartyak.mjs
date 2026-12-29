@@ -24,6 +24,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import satori from "satori";
 import { Resvg } from "@resvg/resvg-js";
+import { felirat, kiemeles } from "./idezet.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(here, "..", "..");
@@ -98,7 +99,7 @@ function reszKereses(parts, cim) {
  */
 function kartyaSzoveg(nap, kiemelesek) {
   const cel = nap.celebration[0];
-  const kiemelt = kiemelesek[cel.readingsId];
+  const kiemelt = kiemeles(cel, kiemelesek);
   let teaser = null;
   let ref = null;
   if (kiemelt) {
@@ -122,7 +123,7 @@ function kartyaSzoveg(nap, kiemelesek) {
   return {
     cim: cel.title,
     datum: `${magyarDatum(nap.date.ISO)}, ${nap.date.dayofWeekText} - ${cel.seasonText}`,
-    teaser,
+    teaser: teaser ? felirat(teaser, nap) : null,
     ref,
     tovabbiNevek,
   };
@@ -221,7 +222,7 @@ function kartyaFa({ datum, cim, teaser, ref, tovabbiNevek = [], labSzoveg }) {
               display: "flex",
             },
           },
-          `„${teaser}”`,
+          teaser,
         )
       : null,
     // A ref ugyanakkora és dőlés nélküli, mint az idézet, csak piros és

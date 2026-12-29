@@ -7,11 +7,14 @@ dist/
 # JSON-jait minden dev/build előtt - nem commitoljuk duplikálva, a
 # forrás a gyökérben van
 public/*.json
+public/images.zip
 
 # az og-kartyak.mjs script generálja ide a megosztási (OG) képeket minden
 # dev/build előtt - determinisztikusan a committolt adatból, nem kell
 # verziózni (lásd a SEO-terv "Napi igekártya" szakaszát)
 public/og/
+public/lelkipakk/
+public/kepek/
 
 # dependencies
 node_modules/

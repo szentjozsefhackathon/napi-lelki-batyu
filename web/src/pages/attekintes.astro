@@ -1,0 +1,139 @@
+---
+/**
+ * Átnéző oldal: a generálási ablak minden napja egymás alatt - dátum, cím,
+ * teaser, az ünnep képe, a lelkipakk kép és az og:image. Nyilvános, de sehonnan nincs
+ * linkelve, a keresők nem indexelik (noindex + sitemap-szűrő).
+ */
+import "@fontsource/eb-garamond/400.css";
+import "@fontsource/eb-garamond/600.css";
+import { existsSync, readFileSync } from "node:fs";
+import path from "node:path";
+import { ablakNapjai } from "../data/batyu";
+import { kartyaIdezet, kiemeles } from "../../scripts/idezet.mjs";
+
+const base = import.meta.env.BASE_URL;
+const publicDir = path.resolve(process.cwd(), "public");
+const kiemelesek = JSON.parse(readFileSync(path.resolve(process.cwd(), "..", "readings", "kiemelesek.json"), "utf-8"));
+const HONAPOK = ["január", "február", "március", "április", "május", "június",
+  "július", "augusztus", "szeptember", "október", "november", "december"];
+
+/** A public/ alatti fájl címe, vagy null, ha nincs ilyen fájl. */
+const fajlUrl = (utvonal: string) => (existsSync(path.join(publicDir, utvonal)) ? base + utvonal : null);
+
+const napok = ablakNapjai().map((nap) => {
+  const iso = nap.date.ISO;
+  const cel = nap.celebration[0];
+  const [ev, ho, napSzam] = iso.split("-").map(Number);
+  // Ugyanaz a szabály, mint a KAPP-nál: az első ünneplés, amelyiknek van képe
+  const kep = nap.celebration.find((c) => c.image)?.image ?? null;
+  return {
+    iso,
+    honap: iso.slice(0, 7),
+    honapCim: `${ev}. ${HONAPOK[ho - 1]}`,
+    datum: `${ev}. ${HONAPOK[ho - 1]} ${napSzam}., ${nap.date.dayofWeekText}`,
+    cim: cel.title,
+    szin: cel.colorId,
+    teaser: cel.teaser ?? null,
+    konyvbol: kartyaIdezet(cel, kiemelesek)?.text ?? null,
+    motto: kiemeles(cel, kiemelesek)?.atirat ?? null,
+    kepek: [
+      { felirat: kep ?? "commentaries kép", hiany: "nincs commentaries kép", url: !kep ? null : /^https?:/.test(kep) ? kep : fajlUrl(`kepek/${kep}`) },
+      { felirat: "lelkipakk", url: fajlUrl(`lelkipakk/${iso}.png`) },
+      { felirat: "og:image", url: fajlUrl(`og/${iso}.png`) },
+    ],
+  };
+});
+
+const honapok = [...new Set(napok.map((n) => n.honap))].map((kulcs) => {
+  const sorok = napok.filter((n) => n.honap === kulcs);
+  return { kulcs, cim: sorok[0].honapCim, sorok };
+});
+const teaserDb = napok.filter((n) => n.teaser).length;
+const kepDb = napok.filter((n) => n.kepek[0].url).length;
+---
+
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Áttekintő - Napi Lelki Batyu</title>
+    <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
+  </head>
+  <body>
+    <header>
+      <div>
+        {napok.length} nap · teaser: {teaserDb} · kép: {kepDb}
+        <label><input type="checkbox" data-szuro="csak-teaser" /> csak teaserrel</label>
+        <label><input type="checkbox" data-szuro="csak-kep" /> csak képpel</label>
+        <a href="#" id="ma">ugrás a mai napra</a>
+      </div>
+      <nav>{honapok.map((h) => <a href={`#h${h.kulcs}`}>{h.cim}</a>)}</nav>
+    </header>
+    <main>
+      {honapok.map((h) => (
+        <section>
+          <h2 id={`h${h.kulcs}`}>{h.cim}</h2>
+          {h.sorok.map((n) => (
+            <article id={`d${n.iso}`} class:list={[`szin${n.szin}`, { "van-teaser": n.teaser, "van-kep": n.kepek[0].url }]}>
+              <div>
+                <p class="datum"><a href={`${base}${n.iso}/`} target="_blank">{n.datum}</a></p>
+                <h3>{n.cim}</h3>
+                {n.teaser ? <p>{n.teaser}</p> : <p class="halvany">nincs commentaries teaser</p>}
+                <p class="valaszthato"><b>olvasmányoskönyvből:</b> {n.konyvbol ?? <span class="halvany">nincs</span>}</p>
+                <p class="valaszthato"><b>mottó:</b> {n.motto ?? <span class="halvany">nincs mottó</span>}</p>
+              </div>
+              {n.kepek.map((k) => (
+                <figure>
+                  {k.url ? (
+                    <a href={k.url} target="_blank"><img src={k.url} loading="lazy" alt="" /></a>
+                  ) : (
+                    <div class="nincs">{"hiany" in k ? k.hiany : "nincs kép"}</div>
+                  )}
+                  <figcaption>{k.felirat}</figcaption>
+                </figure>
+              ))}
+            </article>
+          ))}
+        </section>
+      ))}
+    </main>
+    <script>
+      for (const doboz of document.querySelectorAll<HTMLInputElement>("[data-szuro]"))
+        doboz.addEventListener("change", () => document.body.classList.toggle(doboz.dataset.szuro!, doboz.checked));
+      document.getElementById("ma")!.addEventListener("click", (e) => {
+        e.preventDefault();
+        document.getElementById("d" + new Date().toLocaleDateString("sv"))?.scrollIntoView();
+      });
+    </script>
+  </body>
+</html>
+
+<style is:global>
+  body { margin: 0; background: #f6f3ec; color: #1c1a17; font: 18px/1.4 "EB Garamond", Georgia, serif; }
+  header { position: sticky; top: 0; z-index: 1; background: #fdfcfa; border-bottom: 1px solid #ddd5c0; padding: 10px 20px; }
+  header a { margin-right: 12px; color: #a3281e; white-space: nowrap; }
+  header label { margin: 0 8px; }
+  nav { display: flex; flex-wrap: wrap; }
+  main { max-width: 1400px; margin: 0 auto; padding: 0 16px 60px; }
+  h2, article { scroll-margin-top: 110px; }
+  h2 { color: #a3281e; font-weight: 600; }
+  article { display: grid; grid-template-columns: minmax(220px, 1fr) repeat(3, 280px); gap: 16px; background: #fff; margin-bottom: 10px;
+    padding: 12px 16px; border-left: 10px solid #ddd5c0; border-radius: 6px; }
+  .szin1 { border-color: #b3171d; } .szin2 { border-color: #dcb84a; } .szin3 { border-color: #2f7d3a; }
+  .szin4, .szin7, .szin8 { border-color: #73348c; } .szin5, .szin9 { border-color: #e58bb4; } .szin6 { border-color: #222; }
+  .datum { margin: 0; font-size: 15px; color: #5a564e; }
+  h3 { margin: 4px 0; font-size: 21px; font-weight: 600; }
+  .datum a { color: inherit; }
+  .datum a:hover { color: #a3281e; }
+  .halvany { color: #aaa49a; }
+  .valaszthato { margin: 6px 0 0; font-size: 16px; }
+  .valaszthato b { color: #a3281e; font-weight: 600; }
+  figure { margin: 0; }
+  img, .nincs { width: 100%; aspect-ratio: 16 / 9; object-fit: contain; border-radius: 4px; display: block; }
+  .nincs { display: flex; align-items: center; justify-content: center; border: 1px dashed #ccc5b3; color: #aaa49a; }
+  figcaption { font-size: 13px; color: #5a564e; overflow-wrap: anywhere; }
+  body.csak-teaser article:not(.van-teaser), body.csak-kep article:not(.van-kep) { display: none; }
+  @media (max-width: 1150px) { article { grid-template-columns: 1fr; } }
+</style>
