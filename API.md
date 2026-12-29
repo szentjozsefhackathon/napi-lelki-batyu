@@ -168,7 +168,7 @@ Az adott nap liturgikus információi és olvasmányai:
 
   "teaser": "...",                              // Az ünnep rövid bemutatása (opcionális)
   "commentary": {...},                          // Az ünnepre vonatkozó kommentár (opcionális)
-  "image": "..."                                // Az ünnep képe (opcionális)
+  "image": "..."                                // Az ünnep 16:9 képe (opcionális): fájlnév az images.zip-ben, ritkán https URL
 }
 ```
 

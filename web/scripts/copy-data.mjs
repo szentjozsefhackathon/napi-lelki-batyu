@@ -10,8 +10,9 @@
  * (2026.json, 2026-12-06.json, igenaptar.json) legyenek elérhetők - a
  * meglévő API-t (lásd API.md) ez nem változtatja meg.
  *
- * Csak *.json fájlokat másol: a static/ alatti kézzel karbantartott
- * fájlokat (a régi *.html, igenaptar.css, images.zip) nem érinti.
+ * A *.json fájlok mellett csak a static/images.zip-et másolja (a
+ * celebration `image` kulcsában hivatkozott képek); a static/ alatti többi
+ * kézzel karbantartott fájlt (régi *.html, igenaptar.css) nem érinti.
  *
  * Ez a script predev/prebuild npm-hookként fut (lásd package.json),
  * tehát `npm run dev` és `npm run build` előtt mindig lefrissíti a
@@ -62,7 +63,11 @@ async function main() {
     console.log(`  ${path.relative(repoRoot, sourceDir)}: ${count} fájl`);
     total += count;
   }
-  console.log(`Kész (${total} fájl összesen).`);
+  await cp(
+    path.join(repoRoot, "static", "images.zip"),
+    path.join(publicDir, "images.zip"),
+  );
+  console.log(`Kész (${total} JSON + images.zip).`);
 }
 
 main().catch((err) => {

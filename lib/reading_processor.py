@@ -1135,7 +1135,11 @@ def findCommentaries(celebration: Dict[str, Any], katolikus_data: Dict[str, Any]
             # Teaser hozzáadása
             if 'teaser' in commentary_data:
                 celebration['teaser'] = commentary_data['teaser'].get('text', '')
-            
+
+            # Image: a file name inside static/images.zip, or a full https URL
+            if 'image' in commentary_data:
+                celebration['image'] = commentary_data['image']
+
             # Commentary hozzáadása
             if 'commentary' in commentary_data:
                 celebration['commentary'] = {
