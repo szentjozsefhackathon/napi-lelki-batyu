@@ -35,8 +35,22 @@ export function pontosIdezet(szoveg, nap) {
 /** A kiírandó felirat: pontos idézet „idézőjelben”, minden más anélkül. */
 export function felirat(szoveg, nap) {
   if (!pontosIdezet(szoveg, nap)) return szoveg;
-  return `„${szoveg.replace(/^[„"](.*)[”"]$/, "$1")}”`;
+  return `„${belsoIdezet(kulsoNelkul(szoveg))}”`;
 }
+
+/** Leveszi a teljes szöveget körülfogó idézőjelpárt. Az „A” és „B” alak nem
+ *  ilyen: ott a belső rész idézőjelei nem párosak. */
+function kulsoNelkul(szoveg) {
+  const belso = /^[„"](.*)[”"]$/s.exec(szoveg)?.[1];
+  if (belso === undefined) return szoveg;
+  let melyseg = 0;
+  for (const jel of belso.match(/[„”]/g) ?? []) if ((melyseg += jel === "„" ? 1 : -1) < 0) return szoveg;
+  return belso;
+}
+
+/** A belső idézőjelek »…« alakra: szó elején nyitó, egyébként záró. */
+const belsoIdezet = (szoveg) =>
+  szoveg.replace(/[„“”"]/g, (jel, i) => (jel === "„" || (jel !== "”" && /^$|[\s(–-]/.test(szoveg.charAt(i - 1))) ? "»" : "«"));
 
 const first = (p) => (Array.isArray(p) ? p[0] : p);
 const clean = (s) => (s ?? "").replace(/<br\s*\/?>/g, " ").replace(/<[^>]*>/g, "").replace(/\*/g, "").replace(/\s+/g, " ").trim();
